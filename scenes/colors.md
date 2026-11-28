@@ -456,7 +456,7 @@ The porch had gone cold. The heat was down for the night, and the glass on three
 
 She had the towel round her shoulders, its two ends crossed over her breasts and her arm folded over them to keep them there. She had shaken it out over the rug by the bed, quietly, and still a crumb of wax had stayed in the nap, and she could feel it riding between her shoulder blades. The stockings had kept the bed's heat for the length of the hall and no farther.
 
-The long table ran under the windows with the sheet over it, one low shape and a lower one beside it. She stood at the end of it and listened to the house. Nothing. Then she took the near corner of the sheet between finger and thumb and lifted it, and folded it back on itself, and back again, as far as the shapes went.
+The long table ran pale under the windows with the sheet over it, one low shape and a lower one beside it. She stood at the end of it and listened to the house. Nothing. Then she took the near corner of the sheet between finger and thumb and lifted it, and folded it back on itself, and back again, as far as the shapes went.
 
 The bodice lay face up. It was sewn, the seams pressed so flat she had to look for them, the neckline crossing over itself and dipping, and where its edge turned under, a thread of something pale showed, oyster against the burgundy. He had lined it. At the waist it simply stopped, open, and below it the skirt lay in its panels, pinned to one another down their long sides and pinned in places up into the waist, the silver pinheads standing in a row.
 

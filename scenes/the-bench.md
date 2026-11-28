@@ -4,7 +4,7 @@
 
 ---
 
-In his bedroom he lifted the top off a table, revealing the bench it hid. He leaned the top against the wall and went to the kitchen to wait for her.
+In his bedroom he lifted the top off the heavy, awkward table that stood there, revealing the bench it hid. He leaned the top against the wall and went to the kitchen to wait for her.
 
 The foyer was warm when she came in, the even heat he kept the whole house at. He had left the front door unlocked for her. He heard it open, and then the deadbolt turn over as she locked it behind her — she always locked it behind her, first thing, before anything else — and he came through the kitchen to meet her. He did not call out to her, and she did not call out to him, and the small economy of two people who did not perform for each other settled across the house like a sheet being drawn. Steely Dan was going low under it all — that smooth sound, cool and unhurried, sliding through the front rooms.
 
@@ -28,7 +28,7 @@ He put both hands on her then, properly, his palms moving slowly down her back t
 
 "It's not due until Thursday."
 
-She turned away from him and moved through his kitchen as she did every time — a working kitchen in a small house, the white laminate counters plain and cheap, the shine long gone off them. He had watched her clock them the first night, and the second night, and the third, and had watched her never say anything about them. She took in the table and the tall oak cabinet beyond it, and looked at the wood the way a person looks at something whose price tag she cannot read.
+She turned away from him and moved through his kitchen as she did every time — a working kitchen in a small house, the white laminate counters plain and cheap, the shine long gone off them. He had watched her clock them the first night, and the second night, and the third, and had watched her never say anything about them. She took in the table, white oak, lean as a runner, and the tall oak cabinet beyond it, and looked at the wood the way a person looks at something whose price tag she cannot read.
 
 He had told her, when she toured the house, that he had built the furniture. She had not really heard it.
 
@@ -534,4 +534,4 @@ She did not know yet.
 
 She closed her eyes more tightly. She breathed against his neck. She let him hold her. The hum in her ribs continued, very low, very small, almost not there, the size of a key turning in a lock.
 
-Across the room, in the lamplight, the bench sat with the leather of its working surfaces faintly damp in two places and the wooden top leaning against the wall where Pace had set it down. Tomorrow he would put the top back on and the bench would be a long table again, and she would dress and walk past it on her way out of the bedroom, and she would not look at it, and he would not say anything about it, and it would sit there in the middle of the room, full of what it was, doing what it would continue to do, waiting for the next time.
+Across the room, in the lamplight, the bench sat with the leather of its working surfaces faintly damp in two places and the wooden top leaning against the wall where Pace had set it down. Tomorrow he would put the top back on and the bench would be an ungainly table again, and she would dress and walk past it on her way out of the bedroom, and she would not look at it, and he would not say anything about it, and it would sit there in the middle of the room, full of what it was, doing what it would continue to do, waiting for the next time.

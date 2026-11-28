@@ -104,7 +104,7 @@ He took her out through the kitchen, to a door on its far side and down two conc
 
 Then he brought her back up the steps and through the house to the last room, and it was the biggest one he had — a porch closed in with glass, one long wall of windows and a short one at either end, and past the glass the woods fell away and the mountains stood up blue behind them. It was, she understood all at once, the whole reason a person put up with a gravel road and a driveway you drove past the first time: you got this. The afternoon poured through all that glass, flat and bright and everywhere at once.
 
-A bolt of cloth was on the long table, and Pace stopped beside it like a man who'd done something and wasn't sure yet whether he should have.
+A bolt of cloth was on the long table under the windows, white oak again, like the den's, but longer, built all of straight runs and square legs like something made to carry a load and go on carrying it, and Pace stopped beside it like a man who'd done something and wasn't sure yet whether he should have.
 
 For weeks she'd carried a single red in her head — the dress she'd given up on, the shade from the magazine, that flat brick-red the girl in the spread had been poured into. This wasn't it. This was burgundy, deeper, wine-like, with purple under the red, and her first beat was a small dropping disappointment, *oh, it's not the right—* she'd had the shade fixed for weeks. Then he took up a corner of it and held it toward her, up near her face, as you hold a paint chip to a wall, and in a framed mirror on the wall she caught the two of them together — the cloth and her own coloring, the red of her hair and the warmth of her skin — and the disappointment turned over into something she didn't have a word for.
 

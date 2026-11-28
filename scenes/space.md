@@ -16,7 +16,7 @@ By the time he had come up the two steps into the kitchen and through to the foy
 
 "You're covered," she said.
 
-He came to her, and did the thing he did at the door, and she did hers, and his hand went into her hair. Her mouth was cold from outside and her perfume came after it, the bitter orange and the green under it. When she let him breathe she laughed, low, and put her hand on his shoulder and swept it, once and then again, and the curls of walnut went down between them onto the floor.
+He came to her, and did the thing he did at the door, and she did hers, and his hand went into her hair. Her mouth was cold from outside and her perfume came after it, the bitter orange and the green under it. When she let him breathe she laughed, low, and put her hand on his shoulder and swept it, once and then again, and the curls of oak went down between them onto the floor, and the smell came up off them, vanilla and caramel, toasted marshmallow.
 
 "You were playing with your wood."
 
@@ -124,7 +124,7 @@ Sheri remarked on women the way other people remarked on the weather, and she'd 
 
 "Vee." She tried the shape of it. "That short for something, or just the letter?"
 
-"Vivienne." And then he was past the name before he'd decided to be, telling her how the redhead had stopped in front of the walnut chair and run her thumb down the grain where the arm met the leg, the joint he'd spent a weekend on, and asked him how he'd gotten it to do that. How she'd pulled one of the math books off the shelf and not put it back like it had burned her. He heard himself going and didn't stop.
+"Vivienne." And then he was past the name before he'd decided to be, telling her how the redhead had stopped in front of the oak chair and run her thumb down the grain where the arm met the leg, the joint he'd spent a weekend on, and asked him how he'd gotten it to do that. How she'd pulled one of the math books off the shelf and not put it back like it had burned her. He heard himself going and didn't stop.
 
 When he ran down Sheri was looking at him sideways.
 

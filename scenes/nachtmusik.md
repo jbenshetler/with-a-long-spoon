@@ -12,13 +12,13 @@ She ran. She came the last of the way at him and went up on her toes and took hi
 
 "Close enough for me." She stepped back, and got her phone out of her coat, and typed something with her thumb without looking at it much, and put it away. "Come on."
 
-They went out through the main doors into the cold. A long dark green car came gliding along the curb with its top up and stopped in front of them as they reached it, and a boy in a vest got out of the driver's side and held the door for her.
+They went out through the main doors into the cold. A long dark green car came gliding along the curb with its top up and stopped in front of them as they reached it, and the valet, a boy in a red vest with the parking company's name on it, got out of the driver's side and held the door for her.
 
 "Rockstar service," Pace said.
 
 "Get in the car, Professor."
 
-She drove out of the loop and down to the interstate with the heater going hard and her coat open over her knees. The wrap had shifted when she sat, and he looked at it longer than was polite, and she let him.
+At the stop at the end of the loop she thumbed her phone, adding something to the valet's bill, and then drove down to the interstate with the heater going hard and her coat open over her knees. The wrap had shifted when she sat, and he looked at it longer than was polite, and she let him.
 
 "So," she said. "Tell me everything. Did you dazzle them?"
 

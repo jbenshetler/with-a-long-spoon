@@ -107,7 +107,7 @@ The satin had gone slick against her. Not damp — slick, the particular slide o
 
 Her stomach went cold under the blanket.
 
-She tried to think about something else. She watched him cut. He laid the burgundy out on the long table and weighted it and went at it with shears, fast and certain and practiced, no wasted motion, the silk falling open into shapes that made no sense to her and clearly made complete sense to him. In the full afternoon light the color went deeper still, almost living, and she tried to drown in that and not in what was happening lower down.
+She tried to think about something else. She watched him cut. He laid the burgundy out on the long oak table and weighted it and went at it with shears, fast and certain and practiced, no wasted motion, the silk falling open into shapes that made no sense to her and clearly made complete sense to him. In the full afternoon light the color went deeper still, almost living, and she tried to drown in that and not in what was happening lower down.
 
 She tried, *please, please, just stop* — asking her body a thing she'd long since learned it doesn't answer to. It did not stop. It never did. That had always been the whole problem.
 

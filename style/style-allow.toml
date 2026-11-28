@@ -221,6 +221,13 @@ text = "Pace's reply is **delayed — engaged concentration, not defense** (the 
 note = "Under the Rug: author-reviewed during close drafting. Name/word antitheses load-bearing engine; filtered/existential constructions are intentional voice. 'all the way down through her' kept by author choice."
 
 [[ok]]
+fp   = "1d8744ab02f5"
+rule = "filter-verbs"
+file = "scenes/a-round.md"
+text = "She watched him cut."
+note = "re-armed by approved table edit 2026-11-28; wording unchanged"
+
+[[ok]]
 fp   = "2965878dc08d"
 rule = "filter-verbs"
 file = "scenes/a-round.md"
@@ -6451,6 +6458,13 @@ text = "She looked at it the way a person looks at something whose price tag she
 note = "price-tag class anaphora (the wood) — deliberate"
 
 [[ok]]
+fp   = "77250db0c078"
+rule = "the-way"
+file = "scenes/the-bench.md"
+text = "She took in the table, white oak on four plain square legs with nothing on it that didn't bear weight, and the tall oak cabinet beyond it, and looked at the wood the way a person looks at something whose price tag she cannot read."
+note = "re-armed by approved table edit 2026-11-28; wording unchanged"
+
+[[ok]]
 fp   = "7f893e5919e9"
 rule = "the-way"
 file = "scenes/the-bench.md"
@@ -6484,6 +6498,13 @@ rule = "the-way"
 file = "scenes/the-bench.md"
 text = "She took in the table and the tall oak cabinet beyond it, and looked at the wood the way a person looks at something whose price tag she cannot read."
 note = "price-tag line: 'the way' is the natural phrasing; author ruling 2026-10-04"
+
+[[ok]]
+fp   = "e4e21a18fab3"
+rule = "the-way"
+file = "scenes/the-bench.md"
+text = "She took in the table, white oak, lean as a runner, and the tall oak cabinet beyond it, and looked at the wood the way a person looks at something whose price tag she cannot read."
+note = "re-armed by approved :31 edit 2026-11-28; flagged words unchanged"
 
 [[ok]]
 fp   = "e6ded6eeec8e"
@@ -7366,6 +7387,13 @@ rule = "x-not-y"
 file = "scenes/under-the-rug.md"
 text = "The song overhead gave way to a louder one, and something crossed his face that she had never seen there — not in all these months, not once — a flicker of plain irritation, there and gone, and he dropped his eyes to the table when it came, as if he didn't want her to have it."
 note = "Line edit 2026-08-13: re-armed by cutting 'genuinely'; the appositive is the point"
+
+[[ok]]
+fp   = "58c6fb123d41"
+rule = "there-was-were"
+file = "scenes/vee-on-the-bench.md"
+text = "She had thought, dimly, coming in, that there was a table where she did not remember a table."
+note = "re-armed by approved rich-matte edit 2026-11-28; flagged words unchanged"
 
 [[ok]]
 fp   = "be2d044dc766"
