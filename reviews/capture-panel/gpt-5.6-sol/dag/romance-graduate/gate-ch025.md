@@ -1,49 +1,47 @@
-*capture-dag-v3-grounded · gate ch025 · gpt-5.6-sol · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 163a64df7901 · dated · memory grounded: facts ck-ch020@consensus (audited, 2 non-fact sentence(s) dropped, 0 trimmed) + raw ch021..ch023 · history ch001..ch023 · ledger no seed 20d88e56d040 · 2026-11-22*
+*capture-dag-v3-grounded · gate ch025 · gpt-5.6-sol · romance-graduate · prompt-sha f302bdd10d12 · prose-sha f8b09ad2ca91 · dated · memory grounded: facts ck-ch020@consensus (audited, 5 non-fact sentence(s) dropped, 1 trimmed) + raw ch021..ch024 · history ch001..ch024 · ledger no seed c943e5a9b477 · 2026-11-28*
 
-REACTION — Oh, she took the long step.
+REACTION — Oh, she did it without either of them.
 
-That was it. The whole room would have let her cross safely. She could have made herself modest without changing the dress, kept the slit closed, collected the paper, and still gone home looking beautiful in every photograph. Nobody asked for more. Pace was not there to draw it out of her. Randi was not there to tell her what the gown demanded. Her mother was not there to supply the shame.
+Pace was not there to look at her. Randi was not there to tell her what the room would see. Her mother was not there to put *floozie* into the air. Vee reached the stage with the safe walk still available, took one careful step—and then chose the long one herself.
 
-Vee opened the dress herself.
+That second step felt enormous. She could have kept the slit closed and still worn the beautiful dress, still accepted the honor, still sent Pace a lovely photograph afterward. Nobody would have known she had retreated. Instead she made the dress tell the truth about what she wanted from it. She gave the room her whole bare leg, felt the eyes arrive, felt her body answer, and did not translate the heat into shame. She let pride and arousal become the same forward motion.
 
-And the murmur. Jesus. She gave the room her bare leg all the way to the hip, felt the eyes arrive, got wet from being watched, and kept walking. This is the woman who once buttoned herself into the cardigan and looked for witnesses after Randi kissed her. Now she deliberately wakes a dull room with her body, accepts the public knowledge without requiring anyone to say it, then sits down decorously holding her certificate while the heat keeps running under the silk.
+And God, “nothing at all under the silk, and nobody in this room who had ever taught her what to be ashamed of.” That got me. Her parents’ absence hurts; the bright phone-call voice and the flight they cannot afford hurt. But her relief is not horrible. Vee has spent the whole book carrying her mother’s judgment into rooms where her mother is nowhere nearby. This time the actual mother is absent too, and the absence leaves space. Vee can cross the stage without watching the face that taught her to cover. She cannot explain that to Cassie yet, but her body understands it perfectly.
 
-That was peak charge for me, fully clothed or not. The secrecy was hers for once. Not Pace and Randi holding the larger story around her. Not Randi understanding what Vee’s body means before Vee can name it. Everyone saw the same walk, but only Vee knew exactly what she had offered and what it did to her. When she sent Pace the uncropped photograph while keeping the erotic truth inside it for herself, I nearly cheered. He made the dress, but he does not own every meaning she makes in it.
+Cassie understands enough. Of course she does. She does not insist that Vee’s relief must mean something ugly about loving her mother. She names the smaller truth—Vee would have watched someone else’s face instead of hearing her own name—and lets Vee keep whatever remains. Then she stops at the doors. Pace and Randi have spent twenty-four chapters arranging the circumstances of Vee’s choices; Cassie carries her phone, gets her to the threshold, and lets her walk in alone.
 
-And I finally understand the relief she could not explain to Cassie. She wanted Pace and Randi there desperately because both of their gazes helped build this version of her—but with them absent, the walk could not become a performance for either one. She was not Pace’s beautiful work or Randi’s beautiful girl. She was alone when she chose the second step, and the sound the room made came to her.
+The ceremony being dull and ordinary made the walk hotter, not less hot. Vee’s fantasy had supplied an entire room ready to turn toward her. The actual room was not waiting for anything. It was folding chairs, bad suits, parents, routine applause, names moving through a microphone. She had to wake it herself. And she did. The murmur going through the crowd when she lengthened her stride was an almost indecently satisfying payoff.
 
-Their absence still hurt. I felt that hollow row of missing people: her parents unable to afford the flight, Pace in Berkeley, Randi at Brooke’s meeting. She entered the moment she had rehearsed with no one there who understood what the dress meant. But that emptiness unexpectedly gave her room to discover that she could make the moment happen without being reflected back through someone she loved.
+This was exhibitionism without the book needing to call it exhibitionism. She is three rows from a microphone, bare beneath the dress, holding the slit closed like a secret; then she deliberately opens the line and walks knowing exactly what the room can almost see. Her nipples tighten. The heat rises. She lets the eyes travel. Then she sits down decorously, closes the slit, and becomes the girl with the certificate again while the room politely pretends nothing happened. That was a three for me. The public composure made it hotter than if somebody had dragged her into a coatroom.
 
-Cassie was perfect. “You’d have spent the whole thing watching her face instead of hearing your own name” is such a clean piece of love. She does not tell Vee she should be grateful her mother missed it or insist that relief cancels grief. She names the practical truth without claiming it is the whole truth. Then “You look—” and nothing. From Cassie, yes, standing ovation.
+But the crucial thing is that the private meaning remains hers. She sends Pace the whole photograph, and he will see his dress succeeding. He will probably see Vee becoming the woman he believed was there. He will not know what she did with the slit, what was under it, how deliberately she gave the room her leg, or how erotic the walk felt. For once Pace’s gaze does not contain the whole truth of Vee’s transformation. He built the dress, but he did not author the second step. She did.
 
-And the photograph got me. Vee asks how she looked because she is not pretending this was merely an academic ceremony. Cassie gives her the image without teasing the wanting out of her or deciding what it means. The picture shows a woman fully in command because she actually was. The arousal does not make that command false. It is part of the command.
+And Randi is present everywhere without being there. The shoes hold Vee’s weight. The buckle marks the place Randi’s fingers were. Randi’s voice tells her she will stop hearts. Worse, the hidden strip is still inside the bodice, touching Vee through the entire walk. Vee has made the performance entirely her own while unknowingly carrying Randi’s undisclosed sexual claim against her body. I hate how completely both things are true.
 
-But the receipt is waiting in the drawer.
+The gift receipt at the beginning kept that unease alive. Vee immediately translates the shoes back into books, January, money she now gets to keep. She does not return them, but she files the receipt away rather than throwing it out. That feels like the obligation being preserved in paper. There is now a route by which the gift could theoretically be undone, hidden under her class schedule, even while she wears it. Then the shoes catch her eye at the end and her step catches too. Randi’s gift held her beautifully onstage; afterward it still has the power to interrupt her stride.
 
-That cold little January thought came before the dress had even left the room: books again, and no idea what money will buy them. Vee does not resolve it. She hides the number under her class schedule and puts on the shoes. Then, after the glorious walk, her step catches when she looks down at them. The dread is not behind her, whatever the narration says. The immediate fear of falling is behind her. The bill is walking out beside her.
+Cassie taking the photograph was perfect. She documents the exact second Vee chose, without knowing what the choice contained. No erotic extraction, no demand for the story, no need to place herself inside the frame. She simply sees her friend looking magnificent and gives the image back. “You can be famous at me” is such a Cassie love sentence: I saw the room see you, and you can bring all that attention back here where it does not have to cost anything.
 
-That matters because the shoes worked. They held her exactly as Randi promised. The buckle carried Randi’s fingers onto the stage; the arch made the long step possible; the height completed the line. This is not an easy lesson where the reckless purchase proves hollow. They were ruinously expensive and completely right. I am much more interested—and frightened—by that than I would be if they pinched and broke.
+And “streetlight” made me laugh because it is another answer to Pace calling Vee the person who brightens a room. Pace makes that observation into a revelation about her aliveness. Cassie makes it an affectionate nickname and steers her toward a terrible sandwich. She can see the light without worshipping it, possessing it, or turning it into evidence that she understands Vee better than Vee understands herself.
 
-And Vee is still separating consequence from feeling. The ceremony is happiness, the walk is heat, the shoes are dread, and she keeps them in different mental rooms so one cannot spoil another. I understand why. I even love that she let herself have the moment before January arrived. But January is coming, and neither Pace nor Randi knows that this new unapologetic woman may not be able to buy her books because Randi taught her the careful choice was an apology.
+The chapter gave me the public transformation I had been waiting for and then made it more important by removing both concealed lovers from the audience. Vee did not need Pace’s face to tell her she was beautiful. She did not need Randi to teach her the entrance. The room did not turn until Vee decided to make it turn.
 
-Still: she took the long step.
+I am still desperate for what happens next, though. Pace is about to open that photograph in Berkeley and see the woman in the dress he made. Randi may see it too and know her hidden strip crossed the stage against Vee’s skin. And neither of them will know that the most important part of the image—the choice between the first short step and the second long one—belongs only to Vee.
 
-At one in the morning I would be texting: Pace and Randi both missed the induction, so Vee opened the hip-high slit for an entire room purely because she wanted to, got wet from the murmur, accepted her certificate like a lady, and sent Pace a photograph that concealed the best part from him. Then she looked at the shoes she cannot afford and stumbled. I am proud of her and worried sick.
-
-GATE 24 — The Induction
+GATE 25 — The Induction
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 9
 HEAT: 3
-ROMANCE: 2
+ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: Vee’s deliberate second step made the public, unapologetic woman in the mirror fully her own, not merely something Pace made or Randi recognized. The moment satisfied me enough that I could breathe before reading on, but the hidden receipt and that half-step stumble mean the cost is already following her.
+WHY: Vee walked into the public moment dressed by both concealed lovers but made its decisive erotic turn entirely on her own, without either of them there to interpret her. Cassie’s clean witnessing made the triumph feel safe, while the hidden strip and preserved gift receipt keep Randi’s undisclosed claim and Vee’s sense of debt inside it.
 
 LEDGER
-~ W10.4 ANSWERED: Vee entered the induction in the burgundy gown and black heels and woke the room deliberately, choosing the long step that opened the slit to her bare hip.
-~ F23.2 CONFIRMED: Pace and Randi both missed the induction, leaving Vee to create the public moment alone—painfully, but with a freedom their gazes might have taken from her.
-~ F21.1 DEEPENED: The shoes now threaten January’s books; Vee hides the receipt without a repayment plan, and the debt catches her step immediately after her triumph.
-~ L14.2 DEEPENED: Vee’s power has moved fully into public space—she chooses to give a whole room her leg, receives its murmur, and does not make herself small.
-+ LOVE: Vee taking the second step long when nobody was there to ask it of her, making the dress’s audacity entirely her own.
-+ LOVE: Cassie telling Vee she would have watched her mother’s face instead of hearing her own name, then giving her the photograph without deciding what the walk meant.
-+ WAITING: Pace opening the uncropped induction photograph and seeing the dress do what he built it to do, without knowing the erotic secret Vee has kept for herself.
++ LOVE: Vee’s second step—the instant she rejected the safe, small walk, opened the slit herself, and made the room wake up without Pace or Randi there to tell her who she was.
+~ L4.1 DEEPENED: Cassie carried Vee to the threshold, let her admit both grief and relief without judgment, photographed the exact moment she claimed the room, and returned her to ordinary love with a terrible sandwich.
+~ F4.2 SHIFTED: Vee still carries both lovers’ hidden influence on her body, but when the actual room failed to match the fantasy they helped build, she created the charged moment herself rather than needing either of them to lead her into it.
+~ L14.1 DEEPENED: Vee carried her unapologetic posture into a public room, chose the long stride after the safe one remained available, and let strangers’ attention intensify rather than diminish her.
+~ G22.1 DEEPENED: The gift receipt turned the shoes back into January’s books and confirmed that Randi removed a financial choice with lasting consequences; Vee hid the receipt instead of discarding it, and the shoes still interrupted her step after the triumph.
+~ F20.2 CONFIRMED: Vee wore the dress at the induction with Randi absent while Randi’s marked strip remained secretly against her body and Randi’s shoes carried her across the stage.
+~ W24.3 ANSWERED: Neither Pace nor Randi watched Vee enter; Cassie was the person who saw, documented, and loved the woman Vee made of the moment.

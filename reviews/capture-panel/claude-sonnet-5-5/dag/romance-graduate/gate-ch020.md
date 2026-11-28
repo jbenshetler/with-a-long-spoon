@@ -1,30 +1,33 @@
-*capture-dag-v3-grounded · gate ch020 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha e4438e352fd3 · dated · memory grounded: facts ck-ch010@consensus (audited, 7 non-fact sentence(s) dropped, 3 trimmed) + raw ch011..ch019 · history ch001..ch019 · ledger no seed 5670819cd46d · 2026-11-28*
+*capture-dag-v3-grounded · gate ch020 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 12cc1af83545 · dated · memory grounded: facts ck-ch010@consensus (audited, 1 non-fact sentence(s) dropped, 1 trimmed) + raw ch011..ch019 · history ch001..ch019 · ledger no seed 8e3c4805f6e3 · 2026-11-28*
 
-Oh, that's the Randi I've been missing. Last chapter she left a bowl of stew uneaten, and this one has her strutting into his office in a beret and houndstooth, pretending to be a stranger with a plot hole. The double entendre is nonstop and I loved it. Stephen is the best thing in it. His chair stops creaking and his typing goes loud on a dark screen, and he walks away thinking he watched a cute writing consult. The puns got groany ("whipped into shape," "bear down on it tonight"), but the play is the point. The two of them are fluent in a private language, and it reads as real intimacy, not performance. That makes me sadder about what's rotting under it.
+The first half is the best fun I've had in this book. Randi walks into his office in a beret and houndstooth, with a postdoc ten feet away, and does a whole seduction in code. "The heroine's ass is on the line." "Sword of Damocles." Stephen's chair stops creaking. It's farce and it's filthy, and Pace answering in his seminar voice, a beat late, is delicious. Stephen typing on a dead screen is the best bit. I've wanted Randi to stop being the one who's cracking in the dark and be the one running the room, and here she is. The chapter is lit up by her being so good at it.
 
-She says it out loud, too. "Her. The sorority girl isn't acting." She gives him the redhead's mouth, tongue tip peeking out, the blush that goes all the way down, and Pace hears a very good bit. He's pleased with himself and with Stephen and with the afternoon, in that order. It's the same misreading, again, but this time she handed him the truth with no lock on it, and he took it as foreplay. The bowl chapter was the crack. This one is the same crack hidden inside a costume.
+It's also the first time she's said it out loud, in his bed, in a story with the names filed off. "The sorority girl isn't acting." "Her." She said it in neither of her voices, and then "Why the redhead?" got "that's the part I'm saving for the climax." That's where she tells him the truth under cover of a game. He doesn't hear it. Of course he doesn't. His "Since when?" lands on *him*, not her. "In mine, she'd ask for it." He has no answer, and I think that's the first time anyone has said the quiet part to him. I'm watching to see if it goes anywhere.
 
-The wax scene is hot. The edging question-and-answer, her describing Vee with a candle over her nipple, and "Is the bush red?" were all good. "Brooke" as the yellow word is a great callback, because Brooke does stop everything. The best beat is "In mine, she'd ask for it." "Since when?" He had nothing. For a second the man who's been so smooth about Vee got caught in his own fiction, and Randi saw it. Then he put the candle on her and let it go. He also thinks "He knew exactly what color the redhead's were." That's the plan's ugliest edge, and he thinks it with the candle in his hand.
+The wax scene is hot and long. The nipple drop, "Do it," her lifting herself up under the flame. And the safeword is "Brooke." She picks the name of the woman who scares her, and it's a joke that costs her. Compare that to the small "Red" in chapter 1. It's the ch19 fight turned into foreplay, and he treats it as a fight resolved.
 
-Then the sun porch, which is the chapter. Alone, cold, in a towel, she goes to the dress and takes herself apart over it, imagining Vee in it. Then she hides a strip of the silk, wet from her fingers, inside the bodice, between the burgundy and the lining. It's tender, filthy, and a little violating. It's the first thing Randi has done on her own, not at his suggestion. It's also the first secret she's put inside Vee's body, and Vee will wear it to the induction without knowing. I think this is the book's turn. I'm not sure whether to be thrilled or sick. Both, which is the book's whole trick on me.
+Then the last third turned my stomach and I loved it. She leaves him sleeping, goes to the sun porch, and sits half naked on Vee's riser, thinking of Vee in the dress. She comes into the silk, then wets a strip of offcut and slides it inside the bodice, under the neckline. Vee will wear Randi in the dress at her induction and never know it. It's the most Randi thing in the book, a taking dressed as a gift, with no one's yes in it, and it's the first time she's done the thing Pace never does. The jacket's line is "every yes freely given," and this is the one thing in the book nobody gave. I'm both turned on and horrified, and I'm sure the book wants me to be.
 
-Complaints: the office scene is a little long on the gag, and Pace's "he knew exactly what she was doing" explains something I'd already felt. Also, I still haven't seen the bench open. The toy box came out, the bench sat there with her panties on it, and nobody mentioned it.
+Her cold fingers waking him, "the house expects me," leaving before coffee, and him going back to a cool bed pleased with himself all fit. He got a good night and has no idea what she did in his house while he slept. Same old dramatic irony, and I still can't get enough of it.
+
+Quibbles: the double entendres ("bear down," "whipped into shape") go on a couple of beats past funny, and the wax stretch is a bit procedural. The ending also leaves a question open. Does the strip ever come out?
 
 GATE 20 — Colors
 DECISION: CONTINUE
 CAPTURE: 9
-NEXT: 9
+NEXT: 10
 HEAT: 3
 ROMANCE: 2
 ALMOST-STOPPED: none
-WHY: The office role-play is funny and hot, and Randi's near-confession is finally said out loud and heard as a game. Then the sun porch, with her hiding her wet silk in Vee's dress, is the book's creepiest and most intimate turn. I want the induction and the dress, now.
+WHY: The office roleplay is the best fun in the book, and "the sorority girl isn't acting" is Randi telling Pace the truth where he can't hear it. Then she sneaks into the sun porch and hides a wet strip inside Vee's dress, and I'm turned on and sick about it. The wax scene runs a little procedural, but the chapter is hot and mean in the right proportions.
 
 LEDGER
-+ FEAR: Randi hid a wet strip of silk inside Vee's bodice; Vee will wear it at the induction without knowing, and something will come of it.
-+ LOVE: Randi walking into the office as a stranger with a "plot hole," and Stephen's typing going loud on a dead screen.
-+ LOVE: "Brooke" as the yellow word. Brooke stops everything.
-+ SUSPICION: Randi's coldness on Sunday has turned into this performance, and it's cover for an agenda she's working alone now.
-+ GRUDGE: Pace says "He knew exactly what color the redhead's were," and I can't excuse him any more.
-~ W19.4 ANSWERED: She said "Her. The sorority girl isn't acting" to his face, and he heard it as a game.
-~ F1.1 DEEPENED: Randi tells him the truth in the open and he hears a scene, and he's pleased with himself.
-~ F5.2 DEEPENED: Alone in the cold sun porch she touches herself over Vee's dress, and nobody sees it but me.
++ FEAR: The silk strip hidden in the bodice means Vee will wear Randi's body in the induction dress with no say, a violation no one agreed to.
++ SUSPICION: Randi is telling Pace the truth in the "story" ("isn't acting," "he's taking too long"), and he only hears a game.
++ WAITING: Whether the strip comes out before the induction, and who finds it first.
++ LOVE: Randi in the beret doing the double-talk seduction in front of Stephen, and Stephen typing on a dead screen.
+~ S19.3 SHIFTED: Randi didn't tell Vee or break; she pushed from inside Pace's own game, and she is now acting alone behind his back.
+~ F19.2 DEEPENED: Randi is cracking, and her answer is to act on Vee without asking anyone.
+~ W19.4 ANSWERED: What Randi does next is the roleplay, then the dress strip. The induction is still ahead.
+~ S3.3 DEEPENED: "Since when?" showed Pace's asking has a gap where he doesn't have an answer, and he went quiet rather than face it.
+~ S16.3 SHIFTED: The oyster yardage is now the lining, and it lines the bodice, so it's part of the dress and not a second garment. The garment I feared is Randi's addition.

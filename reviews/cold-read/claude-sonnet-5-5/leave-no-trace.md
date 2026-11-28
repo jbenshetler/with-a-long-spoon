@@ -4,23 +4,42 @@
 
 ## Reader reaction
 
-Vee at the foot of the trail with her hand still on the truck door, then moving anyway: I was with her right away. The chapter is mostly her body coming back to her in pieces. The heel blister, the burning thighs, the horseradish climbing into her sinuses, the summit that takes her breath before it gives it back. Of all the chapters so far, this one sat closest inside a single body, and it worked on me. The lake holding the silver sky "flat as a poured thing" was a real swoon. The line that he "let her catch him" looking at her instead of the valley was another.
+Vee's hunger for him is the warmest thing in the book so far. It's also the thing I'm most afraid for.
 
-Pace is where I'm split. On the page he's almost unbearably good. He sets the pace slower than she braced for. He fixes the hot spot without making it strange. When she spits a cherry pit, he corrects her so gently that he lays his own pit beside hers and doesn't look. He hears about the russet dress and says only "That sounds like a beautiful dress." But I carry what Vee doesn't. I watched him point her out on the quad, and I watched Randi go to get her. So every kindness has a second reading. The dry flannel folded in the bag, "It's going to come down," the way he never takes the dress up again: I don't know if that's tenderness or setup, and the page doesn't tell me. I'll note the suspicion is earned by the earlier chapters and not by anything he does here. Inside this chapter he does nothing I could name as wrong. His standing in the rain, shaking, so she can change feels sincere. I guess from here that the dress isn't finished.
+The climb works because the page stays so close to her body: the borrowed boots, the hot spot on her heel, the summit that "did not care that she was standing on the edge of it." The blister scene got me. She braces for shame, and "what kind of girl lets a man" is already in her mother's voice. Then he does it with moleskin and a thumb to warm the foam, laces the boot differently, pats the toe, and apologizes. Her clench lets go "without her catching it go." That's tenderness I trust. I also remember Pace's liking for feet from the bench chapter, so I read it twice, once as care and once as appetite. The cherry pits are small and good. "We take nothing and leave nothing" is gentle, and he sets his own pit beside hers so she isn't alone in the mistake.
 
-The truck scene is the heat. Her mother's voice says *floozie* while her thighs press shut on their own. Shame turns into heat and she chooses the heat. She raps on the glass, crooks a finger, and unbuttons with her eyes on his. It felt consensual and hers, which is why it burned. Then the turn: she reaches for his hand to start "the next thing" and finds it shaking, and she stops. That swerve from performing to caring is the most tender beat in the book so far, and it made me like her more. I also noticed he never touches her. That restraint is erotic and also unnerving, since it lets the whole thing stay her act. I wanted more from the middle, though. The summit and sandwich passages run long and lovely, but the heat there is mostly appetite. It peaked in the cab and went quiet afterward.
+The truck is the peak. She strips for him on her own initiative, with her mother's word "floozie" feeding the heat instead of stopping it. That is shame arriving as arousal, and it works. Her eyes stay on his through the first buttons. Then she looks down at the fourth, and he looks with her. His stillness, the wet bra, the drop running between her breasts, and her thighs pressing "once, hard, on their own" all landed in my body. The turn after it landed harder. She reaches for his hand to start "the next thing," and it's shaking. He's freezing. Her wanting flips to care in a beat, and I loved her for it. He gave her his only dry shirt and stood in the rain so she could undress in private. Then he took her watching him as a gift and asked for nothing.
 
-The siren cutting off "Pace—" is a good small cruelty. She had something bigger than words and got to say nothing. It's left open what it would have been, and I'm leaving it open. Cassie's closing scene warmed me, and "Borrow real boots next time" and "Keep the shirt" are both loving. Still, Vee leaves out the part where Randi planted the whole picture in her head, and the "ravish" imagery she walked up the mountain under was Randi's. I felt that pang quietly.
+Where I'm uneasy is the gap between what I know and what she knows. I read "May I choose?", the dress he "didn't pick up again," and the stoic rain-standing as a man who reads her minutely. In the earlier chapters I watched him plan Randi's evenings that way. The page never says he engineered the downpour. But Vee feeling chosen and free, "Me," repeated like a mantra to Cassie, sits uneasily beside the pointing game I watched him play. Nothing in the chapter proves he's lying. His shivering is real, and so is his restraint. I'm holding it open. The dress mention feels like a seed, and I'm braced for it to be planted.
 
-Friction: "his brown eyes steady in all that silver light" and the shirt-back inventory are slightly on the nose. The "we take nothing and leave nothing" line is a bit signposted, but it earns its place when Vee repeats it to Cassie as "You carry out what you carried in."
+Friction: the cop's siren cutting off her "Pace—" is a convenient hand on the scale. The landscape paragraph is lovely but the "did not care" line is leaned on twice. Cassie's "Borrow real boots next time" closes it well, though.
 
-Titles: "Leave No Trace" fits the cherry pits and the wax paper, and it also nags at me. A man who leaves no trace, a girl who's learning to leave none of her old caution. Whether that's reassuring or sinister I can't tell yet, and I won't pretend to. The series title, *With a Long Spoon*, and the book title, *A Polite Invitation*, feel more pointed now: his "May I" manners are the invitation, and the spoon implies you shouldn't sup with the devil. No tagline was supplied. I'm pulled hard to keep going, mostly to see whether the three of them end up in one bedroom and whose idea each step really is.
+Randi is absent, and I missed her charge. Vee's "I want him to see me" runs on a scene where I know Randi wants Vee through him, and that background adds a quiet dread.
 
-**Cast present (in person):** Vee, Pace, Cassie. Mentioned only: Randi, Meg, Vee's mother, her father, the campus cop (appears briefly, only as lights and siren).
-**Heat:** 2 — the truck striptease charged by shame-as-heat and his stillness; the rest is appetite and tension.
-**Romance:** 2 — his careful care, her dropping his hand's shiver into protectiveness, the first real intimacy between them.
-**Motifs & images:** Repeat: "May I"/his courtesy; the cardigan/buttoned-up body versus the voice of her mother; the high-table/shelf feeling; Cassie's window cracked two inches; his right-hand-only; "real shoes"; Randi's "ravish" picture; hot, wet bodies versus cold. First: moleskin/hot spot, cherry pits on wax paper, the russet dress, the flannel, the blue shirt.
-**Symbolism:** Leave-no-trace as ethic and possible threat; the dress as unspoken want; the flannel as ambiguous gift/claim.
-**Characterization:** Vee deepened (her wanting, her mother's voice, her small boldness). Pace is consistent and attentive but opaque, only readable through Vee. Cassie warm but briefly drawn. Randi absent.
-**Pace — within the chapter:** The trail and the summit breathe well; the truck scene earns its length; the dorm debrief is a good short coda.
-**Pace — chapter to chapter:** Holds a slower, sensory register after the dense Randi chapters. The rhythm is steady, and the siren interrupts it.
+**Titles.** "Leave No Trace" first reads as trail ethic, the pit and the wax paper. It then recolors: Pace leaves no trace of himself in the cherry scene, and he leaves his shirt with her. I also think of the mother's voice, and of what a man might leave on a girl without her seeing it. The series title, *With a Long Spoon*, and the subtitle *A Polite Invitation* make "May I" and the courteous steerage feel ominous. The jacket promises the devil's supper. This chapter is the good meal.
+
+**Next.** I want the hike to turn into a bed, and I dread the dress arriving as a gift. Guess from here: Randi's hand shows up in it.
+
+**Cast present (in person):** Vee, Pace, Cassie (end scene)
+**Mentioned only:** Randi, Meg (boots), Christine (no, not in this chapter), Vee's mother and father
+
+**Heat:** 2 — the truck striptease and his held stillness carry sustained charge; touch is withheld.
+
+**Romance:** 3 — his care, her turning to his shivering mid-seduction, the shirt she keeps.
+
+**Motifs & images:**
+- Repeat: the voice of her mother with "floozie" (from Chi Latte).
+- Repeat: the right-hand-only rule.
+- Repeat: food as intimacy (froyo, dinner).
+- Repeat: the high white table, now gone.
+- Repeat: the "Me." refrain.
+- Repeat: Pace's white pickup, which Randi's sisters noticed in an earlier chapter.
+- First sighting: wax paper and pits, the flannel, the russet dress, moleskin, the thin pale line on his jaw.
+
+**Symbolism:** The pit on wax paper stands for "leave no trace," and the flannel stands for the trace he does leave. The dress "put back on the shelf" reads as a want she's trained to renounce.
+
+**Characterization:** Vee deepens: brave, hungry, a shame-driven wanting she acts on. Pace stays opaque and admirable, perhaps too smooth. Cassie is thin but warm and steady.
+
+**Pace — within the chapter:** The hike and the truck earn their length. The cop and Cassie coda are quick and right.
+
+**Pace — chapter to chapter:** Building after the Vee-courtship run. This is a satisfying consummation-of-sorts beat, though the sequence is gently repetitive.

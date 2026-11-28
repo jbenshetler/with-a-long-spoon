@@ -8,6 +8,7 @@
   "Meg",
   "Sheri",
   "Kayla",
+  "Stephen",
   "Danny",
   "Theo",
   "Sondra",
@@ -34,7 +35,7 @@
    "title": "The Bench",
    "date": "2026-09-04",
    "gap_days": null,
-   "words": 9861,
+   "words": 9872,
    "dialogue": 0.03,
    "present": [
     "Pace",
@@ -47,9 +48,9 @@
     "Kentucky": 2,
     "Daphne": 1
    },
-   "capture_z": -0.26,
+   "capture_z": -0.11,
    "capture_readers": 11,
-   "almost_resolved": 3,
+   "almost_resolved": 2,
    "almost_standing": 0,
    "cold_drag": 0,
    "cold_readers": 4,
@@ -74,13 +75,15 @@
     "Sloane": 6,
     "Kinsey": 7
    },
-   "capture_z": -2.15,
+   "capture_z": -2.32,
    "capture_readers": 11,
    "almost_resolved": 0,
-   "almost_standing": 1,
-   "cold_drag": 0,
+   "almost_standing": 0,
+   "cold_drag": 1,
    "cold_readers": 4,
-   "cold_drag_models": []
+   "cold_drag_models": [
+    "kimi-k3.1-pro"
+   ]
   },
   {
    "n": 3,
@@ -89,7 +92,7 @@
    "title": "The Pointing Game",
    "date": "2026-09-08",
    "gap_days": 3,
-   "words": 4923,
+   "words": 4924,
    "dialogue": 0.03,
    "present": [
     "Pace",
@@ -102,10 +105,10 @@
     "Pace": 5,
     "Kentucky": 1
    },
-   "capture_z": 0.2,
+   "capture_z": 0.25,
    "capture_readers": 11,
-   "almost_resolved": 3,
-   "almost_standing": 0,
+   "almost_resolved": 2,
+   "almost_standing": 1,
    "cold_drag": 0,
    "cold_readers": 4,
    "cold_drag_models": []
@@ -117,7 +120,7 @@
    "title": "See You Later",
    "date": "2026-09-09",
    "gap_days": 1,
-   "words": 3716,
+   "words": 3750,
    "dialogue": 0.07,
    "present": [
     "Cassie",
@@ -125,20 +128,23 @@
     "Vee"
    ],
    "mentions": {
-    "Vee": 59,
-    "Randi": 44,
+    "Vee": 60,
+    "Randi": 45,
     "Cassie": 17,
     "Meg": 2,
     "Draper": 4,
     "Paris": 1
    },
-   "capture_z": -0.6,
+   "capture_z": -0.88,
    "capture_readers": 11,
    "almost_resolved": 1,
    "almost_standing": 0,
-   "cold_drag": 0,
+   "cold_drag": 2,
    "cold_readers": 4,
-   "cold_drag_models": []
+   "cold_drag_models": [
+    "gpt-5.6-sol",
+    "claude-sonnet-5-5"
+   ]
   },
   {
    "n": 5,
@@ -147,8 +153,8 @@
    "title": "Substitution",
    "date": "2026-09-17",
    "gap_days": 8,
-   "words": 4240,
-   "dialogue": 0.22,
+   "words": 4215,
+   "dialogue": 0.21,
    "present": [
     "Cassie",
     "Pace",
@@ -161,7 +167,7 @@
     "Pace": 8,
     "Cassie": 19
    },
-   "capture_z": -0.22,
+   "capture_z": -0.36,
    "capture_readers": 10,
    "almost_resolved": 3,
    "almost_standing": 0,
@@ -176,18 +182,18 @@
    "title": "Tannin",
    "date": "2026-09-17",
    "gap_days": 0,
-   "words": 1410,
-   "dialogue": 0.05,
+   "words": 1695,
+   "dialogue": 0.04,
    "present": [
     "Pace",
     "Randi"
    ],
    "mentions": {
     "Vee": 5,
-    "Randi": 11,
+    "Randi": 10,
     "Pace": 1
    },
-   "capture_z": -0.14,
+   "capture_z": 0.15,
    "capture_readers": 10,
    "almost_resolved": 1,
    "almost_standing": 0,
@@ -212,16 +218,13 @@
     "Vee": 12,
     "Cassie": 15
    },
-   "capture_z": -2.33,
+   "capture_z": -2.16,
    "capture_readers": 10,
    "almost_resolved": 1,
-   "almost_standing": 0,
-   "cold_drag": 2,
+   "almost_standing": 1,
+   "cold_drag": 0,
    "cold_readers": 4,
-   "cold_drag_models": [
-    "glm-5.3",
-    "kimi-k3.1-pro"
-   ]
+   "cold_drag_models": []
   },
   {
    "n": 8,
@@ -241,9 +244,9 @@
     "Vee": 3,
     "Cassie": 6
    },
-   "capture_z": -0.43,
+   "capture_z": -0.52,
    "capture_readers": 10,
-   "almost_resolved": 3,
+   "almost_resolved": 4,
    "almost_standing": 0,
    "cold_drag": 0,
    "cold_readers": 4,
@@ -256,7 +259,7 @@
    "title": "Dear",
    "date": "2026-09-19",
    "gap_days": 0,
-   "words": 4163,
+   "words": 4125,
    "dialogue": 0.29,
    "present": [
     "Cassie",
@@ -264,16 +267,16 @@
     "Vee"
    ],
    "mentions": {
-    "Vee": 65,
+    "Vee": 64,
     "Randi": 39,
     "Pace": 4,
     "Cassie": 20,
     "Brooke": 5
    },
-   "capture_z": -0.54,
+   "capture_z": -0.57,
    "capture_readers": 10,
-   "almost_resolved": 3,
-   "almost_standing": 0,
+   "almost_resolved": 2,
+   "almost_standing": 1,
    "cold_drag": 0,
    "cold_readers": 4,
    "cold_drag_models": []
@@ -300,11 +303,13 @@
    },
    "capture_z": 0.31,
    "capture_readers": 10,
-   "almost_resolved": 3,
+   "almost_resolved": 2,
    "almost_standing": 0,
-   "cold_drag": 0,
+   "cold_drag": 1,
    "cold_readers": 4,
-   "cold_drag_models": []
+   "cold_drag_models": [
+    "glm-5.3"
+   ]
   },
   {
    "n": 11,
@@ -320,7 +325,7 @@
     "Randi"
    ],
    "mentions": {},
-   "capture_z": 0.39,
+   "capture_z": 0.4,
    "capture_readers": 10,
    "almost_resolved": 0,
    "almost_standing": 0,
@@ -348,13 +353,15 @@
     "Danny": 1,
     "Theo": 7
    },
-   "capture_z": -2.3,
+   "capture_z": -2.44,
    "capture_readers": 10,
    "almost_resolved": 1,
-   "almost_standing": 0,
-   "cold_drag": 0,
+   "almost_standing": 1,
+   "cold_drag": 1,
    "cold_readers": 4,
-   "cold_drag_models": []
+   "cold_drag_models": [
+    "glm-5.3"
+   ]
   },
   {
    "n": 13,
@@ -363,7 +370,7 @@
    "title": "Two Towels",
    "date": "2026-10-03",
    "gap_days": 2,
-   "words": 3074,
+   "words": 3105,
    "dialogue": 0.15,
    "present": [
     "Pace",
@@ -372,15 +379,13 @@
    "mentions": {
     "Pace": 1
    },
-   "capture_z": 0.02,
+   "capture_z": -0.11,
    "capture_readers": 10,
-   "almost_resolved": 1,
+   "almost_resolved": 2,
    "almost_standing": 0,
-   "cold_drag": 1,
+   "cold_drag": 0,
    "cold_readers": 4,
-   "cold_drag_models": [
-    "claude-sonnet-5-5"
-   ]
+   "cold_drag_models": []
   },
   {
    "n": 14,
@@ -389,7 +394,7 @@
    "title": "A Round",
    "date": "2026-10-03",
    "gap_days": 0,
-   "words": 6240,
+   "words": 6241,
    "dialogue": 0.01,
    "present": [
     "Pace",
@@ -399,7 +404,7 @@
     "Vee": 1,
     "Randi": 2
    },
-   "capture_z": 0.8,
+   "capture_z": 0.79,
    "capture_readers": 10,
    "almost_resolved": 2,
    "almost_standing": 0,
@@ -414,7 +419,7 @@
    "title": "How It's Done",
    "date": "2026-10-03",
    "gap_days": 0,
-   "words": 6791,
+   "words": 6783,
    "dialogue": 0.27,
    "present": [
     "Cassie",
@@ -422,7 +427,7 @@
     "Vee"
    ],
    "mentions": {
-    "Vee": 114,
+    "Vee": 113,
     "Randi": 55,
     "Pace": 1,
     "Cassie": 42,
@@ -430,9 +435,9 @@
     "Corolla": 1,
     "Mercedes": 1
    },
-   "capture_z": 0.42,
+   "capture_z": 0.31,
    "capture_readers": 10,
-   "almost_resolved": 1,
+   "almost_resolved": 3,
    "almost_standing": 0,
    "cold_drag": 0,
    "cold_readers": 4,
@@ -457,7 +462,7 @@
     "Kentucky": 1,
     "Roanoke": 1
    },
-   "capture_z": 0.52,
+   "capture_z": 0.5,
    "capture_readers": 10,
    "almost_resolved": 2,
    "almost_standing": 0,
@@ -481,9 +486,9 @@
    "mentions": {
     "Pace": 1
    },
-   "capture_z": 0.69,
+   "capture_z": 0.56,
    "capture_readers": 10,
-   "almost_resolved": 2,
+   "almost_resolved": 3,
    "almost_standing": 0,
    "cold_drag": 0,
    "cold_readers": 4,
@@ -496,7 +501,7 @@
    "title": "Fed",
    "date": "2026-10-10",
    "gap_days": 1,
-   "words": 3546,
+   "words": 3514,
    "dialogue": 0.34,
    "present": [
     "Cassie",
@@ -511,14 +516,13 @@
     "Brooke": 3,
     "Kinsey": 3
    },
-   "capture_z": -0.69,
+   "capture_z": -0.72,
    "capture_readers": 10,
-   "almost_resolved": 1,
+   "almost_resolved": 2,
    "almost_standing": 0,
-   "cold_drag": 2,
+   "cold_drag": 1,
    "cold_readers": 4,
    "cold_drag_models": [
-    "gpt-5.6-sol",
     "kimi-k3.1-pro"
    ]
   },
@@ -540,9 +544,9 @@
     "Randi": 3,
     "Pace": 2
    },
-   "capture_z": -0.25,
+   "capture_z": 0.08,
    "capture_readers": 10,
-   "almost_resolved": 1,
+   "almost_resolved": 2,
    "almost_standing": 0,
    "cold_drag": 0,
    "cold_readers": 4,
@@ -550,11 +554,41 @@
   },
   {
    "n": 20,
+   "slug": "colors",
+   "vol": 1,
+   "title": "Colors",
+   "date": "2026-10-13",
+   "gap_days": 2,
+   "words": 7677,
+   "dialogue": 0.16,
+   "present": [
+    "Pace",
+    "Randi"
+   ],
+   "mentions": {
+    "Vee": 10,
+    "Randi": 5,
+    "Pace": 11,
+    "Brooke": 4,
+    "Stephen": 21
+   },
+   "capture_z": 0.66,
+   "capture_readers": 5,
+   "almost_resolved": 2,
+   "almost_standing": 0,
+   "cold_drag": 1,
+   "cold_readers": 4,
+   "cold_drag_models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "n": 21,
    "slug": "peekaboo",
    "vol": 1,
    "title": "Peekaboo",
    "date": "2026-10-15",
-   "gap_days": 4,
+   "gap_days": 2,
    "words": 3162,
    "dialogue": 0.02,
    "present": [
@@ -564,22 +598,24 @@
    "mentions": {
     "Pace": 2
    },
-   "capture_z": 0.57,
+   "capture_z": 0.56,
    "capture_readers": 10,
-   "almost_resolved": 0,
+   "almost_resolved": 1,
    "almost_standing": 0,
-   "cold_drag": 0,
+   "cold_drag": 1,
    "cold_readers": 4,
-   "cold_drag_models": []
+   "cold_drag_models": [
+    "gpt-5.6-sol"
+   ]
   },
   {
-   "n": 21,
+   "n": 22,
    "slug": "sorority",
    "vol": 1,
    "title": "Sorority",
    "date": "2026-10-16",
    "gap_days": 1,
-   "words": 4661,
+   "words": 4934,
    "dialogue": 0.12,
    "present": [
     "Cassie",
@@ -587,16 +623,16 @@
     "Vee"
    ],
    "mentions": {
-    "Vee": 65,
-    "Randi": 56,
+    "Vee": 72,
+    "Randi": 66,
     "Pace": 2,
     "Cassie": 23,
     "Mercedes": 1,
     "Virginia": 1
    },
-   "capture_z": -0.84,
+   "capture_z": -0.44,
    "capture_readers": 10,
-   "almost_resolved": 3,
+   "almost_resolved": 4,
    "almost_standing": 0,
    "cold_drag": 1,
    "cold_readers": 4,
@@ -605,7 +641,7 @@
    ]
   },
   {
-   "n": 22,
+   "n": 23,
    "slug": "gone",
    "vol": 1,
    "title": "Gone",
@@ -623,16 +659,16 @@
     "Pace": 5,
     "Brooke": 2
    },
-   "capture_z": 0.05,
+   "capture_z": 0.27,
    "capture_readers": 10,
-   "almost_resolved": 2,
+   "almost_resolved": 1,
    "almost_standing": 0,
    "cold_drag": 0,
    "cold_readers": 4,
    "cold_drag_models": []
   },
   {
-   "n": 23,
+   "n": 24,
    "slug": "rock",
    "vol": 1,
    "title": "Rock",
@@ -652,38 +688,9 @@
     "Berkeley": 1,
     "Daphne": 1
    },
-   "capture_z": 0.11,
+   "capture_z": 0.1,
    "capture_readers": 10,
-   "almost_resolved": 2,
-   "almost_standing": 0,
-   "cold_drag": 0,
-   "cold_readers": 4,
-   "cold_drag_models": []
-  },
-  {
-   "n": 24,
-   "slug": "the-induction",
-   "vol": 1,
-   "title": "The Induction",
-   "date": "2026-10-20",
-   "gap_days": 2,
-   "words": 1944,
-   "dialogue": 0.06,
-   "present": [
-    "Cassie",
-    "Vee"
-   ],
-   "mentions": {
-    "Vee": 8,
-    "Randi": 3,
-    "Pace": 2,
-    "Cassie": 12,
-    "Brooke": 2,
-    "Berkeley": 2
-   },
-   "capture_z": -0.11,
-   "capture_readers": 9,
-   "almost_resolved": 0,
+   "almost_resolved": 4,
    "almost_standing": 0,
    "cold_drag": 0,
    "cold_readers": 4,
@@ -691,26 +698,26 @@
   },
   {
    "n": 25,
-   "slug": "nachtmusik",
+   "slug": "the-induction",
    "vol": 1,
-   "title": "Nachtmusik",
-   "date": "2026-10-21",
-   "gap_days": 1,
-   "words": 2731,
-   "dialogue": 0.14,
+   "title": "The Induction",
+   "date": "2026-10-20",
+   "gap_days": 2,
+   "words": 1979,
+   "dialogue": 0.06,
    "present": [
-    "Pace",
-    "Randi"
+    "Cassie",
+    "Vee"
    ],
    "mentions": {
-    "Vee": 16,
-    "Randi": 9,
-    "Pace": 3,
-    "Brooke": 1,
-    "Berkeley": 2,
-    "Kentucky": 1
+    "Vee": 8,
+    "Randi": 4,
+    "Pace": 2,
+    "Cassie": 12,
+    "Brooke": 2,
+    "Berkeley": 2
    },
-   "capture_z": 0.9,
+   "capture_z": -0.14,
    "capture_readers": 9,
    "almost_resolved": 1,
    "almost_standing": 0,
@@ -720,6 +727,35 @@
   },
   {
    "n": 26,
+   "slug": "nachtmusik",
+   "vol": 1,
+   "title": "Nachtmusik",
+   "date": "2026-10-21",
+   "gap_days": 1,
+   "words": 2792,
+   "dialogue": 0.13,
+   "present": [
+    "Pace",
+    "Randi"
+   ],
+   "mentions": {
+    "Vee": 17,
+    "Randi": 9,
+    "Pace": 3,
+    "Brooke": 1,
+    "Berkeley": 2,
+    "Kentucky": 1
+   },
+   "capture_z": 0.89,
+   "capture_readers": 9,
+   "almost_resolved": 3,
+   "almost_standing": 0,
+   "cold_drag": 0,
+   "cold_readers": 4,
+   "cold_drag_models": []
+  },
+  {
+   "n": 27,
    "slug": "lesson",
    "vol": 2,
    "title": "Lesson",
@@ -738,7 +774,7 @@
     "Cassie": 5,
     "Meg": 8
    },
-   "capture_z": -0.12,
+   "capture_z": -0.13,
    "capture_readers": 9,
    "almost_resolved": 2,
    "almost_standing": 0,
@@ -747,13 +783,13 @@
    "cold_drag_models": []
   },
   {
-   "n": 27,
+   "n": 28,
    "slug": "broken-in",
    "vol": 2,
    "title": "broken-in",
    "date": "2026-10-23",
    "gap_days": 1,
-   "words": 3952,
+   "words": 3943,
    "dialogue": 0.26,
    "present": [
     "Cassie",
@@ -768,7 +804,7 @@
     "Brooke": 4,
     "Paris": 3
    },
-   "capture_z": 0.26,
+   "capture_z": 0.25,
    "capture_readers": 9,
    "almost_resolved": 2,
    "almost_standing": 0,
@@ -777,13 +813,13 @@
    "cold_drag_models": []
   },
   {
-   "n": 28,
+   "n": 29,
    "slug": "space",
    "vol": 2,
    "title": "Space",
    "date": "2026-10-23",
    "gap_days": 0,
-   "words": 3070,
+   "words": 3082,
    "dialogue": 0.2,
    "present": [
     "Pace",
@@ -796,7 +832,7 @@
     "Brooke": 1,
     "Sheri": 8
    },
-   "capture_z": 0.31,
+   "capture_z": 0.3,
    "capture_readers": 9,
    "almost_resolved": 2,
    "almost_standing": 0,
@@ -805,7 +841,7 @@
    "cold_drag_models": []
   },
   {
-   "n": 29,
+   "n": 30,
    "slug": "recognized-method",
    "vol": 2,
    "title": "A Recognized Method",
@@ -822,33 +858,7 @@
     "Randi": 5,
     "Pace": 1
    },
-   "capture_z": 0.8,
-   "capture_readers": 9,
-   "almost_resolved": 2,
-   "almost_standing": 0,
-   "cold_drag": 0,
-   "cold_readers": 4,
-   "cold_drag_models": []
-  },
-  {
-   "n": 30,
-   "slug": "practice-room",
-   "vol": 2,
-   "title": "The Practice Room",
-   "date": "2026-10-26",
-   "gap_days": 0,
-   "words": 2224,
-   "dialogue": 0.19,
-   "present": [
-    "Randi",
-    "Vee"
-   ],
-   "mentions": {
-    "Vee": 28,
-    "Randi": 38,
-    "Cassie": 3
-   },
-   "capture_z": 0.38,
+   "capture_z": 0.78,
    "capture_readers": 9,
    "almost_resolved": 2,
    "almost_standing": 0,
@@ -858,6 +868,32 @@
   },
   {
    "n": 31,
+   "slug": "practice-room",
+   "vol": 2,
+   "title": "The Practice Room",
+   "date": "2026-10-26",
+   "gap_days": 0,
+   "words": 2191,
+   "dialogue": 0.2,
+   "present": [
+    "Randi",
+    "Vee"
+   ],
+   "mentions": {
+    "Vee": 28,
+    "Randi": 38,
+    "Cassie": 3
+   },
+   "capture_z": 0.37,
+   "capture_readers": 9,
+   "almost_resolved": 2,
+   "almost_standing": 0,
+   "cold_drag": 0,
+   "cold_readers": 4,
+   "cold_drag_models": []
+  },
+  {
+   "n": 32,
    "slug": "we-find-out",
    "vol": 2,
    "title": "We Find Out",
@@ -872,7 +908,7 @@
    "mentions": {
     "Randi": 2
    },
-   "capture_z": 0.68,
+   "capture_z": 0.66,
    "capture_readers": 9,
    "almost_resolved": 2,
    "almost_standing": 0,
@@ -881,13 +917,13 @@
    "cold_drag_models": []
   },
   {
-   "n": 32,
+   "n": 33,
    "slug": "made-up",
    "vol": 2,
    "title": "Made-Up",
    "date": "2026-10-31",
    "gap_days": 0,
-   "words": 1558,
+   "words": 1704,
    "dialogue": 0.08,
    "present": [
     "Pace",
@@ -907,13 +943,13 @@
    "cold_drag_models": []
   },
   {
-   "n": 33,
+   "n": 34,
    "slug": "one-bite",
    "vol": 2,
    "title": "One Bite",
    "date": "2026-11-01",
    "gap_days": 1,
-   "words": 3125,
+   "words": 3106,
    "dialogue": 0.25,
    "present": [
     "Randi",
@@ -925,7 +961,7 @@
     "Cassie": 1,
     "Mercedes": 1
    },
-   "capture_z": 0.52,
+   "capture_z": 0.5,
    "capture_readers": 9,
    "almost_resolved": 2,
    "almost_standing": 0,
@@ -934,7 +970,7 @@
    "cold_drag_models": []
   },
   {
-   "n": 34,
+   "n": 35,
    "slug": "not-in-your-bed",
    "vol": 2,
    "title": "Not in Your Bed",
@@ -953,7 +989,7 @@
     "Pace": 3,
     "Cassie": 18
    },
-   "capture_z": -0.27,
+   "capture_z": -0.28,
    "capture_readers": 9,
    "almost_resolved": 2,
    "almost_standing": 0,
@@ -964,7 +1000,7 @@
    ]
   },
   {
-   "n": 35,
+   "n": 36,
    "slug": "above-him",
    "vol": 2,
    "title": "Above Him",
@@ -980,7 +1016,7 @@
     "Pace": 1,
     "Sheri": 1
    },
-   "capture_z": 0.29,
+   "capture_z": 0.28,
    "capture_readers": 8,
    "almost_resolved": 2,
    "almost_standing": 0,
@@ -991,20 +1027,20 @@
    ]
   },
   {
-   "n": 36,
+   "n": 37,
    "slug": "all-the-time",
    "vol": 2,
    "title": "All the Time",
    "date": "2026-11-14",
    "gap_days": 1,
-   "words": 3264,
+   "words": 3239,
    "dialogue": 0.33,
    "present": [
     "Randi",
     "Vee"
    ],
    "mentions": {
-    "Vee": 44,
+    "Vee": 42,
     "Randi": 52,
     "Pace": 2,
     "Cassie": 1,
@@ -1012,7 +1048,7 @@
     "Marsh": 1,
     "Mercedes": 1
    },
-   "capture_z": 0.29,
+   "capture_z": 0.28,
    "capture_readers": 8,
    "almost_resolved": 1,
    "almost_standing": 1,
@@ -1021,7 +1057,7 @@
    "cold_drag_models": []
   },
   {
-   "n": 37,
+   "n": 38,
    "slug": "four",
    "vol": 2,
    "title": "Four",
@@ -1038,7 +1074,7 @@
     "Randi": 17,
     "Pace": 3
    },
-   "capture_z": 0.69,
+   "capture_z": 0.67,
    "capture_readers": 8,
    "almost_resolved": 2,
    "almost_standing": 0,
@@ -1049,7 +1085,7 @@
    ]
   },
   {
-   "n": 38,
+   "n": 39,
    "slug": "outlier",
    "vol": 2,
    "title": "The Outlier",
@@ -1067,7 +1103,7 @@
     "Randi": 29,
     "Cassie": 18
    },
-   "capture_z": -0.39,
+   "capture_z": -0.4,
    "capture_readers": 8,
    "almost_resolved": 1,
    "almost_standing": 0,
@@ -1078,7 +1114,7 @@
    ]
   },
   {
-   "n": 39,
+   "n": 40,
    "slug": "new-ordinary",
    "vol": 2,
    "title": "The New Ordinary",
@@ -1093,7 +1129,7 @@
    "mentions": {
     "Corolla": 1
    },
-   "capture_z": -0.16,
+   "capture_z": -0.17,
    "capture_readers": 8,
    "almost_resolved": 2,
    "almost_standing": 0,
@@ -1102,7 +1138,7 @@
    "cold_drag_models": []
   },
   {
-   "n": 40,
+   "n": 41,
    "slug": "cropped",
    "vol": 2,
    "title": "Cropped",
@@ -1119,7 +1155,7 @@
     "Pace": 4,
     "Cassie": 11
    },
-   "capture_z": 0.01,
+   "capture_z": 0.0,
    "capture_readers": 8,
    "almost_resolved": 2,
    "almost_standing": 0,
@@ -1128,7 +1164,7 @@
    "cold_drag_models": []
   },
   {
-   "n": 41,
+   "n": 42,
    "slug": "under-the-rug",
    "vol": 2,
    "title": "Under the Rug",
@@ -1143,7 +1179,7 @@
    "mentions": {
     "Vee": 1
    },
-   "capture_z": 0.13,
+   "capture_z": 0.12,
    "capture_readers": 8,
    "almost_resolved": 2,
    "almost_standing": 0,
@@ -1152,7 +1188,7 @@
    "cold_drag_models": []
   },
   {
-   "n": 42,
+   "n": 43,
    "slug": "bare",
    "vol": 2,
    "title": "Bare",
@@ -1180,7 +1216,7 @@
    ]
   },
   {
-   "n": 43,
+   "n": 44,
    "slug": "believe-me",
    "vol": 2,
    "title": "Believe Me",
@@ -1197,7 +1233,7 @@
     "Pace": 2,
     "Cassie": 1
    },
-   "capture_z": 0.58,
+   "capture_z": 0.56,
    "capture_readers": 8,
    "almost_resolved": 1,
    "almost_standing": 0,
@@ -1209,7 +1245,7 @@
    ]
   },
   {
-   "n": 44,
+   "n": 45,
    "slug": "fairytale",
    "vol": 2,
    "title": "Fairytale",
@@ -1226,7 +1262,7 @@
     "Pace": 8,
     "Kentucky": 1
    },
-   "capture_z": -0.01,
+   "capture_z": -0.05,
    "capture_readers": 8,
    "almost_resolved": 3,
    "almost_standing": 0,
@@ -1235,7 +1271,7 @@
    "cold_drag_models": []
   },
   {
-   "n": 45,
+   "n": 46,
    "slug": "old-acquaintances",
    "vol": 2,
    "title": "Old Acquaintances",
@@ -1253,7 +1289,7 @@
     "Cassie": 1,
     "Sheri": 1
    },
-   "capture_z": -0.38,
+   "capture_z": -0.41,
    "capture_readers": 8,
    "almost_resolved": 1,
    "almost_standing": 0,
@@ -1262,7 +1298,7 @@
    "cold_drag_models": []
   },
   {
-   "n": 46,
+   "n": 47,
    "slug": "the-usual",
    "vol": 2,
    "title": "The Usual",
@@ -1281,7 +1317,7 @@
     "Berkeley": 1,
     "Daphne": 6
    },
-   "capture_z": 0.55,
+   "capture_z": 0.54,
    "capture_readers": 8,
    "almost_resolved": 2,
    "almost_standing": 0,
@@ -1290,13 +1326,13 @@
    "cold_drag_models": []
   },
   {
-   "n": 47,
+   "n": 48,
    "slug": "my-friend-randi",
    "vol": 2,
    "title": "My Friend Randi",
    "date": "2027-01-15",
    "gap_days": 14,
-   "words": 4911,
+   "words": 4891,
    "dialogue": 0.26,
    "present": [
     "Randi",
@@ -1314,7 +1350,7 @@
     "Sloane": 1,
     "Roanoke": 2
    },
-   "capture_z": 0.54,
+   "capture_z": 0.52,
    "capture_readers": 8,
    "almost_resolved": 2,
    "almost_standing": 0,
@@ -1323,7 +1359,7 @@
    "cold_drag_models": []
   },
   {
-   "n": 48,
+   "n": 49,
    "slug": "nothing-underneath",
    "vol": 2,
    "title": "Nothing Underneath",
@@ -1343,7 +1379,7 @@
     "Cassie": 2,
     "Kayla": 5
    },
-   "capture_z": 0.69,
+   "capture_z": 0.67,
    "capture_readers": 8,
    "almost_resolved": 4,
    "almost_standing": 0,
@@ -1352,7 +1388,7 @@
    "cold_drag_models": []
   },
   {
-   "n": 49,
+   "n": 50,
    "slug": "missed-a-spot",
    "vol": 3,
    "title": "Missed a Spot",
@@ -1369,7 +1405,7 @@
     "Pace": 1,
     "Kayla": 1
    },
-   "capture_z": 0.54,
+   "capture_z": 0.52,
    "capture_readers": 8,
    "almost_resolved": 2,
    "almost_standing": 0,
@@ -1378,13 +1414,13 @@
    "cold_drag_models": []
   },
   {
-   "n": 50,
+   "n": 51,
    "slug": "back",
    "vol": 3,
    "title": "Back",
    "date": "2027-01-17",
    "gap_days": 1,
-   "words": 1304,
+   "words": 1305,
    "dialogue": 0.24,
    "present": [
     "Pace",
@@ -1400,7 +1436,7 @@
     "Danny": 1,
     "Theo": 2
    },
-   "capture_z": -0.53,
+   "capture_z": -0.56,
    "capture_readers": 8,
    "almost_resolved": 1,
    "almost_standing": 0,
@@ -1411,7 +1447,7 @@
    ]
   },
   {
-   "n": 51,
+   "n": 52,
    "slug": "unpacking",
    "vol": 3,
    "title": "Unpacking",
@@ -1428,7 +1464,7 @@
     "Pace": 1,
     "Cassie": 18
    },
-   "capture_z": -1.74,
+   "capture_z": -1.7,
    "capture_readers": 8,
    "almost_resolved": 1,
    "almost_standing": 0,
@@ -1439,20 +1475,20 @@
    ]
   },
   {
-   "n": 52,
+   "n": 53,
    "slug": "across",
    "vol": 3,
    "title": "Across",
    "date": "2027-01-18",
    "gap_days": 1,
-   "words": 1566,
+   "words": 1583,
    "dialogue": 0.32,
    "present": [
     "Vee"
    ],
    "mentions": {
     "Vee": 18,
-    "Randi": 1,
+    "Randi": 2,
     "Pace": 2,
     "Cassie": 1,
     "Meg": 14,
@@ -1460,7 +1496,7 @@
     "Danny": 2,
     "Theo": 1
    },
-   "capture_z": -2.22,
+   "capture_z": -2.21,
    "capture_readers": 8,
    "almost_resolved": 0,
    "almost_standing": 1,
@@ -1471,7 +1507,7 @@
    ]
   },
   {
-   "n": 53,
+   "n": 54,
    "slug": "covering",
    "vol": 3,
    "title": "Covering",
@@ -1489,7 +1525,7 @@
     "Pace": 7,
     "Marsh": 2
    },
-   "capture_z": 0.54,
+   "capture_z": 0.52,
    "capture_readers": 8,
    "almost_resolved": 1,
    "almost_standing": 1,
@@ -1498,7 +1534,7 @@
    "cold_drag_models": []
   },
   {
-   "n": 54,
+   "n": 55,
    "slug": "among-friends",
    "vol": 3,
    "title": "Among Friends",
@@ -1523,7 +1559,7 @@
     "Theo": 6,
     "Virginia": 1
    },
-   "capture_z": 0.54,
+   "capture_z": 0.52,
    "capture_readers": 8,
    "almost_resolved": 3,
    "almost_standing": 0,
@@ -1532,7 +1568,7 @@
    "cold_drag_models": []
   },
   {
-   "n": 55,
+   "n": 56,
    "slug": "clean-plate",
    "vol": 3,
    "title": "A Clean Plate",
@@ -1553,7 +1589,7 @@
     "Kayla": 1,
     "Marsh": 3
    },
-   "capture_z": 0.69,
+   "capture_z": 0.67,
    "capture_readers": 8,
    "almost_resolved": 2,
    "almost_standing": 0,
@@ -1562,7 +1598,7 @@
    "cold_drag_models": []
   },
   {
-   "n": 56,
+   "n": 57,
    "slug": "reach",
    "vol": 3,
    "title": "The Reach",
@@ -1579,7 +1615,7 @@
     "Pace": 5,
     "Cassie": 5
    },
-   "capture_z": 0.09,
+   "capture_z": 0.08,
    "capture_readers": 8,
    "almost_resolved": 1,
    "almost_standing": 0,
@@ -1588,7 +1624,7 @@
    "cold_drag_models": []
   },
   {
-   "n": 57,
+   "n": 58,
    "slug": "my-pleasure",
    "vol": 3,
    "title": "My Pleasure",
@@ -1604,7 +1640,7 @@
     "Randi": 27,
     "Pace": 24
    },
-   "capture_z": 0.69,
+   "capture_z": 0.67,
    "capture_readers": 8,
    "almost_resolved": 2,
    "almost_standing": 0,
@@ -1613,7 +1649,7 @@
    "cold_drag_models": []
   },
   {
-   "n": 58,
+   "n": 59,
    "slug": "another-round",
    "vol": 3,
    "title": "Another Round",
@@ -1645,7 +1681,7 @@
    "cold_drag_models": []
   },
   {
-   "n": 59,
+   "n": 60,
    "slug": "hangover",
    "vol": 3,
    "title": "Hangover",
@@ -1669,7 +1705,7 @@
     "Virginia": 1,
     "Daphne": 3
    },
-   "capture_z": -0.16,
+   "capture_z": -0.17,
    "capture_readers": 8,
    "almost_resolved": 2,
    "almost_standing": 0,
@@ -1678,13 +1714,13 @@
    "cold_drag_models": []
   },
   {
-   "n": 60,
+   "n": 61,
    "slug": "between",
    "vol": 3,
    "title": "Between",
    "date": "2027-01-26",
    "gap_days": 2,
-   "words": 1964,
+   "words": 1963,
    "dialogue": 0.39,
    "present": [
     "Randi",
@@ -1698,7 +1734,7 @@
     "Sondra": 2,
     "Draper": 2
    },
-   "capture_z": 0.09,
+   "capture_z": 0.08,
    "capture_readers": 8,
    "almost_resolved": 2,
    "almost_standing": 0,
@@ -1707,7 +1743,7 @@
    "cold_drag_models": []
   },
   {
-   "n": 61,
+   "n": 62,
    "slug": "barely-stings",
    "vol": 3,
    "title": "Barely Stings",
@@ -1724,7 +1760,7 @@
     "Sondra": 11,
     "Draper": 1
    },
-   "capture_z": 0.09,
+   "capture_z": 0.08,
    "capture_readers": 8,
    "almost_resolved": 3,
    "almost_standing": 0,
@@ -1736,7 +1772,7 @@
    ]
   },
   {
-   "n": 62,
+   "n": 63,
    "slug": "still-life",
    "vol": 3,
    "title": "Still Life",
@@ -1754,7 +1790,7 @@
     "Pace": 36,
     "Sondra": 1
    },
-   "capture_z": 0.24,
+   "capture_z": 0.18,
    "capture_readers": 8,
    "almost_resolved": 3,
    "almost_standing": 0,
@@ -1763,7 +1799,7 @@
    "cold_drag_models": []
   },
   {
-   "n": 63,
+   "n": 64,
    "slug": "on-her-floor",
    "vol": 3,
    "title": "On Her Floor",
@@ -1783,7 +1819,7 @@
     "Brooke": 5,
     "Harrison": 4
    },
-   "capture_z": 0.8,
+   "capture_z": 0.79,
    "capture_readers": 8,
    "almost_resolved": 3,
    "almost_standing": 0,
@@ -1792,7 +1828,7 @@
    "cold_drag_models": []
   },
   {
-   "n": 64,
+   "n": 65,
    "slug": "boyfriend",
    "vol": 3,
    "title": "Boyfriend",
@@ -1814,7 +1850,7 @@
     "Corolla": 1,
     "Marsh": 1
    },
-   "capture_z": 0.94,
+   "capture_z": 0.92,
    "capture_readers": 8,
    "almost_resolved": 3,
    "almost_standing": 0,
@@ -1823,7 +1859,7 @@
    "cold_drag_models": []
   },
   {
-   "n": 65,
+   "n": 66,
    "slug": "coming-due",
    "vol": 3,
    "title": "Coming Due",
@@ -1853,7 +1889,7 @@
    "cold_drag_models": []
   },
   {
-   "n": 66,
+   "n": 67,
    "slug": "some-of-mine",
    "vol": 3,
    "title": "Some of Mine",
@@ -1870,7 +1906,7 @@
     "Randi": 2,
     "Cassie": 10
    },
-   "capture_z": -1.13,
+   "capture_z": -1.21,
    "capture_readers": 8,
    "almost_resolved": 2,
    "almost_standing": 1,
@@ -1882,7 +1918,7 @@
    ]
   },
   {
-   "n": 67,
+   "n": 68,
    "slug": "inversion",
    "vol": 3,
    "title": "Inversion",
@@ -1905,7 +1941,7 @@
     "Kinsey": 1,
     "Caroline": 7
    },
-   "capture_z": 0.72,
+   "capture_z": 0.7,
    "capture_readers": 6,
    "almost_resolved": 1,
    "almost_standing": 0,
@@ -1914,7 +1950,7 @@
    "cold_drag_models": []
   },
   {
-   "n": 68,
+   "n": 69,
    "slug": "gesso",
    "vol": 3,
    "title": "Gesso",
@@ -1932,7 +1968,7 @@
     "Sondra": 2,
     "Corolla": 2
    },
-   "capture_z": 0.66,
+   "capture_z": 0.64,
    "capture_readers": 7,
    "almost_resolved": 2,
    "almost_standing": 1,
@@ -1941,7 +1977,7 @@
    "cold_drag_models": []
   },
   {
-   "n": 69,
+   "n": 70,
    "slug": "grace",
    "vol": 3,
    "title": "Grace",
@@ -1970,125 +2006,134 @@
  "volumes": {
   "1": {
    "Vee": {
-    "chapters": 19,
-    "of": 25,
-    "total": 480,
+    "chapters": 20,
+    "of": 26,
+    "total": 497,
     "first": 3,
-    "last": 25,
+    "last": 26,
     "longest_gap": 2,
     "gap_ends": 2
    },
    "Randi": {
-    "chapters": 18,
-    "of": 25,
-    "total": 348,
+    "chapters": 19,
+    "of": 26,
+    "total": 364,
     "first": 1,
-    "last": 25,
+    "last": 26,
     "longest_gap": 3,
     "gap_ends": 13
    },
    "Pace": {
-    "chapters": 19,
-    "of": 25,
-    "total": 68,
+    "chapters": 20,
+    "of": 26,
+    "total": 79,
     "first": 1,
-    "last": 25,
+    "last": 26,
     "longest_gap": 2,
     "gap_ends": 8
    },
    "Cassie": {
     "chapters": 10,
-    "of": 25,
+    "of": 26,
     "total": 176,
     "first": 4,
-    "last": 24,
+    "last": 25,
     "longest_gap": 4,
     "gap_ends": 14
    },
    "Brooke": {
-    "chapters": 8,
-    "of": 25,
-    "total": 34,
+    "chapters": 9,
+    "of": 26,
+    "total": 38,
     "first": 1,
-    "last": 25,
+    "last": 26,
     "longest_gap": 6,
     "gap_ends": 8
    },
    "Meg": {
     "chapters": 3,
-    "of": 25,
+    "of": 26,
     "total": 14,
     "first": 4,
     "last": 12,
-    "longest_gap": 13,
-    "gap_ends": 25
+    "longest_gap": 14,
+    "gap_ends": 26
    },
    "Kayla": {
     "chapters": 1,
-    "of": 25,
+    "of": 26,
     "total": 17,
     "first": 12,
     "last": 12,
-    "longest_gap": 13,
-    "gap_ends": 25
+    "longest_gap": 14,
+    "gap_ends": 26
+   },
+   "Stephen": {
+    "chapters": 1,
+    "of": 26,
+    "total": 21,
+    "first": 20,
+    "last": 20,
+    "longest_gap": 19,
+    "gap_ends": 19
    },
    "Danny": {
     "chapters": 1,
-    "of": 25,
+    "of": 26,
     "total": 1,
     "first": 12,
     "last": 12,
-    "longest_gap": 13,
-    "gap_ends": 25
+    "longest_gap": 14,
+    "gap_ends": 26
    },
    "Theo": {
     "chapters": 1,
-    "of": 25,
+    "of": 26,
     "total": 7,
     "first": 12,
     "last": 12,
-    "longest_gap": 13,
-    "gap_ends": 25
+    "longest_gap": 14,
+    "gap_ends": 26
    },
    "Corolla": {
     "chapters": 2,
-    "of": 25,
+    "of": 26,
     "total": 2,
     "first": 15,
-    "last": 23,
+    "last": 24,
     "longest_gap": 14,
     "gap_ends": 14
    },
    "Sloane": {
     "chapters": 1,
-    "of": 25,
+    "of": 26,
     "total": 6,
     "first": 2,
     "last": 2,
-    "longest_gap": 23,
-    "gap_ends": 25
+    "longest_gap": 24,
+    "gap_ends": 26
    },
    "Berkeley": {
     "chapters": 3,
-    "of": 25,
+    "of": 26,
     "total": 5,
-    "first": 23,
-    "last": 25,
-    "longest_gap": 22,
-    "gap_ends": 22
+    "first": 24,
+    "last": 26,
+    "longest_gap": 23,
+    "gap_ends": 23
    },
    "Kentucky": {
     "chapters": 4,
-    "of": 25,
+    "of": 26,
     "total": 5,
     "first": 1,
-    "last": 25,
+    "last": 26,
     "longest_gap": 12,
     "gap_ends": 15
    },
    "Kinsey": {
     "chapters": 2,
-    "of": 25,
+    "of": 26,
     "total": 10,
     "first": 2,
     "last": 18,
@@ -2097,34 +2142,34 @@
    },
    "Draper": {
     "chapters": 1,
-    "of": 25,
+    "of": 26,
     "total": 4,
     "first": 4,
     "last": 4,
-    "longest_gap": 21,
-    "gap_ends": 25
+    "longest_gap": 22,
+    "gap_ends": 26
    },
    "Paris": {
     "chapters": 1,
-    "of": 25,
+    "of": 26,
     "total": 1,
     "first": 4,
     "last": 4,
-    "longest_gap": 21,
-    "gap_ends": 25
+    "longest_gap": 22,
+    "gap_ends": 26
    },
    "Mercedes": {
     "chapters": 2,
-    "of": 25,
+    "of": 26,
     "total": 2,
     "first": 15,
-    "last": 21,
+    "last": 22,
     "longest_gap": 14,
     "gap_ends": 14
    },
    "Roanoke": {
     "chapters": 1,
-    "of": 25,
+    "of": 26,
     "total": 1,
     "first": 16,
     "last": 16,
@@ -2133,176 +2178,176 @@
    },
    "Virginia": {
     "chapters": 1,
-    "of": 25,
+    "of": 26,
     "total": 1,
-    "first": 21,
-    "last": 21,
-    "longest_gap": 20,
-    "gap_ends": 20
+    "first": 22,
+    "last": 22,
+    "longest_gap": 21,
+    "gap_ends": 21
    },
    "Daphne": {
     "chapters": 2,
-    "of": 25,
+    "of": 26,
     "total": 2,
     "first": 1,
-    "last": 23,
-    "longest_gap": 21,
-    "gap_ends": 22
+    "last": 24,
+    "longest_gap": 22,
+    "gap_ends": 23
    }
   },
   "2": {
    "Vee": {
     "chapters": 20,
     "of": 23,
-    "total": 346,
-    "first": 26,
-    "last": 48,
+    "total": 344,
+    "first": 27,
+    "last": 49,
     "longest_gap": 1,
-    "gap_ends": 31
+    "gap_ends": 32
    },
    "Randi": {
     "chapters": 18,
     "of": 23,
     "total": 346,
-    "first": 26,
-    "last": 48,
+    "first": 27,
+    "last": 49,
     "longest_gap": 3,
-    "gap_ends": 41
+    "gap_ends": 42
    },
    "Pace": {
     "chapters": 16,
     "of": 23,
     "total": 65,
-    "first": 26,
-    "last": 48,
+    "first": 27,
+    "last": 49,
     "longest_gap": 2,
-    "gap_ends": 31
+    "gap_ends": 32
    },
    "Cassie": {
     "chapters": 13,
     "of": 23,
     "total": 76,
-    "first": 26,
-    "last": 48,
+    "first": 27,
+    "last": 49,
     "longest_gap": 2,
-    "gap_ends": 29
+    "gap_ends": 30
    },
    "Brooke": {
     "chapters": 3,
     "of": 23,
     "total": 14,
-    "first": 27,
-    "last": 47,
+    "first": 28,
+    "last": 48,
     "longest_gap": 18,
-    "gap_ends": 46
+    "gap_ends": 47
    },
    "Meg": {
     "chapters": 2,
     "of": 23,
     "total": 9,
-    "first": 26,
-    "last": 47,
+    "first": 27,
+    "last": 48,
     "longest_gap": 20,
-    "gap_ends": 46
+    "gap_ends": 47
    },
    "Sheri": {
     "chapters": 5,
     "of": 23,
     "total": 24,
-    "first": 28,
-    "last": 47,
+    "first": 29,
+    "last": 48,
     "longest_gap": 9,
-    "gap_ends": 44
+    "gap_ends": 45
    },
    "Kayla": {
     "chapters": 2,
     "of": 23,
     "total": 6,
-    "first": 47,
-    "last": 48,
+    "first": 48,
+    "last": 49,
     "longest_gap": 21,
-    "gap_ends": 46
+    "gap_ends": 47
    },
    "Corolla": {
     "chapters": 2,
     "of": 23,
     "total": 2,
-    "first": 36,
-    "last": 39,
+    "first": 37,
+    "last": 40,
     "longest_gap": 10,
-    "gap_ends": 35
+    "gap_ends": 36
    },
    "Marsh": {
     "chapters": 1,
     "of": 23,
     "total": 1,
-    "first": 36,
-    "last": 36,
+    "first": 37,
+    "last": 37,
     "longest_gap": 12,
-    "gap_ends": 48
+    "gap_ends": 49
    },
    "Sloane": {
     "chapters": 1,
     "of": 23,
     "total": 1,
-    "first": 47,
-    "last": 47,
+    "first": 48,
+    "last": 48,
     "longest_gap": 21,
-    "gap_ends": 46
+    "gap_ends": 47
    },
    "Berkeley": {
     "chapters": 1,
     "of": 23,
     "total": 1,
-    "first": 46,
-    "last": 46,
+    "first": 47,
+    "last": 47,
     "longest_gap": 20,
-    "gap_ends": 45
+    "gap_ends": 46
    },
    "Kentucky": {
     "chapters": 1,
     "of": 23,
     "total": 1,
-    "first": 44,
-    "last": 44,
+    "first": 45,
+    "last": 45,
     "longest_gap": 18,
-    "gap_ends": 43
+    "gap_ends": 44
    },
    "Paris": {
     "chapters": 1,
     "of": 23,
     "total": 3,
-    "first": 27,
-    "last": 27,
+    "first": 28,
+    "last": 28,
     "longest_gap": 21,
-    "gap_ends": 48
+    "gap_ends": 49
    },
    "Mercedes": {
     "chapters": 2,
     "of": 23,
     "total": 2,
-    "first": 33,
-    "last": 36,
+    "first": 34,
+    "last": 37,
     "longest_gap": 12,
-    "gap_ends": 48
+    "gap_ends": 49
    },
    "Roanoke": {
     "chapters": 1,
     "of": 23,
     "total": 2,
-    "first": 47,
-    "last": 47,
+    "first": 48,
+    "last": 48,
     "longest_gap": 21,
-    "gap_ends": 46
+    "gap_ends": 47
    },
    "Daphne": {
     "chapters": 1,
     "of": 23,
     "total": 6,
-    "first": 46,
-    "last": 46,
+    "first": 47,
+    "last": 47,
     "longest_gap": 20,
-    "gap_ends": 45
+    "gap_ends": 46
    }
   },
   "3": {
@@ -2310,190 +2355,190 @@
     "chapters": 18,
     "of": 21,
     "total": 540,
-    "first": 50,
-    "last": 68,
+    "first": 51,
+    "last": 69,
     "longest_gap": 1,
-    "gap_ends": 49
+    "gap_ends": 50
    },
    "Randi": {
     "chapters": 19,
     "of": 21,
-    "total": 555,
-    "first": 49,
-    "last": 68,
+    "total": 556,
+    "first": 50,
+    "last": 69,
     "longest_gap": 1,
-    "gap_ends": 51
+    "gap_ends": 52
    },
    "Pace": {
     "chapters": 18,
     "of": 21,
     "total": 160,
-    "first": 49,
-    "last": 69,
+    "first": 50,
+    "last": 70,
     "longest_gap": 1,
-    "gap_ends": 61
+    "gap_ends": 62
    },
    "Cassie": {
     "chapters": 11,
     "of": 21,
     "total": 70,
-    "first": 50,
-    "last": 66,
+    "first": 51,
+    "last": 67,
     "longest_gap": 3,
-    "gap_ends": 62
+    "gap_ends": 63
    },
    "Brooke": {
     "chapters": 2,
     "of": 21,
     "total": 36,
-    "first": 63,
-    "last": 67,
+    "first": 64,
+    "last": 68,
     "longest_gap": 14,
-    "gap_ends": 62
+    "gap_ends": 63
    },
    "Meg": {
     "chapters": 7,
     "of": 21,
     "total": 34,
-    "first": 50,
-    "last": 60,
+    "first": 51,
+    "last": 61,
     "longest_gap": 9,
-    "gap_ends": 69
+    "gap_ends": 70
    },
    "Sheri": {
     "chapters": 2,
     "of": 21,
     "total": 37,
-    "first": 58,
-    "last": 59,
+    "first": 59,
+    "last": 60,
     "longest_gap": 10,
-    "gap_ends": 69
+    "gap_ends": 70
    },
    "Kayla": {
     "chapters": 7,
     "of": 21,
     "total": 37,
-    "first": 49,
-    "last": 59,
+    "first": 50,
+    "last": 60,
     "longest_gap": 10,
-    "gap_ends": 69
+    "gap_ends": 70
    },
    "Danny": {
     "chapters": 4,
     "of": 21,
     "total": 13,
-    "first": 50,
-    "last": 58,
+    "first": 51,
+    "last": 59,
     "longest_gap": 11,
-    "gap_ends": 69
+    "gap_ends": 70
    },
    "Theo": {
     "chapters": 4,
     "of": 21,
     "total": 10,
-    "first": 50,
-    "last": 59,
+    "first": 51,
+    "last": 60,
     "longest_gap": 10,
-    "gap_ends": 69
+    "gap_ends": 70
    },
    "Sondra": {
     "chapters": 5,
     "of": 21,
     "total": 17,
-    "first": 60,
-    "last": 68,
+    "first": 61,
+    "last": 69,
     "longest_gap": 11,
-    "gap_ends": 59
+    "gap_ends": 60
    },
    "Harrison": {
     "chapters": 3,
     "of": 21,
     "total": 10,
-    "first": 63,
-    "last": 67,
+    "first": 64,
+    "last": 68,
     "longest_gap": 14,
-    "gap_ends": 62
+    "gap_ends": 63
    },
    "Corolla": {
     "chapters": 2,
     "of": 21,
     "total": 3,
-    "first": 64,
-    "last": 68,
+    "first": 65,
+    "last": 69,
     "longest_gap": 15,
-    "gap_ends": 63
+    "gap_ends": 64
    },
    "Marsh": {
     "chapters": 5,
     "of": 21,
     "total": 12,
-    "first": 53,
-    "last": 67,
+    "first": 54,
+    "last": 68,
     "longest_gap": 8,
-    "gap_ends": 63
+    "gap_ends": 64
    },
    "Sloane": {
     "chapters": 1,
     "of": 21,
     "total": 6,
-    "first": 67,
-    "last": 67,
+    "first": 68,
+    "last": 68,
     "longest_gap": 18,
-    "gap_ends": 66
+    "gap_ends": 67
    },
    "Kinsey": {
     "chapters": 1,
     "of": 21,
     "total": 1,
-    "first": 67,
-    "last": 67,
+    "first": 68,
+    "last": 68,
     "longest_gap": 18,
-    "gap_ends": 66
+    "gap_ends": 67
    },
    "Caroline": {
     "chapters": 1,
     "of": 21,
     "total": 7,
-    "first": 67,
-    "last": 67,
+    "first": 68,
+    "last": 68,
     "longest_gap": 18,
-    "gap_ends": 66
+    "gap_ends": 67
    },
    "Draper": {
     "chapters": 2,
     "of": 21,
     "total": 3,
-    "first": 60,
-    "last": 61,
+    "first": 61,
+    "last": 62,
     "longest_gap": 11,
-    "gap_ends": 59
+    "gap_ends": 60
    },
    "Roanoke": {
     "chapters": 1,
     "of": 21,
     "total": 1,
-    "first": 58,
-    "last": 58,
+    "first": 59,
+    "last": 59,
     "longest_gap": 11,
-    "gap_ends": 69
+    "gap_ends": 70
    },
    "Virginia": {
     "chapters": 3,
     "of": 21,
     "total": 3,
-    "first": 54,
-    "last": 59,
+    "first": 55,
+    "last": 60,
     "longest_gap": 10,
-    "gap_ends": 69
+    "gap_ends": 70
    },
    "Daphne": {
     "chapters": 1,
     "of": 21,
     "total": 3,
-    "first": 59,
-    "last": 59,
+    "first": 60,
+    "last": 60,
     "longest_gap": 10,
-    "gap_ends": 58
+    "gap_ends": 59
    }
   }
  }

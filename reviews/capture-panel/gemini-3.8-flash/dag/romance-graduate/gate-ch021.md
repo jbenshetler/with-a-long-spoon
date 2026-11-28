@@ -1,33 +1,38 @@
-*capture-dag-v3-grounded · gate ch021 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 674b0685672d · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 1 trimmed) + raw ch011..ch019 · history ch001..ch019 · ledger no seed f0b1339d73b9 · 2026-11-22*
+*capture-dag-v3-grounded · gate ch021 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 674b0685672d · dated · memory grounded: facts ck-ch020@consensus (audited, 5 non-fact sentence(s) dropped, 1 trimmed) · history ch001..ch020 · ledger no seed ed32875ef367 · 2026-11-28*
 
-REACTION — Sweet mother of god, the *fun* of this chapter. The sheer, joyful, filthy, gorgeous rom-com-meets-pure-heat brilliance of it.
+REACTION
 
-I have spent the last three chapters with a knot of absolute nausea in my stomach, waiting for the piano to drop from the sky onto Vee’s head, and instead we get this glorious, breathless, laugh-out-loud romp through his house that somehow made the sex ten times hotter *because* it was so ridiculously real.
+I am sitting here with my heart in my throat, totally torn in half between how giddy and swoony and filthy this chapter was, and the sheer, suffocating dread of what’s ticking inside that room.
 
-First of all, the dress reveal. Pace hanging it in the window like that, with the autumn sun setting the burgundy and plum on fire, and that full-length mirror he literally just screwed into the wall for her? My heart melted. And the detail about the oyster-pale lining—the silk he was looking at in the dark at 4:30 in the morning before his Chicago flight in Chapter 16—finally revealed as the hidden armor he built into the bodice and hips so the dress wouldn't betray her. He built a bespoke shield for the parts of her she spent twenty-one years apologizing for. When Vee cried, I almost cried with her.
+First of all: the sheer joy and sexiness of this scene. Rivers can write intimacy that feels so *alive*. That whole sequence where they’re trying to fuck with the dress half-on, and it turns into this ridiculous, clumsy, giggling obstacle course? *"Watch out." "It's not easy. There's a lot of you covered in a lot of me."* And him twitching in her hands, her making fun of it, him cleaning her own wetness off her fingers with his tongue while holding the gathered silk over his head like an umbrella—my god, that was pure magic. It felt so incredibly real. Romance novels so often treat sex like this choreographed, hyper-serious ballet where nobody ever snorts with laughter or worries about staining the dry-clean-only fabric. Here, the laughter didn't kill the heat; it *amplified* it. It showed how comfortable they’re getting, how much genuine delight they find in each other's bodies.
 
-And then the comedy of errors with the slit and the sex!
-"Wait. The dress."
-"Ow. Don't point down."
-"It's not easy. There's a lot of you covered in a lot of me."
-*And him twitching in her hands!* I was howling. I was clutching my chest laughing into my pillow. That is what so much romance completely misses—sex between two people who are genuinely wild about each other isn't just solemn, worshipful eye contact and cinematic panting. Sometimes you are literally hopping on one bare foot with a leg hitched over a man’s hip, holding his slick cock like an unpinned firehose with your elbows out so you don't ruin a thousand dollars of hand-sewn silk! It was so clumsy, so intimate, so ridiculously sexy.
+And watching Vee step up onto that pedestal in front of that newly hung mirror, looking at herself in the wine-dark silk... that broke my heart in the best way. For a girl who has spent her entire life hiding her lavish frame under safe cardigans, terrified of being a "floozie," seeing herself transformed into a screen siren—and then boldly slipping her panties off so the slit runs clean to the hip without a line interrupting it? She claimed her own sexuality with both hands. She didn't wait for permission; she took the edge away herself and marched into the den to claim him.
 
-And then—the fingers. Pace licking her own slickness off her fingers while holding the dress above her head? *Sweet Jesus.* The man is an absolute menace. The contrast between his boyish pride in the dress and that dark, unhurried, devastating sensuality is killing me. And the walk down the hall, carried against him, bouncing off the drywall—it felt so young, so hungry, so completely alive.
+Which brings me to the absolute psychological landmine at the bottom of this chapter.
 
-Vee lying in that bed at the end, looking forward to the induction, imagining herself walking into that room of safe navy suits with her head held high, letting them stare at her slit and her bare shoulder because she’s finally stopped hiding... god, it broke my heart in advance. Because we know Brooke has a meeting with Randi that afternoon. We know the induction is next Tuesday. We know this beautiful, glorious bubble she is floating in is surrounded by razor wire. But for this one afternoon, she was happy, adored, and completely herself, and I am so glad she got to have it before the world burns down.
+*"She knew without being told that he'd been up the night before — that the dress had been finished at some hour with no business being awake in it, that he'd stood at the long table in the sun porch getting the last of it right while she slept across town, not knowing."*
 
-GATE 20 — Peekaboo
+Oh, Vee. Oh, sweet, naive, beautiful Vee.
+You *don't* know. That’s the whole tragedy.
+
+She thinks he was awake late at night out of pure, solitary, devoted romantic love for her. But *we* were there in Chapter 20! We know exactly what happened late the night before! He was in this bed with tapers and microsuede cuffs, dripping hot wax on Randi’s cocoa nipples while she panted out filthy fantasies about Vee's tits and red curls. And then Randi slipped out in the dark, sat on that very pedestal, rubbed herself raw with a strip of silk, and tucked her own dried come inside the lining right over Vee’s breast!
+
+And then that line about the shoes: *"On this they'd have read like an apology, and this wasn't a dress you apologized for... because the shoes this called for weren't anything she owned, and that woman could wait."*
+
+She doesn't have the shoes. But do you know who *does* have a closet full of sky-high, expensive, four-inch designer heels? Randi. Randi in her bone-and-camel sorority single. Randi, who drives the green Mercedes and wears white gold and offered to help her get dressed. The shoe is going to be the excuse Randi uses to get inside Vee's room before the induction. I can see it as clear as day.
+
+Vee lying there in that bed, resting her head against Pace while he sleeps, feeling like she’s "getting away with something," utterly blind to the fact that she is the only person in this triangle who doesn't know the rules... it's breathtakingly cruel, and I could not turn the page faster if my life depended on it.
+
+GATE 21 — Peekaboo
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
 HEAT: 3
 ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: The perfect blend of laugh-out-loud physical comedy, bespoke romantic reverence, and scorching, unhurried heat made this one of the absolute best chapters in the entire book.
+WHY: The playful, laughing, clumsy heat of their sex was utterly top-tier romance, balanced against the agonizing dramatic irony of what Randi did to that dress the night before.
 
 LEDGER
-+ LOVE: [L20.1] The clumsy, hilarious, desperately sexy scramble to get Vee out of the silk dress without ruining it while they were already halfway into having sex.
-+ LOVE: [L20.2] Pace cleaning Vee’s slickness off her fingers with his tongue while holding the dress bunched over her head.
-~ [S3.2] DEEPENED: Pace is now completely, deeply immersed in his private romance with Vee, staying up all night sewing for her and falling asleep wrapped around her, entirely divorced from Randi’s reality.
-~ [F7.2] DEEPENED: Vee dreaming of walking into the honor society induction unashamed and glorious in her custom dress shows that Pace has completely cured her body-shame, making the coming revelation of the trap a million times more lethal.
-~ [F19.1] DEEPENED: Pace gave Vee the entire Thursday afternoon and his whole bed while Randi is pacing her sorority cage, widening the chasm between him and Randi to a fatal degree.
++ SUSPICION: Vee realizing she has no shoes worthy of the dress is going to give Randi the exact opening she needs to offer high heels and get into Vee's room before the induction.
+~ [F8.2] DEEPENED: Vee feeling so profound, transformative, and playful an intimacy with Pace in his home makes the hidden reality of Randi's involvement an absolute nuclear warhead waiting to go off.
+~ [F20.3] DEEPENED: Vee put on the dress bare, feeling the doubled oyster lining flat against her skin, completely unaware that Randi's wet silk strip was pressed against her breast.

@@ -1,51 +1,56 @@
-*capture-dag-v3-grounded · gate ch011 · gemini-4-argon · romance-graduate · prompt-sha f302bdd10d12 · prose-sha f069f89a5632 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 1 trimmed) · history ch001..ch010 · ledger no seed 16bdec90b007 · 2026-11-22*
+*capture-dag-v3-grounded · gate ch011 · gemini-4-argon · romance-graduate · prompt-sha f302bdd10d12 · prose-sha f069f89a5632 · dated · memory grounded: facts ck-ch010@consensus (audited, 1 non-fact sentence(s) dropped, 1 trimmed) · history ch001..ch010 · ledger no seed 0e3433fea7b2 · 2026-11-28*
 
 REACTION
 
-Oh my god. Oh my god, *Pace*. You brilliant, blind, catastrophic idiot.
-
-Look at what just happened in that bed! He is still completely, catastrophically misreading Randi! This is Chapter 6 on steroids, and watching the two halves of what's happening in that bedroom smash into each other made my stomach drop through the floor.
-
-Let's trace it beat by beat, because the physical details in this chapter are doing all the psychological heavy lifting:
-First, before she even gets to the bedroom: *"He came through to meet her and saw the chair by the door with nothing on it, and set that aside."* NO OVERNIGHT BAG! From the second she walked in and locked the deadbolt, she had already decided she wasn't staying! Before she heard a single word about the hike! Why? Because it's Sunday night after the mountain trail—the trail she knows he took *her* on in their first four weeks, the trail where she just told Vee he was going to *"ask and then ravish"* her! She drove out there in her wool skirt and cardigan with no bag because she came to reclaim her territory and get out before she could be vulnerable.
-
-And then look at the undressing: *"His hands would not stay out of it... Every garment was an interruption."* Why can't Pace keep his hands off Randi's breasts right now? Because twenty minutes ago he was sitting in a freezing truck cab with his hands on his own knees watching Vee unbutton her wet shirt and show him her breasts in a sheer soaked bra, and he *didn't touch her*! He drove all the way home stiff and freezing and starved, both for food and for all the desire he held back in that truck, and the second Randi walks in he puts all of that pent-up hunger onto Randi's body! And Randi *knows* it—she shoves him flat on his back on the bed, straddles him, holds his cock in her hand, forces him to look at her *face* ("at his face, not at what she held"), and sinks down on him an inch at a time until she forces an involuntary groan out of his chest. *"She had earned it and she knew it."* That wasn't just foreplay; that was a girl proving to herself that she can still wreck him whenever she wants!
-
-And then she whispers *"Tell me."*
-What does Pace give her first? Scent! Gardenia and musk warm on Vee's throat and lower, and shampoo with a hint of chlorine underneath, *"like a pool."* Wait—look at the chapter title: *Swim Lanes*! On one level it's the chlorine from Vee's laps at the rec pool in Chapter 7. On the other level, they are all supposed to be staying in their separate swim lanes, and instead every single lane marker is getting crossed! And notice how Randi reacts to the scent of Vee's throat and hair: a long slow roll of her hips, and then a laugh that comes out *"thin, not her laugh, and she kissed him before it was finished."* Even the intimacy of him being close enough to smell the chlorine in Vee's hair and the warm musk on her chest makes Randi's laugh go thin!
-
-And THEN. The second *"Tell me."*
 *"Her stomach is soft."*
-STOP. My heart actually stopped.
-1. First of all, *why* does Pace know Vee's stomach is soft?! Because in the truck in the pouring rain, Vee took his freezing, shaking hand and pressed it under his flannel against her warm bare belly to warm him up! And once again—just like the froyo confession in Chapter 6—*Pace keeps the real intimacy for himself!* *"He did not say how he knew. That she had given him herself, in the truck with the rain coming down, and he kept it."* He hands Randi a six-word erotic breadcrumb (*"Her stomach is soft"*) and hides the tender, devastating truth of how he learned it!
-2. Second, what do the words *"Her stomach is soft"* do to Randi?! Look at the sentence right after:
-*She clenched around him. Hard, all at once, her eyes shut, her nails set into his chest, and she held there, not moving, the grip of her not letting go... Then she put her mouth over his and drove, hard, harder, her hands braced on his chest and her weight coming down on him with every stroke, and under the heel of his hand where it rode her hip her belly had gone tight as a board with the work of it.*
+*"under the heel of his hand where it rode her hip her belly had gone tight as a board with the work of it."*
 
-Look at that contrast! *"Her stomach is soft"* versus *"under the heel of his hand where it rode her hip her belly had gone tight as a board with the work of it."*
-Randi—whose mother lives on egg whites and tofu, who drinks bruise-colored wheatgrass-and-egg-white smoothies, who has spent a decade of dance and cheer keeping her stomach flat and hard as a board, who never lets herself be soft anywhere—just heard that Pace had his hand on Vee's *bare, soft stomach* on the hike! And at the exact same time she's picturing Vee's lush, soft body (which turns her on so hard she clenches around him and is soaking wet!), she is also gutted with terror and jealousy that he touched Vee skin-to-skin on the mountain and that Vee's softness is something Randi can never let herself have!
+STOP EVERYTHING. Just stop the car and let me out because the sheer physical, psychological genius of that juxtaposition just knocked the wind right out of my chest.
 
-And what gets torn out of her throat right before she comes?!
-Not *"I want her."* Not *"Tell me more."*
-*"I want us," she said, at his ear, torn out of her.*
-I want US! She is riding him like her life depends on it, crying out *"I want us"* because she feels him slipping away toward Vee's soft stomach and warm musk, and Pace hears *"I want us"* and thinks it's an erotic declaration about the threesome—*"it went through him like the first swallow of something"*! Just like he thinks her nails digging in and her eyes shutting tight is *"the want — too big for her, come down on him with nowhere else to go. If it was something else he could not have said what."*
+Look at what is happening here! Half an hour ago, Pace was sitting in his freezing truck in a soaked blue shirt, shivering, and Vee unbuttoned her wet shirt for him and pulled his shaking, ice-cold hand under his dry flannel and pressed it against her warm, *soft* belly. And he goes home, stands in the shower until the cold comes out of his back, and Randi shows up—before he can even eat!—and rides him demanding *"Tell me."*
 
-And then the ending. Oh, the ending killed me. Look at the mirror image between Chapter 10 and Chapter 11:
-In Chapter 10, *Pace* was shivering from the rain, and Vee pulled his hand to her warm belly and said, *"We should go. Get warm. Please."*
-In Chapter 11, *Randi* is shivering after coming, skips her usual post-sex cuddle on his chest, wraps the cashmere blanket around herself only long enough to hunt for her camisole, and when Pace says the exact same words—*"Stay anyway. Get warm"*—she says *"I'm good,"* zips up her wool skirt, gives him a bright *"See you,"* unlocks the deadbolt, and walks out into the night for the very first time since they started sleeping together!
+And first he gives her Vee's scent: gardenia and musk, warm on her throat and lower, and underneath her shampoo-clean hair, *"a hint of chlorine. Like a pool."* (Which is why the chapter is called *Swim Lanes*—both the chlorine from Vee's refuge at the rec pool in Chapter 7, AND these two women trying to stay in their separate lanes while crashing straight into each other inside this man's bed!) Look at Randi's reaction to the smell: her grip tightens, she does a long slow roll of her hips, and a laugh comes out of her *"thin, not her laugh,"* and she kisses him before it's finished to hide it. That's already half-arousal, half-panic because Pace was close enough to Vee's throat and lower to know how her perfume warmed since morning!
 
-And Pace is left standing in the open doorway with the cold coming in, feeling *"something in his chest he had not been ready for, low and plain, that she had not wanted to stay,"* STILL telling himself *"It was the want, he thought; she had come for it and got it, more than she could lie still under"*! And then he goes back to the kitchen and eats alone at the table—the table that is literally the disguised bench!—and is still hungry after and has to make more! Because what Randi just gave him in bed was frantic, armored reclamation, not nourishment, and he doesn't even realize he's losing her at the exact same speed he's falling for Vee.
+And then Randi says *"Tell me"* again. And Pace says four words:
+*"Her stomach is soft."*
+
+And he keeps the rest! He doesn't tell her *how* he knows! He doesn't tell her about the rain, or the flannel shirt (which Vee is currently wearing in her dorm room!), or Vee getting up on her knees and unbuttoning her wet shirt while holding his eyes, or Vee putting his freezing hand on her bare stomach! *"That she had given him herself, in the truck with the rain coming down, and he kept it."*
+
+Wait—think about what *"Her stomach is soft"* means to BOTH of them right now!
+1) To Randi, who didn't get the truck story, *"Her stomach is soft"* means *he touched her bare stomach today*! And more than that—for a girl with a decade of dance and cheer, who eats thin apple slices and beet-and-egg-white smoothies, whose own belly immediately goes *"tight as a board with the work of it"* under his hand while she's riding him—hearing him say *"Her stomach is soft"* with that reverent weight in his voice is a knife straight into her deepest insecurity AND her deepest hunger at the same time! Look at what she does the second he says it: she clenches hard, eyes shut, nails dug into his chest, frozen still for so long he says her name, and her eyes *stay shut*, and she starts driving down on him like she's trying to fuck the thought out of both of their heads! And when she cries out *"I want us"* at his ear, "torn out of her"—wait a second! Does *"I want us"* mean the three of them (the way Pace definitely hears it, "went through him like the first swallow of something"), OR is Randi screaming *"I want US"*—as in *you and me, us, don't leave me for her soft stomach*?!
+
+IT'S BOTH. Or it's the second one dressed up as the first one, and Pace is STILL misreading her! Look at the line:
+*"He took it for the want — too big for her, come down on him with nowhere else to go. If it was something else he could not have said what."*
+And again at the end when she leaves for the first time ever without staying the night:
+*"It was the want, he thought; she had come for it and got it, more than she could lie still under."*
+
+PACE, YOU IDIOT GENIUS! For a man who notices everything—who even clocked in the third paragraph that *she didn't put her purse/coat on the chair by the door when she walked in* (*"saw the chair by the door with nothing on it, and set that aside"*) because she had ALREADY decided before she even walked into the house that she wasn't staying the night!—he is so blinded by his belief in this shared erotic project that he thinks she's overwhelmed with queer desire for Vee when she is actually slipping away from him!
+
+Look at all the details of how Randi came in tonight:
+- She didn't put anything on the chair by the door.
+- She walked him straight backward into the bedroom with her mouth on his so he couldn't actually answer *"How was it?"*
+- She pushed him down on his back and stayed on top the entire time—she is in total control of the depth, the pace, the angle, making him watch her take him an inch at a time until he groans involuntarily (*"She had earned it and she knew it"*). That is the exact opposite of the bench!
+- Notice how *Pace's* hands couldn't stay off her while they were undressing, either—right after spending the afternoon looking at Vee in her wet bra in the truck and not touching her, he comes home and his hands will not stay off Randi's breasts, her waist, her hips! He's pouring all the held-back physical charge from the truck with Vee straight into Randi's body, and Randi can *feel* it!
+- And afterward, she skips the one part she always kept for herself—lying loose on his chest with her hair all over him. She grabs the cashmere blanket just for a second while she's shivering, drops it to put her clothes back on in the lamplight, turns down his food (*"No thanks." Bright*), kisses him with both hands on his face and says *"See you"*—which is what she said to Vee (*"See you later"*), warm and easy and completely sealed shut!
+
+And that final image of Pace standing in the open doorway with the cold coming in and "something in his chest he had not been ready for, low and plain, that she had not wanted to stay," and then going back to the kitchen, eating alone at the table, and *still being hungry after and making more*. Because he gave his sandwiches to Vee on the mountain, and he gave his body to Randi in the bed, and Randi walked out the door and left him alone and starving in his warm house.
+
+I am completely blown away by this chapter. Four pages and it has more erotic heat AND more emotional devastation than whole books.
 
 GATE 11 — Swim Lanes
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
 HEAT: 3
-ROMANCE: 1
+ROMANCE: 2
 ALMOST-STOPPED: none
-WHY: Watching Pace transfer all his pent-up hunger from the truck onto Randi, drop "Her stomach is soft" while hiding the tender way Vee warmed his hand, and completely misread Randi's desperate "I want us" and her first-ever walkout had me gripping my Kindle so hard my fingers hurt.
+WHY: The contrast between Pace saying "Her stomach is soft" (while keeping the truck scene to himself) and Randi's own belly going "tight as a board" as she rides him with her eyes shut is breathtakingly sharp writing. Watching Randi leave for the first time ever while Pace stands in the cold doorway still misreading her panic and jealousy as "the want" has me desperate for the next chapter.
 
 LEDGER
-+ LOVE: The devastating physical contrast when Pace says "Her stomach is soft" and Randi clenches, shuts her eyes, and rides him so furiously that under his hand "her belly had gone tight as a board with the work of it."
-+ LOVE: The tragic echo of "Get warm"—Vee pressing Pace's shivering hand to her bare belly saying "Get warm. Please" in the truck, versus Randi shivering after sex and brushing off Pace's "Stay anyway. Get warm" with a bright "I'm good" as she leaves him for the first time.
-~ F3.2 DEEPENED: Pace's misreading of Randi has reached catastrophic levels—when she clenches at "Her stomach is soft," cries out "I want us," and leaves his house without staying the night for the first time ever, he still convinces himself it's just her desire for Vee being "more than she could lie still under."
-~ F6.2 DEEPENED: Pace keeps the truck scene with Vee entirely to himself—giving Randi only the six-word breadcrumb "Her stomach is soft" while hiding the tender truth that Vee unbuttoned her wet shirt for him and warmed his freezing hand against her bare skin.
+~ W8.3 ANSWERED: We finally saw how Pace handles the post-date report—not after Saturday's dinner, but immediately after Sunday's hike, and he keeps the entire truck scene to himself while giving Randi only Vee's scent and "Her stomach is soft."
+~ W10.4 SHIFTED: We got Pace's half of the post-hike report to Randi (and it was explosive), and now I'm waiting for Vee's half when Vee tells Randi about the hike and the truck!
+~ F1.2 DEEPENED: Pace noticed the empty chair by the door, heard her thin laugh, felt her freeze and shut her eyes at "Her stomach is soft," and watched her leave for the first time ever without staying the night—and STILL convinced himself "It was the want... more than she could lie still under."
+~ F6.3 DEEPENED: Pace withheld the entire rain/truck undressing scene and the fact that Vee has his flannel shirt ("That she had given him herself, in the truck with the rain coming down, and he kept it"), giving Randi only four devastating words: "Her stomach is soft."
++ LOVE: The physical/emotional contrast of Pace saying "Her stomach is soft" while under his hand Randi's disciplined dancer belly goes "tight as a board with the work of it"—and that ambiguous, torn-out "I want us" that means two completely different things to each of them.
++ LOVE: The ending image of Pace standing in the open doorway with the cold coming in, feeling the low, plain hurt that Randi didn't want to stay, and then eating alone at the table and still being hungry after.
++ SUSPICION: The empty chair by the door ("saw the chair by the door with nothing on it, and set that aside") means Randi left her purse/things in the car—she planned before she even walked in to get the report, reclaim control on top of him, and leave without sleeping over.

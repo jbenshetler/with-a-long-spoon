@@ -1,26 +1,33 @@
 # Cold read (grounded) — Peekaboo
 
-*scene: scenes/peekaboo.md · model: claude-sonnet-5-5 · memory: consensus ck-ch010@92fbcef4cdbf + raw ch011..ch018 · reader-protocol: v3-grounded-checkpoint*
+*scene: scenes/peekaboo.md · model: claude-sonnet-5-5 · memory: consensus ck-ch020@2fb0c9d2e5e4 (no window) · reader-protocol: v3-grounded-checkpoint*
 
 ## Reader reaction
 
-The chapter swept me up, and it did it with warmth. The dress reveal worked on me completely. I loved that he hid the effort ("taken the further trouble to hide the trouble"), that he answered "You made this" with a plain "Yes," and that the sun came through the silk. Vee crying the "dumb happy kind" of tears made me soft toward her. The moment I enjoyed most was her taking off her underwear in front of the mirror because the line of it spoiled the dress. Shame turned to wanting "almost before it was shame at all." *Floozie* flares and she stays looking anyway. That felt like earned movement for her, not just a repeat of the motif.
+I'm swept up by this one, and it's the happiest chapter in the book so far. The first fifth is the best part. The "hello after" that neither of them knows how to do is exact and sweet. Pace is grinning "the way a kid can't keep a surprise in his mouth one more second," and then he takes her hand and leads her away from the bedroom, which her body had assumed. That's what made me melt. The dress hanging lit from inside, with "no seam of effort showing," and Vee crying the "dumb happy kind" because he hid the trouble he took, works on me. So does the line about everything she'd worn having been "cut for no one in particular." She takes off her own underwear because it cuts across the line, and "she was the one who'd taken the edge away" is the first time her shame has turned into wanting entirely on her own say. I rooted for her hard.
 
-Pace is warm and funny here, and I trust him in the room. He grins like a kid who can't hold a surprise, steps out so she can change, and holds back in bed ("I'm looking") so she has to ask for more. The sex is explicit and very good because it's comic and tender at once. The "Ow. Don't point down" and "covered in a lot of me" stretch had me laughing with them. The fingers in his mouth, the wall catching them in the hall, her heels on his chest, and the "Well?" / "I'm looking" exchange all landed hot. It never went clinical. His not looking down at the fitting still echoes.
+The sex is hot and also funny, which I loved. "There's a lot of you covered in a lot of me," the dress held at half-mast while she laughs, and "Ow. Don't point down" all keep the heat human. Peak charge is her feet flat on his chest, holding him off, with him looking and her letting him. "You're enjoying this." "Very much." Then "she stopped having opinions." The fingers-in-his-mouth moment went through my knees too. The consent is lived in rather than announced. "Wait... not meaning a word of it" is playful, and he reads her.
 
-What I carry in from the last chapters is the unease, and the page didn't put it there. Randi was brittle in "Portion," with an untouched bowl, no "tell me," and a back turned to Pace. Vee knows none of that. She spent last Sunday being coaxed by Randi into telling her body's secrets, and she feels "chosen." Here she walks into her happiest hour without a thought of either of them. The dress also reads a little like being fitted for display. "It just felt like what she was for," and the induction fantasy of the room turning to look, made me flinch slightly, though Vee is purely glad. Pace asleep after a night of sewing, and Vee "getting away with something," close the chapter on a happy note that the book has made me distrust. I'm only suspicious because of what I know and Vee doesn't. Nothing on this page earns suspicion of Pace.
+Here is where the other half of my chest tightens. I know what she doesn't. Randi is in this dress, because the silk strip is hidden in the bodice. Vee also doesn't know Pace and Randi are together. The chapter is sunny, and that makes it darker. "The only one awake in the warm house" and "getting away with something" read tender, but I hear them differently. The line "the lining... a soft wall set into the only parts of her the dress had decided not to give away" now feels slightly sinister to me, because I know what's tucked inside it. I won't claim the page says this itself. She simply doesn't see it. Pace being asleep and spent, having sewn all night, makes me soften toward him, and it also makes his concealment sting. He's tender and a liar by omission, and she's happy. The induction daydream, "It just felt like what she was for," is lovely and a little ominous. I couldn't tell whether she's claiming herself or whether being made for someone else's looking is exactly the trap. I'm leaving that open.
 
-Friction is small. A few sentences over-explain ("The hope was visible" in the earlier chapter; here the dress's "lined only where it decided not to give away" is a little coy). The long pairs of em-dashes in the opening are slightly breathless.
+Friction is small. The dress-as-metaphor is a touch sumptuous ("like water finding its level"). The little arc of "wait, the dress" runs a bit long before it pays off. The midweek Thursday date stamp is fine.
 
-Titles: "Peekaboo" suits the chapter. The slit opens and shuts, the dress is hidden and then shown, and Pace's work is hidden and then revealed. It also feels like a game with a child's name on it, which sits oddly beside the adult, calculating game underneath the book. The series line "With a Long Spoon" and "A Polite Invitation" still promise supping with something dangerous. Right now the invitation is very polite and very delicious.
+The title, *Peekaboo*, is oblique at first. Afterward it fits the hide-and-reveal: the dress hidden and then shown, the slit opening and closing, "given and taken back and given," and Pace's surprise. It might also point to what's hidden inside the dress and between the three of them. The series title, *With a Long Spoon*, and the book title, *A Polite Invitation*, carry a warning about supping with the devil, and I read this chapter against them. The invitation here really is polite and the pleasure really is real. I keep waiting for the cost of that. I don't have a tagline.
 
-Next, I want to know what happens at the induction. I guess from here that Randi will be there or will find out about the dress, and that something will break. I dread Vee learning how she was picked. I'm still pulled hard.
+I'm eager to keep going. I dread the reveal, and I half-want it, because this joy has to land somewhere. Guess from here: Vee will wear this dress in front of Randi, and Randi's strip will matter.
 
-**Cast present (in person):** Vee, Pace. Mentioned only: Randi is absent from the page, only implied by my memory.
-**Heat:** 3 — sustained, playful, explicit wanting, with shame turning to heat in the mirror and the standing sex in the dress.
-**Romance:** 3 — the dress as a gift she'd forgotten asking for, her tears, and his unglossed "Yes."
-**Motifs & images:** Floozie, her mother's word (repeat, ch10/Famished), here turning into looking. The warm house (repeat). The frosted plum toenails (repeat, Famished). Going bare under clothes (repeat, trade of panties). Pace's careful restraint and holding off (repeat). Mirror (first big use). Silk in the window light (repeat from the sun porch). Peekaboo slit as hide/reveal (first).
-**Symbolism:** The slit and the dress hung in the window read as concealed effort made visible and as a body offered up for display. The lining "where the dress decided not to give away" is a first sighting.
-**Characterization:** Vee deepens, from shame toward real pleasure in being seen. Pace is consistent, funny, and loose. Randi is absent.
-**Pace — within the chapter:** Fast, joyful, earns its length. The sex scene is long but animated by humor.
-**Pace — chapter to chapter:** A warm, high-pleasure beat after a cold "Portion." The contrast creates tension through placement, not content.
+**Cast present (in person):** Vee, Pace. Mentioned only: Randi (not named, only implied by my memory), Cassie not named, the induction girls.
+
+**Heat:** 3 — sustained, playful, and specific: the dress, the slit, no underwear, the feet on his chest, the held-back entry.
+
+**Romance:** 3 — the made dress, her tears, "You made this," and the sleeping tenderness make the strongest bond beat yet.
+
+**Motifs & images:** The dress/burgundy silk (repeat from ch13–14, 20), now finished and lit in the window. The pedestal/riser (repeat from ch14), now in front of a mirror. "Floozie" (repeat from ch4/17), flares and then turns into wanting. Plum toenails (repeat from ch17). Pace sleeping hard (new). The slit opening (first). The oyster-pale lining (repeat of pale lining from ch20).
+
+**Symbolism:** The mirror and the bare line read as self-claiming, where she removes the edge herself. The hidden lining inside the dress, given what I know. The window-hung dress "getting away with something."
+
+**Characterization:** Vee deepens: more agentive and funny, her shame is converted by her own choice. Pace is warm, playful, and generous. His withheld knowledge keeps him ambiguous. Randi is absent.
+
+**Pace — within the chapter:** Smooth. The long sex sequence earns its length with humor. The aftermath coda is short and effective.
+
+**Pace — chapter to chapter:** A deliberate exhale after the tense chapters 19–20, moving from Randi's pain to Vee's joy. It sags nowhere, and the dramatic irony adds tension.

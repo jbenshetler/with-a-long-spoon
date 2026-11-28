@@ -1,42 +1,43 @@
-*capture-dag-v3-grounded · gate ch024 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha b70ca89dda6a · dated · memory grounded: facts ck-ch020@consensus (audited, 2 non-fact sentence(s) dropped, 0 trimmed) + raw ch021..ch022 · history ch001..ch022 · ledger no seed f891b676ba2e · 2026-11-22*
+*capture-dag-v3-grounded · gate ch024 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha b70ca89dda6a · dated · memory grounded: facts ck-ch020@consensus (audited, 5 non-fact sentence(s) dropped, 1 trimmed) + raw ch021..ch023 · history ch001..ch023 · ledger no seed 6db636641953 · 2026-11-28*
 
-REACTION — I feel like I have been hit by a freight train. A slow, quiet, devastating freight train.
+REACTION
 
-This chapter didn’t have a single drop of sweat or friction, and it gutted me more thoroughly than almost anything else in this book.
+I am sitting here with tears in my eyes and a knot of pure, leaden terror in my gut. This chapter was breathtakingly tender, devastatingly romantic, and it felt like reading the final, beautiful letter someone writes before stepping out onto the tracks.
 
-*Peter.*
+The emotional intimacy between Vee and Pace here wasn't just "sweet"—it was *revelatory*. Rivers gives us two people who genuinely, profoundly match each other’s minds and hearts. That conversation by the dark glass! Finding out his real name is Peter. Learning about the seventh-grade math teacher who put his desk in the hallway for asking questions she couldn't answer—*"They took the thing you loved, and made it the punishment"*—and Vee seeing right through to the marrow of that boy without offering pity, just offering her shoulder. And then the math. Good god, the way he talked about the horn that holds paint, the coastline, the three sentences of Newton that govern the thrown ball, the falling leaf, and the stars... it wasn't a nerd infodump; it was pure, transcendent poetry. It was a man offering his sacred inner cathedral to a woman who actually *listens*.
 
-His real name is Peter. And he is twenty-two years old.
+And Daphne. *Jesus.*
+Nineteen and fifteen. Two years. A college tutor taking an isolated, brilliant fifteen-year-old child into her bed. The horrifying grooming of it, and Pace sitting there at twenty-two, defending it with that flat, mathematical voice, calling it "luck" and "the best two years I'd had," completely unaware of the injury he’s carrying. Remember Chapter 1? *"Daphne had built a door, once, and he had not respected it."* The roots of his obsession with control, with consent, with borders and doors and pacing—it’s all right there. He’s twenty-two! He’s only a year older than Vee! He has carried this massive, heavy armor of "competence" and "attunement," but underneath he’s a boy who was thrown out of the room for being too much, and then consumed by an older woman before his bones even finished growing.
 
-All this time, because of his courtly composure, his thick-knuckled powerlifter frame, his doctorate, and his terrifyingly patient erotic control, I had slotted him in as this mature, twenty-six or twenty-seven-year-old man who held all the cards. But he was fifteen. He was a fifteen-year-old kid in a seventh-grade hall doing long division because his teacher couldn't handle him, sent off to a college dormitory full of adult men before his body had even finished growing. He started powerlifting because he was a child trying not to be preyed upon in a dorm. And Daphne—oh god, Daphne from Chapter 1. The one who "built a door, once, and he had not respected it." She was nineteen to his fifteen. A tutor assigned to help the child find his feet. Vee clocked the "clean ugly grown-up word" and swallowed it down because she loved him too much to shatter his defense of it, but holy hell. Pace isn't some sinister, untouchable mastermind. He is a traumatized prodigy who constructed an entire fortress of hyper-competence, courtly manners, error-correcting codes, and physical mass just to survive being a displaced child. He learned to control every single variable in a room so the world would never put him in the hallway or break him open again.
+And Vee’s insight into his lifting: *"You're right here. It's the lift. It's the same face."* She sees him so clearly. She loves him so purely.
 
-And the math. The way he explained it to her—the Gabriel's horn you can fill with paint but never paint the outside of, the coastline problem, the three sentences of Newton that bind the thrown ball, the falling leaf, and the stars together into one single piece. It was so breathtakingly romantic. He wasn't showing off; he was finally showing someone the poem he lives inside of, handing her the light. And Vee receiving it, trading her casseroles and church basements, pressing her hand over his inner-thigh scar, saying his real name into the dark... the intimacy between them has become so vast, so profound, so terrifyingly *real*.
-
-And that is why the ending made me want to throw up.
-
-Pace has to fly to Berkeley. He won't be at the induction. Vee is going to walk into that room alone in the gown he cut to her skin, wearing the shoes she put on an emergency credit card because "it's what the dress is owed."
-
-And then she lies there in his bed, wrapped around his sleeping body, and she puts the pieces together in her own mind. She looks back over the six weeks: bumping into Randi outside the dining hall, Randi sitting next to her in stats, Pace crossing the coffee shop to help her with an integral.
+Which is why the end of this chapter made me want to scream until my throat bled.
 
 *"One piece, he'd said, about the leaf and the stars. It felt like that. It had come to her all of a piece, the one and then the other, in six weeks, for no reason she had done anything to deserve. She had never been so fortunate, or so happy."*
 
-I felt an actual chill go down my neck. She thinks it’s fate. She thinks the universe brought her a glamorous best friend and a devoted, brilliant lover out of pure, unearned grace. She has no idea that the leaf, the ball, the stars, Randi, Pace, and the coffee shop are all *one piece* because it was a game designed in this very bed before she ever drew a breath near them.
+Helen Rivers is a sadist. She really let Vee lie there in the dark, bathed in his warmth, looking back at the dining hall collision and the coffee shop integral, marveling at how *lucky* she is. She thinks the universe handed her a miracle out of pure grace. She has no idea that the "one piece" wasn't cosmic alignment—it was a calculated, predatory strike orchestrated by the girl who bought her shoes and the boy asleep on her arm.
 
-The tragic dramatic irony is suffocating. She has surrendered her heart, her pride, her shame, and his real name to this boy. The fall is going to destroy them both.
+AND PACE IS LEAVING.
+Pace is flying to Berkeley for three days. He won't be at the induction.
+Do you understand what that means?!
+Vee is going to be at that ceremony completely alone. Randi will be there—or Randi will be waiting for her afterward. Vee will be wearing the dress Pace made, with Randi’s dried arousal pressed invisibly against her sternum, wearing the four-inch heels Randi bought for her, clutching the massive debt she owes Randi, completely unmoored because the man she loves isn't in the audience to ground her.
 
-GATE 23 — Rock
+Pace won't be there to pump the brakes. Randi has a clear field. The wolf is officially inside the pen, the shepherd just boarded a flight to California, and the lamb is lying in bed thinking about how much she loves them both. God, turn the page right now.
+
+GATE 24 — Rock
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
 HEAT: 1
 ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: The revelation of Pace’s childhood isolation and his history with Daphne completely re-anchored his character in profound vulnerability, while Vee connecting her semester into "one piece" is a ticking time bomb of dramatic irony.
+WHY: The quiet, soul-deep intimacy of them opening up their pasts was devastatingly romantic, making the dramatic irony of Pace leaving town right before the induction an absolute masterclass in tension.
 
 LEDGER
-+ LOVE: Pace's real name, his prodigy past, and his description of mathematics as the poem the world is written in.
-+ LOVE: Vee silently protecting Pace's memory of Daphne by refusing to say the ugly word out loud.
-+ FEAR: Pace being out of town in Berkeley leaves Vee entirely vulnerable to whatever happens around the induction.
-~ S3.2 DEEPENED: Pace's obsessive need for control and courtly pacing stems from being a fifteen-year-old child thrown into college and exploited by Daphne, making his blindness to the danger of this game an extension of his own protective armor.
-~ F7.2 DEEPENED: Vee feeling that her entire semester is "all one piece" of miraculous good fortune proves she is at the absolute peak of the pedestal right before the floor drops out.
-~ F16.1 DEEPENED: Vee learning his real name and his deepest childhood wounds will make finding out he kept Randi a secret feel like a total, soul-crushing violation.
++ LOVE: Pace explaining mathematics as the language of the universe—turning Newton, paint, and coastlines into an act of sacred romantic intimacy.
++ LOVE: Vee naming Pace's presence—connecting his powerlifting focus to the way he never leaves her emotionally during sex or conversation.
++ SUSPICION: Daphne groomed fifteen-year-old Pace under the guise of tutoring, leaving him with deep psychological scars around age, control, and consent that drove him to BDSM.
++ FEAR: Pace flying to Berkeley leaves Vee completely unprotected from Randi on the night of the induction.
+~ F1.1 DEEPENED: With Pace out of town, Randi has totally unchecked access to Vee right when Vee is at her most emotionally and aesthetically exposed.
+~ F8.2 DEEPENED: Finding out his real name is Peter and seeing him as a vulnerable, twenty-two-year-old boy makes Vee's love so absolute that discovering the premeditated plot will completely destroy her.
+~ F11.2 DEEPENED: Pace leaving town for a conference right before the climax of this whole scheme proves once again how catastrophically he underestimates what Randi is capable of doing in his absence.

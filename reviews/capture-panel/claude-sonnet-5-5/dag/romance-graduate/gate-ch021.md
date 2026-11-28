@@ -1,31 +1,27 @@
-*capture-dag-v3-grounded · gate ch021 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 674b0685672d · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 1 trimmed) + raw ch011..ch019 · history ch001..ch019 · ledger no seed d86bd8b52247 · 2026-11-22*
+*capture-dag-v3-grounded · gate ch021 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 674b0685672d · dated · memory grounded: facts ck-ch020@consensus (audited, 5 non-fact sentence(s) dropped, 1 trimmed) · history ch001..ch020 · ledger no seed 294041e1b60b · 2026-11-28*
 
 REACTION
 
-Well, that's a payoff chapter, and I'm torn about how much I enjoyed it, which is this book's whole trick on me.
+Okay. That's the dress, and it paid off exactly the way I wanted, because the sex is funny. "There's a lot of you covered in a lot of me." The two of them trying to get a silk gown off without wrecking it, with her drying her hands on his flanks and him sucking her fingers clean, is the most human sex scene in the book so far. I laughed out loud. And it's hot. The panties coming off in front of the mirror, because she wants the line clean, is her taking something for herself again. The feet on his chest, "I'm looking," "I noticed," is the best of the heat. He holds still and it costs him, and she knows it. Pace is lovely here, which is the problem.
 
-The dress reveal works. I bet on it in chapter 10, and it still got me. The line that did it is that he took the extra trouble to hide the trouble, so it looks like no trouble at all. The lining "only in the parts the dress decided not to give away" is Pace's whole love language. It also confirms that he can see her perfectly. Her taking off her underwear because the pale edge broke the line, shame crossing into want before it finished being shame, is the best beat. That's her choosing, and it's hot.
+And I'm reading it with the strip in my head. She's in a bodice with Randi's wet silk in it, and nobody tells her. The book says "a soft wall set into the only parts of her" and "oyster-pale where it showed at all" and I got goosebumps. Does she feel it? Does she not? She doesn't. The book makes me sit with her not knowing. "Getting away with something" at the end is a wicked last line, since she isn't the one getting away with anything.
 
-The sex is funny, which I did not expect and loved. "Covered in a lot of me" and "Don't point down" are the first time two people in this book have laughed during it. Vee mopping her hands on his flanks, then him sucking her fingers clean while she's trying to be stern, is properly hot and properly tender. It's the lightest chapter yet. I think that's deliberate, and I think it's a trap. She's never been happier, and I know she's naked in a house with a bench behind a door.
+Her fantasy of the induction is warm and a little sad. She finally pictures herself being looked at without folding her arms, and I want that for her, and I know what's inside the dress.
 
-And the sleeping Pace. He stayed up all night finishing the dress, and she's imagining walking into the induction like a goddess. Meanwhile, Randi isn't coming, and I'm fairly sure Randi is the one who engineered that "meeting." That's my new suspicion. The brunch was last Sunday. Randi walked away from the table when Vee said "walnut table in his bedroom," and Pace's last chapter had her cold and uneaten. Something's cooking and Vee is getting away with something she doesn't understand. The last line is dramatic irony so heavy I winced.
+Complaints: Randi is absent, and the book skips the cost for once. It's a long chapter of pure pleasure, which I enjoyed, but the dramatic irony does all the work of keeping it tense. The "it took the trouble to hide the trouble" bit over-explains. And the dress-as-water paragraph runs on.
 
-Gripes: the tryout-and-hem stretch ran long, the "it looked finished" paragraph is the checklist habit again, and the bedroom door is STILL shut. Also this was a Thursday, so Randi is just gone for a whole chapter, and I missed her. I'm waiting on her to do something.
-
-GATE 20 — Peekaboo
+GATE 21 — Peekaboo
 DECISION: CONTINUE
 CAPTURE: 8
 NEXT: 9
 HEAT: 3
 ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: The dress arrives, and the sex is hot and actually funny, which is a new register for this book. Vee's total happiness is sitting on a secret I can't stop watching. I want Randi to move, and I want the bench.
+WHY: Funny, tender, explicit sex with a dress I know is compromised. The comedy makes it human and the dramatic irony keeps it from being merely sweet. A touch of over-explaining, and I miss Randi's side.
 
 LEDGER
-+ LOVE: "Covered in a lot of me." The first laughing sex in the book, and Vee taking her underwear off herself to clear the line of the dress.
-+ LOVE: Pace hiding the trouble so the dress looks like no trouble, lined only where the dress decided not to give her away.
-+ FEAR: Vee imagines walking into the induction like a goddess. Randi's absence and whatever she's cooking will hit exactly there.
-+ SUSPICION: Randi's "Hold that thought" at brunch means she's already moved on the walnut table, and the cold dinner was her holding it.
-~ W17.4 DEEPENED: The bedroom door stayed shut through another whole chapter, and the bench is still unrevealed.
-~ F12.1 DEEPENED: Vee is happier than ever and still has no idea what the bedroom door hides.
-~ F14.2 DEEPENED: Seduction and care are completely fused now, and she's naked and joyful inside it.
++ LOVE: "There's a lot of you covered in a lot of me" — the laughing, awkward, silk-fending sex, and Vee taking her panties off at the mirror so the line runs clean.
++ LOVE: Vee picturing herself in the middle of the light at the induction, not folding her arms.
++ FEAR: Vee wore the dress against her skin all afternoon with Randi's strip inside it and doesn't know, so the induction is her happiest moment sitting on a violation.
+~ F20.1 DEEPENED: I watched Vee put it on, glowing, with the lined bodice resting against her. It's real now.
+~ W20.3 DEEPENED: The dress is finished and hanging, so the strip either comes out soon or goes to the induction.

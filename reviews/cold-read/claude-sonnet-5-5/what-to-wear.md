@@ -1,42 +1,47 @@
 # Cold read (grounded) — What to Wear
 
-*scene: scenes/what-to-wear.md · model: claude-sonnet-5-5 · memory: consensus ck-ch010@92fbcef4cdbf + raw ch011..ch011 · reader-protocol: v3-grounded-checkpoint*
+*scene: scenes/what-to-wear.md · model: claude-sonnet-5-5 · memory: consensus ck-ch010@df70213441fd + raw ch011..ch011 · reader-protocol: v3-grounded-checkpoint*
 
 ## Reader reaction
 
-The chapter is warm and funny, and I enjoyed it. It's a low-stakes breather, though, and I knew things Vee doesn't.
+Vee comes out of this chapter warm and a little dizzy, and I'm glad to be back with her. I read it with the last chapter still on my skin. Randi had just ridden Pace saying "Tell me," and he had just handed over "Her stomach is soft" while privately keeping the truck for himself. So when Vee laughs with Kayla and Meg about a text that is "the least information a human being has ever sent me," I'm ahead of her, and it aches. I like her more here than I ever have: loud, easy, laughing "with her whole body," the girl the next table wants to join. Her happiness is real, and I know whose hands it's sitting in.
 
-**Vee.** I'm fond of her here. Her laugh makes the next table "want in," and she steals Kayla's fries. She tells the shirt story with real showmanship. What got me is what she edits out. In her telling the truck is all shivering and sirens. The shirt coming off and Pace's hand on her belly aren't there. She keeps those, the way Pace keeps what she gave him. I liked that she's protecting them. Her mother's voice is absent this whole chapter, which feels like a change. "Once. One time, the whole time" is a lovely, unembarrassed ache. The line about being undone by "a man asking me what I want for dinner" is the best thing in the chapter.
+What swept me up was her describing the want without knowing what it is. "He asks me first... And I'm the one who can't think straight, climbing the walls over a man asking me what I want for dinner." She's gripping her own arm near the shoulder, hot over a question about dinner. It's tender, it's a little erotic, and it's the chapter's best moment. The ache is that the thing she's praising, his asking and his waiting, is exactly what's being used on her. I can't tell yet whether that makes it false. Meg's "Sometimes they even are" is the only note of doubt, and Vee says it "didn't catch on anything."
 
-**Pace and Randi.** Pace is only reported here, but it stung that Vee's pride in him ("powerlifter. An actual one") is built on a man who is also, offstage, telling Randi how Vee smells. The last chapter was Randi riding him through Vee's gardenia and "her stomach is soft." Then she left. Now this innocent table is delighted that he "asks me first." I feel dread, not suspicion of Vee. The text invites his house at two o'clock, and I can't tell whose invitation it is. Randi told him "I want us," and she bolted afterward. Kayla's "He wants you for the afternoon" lands with a chill I'd call earned. The page doesn't say who is steering.
+I notice her edits. The story "was getting better in the telling," and she leaves out the shirt coming off. This is a different audience from Cassie. Cassie is gone from the scene entirely, and Kayla, the "athletic dorm" and the "fall thing" are all new to me. I feel the small drift away from Cassie again, and I don't like it. Vee is also performing herself for a table, which sits next to Randi's mirror smile without matching it.
 
-**Kayla and Meg.** Kayla is a delight, all curls and ransom-note outrage. Meg is dry and level, and her "Sometimes they even are [different]" is the only caution in the room. Vee lets it "go by," and "it didn't catch on anything." I noticed Cassie is missing. Vee's people are now the athletic-dorm table. This follows the quiet drift away from Cassie. I felt a small sorrow about it.
+Kayla and Meg are bright, quick sketches, and they work. Kayla is the fast, round-faced one who climbs the conversation, and Meg is the calm one who follows "the Pace situation in installments like her shows." Kayla's "He wants you for the afternoon. Bring a change of clothes" is funny, and it lands as dread because she's right and doesn't know what she's right about. Meg and Kayla trust Pace without having met him, which comforts me and bothers me.
 
-**Heat.** It's low, mostly anticipation. "Her heart was doing something quick and light and stupid" has a flutter in it. The charge comes from the unexplained door and from what I know is behind it. I wanted more body than gossip. The retelling is more charming than hot.
+Suspicion: the text earns it. "Would you come to my house Saturday. Two o'clock." is a polite invitation with the reason left off. It's bare compared with the man who always explains and asks. I can't say whether it's cold, or shy, or planned, and I'm leaving it open. I do suspect the plan more than I trust his gentleness, but only because the last chapter showed me Randi feeding on Vee's details.
 
-**Friction.** "Twelve days" is cute but slightly arranged. Vee says the one kiss was "a couple weeks ago," then twelve days, which is fine. "I told him flat out I don't kiss a man I've known two days" conflicts a little with the earlier kiss logic, though I may be misremembering it. The Kayla and Meg scene is standard dorm-girl banter, a bit stock. The ending also over-explains by having Kayla spell out "He wants you for the afternoon."
+Erotic charge is low and simmering. The heat is in Vee's body ("her thighs," her palms down her thighs, her heart "quick and light and stupid") and in the waiting. It builds without a touch, and it's good, but this is a breather after the last chapter.
 
-**Titles.** "What to Wear" is the practical question Vee can't answer, but it also recalls the russet dress she can't afford and the black dress that's "good enough." I suspect clothes are about to matter. It also hints at what's expected of her. It doesn't give anything away. The book title *With a Long Spoon* (the saying is about supping with the devil) and "A Polite Invitation" fit this chapter well. This is the invitation, and it's polite to the point of saying nothing. The ransom-note joke is almost the series' tagline. No cover tagline appeared in my packet.
+Friction: Vee recounts the rain, the cop and "twelve days" with a lot of exposition for a girl who hasn't been through a door. The two kisses also don't quite agree. The earlier chapter had her kissing him twice, and here it's "once." That could be her counting the real one. I'll let it lie. The "ransom note" joke is slightly over-polished.
 
-**Next.** Guess from here: the Saturday house visit is where the bench and Randi come in. I'm braced for Vee walking in tender and trusting. I want her to get her yes, not have it arranged. I'm very much pulled forward.
+The title, "What to Wear," pays off right away in Kayla's question. It also recolors the whole book: Vee dressed the cardigan over the better shirt, the russet dress she can't afford, and now Randi's "Tell me" is about how she smells. What she wears will be read by two people at once. The series title, "With a Long Spoon" (the proverb about supping with the devil), and the book title, "A Polite Invitation," are both fulfilled here by that blunt, courteous text. The cover shows no tagline. The volume title now promises a polite surface over something hungry, and I'm following it toward Saturday.
 
-**Cast present (in person):** Vee, Kayla, Meg. Theo appears briefly, crossing the room with a wave.
-**Mentioned only:** Pace, Danny, the campus cop, Cassie (not mentioned at all).
+Next I dread the door at two o'clock and whether the bench is behind it. I also want Vee to say what the siren cut off. Guess from here: Randi will be nearby, directly or by phone. I will keep reading.
 
-**Heat:** 1 — anticipation and flutter at the edges, nothing sustained.
-**Romance:** 2 — Vee's open, giddy devotion to Pace, though he's offstage.
+**Cast present (in person):** Vee, Kayla, Meg (Theo only glimpsed waving).
+**Mentioned only:** Pace, Danny (Meg's ex), Theo, a cop, Cassie (not named here).
+
+**Heat:** 1 — charge sits at the edges: Vee's body reacting to a text, the unspoken "for what."
+
+**Romance:** 2 — Vee's open, giddy devotion to Pace and her pride in him; it's one-sided here on the page.
 
 **Motifs & images:**
-- Repeat: Pace's shirt, folded on her pillow. His "asks me first" (ch8's "May I choose").
-- Repeat: six hours of writing. Powerlifting.
-- Repeat: Vee gripping her own arm.
-- First: golden dining-hall light.
-- First: the phone message as "ransom note."
+- Repeat: Pace's flannel/shirt "I kept it," "He didn't ask for it back" (ch10).
+- Repeat: "asks me first / what I want to order" (ch8's "May I choose").
+- Repeat: the powerlifter and six hours of writing (ch8).
+- Repeat: the cop and siren cutting off a kiss (ch10).
+- Repeat: Vee gripping her own arm, in the way she shrinks into herself.
+- First: gold light through windows, fading to "thin."
+- First: "bring a change of clothes."
 
-**Symbolism:** The unlocked door and the empty "for what" invite a threshold reading. Vee's edits to the story stand for her private self.
+**Symbolism:** The text as ransom note, or an invitation with the purpose removed. The orange light ending the scene, the day closing on the "afternoon" to come. Clothes as presentation, pointed at the door.
 
-**Characterization:** Vee deepens through her omissions. Kayla and Meg are vivid but light. Pace is seen only through Vee's eyes.
+**Characterization:** Vee deepens: giddy and self-aware, and she edits her stories for different listeners. Kayla and Meg are new and crisp, though a little functional. Pace is offstage and seen only through Vee's telling, which flatters him. Cassie is absent, and her absence is felt.
 
-**Pace — within the chapter:** Brisk and pleasant, with a slight lull in the middle. It earned its length.
+**Pace — within the chapter:** Brisk and funny; the dinner-table banter earns its length, and the text lands as a clean button.
 
-**Pace — chapter to chapter:** After a heated, uneasy Pace chapter, this is a deliberate cool-down with a hook. It's holding steady, and it's building toward Saturday.
+**Pace — chapter to chapter:** A deliberate cool-down after the heated Pace and Randi chapter. It builds the invitation tension, but a third reaction scene in a row from Vee's side is close to enough.

@@ -1,45 +1,41 @@
 # Cold read (grounded) — Swim Lanes
 
-*scene: scenes/swim-lanes.md · model: glm-5.3 · memory: consensus ck-ch010@92fbcef4cdbf (no window) · reader-protocol: v3-grounded-checkpoint*
+*scene: scenes/swim-lanes.md · model: glm-5.3 · memory: consensus ck-ch010@df70213441fd (no window) · reader-protocol: v3-grounded-checkpoint*
 
 ## Reader reaction
 
-save this for the packet read
+**The felt read.**
 
-The reaction needs to be written. Let me read through the chapter and produce the reader response.
+Well. That opening — "How was it?" she said, into his mouth, and did not leave room for the answer" — told me exactly what this chapter was going to be before I wanted to know it. Randi didn't come over to see Pace. She came over to *extract*, and she used her body as the crowbar. I felt the heat of it, honestly — the undressing written as one continuous interruption of hands, the slow settling-down-by-inches where "she meant him to watch" was genuinely sexy, her earned smile — and then she said "Tell me," and the temperature changed for me even as it rose. That's a strange thing to report but it's true: the chapter got *hotter* and *colder* at the same time. Pace narrating Vee's perfume, gardenia and musk and chlorine — his real memory of a real day, offered up while Randi is on top of him — was the most charged and the most disturbing passage in the book so far, because both of them are using Vee as fuel and neither of them is pretending otherwise.
 
-**Packet check:** All materials are inline; no packet id was given, so I return the reaction as my message.
+What landed hardest in my body: "Her stomach is soft. He did not say how he knew." That single held-back line did more to me than anything explicit in the chapter. Pace keeps the truck for himself — Vee's gift of her body stays *his*, private, a closed door honored even in the middle of this. And Randi clenches hard around him the instant he says it. She felt the weight of what he wasn't saying, I think, and it went through her. Then "I want us," torn out of her — and I don't know what that sentence means, and I like that I don't. *Us* as in Randi-and-Pace? *Us* as in her-and-Vee? *Us* as in all three? The page leaves it ajar and I'm leaving it ajar, but it went through me too.
 
----
+And then the leaving. This is the first chapter since the bench that made me genuinely ache, and it's the *afterward* that did it. She skips the part where she stays down on him — "That was the part of it she kept for herself" — she won't eat, won't stay, kisses him thoroughly at the door and goes. "He turned it over and it would not come out." Neither can I. Everything I know about Randi says the bench terrified her by reaching something real, and everything since has been her sealing herself behind the arranged smile. But tonight she's the one who *got* the overwhelming thing and fled — and Pace, who thought "she had come for it and got it, more than she could lie still under," lands on the explanation that flatters her, or at least spares them both. The image of him eating alone, twice, still hungry, is the loneliest thing this book has done.
 
-**Felt read:**
+Where's my trust? Pace's decency keeps passing every test the page sets — the withheld confidence, the "Stay" offered twice without pressure — and I keep waiting for the calculation I suspected back at the pointing game to surface, and it keeps *not* surfacing, or rather it surfaces as Randi's calculation, not his. My suspicion has fully migrated: Pace is the one being *used* in this chapter, and he half knows it, and stays anyway. Randi is the one I can't get a clean read on, which feels exactly right for her.
 
-This chapter knocked the wind out of me a little, and I mean that in both directions — as the hottest chapter so far, and as the saddest. The sex is the most explicit the book has been, and it's the first time Pace has carried the POV inside it. Being in his head while Randi performs is intimate in a way that undoes some of her armor: I finally saw her from the outside the way he sees her, the citrus perfume, the hands that "would not stay out of it," and it's genuinely hot. The buildup — her walking him backward out of the kitchen, the stripping where "every garment was an interruption" — worked on me completely. The slow descent onto him, "an inch, and a stop," her eyes on his: that's the most control she's ever kept during sex, and the most deliberately she's ever *given* a performance. It burned.
+Friction: very little. Maybe the teeniest thumb-on-scale in "too big for her, come down on him with nowhere else to go" — the narrator practically winks at the thing he's refusing to examine — but Pace's limited self-knowledge has been consistent enough that I read it as his voice, not the author's.
 
-And then "Tell me." That's the turn. The whole time she's riding him she's asking for Vee — gardenia and musk, the pool chlorine, and I felt that line "and subtly, underneath it, a hint of chlorine. Like a pool" land in my body. This is what ch1 established about her, the wanting she can only hold as a gift for Pace, now fully operational: she can't touch the desire herself, so she makes him narrate it while she takes it as fuel. When she says "Her stomach is soft" I actually gasped — because *Pace knows that from the truck*, from Vee pressing his hand to her belly, and the sentence "He did not say how he knew. That she had given him himself, in the truck with the rain coming down, and he kept it" is the quiet moral center of the chapter. He lies by omission here, but he lies in a way that protects Vee's private moment. That's the Pace I've been rooting for — his care for Vee is growing outside the game, and this chapter is the first time Randi's appetite and his attachment have visibly collided inside one bed.
+The title, "Swim Lanes" — the pool is Vee's place, her chlorine, and Pace smells it on her; lanes are what you stay in, side by side, never crossing. Randi and Vee are swimming in parallel toward the same man and don't know it; Randi heard the chlorine and accelerated in her own lane. That's my reading and I hold it loosely. The volume title, *A Polite Invitation* — book one of *With a Long Spoon* — reads truer every chapter: everyone is being invited somewhere politely, and the long spoon is what you sup with when you'd rather not share the bowl. I still don't know who's the devil.
 
-The ache is the ending. "She had never left after. Not once, since the first night." Randi bolted. And Pace's interpretation — "It was the want; she had come for it and got it, more than she could lie still under" — reads as the exact thing the book has taught me to distrust. He's doing what Randi taught him to do: taking her raw want at face value as sufficient. But the detail I can't shake is "that was the part of it she kept for herself, after" — the lying together, the loose drift on his chest. She skipped the part where she'd have to be held. She got what she came for — Vee, secondhand — and staying would have meant being seen in the afterglow of that fact. Her exit is a panic dressed as an appetite. And Pace standing in the open door watching the taillights, "something in his chest he had not been ready for, low and plain, that she had not wanted to stay" — for the first time I think Pace is in danger of real feeling here, and not just for Vee. He got what he wanted and it hurt.
-
-The fridge callback is perfect. He was standing at the open fridge when she arrived, and he ends the chapter back at it, eating alone, "still hungry after and made more." The hunger motif from ch8 (Vee "had not eaten since breakfast," the meal that "kept going down and down into something that had been empty a lot longer than since noon") now lands on Pace. Everyone in this book is starving. No one is fed at the same table.
-
-My trust question: I have no suspicion of Pace tonight — if anything he deepened. My watchfulness is all on Randi, and not as "is she a villain" but as ache: she had to flee tenderness, exactly like ch1's bathroom, and Pace doesn't fully know what he's holding. The title, "Swim Lanes," reads to me as: parallel lanes, everyone in their own water, nobody quite touching. Vee in the pool, Randi asking about the chlorine. The three of them swimming in their own lanes toward something that only exists if they can ever share the water. Volume title, *A Polite Invitation* — if the invitation is ever extended, this chapter shows me exactly how badly the hostess wants the guest.
-
-What I dread and want: I want Vee to keep her innocence of the arrangement a little longer — I dread the reveal and want it too. Next chapter I'd guess (guess only) we return to Vee, with the russet dress or the honor society induction — Pace holding Vee's confidence while Randi asks for it is a fuse burning.
+Next: I want the fallout of that leaving. I dread — and want — Vee's induction and the russet dress, because Pace now knows exactly what Vee can't afford, and this man buys furniture-grade solutions to problems he's told about once. Guess, marked as a guess: Randi will regret tonight, or rather she'll bury it, and Brooke is going to notice the crack before anyone else does.
 
 ---
 
-**Cast present (in person):** Pace, Randi. Mentioned only: Vee.
+**Cast present (in person):** Pace, Randi. Mentioned only: Vee (subject of the "tell me"), Christine-adjacent none, no one else named.
 
-**Heat:** 3 — the most explicit and most charged chapter yet; the wanting saturates it, and Randi's desire-for-Vee burns through Pace's narration of her.
+**Heat:** 3 — the whole chapter is the sex and its charge is double-loaded: physical peak at the inch-by-inch descent, emotional peak at "Tell me."
 
-**Romance:** 1 — raw want, not tenderness; the tenderness is precisely what gets refused at the door.
+**Romance:** 2 — real tenderness in Pace's "Stay," his held confidence, his ache at the door; but the act itself is fueled by a third person, which caps it.
 
-**Motifs & images:** Citrus perfume (repeat, ch4); deadbolt (repeat — and here she *unlocks* it to leave, reversal); eating/hunger (repeat, ch1 apple, ch8 dinner, ch10 sandwiches — now Pace eating alone, twice); the pool/chlorine (new — Vee's pool from ch7 entering Randi's bed); "Tell me" (new, the engine of the scene); the shared body-warmth of the house and Pace keeping Vee's truck secret (repeat of ch6 withholding).
+**Motifs & images:** the deadbolt turned by *Randi* at the start and turned back by her at the end (repeat, ch1/ch6 — and this time *she* unlocks it to leave); the cold-after pattern and the blanket at the foot of the bed (repeat, cashmere, ch1); "Tell me" as Randi's extraction, inverted from Pace's careful permissions; Vee's chlorine and gardenia (repeat: ch7 pool, ch5 gardenia-adjacent warmth); Pace's hunger, eating twice alone (new — mirrors Vee's emptiness being fed in ch8); the skipped after-sex closeness (inversion of ch1).
 
-**Symbolism:** The empty chair by the door he "set aside" — the flannel's absence, Vee's ghost already in the room. The fridge open at beginning and end — Pace's hunger that the person can't fill.
+**Symbolism:** Randi turning the deadbolt back herself on the way out — she unlocks his door and locks herself back into her own; the meal eaten alone as the communion she declined.
 
-**Characterization:** Randi deepens — her desire for Vee is now undeniable to Pace and almost to herself; her flight after is her ch1 panic replayed. Pace deepens — he protects Vee's private moment even while servicing Randi's fantasy, and his hurt at Randi's leaving is new and real. Nobody thin.
+**Characterization:** Pace deepens sharply — his loneliness is on the page for the first time, and his restraint now costs him something. Randi deepens too, but *away* from us: the first-night departure breaks her own pattern and the book doesn't explain it, which is the right choice. No one goes thin.
 
-**Pace — within the chapter:** Tight and earned; the sex scene is long but never slack because "Tell me" keeps re-aiming it. The coda at the door earns every word.
+**Pace — within the chapter:** superbly paced; the sex earns its length because the information-exchange *is* the sex, and the deflation afterward is given room to sting.
 
-**Pace — chapter to chapter:** Building hard — the triangle's three vertices have each now had a POV of wanting, and the tension of the unspoken arrangement is compounding.
+**Pace — chapter to chapter:** building. After two Vee-POV chapters, this POV swerve is the first time we see the triangle from the apex since ch6, and it moves all three lines at once. Momentum is strong.
+
+**Pace — chapter to chapter:** building — the plan's machinery is now visibly straining its operator, and the book feels one scene away from something breaking.

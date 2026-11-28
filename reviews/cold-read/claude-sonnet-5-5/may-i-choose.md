@@ -4,32 +4,38 @@
 
 ## Reader reaction
 
-Vee is the warmest thing in this book so far, and I'm afraid for her. This chapter let me sink into her pleasure, so the fear isn't free. The hunger carried me. She's starving, and she doesn't know she's been starving for longer than since noon. The bread arrives "blistered and steaming," and the bright sour dish "went down into the hollow and the hollow only opened wider." Then she stops watching herself eat, which she says is something "some part of her almost always was" doing. That's a tender image, and the apple scene with Randi is still in my head: thin slices, cut side up, a girl portioning her wants. Here the appetite is let off the leash, and it moved me. I like Vee's small rebellions too, like not hearing her mother in the froyo cup and the borrowed shoes. I also like her stopping the walk with her feet: "I don't kiss a man I've known a couple of days… But I'm making an exception." That yes is hers. He waits, leaves "the last inch where it was," and doesn't lean.
+I'm swept up, and I'm uneasy, and both come from the same thing: I know what Vee doesn't.
 
-My feelings about Pace are split, and the page earned that. In his own chapters he's careful and consent-minded. Here, through Vee's eyes, every kindness fits something I've already watched him plan. He told her "Don't answer tonight," and she reads it as respect. He sat her somewhere the staff know him. Vee notes that he always eats with his right hand, "some consistent rule." He asks "May I choose?", and she feels relief at handing the choice across. The chapter's own title is that sentence, and it means something different here than at the bench, where he chose everything for Randi. He ordered food in words she couldn't read, and she was "content for once not to know." I can't call it sinister, because it's so gentle and she's so happy. But I know he pointed her out on a path, so I read the whole evening with a second pair of eyes. He is still the same man who got a girl he knew only from a quad to a table. The unease isn't unearned. Nothing on the page contradicts his kindness, and that's what makes it creep.
+**Vee** is wonderfully alive on the page. The grin at the dark screen. The "I'd love to," pared down from longer drafts. The hunger she finally lets open: "It kept going down and down into something that had been empty a lot longer than since noon." This chapter let me love her on her own terms. The pool chapter showed the grief of her body, and this one shows her putting the watching-herself-eat down for a night. "She let him carry it. It hadn't occurred to her that she could." I melted there, and I wanted her to have the evening.
 
-The Randi cut-in mattered. Randi sat there at the coffee table gripping her cup, and now she's absent. Vee has no idea. When Cassie said "That's not a boy. That's a man," I felt dread. Cassie's "Goodbye, Vee" from the lecture hall still sits wrong with me, and Cassie is the only one who seems to see Pace's gaze clearly.
+**Pace** is still tender, and I still believe the tenderness. He doesn't fill her silences. He leaves the last inch of the kiss for her to close. He lets her rule stand without arguing. "May I choose?" is a lovely, consensual moment, and she says yes, please. But I read all of it with Randi's couch in my head. I know he laid out sliced apples for one girl and is now ordering a whole table for another. I know "Don't answer tonight" was patient craft. I know Randi sent Vee to his table, and that the "frozen yogurt" evening was told to Randi as a story. The warmth is real and the arrangement is real, and Vee only gets one of them. The line that chilled me was "she was already learning she could trust where he was taking her." He did nothing sinister on the page. I just feel the ground tilting under her. It's the book's trick, and it works on me.
 
-Erotic charge is low here: a simmer. His hands, the forearms, the mint in the shared kiss. The slow kiss is sweet more than hot. The wanting is real but gentle, and it works by anticipation, since I know what the bench and the bed hold.
+**Randi** is absent, but she's all over it. Vee's dress-up afternoon, the "Love you, girl" glow, and Cassie's "that's a man" all sit on her shadow. I felt her mostly as a hole in the evening. Cassie got a few good lines. Her "They will never know the love of a woman" in the pool chapter now reads as a small flag, and her quiet attention to Vee is the only unmanaged care in the book.
 
-Friction: some narration is a bit knowing. "He'd showered and shaved and dressed and come to get her, and the care ran past anything the room could see" over-tells. The food paragraphs are lovely but long, and a few "she let it not be there" repetitions pile up.
+**Swoon and heat:** the walk, the steam off the bread, and the drip of baba ghanoush licked off his hand ("She lost the thread of what he was saying") all landed. The kiss peaks it. Vee's "I don't kiss a man I've known a couple of days," then her feet refusing to go, then "I'm making an exception," is the best consent beat in the book so far, because the yes is hers and she pulls the leash taut herself. It's soft heat, not explicit. It's far gentler than the bench chapter, and it works as the slow-simmer counterpart to it.
 
-Titles: "May I Choose" is, for me, both his question at the menu and the whole book's question. Who chooses, and who thinks they do? "A Polite Invitation" fits this chapter's manners exactly, and "With a Long Spoon" suddenly sounds like a warning about sitting down to eat with someone. No tagline was supplied, so I have nothing to add there.
+**Friction:** a few places explain too much. "It was the old reflex, the part of her that always caught the thread" tells me what the beat had already shown. The "always the right hand, never the other" observation is an odd detail. It feels planted, and I can't tell what it's for. "Nine words, seven are food" is charming, though.
 
-Next, I want the call or the dinner Saturday, and I dread the moment Vee learns about Randi, or that she never does. Guess from here: Pace is steering toward the threesome without telling either of them.
+**Titles:** "May I Choose" first echoes Pace's "May I call you?" and then the menu. It recolors on reflection: who is choosing here? Randi pointed, Vee picked, and Pace ordered Vee's whole dinner. The question is gentle and also a little terrible. The series title, *With a Long Spoon*, plus the book's "A Polite Invitation," is starting to read as a warning about supping with something dangerous, and the politeness of this chapter fits. No tagline was supplied.
 
-**Cast present (in person):** Vee, Cassie, Pace, Christine (the restaurant owner). Mentioned only: Randi (absent), Vee's mother, the lecture professor.
+**Next:** I dread and crave the three of them in one room. A guess from here: Vee ends up in that bedroom, and the hunger he feeds will be used on her. I'm hooked.
 
-**Heat:** 1 — soft simmer: hands, forearms, a slow mint kiss; the want is real but the scene is not about it.
+**Cast present (in person):** Vee, Pace, Cassie (opening scene), Christine (restaurant). Mentioned only: Randi, Vee's mother (earlier voice), a professor.
 
-**Romance:** 3 — first kiss, her hand "resolving" in his, and a turn where she chooses him.
+**Heat:** 1 — slow, restrained wanting. It peaks in the kiss and in her noticing his hands.
 
-**Motifs & images:** Hunger and appetite (repeat: Randi's apple slices, "I'm hungry… I can't eat that"); Pace's right hand (first); mint tea in brass cages and mint in the kiss (new; tannin/wine earlier); "May I" (repeats "May I call you?"); doors and locks and "the thread" she catches; holding or letting go of control (repeats the bench).
+**Romance:** 2 — a real first date and a mutual, chosen first kiss. It's tender and clearly a turn, but still early.
 
-**Symbolism:** The menu in a language she can't read ("each soft sound a closed door") stands for being led into a world she can't parse. Water and the hollow in her stomach echo her emptiness. Both were invited by the page.
+**Motifs & images:**
+- Repeat: hunger and feeding (Randi's apple slices, now Vee's meal); hands (forearms, knuckles, the right hand); "Hi"/"Hi" greetings; the "don't answer" patience.
+- Repeat: "a key turning in a lock" from Randi's chapter, now answered by Vee's "exception."
+- Repeat: Vee's mother's voice, and Cassie's bunk.
+- New: steam from bread, mint tea in brass cages, Christine, the moonlit shadow of a tree.
 
-**Characterization:** Vee deepened and stayed consistent: caution, mother's voice, longing. Cassie is sharp, loyal and funny. Pace is flawless and a little opaque from outside. Randi is absent and goes unmentioned, which is itself pointed.
+**Symbolism:** the menu she can't read ("each soft sound a closed door") stands for trusting a guide into something she can't see.
 
-**Pace — within the chapter:** The text flowed well, with the dinner a little long but lulling by design. The kiss earned its length.
+**Characterization:** Vee deepened and warmed. Pace stayed consistent and is now more ambiguous to me. Cassie got just enough. Christine is a small, vivid sketch.
 
-**Pace — chapter to chapter:** After the pool chapter this holds the tempo and pays off Vee's thread, a gentle slowdown after the heat of the bench and the coffee shop. It builds dread quietly.
+**Pace — within the chapter:** the dinner section is long but earns its length as a dissolve. The kiss is well-timed.
+
+**Pace — chapter to chapter:** a calm after the earlier heat, and a deliberate tonal reset. It's building dread through sweetness.

@@ -1,31 +1,30 @@
-*capture-dag-v3-grounded · gate ch006 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 3a47d23877f3 · dated · memory grounded: facts none + raw ch001..ch005 · history ch001..ch005 · ledger no seed 127779aa891b · 2026-11-23*
+*capture-dag-v3-grounded · gate ch006 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 339fa64a4200 · dated · memory grounded: facts none + raw ch001..ch005 · history ch001..ch005 · ledger no seed aa5e9f01ac87 · 2026-11-28*
 
 REACTION
 
-Okay, that's the first chapter in a while that put its hand flat on my stomach. Randi in the convertible replaying the bench, cutting between "please" and Vee's red curls and the hug where her face went into Vee's chest, and then Vee's cardigan falling open in stats class. She's building a fantasy of handing Vee to Pace with her own hands under Vee's breasts. "Held up in Randi's two hands and turned to him. *Here.*" God. The want is so naked, and the cover story is so perfect, that it hurts. She arrives at his door wet from imagining herself delivering another woman, and she calls it "for him."
+Oh, now we're cooking. The drive is the whole first half: she's alone in the convertible, replaying the bench in her body, and the memory gets so physical she takes a curve too fast. Then it swerves, and the thing she's rehearsing for him is Vee, the hug, the cardigan, the freckles thinning out into the shadow. She's building a scene she wants him to watch. She's wet by the time she parks. I like that the book lets Randi want Vee in her own head before Pace gets near it. The "There you are" echoing across the two women in her mind, with the bench and the stats row braided together, is a very good move. That's the heat I was missing for three chapters.
 
-The couch scene is the best use of Pace so far, because it's the lie told by both of them at once. She says "Tell me" and he says "We got frozen yogurt," and she's using her breasts in his hands to get information about a girl she wants. The wine is great: dry tannin passed mouth to mouth, and he drinks none of it and can taste nothing else. He's turned on by her wanting, and he believes it's the game. Then he holds back the real thing, the embarrassing "nicest a person has been to me" line, because "it was hers." That's a flash of decency from him, and it's also a small act of possession. And "She's easy to listen to" is the moment Randi goes level and holds. He reads it as "a want too big for her face." He's actually right this time, and he still thinks it's for his benefit.
+The couch scene is the best use of the dramatic irony yet. She asks him to "Tell," and he gives her "She built a cup like nobody had ever told her when to stop," and I felt her body answer before her face did. Then the turn: "She's easy to listen to," and Randi goes level and still. Her smile arranges. She says "I already do" bright, then downs the rest of the wine. And Pace withholds the true thing Vee said, "it's hers," while he's farming Vee for Randi's appetite. He's the only one in the room being scrupulous and he's also the one running the machine. That's the thing I suspected in chapter 3, and it's sharper here.
 
-Fear check: this is dramatic irony at full tilt. Both of them are lit up about Vee, neither says it straight, and Vee is out there on a walk thinking someone was just nice to her. I'm also noticing Pace now has a secret kept from Randi, even if it's a kind one. That's a crack.
+Ending on him tasting nothing but the wine he never drank, from her mouth, is nice. It's a little tidy, but it works.
 
-Complaints: the opening runs long on repetitive flashback, and some of the over-explaining is back ("the wanting, held"). But I got heat after three dry chapters, and it was heat with a plot. Short last scene, but it works as a hook. I want the first Vee and Randi and Pace room, and I want to know what Randi does when Pace says "you'll like her" and she says "I already do."
+Complaints: the car stretch does some of the work twice. The memory fragments are hot but a bit long. And the narrator tells me "the wanting, held. It moved him" when I'd already seen it. It's also a short chapter, and the explicit part is mostly memory and a grind on a couch. I wanted more than that. But I'm back in the book and I want the next one now. Vee's first date with Pace should hit.
 
 GATE 6 — Tannin
 DECISION: CONTINUE
 CAPTURE: 8
 NEXT: 9
-HEAT: 3
+HEAT: 2
 ROMANCE: 2
 ALMOST-STOPPED: none
-WHY: Heat finally returns, and it carries the plot: Randi's want for Vee is feeding the couple's sex, and neither will say so. Pace withholding Vee's confession is the first crack in the pair.
+WHY: Randi wanting Vee in her own head, then going level at "She's easy to listen to," is exactly the charged jealousy I came for. The wine kiss is hot. It's short, a little tidy, and it narrates a beat I'd already felt.
 
 LEDGER
-+ LOVE: Randi's convertible fantasy of lifting Vee's breasts in her own hands and turning her to Pace, "Here." The want dressed as a gift.
-+ LOVE: The tannin kiss, the wine passed mouth to mouth while Pace drinks none of it.
-+ SUSPICION: Pace is starting to keep Vee's words for himself ("it was hers"), so the plan isn't as shared as he thinks.
-+ FEAR: Randi is using sex with Pace to extract Vee, and her want will keep surfacing until someone sees it for what it is.
-~ W5.4 SHIFTED: Not the Vee touch, but Randi arrives wet from picturing handing Vee over, so the touch will be a threesome.
-~ G5.5 FORGIVEN: Heat is back, with plot, so I'll let the quiet stretch go.
-~ G4.5 FADED: The no-heat stretch is over.
-~ L5.1 DEEPENED: Randi again goes still and holds a want too big for her face when Pace says Vee is easy to listen to.
-~ F5.2 DEEPENED: Randi is hurting more, but she's now channeling it into the game.
++ LOVE: Randi rehearsing the Vee scene on the drive, wet before she parks, wanting Vee in her own head before she can hand it to Pace.
++ LOVE: The wine kiss, and Pace tasting only the wine he never drank.
++ SUSPICION: Pace withholds Vee's "nicest a person has been to me" line as "hers," so he's rationing what he feeds Randi, which means he's managing her too.
++ FEAR: Randi's jealousy of Vee-with-Pace is going to flatten her, and she'll keep calling it a gift for him.
+~ W4.5 ANSWERED: The debrief finally happened, wine and all, and it hurt exactly as promised.
+~ W5.5 ANSWERED: Randi heard about the froyo date in his lap.
+~ S3.3 DEEPENED: Pace keeps choosing what to pass on and what to keep. It's gentle, and it's still curation.
+~ G3.4 SHIFTED: Over-explaining crept back in lines like "It moved him," but the chapter was tighter.

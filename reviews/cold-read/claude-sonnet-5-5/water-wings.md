@@ -4,38 +4,36 @@
 
 ## Reader reaction
 
+Everything came to me inline, so there's no packet id and no `write_output` call. This is the reaction itself.
+
 **Felt read**
 
-This is the first chapter that feels like Vee's own life, and I liked it a lot. After the heat and calculation of the Randi and Pace chapters, the pool is cold, plain and a relief. The navy suit "older than their friendship" and the "What man?" gag make Cassie vivid fast. Cassie wades to her ribs and says, "I'll be right here. Standing. Like a person." That moved me more than it should have. She's a friend who stays in the shallows and keeps her splash for when it's needed.
+This chapter is a breath of cold air after the last few, and I welcomed it. We're in Vee's body now, and for the first time I feel her as a person rather than as Randi's and Pace's target. The pool opening won me. Cassie fighting the suit ("Who designed this? What man?"), the bleacher catcalls, then "They will never know the love of a woman," kept low for Vee alone. I loved Cassie here. She's the friend who sees "her friend had gone off somewhere and come back with her face on wrong" and answers with a splash instead of a question. The fight in the shallows landed as pure tenderness.
 
-My feeling for Cassie has moved. Before, she was the flat, few-word girl who said "Goodbye, Vee" like a door closing. Now she reads as tender, quick and watchful. "They will never know the love of a woman" is a line that sits there with a small ache. I won't pin it down beyond what the page gives. It could be a joke, or it could be more.
+The underwater passage is the best thing in the chapter. "Nobody up there could see her. Nobody down here wanted anything." "The body that was such a problem stayed up on the deck with the rolled towel." That ache is quiet and real. She grieves a little for a body she loved before it became a problem, and I believe it. The one-piece from synchronized swimming, "when there'd been less of her to fill it", makes the same point.
 
-Vee deepened too. The underwater passage is the best thing here: the room switching off, "something in her chest that had stood at attention all afternoon quietly sat down," the scull, and the grief that her body was a problem while "the water was the one part of it that had never been taken." The sentence about the body staying up on the deck with the rolled towel, where it could wait, hurt. So did the green-and-white suit from sixteen that "gave her nowhere to hide." Her walk past the bleachers like an entrance, with the face put on, matches the cardigan buttoned to the throat and her mother's voice calling the girls "floozies."
+Now the dread, and it's earned by what I know and she doesn't. I watched Pace's approach in the coffee shop and I watched Randi's drive over. Vee reads Pace's oddness as depth: "folded into that chair like he'd measured it first." Everything she lists is true, and it's also exactly what a careful man would do. "Don't answer tonight" is the sharpest example. She asks "Who did that?" and I think I know, and the question is no comfort. It's a clever move because it leaves her turning it over. Her sweet, confused wondering what he does with his hands, in a towel on a wet bench, reads differently against the bench I saw him build. I wanted to warn her and I could only watch. I'm not suspicious of Vee's feelings, which feel honest. I'm uneasy for her.
 
-The splash fight is joyful, and Cassie doing it without changing expression is the funniest thing in the chapter. It's friendship doing what grief couldn't.
+Erotic charge is low and I think that's right. There's a simmer in the shower and towel section ("His hands, the knuckles thick on them… which was really not the place"), and the nearly bare heat of "the rest of her had kept the heat of the shower." It's shy, interior wanting. After the explicit Pace and Randi chapters it reads almost chaste, and the contrast is its own kind of charge. Her wanting is hers, unmanaged, before anyone has managed it.
 
-Then the shower and bench. Vee turns Pace over in her head: "Don't answer tonight." "Who did that?" She calls him odd, plain and not gorgeous, and wonders again about his hands. This is warm and slightly dizzy, and the wet curl she keeps winding around her finger is a nice nervous tell. The chapter doesn't tip into explicit sex, but the towel and "his hands, the knuckles thick on them" carry a real low simmer.
+Friction is small. A few spots over-explain ("That was the trouble with Vee's suit: it fit, and it gave her nowhere to hide"). The "tossers" bit and the chlorine and locker-room detail run slightly long. "Cassie did locker rooms like a fire drill" is good, though.
 
-My unease is all dramatic irony, and the text earned it. I know Pace pointed at her from a quad and sent Randi to collect her, and that Randi reported on the walk. Vee is filling the "odd" man's silences with charm. "Don't answer tonight" now reads to me as a man who knows exactly what a delay does. Vee thinks it's the nicest anyone has been to her. I ache for her and fear for her, and I can't tell yet whether Pace is warm, a manipulator, or both. I trust Cassie's instinct more than anyone's. The last image has her thumb hovering over the thread while the light goes to WALK and back. I want her to cross. I'm also holding a bad feeling.
+Titles: "Water Wings" is the buoyancy you're handed so you won't sink. The catcall "You won't need floaties with *those*" makes it sting as a joke about her body. It also fits the hovering, held-up feeling Pace gives her. The thumb hanging over the keys at the end is the moment before she lets herself be held up. The book title *With a Long Spoon* and the series name *A Polite Invitation* feel more pointed now. "May I call you?" and "Don't answer tonight" are polite invitations, and the long spoon is what you carry when you sup with something you don't trust. Nobody in Vee's world is carrying one. I can't say yet who needs it.
 
-Friction: little. The bleacher catcalls are a bit stock, and "Legs for days" is the expected line. The "he folded into that chair like he'd measured it first" repeats an observation from the coffee shop.
+Next, I'm guessing from here that she answers him. I dread that she does, and I want to keep reading to see how it goes. I also wonder where Randi is while Vee decides. Cassie seems to be the one who senses something, and I hope she's heard.
 
-**Titles:** "Water Wings" comes from the "floaties" jeer, and it lands as double. It's a crude joke about her breasts. It's also a buoyancy aid, and Cassie standing in the shallows is Vee's water wings. It might also point at the unsafe deep end Vee is swimming toward. Her heart "going as if she'd just pushed up off the bottom of the deep end" in an earlier chapter fits. The series title, "With a Long Spoon" (Book One, "A Polite Invitation"), now reads sharply. "A Polite Invitation" is Pace's "May I call you?" and "Don't answer tonight," and the long spoon is the old advice for supping with the devil. I'm suspicious on Vee's behalf, but that's mostly inference from the title and what I already know. The packet showed no tagline.
+**Cast present (in person):** Vee, Cassie (the lifeguard and bleacher guys are background). Mentioned only: Pace, Randi (not named this chapter), Vee's mother, the business major.
 
-**Next:** I expect Vee to say yes and go to dinner on Saturday. I'm dreading a scene where Pace is gentle and Vee is overwhelmed, with Randi watching. I want Cassie to stay in the shallows.
+**Heat:** 1 — soft, shy simmer in the shower and towel section; wanting is interior and unmanaged.
 
-**Cast present (in person):** Vee, Cassie. Pace is only remembered, and Randi isn't mentioned. The bleacher guys and the lifeguard are on the page but unnamed.
+**Romance:** 1 — Vee's growing pull toward Pace, reframed through her remembering him; Cassie's love is friendship.
 
-**Heat:** 1 — a low simmer in the towel and hands-memory, and the chapter isn't really about it.
+**Motifs & images:** Water, buoyancy and weightlessness (first). Hands and knuckles (repeat from the coffee shop). "May I" / polite asking (repeat). A curl wound round a finger, like the earlobe-rolling before (repeat gesture). Frozen yogurt text (repeat). The rolled towel as armor (first). "Goodbye" and "see you later" echo. The body as a problem (repeat).
 
-**Romance:** 2 — Vee's mounting infatuation, and Cassie's quiet devotion as a second current.
+**Symbolism:** Water as the one place the body is hers. The cold air and heat shed in the shower. The phone hovering over the crosswalk signal is a threshold.
 
-**Motifs & images:** The towel rolled tight (first sighting). Deep end versus shallow (first sighting, with an echo of "pushed up off the bottom of the deep end"). Vee buttoned up and covered, the pool-suit version of the cardigan and the mother's voice. The rule-breaking dessert (froyo, repeat). Pace's hands (repeat from the coffee shop). A phone left facedown or held unanswered (repeat). The held thumb at the crosswalk. Cassie's "Goodbye, Vee" is partly answered by this gentler Cassie. The stray curl wound around her finger is new.
+**Characterization:** Vee deepens a lot: humor, shame about her body, real research ambition. Cassie warm and consistent, and her protectiveness is shown rather than said. Pace stays offstage but is felt through Vee's idealizing list.
 
-**Symbolism:** The water as the one place her body was never taken. The shallow-end/deep-end stripe on the floor, and Cassie standing at her limit.
+**Pace — within the chapter:** Pool scene earns its length. The locker room reverie is a touch stretched but sets up the ending.
 
-**Characterization:** Cassie deepened a lot, Vee deepened, and Pace is only seen through Vee's rosy memory and goes unexamined.
-
-**Pace — within the chapter:** Well proportioned. The underwater passage earns its length, and the bench reverie runs slightly long.
-
-**Pace — chapter to chapter:** A deliberate cool-down after the heavy Randi and Pace run. It slows the momentum and also tightens the dread by returning to the target.
+**Pace — chapter to chapter:** A deliberate slow exhale after "Tannin." It changes POV and temperature and builds dread through Vee's innocence. Momentum holds.

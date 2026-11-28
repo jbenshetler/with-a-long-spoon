@@ -1,16 +1,16 @@
-*capture-dag-v3-grounded · gate ch005 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 2e6bcf769c7d · dated · memory grounded: facts none + raw ch001..ch004 · history ch001..ch004 · ledger no seed 1d99fbabd31a · 2026-11-22*
+*capture-dag-v3-grounded · gate ch005 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 086e3906abdc · dated · memory grounded: facts none + raw ch001..ch004 · history ch001..ch004 · ledger no seed 7467ca712e52 · 2026-11-28*
 
 REACTION
 
-Oh, that's good. That's the same coffee-shop afternoon from the other side of the table, and now I know what I was watching. Pace "happens" upon Vee, and it's a setup. Randi's hand keeps going to her cup, up and down with no sip, and Vee's brain helpfully supplies "she's bored." I screamed. The whole chapter is Vee being sincerely, happily mistaken. Cassie's "that cute guy in line is looking at you" is the one line I'd bet was planted. I'm not sure Cassie is in on it, but she has seen everything. "The way you'd look at somebody's great-aunt" — she named it without a flicker. I love her more every time she opens her mouth.
+Oh, there it is. Pace walks in, and I finally see him from the outside. Vee sees a pleasant, ordinary face, and the book makes it clear he isn't ordinary at all. The jacket said Randi steers Vee toward Pace, and here it is, done right in front of me. Randi gets her coffee cup in both hands, Randi texts for no reason, and Randi's cup goes up twice with no sip. Vee's brain helpfully supplies "she's bored." I got a lump in my throat for Randi, because she's sitting there engineering her own exclusion, and she's doing it beautifully.
 
-Pace is better than I expected, and that's the danger. The Euler's trick is lovely: he asks what her professor said, he hands back the pencil, he gives her the thing she already had. It's a seduction that is also a real kindness, and Vee half-notices it ("what he had done") and then the thought doesn't finish. That's the jacket's "every yes was freely given" sitting right there. And Randi, watching him charm the girl she wants, asks about Bessel's correction just to be spoken to. That small, helpless bid cut me. He answered her well and Vee noted he answered her "the way you'd answer anybody."
+The chapter shows its work well. The Euler's trick is the best thing in it. He asks what her professor said and gives the pencil back at the exact line where she can solve it herself. That's a seduction that happens to be real teaching, and it's why I believe Vee falls. "Pardon me" and "May I call you?" keep landing for her. The "may" bit is the first time Pace feels dangerous because he's *good*, not creepy. Cassie is still the sharpest person at the table with "great-aunt," and I'm still wary of her goodbye.
 
-The real kick: he's *playing* a stranger, asking "May I," giving the wrong coffee-leaving bit, and Randi even sells it after: "A man doesn't forget his coffee." She's engineering Vee's yes. And Vee does the Randi bit with her name. She's borrowing Randi's moves while Randi's being replaced in the room. Delicious.
+Randi's lines hurt: "He wants to see you naked," "You're not unsure." She pushes Vee out the door, and she sounds so light doing it. I love that she dropped the adjective bit for her own name. A single bare word. That's the tell.
 
-Complaints: zero heat except forearms and the lashes, which are a real simmer. A third low-heat chapter in a row, and I felt it. The prose also over-explains ("the question had room in it"), and the "she didn't know she was allowed" line could have stayed unsaid. The froyo scene is sweet, though it's close to a placard of "nicest anyone has been to me." Still, the tart holding up is a perfect final image.
+The froyo ending is sweet and a little creepy, because I know what's behind it. The tart-holding-up line is lovely. Vee not hearing her mother for the first time was a good small beat.
 
-I want the first real touch. I want Pace's actual hands on her, and I want to know what Randi does with her face tonight.
+No heat at all, though. That's the third chapter in a row without a hand on anyone, and I'm feeling it. The fear is that he's a little too perfect, and that the book is going to spend ten chapters on gentle charm. Give me the debrief in Pace's lap already.
 
 GATE 5 — Substitution
 DECISION: CONTINUE
@@ -18,16 +18,15 @@ CAPTURE: 7
 NEXT: 8
 HEAT: 1
 ROMANCE: 2
-ALMOST-STOPPED: "She hadn't known she was allowed." The book narrating its own tenderness at me, and with no heat, the patience was thinning.
-WHY: Watching the game run on Vee, with Randi's untouched coffee as the tell, is dramatic irony working hard, and Cassie keeps seeing clearly. But it's a third low-heat chapter, so the next one needs to deliver touch.
+ALMOST-STOPPED: "He rolled his cuffs back first, two easy turns each" — the long forearm-and-clothes inventory slowed things down.
+WHY: Randi quietly pushing the man she wants into her friend's arms is the chapter's real pull, and the Euler scene seduces by teaching. But it's another touchless chapter, and I need heat and the night debrief soon.
 
 LEDGER
-+ LOVE: Randi's lifted cup that never sips, and her Bessel's correction question, asking for one scrap of Pace's attention.
-+ FEAR: Randi is being edged out of her own game. Pace's attention is landing on Vee, and she's hurting where nobody can see it.
-+ SUSPICION: Cassie suspects the "chance" meeting. She keeps naming exactly what she sees.
-+ WAITING: The first real touch between Pace and Vee, and what Randi does with her face afterward.
-+ GRUDGE: Third quiet chapter in a row, and the narration keeps announcing its own tenderness ("she hadn't known she was allowed").
-~ F4.2 DEEPENED: Cassie is still beside Vee, but Vee's new bright life is already pulling at her. She is now watching it happen.
-~ F3.2 DEEPENED: Pace is warm and exact with Vee, and the engineered meeting is already working on her without her knowing.
-~ S4.4 FADED: The accent is a minor thread now, and I've let it go for the bigger game.
-~ G4.5 SHIFTED: The no-heat stretch is now a third chapter, though the dread is paying for it.
++ LOVE: Randi's bare one-word "Randi," with no adjective bit, and her cup going up twice with no sip.
++ LOVE: The Euler's moment, with Pace giving back the pencil at the exact line where Vee could finish alone.
++ FEAR: Pace is too good at this. His charm is real, which makes the plan harder to see and harder for Vee to get out of.
++ SUSPICION: The coffee left behind and the fast text are staged, and Randi is helping stage them.
++ WAITING: The night debrief in Pace's lap, with Randi hearing about the froyo date.
+~ W4.5 DEEPENED: Randi has now handed Vee over in person, so the debrief is going to hurt.
+~ S4.3 DEEPENED: Cassie reads Pace's look at Randi as "great-aunt," so she sees more than she says.
+~ F4.4 DEEPENED: I watched the grooming turn into Pace's actual courtship, with Randi pushing Vee toward the door.

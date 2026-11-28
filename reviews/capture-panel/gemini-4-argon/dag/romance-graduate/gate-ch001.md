@@ -1,31 +1,29 @@
-*capture-dag-v3-grounded · gate ch001 · gemini-4-argon · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 8642554b13cf · dated · memory grounded: facts none · history none · ledger no seed f9519cff5c66 · 2026-11-22*
+*capture-dag-v3-grounded · gate ch001 · gemini-4-argon · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 93e816807722 · dated · memory grounded: facts none · history none · ledger no seed f9519cff5c66 · 2026-11-28*
 
 REACTION
 
-Wait. Wait a second. *"There you are, Randi."*
+Holy shit. *"There you are, Randi."*
 
-I spent that entire scene—all the way from the front door to the orgasm on the bench—assuming I was reading about Vee! I read the blurb, I saw a twenty-one-year-old sorority girl walking into Pace's house, and my brain just slotted her in as the heroine. And then he says *Randi* and the floor just dropped out from under me. That was a genuinely brilliant trick, because he didn't even lie to me—just withheld the name until the exact moment he stripped her mask off. And suddenly the blurb makes chilling, devastating sense. *Why* did Randi and Pace start a game in bed? *Why* did they choose another girl? Because of *this* night. Because Pace got past "the face" and found the real Randi, and it terrified her so badly she went into the bathroom, locked the door, and decided *never again*. She's going to throw Vee at him as a human shield so she never has to be looked at like that again! Oh my god.
+I literally stopped breathing for a second when he said her name. I was *completely* convinced this was Vee—or actually, partway through, I was slightly confused about the timeline because the blurb made it sound like Randi steers Vee to Pace, and here they were already an established thing, and I was just rolling with it thinking we started *in media res* with Vee. And then he says *Randi*. What a move. Because now the entire jacket blurb just clicked into a completely different, terrifying shape in my head: Randi isn't just some bored glamorous puppet-master looking for a threesome or a thrill. Randi got cracked wide open on that bench, terrified herself because Pace actually *saw* her underneath the sorority armor, decided "never again" in the bathroom mirror, and—what?—is she going to bring Vee in as a human shield?! As a proxy so she can still get the heat and the intimacy through somebody else's body without ever having to be the one begging on the bench again?!
 
-Let me back up because my heart rate is actually up. First of all, the writing. Thank god. No throat-clearing, no three chapters of her walking around campus describing her major—first sentence, he takes the top off a spanking bench he built himself. And the prose is *clean*. It's observant and grown-up and doesn't try to show off, it just notices everything: the honeycrisp apple sliced thin with the cut sides up so she'll eat it faster, the Kentucky slipping into her voice on *"purpose,"* the mascara running *upward* toward her brows because she was upside down in the face cradle, the bottle cap pressed under her thumbnail to ground herself with sharp pain after. That detail with the bottle cap stopped my breath.
+Let me back up because my God, this chapter. This is *exactly* what I have been starving for and failing to find on KU for two years. The prose is so clean and unhurried and confident, and the heat is *unreal*. The kitchen scene with the honeycrisp apple—slicing it thin and putting the cut sides up because he noticed she eats them faster that way, watching her food-policing brain calculate if an apple is safe, and then the way the eating turns into teasing when she's straddling him and his hands keep stopping just short of her breasts. That had more actual erotic charge before anyone took a stitch of clothes off than whole chapters of standard BookTok dirty talk.
 
-And the heat. Jesus. The kitchen scene with the apple was already a 10/10 for me—her straddling him, the slow passes up her ribs, her forgetting to chew. And then the bench scene wasn't just mechanical tab-A-into-slot-B erotica, it was completely psychological. The way he recognized her "waiter voice" *please* and just stood up and said *"No. Not yet."* Because she was still playing the "wanted" script where she pouts and turns up the heat to stay in control. I have read so many BDSM/spanking scenes in romance that feel like a checklist of tropes, and this felt like watching someone actually get dismantled in real time. The fact that he stayed hard the whole night and didn't even touch himself because *"that's not what this night was for"*—where do I find this man, and also I am slightly terrified of him.
+And Pace. I am already so deep in for a man who builds his own furniture, leaves the lights up, notices the fine pale hairs the razor missed on the back of her calves, and takes off her heels with that kind of reverence. The pacing of the bench scene did to me what it was doing to her—just patient, observant, somatic, completely un-rushed. When he said "No. Not yet" because her *please* was still in her polite waiter-voice? My stomach dropped right through the floor.
 
-Because here's the thing: Pace thinks he just did something beautiful and healing. He's sitting on the bed thinking about how he learned his lesson from "Daphne" (who is Daphne?!) about respecting closed doors, so he politely waits outside the bathroom thinking he's giving her space to process. Meanwhile, behind that locked door, his Restraint is the exact thing letting her brick herself back up! He thinks they just got closer, and she just decided to lock him out forever. The tragedy of them lying there at the end—him warmly happy, thinking she's going to bring her hunger back to him, and her with that "low hum" like a key turning in a lock, plotting how to never be vulnerable again.
-
-I am completely hooked. This is *exact*.
+And then the turn at the end. That's what elevates this from a really, really hot BDSM scene into something I cannot put down. The detail of her pressing the sharp plastic edge of the water bottle cap under her thumbnail to ground herself with a pain *she* controls. The way she flinches when he calls her beautiful because she knows he's talking to the real her and not "the face." And Pace sitting on the bed thinking he's learned his lesson from "Daphne" (who is Daphne?!) about respecting a closed door, sitting there feeling so warm and tender and proud that he "found her hunger" and she'll bring it back to him—while on the other side of that door she's putting the mask back on with superglue and locking him out forever. The tragedy and the irony of him respecting her privacy at the exact moment she's using that privacy to disappear from him. I am floored. I'm texting my best friend about this book right now.
 
 GATE 1 — The Bench
 DECISION: CONTINUE
-CAPTURE: 9
+CAPTURE: 10
 NEXT: 10
 HEAT: 3
 ROMANCE: 2
 ALMOST-STOPPED: none
-WHY: It gave me explicit, psychologically dismantled heat *and* serious interiority in chapter one, plus that gut-punch reveal that this is Randi, not Vee, giving us the tragic origin story of the blurb's "game."
+WHY: This is the exact unicorn combination of genuinely perceptive, grown-up psychological interiority and scorching, patient explicitness I've been hunting for. The reveal that this is Randi, combined with the devastating disconnect between what Pace thinks just happened between them and what she just decided in the bathroom, has me completely hooked.
 
 LEDGER
-+ LOVE: Pace's patient, hyper-observant dominance—the thin apple slices with cut sides up, taking her heels off mid-scene, setting his own arousal aside because the night was for her.
-+ FEAR: Randi is going to recruit Vee specifically as a buffer/decoy so Pace never looks behind "the face" at the real Randi again.
-+ SUSPICION: Pace's lesson from "Daphne" about never pushing past a closed door is his fatal blind spot—by giving Randi polite space, he just let her seal herself off from him permanently.
-+ WAITING: Who Daphne was and what it cost Pace when he didn't respect her door.
-+ WAITING: Actually meeting Vee, and seeing how Randi turns this bathroom realization into the "game."
++ LOVE: Pace's patience and physical attentiveness—slicing the apple cut-side up, waiting out the "sorority voice" until she was actually present, and not making the night about his own orgasm.
++ FEAR: Pace's lesson from "Daphne" about never pushing past a closed door is going to blind him to the fact that Randi just permanently locked him out emotionally.
++ SUSPICION: The whole plot with Vee from the blurb is going to be Randi's way of keeping Pace fed and satisfied—and getting off on it vicariously—so she never has to be the one raw and seen on that bench again.
++ WAITING: To find out who Daphne is and what it cost Pace when he didn't respect her boundaries.
++ WAITING: To meet Vee and see how Randi sets this plan in motion after tonight.

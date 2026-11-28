@@ -1,36 +1,35 @@
 # Cold read (grounded) — Remembrance
 
-*scene: scenes/remembrance.md · model: claude-sonnet-5-5 · memory: consensus ck-ch010@92fbcef4cdbf + raw ch011..ch015 · reader-protocol: v3-grounded-checkpoint*
+*scene: scenes/remembrance.md · model: claude-sonnet-5-5 · memory: consensus ck-ch010@df70213441fd + raw ch011..ch015 · reader-protocol: v3-grounded-checkpoint*
 
 ## Reader reaction
 
-I'm not sure how I feel about Pace anymore, and this chapter is why. He is back at the center, and the book now lets me see how far he has gone into the plan. He's tender with Vee, but he also wants to be in the room when she comes for the first time with Randi's mouth on her, and he wants "to be the reason she was in the room." "And she would not know, until she did." That line chilled me. In the same chapter he keeps Saturday from Randi, "It was not his to hand across," and he snaps "Don't" when her teeth close on his shoulder. He's protective of Vee and of himself, and both sit beside a scheme built on her not knowing. I trust his tenderness and distrust his method. I can't make those two feelings cancel, and I think the book wants that.
+**Felt read**
 
-Randi is the one who ached for me. She is the first to say "It's her, isn't it," smiling a beat too long. She reads his silence. She goes still under him at the idea of telling Vee, then comes alive at "give it to her." She also asks "How are you going to tell her about us?", which sets the trap and the question together. It reads as a woman steering a man toward a plan that keeps her hidden from Vee, and from herself. The Kentucky comes up in "*me*" drawn long and soft, and I believe that moment. "She'll remember me." She stays after for the first time in two visits, then leaves anyway "so you can sleep." Her tenderness looks like retreat. I can't tell whether she is jealous, hungry, or protecting something. That is the unsettled part, and it's strong.
+This chapter turned something over in me. Pace is packing, and the dress sits under a sheet. Then Randi arrives, and in bed he is asked how he'll tell Vee. His answer, "I don't tell her," is the chapter's hinge, and I felt it land cold. The tenderness I'd built up for him from the measuring scene, the kneeling and the waiting for her eyes, now sits next to a man who decides, for pleasure, to withhold the truth from a girl who trusts him. He frames it as a gift: "You did not tell someone what a gift was." The page lets him believe it. It also lets me see that he wants to be "in the room." I don't think he's a villain. I think he's a man whose appetite and decency share one body, and the chapter doesn't blur that.
 
-The heat works, and it peaks in the sex scene. Her bare under the ivory slip, "Not tonight. I don't want you sweet... Like you're leaving," the bed creaking on the frame he built, the "unpolished" Randi he hadn't known. It's rough in a way her usual polish isn't. The charge is doubled because her wanting is bent around a third person who isn't there. The Vee fantasy is the hottest part for me: "a catch of disbelief at the top of it." It's also the most uneasy, because it's consent being planned around on Vee's behalf. I felt both at once and didn't want the page to resolve it. The opening, with the shirts rolled again and again, is quietly good. His memory of Vee's eyes opening and finding him already looking is the tenderest beat here.
+Randi is the one I ache for. She steers him, going still at "over dinner" and coming alive at "give it to her," and I saw the steering before he said he did. Then "Me... She'll remember me," with Kentucky all the way up in it, undid me. That is the unlooked-at want, spoken in the one voice she can't control. The teeth on his shoulder, his "Don't," harder than he's ever spoken to her, her flat face and quick "Of course. I wasn't thinking," all moved me. She cried, and she stayed, and then she left again, bright and managing. I trust her least and feel for her most.
 
-Friction: Randi's "Girl things" and "She told me. Got herself wet telling me, too" land as chilling, but I half-wished the text didn't gloss so neatly that this was Vee confiding in the booth. I knew from the last chapter that Randi cut her off. Pace doesn't ask what Randi knows, and I took that as his choice. The "Tell me" ritual repeats a beat I've now seen twice. The ending, "Dinner Friday?" and a one-word "Yes," is clean but a little schematic.
+Heat: the sex works, especially the first half. "Like you're leaving," the shirts going off the bed, nothing on under the slip, and the bed creaking on the frame he built. It peaks in the imagined Vee, "a catch of disbelief at the top of it," because the charge is mostly about someone absent. The Randi/Pace mechanics are fine but familiar, and the "Tell me" ritual is by now a pattern. What stuck is that he keeps Saturday back: "It was not his to hand across." He guards Vee's afternoon from Randi, then plans to keep Randi from Vee. His loyalties are crossing, and I can't tell where it lands.
 
-The title *Remembrance* puzzles me at first. The chapter points it at Randi's "she'll remember me" and "the first one," and at Pace storing Saturday to keep. Memory as a possession, kept or taken. I like how it bends. The book title *With a Long Spoon*, with "A Polite Invitation" as the book line, feels sharper now. Dinner Friday is a polite invitation, and the long spoon is the distance you keep from something you're feeding. Pace rehearses telling her plainly and decides not to, which makes the invitation a trap with good manners. The packet shows no tagline.
+Friction: Randi's line "Got herself wet telling me, too" is a small cruelty, and it quietly confirms she was reading Vee's body at lunch. The lunch scene, which I read just before this, shows Randi cutting Vee off at the moment of confession, and now I see how much she was hungry for it. "If Vee came to want Randi, it would be the best thing he had ever given either of them" is where the page's narration gets a little too neat about his motives. I held that loosely.
 
-I want Friday, and I dread it. My guess from here is that Vee will find the arrangement out, either from the plan or from a slip, and that the hurt will be about being managed, not about the sex. I also half-expect Pace's own attachment to cut against the plan, since he's keeping Vee's secrets from Randi.
+The title, "Remembrance," points at "She'll remember me." Vee will keep the first one for life, and Randi wants to be that memory. It also recolors the dress, the shirt, and the flannel as things Vee will keep. The book's line, "With a Long Spoon · A Polite Invitation," reads differently now. The spoon is for supping with the devil. The "polite invitation" is Friday's unsent "Dinner Friday?", an ask that holds the whole concealment inside it. The oyster yardage, "the part she did not know about," is a new, unexplained hook.
 
-**Cast present (in person):** Pace, Randi. Mentioned only: Vee, Daphne (not mentioned this chapter).
+I expect Friday to be both lovely and rotten. I dread the cost to Vee. I want Randi to be caught being honest once.
 
-**Heat:** 2 — sustained, rough, wanting-driven sex, charged by the third woman in it.
+**Cast present (in person):** Pace, Randi. Mentioned only: Vee, Daphne (not named here), the conference men.
 
-**Romance:** 2 — Randi stays and lies on him, and Pace feels it; the tenderness is real but curdled by the plan.
+**Heat:** 2 — sustained, urgent sex with Randi, and the imagined Vee-and-Randi image charges the peak.
 
-**Motifs & images:**
-- Repeat: the deadbolt turning over (ch1, ch6, Swim Lanes); the chair by the door with nothing on it; the car going down "careful on the gravel"; low music in the front rooms (Eurythmics now, after Steely Dan and Blondie); the cold chill and blanket after sex; "Tell me."
-- Repeat: Randi's cashmere; the bed he built. Citrus scent returns.
-- New: the shirts rolled and re-rolled; the teeth-bite and "Don't"; the silk under a sheet; the "clean shoulder" in the mirror.
+**Romance:** 1 — Randi staying on his chest is tender, but it is offset by concealment and the bite.
 
-**Symbolism:** The shirts rolled and re-rolled read as his restlessness and held-back feeling. The unfinished dress under a sheet reads as a gift in waiting, with the plan sitting beside it. The "clean" shoulder suggests marks he has been checking for, and the bite shows why. That is invited by the page.
+**Motifs & images:** The deadbolt (repeat). Her taillights down through the cut (repeat). The cashmere (repeat). The blanket after sex and the chill (repeat). "Tell me" (repeat). Vee's gardenia (from the earlier chapter). Rolling and banding shirts (new). A music cue, Eurythmics (new; Steely Dan and Blondie came earlier). The burgundy under the sheet and the oyster yardage (new). The bite and "Don't" (new). Her Kentucky voice (repeat).
 
-**Characterization:** Randi deepened most, because her steering and her sudden softness sit side by side. Pace deepened, and darkened. The line where he keeps Saturday from her coexists with the one where he wants to be the reason Vee is in the room, which is consistent for him. Vee is absent but present in both of them.
+**Symbolism:** The sheet over the dress echoes the table-top over the bench, with something hidden under a decent cover. The loose roll next to his tight one marks her disorder against his control.
 
-**Pace — within the chapter:** The packing frame is a little slow, but it pays off. The sex and the "how will you tell her" turn are well-timed. The end is brisk.
+**Characterization:** Pace deepens in an unflattering way, with his rationalization and his hardness. Randi deepens, and the Kentucky slip plus the bite make her the most interior person here. Vee is only present through others.
 
-**Pace — chapter to chapter:** After two long Vee-POV intimate chapters, this one pulls back to Pace and Randi and tightens the plot. It builds toward Friday without sagging.
+**Pace — within the chapter:** The first third is a slow, low-stakes pack, and it earns its place only through the dread. The sex and the question carry the weight. The ending is quiet and taut.
+
+**Pace — chapter to chapter:** Momentum is good. It turns from Vee's warm, cluttered days back to the conspiracy, and the stakes sharpen sharply.

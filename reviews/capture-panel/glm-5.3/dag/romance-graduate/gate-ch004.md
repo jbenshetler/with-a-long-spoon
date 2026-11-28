@@ -1,35 +1,32 @@
-*capture-dag-v3-grounded · gate ch004 · glm-5.3 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha aa8e98890450 · dated · memory grounded: facts none + raw ch001..ch003 · history ch001..ch003 · ledger no seed 80d97c57b05e · 2026-11-22*
+*capture-dag-v3-grounded · gate ch004 · glm-5.3 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 83b407374cd1 · dated · memory grounded: facts none + raw ch001..ch003 · history ch001..ch003 · ledger no seed 22945e5bffdd · 2026-11-28*
 
 REACTION
 
-Oh, this one hurt in a way I wasn't ready for. Three chapters watching the machinery from the inside — the bench, the mirror, the pointing game — and now the book turns the key and gives me Vee's POV, and I know exactly what she doesn't. That's the whole design of the chapter: dramatic irony as a weapon. When she writes the date at the top of the page so her hand has "somewhere to be," when she makes herself wait one full beat before saying yes to coffee — I'm watching a woman guard herself against being too much, too eager, and I know the eagerness was the point. She was chosen *for* it.
+That was the moment of watching the hunt succeed, told from inside the prey, and the prey is *happy*, and I feel sick, and I couldn't stop reading.
 
-The Chi Latte section is the best writing in the book so far, and it's all interiority. The "floozies" in her mother's voice, and then that long beat of looking that the word doesn't account for — the sprinter's stomach, the low waistband — and the thought she has to shut down with her mother's voice, "she had more than they had, and better, and she was the one covered to the collarbone, and she did not look at either fact straight." That's Vee in one paragraph: hunger and cover, hunger AND cover, both real at once. The cardigan as armor she doesn't let the room know is a choice. This is exactly the explicit-with-clothes-on interiority I'm here for.
+The POV switch is the whole point. Three chapters in Pace's head and Randi's head, watching the machinery from the operator's side — and now we're on the other side of it. And the horror is that there's no horror in it. Vee's chapter is *warm*. The best hour she's had in months. The lavender latte, the high table, "a total fox," and she goes home the long way, warm the whole way. Meanwhile I know the collision was choreographed, I watched it get choreographed, and this chapter has the nerve to make me enjoy it with her. The bit where she can't remember a single word Randi said — "the feeling was total and the transcript was blank" — that's the most quietly devastating thing the book has done, because that's how the face's whole world works: all charm, no record. Randi's accent! Vee invents a Swiss finishing school for her. The reader knows the esses are Kentucky. We *heard* Kentucky come out in bed. Vee is building Randi a past out of her own longing, and I had to put the Kindle down.
 
-The transcript-blank paragraph might be the most quietly devastating thing the book has done. "The leaning-in was the whole content, and the words it had been leaning toward had not stayed." That's what a crush on a charismatic person actually feels like — you come away drunk on the feeling with nothing you can repeat. And it's *engineered*: Randi'sKentucky accent hiding under "esses that run a half-beat long" — Vee has invented a Swiss finishing school for a girl from Kentucky. The reader knows the accent is Kentucky because we've been inside it. Vee builds her a better origin story because the truth — that Randi is performing — is unthinkable.
+Cassie. Cassie is my new favorite person in this book. "Goodbye, Vee." The flat, finished word, and she "let it stand. She didn't fix it." The book does not underline what Cassie is — but I've read enough to know a prophecy when a character says goodbye like it's permanent. Something passed over her face "brief, that Vee would not have been able to name" — I can name it. She saw it. Quiet people see everything, and Cassie clocked Randi in two minutes. I want Cassie to be right and I'm terrified of what being right costs.
 
-Cassie. I loved Cassie in forty lines. The flat "Cassie," the declined invitation, and "Goodbye, Vee" — the whole word, flat and finished. That's the book doing something: Cassie is the one person in Vee's life reading the situation correctly and she can't articulate it, so it comes out as a wrongness Vee smooths over. "It's coffee, weirdo." The one honest voice in the chapter, dismissed as weird. I want Cassie around; I want her to be right about whatever she senses.
+And the cardigan paragraph. "She had more than what they were wearing" — Vee's body is a fact she's keeping under wraps, literally, and her mother's voice riding on top of her own wanting. "Floozies," in her mother's voice, and the longer look underneath it that she doesn't examine. The book gave Vee an appetite before it gave her a plot. That's the blurb's "quietly starving," and now I see it's not just about Randi — she's starving on every channel: the covered body, the cardigan over the better shirt, the mother's voice closing the picture. When the bench comes for her, the book has been laying tracks since her mother's vocabulary.
 
-Also the blurb's lunches are arriving. Randi listening and "drawing her further open" — the transcript being blank isn't a flaw of the prose, it's the trap: Randi fills the space with warmth and Vee keeps nothing checkable. Nothing to tell Pace. Nothing to hold Randi to. Just the feeling.
-
-No heat at all this chapter and I didn't miss it. This is the counterweight chapter and it's the third quiet one by heat count, but it's not quiet in the way I'd skim — it's the first time we're inside the target, and the whole thing is charged with everything I know. My skin was crawling pleasantly the entire read.
+The craft of the seduction is exact — Randi's warmth *swinging* to Cassie "total, undimmed," the practiced bit about her name, the touch on the forearm, the hug with the hand flat between the shoulder blades — I could itemize the machinery now because I've watched it built. That's the genius and the cruelty of this structure. Chapter 3 let me enjoy the hunt; chapter 4 makes me feel the being hunted as warmth. I fell for Randi a little myself, and I knew better.
 
 GATE 4 — See You Later
 DECISION: CONTINUE
 CAPTURE: 8
 NEXT: 9
 HEAT: 0
-ROMANCE: 2
+ROMANCE: 1
 ALMOST-STOPPED: none
-WHY: Zero explicit content, but the POV flip to Vee made everything I learned in three chapters radioactive — the dramatic irony is doing the erotic work. Cassie's "goodbye" is my new worry-thread, and I need to see the lunches turn into confidences.
+WHY: Zero heat and it still gripped me — the dramatic irony of the Vee POV is doing all the work the bench was doing, and Cassie's "Goodbye" is the most ominous two words the book's produced. I need to see what the queen's "later" looks like.
 
 LEDGER
-+ FEAR: Vee is falling for the feeling of Randi, not the facts — a blank transcript means nothing she learns will ever be checkable against what Randi and Pace are actually doing
-+ LOVE: Cassie — the four-words-a-day roommate whose "goodbye" landed wrong; the honest voice in Vee's life
-+ GRUDGE: the book making Vee's mother's voice live in her head — the "nice girl" machinery that's going to make her easy to steer
-+ SUSPICION: Randi's accent is hiding — Vee clocked it as foreign and elegant; the Kentucky is buried behind performance, which means everything about Randi that Vee "knows" is set dressing
-+ WAITING: Pace's entrance — the collision game ends with Randi aiming Vee at him; "see you later" means the steering is coming
-~ F3.1 SHIFTED: Vee is being handled — now from inside her own head, and she's easier to take apart than I feared because she does half the covering herself
-~ L3.2 DEEPENED: Vee from the inside — the cardigan, the floozies, the transcript that wouldn't stay; worth the three-chapter wait
-~ W3.4 SHIFTED: the stats class has happened and the lunches have begun — Chi Latte was the first one
-~ S3.3 DEEPENED: Randi aimed the whole morning — the collision, "we should sit together," the seat on the aisle side putting Vee between her and Cassie; she's running the game exactly as I suspected
++ FEAR: Cassie's "Goodbye, Vee" — she saw in one class what I needed three chapters to learn; I'm afraid of what she saw and afraid for her if she says it
++ LOVE: Cassie — four words a day, flat and true, and the only person in Vee's life not charmed
++ SUSPICION: Randi's foreign-sounding accent that Vee files under "Switzerland" — it's the Kentucky in bed-voice, weaponized; she is fluent in seeming to come from further off than she is
++ WAITING: Randi's "see you later" — the calendar Vee can't see; when the "later" becomes the bench
+~ F3.1 DEEPENED: The hunt succeeded and the prey went home warm; Vee loves her predator and doesn't know there's a plan
+~ W3.3 DEEPENED: Vee's yes is arriving "fully formed, ahead of everything" — the first yes that costs her something is coming, and I can feel it being set up
+~ L2.2 SHIFTED: Brooke's file just became the thing I'm trusting Cassie to be wrong about
+~ F1.1 SHIFTED: Randi's mask is thriving on the plan — the face isn't cracking, it's performing, and Pace is now a co-author of the performance

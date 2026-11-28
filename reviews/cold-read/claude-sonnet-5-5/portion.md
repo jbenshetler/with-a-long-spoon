@@ -1,49 +1,47 @@
 # Cold read (grounded) — Portion
 
-*scene: scenes/portion.md · model: claude-sonnet-5-5 · memory: consensus ck-ch010@92fbcef4cdbf + raw ch011..ch017 · reader-protocol: v3-grounded-checkpoint*
+*scene: scenes/portion.md · model: claude-sonnet-5-5 · memory: consensus ck-ch010@df70213441fd + raw ch011..ch018 · reader-protocol: v3-grounded-checkpoint*
 
 ## Reader reaction
 
-Pace is the one I felt most for here, and Randi is the one I'm now worried about. This is a small chapter with a lot of pain in it.
+**Felt read**
 
-Pace cooks all afternoon, and the detail that undid me was "Hers was the small one, the one he sliced her apples into." The house smells of the pot, the wine is open an hour, and he's glad all the way down when he hears about Friday. He is happy for Vee, he's tender about it, and he's sure it's shared. It isn't. Randi's "It's wonderful. You shouldn't have" landed like a stranger's thanks, and he notices that she never says things like that to him. I ached for him not knowing where to put it.
+This one hurt, and I liked that it did. It's a quiet chapter, and it's the first time the book has put Randi on the outside. We stay with Pace, and he's the one who can't read her. I feel for him more than I expected. He cooked for hours in "the small one, the one he sliced her apples into," waited an hour, and got "It's wonderful" from a woman who "had never once told him a thing was wonderful." That praise reads as a door closing. When she says "How long, Pace?" and "It's selfish," her voice goes flat and her eyes are "level and sharp," and I felt the floor tilt. He hears jealousy over Friday. I think it's bigger than that, and I'm holding that as a guess.
 
-Randi is the chapter's center, and she's hard to watch. She drags the spoon along the top of the sauce and never eats. She presses the glass rim under her thumbnail, which echoes the bottle cap in chapter 1 and the water glass at lunch. Her voice goes flat: "She's not ready. Or you're not." "It's selfish, Pace." Her anger sounds like jealousy, but it's dressed up as impatience for the game. She wants Vee, and she wants Pace to have given up the weekend with Vee. She also can't say either thing. I believe that reading, but the page doesn't confirm it. She never says it, and I'm holding it a little open.
+The sex is the chapter's hottest and coldest beat at once. She skips the inch-and-stop, her eyes stay shut, and she never says "tell me." He lies under her, "whatever this was, it was not for him, and he gave it to her anyway." The charge is real, but it's the charge of watching someone use a body to avoid being seen. Then she goes straight off him. After last chapter's version, where she stayed and lay on his chest, the withdrawal lands hard. The untouched bowl with one line drawn through the sauce is the image I'll keep. It's a rationed appetite again, echoing the thin apple slices. She ate only the salad, the least of the meal.
 
-The sex is the chapter's sharpest turn. She skips the inch-and-stop and the eyes. She says no "tell me," and she rides him with her eyes shut. "whatever this was, it was not for him, and he gave it to her anyway." That line got me. It's charged, and I felt it as grief more than heat. The wanting is real, but it's aimed at someone who isn't there. Then she goes straight into the cashmere blanket, back turned. He thinks "it was the want... with an edge on it tonight." He's wrong, and I know it, and I can't tell him.
+Pace is the bigger shift for me. Last chapter I enjoyed his restraint, but here he says "She chooses it, Randi. Every step of it. Or it isn't anything," and I'm uneasy. I believe he means it. It also sits oddly beside the Tuesday scene, where he refused to hand Vee over to Randi's version of events and was shaping Friday for her. He knows the whole design and Vee doesn't. His principle of consent is real, and it's running on a missing fact. Vee has said yes to everything except the thing he hasn't told her. I trust his tenderness toward Randi. I distrust how thoroughly he's decided what Randi's silence means. He covers the bowl with a plate, and that small gesture got me. He's kind in exactly the way that can't reach her.
 
-He also does something that stung. "She chooses it, Randi. Every step of it. Or it isn't anything." He's right, and it's cruel to her in the way a correct answer can be. He doesn't know what he did, and he looks "back through the evening from the gravel forward" and finds nothing. The covered bowl in the fridge, "for her," is the most tender and most helpless image in the book so far.
+I feel for Randi too, and the page hasn't fixed what she wants. "Isn't it?" and "It's selfish" could be jealousy, impatience, a fear of the thing she set going, or something else. The pressed thumbnail on the glass rim is back. I read it as her hurting herself where nobody can see. I'm leaving the motive open.
 
-Trust and suspicion: I don't suspect Pace of anything new. I do feel dread for how this plan, which was Randi's condition, is eating her. I don't know whether she's jealous of Pace, of Vee, or of the whole arrangement. She still keeps her feelings walled off from Pace. The two scenes of her calm and the two of her cracked feel like the same woman.
+Friction: very little. The opening domestic detail is lush (the white sauce, the hand-sliced apples, *Violator*), and I'd say it earns its length because it makes the cold at the table colder. If anything, "She had said seven. At eight…" explains a little too much about his waiting. The last paragraph, "He did not know what he had done," is almost too clean a statement of his blindness, though it works.
 
-Erotic charge: low-moderate. The sex scene is short and bleak by design. It works as a wound, not as arousal. I wanted more of the old rhythm and felt its absence, which I think is the point.
+Titles: "Portion" is the chapter title, and it landed late and well. It's the bowl she won't finish, and the share of Vee each of them is claiming, "Friday to Sunday." It didn't give anything away beforehand. The volume title, *With a Long Spoon · A Polite Invitation*, has been quietly accumulating. A long spoon means dining with something you shouldn't get close to, and this is the first dinner where nobody eats. The polite invitation is wearing thin. I read the series line as promising feeding and appetite, and the book keeps proving it, with Famished, Fed, and now an untouched Portion. No cover tagline was supplied.
 
-Friction: Pace's interpretation is a little too neatly wrong ("it was the want... from somewhere"). He is good at reading people, so his blindness is partly the author's thumb. I'd also like a touch more Randi interiority. We get none, and the chapter holds back from her entirely, which works but frustrates me.
+Next, I dread whatever Randi does with this. I want her to say it out loud, and I doubt she will. I expect, as a guess, that she pushes toward the Vee reveal herself rather than wait for him.
 
-Titles: "Portion" is a very good fit. It's the small bowl, the one line drawn through the sauce, the thin apple slices from chapter 1, and Randi rationing herself. It also asks how much of Vee each of them is portioned, and how much "as long as she needs" is a portion of Pace. The volume title, "A Polite Invitation," sits in tension with this. Nothing here is polite; everyone is being polite and starving. The series title, "With a Long Spoon," I now read as the distance you keep from something dangerous or hungry. Here Randi holds the spoon and doesn't eat. I have no tagline in my packet.
+**Cast present (in person):** Pace, Randi. Mentioned only: Vee, Friday (Vee's night), the Saturday no-bag drive home.
 
-Next: I'm afraid of Randi forcing the pace on Vee, something past the kiss in the car. I'd guess (from here) that she either goes to Vee herself or breaks with Pace. I'm very much pulled forward.
+**Heat:** 2 — The shower tease and the fast, shut-eyed sex carry real charge, but it's wanting turned into avoidance.
 
-**Cast present (in person):** Pace, Randi. Mentioned only: Vee.
-
-**Heat:** 1 — one cold, hard, unsatisfying sex scene; the charge is grief and jealousy, not appetite.
-
-**Romance:** 1 — Pace's tenderness is real, but Randi withholds; the bond is strained.
+**Romance:** 1 — Pace's care is present, but the bond is strained and unseen by her.
 
 **Motifs & images:**
-- Deadbolt (repeat, ch1/6, and the chair by the door)
-- Steely Dan replaced with Depeche Mode (new music, small variation)
-- The small bowl, which recalls the apple slices (repeat)
-- Thumbnail pressed into a rim (repeat; bottle cap ch1, glass in the restaurant)
-- "I want us" and "tell me" (repeat; "tell me" is absent this time)
-- Cashmere blanket (repeat, ch1)
-- Pace pouring every glass (new)
-- Covered bowl in the fridge (new)
+- Repeat: the deadbolt is mentioned only as her bag on the chair by the door.
+- Repeat: the thumbnail pressed into the glass rim (the bottle-cap and water-glass habit).
+- Repeat: the small bowl he slices her apples into, and her rationed appetite.
+- Repeat: "tell me," absent for the first time.
+- Repeat: the cashmere blanket, and her chill after sex.
+- Repeat: Kentucky, in the "me" of the last chapter. Here the voice goes flat instead.
+- Repeat: Pace pouring every glass she drinks.
+- First: the line drawn through the sauce.
+- First: the plate covering the bowl in the fridge.
+- Music: *Violator*.
 
-**Symbolism:** The uneaten bowl stands for Randi's rationed appetite. The line drawn through the sauce stands for a gesture of want she can't complete.
+**Symbolism:** The uneaten portion stands for her appetite refused, and for Vee being divided up. The covered bowl suggests his care kept in reserve for someone who has left.
 
-**Characterization:** Pace deepens: kind, perceptive, and blind where it counts. Randi is stronger for being opaque here. Her voice has changed and she is losing her polish. Vee is absent and is only reported.
+**Characterization:** Randi deepens by withholding, and she's sharper and colder than before. Pace is consistent but a bit blinkered: gentle, exact, honest, and unable to see. Vee is absent, and her presence in both their minds is strong.
 
-**Pace — within the chapter:** Tight. The dinner scene earns its length. The sex is brisk, and that is right.
+**Pace — within the chapter:** Slow and deliberate. The cooking at the start earns the cold at the end. It's tight.
 
-**Pace — chapter to chapter:** After the long, warm Vee chapters, this tonal drop is welcome and pointed. It resets the stakes and shows the cost.
+**Pace — chapter to chapter:** After two warm, lush Vee chapters, this one tightens the screws and shifts the book's weight toward the Randi–Pace fault line. It builds well.

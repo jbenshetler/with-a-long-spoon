@@ -1,48 +1,39 @@
-*capture-dag-v3-grounded · gate ch019 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha bcc74f83552e · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 1 trimmed) + raw ch011..ch018 · history ch001..ch018 · ledger no seed 50c98f1955a1 · 2026-11-22*
+*capture-dag-v3-grounded · gate ch019 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha bcc74f83552e · dated · memory grounded: facts ck-ch010@consensus (audited, 1 non-fact sentence(s) dropped, 1 trimmed) + raw ch011..ch018 · history ch001..ch018 · ledger no seed 1cb8c6488908 · 2026-11-28*
 
-REACTION — I feel sick. An actual, cold, greasy dread sitting right at the base of my throat.
+REACTION
 
-This was the quietest chapter in five or six installments, and it felt like someone walked into a room with a sledgehammer and tapped the load-bearing pillar just hard enough to make the drywall powder down.
+*Oh, god.* The sound of the ice cracking under their feet. It was deafening.
 
-First of all, the food. The title is *Portion*, and it was an absolute masterclass in behavioral horror. He made a chicken stew—cream, wine, bread, potatoes, home-cooked warmth—and he served her in the small bowl. The bowl he slices her apples into. The bowl sized for a girl who portions her life out in teaspoons so her mother’s voice won't scream at her. And what does Randi do? She draws a single line through the top of the sauce with her spoon, calls it "wonderful"—the polite, dead, customer-service word she uses for strangers—and leaves it to congeal into skin. She eats the roughage. She eats the bitter leaves soaked in vinegar. She starves herself right in front of him, and he just sits there, confused, wondering why his home-cooked care isn't working like a spell anymore.
+This entire chapter felt like watching someone bleed out internally while sitting upright at a dining room table. Rivers writes the slow, sickening rot of an arrangement better than anyone on the shelf. In Chapter 18, we got Randi at brunch—dazzling, loose, drawling, dropping Pace’s name on the pavement like a live grenade. And now we get Sunday night in the kitchen, and every single millimeter of Randi’s armor is up, locked, and freezing cold.
 
-Because Friday happened.
+Look at the domestic violence of this dinner. Pace spending five hours simmering chicken and potatoes in cream, slicing bread, washing greens, pulling out the special small bowl he keeps for her apples... and she skims the spoon across the top of the sauce *once* and says, *"It's wonderful."* That line turned my stomach over. Because he’s right: she uses that voice for waiters, for sorority sisters, for the people she manages. She has never used it on him. It’s the death knell of intimacy. When a woman who used to cry on your chest starts treating you like a polite acquaintance at a charity gala, you are completely, irrevocably cooked.
 
-And the conversation across that table was terrifying. Randi didn't throw plates. She didn't scream. She laid her bare hands on the cloth and said: *"How long, Pace? How long are you going to take?"*
+And then she pours her own wine. That tiny physical beat—reaching across the table, taking the bottle by the neck, filling her own glass—cut deeper than a slap. He had poured every glass she’d ever drunk in that house. She severed the cord of his care right in front of his face.
 
-And Pace, in his towering, courtly, intellectual arrogance, says: *"As long as she needs. She's not ready."*
-*"She's not ready. Or you're not."*
-*"I want her to get there on her own."*
-*"On her own. With you."*
+And the argument!
+*"How long are you going to take?"*
+*"As long as she needs. She's not ready."*
+*"Or you're not."*
 
-FUCKING CHILLS.
+She gutted him! She saw right through his high-minded, gentlemanly rhetoric about pacing and consent and named the ugly, selfish truth: he is in heaven having Vee all to himself. He’s got her Friday to Sunday, cooking her fra diavolo, taking her virginity in the afternoon light, and he has zero incentive to bring Randi into that bed. Randi realizes she orchestrated her own replacement. She brought him a lavish, warm, uncurated woman to act as a buffer, and Pace fell for the buffer.
 
-Randi saw right through him! Pace dresses his seduction up in the language of pure consent, patient pacing, error-correcting codes, and giving gifts. He tells himself he is the noble guardian of Vee's agency: *"She chooses it, Randi. Every step of it. Or it isn't anything."* But Randi cuts straight to the bone: *"You've got her Friday to Sunday. You've got her all weekend, every weekend, and you're in no hurry, and I can't think why you would be. It's selfish, Pace."*
+And that sex scene on the bed was an absolute nightmare. Not a single drop of heat—just pure, punishing friction. No inch-by-inch teasing, no eyes open, no *"Tell me."* She didn't want the story anymore because the story is killing her. She fucked him like an appliance, used his body to get off, rolled over into her cashmere blanket, and turned her back to him.
 
-And she is *right*. It IS selfish! Pace is having his cake, eating it off the good china, and telling himself he’s just setting the table for a party three people are going to enjoy later. He took Vee’s first surrender, he spent three days pressing silk seams in the dark, he fed her fra diavolo at midnight, and he is luxuriating in being her singular savior—while Randi is left out in the cold, pacing the perimeter of their lives, watching them fall in love.
+She didn't leave this time. She stayed, and somehow that was a thousand times worse. She stayed just to show him that her back is a wall he can't breach.
 
-And then—the sex.
-
-God, that sex scene was awful in the most brilliant, heartbreaking way. It was the complete death of their intimacy. No game. No inch-by-inch descent. No eye contact. Her eyes were *shut*. And the detail that made my stomach drop into my shoes: *she did not say "tell me."*
-
-Every single time they have touched since Chapter 3, Randi has demanded sensory details of Vee like oxygen. *Tell me. Tell me.* Tonight? Silence. Total, shut-eyed, mechanical friction. She rode him like an exercise bike, dumped her climax onto his shoulder, rolled into her cashmere blanket, turned her back to him, and went to sleep.
-
-And poor, brilliant, stupid Pace stands in his kitchen looking at the congealed skin on her chicken stew, thinking: *I do not know what I have done.*
-
-He doesn't know because he thinks with his head, and Randi is bleeding out from her chest. She is realizing that she gave away the only man who ever saw her, to a girl who took his whole heart in seventeen days, and the game they built to protect her has completely locked her out. The tragedy is immense.
+And Pace—thick, arrogant, mathematical Pace—standing in the dark kitchen covering her untouched cold stew with a plate, wondering *"what he had done."* He has no idea that Randi already dropped his name to Vee at the curb. He has no idea the tripwire is already snapping. The tension is unbearable.
 
 GATE 19 — Portion
 DECISION: CONTINUE
-CAPTURE: 9
+CAPTURE: 10
 NEXT: 10
 HEAT: 1
-ROMANCE: 1
+ROMANCE: 0
 ALMOST-STOPPED: none
-WHY: The quiet psychological devastation of Randi refusing to eat, calling out Pace's comfortable hypocrisy, and fucking him with her eyes shut and her back turned was chillingly executed.
+WHY: The psychological disintegration of Pace and Randi's arrangement was agonizingly sharp; watching her use polite manners and silent, mechanical sex to shut him out completely was breathtaking.
 
 LEDGER
-+ FEAR: Pace’s stubborn insistence that his slow seduction of Vee is purely for her own good is blinding him to how deeply he is hurting and isolating Randi.
-+ LOVE: The horrifying, clinical detail of Randi pouring her own glass of wine—the first time she has ever poured a drink in his house.
-~ S3.2 DEEPENED: Pace defending his leisurely pace as respecting Vee’s agency proves he is entirely self-deluded about how much he is enjoying having Vee to himself.
-~ F11.1 DEEPENED: Randi shutting off the "tell me" ritual and turning her back on Pace confirms she has crossed from frantic jealousy into cold, defensive withdrawal.
-~ S18.1 SHIFTED: Randi slipping Pace's name at the curb wasn't just a slip; it was the pressure valve of her resentment hissing before this exact confrontation at dinner.
++ SUSPICION: Randi's growing resentment of Pace having Vee to himself is going to push her to make a move on Vee directly, cutting Pace out of the loop.
+~ F6.1 CONFIRMED: Pace is falling genuinely for Vee and prioritizing her pace over the threesome plan, leaving Randi freezing on the outside.
+~ S11.1 RESOLVED: Randi's realization that Pace is hoarding Vee has fully boiled over into open accusation ("It's selfish, Pace").
+~ F11.2 DEEPENED: Pace still has no idea how deeply Randi is spiraling or what she said to Vee at brunch, proving his emotional blindness is going to blow this wide open.

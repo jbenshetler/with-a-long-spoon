@@ -1,60 +1,40 @@
-*capture-dag-v3-grounded · gate ch020 · gpt-5.6-sol · romance-graduate · prompt-sha f302bdd10d12 · prose-sha e4438e352fd3 · dated · memory grounded: facts ck-ch010@consensus (audited, 7 non-fact sentence(s) dropped, 3 trimmed) + raw ch011..ch019 · history ch001..ch019 · ledger no seed 45967cd52922 · 2026-11-28*
+*capture-dag-v3-grounded · gate ch020 · gpt-5.6-sol · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 12cc1af83545 · dated · memory grounded: facts ck-ch010@consensus (audited, 1 non-fact sentence(s) dropped, 1 trimmed) + raw ch011..ch019 · history ch001..ch019 · ledger no seed 7e3a66131c5a · 2026-11-28*
 
-REACTION — Oh, she put herself inside Vee’s dress.
+REACTION — Oh, Randi. No.
 
-I was already in trouble when she walked into Pace’s office dressed like the exact fantasy of herself, let Stephen watch her cross the room, and turned a plot consultation into foreplay conducted entirely in deniable sentences. That was incandescent. “Most scenes just want a little restraint” nearly killed me. So did Pace finally finding the line that stopped *her*: the antagonist needs peril too. Pain before the climax. He understood the invitation, answered it in her own language, and sent her away knowing exactly what he intended to do with her that night.
+She finally said it. *Her.* Not us, not for Pace, not because he made a suggestion, not a threesome she is generously arranging for a man. Pace asks what the sorority girl cannot wait for, and the answer comes out before she can dress it: *Her.* Then, in the cold sun porch, Pace is asleep and not even present in the fantasy. Randi wants Vee’s mouth, Vee’s breasts in her hands, Vee kissing her back. She comes imagining Vee because she wants Vee. I have been waiting twenty chapters for that desire to belong to her.
 
-And I loved Stephen. The typing on the dark screen. The chair a few degrees from square. “Creative writing, even.” He knows enough to know he has witnessed something and is gentleman enough—or frightened enough—not to turn around fully. Bless him.
+And then she puts herself inside Vee’s dress without Vee’s knowledge, and I felt sick.
 
-But the office scene also showed me how far Randi has moved into possession. It is no longer *we are seducing Vee*. It is *the redhead she’s seducing*. Her heroine. Her plot. Her impatience. Pace notices the “I,” notices that Randi claimed a week ago she had never really kissed a woman, and saves the contradiction for tonight.
+The office scene was delicious before I understood where the chapter was taking me. Randi entering Pace’s professional world—one of the worlds she has kept completely separate from herself—dressed with such outrageous precision, then making him play the stranger while she turns an innocent story consultation into public foreplay? Yes. Absolutely. Stephen pretending to type on a dark screen nearly killed me. Pace getting caught without an answer at “the heroine’s ass is on the line” was even better. She came there to prove she could disrupt him in a room where he is ordinarily the wunderkind, and she succeeded.
 
-Except he never actually asks her.
+But even in the game, she lies. “A peck. On the cheek.” She has kissed Vee twice on the mouth, and the second time Vee met her and stayed. Pace notices the contradiction with what Randi said last week, but saves it for later because he thinks he has found another sexy mystery to tease out. He still does not know the plan has already moved without him. Randi is furious that he treats himself as Vee’s only path toward “us,” while concealing the strongest evidence that Vee has a path to Randi already.
 
-He questions her through the scene instead. How far has the sorority girl gone? A peck on the cheek. Randi lies to his face while naked, bound, and aroused, and he knows she is lying. “Further than I would think” lands like a blade. Then he asks whether the cuffs are requested, Randi says the fictional girl simply puts them on, and Pace says his version would ask.
+And “the heroine’s ass is on the line” is truer than either of them admits. Vee is the one at risk. Randi and Pace are having an elaborate, intelligent, consent-conscious scene about how to place Vee in bondage while Vee still does not know they are lovers. They can discuss whether the fictional redhead should be asked before cuffs go on her and somehow continue avoiding the question she actually needs to be asked: whether she wants any part of the arrangement they have been writing around her from the beginning.
 
-“Since when?”
+Pace saying, “In mine, she’d ask for it,” made me laugh once, bitterly. Since when, indeed. He asks at every immediate threshold and withholds the existence of the story. He gives Randi new cuffs with a soft, explicit choice; checks the fit; creates a new safeword because red is too entangled with the fantasy; shows her the release buckle; tests the wax on himself; puts the means of escape directly in her hand. This is meticulous care. Meanwhile Vee cannot free herself from a structure she cannot see.
 
-Oh, she knows. Somewhere underneath all the fantasy, she knows Pace and Randi have already crossed the line from preparing an experience for Vee into arranging Vee’s desire without her knowledge. That question was not about cuffs. It was Randi calling him on the moral story he tells himself: that every step is chosen, therefore the whole thing is clean. Since when do you care about asking before you put someone inside a scene she does not know she is in?
+I did love “Brooke” as the safeword. Of course Brooke means stop. It was funny, but it also gave Randi something new: a word belonging to the social authority that constrains her transformed into a word that gives her control. Pace asks her to say it for him, makes sure she can release herself, and then believes her when she keeps choosing the flame. That scene had the charge of the bench without the same collapse afterward. Randi lifts herself toward the wax. She says *Do it*. He admires her nerve aloud afterward instead of congratulating himself for uncovering a hidden self. That felt like a real correction between them.
 
-And Pace has no answer. He punishes the silence with wax instead.
+And the aftercare was beautiful. He anticipated the shaking, protected the cashmere from the wax instead of sacrificing the practical blanket she needs, traced both arms after the cuffs came off, praised the specific courage he had witnessed, gave her water, and removed every white coin in the order he placed it. She slept beside him. For one stretch of night, he saw her, cared for her, and she stayed.
 
-That scene was extremely hot. I cannot pretend otherwise. The custom cuffs, the buckle placed in her own hand, the new safeword chosen because Red belongs to something else tonight, the ridiculous little dinner candelabra—I was completely there. The wax gathering slowly while she watched was vicious. Her lifting herself toward the drops, asking for them, then describing Vee between each one braided pain and desire and jealousy together so tightly I could barely breathe.
+Then she woke, went into the cold, and made the whole thing horrifying.
 
-And “Brooke” as the stop word was perfect in the bleakest possible way. Of course Brooke stops everything. The woman who controls Randi’s social body becomes the word that can end what happens to her sexual body. Pace makes her say it, makes sure she can free herself, tests the buckle, and then gives her an experience in which helplessness is real enough to matter but never absolute. Locally, again, he is meticulous.
+The image of her on Vee’s pedestal got me first. Randi chooses the place where Vee stood taller under Pace’s gaze, bares herself to the empty room, and finally lets herself fantasize without converting Vee into an offering for him. That is the breakthrough I wanted. She imagines finding the way into Vee’s dress herself. Her hands on Vee. Vee’s blush under her fingers. Vee kissing her back. No *for him*. No *us*. Just want.
 
-But Vee is not local anymore. Vee is in every act between them.
+But she cannot leave the desire inside herself. She has to put it into the dress.
 
-Randi finally says it plainly: “Her.” She cannot wait for *her*. Then she immediately crawls back into the story, but I heard it. Pace heard it. Randi is not doing this for a friend, and she knows she is not acting. Her mouth, her blush, her breasts, her ass—Randi has studied Vee with the same exactness Pace has, except she still has not touched most of what she describes. Want has become observation sharpened by imagination.
+That strip of burgundy is now marked with Randi’s body and hidden between the outer silk and the oyster lining, directly under the crossed neckline, where it will lie against Vee without Vee ever knowing it is there. It is intimate, possessive, and such a violation that I went cold. Pace’s dress was already dangerously binding because it carries his labor and his gaze, but it was offered openly. Vee knew what the fitting required and said yes. Randi has secretly made the dress carry her sexual claim too. Vee will wear both lovers on her body while believing only one of them made it for her.
 
-And then the red bush.
+And Randi washes her hand. That mattered. This is not merely a dreamy impulse she fails to understand. She hides the strip carefully, smooths it flat, restores the sheet fold by fold, soaps away the evidence, and returns to bed. She knows it must not be discovered. She has turned the dress into another disguised piece of furniture: beautiful, purposeful, carrying a hidden sexual function that only Pace and Randi understand—except Pace does not even know this one.
 
-That chilled me. Not because Randi fantasized about it, but because Pace knows the answer. Randi invents the narrow strip, distinguishes it from herself, and Pace silently holds the actual body of the woman they are discussing. He has seen Vee naked. He has put his mouth on her. Randi is forced to imagine what Pace already knows, and that unequal knowledge is now erotic material he controls. She wants Vee badly enough to describe her into the room, while Pace can privately correct the details.
+The bench conceals what it is under a tabletop. The dress now conceals what Randi did between burgundy and oyster. Vee keeps walking into objects these two have built around her without being allowed to know what they contain.
 
-The sex itself was ferocious. “If you want to get there, you’d better get there before I do” should have annoyed me in another book, but here it belonged to the afternoon she had spent edging him and the bound, competitive way Randi takes pleasure. She cannot use her hands, so she uses everything else and makes herself come first. Completely her.
+And I cannot forgive the thought that Vee may wear that dress to the induction while Randi skips the ceremony. Vee invited her into that public moment and Randi said the house expected her elsewhere. Now Randi may be absent in person while secretly pressed against Vee’s skin. That is the most Randi solution imaginable: she cannot occupy an honest place in Vee’s life, so she inserts herself invisibly into the garment Vee will wear to be seen.
 
-Then the aftercare was beautiful enough to hurt. Pace had prepared for the shaking. He praises her nerve rather than merely her endurance, tells her exactly what he admired, gives her water, removes every piece of wax in the order it went on, and shows her the pieces. That is intimate, attentive, grown-up care. He understands that what she needs after pain is not to be told she was good at pleasing him, but to have her own courage reflected back to her.
+Even the final cold hand frightened me. Pace turns instinctively into it because he thinks she has merely come back from somewhere in his house. He does not know she has altered his gift. He has spent the book deciding what Vee should receive without telling her; now Randi has done the same thing to him. The concealment is multiplying inside the concealment.
 
-And still he does not ask about the kisses.
-
-Then Randi wakes alone and goes to the dress.
-
-I felt the wrongness before she touched it. The cold porch, the covered shapes, Vee’s body already present in the burgundy even though Vee is nowhere near the house. Randi sits on Vee’s pedestal half-naked, masturbates with a scrap of Vee’s silk, imagines undressing her, imagines her breasts and mouth and blush, bites the towel when she comes—and honestly, until that point, I was with her. It was obsessive and private and a little frightening, but it was hers. She was finally wanting Vee without pretending the desire was Pace’s gift.
-
-Then she wiped herself onto the silk and hid it inside the bodice.
-
-No.
-
-That is not a romantic secret. That is not a talisman. That is not Randi finally admitting she wants Vee. She put her sexual fluids into a garment Vee will wear against her body without knowing. She inserted herself physically into one of Pace’s most loving gifts and ensured Vee will carry her under the dress before Vee has consented to anything with her or even understood that the kisses were desire.
-
-It is a violation, and the secrecy is the point. Randi carefully hides the strip between burgundy and lining, smooths it flat, restores the sheet fold by fold, washes the evidence from her hands, and returns to Pace’s bed. She knows perfectly well this is something neither of them would permit if they could see it. This is not hidden because she is ashamed of wanting. It is hidden because the act depends on Vee not knowing.
-
-I came closer to stopping there than I have anywhere in this book. Not because the book has failed to understand what happened—I think it understands exactly—but because I love Vee, and the dress mattered. Pace took a desire she had surrendered and made it fit her actual body. Randi has now turned that gift into a secret sexual claim. When Vee wears it to be honored for her own work, Randi will be touching her without permission from inside the dress.
-
-And the oyster silk is settled: lining. I had feared some intimate surprise Pace intended her to wear. Instead it is the protective layer between Vee’s skin and the dress, and Randi deliberately breaches it. The thing meant to make the garment comfortable becomes the hiding place.
-
-Then she leaves again. Pace wakes to cold, soap-clean hands and accepts “the house expects me.” He offers coffee; she says next time; he walks her to the car; he returns to a cool bed. The old wound remains completely intact beneath the spectacular sex and exquisite aftercare. She can surrender her body to him, sleep beside him briefly, and still cannot stay for morning. Worse, she has just made a secret sexual act involving Vee that Pace does not know exists. Every side of this triangle now has private intimacy the third person cannot see.
-
-At one in the morning I would be texting: Randi roleplayed seducing Vee while Pace dripped wax onto her, lied when he asked how far she had already gone, then masturbated on Vee’s dress silk and hid the marked strip inside the lining. I was ferociously turned on and then genuinely horrified. Somebody needs to find that strip before Vee puts the dress on.
+I am still completely caught, but this is the first time my urgency feels less like delicious dread and more like: somebody has to stop them before Vee puts that dress on. Randi finally owns wanting her, and the first private act she takes from that ownership is to mark Vee’s clothing in secret. That is not liberation. It is appetite becoming entitlement the instant nobody is watching.
 
 GATE 20 — Colors
 DECISION: CONTINUE
@@ -62,16 +42,17 @@ CAPTURE: 10
 NEXT: 10
 HEAT: 3
 ROMANCE: 3
-ALMOST-STOPPED: “She lifted the open waist of the bodice in one hand, careful of the pins, and slid the strip up inside it, between the burgundy and the pale lining”
-WHY: The office game, wax, and aftercare were intensely charged and intimate, but Randi hiding her fluids inside Vee’s dress crossed from secret desire into a physical violation. I am reading on because the book appears to know how grave that act is, and I urgently need it discovered rather than romanticized.
+ALMOST-STOPPED: “She lifted the open waist of the bodice in one hand, careful of the pins, and slid the strip up inside it”
+WHY: Randi finally wanted Vee wholly in her own name, without making the desire a gift for Pace—but then she secretly placed the sexual evidence of that want inside Vee’s dress. The wax scene gave Randi and Pace a real turn in trust and aftercare; the altered dress turned that intimacy into an undisclosed claim on Vee’s body.
 
 LEDGER
-+ GRUDGE: Randi secretly marked the silk and hid it inside Vee’s dress, turning a gift made for Vee’s body into nonconsensual sexual contact she cannot see.
-+ FEAR: Vee will wear the marked dress to her induction and experience Randi’s hidden presence as part of one of her proudest public moments without ever knowing.
-+ WAITING: Someone finding the concealed strip before the dress reaches Vee—or Randi being forced to admit exactly what she put there and why.
-~ W15.3 DEEPENED: Randi finally admitted “Her” when asked what she cannot wait for, but still lied to Pace that the kisses were only a peck on the cheek.
-~ G16.1 DEEPENED: Pace recognizes Randi’s lie and exposes the consent problem with “in mine, she’d ask,” yet still keeps Vee inside their erotic fiction instead of telling her the truth.
-~ S16.3 CONFIRMED: The oyster silk is the dress lining; Randi used the hidden space between lining and burgundy to conceal the marked strip.
-~ W16.4 DEEPENED: Pace knows Randi has gone further with Vee than she admits and directly tests the lie, but he still does not make her confess the kisses.
-~ F18.1 DEEPENED: Randi is no longer merely urging Pace to accelerate; she is actively planning how to get Vee tied up and has secretly inserted herself into the dress Vee will wear.
-~ W18.3 DEEPENED: Randi’s knowledge of the bench has become part of an explicit fantasy about binding Vee, while Vee still has no idea why her friend understands Pace’s methods.
+~ F2.2 SHIFTED: Randi finally said “Her” and imagined Vee entirely for herself, with Pace absent—but she still hid that desire inside a story about doing it for him and acted on it through a secret claim Vee cannot consent to.
+~ W4.4 DEEPENED: Vee has already knowingly met Randi’s mouth, while Randi now imagines Vee kissing her back and touching her; Randi recognizes the desire fully, but Vee still has no language for her side of it.
+~ G3.2 DEEPENED: Randi and Pace debated whether the fictional redhead should be asked before being cuffed while continuing to deny the real Vee the information needed to choose the story they are placing her inside.
+~ F14.2 DEEPENED: The dress that embodied Pace’s healing gaze now secretly contains Randi’s sexual marking, so Vee’s eventual discovery could contaminate not only the fitting but the garment meant to display her reclaimed body.
+~ F16.2 DEEPENED: Randi and Pace are now explicitly rehearsing Vee’s bondage and first experience with a woman as erotic material while Vee remains unaware that either scene is being planned.
+~ W19.3 DEEPENED: Randi again withheld both kisses from Pace and still has not told Vee the truth; instead she secretly inserted herself into Pace’s gift, making concealment the shape of her claim on both relationships.
++ GRUDGE: Randi masturbated with Vee’s dress silk, hid the marked strip inside the bodice against the lining, washed away the evidence, and restored the cover so Vee will wear her sexual claim unknowingly.
++ FEAR: Vee will wear the burgundy dress at her induction believing it represents Pace seeing and honoring her, while Randi is secretly against her body and absent from the public moment Vee asked her to share.
++ SUSPICION: Hiding the strip beneath the crossed neckline is Randi’s private answer to being excluded from Pace and Vee’s intimacy—a way to make herself the unseen third person touching Vee when the dress is worn.
++ WAITING: I need Pace to discover what Randi put inside the dress before Vee wears it, and I need him to understand that Randi’s independent route to Vee has already included two real kisses.

@@ -1,40 +1,46 @@
-*capture-dag-v3-grounded · gate ch022 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 213ef9d504f8 · dated · memory grounded: facts ck-ch020@consensus (audited, 2 non-fact sentence(s) dropped, 0 trimmed) · history ch001..ch020 · ledger no seed a9f4a7a78d9e · 2026-11-22*
+*capture-dag-v3-grounded · gate ch022 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 77acb2ac6880 · dated · memory grounded: facts ck-ch020@consensus (audited, 5 non-fact sentence(s) dropped, 1 trimmed) + raw ch021..ch021 · history ch001..ch021 · ledger no seed 0ab887b6a25d · 2026-11-28*
 
-REACTION — Oh god, my stomach is in absolute, free-fall knots. The psychological ache of this chapter was so quiet and so completely devastating.
+REACTION
 
-First of all, the lecture hall scene. Simpson’s paradox: *each year on its own, the first man is the better hitter; put the two years together and the second man is. Same numbers. Nobody touched one of them.* What an incredible, devastating thematic gut-punch. That is this entire book! In isolation, every single thing happening to Vee looks like pure, unadulterated grace. A handsome mathematician making her a bespoke silk gown. A glamorous sorority girl taking her out for shoes, laughing until they cry in the aisles, kneeling on the floor to buckle her heel. Look at each piece on its own and it’s the best year of her life. Put them together—zoom out to the truth that they picked her out of a dining hall line to put her on a spanking bench—and the entire reality flips on its head.
+I am sitting here with absolute chills. My chest feels completely hollowed out. Rivers is an evil genius, and this chapter was an absolute masterclass in psychological tightening.
 
-And Cassie! God, Cassie breaks my heart. Sitting there in her two-winter fleece, completely ignoring the stats board, just watching Vee’s face to see if her friend is okay. Cassie doesn't give a damn about silk or heels; she just wants to know if Vee is safe, and the second Vee says *“Oh, yes,”* Cassie picks her highlighter back up and lets her go. It’s so pure, so real, and such a tragic contrast to what Randi is doing.
+First of all, that lecture scene. The way Rivers uses the stats lecture—*Simpson's paradox*—is devastating. "Each year on its own, the first man is the better hitter. Put the two years together and the second man is. Same numbers. Nobody touched one of them." The book is literally announcing its own architecture! Look at Vee sitting between her two worlds: Cassie on one side, who doesn't give a damn about dresses or status, who just watches Vee's face to see if she was safe and loved, whose love is utterly uncurated and unconditional. And Randi on the other side, dazzling, predatory, leaning in with "sluts" and wrist-grabs, already turning Vee into a project, already engineering Saturday. Vee thinks she's just a lucky girl with two great friends, and she is totally blind to the fact that one friend is an anchor and the other is a tidal wave.
 
-Because Randi... Jesus, Randi. The shoe shopping.
+And the shoes! I *knew* the shoes were going to be the way in. But god, the execution of the shopping trip made my stomach ache.
 
-Watching them in the discount store was so genuinely fun—the yeti joke, Randi clumping around in six-inch rhinestone platforms, the real laugh that costs her something to give. For a second, you see the version of them that could have just been friends, two girls being silly on a Saturday. But then Randi sees the tan shoe. The sensible shoe. The shoe of a girl who lives within her means and plans to wear things twice. And Randi can’t have that. Randi has to push her into the boutique where shoes sit on bleached wood blocks with no prices.
+Watching them in the discount store was so painfully brilliant because that’s where they genuinely connected. The silliness! The yeti shoe! Randi putting on the six-inch rhinestone monstrosities and deadpanning "Do these go with burgundy?" and Vee flapping the broken sandal at her—that was real. Randi wasn't just performing; she was having the kind of unbuttoned, ridiculous, gut-busting laugh that her pastel sorority life has completely starved her of. For ten minutes, they were just two goofy girls in a clearance aisle.
 
-And that scene on the floor of the boutique.
+Which is precisely what makes Randi's pivot so lethal.
 
-Randi kneeling. Taking Vee’s bare foot onto her knee. And then stopping. Running her thumb across that frosted plum polish—*the polish Vee bought for Pace.* Randi touching the exact mark of Vee’s preparation for Pace’s bed, feeling the ripple go all the way up Vee’s spine until Vee literally has to grab Randi’s shoulder to keep from tipping over—god, the erotic charge in that tiny, silent gesture was scorching. It was intimate, territorial, and completely loaded.
+The second she hears "size seven," the trap snaps back into place: *"God help us both, it's practically a marriage."* And then she shepherds Vee out of the bargain store where Vee has agency, and straight into her own gilded, dove-gray, lacquer-and-brass panopticon.
 
-And then the register. My god, my chest physically hurt for Vee.
+And THAT SCENE ON THE FLOOR.
+Jesus Christ. Randi going down on one knee in front of Vee. Taking Vee’s foot in both hands, turning it to the light, stroking the frosted plum polish on the big toe...
+*“Mm,” Randi said.*
 
-Pulling out the emergency credit card. The card with nothing under it. Spending money she doesn't have on four-inch black straps because she convinced herself *it’s what the dress is owed.* The sheer, predatory violence of class disparity! Randi buying loafers that cost multiple times Vee's entire emergency limit, not even looking at the receipt, wearing them right out of the store—while Vee is clutching her box to her chest with both arms like a life preserver because she just financially jumped off a cliff to keep up with the world these two people are dangling in front of her.
+I stopped breathing. The floor tilted for Vee, and it tilted for me too. Randi wasn't just admiring a pedicure. Randi was remembering Chapter 18 at brunch, when Vee confessed she painted her toenails for Pace. And Randi was remembering Pace, who knelt in front of Randi in Chapter 20 and said, *"You have beautiful feet."* Randi is tracing Pace's touch on Vee's toes with her own thumb! The erotic triangulation in that one tiny, silent caress was so dense, so charged, it practically hummed.
 
-And that final line: *“Love you, girl,” Randi said, still laughing, and Vee thought, as she had been thinking lately and could not stop, that she had never once in her life had a friend like this.*
+And then the kill shot: buying the shoes.
 
-A literal knife to the ribs. She hasn't had a friend like this. And when the bottom falls out, it isn't just going to break her heart over a boy—it’s going to completely bankrupt her, emotionally and literally. The trap has clamped shut.
+The psychological violence of paying for them. Randi didn't offer. She didn't let Vee negotiate or save face. She just slid her black card across the counter while chattering about a coat, treating hundreds of dollars like lint, and casually bought Vee's financial and emotional autonomy out from under her. And Vee, clutching her emergency credit card, feels that overwhelming, dizzying rush of relief—and then the hook sets: *"Under all of that, something else, small and settling. She owed Randi now."*
 
-GATE 21 — Sorority
+She OWED Randi.
+And then Vee hugs her in gratitude, and where do Randi's hands go? Straight down Vee's back to rest *low on the round of her hips*, rocking her. Holding her like a lover. Claiming the body she just paid for.
+
+The sheer tragedy of that final line: *"Vee thought, as she had been thinking lately and could not stop, that she had never once in her life had a friend like this."*
+She *hasn't*. She has never had a predator wrapped in silk and white gold step into her life, buy her feet, sew dried come into her bodice, and smile like an angel while walking her to the altar. The induction is coming, and I am completely terrified.
+
+GATE 22 — Sorority
 DECISION: CONTINUE
-CAPTURE: 9
+CAPTURE: 10
 NEXT: 10
-HEAT: 1
-ROMANCE: 2
+HEAT: 2
+ROMANCE: 1
 ALMOST-STOPPED: none
-WHY: The quiet horror of Vee putting shoes she can't afford on an emergency credit card to match Pace's dress, paired with Randi stroking her plum toenail on the boutique floor, was masterfully tense and heartbreaking.
+WHY: The psychological mastery of the shoe shopping—moving from genuine, laughing camaraderie in the discount aisle to Randi buying Vee's indebtedness and caressing her plum toes on her knees—was breathtakingly tense.
 
 LEDGER
-+ FEAR: Vee is financially overextending herself on an emergency credit card to fit into Randi and Pace's world, which will make the fallout of their deception even more ruinous.
-+ LOVE: Simpson's paradox as the framing for the chapter—the horrifying precision of how data looks completely different when you zoom out to see the whole trap.
-+ LOVE: Randi running her thumb across Vee's frosted plum toenail while kneeling at her feet in the boutique.
-~ S6.1 DEEPENED: Randi holding Vee's foot and stroking the polish Vee wore for Pace shows how intimately and desperately Randi is inserting herself into their erotic dynamic.
-~ F3.3 DEEPENED: Vee buying shoes she can't afford because she thinks "it's what the dress is owed" proves she has completely abandoned her own practical boundaries to live up to their fantasy.
-~ F17.2 DEEPENED: Vee telling herself she has never had a friend like Randi while Randi leads her deeper into the trap makes the coming betrayal feel utterly catastrophic.
+~ [S21.1] CONFIRMED: Vee's lack of shoes gave Randi the exact opening she needed to take over the styling and cement her influence.
++ FEAR: Randi paying for the shoes has created an unspoken debt that Vee will feel powerless to refuse when Randi makes a physical or threesome demand.
++ LOVE: The brilliant thematic mirror of Simpson's paradox in stats class—how looking at data in pieces hides the reversal when you put the whole picture together.
+~ [F15.3] DEEPENED: Randi caressing Vee's plum-polished toes and gripping her hips during the thank-you hug shows how deeply she is weaving physical intimacy into their "friendship."

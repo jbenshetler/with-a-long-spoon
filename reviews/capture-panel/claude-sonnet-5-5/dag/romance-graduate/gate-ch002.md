@@ -1,14 +1,12 @@
-*capture-dag-v3-grounded · gate ch002 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 17f83d064d79 · dated · memory grounded: facts none + raw ch001..ch001 · history ch001..ch001 · ledger no seed 8af1f72fb8bd · 2026-11-22*
+*capture-dag-v3-grounded · gate ch002 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 17f83d064d79 · dated · memory grounded: facts none + raw ch001..ch001 · history ch001..ch001 · ledger no seed 32de7b1b3a1d · 2026-11-28*
 
 REACTION
 
-Okay, this is a hard pivot, and it works on me. I came off chapter 1 braced for more bench, and instead I got four minutes of Brooke being a velvet-gloved interrogator. It was scarier than any spanking. "I kept thinking you'd said *Chase*." The chapter president never stands up and never raises her voice, and she gets every fact she wants. Randi has to hand over his name, his major, and his section, and the room watches it happen. Then Sloane says "I love that you don't care about cars" as if it were a compliment, and Kinsey matches Randi's laugh pitch. I know these girls. Brooke is the one to watch. That wasn't idle curiosity. She already knew things.
+Okay, this is the Vee-less chapter I was dreading, and it's still good. Short, no sex, and I didn't mind. Brooke interrogating Randi in a warm voice is the best thing in it. She never raises her voice and she never sits up. It's a quiet kind of cruelty. The paper lie from chapter 1 comes straight back. I like that Brooke got the name right and then said "Chase" on purpose. Randi's laugh matching Kinsey's pitch before she can choose it is the line that stayed with me. Randi is performing in every direction now, and the cost shows.
 
-Then the room. Shoes on, cardigan buttoned, duvet over the clothes, and "no door" for the crying. That's the hum from the bathroom, now with consequences. It's the same shut-down, just quieter. I liked "He's hard to say no to" turning over in a different key. It's the one line where the lie she tells the girls touches the truth.
+The ending hurt. She lies there in her shoes and cardigan under a synthetic duvet, not crying, and the book says it doesn't feel like a door, it feels like there being no door. That's good. "He's hard to say no to" turning into a different key is good too. I did notice some over-explaining ("The whole exchange had taken less than four minutes. Most of it had been smiling"), and a lot of "She walked to the vanity. She did not sit," but the stillness suits the moment.
 
-Complaints: it's a short, quiet chapter, and the narration over-explains again ("the not-going did not feel like holding a door shut"). The pacing tics are a bit much, with "She walked to the vanity. She did not sit." It's a bridge, and I'll allow one. If chapter 3 is more quiet, I'll start skimming.
-
-I'm still waiting for Vee. Randi is carrying this whole book so far. Zero heat here, but the dread is real, and I want to know what Brooke knows.
+I miss the heat, and I miss Pace. It's a bridge chapter and I know it, but I'm still waiting for Vee. Two quiet chapters in a row and I'd start skimming. I'm also suspicious of how Brooke knows so much. "Chase" feels like a probe, and someone may have seen her.
 
 GATE 2 — Standards
 DECISION: CONTINUE
@@ -16,14 +14,12 @@ CAPTURE: 7
 NEXT: 7
 HEAT: 0
 ROMANCE: 0
-ALMOST-STOPPED: "She walked to the vanity. She did not sit. She walked to the bed. She did not sit." The staccato listing of her aimlessness went on a beat too long.
-WHY: Brooke's polite interrogation is dread done well, and the lying-under-the-duvet ending lands the bench's aftermath. It's a bridge chapter, so I'll give it one. I need heat or Vee next.
+ALMOST-STOPPED: none
+WHY: The sorority interrogation is sharp, and the shoes-on, not-crying ending is exact. It's a quiet chapter, though, and Vee still hasn't shown up. I'll give it one more chapter before I get impatient.
 
 LEDGER
-+ FEAR: Brooke already knows more than she's saying about Pace, and she could use it against Randi through Standards.
-+ LOVE: The Brooke interrogation. A smile as a weapon, and Randi matching Kinsey's laugh pitch without choosing it.
-+ SUSPICION: Randi hides Pace from the sorority because he's grad school, math, and "not her register." The secrecy is about class and image, not only privacy.
-+ WAITING: Where Vee comes in, and whether Randi's retreat behind the face is what makes her start steering a girl toward Pace.
-~ F1.1 DEEPENED: Randi is now alone under the duvet with her shoes on, and the face is back for good.
-~ L1.2 DEEPENED: The hum has turned into the numb, doorless not-crying.
-~ G1.5 SHIFTED: The over-explaining is still there ("no door"), but the scene is mostly shown this time.
++ FEAR: Brooke already suspects, or knows, more than she's saying, and the sorority could expose Randi.
++ LOVE: Randi lying in her shoes under the cheap duvet, not crying, because there's no door left to hold shut.
++ SUSPICION: Brooke's "Chase" and her questions about whether he teaches were a deliberate probe, not an accident.
+~ F1.1 DEEPENED: Randi is already lying to everyone and sealing herself shut, and it's costing her.
+~ W1.5 DEEPENED: Still no Vee, and I want her soon.

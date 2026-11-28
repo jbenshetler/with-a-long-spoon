@@ -1,35 +1,41 @@
-*capture-dag-v3-grounded · gate ch011 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha f069f89a5632 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 1 trimmed) · history ch001..ch010 · ledger no seed 6c301660072d · 2026-11-22*
+*capture-dag-v3-grounded · gate ch011 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha f069f89a5632 · dated · memory grounded: facts ck-ch010@consensus (audited, 1 non-fact sentence(s) dropped, 1 trimmed) · history ch001..ch010 · ledger no seed 76fe12133ab1 · 2026-11-28*
 
-REACTION — Oh, Jesus. My heart is beating so fast. The sheer, suffocating tragedy of this chapter.
+REACTION
 
-First of all, the sex was feral, feverish, and deeply distressing. It wasn't the leisurely, calculated voyeurism of Chapter 6. This was Randi walking into that house like a woman starving, panicking, drowning. She didn’t even let him answer her first question; she took his mouth, shoved him backward into the bedroom, tore the clothes off both of them, and rode him like she was trying to drive out an exorcism. The sheer physical desperation of it—her nails digging into his chest, her hips grinding down, demanding he feed her the sensory details of Vee like she was taking hits of pure poison.
+*Holy shit.* The sheer, brutal velocity of this chapter. I feel like the wind just got knocked out of me.
 
-And Pace, god love him, is *so devastatingly blind*. He thinks he’s playing along with their sexy little game. He thinks he’s being erotic and generous by telling her about the gardenia, the musk, the pool chlorine in Vee's hair. But when he drops: *"Her stomach is soft."*
+Talk about a psychological autopsy. We went straight from Pace and Vee in that truck cab—so reverent, so slow, so pure it almost hurt—right into Randi kicking the door down and fucking him like she was trying to scrub another woman’s scent off his ribs with her bare nails.
 
-FUCKING CHILLS.
+The physical mechanics of this scene were scorching, but the emotional violence underneath it made my skin prickle. Look at what Randi does: she doesn't take off her clothes to be naked; every single garment is an "interruption" because she is on an absolute mission to obliterate her own mind. She doesn't let him dominate her tonight. She doesn't ask for the bench. She shoves him onto the bed, climbs on top, and forces him to take her on *her* terms. The inch-by-inch descent, holding his eyes, demanding that he watch her take him—it was pure assertion of ownership. She is marking her territory.
 
-He didn't tell her how he knew. He kept the truck private, exactly like he kept the froyo confession private in Chapter 6. But Randi isn't stupid. Randi knows Pace. The second he said "soft"—and the second she felt that deliberate, guarded silence underneath it—she knew. She knew he had touched Vee’s bare skin. She clamped down around him so hard he said her name, her belly going "tight as a board," and she didn't just ride him—she punished him with her body.
+And then she demands the tribute: *"Tell me."*
 
-And what she tore out at his ear: *"I want us."*
-Not *I want her*. Not *I want this*. *I want US.* It sounded like a sob dressed up as a climax. It was a desperate, territorial battle cry from a girl who feels the floor giving way beneath her feet.
+God, the sickness and the brilliance of it. She wants the details because they turn her on—hearing about Vee’s musk, the chlorine in her hair, makes Randi clench around him so hard she nearly snaps him in half. But the second he says, *"Her stomach is soft,"* everything changes.
 
-And then—the aftermath. The knife in the ribs.
+Randi's belly goes "tight as a board." She *knows*. Pace thinks he’s so clever, keeping the cab scene to himself, but Randi has ten years of hyper-vigilant surveillance behind her. She heard that he knew the texture of Vee's bare stomach, and she instantly decoded that he had touched Vee somewhere private, somewhere Pace wasn't sharing. And instead of pulling back, she *weaponizes* it. She drives down on him with furious, punishing force.
 
-She skipped the afterglow. She didn't lie on his chest. She didn't let him feed her. She grabbed her clothes, threw the sorority armor back on, gave him the bright, cheerful, lethal "No thanks / I'm good / See you," and walked right out into the cold night. She has *never* left after sex. Not once.
+And that line: *"I want us."*
+Torn out of her at his ear. Pace, completely blind as usual, takes it as pure, greedy lust—"the want—too big for her." But it’s not just lust! It’s a battle cry. It’s a plea. It’s her clawing to hold onto him, or to hold onto the illusion that she can control this three-way dynamic, while the reality is already slipping through her manicured fingers.
 
-And watching Pace stand in that doorway in just his jeans, feeling that sudden, unbraced ache in his chest—realizing she used him, got what she needed, and left him alone in an empty house—was heartbreaking. He is a genius with numbers, but emotionally, he is standing on the tracks staring at the headlight thinking it’s a lovely lantern. Randi is unraveling at the seams. She built this whole threesome fantasy to survive him, and now Vee has become a wedge that is driving them apart. I feel like I'm watching a car crash in slow motion and I can't look away.
+Then the aftermath. Oh, god, the aftermath was a slaughter.
+
+She didn't stay on his chest. She didn't let him feed her. She skipped the one thing she always kept for herself—the post-orgasm collapse, the only scrap of genuine tenderness they had—and got dressed with that bright, fake, sorority-honed efficiency. *"No thanks." "I'm good."* The sheer humiliation of being offered food when your soul is on fire.
+
+Watching Pace stand in the open doorway in just his jeans, shivering in the draft, realizing for the first time that *she left*—that hit so profoundly deep. He thinks of himself as this emotionally attuned master of ceremonies who guides these two women through their paces. But Randi just used his body as an instrument, took what she needed to process her own twisted jealousy and desire, and discarded him on the sheets before the sweat even dried.
+
+And he’s standing alone in his kitchen, eating cold food out of the fridge, totally hollowed out and completely clueless about the storm he’s caught in. Brilliant. Unbelievably good.
 
 GATE 11 — Swim Lanes
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
 HEAT: 3
-ROMANCE: 2
+ROMANCE: 1
 ALMOST-STOPPED: none
-WHY: The desperation and hidden heartbreak vibrating under that raw, frantic sex scene was breathtaking, and the psychological fallout of Randi walking out on Pace left me completely gutted.
+WHY: The ferocious eroticism of Randi riding Pace to Vee's scent, collided with the gut-punch of her leaving immediately after, is absolute top-tier psychological drama.
 
 LEDGER
-+ FEAR: Randi's panic over losing Pace's singular devotion to Vee is going to make her lash out and blow this entire triangle apart before it even starts.
-+ LOVE: Pace standing alone in the doorway, finally feeling the cold reality that his emotional mastery over the situation is completely illusory.
-~ [S6.1] DEEPENED: Randi isn't just realizing Vee is an emotional rival; she is fully spiraling in territorial terror, desperately fucking Pace to reclaim him while choking on the reality of his intimacy with Vee.
-~ [F6.2] DEEPENED: Pace completely misread Randi's rigid, manic ride as "too much want" rather than the agonizing panic of a girl realizing he kept another piece of Vee private from her.
++ SUSPICION: Randi clocked that Pace knows what Vee's stomach feels like and realized he's keeping secrets from her.
++ FEAR: Pace is vastly underestimating how volatile Randi is, and his arrogance is going to get all three of them burned.
+~ [F6.1] DEEPENED: Pace withheld the truck scene to keep it "hers," and Randi immediately sensed the locked door between them.
+~ [S6.2] CONFIRMED: Randi’s excitement curdled into punishing, desperate territorialism the second she realized Pace had touched Vee's bare skin.

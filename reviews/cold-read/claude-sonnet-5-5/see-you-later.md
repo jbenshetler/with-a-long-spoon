@@ -4,41 +4,33 @@
 
 ## Reader reaction
 
-I'm uneasy, and the page earned it. I know what Vee doesn't. Randi didn't bump into her by accident. The collision was a performance, and Pace watched from a light pole while Randi worked it. So I read every warm beat here with the floor missing. "There *you* are." "I've decided." The hug, the hand flat on her back, "You're a total fox." I can't tell how much of it is the face and how much is Randi actually glad. Her warmth is so total and so even that it reads as technique, and Vee can't see that. My stomach drops a little each time Vee feels chosen. The faux-European vowels got me most: "the esses ran a half-beat long." Randi hid the Kentucky she lets slip with Pace and swapped in an accent that makes her seem "from further off." That's the face being built live.
+I'm reading this one with a knot in my stomach, and it's a good knot. The last chapter showed me Vee being picked from across a lawn. This one shows her being picked from the inside, and she thinks it's luck. Randi's collision, the "we should sit together," the "total fox," the "Love you, girl" all land on Vee as grace. I know it was choreographed. Pace watched the whole thing from a light pole and called it "so clean it looked like nothing." I don't think Randi is a villain. I remember the mirror and the key turning in the lock. But I flinched at how easy Vee is to warm. "The right pen" works on her "like praise she'd worked for." I ache for her. She's careful and watchful, she notices clothes, she folds her own wanting down. Her hour of not looking at the door cost her a lot, and Randi spends her without noticing.
 
-I ache for Vee, and I like her. The two voices in her are very real: *floozies* arriving "in her mother's voice," then the longer look at those bodies than the word accounts for, then the cardigan kept on "as a choice the room did not know." She is lush and hiding it, and she knows she'd be looked at. Wanting to be picked is a hunger, and I can feel Randi's whole method aimed at it. The transcript-blank detail is the best thing here: "the leaning-in was the whole content." It's tender and a little frightening, because that's how someone gets led. The tea-leaves line and the "right pen" warm me too. Vee's small joys are specific.
+Vee is the real arrival here. The Chi Latte room was the best writing in the chapter for me. "Floozies" comes in her mother's voice, and under it is a longer look than the word accounts for. She's the most of what the room sells and the most covered, and she "did not look at either fact straight." That's the interior life I came for. Her lust and shame are already in the room, and Randi is the first thing that has made the wanting feel safe. "A flat helpless want." I felt that. It also mirrors Randi's own disguise, two girls in cardigans managing their hunger.
 
-Cassie is the one who snags me. She's flat, unperformed, and doesn't take Randi's open door. She's the only person who won't be charmed. Then "Goodbye, Vee," and the narration notes it "landed a little wrong." I can't say what it means yet. It may be only Cassie's literalness, or it may be the first sign of something lost. The text flagged it and Vee smoothed it over, so I'm holding it open. I'm also suspicious of "I'll see you at home in two hours." It sets a clock I don't trust.
+Randi, seen from outside, is chilling and still human. The warmth is real-feeling and also a tool. The detail I keep turning over is the accent. Vee hears elongated esses and arched a's and guesses Switzerland or Paris. I remember a Kentucky girl until nine, so I'm guessing this is a manufactured voice, but the page doesn't say so. I'm holding that loosely. The "bit" about her name has "a place at the end where the other person was supposed to laugh", and I notice Randi has a routine. I also notice that Vee can't recall a single word of the hour afterward: "the leaning-in was the whole content... the transcript was blank." That scared me more than anything overtly sinister. It's a lovely, uncomfortable passage.
 
-Erotic charge is low and banked. Nothing explicit happens, and it's all Vee's want: "a flat helpless want, the want you keep for a thing you've only ever seen from a distance." The faint heat is in Vee's eye on the bare midriffs and the high table where she sits "presented at the height the whole room could see." After the last two chapters it's a cool glass of water, but there's dread in it. I know where this is aimed, since Randi asked "Do you think she'll like the bench?" That question hangs over every nice moment. The consent worry is real and quiet. Vee is saying yes to a friendship while being quietly hunted for something she hasn't been told about.
+Cassie is the person I trust most, and I want more of her. She's flat, honest and unimpressed, and she declines the bit. Then "Goodbye, Vee," the whole word, finished. Vee smooths it over, and I didn't. I read it as a small prophecy, but I'll mark it as a guess from here that something is being lost. I can't tell whether Cassie is jealous or just sees clearly, and I like that it stays open.
 
-Friction is small. The coffee-shop scan of girls runs a bit long, and the Chi Latte pun is explained twice. "Queen having decided there would be a later" is slightly on the nose. I don't mind the narrator stepping outside Vee for the bench-world irony, but it nudges me.
+The erotic charge is low, which is right for the chapter. There's no sex, just wanting running underneath. The peak is the hug with a hand flat between Vee's shoulder blades "for one second" and the stool scene, with Vee's body in the window and the heat climbing her neck. It simmers. The scene works because I know where the wanting is headed (the bench, Pace's plan) and Vee doesn't.
 
-The chapter title, "See You Later," is Randi's casual line, and the page recasts it as a promise Vee hears as "already scheduled." It sounds like a pleasant sign-off and carries a hook. Set against "Goodbye, Vee," it gives me two partings in one chapter, and the second may be the real one. The series title, "With a Long Spoon," points to the old saying about supping with the devil. The book title, "A Polite Invitation," points at manners as bait, and this chapter is exactly that: warm, polite, a table at the window. The long-spoon idea says whoever does the inviting is dangerous, and I'm not sure yet if that's Randi, Pace, or both. There's no tagline in my packet.
+Friction: the "queen" phrasing is a touch on the nose. So is the explicit "chosen... by exactly the person she'd have chosen to be chosen by." That's a line the chapter's own irony already carried. The lecture stretch runs slightly long. Otherwise I was swept up, and I let myself be.
 
-I'm pulled hard to keep reading. I want to see Randi alone with her face off, and whether the bench-night hum, "the size of a key turning in a lock," is still running under this charm. My guess from here: Randi will keep performing for Pace's game and start to want Vee for real, with no way to say so. I dread Vee finding out she was a shopping-list pick.
+Titles: "See You Later" is Randi's breezy sign-off, "a thing already scheduled," and it reads as ownership. Set against Cassie's "Goodbye," the title reframes the chapter as two ways of parting, one honest and one a hook. It didn't give anything away. The series title, *With a Long Spoon*, now has a face: whoever sups with the devil needs a long one, and Vee has no spoon at all. *A Polite Invitation* fits "I've decided" and "Come." The packet shows no tagline. I'm dreading the day Vee finds out she was picked, and the day Randi realizes she wants her for real. I want the bench, and I dread it.
 
-**Cast present (in person):** Vee, Cassie, Randi; the professor, a skateboard guy and café girls as background. **Mentioned only:** Meg, Vee's mother (as a voice), Randi's sister in the house, Pace (not named this chapter).
+**Cast present (in person):** Vee, Randi, Cassie; the professor (briefly); crowd at Chi Latte (unnamed).
+**Mentioned only:** Meg, Pace (not named this chapter, only implied), Vee's mother.
 
-**Heat:** 1 — Vee's banked want and her look at bodies. Nothing is acted on, and the dread adds some charge.
+**Heat:** 1 — Vee's wanting simmers under every touch, but the chapter is about the pull, not a scene.
 
-**Romance:** 1 — Vee's one-sided infatuation and Randi's engineered warmth. The faint pull is real on Vee's side.
+**Romance:** 1 — Vee's unexamined crush; Randi's warmth is a performance I can't fully read.
 
-**Motifs & images:**
-- Repeat: Randi's cold citrus perfume, from the kitchen and bench scenes.
-- Repeat: Kentucky voice, now hidden behind a fake accent.
-- Repeat: "the face" and performance warmth.
-- Repeat: "Yes" / "Her name is Vee" to the stats class.
-- Repeat: the key turning in a lock, echoed in "went in like a key in a lock."
-- First: a named hairdo/scrunchie-style café "uniform" and the cardigan as concealment.
-- First: Chi Latte's Greek-letter sign as an in-joke you're "let into."
-- First: the high-table "display."
-- First: "Goodbye" versus "see you later."
+**Motifs & images:** Repeat: the Greek alphabet and sorority uniform; citrus perfume (Randi's, from the Friday chapter); "Love you, girl"; Randi's smile as a costume; the key-in-a-lock (here a compliment "like a key in a lock"); the lecture's "residuals." New: the high table in the window, the spoons ringing, the cardigan, the sign "Χ ΛΑΤΕ."
 
-**Symbolism:** The cardigan stands for Vee's mother's rule on being looked at. The sign is the inside-joke gate. The high stool is exposure as belonging. The faux accent is the face as costume.
+**Symbolism:** The Χ ΛΑΤΕ sign as a joke you're only allowed into once you're let in. Vee's blank transcript: she keeps the feeling, not the words. The covered collarbone against the bare midriffs.
 
-**Characterization:** Vee deepens a lot: her shame, her gift for reading rooms, her mother in her head. Randi is consistent and chilling from outside. Cassie is sketched but sharp. Nobody flattens.
+**Characterization:** Vee deepens a lot, with her mother's voice, her self-scrutiny and her hunger for belonging. Cassie is distinct and sharp. Randi stays consistent, from the outside warm and a little rehearsed. Pace is absent.
 
-**Pace — within the chapter:** The class and café sections hold well. The room scan is slightly long, and the closing walk-home is a gentle landing.
+**Pace — within the chapter:** The lecture runs slightly long; the café section earns its length.
 
-**Pace — chapter to chapter:** It's a deliberate cool-down after the bench, the standards scene and the pointing game. The POV switch is fresh and gives the book new dramatic irony. The momentum is in dread, not heat.
+**Pace — chapter to chapter:** A deliberate cool-down after the bench and the pointing game, and a POV shift that raises dread rather than sagging. Momentum is holding.

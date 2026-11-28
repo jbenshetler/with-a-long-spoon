@@ -1,65 +1,54 @@
-*capture-dag-v3-grounded · gate ch018 · gemini-4-argon · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 5ee6f8e5879d · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 1 trimmed) + raw ch011..ch017 · history ch001..ch017 · ledger no seed 31e28145b0e1 · 2026-11-22*
+*capture-dag-v3-grounded · gate ch018 · gemini-4-argon · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 6cb1633e3832 · dated · memory grounded: facts ck-ch010@consensus (audited, 1 non-fact sentence(s) dropped, 1 trimmed) + raw ch011..ch017 · history ch001..ch017 · ledger no seed fb1ea7b48f5d · 2026-11-28*
 
 REACTION
 
-WAIT A SECOND. STOP EVERYTHING.
+*"Hold that thought, babe. I'll be right back."*
 
-Did Vee just say there is a black-walnut table IN HIS BEDROOM?!
+SHE WENT TO THE BATHROOM AT BRUNCH BECAUSE VEE DESCRIBED THE BENCH!
 
-*"Except there's this one table in his bedroom... It's sort of... awkward. Ungainly. Not badly made. It's this beautiful black walnut, and the finish is lovely... Heavy. Full in a way it doesn't need to be. Too much of it."*
-AND RANDI'S EYES GO BRIGHT: *"A table. In his bedroom... Oh, I bet he knew. Hold that thought, honey. I'll be right back."* AND SHE BOLTS TO THE BATHROOM!
+Wait—stop everything! Did Randi go to the restroom at Sunday brunch to get herself off, or to lock herself in a stall and press a bottle cap under her thumbnail and pull her face back together, or *both*?! Look at the buildup right before she bolts from the table:
+1) First, Vee notices that Randi's voice has changed over the last few minutes—*"the esses running long, the a's lifting, more of whatever it was than there had been when they sat down — and her eyes had gone liquid at the edges."* Vee thinks she's drunk, checks the mimosa flute, and sees it's still mostly full! Why are Randi's curated anti-Kentucky vowels working overtime and her eyes going liquid?! Because hearing about Vee painting her toenails frosted plum to match the silk, buying new underwear as a "campaign" (remember Randi in Chapter 16: *"I plan everything"* when she drove out with nothing on under her slip dress!), and sitting at Pace's kitchen table at midnight wrapped in his bedsheet watching him cook (the exact kitchen table and post-sex cooking Randi fled from in Chapter 11!) is already hitting Randi with a tidal wave of arousal and aching, unbearable envy!
+2) And then Vee innocently drops: *"Except there's this one table in his bedroom... It's sort of... awkward. Ungainly... Heavy. Full in a way it doesn't need to be... It must have been the first thing he ever designed himself. Before he knew what he was doing."*
+Remember Chapter 1! Those are the *exact words* Randi thought when she first toured Pace's house: *"the heavy, awkward table, the one piece in the house she had privately thought was a miss... Tomorrow he would put the top back on and the bench would be an ungainly table again."*
+And when Vee says that across the brunch table, Randi's eyes go bright, her hand slams down flat on the tablecloth and stays there a moment, she says *"Oh, I bet he knew,"* and she practically sprints to the bathroom without looking back!
 
-Oh my god, my brain is short-circuiting! Let's trace the furniture geography right now because I just realized something huge:
-In Chapter 1, the black-walnut spanking bench lived disguised as a table in the middle room/sun porch, and Pace carried it *into the bedroom* for Friday night with Randi, then planned to carry it back out Saturday morning! In Chapter 3, Randi slowed at the "long table with its top back on" *on her way into the bedroom*. In Chapter 13, Pace had the bolt of burgundy silk on "the long table" in the sun porch!
-So why was the black-walnut bench-table *inside the bedroom* on Friday night when Vee slept with him?!
-1. Because Pace was using the cutting table in the sun porch for Vee's burgundy dress and the secret oyster silk, OR—wait—did Pace move the disguised bench into the bedroom *before* Friday night?!
-2. AND WHY DID RANDI BOLT FROM THE BRUNCH TABLE THE SECOND SHE HEARD IT WAS IN THE BEDROOM?!
-Think about it! In Chapter 3, Randi's closing line was *"Do you think she'll like the bench?"* She has been trying to get off that bench since Chapter 1, and at the exact same time, hearing that Pace already has the bench sitting right there in the bedroom with Vee—and that Vee looked right at it and thought it was just an "ungainly, awkward" early woodworking project ("before he knew what he was doing")—either:
-— Got Randi so unbearably wet/worked up at the table that she had to run to the bathroom (or text Pace from the bathroom?! Wait—did she go to the bathroom to text Pace, or to touch herself, or to press something under her thumbnail because her voice had already been over-performing the anti-Kentucky long *s*'s and lifted *a*'s with liquid eyes?!), OR both!
+Oh, my God. Think about what just happened inside Randi's head when Vee called that table "ungainly":
+First, it confirms that Pace *didn't* take the top off the bench for Vee on Friday night! Vee saw the bedroom, slept in the bed, and still thinks the bench is just a clumsy black-walnut table from before Pace knew what he was doing!
+Second, hearing her own exact private words (*awkward, ungainly*) come out of Vee's mouth—while knowing what is underneath that wooden top, and knowing that she asked Pace in Chapter 3 *"Do you think she'll like the bench?"*—either triggered another massive visceral flashback like she had in the car in Chapter 6, OR got her so wet she couldn't sit still in her chair, OR she went to the bathroom to text Pace! Wait—did she go to the bathroom to text Pace about the bench?!
 
-Wait—look at that paragraph right before the bench-table mention!
-*"Something had come into Randi's voice over the last few minutes. Vee heard it without being able to name it — the esses running long, the a's lifting, more of whatever it was than there had been when they sat down — and her eyes had gone liquid at the edges. She's a little drunk, Vee thought, fond about it, and looked over to confirm it: one mimosa, and most of that still in the glass. So it wasn't that."*
-WE KNOW WHAT THAT IS!
-From Chapter 4, the long *s*'s and arched *a*'s are Randi's over-corrected anti-Kentucky armor! Whenever Randi is fighting for her life emotionally—when she's dangerously moved, or jealous, or fighting back tears (look at *"her eyes had gone liquid at the edges"* right after Vee blushed over the frosted-plum nail polish that matched the dress he's making her, and confessed how far gone she is on Pace!)—Randi's anti-Kentucky diction goes into overdrive so her real voice won't crack through!
-Vee thinks she's tipsy on two sips of mimosa, when in reality Randi is sitting across the brunch table with liquid eyes and her diction clamped down like a vise because she's watching Vee fall head-over-heels in love with Pace AND eat the midnight dinner in a bedsheet that Randi herself walked out on in Chapter 11!
+Let's also talk about the two scenes in this chapter and how much has shifted since Chapter 15.
+Look at the Saturday morning dorm scene with Cassie first. My heart actually hurt a little when Vee edited out the entire middle of Friday night with Cassie (*"She lifted it out clean as she went, the way a ladle takes soup from the pot and the surface closes without a hole, and told herself it was a kindness"*—another spoon image!) and then had to zip her skirt back up halfway down because she realized she had no underwear on underneath! After Chapter 15, where Vee was rolling around on Cassie's bed laughing and patting her own ass about grinding on Pace, now that she's actually slept with him and handed over her green satin panties in the kitchen, she's keeping it hidden from Cassie—and then handing way more of the emotional truth over to Randi at brunch the next morning! Look at that line when Cassie leaves for her game: *"Cassie looked up, and for half a second something crossed her face and was gone before it found a name."* Cassie *knows* Vee is holding back now.
 
-Look at the title of this chapter: *Fed*.
-In Chapter 17, Vee was *Famished*. Now she is *Fed*.
-And look at the contrast when Vee tells Randi about eating Pace's midnight pasta wrapped in his bedsheet:
-*"And I sat at his table in his sheet and finally drank it, and watched him finish making our dinner. The oil going in the pan and starting to tick, the window black behind him, near midnight, neither of us saying a word and nothing missing. I don't think I've ever felt anything better in my life."*
-And what did Randi just say two minutes earlier in her "sad little story" about her fake Friday-night ex-boyfriend?!
-*"At least I got dinner out of it ahead of time."* And then: *"I only got dinner that night, dinner and a boy in a hurry, that was my whole evening. I'm running on fumes here."*
-And when Vee describes sitting in Pace's kitchen in the bedsheet watching him cook at midnight, Randi goes completely still and says: *"Oh, I love that... I can see the whole thing: the sheet, the wine, a beautiful man at the stove at midnight. That's not a story, honey. That's a painting. Keep that one."*
-Why can Randi "see the whole thing"?! Because it's HER boyfriend's kitchen, HER boyfriend's stove, and the exact post-sex midnight meal he begged Randi to stay for in Chapter 11 (*"Stay. I'm starving. I'll cook. Are you hungry?"*) when Randi said *"No thanks"* and fled into the cold! Randi is literally watching Vee live inside the warm domestic tenderness that Randi is too terrified to let herself have!
+And at brunch with Randi:
+- Look at Randi snatching Vee's ID from the waiter and doing the horoscope bit: *"Leos never do anything in twos if they can do it in threes. And you love to be looked at, and you'd sooner die than say so."* She isn't even hiding the threesome conditioning anymore!
+- Look at Randi's latest fake story: running into an "old boyfriend" on campus who was "in such a hurry, like the building's on fire" so she only got dinner and a fast, disappointing fumble—all so she can say *"I'm running on fumes here. How was he?"* ( hence the chapter title, *Fed*—Vee came home from Pace's house completely fed, and Randi is sitting at brunch starving and feeding off Vee's night!).
+- And when Vee confesses how terrified she is of how far gone she is on Pace, and Randi covers her hand and says: *"That's the best thing there is, being that gone on somebody. Do you know how many people never get within a mile of it? You're not caught, sweetheart. You're lucky."*
+WAIT A SECOND. When Randi said *"Do you know how many people never get within a mile of it?"* with her eyes gone liquid at the edges—she's talking about *herself*! Randi can't let herself be that gone on Pace without panicking and locking herself in the bathroom, and part of her genuinely envies and loves that Vee can!
 
-And wait—why couldn't Randi come to Vee's economics honor society induction ("a week from Tuesday, in the afternoon")?!
-Look at what happened when Vee invited her:
-*"Yes. God, yes." Randi already had her phone out. "Let me just make sure—" She looked at it, and her face did nothing for a moment, and then it did all of it, the delight going out from under the smile. She turned the phone face down on the cloth. "Oh, baby. Brooke has the officers in a meeting at the house that afternoon."*
-HOLD ON. Is there actually a Brooke officers' meeting on a Tuesday afternoon, OR did Randi look at her calendar—or realize that *Pace* is going to be at the induction (or that Vee will be wearing the burgundy silk gown Pace made for her, or wait: is Pace going to the induction?! Or is Tuesday afternoon when Randi and Pace usually meet, like in Chapter 3?!)—or is Brooke really tightening the screws on Randi after she missed Thursday chapter in Chapter 9?! Either way, watching Randi immediately pivot to a hilarious, self-deprecating story about burning a giant pan-cookie for the Rho Kaps to wipe the disappointment off Vee's face was so tender and so manipulative at the exact same time.
+And then the honor society induction!
+*"I'm being inducted into the economics honor society. A week from Tuesday, in the afternoon. Will you come?"*
+Remember in Chapter 10 on the mountain: Vee's father isn't coming because of work, only her mother is coming (who polices everything Vee eats and wears!). So Vee asks her best friend Randi to come see her get inducted in the burgundy silk dress Pace is making for her!
+And look at Randi's reaction when she checks her phone calendar: *"her face did nothing for a moment, and then it did all of it, the delight going out from under the smile... 'Oh, baby. Brooke has the officers in a meeting at the house that afternoon. It's the one thing on the calendar I can't get out of.'"*
+Wait: is there really a mandatory officers' meeting with Brooke a week from Tuesday, OR did Randi look at the date (Tuesday, October 20) and realize that if she goes to Vee's induction, she'll either run into Pace there, or see Vee in the dress Pace stayed up past 1 a.m. every night sewing for her, OR is Brooke's grip on her schedule really tighter than her friendship with Vee?! And notice how sincerely Randi works to lift Vee out of the disappointment afterward by telling the self-deprecating story about baking the giant pan-cookie for the frat mixer with Kinsey filming her on a ring light!
 
-And then the kiss at the curb!
-1. First of all, during brunch when Randi checked Vee's driver's license: *"Leos never do anything in twos if they can do it in threes."* Subtle as a brick, Randi!
-2. Second, when Randi kisses her on the mouth on the sidewalk outside the bistro, Vee *meets it*, and then: *"where it should have ended, it didn't: Randi's mouth eased back without leaving hers, and then she took a little more before she let her go."*
-THAT IS PACE'S KISS MOVE! Remember Chapter 1 (*"that was what he did, he backed off and let her decide — and she did what she had started doing, which was to lean in and bring her mouth back to his"*), and Chapter 8?! Except here Randi eases back without leaving Vee's mouth and then *Randi* takes a little more before letting her go! And this time Vee doesn't tell herself it's "a French thing," and she doesn't check the windows to see if anyone saw!
+And that final kiss on the curb outside the restaurant:
+First time (Chapter 15): in the car in the fire lane, brief, and Vee panicked afterward scanning all the dark dorm windows to see if anyone saw her kiss a woman.
+Second time (here): out on the sidewalk in broad daylight, Vee *half-expects it and meets it*, and Randi does Pace's exact signature move—*"Randi's mouth eased back without leaving hers, and then she took a little more before she let her go"*—and Vee *doesn't look down the street to see who saw them*!
 
-And I cannot leave this chapter without talking about the opening scene with Cassie, because my heart broke in half.
-Look at Vee standing in her dorm room three feet from her best friend, pulling her skirt zipper halfway down to get in the shower, and suddenly freezing because *she has no underwear on*! Because she traded her green satin panties to Pace in the kitchen!
-If she steps out of that skirt, Cassie will see she came home bare under her clothes, and *"the next thing she took off would not be a story she was editing. It would be on the floor, and there would be nothing left to say."*
-So she zips her skirt back up and waits for Cassie to leave for her game! Look at how much Vee hid from Cassie today ("What she kept was the middle... and told herself it was a kindness") while giving more and more of the truth to Randi at Sunday brunch. And yet even with Randi, Vee still kept the green panties "Trade" to herself!
+The conditioning is working. Vee is already halfway in love with both of them and she doesn't even know there's a "them."
 
 GATE 18 — Fed
 DECISION: CONTINUE
 CAPTURE: 9
 NEXT: 10
-HEAT: 1
+HEAT: 2
 ROMANCE: 2
 ALMOST-STOPPED: none
-WHY: Vee casually describing the "ungainly" black-walnut table in Pace's bedroom—and Randi bolting from the table right after her eyes went liquid and her anti-Kentucky accent spiked—had me gasping out loud, topped off by that lingering double-kiss on the street.
+WHY: Watching Vee innocently describe the black-walnut bench in Pace's bedroom as an "ungainly" table from "before he knew what he was doing"—and Randi slamming her hand on the tablecloth and bolting straight to the bathroom—was pure electricity. Add in the progression of their sidewalk kiss where Vee meets Randi's mouth and stops checking to see who's watching, and I need the next chapter immediately.
 
 LEDGER
-+ LOVE: Vee freezing with her skirt zipper halfway down in front of Cassie because she traded her panties to Pace the night before and stepping out of her skirt would expose the unedited truth.
-+ LOVE: The way Randi's anti-Kentucky voice (the long s's and lifted a's) spikes alongside liquid eyes at brunch—Vee thinks she's tipsy on a few sips of mimosa, when she's actually clamping her armor down to survive hearing how in love Vee is with Pace.
-+ SUSPICION: Randi's sudden exit ("Hold that thought, honey. I'll be right back") the second Vee mentions the black-walnut table is now in Pace's bedroom—she either went to the bathroom to text Pace, to ground herself, or because the image of Vee and the bench hit her too hard to sit still.
-+ WAITING: What happens at (and after) the Tuesday economics honor society induction now that Vee has invited Randi, Randi claimed a sorority conflict, and the burgundy dress is almost finished.
-~ G9.3 DEEPENED: Now Vee is actively editing her life with Cassie—lifting the whole sex scene out of her Saturday-morning story ("told herself it was a kindness") and zipping her skirt back up so Cassie won't see she came home without her underwear, while pouring her heart out to Randi over mimosas.
-~ W10.4 ANSWERED: Instead of a hike debrief, we got the post-Friday brunch debrief—and watching Randi react to Vee eating midnight pasta in Pace's bedsheet ("That's not a story, honey. That's a painting") while hiding her own ache behind a fake story about an ex-boyfriend "in a hurry" was devastating.
++ SUSPICION: Randi bolting from the brunch table the second Vee described the "ungainly" black-walnut table in Pace's bedroom ("Hold that thought, babe. I'll be right back") was either to text Pace, to get herself off, or to do her bathroom-mirror grounding routine because hearing her own Chapter 1 words out of Vee's mouth overwhelmed her.
++ FEAR: Vee is now editing out the truth of her relationship with Pace when she talks to Cassie (hiding that she slept with him and zipping her skirt back up so Cassie won't see she's not wearing underwear) while pouring her heart out to Randi instead.
++ WAITING: A week from Tuesday—Vee's economics honor society induction in the burgundy silk dress (and the mystery oyster yardage!), with her critical mother attending and Randi claiming she can't come because of Brooke's officers' meeting.
+~ F4.3 DEEPENED: Randi invented a third fake hookup story (an "old boyfriend" on campus who was "in such a hurry, like the building's on fire") and used Vee's ID to drop a horoscope line ("Leos never do anything in twos if they can do it in threes") to keep steering Vee while feeding off Vee's happiness.
+~ F9.4 DEEPENED: At the second kiss on the curb outside brunch, Vee half-expected Randi's mouth, met it when Randi eased back and took a little more, and didn't even look down the street afterward to see if anyone was watching.

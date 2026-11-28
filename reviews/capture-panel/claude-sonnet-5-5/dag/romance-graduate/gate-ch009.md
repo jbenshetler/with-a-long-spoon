@@ -1,18 +1,14 @@
-*capture-dag-v3-grounded · gate ch009 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 2f954cc7e13d · dated · memory grounded: facts none + raw ch001..ch008 · history ch001..ch008 · ledger no seed 425410bfd0a0 · 2026-11-22*
+*capture-dag-v3-grounded · gate ch009 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha ff96919830e7 · dated · memory grounded: facts none + raw ch001..ch008 · history ch001..ch008 · ledger no seed b4d31e62b7e5 · 2026-11-28*
 
 REACTION
 
-Okay, this is the chapter where the book turns the screw, and I'm a little furious at how well it does it. Nothing happens, and everything does.
+Okay, this is the first chapter where I got to watch Randi from Vee's side while knowing everything, and it's a little brutal. The Smoothie Bird scene is the best thing in it. Randi performs the disastrous-date anecdote as if she's been rehearsing it, and I know exactly why: she's got a whole night in Pace's lap coming, and this is her cover. Then she does "You let him choose for you. And you liked it," slowly, holding it up to the light. She's mining Vee for the debrief right there at the table. "Ask and then ravish," a beat late and low, the only line where Randi's own voice slips. That's the bare "Yes" again. I loved it and it made me wince.
 
-First, Cassie. The living-room scene is joyful: the spin, the bean bag, "Look at me." Then six days later Cassie's look gets "folded away" and she leaves for "practice," and Vee excuses it herself: "it's fine to have your own people." I felt that fear of mine from chapter 4 click into place. Vee is cutting Cassie out one polite sentence at a time, and she doesn't see it. The "Borrow good ones" line is Cassie loving her without a plan, one more time. I also keep reading Cassie's face when Vee talks about Pace, and I'm more sure of the queer-Cassie suspicion. My heart hurts a little.
+"Vee's my dear friend," with the cool damp hand on the table, is the real turn. Randi spends something in front of Brooke, and it's *real*, and it's also the most dangerous thing she could do, because Brooke is watching and Brooke has already probed her once. Brooke's tour of Vee's body, saying nothing, is my fear from chapter 2 coming alive. I'm now properly scared for Randi. Vee reads it as being picked, and she carries it home glowing, which is the dramatic irony working at full strength.
 
-Then the Smoothie Bird. This is the same high-table shelf as Chi Latte, and Vee is again on display, feet dangling. The book knows I'd notice. And Randi runs her. "You let him choose for you. And you liked it." Randi holds it up to the light and doesn't push, and Vee gives her the smaller, truer thing: "Because of him." Randi is farming her. I loved the hand-lift for "no bra is not an option," which was the first real heat in the chapter, and Randi's "Ask and then ravish" a beat late and low. Randi was in the picture, up the trail beside her. Hot, in a very clothed way.
+Cassie, though. She's folded up. The "she's got practice" excuse, Vee dropping her without noticing, and that small turned-over thing she lets lie. The book is quietly removing the one person who sees. It hurts, and I think it's deliberate. The bean bag scene before it is warm and funny, with Cassie's "how much did he give you to drink?" a flicker of real worry.
 
-The Switzerland catastrophe date is a clever small lie. It's invented, it reuses the Switzerland from the accent, and it reads as cover story, because we know where she was Friday. Vee is the only one who doesn't. That's the dramatic irony working again.
-
-Then Brooke, and "Vee's my dear friend." I did not expect Randi to hold her hand in front of the chapter president. It's the first time Randi spends something real. It may be the want leaking again, or the first time she's been brave. Vee reads it as being chosen out loud, and I think she's right, and I hate how right it is. Brooke asked, "who's your new friend?", and the taller girl's slow look worries me. Brooke already knew things, as I noted in chapter 2. If she tells Pace's secret or Randi's, this friendship becomes a liability for both of them.
-
-Complaints: the opening is slightly long-winded, and the narration explains again: "Randi had just spent something on her." It's a quiet chapter, the second in a row without real heat, and the jump to "six days later" is abrupt. I also notice that the hike is Sunday, and I want the hiking chapter. I want Pace's hands on her.
+The cost is that this is yet another gentle, charmed-Vee chapter with no heat. That's four of the last five. I'm patient because the Randi-Vee charge is finally on the page, with Vee's face going hot on the sunny side, but I need the hike or Randi's debrief to cash it in. Some of the narration also re-explains what I felt ("Randi had just spent something on her").
 
 GATE 9 — Dear
 DECISION: CONTINUE
@@ -20,14 +16,15 @@ CAPTURE: 7
 NEXT: 8
 HEAT: 1
 ROMANCE: 2
-ALMOST-STOPPED: "Randi had just spent something on her." The book translating the social charge for me right after I'd felt it.
-WHY: Randi harvesting Vee's story over a smoothie while Cassie is quietly edged out is dread done well, and "dear friend" in front of Brooke is the book's best turn so far. It's a second quiet chapter, so I need the hike to deliver touch.
+ALMOST-STOPPED: "Vee had been fine for two years. This was not fine. This had color in it." The narrator pointing at the subtext again, in a chapter with no touch beyond a hand on a table.
+WHY: Randi mining Vee for the debrief and then publicly claiming her as "dear" in front of Brooke is great layered irony. Cassie getting quietly sidelined hurts. But it's another heatless chapter, and I need the hike or the debrief to pay it off.
 
 LEDGER
-~ F4.2 DEEPENED: Vee excuses Cassie's absence herself ("it's fine to have your own people"), and Cassie's face folds away.
-~ S7.4 DEEPENED: Cassie's glad face during the kiss story and the look she hides on leaving makes me more sure she's in love with Vee.
-~ W8.5 ANSWERED: Randi heard it all over a smoothie, and she coaxed out "Because of him."
-+ SUSPICION: Randi's catastrophe date on Friday is an invented cover. She was somewhere else, and she used Pace's engineered evening as a prop for Vee to confess into.
-+ FEAR: Brooke and the taller girl saw Randi holding Vee's hand, and Brooke may now use Vee against Randi, or Pace against both.
-+ LOVE: "Vee's my dear friend." The first time Randi spends something real in public, even if she's still managing it.
-+ WAITING: The Sunday hike, and Pace's hands on Vee for real.
++ FEAR: Brooke saw Randi take Vee's hand and say "dear friend," and she'll use it against Randi.
++ SUSPICION: Randi's disastrous-date story was a cover, and her "ask and then ravish" slip is her real want leaking.
++ GRUDGE: Vee drops Cassie without noticing, and it hurts to watch.
++ LOVE: Randi's "dear friend" with the cool damp hand, spending real capital in front of Brooke.
++ WAITING: The hike, and Randi's debrief afterward.
+~ F2.1 DEEPENED: Brooke met Vee and toured her silently, so the exposure fear is now concrete.
+~ S4.3 DEEPENED: Cassie's flat distance now reads as being quietly pushed out.
+~ G8.6 DEEPENED: Another gentle Vee-charmed chapter with no heat; patience is thinning.

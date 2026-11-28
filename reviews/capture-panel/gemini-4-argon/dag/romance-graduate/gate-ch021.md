@@ -1,52 +1,49 @@
-*capture-dag-v3-grounded · gate ch021 · gemini-4-argon · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 674b0685672d · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 1 trimmed) + raw ch011..ch019 · history ch001..ch019 · ledger no seed b4d1f839e596 · 2026-11-22*
+*capture-dag-v3-grounded · gate ch021 · gemini-4-argon · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 674b0685672d · dated · memory grounded: facts ck-ch020@consensus (audited, 5 non-fact sentence(s) dropped, 1 trimmed) · history ch001..ch020 · ledger no seed 460ac7da80b4 · 2026-11-28*
 
 REACTION
 
-STOP. Stop right now!
-
-*"There's a lot of you covered in a lot of me."*
-*He twitched in her hands.*
-*She looked up at him, delighted. "You just—" She said it again, slower. "Covered in a lot of me." He did it again, and she laughed until her leg started sliding off his hip and he had to catch it, which helped nothing.*
-
-I am grinning so hard my cheeks actually hurt! Have you ever read a sex scene in a romance novel that was simultaneously a 3/3 scorching peak AND genuinely, helplessly hilarious?! Look at the mechanics of that whole sequence: she strides out into the den in this bias-cut burgundy silk masterpiece with no underwear on, hooks her bare leg up around his hip, opens his belt, and impales herself on him standing up on one tiptoe—and then the two of them realize they are about to ruin a handmade silk gown! So they have to do this absurd, desperate four-handed relay where she's holding his slick cock in both hands with her elbows fending off the skirt (*"Ow. Don't point down."* *"Sorry."*) while he tries to unzip and lift the dress off her, and in the middle of it she discovers that saying *"Covered in a lot of me"* makes his cock twitch in her hands, so she says it a second time on purpose just to feel him jump!
-
-And then when she wipes her slick hands in two long stripes down his bare flanks because his arms are full of silk, asks *"Are they clean enough?"*, and he says *"Let me see... Closer,"* studies her fingers like a hem, and sucks two of them into his mouth while holding her eyes?! My knees went out right along with hers!
-
-Wait—let's talk about the OYSTER YARDAGE!
-In Chapter 16 at 4:30 in the morning before he left for Chicago, we saw the folded oyster silk at the end of the cutting table—*"the part she did not know about, waiting on him."* I was guessing a slip or an undergarment, and instead:
 *"Under the burgundy there was a second softness, a doubled, quiet weight through the bodice and over the hips, oyster-pale where it showed at all. He'd lined it, there and nowhere else: a soft wall set into the only parts of her the dress had decided not to give away."*
-He lined the bodice and the hips in oyster silk so she could wear the dress completely bare underneath without a bra or panties showing through the silk, while leaving the rest of the bias-cut burgundy unlined so it flows like water! And look at what happens when she steps in front of the newly hung full-length mirror (screw heads still bright because he hung a mirror in the sun porch just for her!) and takes a step:
-The slit parts all the way up to the jut of her hip, she sees the pale edge of her underwear cutting the line, and instead of taking smaller steps to hide herself, she hooks her thumbs into her waistband, takes her underwear off, and strides out to him bare under the silk!
-Look at the chapter title: *Peekaboo*. Every step she takes toward him in the den, the slit swings open from calf to hip—giving her whole bare leg and hip and taking it back and giving it again!
 
-And then that beat on the bed!
-Remember in Chapter 18 when Randi told Vee at Sunday brunch: *"You paint the toes for a man who's going to have your feet bare in his hands. You did those Friday. For him"*?! On Friday night in Chapter 17, her frosted-plum toenails were hidden inside her ballet flats and the room was dim, so we never saw him notice them. Here, in the bright Thursday afternoon light, when he puts her down on the bed, she puts both bare feet flat on his chest to hold him off at the length of her legs—*"The plum on her toes against all that skin"*—and lets him look all the way down the open length of her, and he takes one ankle and moves it slowly out to the side to look at her completely open!
-Wait—also remember Chapter 1 on the bench: *"He liked her feet. He had not yet told her that."* With Randi, he noticed her small pale feet when he took her heels off on the bench, and never said a word. With Vee, she plants her frosted-plum toes right on his chest, makes him stop and look, and when he eases back into her an inch at a time and holds still just to make her feel what the restraint is costing him, she says *"You're enjoying this"* and he says *"Very much."*
+OH MY GOD. IT'S IN THERE.
 
-AND CONTRAST THIS WITH CHAPTER 19!
-I cannot get over the whiplash between Chapter 19 (*Portion*, Sunday night with Randi) and Chapter 20 (*Peekaboo*, Thursday afternoon with Vee):
-— In Chapter 19, Randi said *"You've got her Friday to Sunday. You've got her all weekend, every weekend."* And now it's *Thursday afternoon*! He isn't even keeping Vee in the Friday-to-Sunday box anymore—she's in his house and in his bed on a Thursday afternoon! (And wait: Thursday night is sorority chapter night—is Randi going to try to come over after chapter tonight like she did in Chapter 1, or is Vee gone before evening?!)
-— In Chapter 19, Randi rode him in silence with her eyes shut, her hair over her face, and immediately rolled away into the cashmere blanket with her back turned while he lay awake behind her, afraid to touch her hair.
-— Here in Chapter 20, Pace and Vee crash into the hallway wall laughing with him inside her, finish with his eyes wide open on hers, and afterward *Pace* falls dead asleep flat on his back because he was up half the night finishing her dress, and in his sleep he makes a sound and pulls Vee into his arm without even waking up!
+When she slipped that dress over her head and felt the doubled weight of the oyster lining through the bodice—and then found the invisible closure already finished at her side—I actually gasped and grabbed my own throat! Pace sewed the waist shut last night! Which means he never looked up inside the lining before closing the seam, and Randi's slick-stained strip of burgundy silk from Tuesday night is *permanently sealed inside that bodice right over Vee's chest*! When Vee pressed herself against Pace in the den with the silk crushed between them, Randi's secret talisman was literally right there between their hearts! And look at the very last line of the chapter: *"the dress going dark in its window at the far end of the house, getting away with something."* Vee thinks *she's* the one getting away with something, and meanwhile the dress itself is hanging in the dark window holding Randi's secret inside its lining! Chills. Absolute full-body chills.
 
-Oh, and did you catch the shoe detail when she was standing on the pedestal in front of the mirror?!
-*"The hem pooled at her feet; the dress wanted a height she wasn't giving it, and more of one than she owned. She thought of the pumps at the back of her closet, the sensible pair that went with everything, the leather gone soft and the heels worn low, nowhere near tall enough for this and wrong even if they had been... because the shoes this called for weren't anything she owned, and that woman could wait."*
-Wait a second! Why did Pace cut the hem of a custom-fitted gown long enough to require high heels she doesn't own?! Because he noticed her rising up onto her tiptoes during the fitting in Chapter 14 (*"rising, not on purpose, up onto her toes, half an inch, an inch... He cut his eyes sideways at her heel"*), OR is someone—Pace? Randi?!—going to put her in a pair of killer heels before Tuesday's induction?!
+And yet at the exact same time—how did this chapter manage to be the most joyful, hilarious, blisteringly hot, heart-meltingly romantic thing I have read all year?!
 
-And look at the very last lines of this chapter:
-*"In the daydream she didn't fold her arms or find the wall; she stood in the middle of the light and let them look. It just felt like what she was for. She settled back against him, and he made a sound in his sleep and his arm came down around her without his ever surfacing, and she lay there happy, the dress going dark in its window at the far end of the house, getting away with something."*
-She is so happy, so whole, so completely transformed in her own skin—and she has no idea what "getting away with something" actually means in this house.
+Let's talk about the dress reveal first. When Vee stops with her hand over her mouth and cries because *"he'd taken all that trouble and then taken the further trouble to hide the trouble, so the only thing left for her to see was the part that looked like no trouble at all"*—if that isn't the whole thesis of how Pace loves someone, I don't know what is. And the way the dress feels on her body! *"Everything she'd ever worn had been cut for no one in particular. This one had been cut to the actual shape of her, and to no one else's."* Every woman with curves who has spent her whole life fighting off-the-rack waist gaps and pulling her cardigan shut knows what a miracle that sentence is. And when her mother's voice flares up automatic—*Floozie*—and she makes herself keep looking in the newly hung mirror (he hung a full-length mirror just for her!) until the shame turns into *"a lot of woman who knew exactly how much she was"*?!
 
-GATE 20 — Peekaboo
+Wait—also, clock the detail about the hem! *"The hem pooled at her feet; the dress wanted a height she wasn't giving it, and more of one than she owned."* Why did Pace cut the hem too long for her bare feet when he measured her to the millimeter on Saturday?! Because he knows she needs tall heels for a formal gown—and wait: is HE going to get her the shoes, or is RANDI going to show up with a pair of killer heels for her (remember how much Randi notices shoes, and Pace praising Randi's beautiful feet in Chapter 20)?!
+
+And then *Peekaboo*! The thigh-high slit!
+When she sees the pale edge of her underwear cutting across the line of the slit, and instead of taking smaller steps, she hooks her thumbs in her waistband, steps out of her underwear, and strides out to the den commando with the slit swinging open to her hip with every step!
+And the sex scene that follows is a ten-out-of-ten Hall of Fame romance scene because it is *funny* and *scorching* at the exact same time. In 99% of spicy books, the minute sex starts, both characters turn into solemn porn automatons who never bump an elbow or worry about dry-cleaning. Here, she climbs him in the den and takes him inside her standing up because neither of them can wait three seconds—and then she panics about ruining the silk dress he spent all week making!
+The sheer physical comedy and heat of the "saving the dress" relay had me grinning so hard my face hurt:
+- Her holding his wet, heavy cock in both hands to fend it away from the burgundy silk while her leg is still hooked over his hip!
+- *"Ow. Don't point down."*
+- *"It's not easy. There's a lot of you covered in a lot of me."* And him twitching in her hands when she says it—so she repeats *"Covered in a lot of me"* slower just to feel him twitch again and laughs until her leg slides off his hip!
+- Wiping her slick hands in two long deliberate stripes down his flanks while his arms are trapped holding the silk above her waist, and then Pace inspecting her fingers "with the care he'd give a hem" before sucking two of them clean while holding her eyes! I nearly slid off my couch.
+
+And then the hallway carry where they bounce off the wall laughing, and the bed!
+Look at the callback to Friday night: in Chapter 17, she painted her toenails frosted plum and hid them in ballet flats. Today, she puts both bare feet flat against his chest—the plum toenails against his skin—to hold him off and make him *look* all the way down her open body! And when he moves one ankle out to the side to open her wider and says *"I'm looking,"* there is zero shame left in her at all. And earlier in Chapter 16, when Pace was fucking Randi hard at the edge of the bed, the bedframe he built creaked once (*"a small sound he had never heard from it"*); here with Vee, *"the headboard talking"*!
+
+And the ending in bed!
+Look at the contrast with Chapter 20:
+On Tuesday night (two nights ago!), Pace fell asleep flat on his back after the wax scene, and Randi slipped out of bed, went to the cold sun porch, masturbated on the pedestal in the dark, hid her slick in the dress, and left him to wake up in a cool bed alone.
+Today (Thursday afternoon), Pace falls asleep flat on his back—exhausted because, as Vee tenderly assumes, he stayed up late last night finishing her dress (and she has no idea he was also up late Tuesday night with Randi!). And instead of leaving him, Vee lies there warm and happy—"The only one awake in the warm house," just like Randi was on Tuesday night, except in the light and warmth!—daydreaming about walking into her induction late on purpose and letting the whole room look at her, and when she settles back against him, *his arm comes down around her in his sleep*.
+
+My heart is bursting and I am terrified out of my mind for Tuesday's induction.
+
+GATE 21 — Peekaboo
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
 HEAT: 3
 ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: This chapter had me grinning, swooning, and fanning myself all at once—from the reveal of the oyster-lined burgundy gown and Vee ditching her underwear for the slit, to the hilarious and scorching four-handed dress rescue ("*Covered in a lot of me*"), to him sucking her slick fingers clean and pulling her into his arm in his sleep.
+WHY: That scene where they're trying to get the burgundy silk dress off her without getting her slick on it—Vee holding him in both hands saying "Covered in a lot of me" just to make him twitch, and Pace sucking her fingers clean while holding the gown up—was the hottest, funniest, most alive sex scene I've ever read. Knowing that Randi's secret silk strip is now permanently sewn inside that bodice lining while Vee falls asleep in Pace's arms has me completely hooked.
 
 LEDGER
-+ LOVE: The hilarious, scorching four-handed dress rescue—Vee holding Pace's slick cock in both hands to protect the silk, discovering that saying "Covered in a lot of me" makes him twitch in her hands, and Pace sucking her fingers clean before they hang the dress back up.
-+ WAITING: Where the high heels that finish the line of the burgundy gown are going to come from—since Pace cut the hem for a height Vee doesn't own.
-~ W16.3 ANSWERED: The secret "oyster yardage" was an oyster-pale silk lining built into just the bodice and hips of the burgundy gown—"a soft wall set into the only parts of her the dress had decided not to give away" so she can wear it completely bare underneath.
++ LOVE: The sheer erotic joy and physical comedy of the dress-rescue scene—"Ow. Don't point down," Vee repeating "*Covered in a lot of me*" just to feel him twitch in her hands, wiping her slick down his flanks while his arms are full of silk, and Pace sucking her fingers clean.
++ LOVE: Vee putting both bare feet (with the frosted plum toenails!) flat on Pace's chest to hold him off and make him look down the open length of her body when he moves her ankle wide.
++ SUSPICION: The hem of the burgundy dress pooling at Vee's feet ("the shoes this called for weren't anything she owned") is a setup for either Pace or Randi to provide the heels for Tuesday's induction.
+~ F20.5 DEEPENED: The dress is completely finished with no visible seam or closure—meaning Pace sewed the waist shut without noticing Randi's slick-stained scrap of silk, and Vee just wore it against her skin (and pressed it between her and Pace!) without either of them knowing.

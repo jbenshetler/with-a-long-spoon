@@ -1,29 +1,29 @@
-*capture-dag-v3-grounded · gate ch017 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 32d615227d2d · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 1 trimmed) + raw ch011..ch016 · history ch001..ch016 · ledger no seed 9bb5916265d9 · 2026-11-22*
+*capture-dag-v3-grounded · gate ch017 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 32d615227d2d · dated · memory grounded: facts ck-ch010@consensus (audited, 1 non-fact sentence(s) dropped, 1 trimmed) + raw ch011..ch016 · history ch001..ch016 · ledger no seed f0e9f2eec304 · 2026-11-28*
 
 REACTION
 
-Well. It finally happened, and I'm of two minds, which is where this book keeps me.
+Oh. They finally did it, and the book gave me Vee's side of it, fully explicit, which I wanted. I'm a little stunned at how well the shame-and-heat engine works when it's allowed to run all the way. "They ran on the same wire" is the line. The mother's *floozie* arrives, the nipples tighten, she keeps kissing him. Chapter 10 was the first time that voice became the heat, and this chapter makes it the whole current. The oral is hot because she's waiting for the shame to close her and it doesn't. "She was burning through it." I felt that.
 
-The heat is real. The kitchen kiss, "Famished" landing a beat late, the apron strap. Then the mouth on her through the satin and the shame running alongside the heat "on the same wire." "He looked up at her and said: 'Would you be bothered if I was too hard?'" That's the fitting scaled up, and it's good. The line that got me: the shame "was still running and she could not find the top of it and she did not try. It was the first time that had been true." That's the book's engine, and it delivers. And the trade. She folds her soaked panties in thirds, spot centered, and hands them over naked in his kitchen. "Trade." That's bold, funny, and exactly her: she's giving back the shirt-for-shame exchange. I whooped. Pace's private shoulders were a nice touch.
+The green set is what I'm chewing on. She bought it for the color, "silly to leave the bra," and the book plants the crystal strings and the wet spot like a reprise of the satin disaster. She folds the panties in thirds, spot centered, and hands them over. "Trade." She's turning the thing she was mortified by into a gift, on her own. It's the Oops move again. I loved her for it, and it's also a little chilling, because the one other person who turns her shame into an offering is Randi, who steers the whole thing from the dark. And "the first time that had been true" at the end of the sex reads as the book telling me this is her freest moment, which I know is built on a lie. Dramatic irony is eating me alive. He didn't tell her. She's giving everything, informed of nothing.
 
-But I was braced for the bench, and I got the plain white bed, so that's another door shut. The oyster yardage, the bench, Randi: all still held. I'm a little suspicious of how smoothly the chapter goes. Pace seems to have no reaction to anything. After Randi's "I don't tell her," he is simply a good host. The reader knows what he's withholding, and Vee, naked and glowing, is in the one chapter where she thinks she's got everything. The dramatic irony does heavy lifting that the prose doesn't.
+Pace here is lovely, which is the problem. "Would you be bothered if I was too hard?" is a real question and a hot one. He's still watching her face the whole time. But he also says nothing when she says "I never thanked you for the shirt," and I know what he didn't say. The scar high on his thigh and the unexplained pink mark on his side, which matches the birthmark, are new bits of him I want explained. The apron and the fra diavolo are cozy. I notice she thinks "for their first time" about her wardrobe and yet "Dinner Friday" is exactly what Randi had him pass up telling her over.
 
-Complaints: the opening is a lot of throat-clearing (the mall, the plum polish, the shoe agonizing) and tells us about the green set before it matters. "Floozie" appears four times and the mother's-voice loop is wearing; I got it in ch10. The narration also explains, "the evidence that had been building since the kitchen." And the scar on his thigh is dropped in and ignored; I'll remember it. Randi absent entirely again, and I keep wanting her.
+Complaints: the opening is a long run of shopping and toenails and outfit dithering before anything happens. I'd have trimmed it. Some lines explain the feeling ("That was the worst it had"). The sex is a bit sequential, mouth then missionary, and the second orgasm is shorter on texture. And I missed Randi, though she haunts every page. Randi's whole plan is steaming toward Vee being undone by a woman's mouth, and I know it's coming. I want that next.
 
 GATE 17 — Famished
 DECISION: CONTINUE
 CAPTURE: 8
-NEXT: 8
+NEXT: 9
 HEAT: 3
 ROMANCE: 3
-ALMOST-STOPPED: "She bought it without trying it on, for the color." The shopping and shoe inventory before the door opened was slow.
-WHY: Finally the payoff, explicit and emotionally exact, and the folded panties are a great beat. Everything I fear is still waiting behind the plain white bedroom, and I want the bench and Randi's face.
+ALMOST-STOPPED: "She left the toenails for Friday." The shopping, polish and outfit-dithering opening ran long before anything happened.
+WHY: Shame and heat running on one wire, and Vee folding her soaked panties and saying "Trade," is the best thing she's done. The explicit sex finally lands, and every tender beat has Randi's silence under it. The opening drags a little.
 
 LEDGER
-+ LOVE: Vee folding her soaked panties in thirds and handing them over: "Trade."
-+ LOVE: "The first time that had been true": the shame running and she doesn't look for the top of it.
-+ SUSPICION: The scar high on Pace's inner thigh and the matching pink mark on his side will matter, and it's tied to the "parents" closing.
-+ WAITING: The bench and the oyster yardage, and Vee finding out about Randi.
-~ F12.1 SHIFTED: She's slept with him in the plain bedroom; the bench is still hidden.
-~ W6.4 SHIFTED: Vee is in Pace's bed now; Randi's hands are still absent from it.
-~ F16.1 DEEPENED: The dinner was warm and ordinary, and the secret sat under every minute of it.
++ LOVE: Vee folding the green panties in thirds, spot centered, and handing them over with "Trade," turning her shame into her own gift.
++ LOVE: "They ran on the same wire": the mother's *floozie* and the heat as one current, with the shame never closing her.
++ SUSPICION: The scar high on Pace's inner thigh and the pink mark down his side matching his birthmark point to an injury or history he hasn't told, maybe tied to the "parents" flinch.
++ FEAR: Vee's freest, most fully given night is built on Pace's omission, and Randi's mouth is waiting at the end of it.
++ WAITING: Randi and Vee finally in a room together, and what Pace says to Randi about tonight.
+~ F16.1 DEEPENED: Vee gave everything tonight knowing nothing, which is exactly the lie by omission I feared.
+~ S16.3 SHIFTED: The oyster yardage is still unmentioned, so whatever it is, it's still waiting.

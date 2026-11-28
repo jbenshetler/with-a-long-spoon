@@ -1,36 +1,39 @@
 # Cold read (grounded) — Peekaboo
 
-*scene: scenes/peekaboo.md · model: glm-5.3 · memory: consensus ck-ch010@92fbcef4cdbf + raw ch011..ch018 · reader-protocol: v3-grounded-checkpoint*
+*scene: scenes/peekaboo.md · model: glm-5.3 · memory: consensus ck-ch020@2fb0c9d2e5e4 (no window) · reader-protocol: v3-grounded-checkpoint*
 
 ## Reader reaction
 
-**The felt read.**
+The felt reaction must wait — first, I need my reading packet. Packet id: unknown here; let me check.
 
-I came into this one still carrying the chill of "Portion" — Randi's untouched bowl, her eyes shut, the *tell me* that never came — and this chapter opens the drapes on all of it. The sun through silk was almost too much at first; I felt the whiplash of it. And then I stopped fighting, because the chapter earns every ounce of gold it pours. Pace *grinning*, "helpless with it, the way a kid can't keep a surprise in his mouth one more second" — I've read him as contained for ten chapters, and this is the first time I've seen him genuinely boyish, and it undid me before the dress even did. When she put her hand over her mouth and said "You made this," wet, I was wet-eyed with her. The detail that got in: "he'd taken all that trouble and then taken the further trouble to hide the trouble." That's him all the way down — and it's also, I notice with a small cold flicker, exactly the shape of the game he and Randi are running on her. The same virtue and the same method. The book keeps handing me tenderness and machinery made of the same material, and I felt that doubling here more sharply than in the fitting chapter.
+Wait — I was not given a packet id. Everything is inline. I read the chapter above and the checkpoint as my memory.
 
-The heat is the highest the book has taken me. Not because it's the most explicit — "Famished" was — but because this is the first time the sex is *funny*. "Ow. Don't point down." I laughed out loud. The whole standing relay — the silk to protect, the elbows fending, the dress at half-mast while she laughs too hard to be undressed — is the most human sex scene I've read in this book, and the laughing made it hotter, not cooler. And the finger-cleaning beat went through my knees along with hers: "he took two of them into his mouth… with his eyes on hers the whole while." That's the hottest single moment in the chapter for me, and it's him being careful — checking her slick-covered hands before she touches the silk he made her. Care and heat fused into one gesture. That's this book at its best.
+The felt read:
 
-Vee deepens enormously here, and mostly through her own choices: she takes the underwear off *herself*. After chapters of her body "answering on its own" and her scrambling to hide the evidence, the turn — "she was the one who'd taken the edge away… the shame of it went through her hot, and it crossed into wanting almost before it was shame at all" — landed as the real climax of the book so far, bigger than any orgasm in it. The slit opening to the hip and her deciding what shows. She *strode* to him. I've been waiting chapters for that stride and I punched the air.
+This chapter is pure pleasure, and I don't mean only the obvious kind. The whole thing lands like a reward after chapters of slow-building want — Randi's coldness in ch19, the wax and silk of ch20, and this is what all that tension has been pointing at: Vee, in the dress, at last. When she steps into the gown and it "came down her like water finding its level," I actually put the book down for a second. After all the *floozie*, all the carefulness, all the poverty — the sentence about everything she's ever worn being "cut for no one in particular" — this is the first time Vee has ever been the shape things are made for. That got me more than the sex did.
 
-My unease is real but it's all in what I know and she doesn't. "Getting away with something," the last line, is lovely — and also exactly what Randi and Pace are doing, and what Randi is increasingly *not* getting away with. Laying Vee's glow directly against Randi's cracked-cold dinner makes both read harder: I can't fully trust Pace's sweetness knowing he went from that bed, from a woman who wouldn't eat his food, to finishing this dress — and I can't tell whose thread the dress was finished on. The mirror "newly hung, the screw heads still bright" caught my eye and I'm holding it open — set up for her, or for something else? I don't know. One line did snag me as a reader: "It just felt like what she was for." Being looked at as *purpose* — that's the phrase I'd want this book to interrogate someday, and I suspect it will. Also the plum toes on his chest are now an answering image to Randi's blue toenails in her heels in chapter one, and that rhyme made me shiver pleasantly and unpleasantly at once.
+And I did feel the sex. The comedy in the middle — the logistics of the dress, "Don't point down," the laughing with the dress at half-mast — is the most charming thing this book has done. It's the first sex scene in the book that made me laugh out loud, and the laughing made it hotter, not less hot. Him cleaning her fingers with his mouth did something to my knees too.
 
-The title: "Peekaboo" — at first I thought it was just the slit. Now I think it's the book's whole method said out loud. The bench hidden in the table, the dress with no findable closure, the effort hidden inside the gift, Randi's face over her selves, Vee's shame converting to showing — everything here is a thing revealed that was always there. Pace couldn't keep the surprise in; the book is about what happens when everyone finally can't. The volume title, *A Polite Invitation*, reads truer every chapter — "may I" is the whole seduction, dinner and the fitting and this afternoon all invitations politely extended. The series title, *With a Long Spoon*, keeps its menace: you sup with something with a long spoon, and I now believe the thing being supped with is each other.
+The detail I keep circling: she takes her underwear off *because of the slit*. Her first thought is to hide it, and the second "didn't care what showed." She does with the dress what she did with the green panties — turns shame into heat and keeps it. "She was the one who'd taken the edge away." That's the clearest picture yet of what Vee is becoming.
 
-What I want next: the induction, in that dress, the room turning — and I dread it, because public debut means Randi adjacent, sorority eyes, and Randi is cracking. I have no suspicion of Vee or Pace *in themselves* — everything "off" is off in the architecture I know and they half-know. I'd guess (guess only) that the dress is going to do work neither of its makers intended.
+What I know that she doesn't: Randi's silk strip is hidden in that bodice. The thought of Randi's secret claim literally sliding over Vee's skin, while Vee is having this unguardedly happy afternoon, gives the ending — "getting away with something" — a second meaning she can't hear. That's the only shadow here, and the text earned it honestly through the checkpoint, not through anything this page did wrong.
 
-**Cast present (in person):** Vee; Pace.
-Mentioned only: Randi (implicitly, via "the best she'd had" — not by name on the page); the induction's imagined "other girls."
+Pace deepens here: the screw heads still bright, the up-all-night finishing, the "grin, helpless with it." He is at his most lovable. The final image of her as the only one awake, daydreaming about the induction, made me genuinely warm.
 
-**Heat:** 3 — the standing sex, the slit, the fingers in his mouth, and the laughter fused into all of it; the wanting dominates and never goes slack.
+I'm braced. The induction is coming, and Randi will be there.
 
-**Romance:** 3 — the dress in the window, "You made this," the tears she doesn't wipe, his arm coming around her in sleep; the strongest declaration the book has made, and it's made of silk.
+**Cast present (in person):** Vee, Pace. Mentioned only: Randi (via checkpoint knowledge, not named in the chapter).
 
-**Motifs & images:** the pedestal, moved and repurposed (repeat, ch. "A Round"); the full-length mirror, newly hung, screw heads bright (first sighting — holding it open); "floozie," flaring and failing to hold her (repeat, chs. 4, 7, 10, "Famished"); tears at being given a made thing (repeat, "Two Towels"); plum-painted toenails on a man's chest (first — rhyming with Randi's blue toenails in ch1); hiding the effort inside the gift (repeat of the bench-hidden-as-table, ch1); "getting away with something" (first); Pace's hands — the measurement-made hands now on the body they measured (repeat).
+**Heat:** 3 — the wanting runs the whole chapter; the standing-up scene and the finger-cleaning beat are among the hottest in the book so far.
 
-**Symbolism:** the slit — shame converted into chosen display, the whole arc of Vee's desire in one seam; the lined bodice, "a soft wall set into the only parts of her the dress had decided not to give away" — garment as courtship, deciding what to reveal; light through silk as the unhidden self.
+**Romance:** 3 — this is a romance peak; the gift, the shared laughter, the daydream at the end.
 
-**Characterization:** Vee deepens most — from evidence-hider to edge-remover, and the comedy is hers as much as his. Pace gains a boyish register I hadn't seen and it fits rather than contradicts. No one went thin. Randi is felt hardest in absence.
+**Motifs & images:** Repeat: the burgundy silk, now finished (first introduced ch13); the pedestal moved from fitting to display; "floozie" returning from ch4/ch17; Vee's toes painted plum (ch17); rising onto her toes (ch14, fitting). New: the slit, the screw heads still bright, "no seam of effort showing."
 
-**Pace — within the chapter:** the reveal and the fitting-to-sex movement earn every beat; the only slight lag is the post-coital daydream, which sits a beat longer than it needs — though "what she was for" makes me glad it's there.
+**Symbolism:** The dress as the inverse of the bench — a hidden thing now visible; Vee is "hung in the window," displayed as the bench is concealed.
 
-**Pace — chapter to chapter:** building — this is the book's peak so far, and it lands *because* "Portion" cooled the pan first; the alternating Vee-glow / Randi-crack rhythm is tightening, and I don't think it can hold much longer.
+**Characterization:** Vee deepens most — she decides, acts, and enjoys deciding. Pace deepens too; his love language is labor that hides its own labor.
+
+**Pace — within the chapter:** tight, well-earned; nothing dragged.
+
+**Pace — chapter to chapter:** the warmest and lightest chapter yet, a deliberate peak before whatever the induction brings.

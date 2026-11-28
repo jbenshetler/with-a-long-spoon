@@ -1,41 +1,37 @@
 # Cold read (grounded) — Fed
 
-*scene: scenes/fed.md · model: glm-5.3 · memory: consensus ck-ch010@92fbcef4cdbf + raw ch011..ch016 · reader-protocol: v3-grounded-checkpoint*
+*scene: scenes/fed.md · model: glm-5.3 · memory: consensus ck-ch010@df70213441fd + raw ch011..ch017 · reader-protocol: v3-grounded-checkpoint*
 
 ## Reader reaction
 
-## Felt Read
+## Felt read
 
-Something crossed Cassie's face for half a second when Vee walked in — before the grin got read. Whatever it was, it was gone before it "found a name," and Vee never sees it. I did. The whole chapter pivots on those two retellings, and what unsettles me isn't anything Vee notices — it's that she has become fluent in exactly the skill I've been watching Randi hone since chapter one: the edited surface. She lifts the middle out of the night "clean as she went, the way a ladle takes soup from the pot and the surface closes without a hole." That's Randi's craft. Vee learned it from her.
+Vee's happiness is so naked on the page it almost embarrasses me on her behalf — and that's exactly the note the chapter opens on. The line "She had never in her life been so happy" lands with an odd, almost ominous purity: nothing about this book has let a character be this unambiguously fine, and I've read enough of this author to feel the floor under it. But the chapter earns the happiness first, and I let myself be warmed by it.
 
-And then the panties. The zipper halfway down, the stop — the first genuinely new body in the chapter. Vee knows Cassie reads everything "fast and whole," and she zips back up rather than let the evidence of what she's become land on the floor. "The next thing she took off would not be a story she was editing." That image stayed with me. And then the chilling kindness of Cassie's exit — "lover" — aimed exactly right and landing entirely wrong.
+The Cassie scene is my favorite thing here. "Vee wanted to be clean" — and then the zipper stops at halfway because the green is gone, traded, and the edit becomes literal: "the next thing she took off would not be a story she was editing." That's the whole Vee problem in one gesture. And Cassie — chin on knees, "Mm," and she lets it stand. She feels the seam. She doesn't pull it. That's Cassie's love exactly: she clocks the hole in the story and lets Vee keep it. Cassie's casual "get your brain back from your boyfriend" — *wrong, and she doesn't know it's wrong* — actually ached a little, because Cassie has no category for what Vee is actually becoming.
 
-With Randi, the lunch scene plays two ways for me. On the surface it's the warmest I've felt toward her in chapters — "You're not caught, sweetheart. You're lucky" is genuinely good friend material. But two things snagged. First, her interrogation technique is now unmistakable: "I only got dinner that night, dinner and a boy in a hurry, that was my whole evening. I'm running on fumes here." That line reeked the moment I remembered she drove to Pace's house the morning after his first date with Vee and demanded details in bed. Randi doesn't ask because she's a supportive girlfriend; Randi asks because knowing is the point. Second, and this is the one I can't let go: the Kentucky in her voice. "The esses running long, the a's lifting." The checkpoint has taught me exactly what that means — Kentucky comes on when she's moved. She was moved. By Vee describing Pace taking her apart. That is not how a platonic lunch sounds.
+The brunch is Randi at her most legible and most alarming. The accent creeping in ("Gawd, Brooke is *such* a tyrant" — the Kentucky coming out, which the book has told us only happens when something moves her) while she's extracting the sex details is a chilling, gorgeous touch: her arousal is showing through her diction. "You paint the toes for a man who's going to have your feet bare in his hands" — she's half-seducing Vee over this table and Vee is drifting happily into it. The moment she "hears without being able to name it" and rationalizes it as drunk on one mimosa — I know what Vee doesn't (Randi and Pace are lovers, Randi's accent comes out when she's moved, and the "sad little story" about the beautiful ex is almost certainly Pace, fed back as camouflage) — and the dramatic irony is becoming almost unbearable. When Vee innocently describes the bench-table in his *bedroom* — "heavy, full in a way it doesn't need to be" — and Randi's hand comes down flat and she bolts from the table, I actually laughed out loud. She's not going to the bathroom. That "hold that thought, babe" is Randi going to text Pace, or compose herself, and the reader is let in on the joke while Vee blithely finishes her mimosa.
 
-The kiss again, longer this time. "She took a little more before she let her go." And Vee didn't look for who saw them. That's the movement of the chapter: Vee has stopped surveilling herself in Randi's presence. She let the second mimosa go unpriced. She let the kiss land unexamined.
+The second kiss — "Randi's mouth eased back without leaving hers, and then she took a little more" — and Vee doesn't check the street this time. That quiet escalation is the chapter's real spine: Vee stopped looking for who might be watching. And "Your man Pace doesn't know how lucky he is" is pure Randi-dramatic-irony — she knows precisely how lucky he is.
 
-Pace never appears and is everywhere — the apron, the Chianti breathing before she came, the trade. Vee calling her post-sex kitchen hour "the best thing in her life" is the same note as chapter 1's apple slices: she's ravenous, and he feeds her.
+Title, "Fed": I read it three ways. Vee, post-sex and post-fra-diavolo, fed in the body and in the older emptiness the book has tracked since ch8. Also: fed *to* — Vee as a thing being fed upon by two people with a plan. Both readings live in the chapter at once, and that doubleness is the most unsettling pleasure in the book so far.
 
-The title gave away nothing — it's the feeding itself: Chianti, cooking, being given things, being kept. The volume title, "A Polite Invitation," keeps accruing dread; nothing here is impolite, and everything is arranged.
+The induction letdown ("It's okay. Really.") with Randi's lie-by-calendar felt pointed: I now strongly suspect Randi *could* be there, and the "Brooke's officers meeting" is a dodge — a guess from here, but the face-down phone beat read as concealment.
 
-I dread the moment Vee learns the middle she kept from Cassie was handed to Randi without her ever having to ask for it — because Randi pulled it out, which is the very thing she'll have to face someday. But nothing here tipped into darkness yet — the dread is mine, not the page's.
+**Cast present (in person):** Vee, Cassie, Randi. Mentioned only: Pace, Brooke, Kinsey, Randi's "old boyfriend."
 
-## Structured Block
+**Heat:** 2 — no sex on the page, but the whole chapter is post-coital afterglow threaded with Randi's extracting, and the wanting runs under every line.
 
-**Cast present (in person):** Vee, Cassie (dorm), Vee, Randi (brunch). Mentioned: Pace, Randi's old boyfriend, Meg.
+**Romance:** 2 — Vee's account of watching him cook "wrapped up in him" is genuine tenderness; Randi's "You're not caught, sweetheart. You're lucky" lands as real warmth under the manipulation.
 
-**Heat:** 3 — sustained charge; a full sex scene opening the chapter, then a brunch charged with wanting throughout.
+**Motifs & images:** frosted-plum polish (first sighting, and its echo of the burgundy silk); the green panties, now given away (repeat of the "Trade" — and the bare drive home); the bench-table surfacing again ("ungainly" — Randi's own word from ch3, placed in Vee's innocent mouth); Randi's accent arriving (repeat of "it came out of hiding when something moved her"); the mimosa and money arithmetic (repeat: Thursday, the right side of the menu); the kiss at the curb (repeat, escalated); "There's my girl" / the ID reading as a new Leo-tells.
 
-**Romance:** 2 — Vee's midnight-kitchen recitation and Randi's "you're lucky" warmth; the kiss on the mouth is a step past last chapter's.
+**Symbolism:** the "ladle takes soup from the pot and the surface closes without a hole" — Vee's self-editing, and the surface of the book itself. The trade: her body's secret evidence handed over, kept by him.
 
-**Motifs & images:** the right-hand column of prices (repeat, ch7/How It's Done) — and its breaking: "the second one she did not price at all" (first); the Kentucky accent surfacing (repeat from ch1/ch3, now on Randi); feeding and being fed (repeat from ch1); "Trade" — the folded panties handed over; the zipper half-drawn, stopped, zipped back up (first); Vee's mother's word arriving and being dismissed.
+**Characterization:** Vee deepens — the fear "how much of herself she'd handed over without ever once deciding to" is her old shame converting into joy. Cassie stays true and quietly watchful. Randi's mask slips in the accent and the exit; Vee's fond blindness does the rest.
 
-**Symbolism:** the mimosa priced against Thursday, then unpriced — Vee crossing out of scarcity into a world where things are simply had; the "ladle" of edited truth — performance as Vee's inheritance from Randi.
+**Pace — within the chapter:** Cassie scene tight and perfect; brunch runs long but the length is the seduction.
 
-**Characterization:** Vee deepens — her happiness is rendered as loss of self-surveillance, which is both her growth and her danger. Cassie reads as still attuned, still shut out. Randi is legible to me now in a way Vee can't see: her warmth and her extraction are the same gesture.
+**Pace — chapter to chapter:** the plan advances without advancing on the surface — building nicely; this is the calm, bright chapter before I suspect things tip.
 
-**Pace — within the chapter:** both halves earned their length; the dorm scene's zipper moment is the pivot and everything before it sets that up.
-
-**Pace — chapter to chapter:** building steadily — the Pace-Vee consummation this chapter clears the deck for whatever Randi does with what she now knows.
-
-**Pace — chapter to chapter:** the book is holding its line — each chapter pushes Vee one step further into the arranged world, and I want the next one immediately.
+**Pace — chapter to chapter:** holding and tightening — the triangle's machinery is humming under a lovely, ordinary weekend.

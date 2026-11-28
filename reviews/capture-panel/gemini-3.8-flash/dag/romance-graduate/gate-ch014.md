@@ -1,18 +1,24 @@
-*capture-dag-v3-grounded · gate ch014 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha ad4c8ac85901 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 1 trimmed) + raw ch011..ch013 · history ch001..ch013 · ledger no seed f089efea8328 · 2026-11-22*
+*capture-dag-v3-grounded · gate ch014 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha ab501326541c · dated · memory grounded: facts ck-ch010@consensus (audited, 1 non-fact sentence(s) dropped, 1 trimmed) + raw ch011..ch013 · history ch001..ch013 · ledger no seed 0846d0f2307c · 2026-11-28*
 
-REACTION — My hand was literally clamped over my mouth for half of this chapter. I am completely, helplessly wrecked.
+REACTION
 
-This was not just hot. It was devastatingly, agonizingly erotic in a way that feels so psychologically true it almost hurts to read. The sheer vulnerability of standing on that riser in the bright afternoon sun, stripped of her bra, watching her own nipples tighten in a warm room and having to just *stand there* and endure being looked at—and then the satin.
+I am literally holding my face in my hands right now. I don’t think I took a full breath for three straight pages. My god. The sheer, suffocating, unbearable heat of this chapter—and nobody even took off their underwear!
 
-God, the satin. My stomach plummeted right along with hers. Every woman who has ever felt her body betray her with arousal at the exact wrong, exposed moment felt that in her marrow. The shame of it! Her mother’s voice screaming *floozie*, the memory of being shamed out of synchronized swimming because she grew curves the sport had no use for, standing on a literal pedestal with soaked silk between her legs while a man she’s only kissed once is on his knees working his way around her hips. The terror of him coming around to the front, knowing what he was about to see, screwing her eyes shut because she would rather die than see disgust or polite, gentlemanly pretense—
+This is what I mean when I say I want prose that is *psychologically exact*. Rivers understands female shame and female desire at a molecular level. That entire agonizing sequence with the satin panties soaking through? Every single woman has had that cold, sickening flash of terror where your own biology betrays you, where your body’s appetite outpaces the "polite" situation, and you feel like an absolute animal standing under fluorescent lights. Vee standing on that riser, paralyzed by her mother’s voice hissing *stripper* and *floozie*, convinced she is about to be mocked, pitied, or treated like an easy lay—it was so physically painful to read because it was so profoundly real.
 
 And then she opens her eyes.
 
-And he is just *looking up at her face*. He didn't drop his eyes. He wasn't waiting to catch her out. He was just down there, craning his neck, smiling up at her with pure, unguarded, helpless gladness. "The fact that she had spent the entire afternoon being seen at her most ashamed and had not, once, been found wanting." I burst into actual tears. I'm not kidding. That line cracked my chest right open. To take a girl whose entire life has been an apology for taking up space, for having appetite, for having a body that responds, and to make her feel *delighted in* down to the soles of her bare feet—Pace is ruining her for any other human being on this earth.
+*He was smiling at her.*
 
-And then the shift! Oh, the intoxicating brilliance of her realizing she wasn't a joke, she wasn't a dirty secret, she was powerful. Her posture straightening, lifting onto her toes, pressing her breast against his jaw on purpose with that little "Oops. Sorry." And him flushing red! A grown-ass, powerlifting, brilliant man actually blushing under her touch, fighting a laugh, and then kissing her ribs where the pin pricked her—sweet Jesus.
+Not looking down at the stain. Not smirking. Not acting like a frat boy who just scored a free peep show. He craned his neck all the way up, staying on his knees, deliberately keeping his eyes locked onto her face, looking at her like an unexpected gift. The emotional release of that moment hit me right in the sternum. He dismantled a lifetime of bodily shame with a single upward tilt of his chin. It wasn't just restraint; it was pure, unadulterated reverence. He gave her back her dignity, which gave her back her power—and watching her instantly spend that power by teasing him? Pure perfection.
 
-And through it all, the tragic dramatic irony is screaming in the back of my skull: *Randi.* Randi feral-fucking him in Chapter 11, walking out into the cold night because she couldn't bear the thought of him touching Vee's stomach. Randi, who sat on that leather bench in Chapter 1 and locked her real self away because being seen was too terrifying. Vee just got seen down to her bare soul and her wet panties, and she bloomed like a flower in the sun. If Randi ever finds out what happened on this porch, it will blow their world to absolute ash.
+*"Oops. Sorry."* pressing her bare breast right against his cheek! The absolute audacity! I squealed out loud. And Pace—stoic, contained, mathematical Pace—flushing red to his collarbones, his hands freezing, fighting that grin like his life depended on it? That is the exact brand of filthy, restrained, high-tension intimacy that ruins me.
+
+And then the pin prick. The tiny drop of blood, and him just instinctively bending down to kiss her bare ribs to make it better? *“Keep still.”* Oh, sweet jesus. The gravel in his voice, the breath against her navel, the finger behind her knee—he gave her plausible deniability while letting her know, in no uncertain terms, that he was hanging on by a thread.
+
+Kayla said there’s no meal at two, that he wanted her for the afternoon. And he did. But instead of pushing her into that closed bedroom where the walnut bench is hiding, he spent the afternoon kneeling at her feet, turning her into art, and making her fall so deeply, completely in love with him that she won't even see the wall when she hits it.
+
+Because that’s the tragedy waiting in the wings, isn't it? This was so pure, so transformative for Vee. She feels cured. She feels magnificent. And sitting in the background of this whole idyllic afternoon is Randi, who is currently losing her mind with jealousy, and Daphne, and the bench. Pace is building a masterpiece on her skin, but he’s doing it in a house built out of secrets. I need the next chapter immediately.
 
 GATE 14 — A Round
 DECISION: CONTINUE
@@ -21,11 +27,11 @@ NEXT: 10
 HEAT: 3
 ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: The exquisite, excruciating eroticism of the measuring scene paired with Vee's total emotional liberation from her lifelong body-shame was an absolute masterpiece.
+WHY: The tension was utterly breathtaking—balancing the raw, agonizing psychological reality of female shame with an act of erotic reverence so scorching it didn't even require undressing.
 
 LEDGER
-+ LOVE: [L14.1] Vee opening her eyes to find Pace looking only at her face, completely unbothered by her wetness and entirely delighted by her.
-+ LOVE: [L14.2] Vee realizing her own erotic power on the riser and teasing Pace until he flushed red against her bare breast.
-~ [F5.1] DEEPENED: Pace has now completely dismantled Vee's deepest, most painful shame about her own body; she is so utterly in love with him that finding out about Randi will be fatal.
-~ [F7.2] DEEPENED: Vee feeling utterly saved and liberated by Pace's gaze while standing half-naked on his riser proves his courtly worship is the ultimate trap for her.
-~ [W13.3] ANSWERED: The measuring and draping scene on the glass porch happened, and it was scorchingly intimate and emotionally shattering.
++ LOVE: Pace dismantling Vee’s bodily shame by keeping his eyes on her face while on his knees, choosing reverence over easy gratification.
++ LOVE: Vee discovering her own erotic power on the riser—teasing him with her bare breast and making this contained man flush red to his collar.
+~ [W13.3] ANSWERED: Vee undressed to her satin and bare skin for Pace to measure and pin the silk in the sunroom.
+~ [F4.2] DEEPENED: Vee is now completely defenseless; Pace just cured her lifelong shame, making her worship him at a level that will make any betrayal absolutely fatal.
+~ [F8.2] DEEPENED: The sheer, holy reverence of this afternoon makes the inevitable collision with the walnut bench and Randi’s voyeurism infinitely more devastating.

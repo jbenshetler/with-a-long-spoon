@@ -158,3 +158,12 @@ the target and finding id.*
   (`meta-plan-forged-message-reveal.md`). Final ruling waits on the next structural
   re-run.
 
+- **vol1 C10 (2026-11-28 consensus) — Daphne's two accounts contradict each other:**
+  designed; no change (author ruling 2026-11-28). Pace is trying, as an adult, to make
+  sense of something he lived as a child playing at being an adult. The contradictions
+  are inherent to that and stay on the page.
+- **vol1 C2 (2026-11-28 consensus) — the quiet middle:** {{Water Wings}} stands (author
+  ruling 2026-11-28). It establishes Vee's character and Cassie's friendship, and the
+  volume needs its quiet chapters: if every chapter is hot the heat tires, as sound needs
+  dynamic range and a painting needs dark so the light can show. {{What to Wear}} is open
+  to revision.

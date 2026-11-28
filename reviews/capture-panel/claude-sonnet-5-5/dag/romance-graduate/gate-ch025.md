@@ -1,29 +1,32 @@
-*capture-dag-v3-grounded · gate ch025 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 163a64df7901 · dated · memory grounded: facts ck-ch020@consensus (audited, 2 non-fact sentence(s) dropped, 0 trimmed) + raw ch021..ch023 · history ch001..ch023 · ledger no seed 9fbba61ba80a · 2026-11-22*
+*capture-dag-v3-grounded · gate ch025 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha f8b09ad2ca91 · dated · memory grounded: facts ck-ch020@consensus (audited, 5 non-fact sentence(s) dropped, 1 trimmed) + raw ch021..ch024 · history ch001..ch024 · ledger no seed 2af2194d88a6 · 2026-11-28*
 
 REACTION
 
-Okay. The payoff I've been waiting on, and it's exactly the shape I expected: the slit, the long second step, nothing under the silk. The walk is hot, and it's hers. She took the careful step, then chose the long one, and the room woke up. That's the engine again, shame and heat on one wire, but this time it ends in a public yes with nobody's hand on her. I liked that the room folds it up and moves on. Only she keeps it. That's true to how these things go.
+Okay, the walk is the payoff, and I got it. "She took a breath, and made the second step long." Bare under the silk, the slit opening to the hip in front of a room of someone's parents, and the murmur "the sound a dull room makes when it wakes up." That's the best use of the dress so far, and the heat is real even with no one touching her. It's the floozie voice turned into a strut. I cheered.
 
-But the chapter is also quietly rotten underneath, and I loved that. The receipt she doesn't unfold, the books she can't pay for in January. The credit card is now a physical object in a drawer under her class schedule. F21.1 got a body. Randi's heels hold her "firm as a hand under her foot," and she keeps thinking of Randi kneeling, with the buckle her fingers did. Pace's dress, Randi's shoes. She's walking across the stage wearing both of them and thinks she did it herself. She mostly did. That's the knife.
+But the chapter that makes me sick is the one I can't see. Nobody takes out the strip. Randi's wet silk has been in that bodice the whole walk, against her skin, and the book never says a word about it. It lets me sit with it. Vee's "nothing at all under the silk" is an exact irony, because there is something under the silk, and it's Randi. Her nipples drawing up against the dress, the heat running "like she'd run the whole way"? I can't stop reading that as partly Randi's doing. I'm turned on and horrified, the way the book wants.
 
-Cassie again, holding her phone, saying "Not horrible. Just honest," and Vee reaching for the true thing and not finding it. And then the picture. She sends Pace the uncropped frame, "he would have no idea what else was in the frame." Oh, honey, the whole book is that sentence. Everyone's sending everyone the frame.
+The receipt is a small, good beat. She tucks it away and shuts the drawer on "she owed Randi now." That's how debts get hidden. And the line about nobody in the room ever having taught her what to be ashamed of is lovely, and cuts against Pace's "somebody taught her" from ch23.
 
-Randi's absence is an officers' meeting. Brooke again. I keep sniffing at that. Whatever Brooke asked in ch22, it's keeping Randi away from the one thing she'd have loved to see. I want her head so badly.
+Sending Pace the photo, "he would have no idea what else was in the frame," lands. It's the book telling me she's keeping a secret from him for once, though she has no idea about the larger ones. Cassie documenting, "streetlight," the bright eyes she'd deny: I love her and I'm still protective.
 
-Gripes: the chapter explains its own heat a little ("whether the two came to the same thing"), the dress-and-slit choreography is a bit repetitive, and the induction itself is oddly short on texture. It's also a payoff that arrives without anything threatening it, which makes me nervous in the good way: the sky is clear and I know better.
+Complaints: it's a little lecture-y about her feelings in the second half, and the "picture she built vs. the room" bit is the book explaining what I felt. Randi's absence is felt. I want the collision, the real name, Brooke, anything to break.
 
-GATE 24 — The Induction
+GATE 25 — The Induction
 DECISION: CONTINUE
 CAPTURE: 8
 NEXT: 9
 HEAT: 2
 ROMANCE: 1
 ALMOST-STOPPED: none
-WHY: The long step across the stage is Vee choosing to be looked at, and it's hot and earned. The receipt in the drawer and the uncropped photo sent to Pace sit on top of a pile of secrets, and I want something to finally break.
+WHY: Vee walking the stage bare under the silk, giving the room her leg, is the payoff I wanted, and the hidden strip makes it sick and hot at once. A little over-explained, and Randi is missing, but the tension is tight.
 
 LEDGER
-~ F21.1 DEEPENED: The folded receipt is in her desk drawer and she can't see how she'll pay for January's books.
-+ LOVE: The long second step across the stage, the slit falling open on purpose, the room waking up, and nobody's hand on her.
-+ SUSPICION: Brooke's "officers' meeting" is a convenient leash. It keeps Randi away from the one night she'd have wanted to watch, and I think it's about more than scheduling.
-+ FEAR: The uncropped photo to Pace shows him the dress, not what's in the frame. Every secret in this book is a picture someone is sending without the context.
-~ W23.4 ANSWERED: The induction happened, with Pace in Berkeley and Randi at a meeting, and she walked it alone in the dress and Randi's shoes, and nothing broke.
+~ W22.4 ANSWERED: The induction happened; Vee walked it in the dress, the shoes, and Randi's silk.
+~ F24.1 RESOLVED: Pace was absent and Randi didn't appear, so nothing blew up; Brooke's meeting kept her away.
+~ W20.3 DEEPENED: The strip went through the induction untouched and unmentioned.
+~ F21.3 DEEPENED: Vee's proudest moment happened with Randi's silk against her skin and she never knew.
+~ F22.2 DEEPENED: The receipt in the drawer shows she knows she owes Randi and is hiding it from herself.
++ LOVE: Vee making the second step long and giving the room her leg, shame turned into a strut.
++ WAITING: Pace and Randi's reaction to the photo, and whether Randi sees the frame.
++ SUSPICION: Randi stayed away on purpose, afraid to watch Vee wear her silk in front of a room.

@@ -1,45 +1,43 @@
 # Cold read (grounded) — Swim Lanes
 
-*scene: scenes/swim-lanes.md · model: claude-sonnet-5-5 · memory: consensus ck-ch010@92fbcef4cdbf (no window) · reader-protocol: v3-grounded-checkpoint*
+*scene: scenes/swim-lanes.md · model: claude-sonnet-5-5 · memory: consensus ck-ch010@df70213441fd (no window) · reader-protocol: v3-grounded-checkpoint*
 
 ## Reader reaction
 
-Pace is the only POV in this chapter, and it left me quietly aching for him. He drives home cold and hungry, and he's still hungry at the end. I'm moved by how plainly he registers the one thing he can't solve: "that she had not wanted to stay." He reads her leaving as appetite. I don't think that's the whole truth, and I don't think he believes it either. It's the second time he's kept something of Vee's from Randi ("That she had given him herself, in the truck with the rain coming down, and he kept it"), and my sense of him as a man with a divided loyalty has hardened. He is also withholding from the woman in his bed while she's the one asking him to give.
+Pace is a quiet ache in this chapter. He's hungry, he's warm, and he's wrong about almost everything he reads. He notices the empty chair by the door and "set that aside." He feels her belly go "tight as a board" and decides "He took it for the want." He had fed her a true thing about Vee, and it landed on her as a wound. I still read him as decent. He keeps the soft stomach to himself: "That she had given him herself, in the truck with the rain coming down, and he kept it." But the decency is now doing something odd. He hands Randi Vee's smell as erotic currency and withholds the part of Vee that was actually given. That split is the most interesting thing he does here. His last beat is the one that got me: "something in his chest he had not been ready for, low and plain, that she had not wanted to stay." Then he eats and is "still hungry after and made more." I felt for him.
 
-Randi hurt me most. The sex is a hunger she can't carry. Her laugh comes out "thin, not her laugh." Her belly is "tight as a board with the work of it." She says "I want us," "torn out of her," and I couldn't tell whether "us" means Pace, Vee, or all three. The page leaves it open, and I'm leaving it open. I won't say she's jealous or aching for Vee, though I feel both. She skips the part she keeps for herself, the lying loose on his chest, and she bolts. The unasked question matters too: "How was it?" and she never lets him answer. She wants the scent and the body but not the story. That's desire she can only take secondhand.
+Randi is the one I keep coming back to, and I'm worried for her. The sex is aggressive and performed, and she's asking for pain dressed as appetite. The "Tell me" scene is hot because it's so tangled. She wants Vee, wants Pace, and wants to be the one holding both. The laugh "came out of her thin, not her laugh." "I want us" is torn out of her, and I won't fix what "us" means. It could be the three of them. It could be her and Pace. It could be a plea. She leaves before the thing she always does, the loose and vulnerable staying. She skips the blanket-and-sleep ritual and goes. I read it as flight from what the telling did to her. The text doesn't say so, and Pace can't see it, so I'll leave it ajar.
 
-The erotic charge works, and it peaks in the slow descent, "An inch, and a stop," while she makes him watch her. Then comes "Tell me," and he feeds her Vee in details: gardenia and musk, chlorine in the hair, the soft stomach. The charge is that Vee is in the bed without being there. It's very hot and also a little sad. "Every garment was an interruption" is lovely. It dips only slightly when the logistics run long, as with the cardigan, the silk and the clasp. Then the aftermath, the shivering and the blanket and "See you," goes cold in a way I felt physically.
+The charge worked on me, mostly through the layering. The undressing is breathless ("Every garment was an interruption"). The slow lowering, with her eyes on his, is the sexiest stretch. She makes him watch. The scent report is where it peaks: gardenia and musk, then "a hint of chlorine. Like a pool." Her body takes the description in. It's a three-way charge across a bedroom with only two people in it. It goes a little slack in the middle of the riding paragraph, which runs mechanical. The ending has more heat than the act, because of what's unsaid.
 
-Trust and suspicion: I distrust nobody's tenderness, but the arrangement is clearly fraying. I notice that Pace is sharing Vee's body as a story, in a bed where Vee has no say. That unsettles me more than anything Randi did. The text earned it by showing him keep the truck confession hidden while giving up the smell of her skin. The blanket echoes the cashmere one from chapter 1, which makes Randi's retreat feel like a repeat of that bathroom lock.
+Friction was small. Pace's obliviousness gets close to a thumb on the scale. "If it was something else he could not have said what" is honest, but the reader is two steps ahead. I also wanted a flicker of Vee in his head beyond the inventory. The jealousy and shame under Randi's pushing are legible, but the chapter wants me to read them through his blindness, and that mostly works.
 
-Friction was minimal. "He took it for the want... If it was something else he could not have said what" is a bit of a nudge, but it's honest to his blindness, and I didn't mind.
+The title, Swim Lanes, fits the chlorine detail and the pool chapter. It's also about parallel tracks. Pace, Randi, and Vee each swim a separate lane, all converging on one body of water, and none of them can see the others' strokes. It recolors the chapter after the fact. The book title, "With a Long Spoon · A Polite Invitation," keeps promising a dinner with the devil, and everyone here is being very polite. I don't have a series title beyond the cover line, and there's no tagline in my packet. The "polite invitation" is feeling thinner and thinner against the way Randi leaves.
 
-The title: "Swim Lanes" lands for me as the chlorine, Vee's pool, but also as separate parallel lines that aren't supposed to cross. Randi, Pace and Vee each move in their own lane here, and this chapter is where the lanes show as separate. The book's title, *With a Long Spoon* (Book One, *A Polite Invitation*), now feels more pointed. The spoon is the long reach you need to sup with the devil, and I'm unsure who is the devil here. "Polite invitation" is the ironic frame: so far everyone has been courteous, and that's where the harm sits. No cover tagline was supplied.
+Next I want to see Randi alone, and what happens when Vee finds out. I'd guess, from here, that Randi's pull toward Vee outruns her control, and that Pace's softness for Vee gets tested. I'm hungry for the next chapter.
 
-What I want next: Randi and Vee in a room together with the want out in the open. I dread the moment Vee finds out she was picked, and I'm afraid Pace's hidden loyalty will be what breaks the arrangement. A guess from here: Randi's departure foreshadows her pulling away from Pace rather than from the plan.
+**Cast present (in person):** Pace, Randi. Mentioned only: Vee (her scent and body described), Blondie on the stereo.
 
-**Cast present (in person):** Pace, Randi. Mentioned only: Vee.
+**Heat:** 2 — sustained, layered wanting; the "Tell me" exchange runs hottest, and the charge is as much about the absent third woman as the two present.
 
-**Heat:** 2 — slow, watched, sustained wanting, with Vee's body summoned through Pace's talk; it chills at the end.
-
-**Romance:** 2 — real tenderness and ache from Pace, and Randi's "I want us," but her flight keeps it unresolved.
+**Romance:** 1 — Pace's tenderness and his hurt at her leaving, but the bond is one-sided and distorted by the plan.
 
 **Motifs & images:**
-- Repeat: deadbolt (Randi locks it, then reverses it as she leaves)
-- Repeat: citrus perfume (ch4)
-- Repeat: cardigan, taken off and put back on over bare arms
-- Repeat: Randi's blanket and shivering (cashmere blanket, ch1)
-- Repeat: music low in the front rooms (Blondie replaces Steely Dan)
-- Repeat: freckles
-- Repeat: Vee's flannel and truck confession, which Pace "kept"
-- First: chlorine, gardenia and musk as Vee's scent
-- First: "Tell me"
-- First: the unanswered "How was it?"
+- Repeat: the deadbolt (Randi turns it back to leave this time).
+- Repeat: the cashmere/blanket after sex (she wraps herself and doesn't stay).
+- Repeat: the cardigan (Randi wears one; Vee's cardigan is the earlier image).
+- Repeat: the straddle and the chill after.
+- Repeat: Pace's "Stay."
+- New: Blondie replacing Steely Dan.
+- New: the empty chair by the door.
+- New: "Tell me."
+- New: chlorine, gardenia and musk.
+- New: Pace's hunger and refrigerator, eating after.
 
-**Symbolism:** Chlorine and pool as Vee's lane. The deadbolt turned back reads as Randi's retreat. The unasked question stands for the story Randi can't hear.
+**Symbolism:** The chlorine and the pool carry Vee's sanctuary into the bedroom. Pace's unspent hunger stands for what he's not getting. Blondie's cool voice over a pulse is a nice tonal fit.
 
-**Characterization:** Pace deepens, a decent man who is learning he is also an accomplice. Randi is more cracked than before, though still withholding. Vee is present only through scent and is made an object, deliberately. Nobody went thin.
+**Characterization:** Pace deepens through his blind spots. Randi stays opaque on purpose and thickens. Vee is present only as a body described. Neither lover is flattened.
 
-**Pace — within the chapter:** Short, well-judged, and the desire builds before the plunge. The aftermath is tight and doesn't linger.
+**Pace — within the chapter:** Brisk, then slows well at the lowering. The leaving and the aftermath are short and right.
 
-**Pace — chapter to chapter:** After Vee's long hike chapter, this is a sharp turn back to the triangle's secret side. It's welcome, with a strong momentum swing and a shorter beat.
+**Pace — chapter to chapter:** Back to the triangle after the hike's long idyll. It's a tightening turn and a good change of register, which lifts momentum.

@@ -1,30 +1,30 @@
-*capture-dag-v3-grounded · gate ch004 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha aa8e98890450 · dated · memory grounded: facts none + raw ch001..ch003 · history ch001..ch003 · ledger no seed 2762e90d20a2 · 2026-11-22*
+*capture-dag-v3-grounded · gate ch004 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 83b407374cd1 · dated · memory grounded: facts none + raw ch001..ch003 · history ch001..ch003 · ledger no seed 2c8ae1e09898 · 2026-11-28*
 
-REACTION — Oh, this is sickeningly good. My stomach actually dropped.
+REACTION
 
-Seeing this through Vee’s eyes after three chapters of knowing the exact architecture of the trap being built around her is pure, exquisite agony. It’s like watching a deer walk right up to a hunter because the salt lick smells like lavender and cold citrus.
+Oh, god. My stomach is in knots. Seeing this through Vee’s eyes is like watching someone happily skip into a slaughterhouse because the exterior is painted a pretty shade of buttercup yellow.
 
-Vee is so painfully real. That opening in the lecture hall—staring at the door, pretending not to stare at the door, having that desperate internal monologue where you try to convince yourself you don't actually care if the pretty, popular girl shows up because *of course* she was just being polite—god, I felt that in my bones. It’s that raw, twenty-one-year-old hunger to be pulled into a brighter orbit. She’s starving for validation, starving to belong, covered to her collarbone in heavy cardigans because her mother’s voice is permanently in her head telling her that having a lush body makes her a "floozie." She knows she’s gorgeous, but she hides it, and here comes Randi, sweeping in like sunlight, telling her *the right pen* makes her special, buying her the fancy latte, putting her up on the pedestal of the window stool at Chi Latte, and bluntly calling her a "total fox."
+The psychological contrast here is just agonizing. In chapter 3, we watched Randi execute this cold-blooded, meticulously staged collision, followed by that horrifyingly casual line to Pace: *“Do you think she’ll like the bench?”* And now here is Vee—sweet, starving, totally sincere Vee—sitting in stats lecture literally counting the minutes, wondering if the pretty girl actually meant it when she said they should sit together. She’s analyzing pen choices! She’s treasuring a throwaway comment about oat-milk lattes! It is so painfully, vulnerably human that it makes Randi’s predation feel ten times more monstrous, even while I know Randi is operating from her own deep, twisted panic.
 
-And Randi! The brilliance of Randi’s predatory charm is that half of it isn't even fake. She *does* think Vee is breathtaking; she *does* want her. But the terrifying ease with which Randi weaponizes her sorority social currency to completely dismantle Vee’s defenses is breathtaking. That moment where Vee tries to remember what they talked about and realizes the transcript is completely blank because all she was retaining was the *feeling* of being chosen? That is psychological horror dressed up in oat milk and pastel athleisure. Randi hypnotized her.
+And Cassie. Jesus, Cassie broke my heart in about four lines. Cassie is the unsung hero of this chapter. She sees right through Randi’s sorority charm offensive—she doesn't engage with the canned "Randi like the adjective" bit, she doesn't buy into the dazzling smile, and that flat, chilling *"Goodbye, Vee"* instead of *see you later* felt like a funeral toll. Cassie knows. She might not know about Pace or the walnut bench, but she knows predatory social climbing when she sees it, and she can already see Vee being pulled out of her depth into a current that’s going to drown her.
 
-And then there's Cassie. My god, Cassie. That single, flat: *"Goodbye, Vee."*
-Not *see you later*. *Goodbye.* Cassie clocked it instantly. Cassie didn't bite on the practiced, shiny little intro Randi threw at her; she smelled the social predator, she saw the sheer scale of the machine rolling over her friend, and she stepped right out of the blast radius. It felt like a eulogy. It felt like Cassie watching Vee step onto a ship that’s never coming back to port.
+Then we get into Vee’s head at Chi Latte, and the prose does something brilliant. Vee’s complicated relationship with her own body—the lavish, hourglass figure that her mother’s voice polices (*“floozies,”* *“not the kind of attention a nice girl”*), covered up under a cardigan even though she knows she has more and better than the sorority clones—mirrors Randi’s food and body policing in a totally inverted way. Randi starves herself to stay tiny and controlled; Vee covers herself to stay modest and unjudged. And Randi putting Vee right up in the window on the high stool, putting her on display like a prize, calling her a "total fox"... Randi is feeding Vee the exact validation she has been starved of her entire life.
 
-I am sweating. The contrast between Vee’s pure, glowing, intoxicating high at the end of this chapter and the memory of Randi whispering *"Do you think she'll like the bench?"* in Chapter 3 is giving me literal goosebumps. Vee thinks she just made the coolest friend in the world. She has no idea she's being seasoned for the table.
+The terrifying part is that Vee can’t even remember what they talked about. *"The transcript was blank."* That is such a chilling, perfect detail for emotional manipulation. When a master manipulator targets you, they don’t give you facts; they give you a *high*. They give you the feeling of being chosen, the sun turning toward you, the intoxicating warmth of being let behind the velvet rope. Vee thinks she’s making a glamorous best friend who might secretly be a little bit into her; she has no idea she’s being seasoned for the table.
+
+This series is moving like a slow-motion car crash where every character is both the driver and the victim, and I can't look away for a single second.
 
 GATE 4 — See You Later
 DECISION: CONTINUE
-CAPTURE: 10
+CAPTURE: 9
 NEXT: 10
 HEAT: 1
 ROMANCE: 1
 ALMOST-STOPPED: none
-WHY: The switch to Vee’s perspective was an absolute masterstroke; watching her get completely intoxicated by Randi’s curated warmth while knowing the trap waiting for her was thrilling and devastating.
+WHY: The shift to Vee's perspective makes the trap heartbreakingly real; watching her glow from Randi's orchestrated validation while Cassie quietly clocks the danger is top-tier psychological drama.
 
 LEDGER
-+ LOVE: Cassie's bone-dry, unimpressed radar and that chilling, flat "Goodbye, Vee."
-+ FEAR: That Vee's self-worth is so starved she is going to surrender every boundary she has the second Randi and Pace ask for it.
-+ WAITING: The moment Pace is introduced into Vee and Randi's dynamic.
-~ [F3.3] DEEPENED: Vee is even softer and more dangerously outmatched by Randi’s social machinery than I originally feared.
-~ [W3.4] ANSWERED: The stats class encounter happened, and Randi reeled Vee in with absolute, terrifying ease.
++ LOVE: Cassie’s quiet, flat-eyed refusal to buy into Randi’s polished sorority act.
++ FEAR: Vee is so deeply starved for validation that she will ignore every single red flag until she's already locked in Pace's bedroom.
++ SUSPICION: Randi's "stretch about a guy" at the cafe was her planting the seeds of Pace in Vee's head.
+~ S1.1 DEEPENED: Randi has successfully hooked Vee into her orbit using charm and status, and Vee is already completely infatuated with being "chosen."

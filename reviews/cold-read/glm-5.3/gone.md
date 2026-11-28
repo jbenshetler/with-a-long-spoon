@@ -1,30 +1,32 @@
 # Cold read (grounded) — Gone
 
-*scene: scenes/gone.md · model: glm-5.3 · memory: consensus ck-ch020@25e475b3f436 (no window) · reader-protocol: v3-grounded-checkpoint*
+*scene: scenes/gone.md · model: glm-5.3 · memory: consensus ck-ch020@2fb0c9d2e5e4 + raw ch021..ch022 · reader-protocol: v3-grounded-checkpoint*
 
 ## Reader reaction
 
 **Felt read**
 
-This chapter landed on me soft and then, thinking back, less soft. We're in Pace's POV, after sex with Randi, and for most of a page I got the thing I've been half-waiting for since chapter 1: Randi undefended. She's lying on his chest, loose, and she talks — really talks — about Vee. "I keep waiting to get bored of her — I get bored of everybody — and it doesn't come." "She got past me before I could help it." I believed every word of it, and it ached, because it's the admission she can only make in the dark, to him, about a woman she can't say any of this to directly. Her wanting Vee has been the engine under this whole book; here it's out of the case, briefly, in her own mouth.
+The title, "Gone," first: I read it as Randi going — or the going of her vigilance. She stays. She sleeps over. After chapter 19's untouched stew and chapter 1's locked bathroom, this is the chapter where Randi eats everything on her plate and asks for the recipe of trust in return — and that's what "gone" means to me: she's gone on Vee, gone in the undefended way, "She got past me before I could help it," and she doesn't know what to do with that any more than Pace does.
 
-What moved me most was her *eating*. The checkpoint is full of Randi refusing food — the untouched bowl in ch18, the salad-only meal, the thin apple slices as her rationed self. Here Pace fixes her cutlets and she eats **the whole plate** and then, when he asks, says no thank you and takes his hand. I actually teared up a little at "When she set it down, there was nothing left on it." That's not a sex scene doing that; that's the book telling me she's momentarily safe. She also says "Pace, darling" and asks him to pour more wine into a half-full glass — little testing gestures of domesticity she's never allowed before. The chapter she's in is almost the inverse of ch18: there she left the main dish untouched and turned her back; here she asks for food and sleeps against his chest.
+What undid me most: "I keep thinking of things to tell her. Stupid things. Just to hear her laugh." From Randi — who rations everything, who keeps a thumb under a glass rim to feel something sharp on purpose — this is enormous. She's describing the exact symptom of falling for someone, and she's telling the one person who already knows Vee is being kept from her. The dramatic irony is delicious and awful: she praises Vee's openness ("she's so free") without knowing about the hidden strip of silk in the bodice, or that Pace is picturing them both naked while she talks.
 
-The unease: it's real and the page earned it. When Pace describes Vee — "she spends the entire time sure she's too much, and she's the most alive person standing there" — Randi goes still in a way the text explicitly marks as "a different one, the kind that takes holding," and answers "Yeah" after "a beat too long." That's the jealousy from ch18 surfacing and being swallowed. Then she redirects into sex, and Pace's arousal is fed by a private image of Randi and Vee *together* — which she doesn't know he's picturing. There's a small sting of dishonesty humming under the tenderness: both of them are lying a little, in the afterglow, about how much of this is about Vee.
+And then the quiet pivot: Pace's lyric rhapsody about Vee — "like somebody found the lamp" — lands on Randi and she goes into that held stillness. "Yeah," she said, when she'd been quiet a beat too long." That "beat too long" is the whole chapter's darkness in one line. Pace, as in ch19, notices something is off and doesn't ask; his blindness continues. "He didn't answer" when she says "So soon?" — but she takes him in anyway. She wanted the closeness more than the want.
 
-**Heat**: the second sex scene is warm but short, deliberately languid; the charge is more in the naked confession than the act. The most erotic beat for me was Randi drawing down his body "showing him with her own body the thing she was describing" — narrating Vee's body while performing her own. That's the book's whole dynamic in one gesture.
+The kitchen scene melted me completely. Her in his undershirt, feet drawn up, the near-empty glass asked to be refilled — she's asking for care in the smallest possible denomination. She finishes the whole plate. Nothing about bones or the scale, and Pace notices without saying. "No. Thank you. She reached across the table and took his hand." That, and "fuck Brooke," held against his chest — I ended this chapter liking Randi more than I have since chapter 1.
 
-Title: "Gone" triple-loads — Vee is "gone over" Pace, Randi can't get "bored of her," and Randi is *gone* on Vee herself. It reads mostly as Randi's confession, and it doesn't give anything away. Volume title *A Polite Invitation* still feels right: everything in this book is invitation-shaped.
+I notice what's missing: Vee. And I notice this is the chapter where Randi says out loud, to Pace, the thing she's been hiding behind the story-device — she desires Vee, plainly, in her own body, past the third-person. "What she keeps under there. It's criminal." That's not procurement anymore.
 
-What I dread/hope next: this feels like the calm before Vee learns the truth (the open question I've carried since ch3). Randi saying the feeling out loud makes the reckoning closer, not further.
+Friction: only that Pace's interior fantasy of both of them naked read slightly as authorial wish-fulfillment — but it's earned; he's established as a man who pictures things.
 
-**Structured block**
+I dread the induction, where the silk strip waits. I want Randi to get what she wants; I dread what it costs Vee.
 
-**Cast present (in person):** Pace, Randi. Mentioned only: Vee, Pace's grandsupervisor.
-**Heat:** 2 — post-coital languor, a slow second round; the wanting lives in Randi's spoken desire for Vee more than in the act.
-**Romance:** 3 — Randi stays, eats, sleeps on his chest; the most intimate chapter between them in the book.
-**Motifs & images:** Randi in Pace's undershirt (first time she wears his clothes — Vee has the flannel); the white-gold bracelet (repeat, ch1/15); Randi eating everything on the plate (inversion of ch18's untouched bowl); thin-cut food (echo of thin apple slices); blue toenails — "the blue on her toes the last composed thing left of her"; Sade replacing Steely Dan/Blondie (first sighting of that playlist mood).
-**Symbolism:** the finished plate as Randi letting herself be fed/be full — wanting openly, at least here, at least for him.
-**Characterization:** Randi deepens enormously — her confession reads true. Pace deepens slightly (nervous about his grandsupervisor; "she's ashamed" said with quiet certainty). Vee grows through their two mouths.
-**Pace — within the chapter:** the cooking scene earns its length; the mid-chapter stillness ("Yeah… She is") is perfectly timed.
-**Pace — chapter to chapter:** building — after ch18's rift, this is repair-with-a-crack; momentum toward the Vee reckoning is rising.
+**Cast present (in person):** Pace, Randi. Mentioned only: Vee, Brooke.
+**Heat:** 2 — unhurried afterglow sex, warmth without urgency; the charge is in Randi's narrated desire for Vee.
+**Romance:** 3 — Randi stays, eats, asks for food, sleeps in his shirt; a peak of earned intimacy for them.
+**Motifs & images:** the undershirt (echo of Pace's flannel on Vee); thin cutlets (his thin apple slices, ch1); the white-gold bracelet, the eaten plate vs. the refused stew (ch19); "Tell me" inverted — now Pace tells her.
+**Symbolism:** the eaten meal as Randi letting herself be fed/nourished at last; the half-full glass as a request for care.
+**Characterization:** Randi deepens enormously — jealous, tender, undefended; Pace remains warm but his blindness to her stillness is now a pattern.
+**Pace — within the chapter:** perfectly measured; the long afterglow earns the slow kitchen coda.
+**Pace — chapter to chapter:** building; the Vee-secret pressure rises even with Vee offstage.
+
+**Pace — chapter to chapter:** building — the quietest chapter yet, and the most quietly devastating.

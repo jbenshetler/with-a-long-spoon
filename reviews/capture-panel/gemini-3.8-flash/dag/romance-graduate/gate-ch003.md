@@ -1,30 +1,39 @@
-*capture-dag-v3-grounded · gate ch003 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 58fc23ac81a0 · dated · memory grounded: facts none + raw ch001..ch002 · history ch001..ch002 · ledger no seed 90826ae4f001 · 2026-11-22*
+*capture-dag-v3-grounded · gate ch003 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha c766948fa809 · dated · memory grounded: facts none + raw ch001..ch002 · history ch001..ch002 · ledger no seed cb5db575c0b8 · 2026-11-28*
 
-REACTION — Holy *shit*. The sheer audacity of this chapter.
+REACTION
 
-First of all, that opening in bed—him sliding into her while she’s still coming, kissing her with his mouth wet with her own taste, and dropping that bomb of a question: *"Would you like to taste another woman?"* And her body just *detonating*. Coming instantly, helplessly, before her brain can even build a wall. That is pure erotic genius. It’s filthy, it’s psychologically devastating, and it cuts straight to the core of how terrifyingly well he reads her.
+Holy shit. The trap just snapped shut, and neither of them even realizes what they’ve built.
 
-And Pace... god, Pace is fascinating and terrifying in equal measure. He thinks he is being so patient, so generous, so courtly. He thinks he’s gently drawing out her true desires, giving her a playground to be authentic. But he also completely misreads *why* she pivoted to "only in a threesome, with you." He thinks she’s doing it to make it a sexy gift for him; he doesn't see that it’s her desperate bid for survival, a way to outsource his terrifyingly thorough gaze to someone else.
+First of all, Pace sliding that question into her while he was inside her—*"Would you like to taste another woman?"*—and her coming *instantly*, helplessly, before her brain could even build a defense? That was devastatingly hot. But the psychological violence of what followed made my jaw hit the floor.
 
-Then we get the walk. The "pointing game." This was an absolute masterclass in pacing and voyeurism. The way she graduates from picking the girls who fit her rigid, starved sorority mold to finally stopping dead in her tracks for Vee. And Vee! God, the description of her—all that copper hair, the lush hourglass that fashion isn't cut for, laughing with her head thrown back, throat bare to the sky, totally unconcerned with being looked at. She is the complete antithesis of Randi’s hyper-managed, calorie-counting, smile-policing prison. Randi couldn't look away if she tried.
+I was completely wrong about how this started. I had this idea from the blurb that Randi was going to cold-bloodedly engineer bringing Vee in as a human shield against Pace’s intimacy. But it wasn't Randi who suggested it—it was *Pace*. Pace thinks he is being this enlightened, tender, deeply attuned dominant partner who is lovingly unlocking her hidden desires. And Randi, terrified to her bones of being a woman who hungers for another woman (because in her world, that is utterly unsurvivable), immediately performs the ultimate pivot: *“Only in a threesome. With you.”* She repackages a fatal vulnerability as an erotic gift for her man. It’s breathtaking.
 
-And the bump! Watching Randi execute that fake collision from afar was chilling and thrilling. Three years of sorority charm weaponized into a three-second accidental touch where *Vee* ends up feeling like she was the clumsy one. Randi is an apex predator in pastels.
+And then the walk. Jesus christ, the "pointing game." Watching Pace shepherd her across campus like a mentor indulging a pet project, completely convinced he’s leading her into freedom, while she shifts from mortified propriety into pure, ravenous *hunting*. The way Rivers writes Randi clocking the other girls—rejecting the mirror images of herself, rejecting the sorority clones, rejecting the loud girl whose ease is performed—and then Vee walks out of the dining hall.
 
-And that ending line: *"Do you think she'll like the bench?"* A shiver went right down my spine. The bench dismantled Randi. It broke her open until she ugly-cried mascara onto the leather. And her immediate instinct is to put Vee on it. It’s a gift, a sacrifice, a shield, and a seduction all tangled up into one. I am feral for this book right now.
+Vee. God, the description of her: lavish, uncurated, laughing with her whole body and her throat bare to the sky, completely unbothered by the gaze of the world. She is the exact, living antithesis of everything Randi has starved and disciplined herself to be. Randi couldn't look away if her life depended on it. That single, naked *"Yes"* was the truest thing Randi has said in this entire book.
+
+And then the sheer, terrifying virtuosity of the hit. Watching Randi weaponize ten years of dance training and sorority manners to stage a meet-cute that makes *Vee* apologize to *her*? It made the hair on my arms stand up. She is so dazzlingly competent at social predation, and she’s doing it while genuinely glowing with desire.
+
+But the absolute kill shot of this chapter is the final page.
+*"Do you think she'll like the bench?"*
+My stomach dropped straight into hell.
+
+Randi isn't just looking for a lover; she is looking for someone to take her place on that walnut slab. She wants Vee to be the one pinned, exposed, crying, and begging so Randi can stand on the outside, safe in the dark, watching. And Pace—condescending, paternal, blind Pace—just kisses her head and says *"Let's go feed you."* He has no idea he just handed a loaded gun to a woman who is desperate enough to use it.
+
+I need the next chapter right now. This is agonizingly good.
 
 GATE 3 — The Pointing Game
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
 HEAT: 3
-ROMANCE: 2
+ROMANCE: 1
 ALMOST-STOPPED: none
-WHY: The transition from the breathless, shattering bedroom scene to the calculated hunt across campus was sublime, and the moment Randi locked eyes on Vee felt like a lightning strike.
+WHY: The psychological friction is off the charts—Pace thinking he's orchestrating a sexual awakening while Randi is actively finding a surrogate to suffer the bench for her. Brilliant, sexy, and utterly chilling.
 
 LEDGER
-+ LOVE: Vee’s vibrant, uncurated, unbothered introduction—she is the exact opposite of the panopticon Randi lives in.
-+ SUSPICION: Pace believes he is purely orchestrating Randi’s liberation, totally blind to the fact that Randi is setting Vee up as a human shield against his intimacy.
-+ FEAR: That Vee is walking into a trap set by people whose psychological machinery is way too advanced and dangerous for her.
-~ S1.3 CONFIRMED: Randi jumped at the threesome framing specifically to make her attraction survivable and divert Pace's intensity.
-~ W1.4 ANSWERED: Vee has officially entered the web via Randi's perfectly staged collision.
-+ WAITING: The first conversation between Randi and Vee in that stats class.
++ SUSPICION: Randi asked if Vee would like the bench because she wants Vee to bear the weight of being completely undone by Pace so Randi doesn't have to.
++ LOVE: Vee's introduction—the physical contrast of her warmth, uncurated laugh, and lavish body against Randi’s rigid, starved perfection.
+~ F1.1 DEEPENED: Randi's deflection isn't just emotional; she literally wants Vee on the spanking bench.
+~ S1.3 CONFIRMED: Randi's desire for another woman is terrifying to her, so she framed it as a threesome for Pace to make it safe.
+~ W1.4 ANSWERED: Vee has entered the story via a perfectly staged campus collision orchestrated by Randi.

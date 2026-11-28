@@ -1,40 +1,44 @@
 # Cold read (grounded) — The Induction
 
-*scene: scenes/the-induction.md · model: claude-sonnet-5-5 · memory: consensus ck-ch020@25e475b3f436 + raw ch021..ch027 · reader-protocol: v3-grounded-checkpoint*
+*scene: scenes/the-induction.md · model: claude-sonnet-5-5 · memory: consensus ck-ch020@2fb0c9d2e5e4 + raw ch021..ch024 · reader-protocol: v3-grounded-checkpoint*
 
 ## Reader reaction
 
-I'm reading this chapter as a reader who has just come out of "The Practice Room," and the two chapters feel linked.
+I enjoyed this chapter, and the ache in it sits right on top of what I know that Vee doesn't. Everything in it happens to Vee, but I read it as being about her. She's alone with her shame, her hunger and her debts, and no one else in the room knows what's inside the dress.
 
-**Felt read**
+Vee is the one I'm closest to right now. She's more of a person here than she has been in a while, because she's lonely in public. Her parents aren't there, and she admits she's "a little relieved. Which is a horrible thing to be." Then Cassie says "Not horrible. Just honest," and Vee thinks "kind, and was not it." That gap between what she says and what's true is the book's temperature right now. The line that caught me was "nobody in this room who had ever taught her what to be ashamed of." Her mother's voice, the *floozie*, is absent, and the dress is her answer to it. I felt Cassie too, with her bright corners and "streetlight," loving her and being left out of the real thing.
 
-This is the chapter the book has been building toward since the burgundy silk, and it lands. The turn I felt in my body is the second step. "She took a breath, and made the second step long." Vee has spent the whole book hearing her mother say *floozie*, and now she chooses to show her leg on purpose to a room full of somebody's parents. "the heat came up — her body agreeing, low and certain" is the best swoon in the chapter. It's shame turned into something she owns, and the page lets her have it without lecturing. I was rooting hard for her. The "nothing at all under the silk" detail is hot in a quiet way. Her hand at her hip, holding the slit shut, is the clothed charge I like most.
+The walk is the swoon. The small first step, then the decision: "She took a breath, and made the second step long." The slit falls open, the heel "firm as a hand under her foot," her nipples drawing tight, and the room waking with a murmur. It's charged and a bit triumphant, and I wanted it for her. It works partly because it's stripped of any partner. The heat comes from being looked at and choosing it, and the shame turning into pride, or into the same heat, as she says herself. The ending line about not being able to tell pride from heat is good. The earlier "getting away with something" ran quietly under this scene, and it pays off.
 
-The chapter also holds back, and that earned some unease. Vee wants to stop their hearts, and she does. But the pleasure sits in a room where she's alone with it. Pace is in Berkeley and Randi is at "an officers' meeting." The dress, the heels, the plum nails and the debt-shaped extravagance all trace back to the two of them, and neither is there to see it. I can't say Randi's absence is suspicious. The text gives a flat, plausible reason. But I noticed it, and I noticed that Vee sent the photo to Pace and not to Randi.
+My unease is all dramatic irony, and the text earned it. She keeps the gift receipt, "no price anywhere," and puts it in a drawer. "She owed Randi now" is still sitting there. She is relieved that Randi can't see her, and I know Randi chose not to come because of a meeting. I'm not sure why Randi did that. Sending Pace the photo — "He would have no idea what else was in the frame" — made me wince, because I know Pace and Randi are lovers and Vee is reporting her triumph into that. I don't suspect anyone new. What I feel is dread for Vee, and I'm unsure whether she'll feel betrayed or just briefly stunned.
 
-Cassie is the character who moved me most. "You look—" and not finishing is "a standing ovation," and her eyes are bright "which she'd deny to the grave." She holds Vee's phone and steers her out to a terrible sandwich. She's plainly the one who loves Vee for herself. Vee can't give her the real thing, though. "Which was kind, and was not it." Vee keeps the true part to herself again, and that has been the drift for several chapters. I felt a small ache over Cassie.
+Friction: "three rows from a microphone" appears twice, which reads as a tic. The paragraph recapping Pace's absence repeats the porch scene almost verbatim, so I didn't need it. The chapter is also quiet. It's a one-woman set piece with no real turn, and Cassie's "careful, you'll get hurt" is a little on the nose.
 
-Vee's own interior is the richest it's been. The line about "nobody in this room who had ever taught her what to be ashamed of" is a sharp reversal, and it's quietly sad. Her mother's bright phone voice is the most human thing here. The last sentence declines to settle whether the walk was pride or heat: "whether, by now, the two came to the same thing." I'll hold it open too. It could be liberation, or the shame wire still running with a new current on it.
+The title is plain on the surface: the honor society induction. Second thought makes it sound like an initiation into being seen, the dress's first outing, and maybe the next step in a larger invitation I can't see yet. The series title, *With a Long Spoon*, plus "A Polite Invitation" read very differently now. They promise someone dining with a thing they should keep distance from, and the politeness is the trap. No tagline was supplied. I keep wondering who has the long spoon and who is the one eating.
 
-Friction is small. The prose gets knotty in a few places: "the same three as the induction, and neither would move" and the tangled opening of the Pace paragraph. The "navy girls" imagery repeats a little. I also felt the author's hand in the "dread of it was behind her" close, which tidies the ending a bit. The chapter is short on actual sex, and its charge is all anticipation and display. That's fine, but I missed another body in the room.
+Next I expect the dress to go off the page and into the triangle: Pace back, Randi hearing about it, the photo landing. I dread the receipt and the debt being used. I'm firmly pulled to keep reading.
 
-**The titles.** "The Induction" is plain and gives nothing away. It names the ceremony, but it also reads as Vee being inducted into something else, a way of being looked at. "Induction" has a mathematical ring too, which suits this book. The volume title "A Warm Reception," under the series "With a Long Spoon," now sounds ominous to me. The long spoon is for supping with the devil. The warmth Vee keeps being given feels like the thing the title warns about. Nothing on the page proves it, but the dress, shoes and debt do pile up. The packet showed no tagline.
+**Cast present (in person):** Vee, Cassie, and an unnamed woman reading names. Mentioned only: Pace, Randi, Brooke, Vee's mother and father, the shopkeeper.
 
-**What next.** I'm pulled hard to keep reading. I expect, as a guess from here, that Vee will want to show Randi what the dress did, and that the two of them and Pace will have to come into the open. I dread the moment Vee learns she was picked together.
+**Heat:** 2 — sustained exhibitionist charge through the bare-under-silk walk, ungrounded by any partner but strongly felt.
 
-**Cast present (in person):** Vee, Cassie. A woman at the podium (unnamed) and the crowd.
-**Mentioned only:** Pace (Berkeley), Randi (officers' meeting), Vee's mother and father, Meg (indirectly through the heels, none).
+**Romance:** 1 — faint warmth through Pace's absence and the photo, nothing exchanged.
 
-**Heat:** 2 — sustained charge in the bare-under-silk walk and the chosen display, with no other body present.
+**Motifs & images:**
+- Repeats: the slit opening to the hip (ch "Peekaboo"); the four-inch strapped heel "firm as a hand," with Randi's two fingers on the ankle buckle; the frosted plum nails; the burgundy "lit from inside"; *floozie*, now named by its absence; the card and the cost.
+- First sightings: the gift receipt with no price; the photograph.
+- Cassie's "streetlight."
 
-**Romance:** 1 — Pace's absence is felt, and Vee sends him the photo. Cassie's love is tender but not romantic.
+**Symbolism:**
+- The receipt in the drawer reads as a debt filed but not forgotten.
+- The photo is the only record of a moment that Vee alone knows the full contents of.
+- Nothing worn under the dress is her chosen exposure.
 
-**Motifs & images:** Repeats: the slit and "nothing under it" (ch19), the frosted plum polish (ch16–20), Randi's heels and scarf (ch20, "Gone"), her mother's shaming voice (here transformed into "nobody had taught her what to be ashamed of"), and the "careful step" against the long step. Cassie holding Vee's phone echoes earlier phone beats. A first appearance: the photo "uncropped," with only Vee seeing what's in the frame.
+**Characterization:**
+- Vee deepens: honest about loneliness, brave in the walk, and still editing for others.
+- Cassie stays loyal and dry, and she is slightly thin here.
+- Pace and Randi appear only as absences.
 
-**Symbolism:** The slit as shame turned to display. The scroll "absurdly light for the weight of the walk." The photograph that shows "nothing" while holding everything.
+**Pace — within the chapter:** The pacing is even. The opening with the receipt and the shoes is strong. The middle recap of the porch drags. The walk earns its length.
 
-**Characterization:** Vee deepens, and her pride and heat are knotted together. Cassie is consistent and tender. Pace and Randi are offstage, which keeps them thin here, though that's the point.
-
-**Pace — within the chapter:** Compact and well-shaped. The long middle of exposition about who's absent slows it a little before the walk pays it off.
-
-**Pace — chapter to chapter:** After the more heated, tangled "Practice Room," this is a calmer, cleaner payoff beat. Momentum is holding. Nothing has been resolved, but the chapter changes how Vee thinks about herself.
+**Pace — chapter to chapter:** This is a deliberate slow beat after the shopping, Rock and Gone chapters. It holds the momentum, though it's low on plot. It needs the triangle to move next.

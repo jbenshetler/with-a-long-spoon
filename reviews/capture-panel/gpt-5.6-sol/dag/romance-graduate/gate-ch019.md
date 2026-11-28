@@ -1,60 +1,45 @@
-*capture-dag-v3-grounded · gate ch019 · gpt-5.6-sol · romance-graduate · prompt-sha f302bdd10d12 · prose-sha bcc74f83552e · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 1 trimmed) + raw ch011..ch018 · history ch001..ch018 · ledger no seed 5fdcf249bdb1 · 2026-11-22*
+*capture-dag-v3-grounded · gate ch019 · gpt-5.6-sol · romance-graduate · prompt-sha f302bdd10d12 · prose-sha bcc74f83552e · dated · memory grounded: facts ck-ch010@consensus (audited, 1 non-fact sentence(s) dropped, 1 trimmed) + raw ch011..ch018 · history ch001..ch018 · ledger no seed a062a815279b · 2026-11-28*
 
-REACTION — Oh, the small bowl.
+REACTION — “On her own. With you.”
 
-He has been slicing her apples into it since the beginning, identifying the portion she can accept and offering it without comment, and now it sits there untouched while he searches the whole evening for what he did wrong. The answer is in front of him. He served Randi the amount of everything he believes she can take—food, knowledge, patience, silence—and never asked whether she is starving for something else.
+There it is. Randi finally said the thing I have been screaming at Pace for eighteen chapters, and he still did not hear it.
 
-This chapter hurt.
+“She chooses it, Randi. Every step of it. Or it isn’t anything.” I nearly threw the book. He believes this. That is what makes it unbearable. He has been exquisitely careful at every visible threshold—waiting for Vee’s eyes, waiting for her hips, leaving every immediate yes hers—while deliberately withholding the fact that would let her choose what all the steps are leading toward. Vee is not getting to “us” on her own. She is getting there through a path Pace and Randi designed before she knew either of them, while Pace decides she is not ready to see the map.
 
-“She’s happy” was brutal because Randi has just come from kissing Vee more deeply, receiving the story of Friday, hearing Vee say she wanted Pace and took him—and she brings Pace only the happiness. She does not tell him she kissed Vee. She does not tell him Vee met the kiss. She lets him light up over Friday and watches his joy prove the thing she is most afraid of: Pace and Vee have made something real, sexually and domestically tender, and neither of them needed Randi in the room.
+And Randi knows it now, or at least knows the part that excludes her. “With you” strips all the romance off his theory of patient discovery. Pace can afford infinite time because every weekend Vee moves deeper into his house, his bed, his cooking, his dress, his gaze. He gets to call delay ethical while receiving everything delay gives him. Randi is waiting outside the relationship they supposedly chose together, living on reports and kisses she has to pretend do not count.
 
-Her thumbnail under the glass again. There she is.
+But she still will not say the whole thing. She calls him selfish, asks how long, says he has Vee every weekend—and never says *I kissed her.* Never says Vee met the second kiss. Never says *I want time with her that does not arrive through your permission.* Pace thinks she is impatient for the threesome because that is the only version of her desire she has ever given him. She is furious that he treats himself as Vee’s sole route to “us,” but she still cannot claim a route of her own.
 
-Then Pace says Vee is not ready, and I wanted to throw something. Ready for what, sir? Vee is ready enough to sleep in your bed, give you the wet panties she chose for you, and tell your girlfriend about it under the belief that the two of you are strangers. What she is not ready for is “us,” because neither of you has allowed her to know there is an us to choose. Pace keeps speaking about her autonomy as though he has not deliberately hidden the question she would need to answer.
+The food devastated me.
 
-“She chooses it, Randi. Every step of it. Or it isn’t anything.” That would have made me swoon ten chapters ago. Here it made me furious. Every local step, yes. The dinner, the bedroom, his mouth, the sex, the panties: Vee chose all of it. But Pace knows perfectly well she has not chosen the structure. He is using his exquisite care at each threshold to avoid looking at the locked gate around the entire arrangement.
+He has been feeding women with such care from the beginning: the thin apple slices, the frozen yogurt, the restaurant meal, the mountain sandwich, the fra diavolo. But Randi’s bowl is the small one—the one he slices her apples into. He has noticed the quantity she will accept and built the portion around it, tenderly, without ever asking why she needs everything reduced before she can take it. The gesture is loving and horrifying at once. Vee ate everything and called herself famished. Randi arrives an hour late to a house full of food, says he should not have cooked, skims one spoonful from the surface, and cannot enter the bowl.
 
-And Randi is not asking for honesty. She is asking him to hurry.
+“You shouldn’t have” is not about the stew. He has spent all weekend feeding Vee—in every possible sense—and now offers Randi her carefully diminished portion as if nothing has changed. She cannot receive it. She can eat the salad because she serves that appetite herself, and she can drink once she takes the bottle out of his hands. Watching her pour her own first glass in this house felt enormous. Pace has always mediated what she consumes. Tonight she stops letting him.
 
-That frightened me more than her jealousy. She has already moved ahead privately, kissing Vee twice while Pace believes Vee’s first real kiss with a woman is still his gift to arrange. Now she accuses him of selfishness for taking too long to bring Vee “to us,” without admitting that she has begun taking Vee for herself. Pace thinks Randi is outside the Pace–Vee bond, waiting. Vee thinks Randi is outside the Pace–Vee bond, listening. In reality Randi has created a secret Randi–Vee bond that neither of them understands correctly, and she is furious Pace will not make the three stories converge fast enough.
+And then sex becomes another thing she takes without asking him to tell her about Vee. No eye contact, no slow descent, no “tell me,” no performance of shared fantasy. She uses his body quickly with her eyes closed and gives him no access to what it means. It was hot only in the bleakest way. She has always made Vee the erotic language between them; now she removes Vee’s name from the room entirely, and the absence is louder than any detail Pace could have given her.
 
-“You’ve got her Friday to Sunday” was naked panic. It has happened once, and Randi is already speaking as though every weekend from now on belongs to them. She is seeing the future close around an established couple while she remains the glamorous friend Vee kisses goodbye and Pace’s lover who leaves before breakfast. “On your schedule” is cruel because Pace does have the luxury of patience. He is already getting Vee’s body, trust, weekends, and happiness. Waiting costs him anticipation. Waiting costs Randi the fear that by the time he finally opens the door, there will be no place left for her.
+What hurts is that Pace finally recognizes the sex is not for him, finally understands that something is wrong beyond jealousy—and then makes silence into care again. He decides asking would force Randi to answer or refuse, so he does not ask. That is gentle. It is also the same fatal confidence in his own interpretation: he decides what her pride can bear, decides quiet is kinder, and lies beside the woman whose whole wound is that nobody asks the question plainly enough for her to risk answering it.
 
-But I cannot let Randi make her urgency righteous. Pace is right that accelerating Vee toward a surrender she cannot understand would be monstrous. He is wrong that the solution is to keep engineering her desire in silence. They are arguing over how quickly to move Vee through a maze instead of telling her there is a maze.
+The covered bowl in the refrigerator nearly broke me. He looks backward through the evening for what he did wrong and cannot find it because the wrong thing is not in the evening. It is in the entire architecture. It is in sending Randi to get Vee, pretending not to know her, taking Vee into his bed, deciding disclosure would spoil the gift, and then telling Randi that Vee must reach “us” on her own. There is no single dropped stitch for him to locate.
 
-Randi pouring her own wine felt enormous. Pace has poured every glass in this house; she takes the bottle by the neck and fills hers because she is done accepting his portion. Then she eats only the salad. Not the small bowl, not the bread, not the rich thing he has cooked since three. She consumes the leaves she chose for herself and refuses everything he prepared specifically to feed her. That was not appetite. It was a declaration made in the only language she and Pace have consistently understood least.
-
-And the sex was miserable and hot in a way that made me feel trapped with them. No slow descent. No eye contact. No “tell me.” She does not want Vee carried into their bed through Pace’s words tonight. She takes Pace’s body, shuts him out, comes, and turns her back. The absence of the ritual was louder than any fight they could have had.
-
-Pace finally knows this is not merely desire too large to contain. He knows something is wrong beyond Friday. And then he does the exact thing I have been afraid his goodness would make him do: he respects her hidden door so thoroughly that he helps her remain alone behind it.
-
-“If he asked, she would have to say it or refuse to, and either one would be worse for her than the quiet.” No. The quiet is already killing them. He is deciding for her which pain she can bear, just as surely as he chose the small bowl. It is tender. It is perceptive. It is also catastrophically paternal. He sees her pride and protects it from the question that might finally give her somewhere to put the truth.
-
-Then he refrigerates the untouched portion for her.
-
-That broke me. He still believes she may eat it later, that the care itself remains correct and only the timing failed. He covers it carefully, preserves it, leaves it waiting—exactly as he is preserving the plan for Vee, convinced the gift will become nourishing once the recipient is ready. He cannot see that Randi’s refusal was not “not yet.” It was communication.
-
-At one in the morning I would be texting: Randi watched Pace glow because Vee was happy after sex, accused him of hoarding her, refused the special bowl he has always fed her from, fucked him without saying “tell me,” and turned her back. He realized something was deeply wrong and decided asking would hurt her more than silence. These intelligent people are going to destroy each other with consideration.
+And still he covers the food for her. Still he believes she may wake hungry and be able to eat later. I love him for that and want to shake him until his teeth rattle. Randi is asleep in his bed wrapped in the cashmere she once had to bring herself, with her untouched portion waiting in the cold, and he has no idea that she does not only want more. She wants something he has never allowed her to name as hers.
 
 GATE 19 — Portion
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
-HEAT: 3
+HEAT: 2
 ROMANCE: 3
-ALMOST-STOPPED: none
-WHY: Randi finally voiced her terror that Pace is taking Vee into a complete relationship while leaving her outside, but she still hid the kisses she has already taken for herself. Pace’s insistence that Vee chooses every step exposed the central hypocrisy, and his decision not to ask what is wrong turned his beautiful restraint into the mechanism keeping Randi alone.
+ALMOST-STOPPED: “She chooses it, Randi. Every step of it. Or it isn’t anything.”
+WHY: Pace’s defense of Vee’s choice was infuriatingly sincere while he continues withholding the structure she would need to choose knowingly. Randi finally challenged his exclusive claim on Vee’s path, but she still could not say that she wants Vee for herself, and the untouched small bowl made that starvation unbearable.
 
 LEDGER
-~ F1.1 DEEPENED: Pace finally recognizes that Randi’s closed eyes, missing ritual, untouched food, and turned back mean something is seriously wrong, but his respect for her pride becomes another reason not to ask.
-~ S1.5 DEEPENED: Pace still believes he knows the portion Randi can accept; the untouched small bowl shows how completely his exact care can miss the hunger she is actually expressing.
-~ W1.6 DEEPENED: Pace sees that Randi is not merely overwhelmed by want anymore, yet he deliberately protects the performance from the question that might break it.
-~ W1.7 DEEPENED: Randi refuses Pace’s rich food, eats only the salad she chooses herself, and uses sex without intimacy to act out a hunger she still cannot name.
-~ F3.2 DEEPENED: Pace defends Vee’s freedom “every step” while ignoring that she still has not been allowed to choose the hidden structure containing those steps.
-~ F5.2 CONFIRMED: Randi explicitly experiences Pace and Vee’s independent weekends and happiness as Pace selfishly possessing the bond she designed while she waits outside it.
-~ W6.2 ANSWERED: Randi finally admits that Pace having Vee’s time, happiness, and whole weekends is what she cannot bear; the independent emotional relationship frightens her more than the sex.
-~ F11.1 DEEPENED: Randi demands that Pace move Vee toward “us” faster, then uses hard, closed-off sex when he refuses, while Pace still cannot name the panic beneath it.
-~ W11.3 DEEPENED: Pace now knows something is wrong beyond Randi’s jealousy over Friday, but again chooses not to ask the question that might make her explain why she cannot stay emotionally present.
-~ G16.1 DEEPENED: Pace’s claim that Vee chooses every step is locally true and globally dishonest; he invokes consent while still withholding the existence of the choice that matters most.
-~ W16.4 DEEPENED: Randi pressures Pace to hurry Vee toward their planned first experience while concealing that she has already kissed Vee twice and that Vee kissed her back.
-~ F18.1 DEEPENED: Randi’s fear has become an explicit demand for acceleration—she wants Pace to bring Vee “to us” before the Pace–Vee relationship leaves her behind.
+~ G3.2 DEEPENED: Pace now explicitly calls the route “her own” while deciding Vee is not ready for the truth; his beautiful care at each visible step has become the argument by which he hides the path he and Randi built.
+~ F2.2 DEEPENED: Randi can accuse Pace of keeping Vee for himself, but she still cannot say she has kissed Vee or ask for time with her as a desire belonging solely to Randi.
+~ F1.1 DEEPENED: Randi turned hurt into fast, closed-eyed sex, removed the “tell me” that normally lets Pace interpret her, and gave him her back rather than risk being seen inside what she had finally said.
+~ G1.3 DEEPENED: Pace recognized that something was wrong beyond Friday, then decided on Randi’s behalf that asking would be worse than silence—another tender interpretation substituted for knowledge.
+~ F5.1 DEEPENED: Pace’s undisguised joy that Vee was happy made Randi press the glass under her thumbnail again, confirming that Vee’s openness with him is still a wound Randi converts into hidden pain.
+~ L1.2 DEEPENED: Even after failing to understand her, Pace covered Randi’s untouched bowl and saved it in case she woke able to eat; the care remains real enough to hurt.
++ LOVE: Randi taking the wine bottle and pouring her own glass—the first thing she has consumed in Pace’s house without letting him choose or serve the portion.
++ GRUDGE: Pace has adapted to Randi’s restricted appetite so completely that her assigned bowl is the small one, turning attentive care into quiet accommodation of her starvation.
++ WAITING: I need Randi to tell Pace that she has already kissed Vee—and tell Vee that Pace is hers—before “on her own, with you” becomes the permanent shape of all three relationships.

@@ -1,30 +1,29 @@
-*capture-dag-v3-grounded · gate ch003 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 58fc23ac81a0 · dated · memory grounded: facts none + raw ch001..ch002 · history ch001..ch002 · ledger no seed 4b3485f9d942 · 2026-11-22*
+*capture-dag-v3-grounded · gate ch003 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha c766948fa809 · dated · memory grounded: facts none + raw ch001..ch002 · history ch001..ch002 · ledger no seed 253209d8a6e3 · 2026-11-28*
 
-REACTION
+Vee, finally. Thirty-odd pages of waiting, and she walks out of a dining hall laughing with her head thrown back. I'll admit I sat up. The red hair and freckles are a bit catalog-pretty, but the detail that matters is that she's the one person on the quad who has forgotten she can be seen. That is exactly what Randi can't do, so of course Randi stops dead in the middle of a step. The bare "Yes," with nothing around it, was my favorite line in the chapter.
 
-Oh. *Oh.* There she is. Vee, finally, and she gets introduced as a name Randi says glowing on a lawn, which is the creepiest, most delicious way this could have gone. The jacket said Randi steers her toward Pace, and that's what I'm watching. Except Pace is the one doing the pointing, and Randi is the one who picks. The "plan" started in bed with a question that made her come before she could stop it. I'm a little thrilled and a little sick.
+The opening is hot in a quick, efficient way. Then Pace asks "Would you like to taste another woman?" mid-thrust, and her body answers before she can dress it up. That is a great beat, and I liked the sting of the book saying he knows her body's answer and doesn't take it for hers. Her "Only in a threesome. With you" is the same locked-bathroom move as chapter 1, now in daylight. She turns the want into a gift for him so it's survivable.
 
-The best thing in the chapter is the two-step. "Would you like to taste another woman?" gets her body's yes. Then "Do you actually want to?" gets the flinch, and she covers it: "Only in a threesome. With you." Pace sees the cover and admires it, and then he treats it as a win. He keeps reading her body as her answer and then saying he doesn't. I'm not sure he's as careful as he thinks. The earlier fear is back, bigger. He read the bathroom as "quietly happy," and now he reads a flinch as excitement. Meanwhile Randi is performing a kitten while being truly, helplessly lit up. When she stops walking and says "Yes," bare, with nothing around it, that was the chapter for me.
+What I'm uneasy about is Pace, and I think I'm supposed to be. He's gentle and he keeps checking in, but he asks at the exact moment she can't think. He builds a "game" so she never has to say it out loud. Then there's "I point. You pick," after which he points at the one he wanted himself. The jacket says every yes was freely given, and I can see the "that was the problem" starting to take shape. I also noticed the cover story doesn't match the jacket. I expected Randi to steer Vee toward Pace, but here Pace aims Randi at Vee. Maybe that gets reversed later. Either way, "Do you think she'll like the bench?" made my skin crawl in the right way, because Vee has no idea.
 
-The pointing game itself is great. Rejecting the Randi-clones as "too expected" is such a clean tell. The coil in her body, the shopping, the way the "maybe" for the girl on the library steps makes him kiss her mouth in daylight. Then Vee: freckles, loose red hair, laughing with her whole throat like she forgot she could be seen. Of course. She's everything Randi isn't allowed to be. The collision on the lawn done with dancer's precision is deliciously cold. And "Do you think she'll like the bench?" Oh no. That line chilled me.
+The walk is long, though. The inventory of passing women is repetitive, and I started skimming the pairs in matching athleisure. The book also explains itself a lot ("he understood what she had done, because it was beautiful"). It's the chapter 1 habit again. The collision choreography was good, though.
 
-Heat: the opening is explicit and charged, though short, and the walk is a slow simmer. I wasn't left wanting. Complaints: the narration still explains ("the want had shown itself before she could dress it as anything"), and the long paragraph describing campus wanders. The "follow and lead" dance metaphor is overworked. The first scene is also oddly compressed, the "Tuesday" opening a bit abrupt. Still, I want chapter 4 badly. I want Vee's head, and I want to know what she sees when Randi walks up.
+I'm in. Next, I want Vee herself and what that stats class does.
 
 GATE 3 — The Pointing Game
 DECISION: CONTINUE
-CAPTURE: 8
+CAPTURE: 7
 NEXT: 9
 HEAT: 2
 ROMANCE: 1
-ALMOST-STOPPED: none
-WHY: Vee finally walks into the book, and she does it as a prize picked in a game, which is the jacket's irony landing hard. Pace is misreading Randi again, and Randi is lit up behind the face. I'm desperate for Vee's side of it.
+ALMOST-STOPPED: "Two of them this time, coming out through the glass doors of the rec center with gym bags" — the parade of women went on a little too long.
+WHY: Vee finally lands, and Randi's bare "Yes" is the real thing. Pace's gentle steering is getting properly unsettling, which is the point. The middle drags a bit and over-explains, but I'm hungry for Vee.
 
 LEDGER
-+ LOVE: Randi's bare "Yes" on the quad, the one word with nothing around it, before the kitten costume comes back on.
-+ FEAR: Pace keeps treating Randi's body's answers as consent to a plan she hasn't actually chosen, and Vee is about to be dropped into that.
-+ SUSPICION: Randi's real want for women is the thing she thinks is unsurvivable, and the "threesome with you" cover is the lie that will break this.
-+ WAITING: Vee's point of view, and her first scene with Randi in stats class.
-~ F1.1 DEEPENED: Pace again takes her cover performance as truth, this time a flinch read as excitement.
-~ W1.4 ANSWERED: Vee arrives as the girl Pace points at and Randi picks.
-~ W2.4 SHIFTED: Randi isn't retreating into steering a girl. It's Pace's game and her helpless want, and I'm waiting to see which one drives.
-~ S1.3 DEEPENED: He is deliberately shaping her desires and answers, and the game is his design.
++ LOVE: Randi's bare, unmanaged "Yes" when she sees Vee, and the happy footwork on the brick afterward.
++ FEAR: Pace is steering this whole thing, and Vee will be walked into a plan she doesn't know exists.
++ SUSPICION: Pace's "I point, you pick" is rigged, since he pointed at the one he wanted. His consent-checking may be a very polished way of controlling things.
++ GRUDGE: The book keeps explaining its own subtext ("because it was beautiful"), and the pointing parade is padded.
+~ W1.5 ANSWERED: Vee arrives, red-haired, laughing, in Randi's stats class.
++ WAITING: How Randi and Vee actually meet again in that stats class, and what Randi does with wanting a woman.
+~ S1.4 CONFIRMED: Randi's hiding runs straight into wanting Vee, and she makes it safe by calling it a threesome for Pace.

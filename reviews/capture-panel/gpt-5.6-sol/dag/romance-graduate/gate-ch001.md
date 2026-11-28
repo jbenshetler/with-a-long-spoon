@@ -1,16 +1,18 @@
-*capture-dag-v3-grounded · gate ch001 · gpt-5.6-sol · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 8642554b13cf · dated · memory grounded: facts none · history none · ledger no seed f9519cff5c66 · 2026-11-22*
+*capture-dag-v3-grounded · gate ch001 · gpt-5.6-sol · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 93e816807722 · dated · memory grounded: facts none · history none · ledger no seed f9519cff5c66 · 2026-11-28*
 
-REACTION — Oh, this got me. The apple slices nearly did me in before the bench even appeared. Not because “man notices what woman eats” is new, but because he notices the exact shape in which she can let herself accept food, understands the cruelty underneath that, and feeds her without making her explain it. That is the kind of attention every interchangeable possessive alpha thinks he is offering, and almost none of them actually are.
+REACTION — I am absolutely in trouble with this book.
 
-And the heat. Jesus. The waiting was hotter than the spanking. Her directing him into the chair, putting his hands on her breasts, then slowly losing access to every polished little mechanism she uses to stay desirable and in control—I felt the whole descent. “It was still her please” is such a viciously precise distinction. I understood exactly what he was listening for, and when the real voice came out, it landed. So did “There you are.” That could have been a smug domination-book line. Instead it cracked her open so completely that I felt frightened for her.
+The bench was hot, obviously, but it wasn’t the furniture or the spanking that got me. It was the waiting. The apple slices. Him knowing exactly how she’ll eat them. Taking off her clothes as if every layer deserves his full attention. Checking her hands and shoulders in the middle of everything. “Hi” while she’s upside down and wrecked. That combination of explicitness and minute observation is exactly what I keep looking for and almost never get.
 
-Because then the chapter did the thing I desperately wanted and absolutely dreaded: it gave me her interiority. Pace believes he has freed her, and in one sense he has. He is attentive, patient, careful, genuinely tender; he checks her body, honors the locked bathroom door, and refuses to turn her tears into a speech about what they mean. I like him enormously for all of that. But he still walks away believing he fed her, while she walks away deciding the self he found must never come out again. That gap is devastating. Every action between them was consensual, and the emotional aftermath is still a catastrophe neither of them can name. Yes. That is interesting. That is the grown-up trouble I came for.
+And then “There you are” nearly killed me—first because it felt like recognition, and then because the chapter made me understand that recognition can feel like a threat. He thinks he has reached the real Randi and given her something liberating. She feels him reach her and immediately decides that self must never be available to him again. That is so much worse than a cheap misunderstanding because neither of them is lying about the experience. She really was more alive. He really was tender. She really did consent and want it. And afterward she still needed to lock a door between them.
 
-Her flinch at “You’re beautiful” hurt worse than anything on the bench. Of course pain is manageable and tenderness is the danger. Of course she can beg when her body has been stripped of performance, then rebuild the face in the bathroom and return smiling. And Pace—poor, careful, catastrophically mistaken Pace—is quietly happy about her. I wanted to reach into the page and shake them both, except neither of them is being stupid. She cannot simply disclose a self she has survived by burying, and he has learned not to invade a closed door. Their best instincts are helping the misunderstanding seal itself.
+The bathroom section made my chest hurt. The smile sitting on top of the face that begged; the attempt to put herself back together; realizing she can tolerate being desired but not being tenderly loved while fully seen. Then she returns to him and performs exactly the intimacy he believes they’re sharing. God. He is holding her, quietly delighted by what he thinks they found together, while she is already burying it. I wanted to reach through the page and stop both of them.
 
-Also: Daphne. One name, one old failure, and suddenly his exquisite restraint has a scar under it. I need to know what he did, what it cost, and whether his determination not to interpret Randi will leave him unable to recognize that she is disappearing behind the face again.
+I’m also not completely letting Pace off the hook. His patience and care are enormously attractive, but there is possession inside his certainty that he knows which version of her is real. Making her beg until he hears the voice he considers genuinely hers is scorching and psychologically dangerous in precisely the same place. He is observant enough to notice almost everything and still capable of being catastrophically wrong because he turns observation into knowledge. The detail with the bottle cap especially frightened me: he notices the act and redirects her, but he doesn’t know what it means, and she is already sealing herself away.
 
-I’m fully caught. This gave me explicitness without reducing her to a body, psychological depth without cooling the erotic charge, and a conflict made from two people’s deepest adaptations rather than one missing text. At one in the morning I’d be telling a friend: the bench is not the dangerous thing; being seen is.
+This is the first chapter and I already know the future plan with Vee is going to be built on a fault line neither of them admits exists. Randi can bring another woman into their orbit, listen to every detail, perhaps even let herself want her—but if being seen is intolerable, then wanting Vee is going to tear straight through the face she just rebuilt.
+
+Also: Pace deciding his own orgasm was not what the night was for? Unfortunately, devastatingly hot. I would already be turning the page.
 
 GATE 1 — The Bench
 DECISION: CONTINUE
@@ -19,13 +21,11 @@ NEXT: 10
 HEAT: 3
 ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: This hit the exact nerve I keep looking for: genuinely hot, emotionally intelligent, and frightening because everyone’s choices make sense. I need to see what Randi does with the self she has just sworn to bury—and how long Pace can mistake her perfect performance for trust.
+WHY: This gave me explicit heat, real interiority, and an emotional wound opening inside the erotic scene instead of being pasted on afterward. I need to know how Randi can possibly carry this secret version of herself into the arrangement promised on the jacket.
 
 LEDGER
-+ FEAR: Randi will give Pace the flawless face from now on, and his hard-won respect for her boundaries will help her hide successfully.
-+ LOVE: Pace slicing the apple exactly the way she can eat it, then holding her without demanding an explanation.
-+ LOVE: Randi’s raw, unpretty voice when the performance finally broke.
-+ SUSPICION: Daphne taught Pace restraint through a serious failure, and that history is going to shape what he notices—or refuses to presume—about Randi.
-+ SUSPICION: Pace’s certainty that he found and fed Randi’s true hunger is sincere but dangerously incomplete.
-+ WAITING: The moment Pace realizes the woman curled against him after the bathroom is performing.
-+ WAITING: Randi confronting that the bench made her feel more alive than perfection ever has.
++ FEAR: Randi will turn being truly seen into something she must punish or erase in herself, and Pace’s confidence that he understands her will help him miss how badly she is hurting.
++ LOVE: The tiny domestic attentions—thin apple slices, water waiting, the cashmere blanket, and Pace accepting that a closed door belongs to the person behind it.
++ GRUDGE: Pace decided the broken voice was the “real” Randi and congratulated himself for finding her without considering that discovery might terrify her.
++ SUSPICION: Randi’s polished participation in the coming plan with Vee will be another face she builds over wants she cannot bear to own.
++ WAITING: I need to see how Vee enters this already-fractured intimacy, and whether either of them notices Randi has locked herself away before the plan begins.

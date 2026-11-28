@@ -1,25 +1,27 @@
-*capture-dag-v3-grounded · gate ch002 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 17f83d064d79 · dated · memory grounded: facts none + raw ch001..ch001 · history ch001..ch001 · ledger no seed 7c209b324e68 · 2026-11-22*
+*capture-dag-v3-grounded · gate ch002 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 17f83d064d79 · dated · memory grounded: facts none + raw ch001..ch001 · history ch001..ch001 · ledger no seed d99f560f41ca · 2026-11-28*
 
-REACTION — God, the social violence of that living room.
+REACTION
 
-It was four minutes of smiling, and it was an absolute vivisection. Brooke didn't raise her voice, didn't stand up, didn't accuse her of a single thing, and yet every single line was an expertly placed shiv. The casual dropping of his name—*Pace*—to let Randi know they already know she lied about the paper. The dig about the white truck. The swift, condescending assumption that he must be in engineering, walking him down a social peg while maintaining that bright, manicured sorority warmth. It was suffocating. You can feel how exhausting Randi’s entire life is, how every single second outside of Pace’s house is spent performing under fluorescent lights for women who are just waiting for a hairline fracture in the enamel.
+The absolute whiplash of walking out of that warm, heavy, leather-and-sweat bedroom straight into the pastel panopticon of a sorority house on a Saturday morning. My god. That four-minute exchange downstairs was an execution disguised as brunch prep.
 
-And then she gets upstairs to her room, and the contrast just crushes you. Last night she was dismantled, utterly stripped of performance, weeping and exposed on walnut and leather—and this morning she’s lying on top of her made bed with her shoes still on under a synthetic duvet, freezing, completely dissociating.
+The social violence in Brooke’s dialogue was just staggering. Every single beat was calibrated down to the millimeter: Brooke not standing up because she doesn't *need* to; the faux-casual *"Pace... I kept thinking you'd said Chase"*; Sloane pitching in with that devastatingly fake *"I love that you don't care about cars"* (which we all know is sorority-speak for *your man drives a piece of shit*); and Kinsey filing him away as "short-cute." They systematically stripped Pace of any status or glamour in their world, and Randi—who sits on the Standards board, who knows the blood sport of this house intimately—just had to stand there and take the hits because her armor has a hairline fracture in it now.
 
-"The breath was held." What a line. The way she has conditioned herself not to feel, not to cry, to treat her own interior life as something that has to be starved and policed so she can survive Brooke and the Standards board and her mother’s egg-white regime.
+And she *couldn't* defend him. How could she? She can’t tell them he's a grown man who built a custom spanking bench out of solid walnut and laid her open to the marrow of her bones eight hours ago. In their language, he’s just a grad student with a white pickup who isn't even teaching her section. The sheer alienation of that—coming down from a psychological unraveling on a kink bench to being patronized over dry cereal by twenty-year-olds—made my chest tight.
 
-It makes what Pace did to her in Chapter 1 so much more dangerous. He broke the seal. He made her feel something real, and now she's back in the panopticon trying to pretend the glass didn't shatter. She can't afford him. She literally cannot afford to be loved or seen by him if she wants to stay alive in this world. Enter: Vivienne Thorne. The setup is becoming crystal clear, and it’s tragic as hell.
+Then she gets up to her room, and the prose goes completely quiet and terrifying. The closet detail—*bone to camel to oatmeal with the one disciplined oxblood*—tells you everything about the rigid, manicured cage she lives in. Lying on the bed with her shoes still on, under that thin synthetic duvet in a cold room, holding her breath without even realizing she’s holding it... that hit so hard. *"He's hard to say no to"* echoed back at her in an empty room. She is completely untethered, and she’s freezing.
+
+I understand now, completely, why she needs Vee. She cannot survive Pace seeing her like this, but she can't just let him go either. She needs a counterweight, or a sacrificial lamb, or someone who can carry the heat she’s too terrified to hold herself.
 
 GATE 2 — Standards
 DECISION: CONTINUE
-CAPTURE: 9
-NEXT: 10
+CAPTURE: 8
+NEXT: 9
 HEAT: 0
-ROMANCE: 1
+ROMANCE: 0
 ALMOST-STOPPED: none
-WHY: The psychological precision of the sorority interrogation was chilling, and watching Randi dissociate in her cold room made the stakes of her emotional survival painfully clear.
+WHY: The transition from the brutal intimacy of chapter 1 to the icy, smiling cruelty of the sorority common room was brilliant; watching Randi's armor fail her in daylight hurts in the best way.
 
 LEDGER
-+ LOVE: The sheer, vicious social accuracy of Brooke's interrogation.
-~ F1.1 DEEPENED: Randi's world will eat her alive if she shows a single crack; she needs Vee as a shield now more than ever.
-~ S1.3 DEEPENED: Pace doesn't fit Randi's high-gloss sorority pedigree, which makes loving him an existential threat to her status.
++ LOVE: The dialogue in the sorority house—how perfectly it captures the passive-aggressive surveillance of elite female social circles.
++ SUSPICION: Brooke already senses Randi is off-balance and is circling like a shark with a smile.
+~ [F1.1] DEEPENED: Randi is drowning in the gap between who she has to be in the house and what Pace unlocked in her; she’s going to deflect onto Vee just to survive.

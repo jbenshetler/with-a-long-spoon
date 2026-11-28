@@ -1,36 +1,39 @@
-*capture-dag-v3-grounded · gate ch009 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 2f954cc7e13d · dated · memory grounded: facts none + raw ch001..ch008 · history ch001..ch008 · ledger no seed 035a6eec852e · 2026-11-22*
+*capture-dag-v3-grounded · gate ch009 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha ff96919830e7 · dated · memory grounded: facts none + raw ch001..ch008 · history ch001..ch008 · ledger no seed fc71706a1831 · 2026-11-28*
 
-REACTION — Oh god, my stomach is in absolute knots. The psychological claustrophobia of this chapter was off the charts.
+REACTION
 
-First of all, that opening scene in the dorm room with Cassie was pure gold. Cassie’s dry, grounded humor is the only anchor keeping this book from floating away into pure fever-dream territory. "Rich people hike. Poor people walk." God, I laughed out loud. But underneath the banter, watching Vee’s absolute, glowing euphoria—spinning in the beanbag chair, unable to contain the physical joy of having made a choice, having kissed him on purpose—is just devastating because we know the trapdoor she's dancing on.
+The sheer, breathtaking violence of that smoothie shop scene. I have goosebumps.
 
-And then we get to the smoothie shop, and the absolute *masterclass* of manipulation begins.
+First of all, watching Vee come back to the dorm in the opening and just *spill* to Cassie was so bittersweet it hurt. The physical description of Vee's joy—spinning in that cramped dorm room, almost taking out the closet door, dropping into the beanbag chair breathless and laughing—it’s the purest, sweetest thing. And Cassie, sitting on her bunk with her knees pulled up, asking the *exact* right questions (*"How much did he give you to drink?"*), not to be a buzzkill, but because she actually loves Vee and knows the world is predatory. When Cassie said, *"Borrow good ones,"* about the hiking shoes, my heart pinched. Cassie is the only tether Vee has to reality right now, and you can already see the rope stretching thin.
 
-Randi's opening gambit—feigning relationship disaster with some lacrosse bro who wouldn't stop talking about Switzerland—was brilliant. She sets the baseline so low, creating this safe, gossipy girl-space where Vee can comfortably boast about how different, how courtly, how attentive Pace is. And Randi just sits there, drinking her bruise-colored smoothie, drawing every single detail out of her. The moment Vee tells her, "He said, 'May I choose?'" and Randi repeats it back: *"You let him choose for you. And you liked it."* My hair stood on end. Randi isn't just listening to a friend gush; she is field-testing Vee’s submissive wiring. She is taking notes on how easily Vee yields control, filing it away for when they put her on that walnut bench.
+Because then we get to the Smoothie Bird, and the trap tightens so beautifully and so horrifyingly.
 
-And the hiking conversation! *"Ask and then ravish."* The dark, electric charge in that line was breathtaking. Randi is literally feeding Vee’s sexual imagination, painting the picture of Pace taking her against a tree, grooming Vee to expect and crave him claiming her body—all while keeping her own fingerprints completely invisible.
+Randi snapping her fingers, pretending she couldn't remember Pace's name—*"Paul?"*—was chilling. That is an Olympic-level performance. She sat there on that high stool, drinking a concoction that looks like a literal bruise (what a detail, my god), pulling the confession out of Vee like thread from a spool. And Vee, so starved, so totally disarmed, just handed her every single vulnerable piece of that dinner date: the *“May I choose,”* the relief of not having to be in charge, the kiss under the tree. Randi was literally getting off on hearing how Pace dismantled Vee's boundaries. When Vee said, *"He'd ask, though... before he ravished me,"* and Randi replied, *"Ask and then ravish,"* dropped down to Vee’s exact low register? The hair on my arms stood straight up. That’s the threesome dynamic snapping into place. Randi is already in bed with them in her head.
 
-Then Brooke walks in.
+And then Brooke walks in.
 
-*Holy shit.* The collision of these two worlds was suffocating. We already know from Chapter 2 what a terrifying apex predator Brooke is. When Brooke glides over and asks who her new friend is, and Vee tries to shrink into the floorboards—Randi does something that made my heart stop.
+*Jesus Christ.* The entrance of Brooke and Sloane was like a predator entering the watering hole. Rivers writes sorority surveillance better than anyone alive. The way Brooke's smile *"took her measure, top to bottom, and stay warm the whole way,"* and Sloane just silently drinking her coffee, doing a slow circuit of Vee like she was an item at an estate sale... it was suffocating. Vee immediately felt the "wrong-size" shame of her pilled cardigan and her lush body in front of those matched pastel girls.
 
-She takes Vee’s hand. In plain view of the president. In front of the entire panopticon. And says: *"Vee's my dear friend."*
+And what does Randi do?
 
-On the surface, to Vee, it feels like the ultimate validation. It feels like Cinderella being claimed by the princess at the ball. Vee thinks Randi spent real social capital to protect her from the mean girls. But we know Randi. We know how terrified Randi is of Standards, how hyper-vigilant she is about her reputation. Why would she publicly brand Vee as her "dear friend" in front of Brooke?
+Randi doesn't shrink. Randi doesn't make an excuse. She takes Vee's hand on the tabletop, holds it in plain, undeniable view of the chapter president, and says: *"Vee's my dear friend."*
 
-Because it cements the claim. It isolates Vee from Cassie ("it isn't really her place... not her thing") and binds her completely to Randi's orbit. And maybe, just maybe, Randi is actually starting to feel something real and protective toward her, which is ten times more dangerous. The emotional stakes are spiraling out of control. Vee walked away feeling "picked," and she has no idea that the price of being chosen by Randi is going to cost her everything.
+It took the air right out of my lungs. On the surface, to Vee, it is the most intoxicating, heroic validation imaginable. Vee literally felt the high-school currency of it: Randi spent social capital to publicly claim her, to protect her from Brooke's razor-sharp condescension. Vee walks away feeling *picked*, feeling chosen, feeling safe inside Randi's glow.
+
+Except we know Chapter 2. We know Brooke already clocked Randi's shame about Pace. We know Brooke is circling. Randi didn't just claim a friend—she threw down a gauntlet to Brooke, and she effectively bound Vee to her hip in the public eye. Randi is giving Vee the royal treatment with one hand while feeding her straight into the grinder with the other. The psychological mastery of giving someone the exact validation that will ruin them is making me completely wild.
 
 GATE 9 — Dear
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
 HEAT: 1
-ROMANCE: 2
+ROMANCE: 1
 ALMOST-STOPPED: none
-WHY: The tension of Randi debriefing Vee on the date she orchestrated was masterfully unbearable, and the arrival of Brooke brought the chilling social stakes right into the room.
+WHY: The contrast between Vee's sweet, clumsy joy with Cassie and the terrifying high-stakes theater of Randi claiming her as a "dear friend" in front of Brooke is absolute psychological perfection.
 
 LEDGER
-+ SUSPICION: Randi claiming Vee as a "dear friend" in front of Brooke wasn't just social maneuvering—she's actually catching feelings for Vee and couldn't help marking her territory.
-+ FEAR: That Vee is going to let Randi distance her from Cassie entirely because Cassie doesn't fit the shiny, curated world Vee wants to belong to.
-~ S6.1 DEEPENED: Randi drawing out every detail of Pace's restraint and Vee's surrender confirms she is actively cataloging Vee's kinks for their bed, even as the emotional entanglement deepens.
-~ W8.2 ANSWERED: Vee finally told Randi about the date, and Randi handled it with terrifying, encouraging brilliance rather than showing a crack.
++ LOVE: [L9.1] The contrast between Cassie’s grounded, protective love and Randi’s intoxicating, transactional validation.
++ SUSPICION: [S9.2] Brooke clocked the hand-holding and "dear friend" comment and is going to use Randi's attachment to Vee as leverage or gossip within the house.
+~ [F1.1] DEEPENED: Randi is actively harvesting every intimate detail of Pace and Vee's dates, leaning into the role of architect and voyeur.
+~ [F4.2] DEEPENED: Vee is now emotionally bonded to Randi after being publicly claimed in front of Brooke; she trusts her completely.
+~ [S2.2] DEEPENED: Brooke’s polite ambush at the smoothie shop proves she is keeping tabs on Randi’s movements and associations.

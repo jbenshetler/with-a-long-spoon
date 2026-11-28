@@ -1,38 +1,32 @@
-*capture-dag-v3-grounded · gate ch015 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 25f75c8b3c02 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 1 trimmed) + raw ch011..ch014 · history ch001..ch014 · ledger no seed aee2f07f8bf9 · 2026-11-22*
+*capture-dag-v3-grounded · gate ch015 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 91507acb7b24 · dated · memory grounded: facts ck-ch010@consensus (audited, 1 non-fact sentence(s) dropped, 1 trimmed) + raw ch011..ch014 · history ch001..ch014 · ledger no seed 7ae45768a705 · 2026-11-28*
 
 REACTION
 
-Oh, that lunch. That's the chapter, and I'm angry at it in the best way.
+Oh. There it is, and it's brutal in the best way. The first scene is Vee telling Cassie the dress story, and it's warm and funny. She's grinding-on-him funny, "I *was* grinding on *him*". But she tells it with the wet satin left out, and the thumbprint of shame stays at the bottom. And Cassie is back! My grudge softened. She's soft with Vee, she touches her knee once and takes the hand back. That small gesture killed me. I still think she loves her.
 
-The Cassie scene is warm and funny. "I was grinding on him" made me whoop, and "Are you sure he's not gay?" is exactly Cassie's dry bit. But look at what Cassie is doing. She puts her hand on Vee's knee once and takes it back, and she listens to her best friend describe the happiest afternoon of her life. I love her and it hurts. Vee also tells her about the dress and the heat. She doesn't tell her about the wet satin. That's the secret she keeps for someone else.
+Then the car, and Randi. Her smile is different, gentler, and Vee spots it. The whole lunch is Randi's mining, and I now know exactly what it's for. "Nobody measures over a bra" is the best and worst line in the chapter. Randi hands Vee the permission slip, "it's just how it's done", and Vee takes it gratefully. That's the Pace move, performed by the woman who's jealous of it. Randi's thumbnail under the glass rim is the bottle cap from chapter 1. I lit up at the callback. She's holding herself together by pressing into her own nail.
 
-Then Randi, and the whole book turns. The new smile is the first thing I noticed, gentler and unperformed, and it comes from someone who's been doing nothing but being near Vee. The car tucking itself in around her. The wine that costs more than the whole of Vee's order. Vee paying anyway, because she won't let Randi buy her seat. That's the class gap shown as arithmetic, and I felt it.
+The "challenges" bit is fun. "It was cold in the house." "Cold. Hmm." Then Vee laughs and says "it was really hot." And then Randi stops her: "You don't have to tell me." That's the real gut punch. She was inches from the wet satin, the one detail Pace will get anyway. Randi can't take it from Vee directly. She'll take it from his lap. She chewed her knuckle, and she chose to hear it secondhand. It's the cruelest, most Randi thing in the book. The Hermès scarf story is an elaborate cover, and "a little helpless can be a very good thing" is Randi's real voice slipping out.
 
-The interrogation is the best scene-craft in the book so far. "Nobody measures over a bra" is Randi doing what she did to Vee in chapter 9, handing her a rule so the shame can dissolve, and it works. Then the ladder: which hip, the left one, "all the best ones start at the left hip," down and down until Vee is on the edge of confessing the wetness. And Randi shuts the door. "You don't have to tell me." She bites her knuckle. She can't take it. She's the one who built this, and the thumbnail digging into the glass is the bottle cap from chapter 1. Vee reads the tightness as being moved, or as contempt, and picks the kinder reading. Dramatic irony again, and I hate how well it works.
+The kiss on the mouth at the curb, and Vee explaining it away as French, is great. The dread of someone watching ties to Brooke. I want that to be true.
 
-The kiss at the curb is what I've been waiting for since the smoothie. It's soft, lips on lips, her hand at the hinge of Vee's jaw. And Vee explains it away instantly ("French"), then goes cold wondering who saw. I'm sure Brooke has eyes on that dorm. I also noticed Randi's story about the scarf and the tickling is likely invented, and the "letting go" speech is nakedly about herself.
-
-Complaints: the car description and the restaurant ran long, the checklist habit again. And the lunch narration explains Vee's reasoning ("the kinder thing because you want it to be true") a little too much. Heat is a clothed simmer, but the booth interrogation is genuinely hot.
-
-I want Randi's side of that drive home. Does she tell Pace? Does she know what she's done?
+Complaints: the car and restaurant description are long, the price-column section I've read in other books, and a few lines explain too much ("It was a door closing softly"). It's no sex, though the charge is high all the way through. I'm hungry for what Pace tells Randi, and for what Randi does now.
 
 GATE 15 — How It's Done
 DECISION: CONTINUE
-CAPTURE: 9
-NEXT: 10
+CAPTURE: 8
+NEXT: 9
 HEAT: 2
 ROMANCE: 3
-ALMOST-STOPPED: none
-WHY: Randi leading Vee up the ladder of the afternoon and then closing the door at the last rung is the book's two women finally colliding, and the curb kiss is a real turn. Cassie's quiet hand on the knee wrecked me. I want Randi's head right now.
+ALMOST-STOPPED: "The menus were heavy, cream card stock, and Vee opened hers and did the thing she did, which was to read the right side first." The car and restaurant set-dressing ran long.
+WHY: Randi hands Vee the "that's just how it's done" permission, then stops her before the wet-satin confession, and the kiss at the curb finally turns the bond. I'm eager for the lap debrief and Brooke's eyes.
 
 LEDGER
-+ LOVE: Randi's closing the door at "You don't have to tell me," biting her knuckle, and the thumbnail pressed into the water glass.
-+ LOVE: Cassie's hand on Vee's knee, once, taken back.
-+ FEAR: Someone saw the kiss in the fire lane, probably Brooke's people, and it blows both friendships open.
-+ SUSPICION: Randi's scarf-and-tickling story is invented or cover, and the "letting go" speech is about herself.
-+ WAITING: Randi's side of the drive home, and whether she tells Pace about the lunch and the kiss.
-+ GRUDGE: Vee never tells even Cassie about the soaked satin, so the secret is only shared with the reader.
-~ W14.4 ANSWERED: Randi learned about the dress and heard half of it over lunch; she cut Vee off before the worst of it.
-~ S14.3 DEEPENED: Vee still thinks she was chosen over Randi, and Randi is sitting right across from her.
-~ F4.2 DEEPENED: Cassie hears the afternoon but not the secret, and Vee goes straight to Randi's lunch the next day.
-~ F9.2 DEEPENED: The curb kiss makes Brooke's watching a bigger threat.
++ LOVE: Randi's thumbnail pressed into the glass rim, the bottle cap again, holding herself shut while Vee glows.
++ LOVE: Cassie's hand on Vee's knee, once, then taken back.
++ FEAR: Someone saw the kiss at the curb, and Brooke will use it.
++ SUSPICION: Randi cut Vee off before the wet satin because she wants it from Pace's mouth, or can't bear it from Vee's.
++ WAITING: What Pace tells Randi about the afternoon, and what Randi does with that kiss.
+~ G9.3 SHIFTED: Cassie is back on the page, warm and teasing, though she still only gets the recap.
+~ F14.4 DEEPENED: Randi has now heard Vee's version of the afternoon, so the lap debrief will be doubled.
+~ F9.1 DEEPENED: The mouth kiss in the fire lane is exactly what Brooke could pounce on.

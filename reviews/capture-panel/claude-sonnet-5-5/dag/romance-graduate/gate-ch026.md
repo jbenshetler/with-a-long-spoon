@@ -1,34 +1,35 @@
-*capture-dag-v3-grounded · gate ch026 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 60c78e0dd0a1 · dated · memory grounded: facts ck-ch020@consensus (audited, 2 non-fact sentence(s) dropped, 0 trimmed) + raw ch021..ch024 · history ch001..ch024 · ledger no seed 56f289ef899b · 2026-11-22*
+*capture-dag-v3-grounded · gate ch026 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 668c8376b587 · dated · memory grounded: facts ck-ch020@consensus (audited, 5 non-fact sentence(s) dropped, 1 trimmed) + raw ch021..ch025 · history ch001..ch025 · ledger no seed 9f60332c06f6 · 2026-11-28*
 
 REACTION
 
-Oh. Oh, Randi. That's the chapter, and I'm sitting here with my hand over my mouth.
+Oh, that's the turn. Randi opens his phone, and I literally put a hand over my mouth. Her birthday first, then Vee's. He uses both of them as passcodes, which is so sweet and so damning. I'd have hated to see him try to pick between them, and he never had to. Both women are in his head and the lock shows it. He has cleared everything else off the phone like a workbench. Three names are left. That detail made me feel like I was snooping with her.
 
-The first half is a love scene dressed as an airport pickup, and I mean that. She runs. She's in oxblood ultrasuede with a pin holding her hair, and the car comes to the curb because she texted it. Then Pace does the thing he always does, reading it wrong. "Rockstar service." He thinks she's showing off. The tell I noticed is "tits out" and "They weren't out." He's correcting her, and she's performing jealousy as lust because that's the only language she's allowed. "Show me." "It's hers." And her face does something, and he sets it down. Again. F1.1 gets its sixth knife.
+Then she writes as him. Or tries to. She types "breasts," sees it's him exactly, and swaps in "tits." Vee answers with a delighted *PACE. who are you and what did you do with him??* and Randi laughs without sound, with her eyes stinging, and says "Oh, honey" in full Kentucky. That's the best moment in the book for me. It's the moment she gets to be flirted with by the woman she wants, and she can only get it by stealing a man's name. And then she deletes it. All of it. Vee's joy, which was the thing she'd stolen, gets wiped so Pace won't see, and the thread goes back to looking untouched. So the one time Vee said something warm to Randi, Randi had to erase it. "I'm keeping this forever," and she scrubs it. Gutting.
 
-The sex is hot, and it's the sex of a woman proving she's still wanted. "Take me hard and quick." She keeps feeding him Vee, the silk, the hip, "almost nothing between my hand and her skin," and the moment he goes hard in her mouth at the image, you can feel her know exactly what she's doing to herself. Pet Shop Boys in the background was a nice cold touch.
+The photo scene is hot. She zooms in on Vee's chest, notices the strip she hid inside that dress, and recognizes the face Vee makes when she's about to tell a secret. "Somewhere on that stage she had been thinking about him." That's jealousy and want and ownership, all stacked. It also pays off my fear about the strip. It was against Vee's skin the whole walk, and Randi is looking at that fact like it's a gift. I'm sick and I'm gripped.
 
-Then the second half, which is the best Randi section in the book. The phone. Her own birthday doesn't open it. Then she tries Vee's. And it opens. Oh, that's the whole book in one beat: his passcode is Vee's birthday and she did not have to guess twice. She sits on the arm of a recliner in his cashmere and reads the one picture I've been worrying about since ch24, the uncropped frame. She sees it all: the shoes she buckled, the face Vee gets before she tells a secret. "Somewhere on that stage she had been thinking about him." Then the real heat: she types "makes me wish I was a dress," first in his register and then, deleting, in hers. It's the first time Randi talks to Vee in Randi's own voice with no mask, and she does it as Pace. And Vee answers in all caps with joy, "who are you and what did you do with him??" and Randi laughs silently, eyes stinging, "Oh, honey," Kentucky all the way up. I'm wrecked. That is the love story, and it's a theft.
+The sex up front is fine, and a little routine after the wax chapter. The fresh wax detail was funny, and the dirty talk about Vee in the dress is the real fuel. "Nothing under it at all." She's seducing Pace with Vee, still. Pace, meanwhile, keeps being very sweet and slightly oblivious. He wraps her in the cashmere. He gets sentimental, and she steers right past it.
 
-Then she scrubs it. Deletes the whole exchange in both threads, resets everything exactly as found, checks it from the top. That chills me in a good way, because it's competence and desperation at once. And now there's a secret. Vee believes she's flirting with Pace, a gentle new side of him. Pace will never know. Randi sent herself the picture. It's sitting in her bag, "keeping" something.
+I'm angry at her now in a new way. Passcodes, impersonation, deleting. This is the first thing she's done that's actually a trespass on both of them. And I'm worried. One of these days Vee will say "remember when you sent me that text," and Pace will have no idea. Vee kept it too. Vee's side of that thread has the message, and Vee is not the one who deleted it. Wait, did Randi delete it on Vee's phone? She can't. She deleted from his. Vee still has all of it. That's a time bomb, and I can feel it ticking.
 
-Complaints: a touch much sex-for-sex's-sake in the first half, and the narration still leans on "she knew exactly" explaining. The bench is STILL behind a door, and I'm counting. But I don't care right now.
+Small gripes: the car and airport openings are leisurely, the valet and music setup run a bit long, and "feline flourish" is a bit much.
 
-GATE 25 — Nachtmusik
+GATE 26 — Nachtmusik
 DECISION: CONTINUE
 CAPTURE: 9
 NEXT: 10
 HEAT: 3
-ROMANCE: 3
+ROMANCE: 2
 ALMOST-STOPPED: none
-WHY: Randi at last acts in her own voice, getting into his phone and flirting with Vee as him, then wiping every trace. It's the book's central deceit turned inside out, and it's hot and heartbreaking. I'm desperate to see what Vee does with the "Pace" who suddenly talks like Randi.
+WHY: Randi unlocking his phone with both women's birthdays, texting Vee as him, and laughing "Oh, honey" in Kentucky before she erases the one warm thing Vee gave her is the best beat in the book. The airport run-up is a little leisurely, but this one pulled hard.
 
 LEDGER
-+ LOVE: Randi in the dark in his cashmere, typing "makes me wish I was a dress," then deleting every trace, "Oh, honey" with Kentucky all the way up in it.
-+ FEAR: Vee now thinks Pace sent her that tits-and-dress line, and the crossed wires will either deepen her love or blow up when the two compare notes.
-+ SUSPICION: The phone code was Vee's birthday and not Randi's, so Pace is further gone on Vee than Randi knew, and she saw it.
-+ WAITING: How Vee reacts to the "Pace" text she never got a clean answer on, and whether Pace sees any gap in his thread.
-~ S21.4 DEEPENED: Randi's long quiet over the dress and her theft of the photo show she knows what the dress is for and is already moving.
-~ W22.2 SHIFTED: Brooke is still the leash keeping Randi away, and "Damn Brooke" says it plainly, but I still don't know what Brooke asked.
-~ F24.3 CONFIRMED: Randi opened the uncropped photo and saw everything in the frame that Pace didn't.
-~ W21.5 ANSWERED: I finally got Randi's head again, and what she did was break into his phone and write to Vee as him.
++ FEAR: Vee still has the "makes me wish I was a dress" text and the "who are you" reply, so when she mentions it to Pace the lie comes apart.
++ SUSPICION: Pace's phone code was Randi's birthday, and Vee's opened it too. That means he's more tangled up than he lets on, or Randi chose them herself.
++ LOVE: Randi laughing silently at Vee's "who are you and what did you do with him??" and saying "Oh, honey" in full Kentucky.
++ GRUDGE: Randi is now breaking into Pace's phone and impersonating him. It's a real trespass and I'm not letting her off.
++ WAITING: When Vee brings up the dress text to Pace, or he notices the thread has gaps.
+~ W25.2 ANSWERED: Randi saw the photo, and it turned her on and made her jealous. Pace only saw a dress.
+~ S25.3 CONFIRMED: Randi missed the induction because of Brooke and it hurt her. "Damn Brooke."
+~ F20.1 DEEPENED: Randi looked at the photo knowing the strip had crossed the stage against Vee's skin, and she enjoyed it.
+~ S20.2 DEEPENED: She told Pace again she's close to Vee, and he heard only a seduction.

@@ -1,31 +1,31 @@
-*capture-dag-v3-grounded · gate ch002 · gpt-5.6-sol · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 17f83d064d79 · dated · memory grounded: facts none + raw ch001..ch001 · history ch001..ch001 · ledger no seed f9e55b1db470 · 2026-11-22*
+*capture-dag-v3-grounded · gate ch002 · gpt-5.6-sol · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 17f83d064d79 · dated · memory grounded: facts none + raw ch001..ch001 · history ch001..ch001 · ledger no seed dbdb04987511 · 2026-11-28*
 
-REACTION — Oh, Brooke is terrifying. Not because she did anything overtly cruel, but because she never had to. Every smile was a pressure point. Every question came padded enough that Randi would look unstable if she objected. And then “Go.” God. That was exactly a hit: Brooke establishes that she knows about Pace, measures him against the house’s standards, makes Randi participate in diminishing him, and releases her before she can recover any ground. Four minutes, all smiling. I know that room. I know women who can do that room.
+REACTION — Oh, this is vicious. Four minutes of smiling women in a common room and I felt more trapped than I did during the entire bench scene.
 
-“Short-cute” made me furious in a very specific way. Pace’s body was so present and adult in the last chapter—the strength, the patience, the physical competence—and Randi instantly helped reduce him to something harmless and faintly embarrassing because that was the version the house would accept. She matched Kinsey’s laugh before she could choose it. That is the face operating at reflex speed. Pace never had a chance against it because Randi herself barely has a chance against it.
+Brooke is terrifying because she never does anything Randi can object to. Every question is warm, every insult arrives disguised as concern, and then she releases Randi before Randi can defend herself. The truck, the name, “engineering,” whether he teaches her, *short-cute*—they reduce Pace by millimeters until Randi participates in the reduction just to get upstairs. “He’s cute” hurt. Not because cute is an insult by itself, but because I know what he was to her hours ago: physically overwhelming, patient, dangerous, tender, the person who made her more alive than she has ever been. Then this room makes him small enough to file.
 
-And now I understand more sharply why being seen last night was unbearable. It was not simply that she is guarded or ashamed of wanting. Her whole environment is a surveillance machine she helps operate. She sits on Standards. She has earned privacy by becoming part of the apparatus that decides what is acceptable. Of course she can’t just take the self Pace found and carry her home in daylight. There is nowhere in this house for that woman to stand.
+And Randi knows exactly how the room works because she helps run it. That is the part making me feel sick. She recognizes every move, can name the authority inside Brooke staying seated, matches Kinsey’s laugh before she has time to choose, and still cannot stop herself from doing what the system requires. She is not merely being judged by Standards; she *is* Standards. Of course she learned to build a face. This house has turned self-erasure into social fluency and rewarded her with a private room in which to do it alone.
 
-The line that really got under my skin was “He’s hard to say no to.” Last night Pace made room for her yes so carefully that the choosing became the charge. Here she has already translated that choice into the approved feminine alibi: the man wanted, the man persuaded, what could she do? And then she hears the line alone and realizes, somewhere below language, what she has done to the truth. That is ugly and sad and psychologically exact. I don’t think she believes Pace coerced her. I think she has no socially usable grammar for saying that she wanted something this badly, so the grammar available to her makes him responsible for her desire. That frightens me for both of them.
+The duvet nearly broke me. Pace noticed she gets cold and wrapped her in cashmere she herself had brought into his house. Here she has something “light and synthetic and adequate.” Fine, in other words. The jacket told me she was starving, but now I understand that starvation is not just sexual. Her whole life is adequate. Everything warm has to pass through somebody else’s permission.
 
-The duvet absolutely wrecked me. “It was not—it was a duvet.” After Pace’s cashmere blanket, his warmth, his hand knowing where to rest, she is back under something light and synthetic and adequate. Fine, in other words. The whole life she has built is adequate, and she has just spent a night learning what adequate costs her. Then she lies there in her shoes because even changing clothes would require admitting she has a body that went somewhere and came back altered.
+And then: “He’s hard to say no to.” Jesus. I don’t read that as the book taking back her consent from last night; I read it as Randi discovering a sentence that can protect her from the fact that she said yes because she wanted something. In the kitchen it made her passive in a socially acceptable way. Alone, after begging him, it acquires a darker meaning she refuses even to finish thinking. That scares me badly. She is already converting appetite into something that happened *to* her because owning the appetite would expose her.
 
-This was quiet, but it did not feel like the book taking its foot off the gas. It felt like pressure sealing around her. I’m more afraid now than I was at the bathroom door, because hiding from Pace is only half the problem. Randi has returned to the place that taught her how to disappear, and everyone there will reward her for doing it beautifully.
+The shoes still on got me too. She cannot even undress herself in her own locked room. She can arrange the clutch, close the closet, turn the phone facedown—but she cannot cross the tiny distance into actually caring for the body that came home. After all Pace’s attention to that body, she lies there under something adequate and disappears from it.
+
+No heat, no overt romance, and I was completely caught. I need somebody to interrupt this disappearance, but I’m afraid Randi will be perfectly polished again before anyone gets the chance.
 
 GATE 2 — Standards
 DECISION: CONTINUE
 CAPTURE: 9
 NEXT: 10
-HEAT: 1
-ROMANCE: 1
+HEAT: 0
+ROMANCE: 0
 ALMOST-STOPPED: none
-WHY: The erotic scene is over, but its consequences are alive in every smile and every lie. I need Randi to find language for the difference between Pace making space for her choice and the house teaching her to deny that she chose at all.
+WHY: This was quiet but excruciatingly charged: Randi’s social world explained her mask without excusing what she does behind it. I need to see whether she turns last night into shame, denial, or a weapon before Pace realizes anything has changed.
 
 LEDGER
-+ FEAR: Randi’s house will make Pace socially embarrassing enough that she rewrites her own desire as something he did to her.
-+ GRUDGE: Brooke’s velvet interrogation and the way she made Randi help diminish Pace, then dismissed her before she could repair it.
-+ SUSPICION: Randi joined Standards partly because enforcing the rules gives her a private room in which to conceal what those rules cost her.
-+ WAITING: Randi saying plainly, even once, that Pace was not hard to say no to—she wanted to say yes.
-~ F1.1 DEEPENED: The flawless face is not merely something Randi can put on for Pace; it is an automatic survival response reinforced by an entire house.
-~ S1.5 DEEPENED: Pace truly found a hunger in her, but he does not yet understand the social machinery that requires her to disown it the moment she leaves him.
-~ W1.7 DEEPENED: Randi knows last night altered her, but alone under the merely adequate duvet she still cannot cross into the thought or the crying.
++ GRUDGE: Brooke’s smiling interrogation and the whole house’s effortless reduction of Pace made Randi help diminish the man she had just trusted with her most unguarded self.
++ FEAR: Randi will use “he’s hard to say no to” to rewrite her own desire as passivity because wanting him openly is more frightening than feeling acted upon.
+~ F1.1 DEEPENED: Randi has carried the lock home inside herself; alone in her own room, she cannot cry, undress, answer her phone, or offer her body even basic care.
+~ S1.4 DEEPENED: Her polished face is not only a private defense but a rewarded social reflex—she matched Kinsey’s laugh before she could choose and made Pace smaller to satisfy the room.
+~ W1.5 SHIFTED: Before Vee enters, I need to see what Randi does with the morning after and whether Pace notices that the woman who left his house has already begun rewriting what happened there.

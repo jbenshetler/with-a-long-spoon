@@ -1,36 +1,31 @@
-*capture-dag-v3-grounded · gate ch016 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha f46943fe9d94 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 1 trimmed) + raw ch011..ch015 · history ch001..ch015 · ledger no seed fc1bb79c233b · 2026-11-22*
+*capture-dag-v3-grounded · gate ch016 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha f46943fe9d94 · dated · memory grounded: facts ck-ch010@consensus (audited, 1 non-fact sentence(s) dropped, 1 trimmed) + raw ch011..ch015 · history ch001..ch015 · ledger no seed 685f545925aa · 2026-11-28*
 
 REACTION
 
-Oh, there it is. Pace says it out loud, "I don't tell her," and the book finally takes the soft glove off his hand. I spent fifteen chapters wondering whether he was tender or controlling. This chapter says he's both, and he knows it. He weighs telling her at dinner, and he rejects it because "you did not tell someone what a gift was." He isn't hiding the plan out of cowardice, though. He's decided concealment is the nicer present. That's the jacket's "Every yes was freely given. That was the problem," and now I see how it works. Every yes will be freely given by a girl who doesn't have the information. I'm angry at him and I still half-melt at the shirts he rolls over and over. That's the book's trick, and it keeps working on me.
+Oh, Pace. This is the chapter where the book stops letting me like him cleanly, and I think it's about time. He's finally decided something, and it's the worst thing he could decide, and he thinks it's generosity. "I don't tell her." He rejects the honest option because telling would shrink the gift. He gets to feel selfless while he arranges Vee's first time with a woman, with Vee as the only person not in the room. That's the jacket's "every yes freely given" with the missing piece named. Every yes she gives will be real, and none of them will be informed. I wanted to throw the book, and I mean that as praise.
 
-The sex is hot, and it's the best of the Randi scenes because it's a fight dressed as fucking. "Not tonight. I don't want you sweet. Like you're leaving." She drove out with nothing on under the slip. Then her "Tell me," and he refuses her, keeps Saturday, "not his to hand across." That's the first time he's withheld Vee from her *in the act*, and he's protecting Vee from Randi, not the other way round. Then "How are you going to tell her about us?" mid-stroke, and the body going still and then coming alive at "give it to her." She's steering him. She doesn't want Vee told, because telling puts the truth on the table and the truth scares her. He thinks he's seen through her ("he knew what she was doing") and he's mostly wrong again. He thinks she wants Vee for the fun of it. "Me. She'll remember me," with Kentucky all the way up in her voice. That broke me a little. It's the bare yes from chapter 3 again, and he hears an appetite.
+Randi is the knife here. She's the one who proposes the lie, and she does it in bed, with her body, going still at "dinner" and alive at "give it to her." He sees her doing it and believes he's choosing freely, and I could feel the whole machine turn. Then the Kentucky comes up in "Me. She'll remember me." That's the most naked thing she's said in the book, and he hears appetite. He keeps misreading her, and every time it hurts more. I felt for her fiercely, and I was also furious at her, which is the right response.
 
-And the thing I keep screaming about: he fantasizes about Vee under Randi's mouth and "wanted to be in the room." Fine. But he's about to sit across a table from Vee on Friday knowing all of it. That's the cold part. The sweetness I've been falling for was always inside the plan, and he's chosen to keep her inside it.
+The sex is hot and different. "Not tonight. I don't want you sweet... like you're leaving." The bed creaking for the first time, her wanting him unpolished. And his holding of Vee's voice in his head while she takes him. It's layered in a way the earlier debriefs weren't, because now he's picturing Vee under Randi's mouth. I'd have liked the body in the middle a bit less clipped, but the charge is real.
 
-The bite and the "Don't." Harsh, quick, then "Sorry." Then the shoulder "clean" the next morning. He's checking for marks before Friday. That tells me he's protecting a scene with Vee from Randi's bruises, and Randi, who stayed after for once and cried a little, got a hand on her jaw. I'm worried about her. Stayed, took the blanket, then "I want them to see you." Her love hides in practical-sounding lines.
+The bite, and "Don't," came out of nowhere and I loved it. The shoulder is clean in the mirror, and it echoes something old. It's the first time he's scared himself with his own voice, and she answered it with "I wasn't thinking," kissing the spot twice. Both of them are smoothing over a crack. And she stayed, lying on his chest, which answers my fear from chapter 11, and it feels like she got something back for the price she paid.
 
-Details: the second fabric, the oyster yardage, "the part she did not know about." It sounds like another gift or a trap. And the unsent *Dinner Friday?* is a good, quiet ending. Notably, Randi didn't mention the curb kiss, and he doesn't know. I'm holding that.
-
-Complaints: Pace's chapters still over-explain a little, like "he took it for appetite" for the sixth time. The packing opening was slow. Otherwise, sharp.
+The ending is tidy: the unsent text, the oyster yardage "the part she did not know about" (a second garment? that's new and ominous). The Friday dinner is going to be the book's worst date, and I'm in. It's another bridge chapter in a way, but it's carrying the deepest moral turn so far.
 
 GATE 16 — Remembrance
 DECISION: CONTINUE
 CAPTURE: 9
-NEXT: 9
+NEXT: 10
 HEAT: 3
 ROMANCE: 2
 ALMOST-STOPPED: none
-WHY: Pace decides not to tell Vee, and Randi steers him toward it with her whole body. That's the jacket's irony fully turned on, with a hot scene carrying it. I want Friday dinner and I want Randi to crack.
+WHY: Pace choosing not to tell Vee, with Randi steering him from underneath him in bed, is the book's whole sin in one scene. "She'll remember me" in that Kentucky voice is the line that gutted me. I want Friday now.
 
 LEDGER
-+ FEAR: Friday dinner, with Pace knowing everything and Vee knowing nothing, is a trap built with kindness, and it will blow up on all three of them.
-+ SUSPICION: The oyster yardage is a second garment Vee doesn't know about, and it's probably meant for the bench or a three-way night.
-+ LOVE: Randi's "She'll remember me," with Kentucky all the way up in her voice.
-+ GRUDGE: Pace keeps the plan from Vee and calls it a gift, and I can no longer excuse it as decency.
-~ S1.3 CONFIRMED: He is deliberately shaping Vee's desires, and he says so to himself, so it's no longer a suspicion.
-~ F6.2 DEEPENED: He keeps Saturday from Randi too and is hoarding what Vee gives him.
-~ F15.3 DEEPENED: Randi didn't mention the curb kiss to Pace, and it's still hanging.
-~ W15.5 ANSWERED: Randi went to Pace and said only "girl things" about lunch, and he doesn't know about the kiss.
-~ F5.2 DEEPENED: Randi stays after, cries a little, and is steering him, and she's still alone with it.
-~ W11.3 ANSWERED: She came back, she stayed, and she didn't leave this time.
++ FEAR: Pace has decided not to tell Vee about him and Randi, so whatever happens Friday will be built on a lie by omission, and she'll find out later and hate herself for every yes.
++ SUSPICION: The bite and his hard "Don't" point to something in his past, maybe the clean shoulder and Daphne, that he's afraid of repeating.
++ SUSPICION: The oyster yardage "she did not know about" is a second garment, maybe lingerie or something for Randi, and it's planned.
++ LOVE: Randi staying down on his chest this time, and the Kentucky in "Me. She'll remember me."
+~ F11.2 SHIFTED: Randi stayed and gave back what she'd skipped, so she isn't pulling away from Pace yet, but she's pulling Vee toward herself with his help.
+~ W15.5 ANSWERED: Pace kept the afternoon to himself and Randi already knew from lunch; what she did with the kiss was press him to stay silent and let her be the first woman.
+~ S12.2 DEEPENED: Randi is steering the whole arc through him, down to what he tells Vee and when.

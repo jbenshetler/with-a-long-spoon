@@ -4,32 +4,36 @@
 
 ## Reader reaction
 
-The first thing I felt was the quiet. Nobody performs, the deadbolt turns, Steely Dan plays low, and the apple slices lie "cut sides up because he had noticed that she ate them faster." That detail wins me over to Pace fast. His attention is the erotic engine, and the book keeps telling me he's careful. He asks "You okay?", has her say "Tell me your word," leaves water by the bed, and doesn't open the bathroom door. I believe the consent. I also notice how much of the care is also management. He sets the scene, makes the bench, and chooses the night. "No, you said it was a table. I didn't correct you" made me smile and then made me pause.
+Heads up: I'm treating the woman on the bench as Randi. The chapter holds her name back until Pace says it, "There you are, Randi", and I only trust it from there.
 
-The bench scene worked on me. The kitchen straddle, his hands rising and turning back before they take her, and her putting his hands on her breasts herself was the hottest stretch. The edging is slow and exact, and the line "It was still her *please*... a glass of water" is the best thing in the chapter. On the bench I felt the heat and the pacing, but it ran a bit long and inventory-ish. The body-part catalogue went clinical in places, and the repeated "He waited" lulled me.
+**Felt read**
 
-The turn is "There you are, Randi." I hadn't been told who she was, so the name landed hard. Then the bathroom section took the chapter from me. The lock she has never turned before, the face in the mirror, and the refusal of tenderness: "not ever. He could have the face... the one he had found was going back behind it." That is the ache. She was "more alive on that bench than she could remember being anywhere, ever," and she answers it by hiding. The bottle cap pressed under her thumbnail is a small, awful self-punishment I noticed. I'm sympathetic to Randi and slightly afraid for her, and I'm fond of Pace in a way that feels like a setup. He leaves content ("quietly happy about her") while she plans her retreat. The dramatic irony stung. The close, with the key turning in a lock, matches the deadbolt that opened the chapter.
+The name landed like a trapdoor. I expected Vee, because the jacket sells her, and for a long stretch "she" is nameless. Then it's Randi, which made me reread the whole apple scene. The glamorous, steering Randi turns out to be the one being undone, and the one who closes the door on it.
 
-Trust and suspicion: I distrust nothing about the consent. What worries me is the gap between them. His "remarkably good evening" is not her night. The Daphne paragraph, about a door he once did not respect, felt like a slightly convenient explanation of his virtue.
+I like Pace more than I expected. His care is concrete: thin slices with the cut sides up, the water bottle left out ahead of time, "Tell me your word", and checking her hands and shoulders. The consent feels real, and "Red… came out hers" gave me a small lump. I also felt something I can't entirely clear. He is quietly proud of what he found in her ("The hunger had been in her all along. All he had done was find it"), and he makes a project of "taking the gloss well past itself". He denies her the orgasm until she begs in the right voice. He calls the first *please* "still her *please*" and rejects it. That is skilled and warm, and it is also a man deciding what her real voice is. The page doesn't flag that, so I'm leaving it ajar. His Daphne paragraph, about a door he once didn't respect, reads to me as an earned wound and not as an excuse.
 
-Friction: the "a look she got," "the thing she did" tics, and the heavy "Hers." italics. Also, "Randi" being a sorority senior at twenty-one doesn't yet match the jacket's "glamorous" friend steering Vee toward Pace. I can't tell yet whether this scene is before, after, or part of the "game." That is a gap, and I'm holding it open.
+Randi is the chapter's real heart, and the last third is where it swept me. The bench scene is hot and the pacing is patient. The turn is the bathroom: the lock clicking, which she's never done, and the mirror monologue ("The face had just begged"). "Nothing ever happened to her. That was what the face was for." Then "quiet as a deadbolt going over" and "the size of a key turning in a lock." I ached for her. She was more alive on the bench than ever, and it is exactly that, plus being held while seen, that she can't bear. She decides "not ever," puts the smile back on, and Pace reads the smile as a happy ending. The dramatic irony hurt. He is "quietly happy about her" while she is thinking she'll have to figure out what to do. I'm not suspicious of either of them exactly. I'm watching two people be sincere at cross purposes.
 
-Titles: "The Bench" is plain, and the object recurs and ends the chapter, "full of what it was." It gives away nothing. *A Polite Invitation* now reads as sinister-courteous. "With a Long Spoon" suggests the proverb about dining with the devil, which makes me look at Pace's courtliness and Randi's mask. The jacket's "Every yes was freely given. That was the problem" fits exactly: Randi said yes to everything, and it still frightens her. Vee isn't here at all, so I'm waiting for her.
+Erotic charge: it builds well. The apple game and the hands that rise and turn back before they take are the best of it, because the wanting is in the withholding. The undressing, the edging and the "Not yet" all worked on me. It peaks at the begging and the first uncontrolled sound. The one slack patch is the long mid-spanking inventory, which is a little catalogued. Some phrasings are clunky: "ass, pale, bare", the repeated "he soothed", and "the sea in it".
 
-Next, I want to see Randi in daylight. I dread her using Vee as a way to keep the face on. That is a guess from here.
+Friction: the opening bench description is muddled ("Holding those would stretch her long"). I also noticed the narration says "hers" a lot, and italicizes it. It's a bit pointed ("*Hers.*"), though it fits the theme. One more small thing. The line about the blue eyes ("she had built her whole adult life around being looked at for them") tells me the point the mirror scene later dramatizes, and it didn't need telling.
 
-**Cast present (in person):** Pace, Randi. Mentioned only: Brooke, Daphne, Randi's mother, her sorority sisters.
+Titles: "The Bench" is plain, and it's good that it is. By the end the bench is the thing that sits full of what it was, "waiting for the next time," and Randi's "she would not look at it." The volume title, *A Polite Invitation*, and the series, *With a Long Spoon*, are less clear. The spoon idiom, which I only half recall as being about supping with the devil, makes me wonder who is the devil here. Pace is generous, and Randi has a mask. The blurb says Vee "doesn't know there's a plan", and this chapter shows the lover's side of it. It makes the jacket's "making him tell her every detail" and "the first woman Randi has ever let herself want" feel fraught. If she has just decided never to come out again, I wonder what that does to the plan. That's a guess from here. There's no cover tagline, only the blurb's closing line, "Every yes was freely given. That was the problem." This chapter makes that line bite: Randi's yeses were free, and they still cornered her.
 
-**Heat:** 2 — sustained, patient edging and her unraveling, though it sometimes ran clinical.
+Next: I want Vee. I dread, in the good way, that Randi will put Pace's tenderness to use somewhere else, with Vee in the middle.
 
-**Romance:** 2 — real tenderness and aftercare from Pace, with Randi's frightened, unspoken pull.
+**Cast present (in person):** Pace, Randi. Mentioned only: Brooke, Daphne, Randi's mother, her sorority sisters. Vee is not on the page.
 
-**Motifs & images:** First sightings: the deadbolt/lock and key (opens and closes the chapter), the apple slices (permitted food and appetite), the face and mask, the bench and table-top, the word "please," the heated house, the folded clothes, the bottle cap pressed under a nail, the blue toenails.
+**Heat:** 3 — Sustained, patient withholding (the apple, edging, "Not yet") peaks in the begging and the first unperformed sound.
 
-**Symbolism:** The bench that is "not only a table" hides its purpose. The locked bathroom door stands for her retreat. The apple stands for portioned hunger.
+**Romance:** 2 — His tenderness and aftercare are real, but Randi's retreat undercuts any mutual intimacy.
 
-**Characterization:** Randi deepened sharply, and Kentucky and the blue toenails give her a hidden self. Pace is consistent but a little idealized and smug in his reading of her.
+**Motifs & images:** all first sightings. Locks and deadbolts (front door, bathroom lock, "a key turning in a lock"). The face and mask, with the smile arranged. Apple slices (portioned appetite). Blue eyes and blue toenails (her one rebellion). Kentucky accent as hidden self. "Hi" / "Hi". The bench as an ungainly table and the hidden thing under a lid. Warmth of the house. The cap pressed under a thumbnail (a private self-punishment).
 
-**Pace — within the chapter:** Slow, deliberate build. The bench sequence is overlong, and the bathroom is tight and earned.
+**Symbolism:** The bench-under-the-table and the face-over-the-self read as deliberate, and the page invited them. The deadbolt works as a repeated image.
 
-**Pace — chapter to chapter:** First chapter, so there is nothing to compare. It opens strongly and ends on a hook.
+**Characterization:** Randi deepened sharply and is now the book's most interesting figure. Pace is consistent: careful, a bit self-satisfied, blind to the smile. He is a little idealized, but his Daphne scar helps.
+
+**Pace — within the chapter:** The kitchen and undressing earn their length. The spanking middle runs slightly long. The bathroom section is the strongest and the best-paced.
+
+**Pace — chapter to chapter:** Opening chapter, so no run yet. It ends on a strong hook, and I would keep reading.

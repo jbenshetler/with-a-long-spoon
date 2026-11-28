@@ -1,80 +1,69 @@
-*capture-dag-v3-grounded · gate ch026 · gemini-4-argon · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 60c78e0dd0a1 · dated · memory grounded: facts ck-ch020@consensus (audited, 2 non-fact sentence(s) dropped, 0 trimmed) + raw ch021..ch024 · history ch001..ch024 · ledger no seed b93a3e55d925 · 2026-11-22*
+*capture-dag-v3-grounded · gate ch026 · gemini-4-argon · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 668c8376b587 · dated · memory grounded: facts ck-ch020@consensus (audited, 5 non-fact sentence(s) dropped, 1 trimmed) + raw ch021..ch025 · history ch001..ch025 · ledger no seed 8efde783b13d · 2026-11-28*
 
 REACTION
 
-WAIT. STOP. HOLD ON A SECOND.
+*"She sat there with the phone in her hand. Then she put in Vee's. It opened."*
 
-*She held it closer to her face and put it in again, carefully this time, her birthday, one number at a time. The dots shook and cleared. She sat there with the phone in her hand. Then she put in Vee's. It opened.*
+NO. NO, NO, NO.
 
-HE CHANGED HIS PHONE PASSCODE FROM RANDI'S BIRTHDAY TO VEE'S BIRTHDAY.
+I literally dropped my hands onto my lap and stared at the screen for ten solid seconds when the dots shook and cleared on Randi's birthday—twice!—and then the phone unlocked for *Vee's* birthday.
 
-Oh my god. I literally gasped so loud I scared myself.
-Let's stop and take in the sheer, silent violence of that moment in the dark den!
-First of all: *how* did Randi know Vee's birthday to type it in?! From Chapter 18 at Sunday brunch when she pulled Vee's driver's license out of her wallet to check her zodiac sign (*"July twenty-ninth... A Leo"* -> `0729`)!
-Second: *how* did Pace even know Vee's birthday?! Did Vee tell him, or did he see it, and—without a word to anyone, while still sleeping with Randi, while still letting Randi pick him up at the airport in Roanoke and call herself his girlfriend—he went into his settings and replaced Randi's birthday (`her birthday, one number at a time`) with `0729`!!
-Can you imagine sitting alone in the dark at midnight wrapped in the cashmere blanket you brought to your boyfriend's house, typing your birthday into his phone the way you always have, watching the dots shake and clear twice, and then on a cold, sick hunch typing in the other girl's birthday—and the lock screen opens?!
+Stop and think about when Randi even learned Vee's birthday: at Sunday brunch in Chapter 18 (*Fed*), when the waiter carded Vee for her mimosa and Randi snatched the license out of his hand and said *"Ooh. A Leo"*! And Pace's passcode used to be *Randi's* birthday—her thumb put it in before she even thought about it!—and sometime in the last few weeks, without saying a word, Pace changed the passcode on his phone from Randi's birthday to Vee's!
 
-That single beat—five lines of prose, zero melodrama, not even a single adjective explaining how much it hurt—hit me harder than a ten-page screaming match ever could.
+I actually felt the floor drop out from under my stomach right along with Randi. After that entire first half of the chapter! Look at how hard Randi worked from the second Pace walked out of airport security to be everything for him:
+- Wearing the oxblood ultrasuede wrap (remember the "one disciplined oxblood at the end" of her bedroom palette in Chapter 2!) with nothing underneath it, running to him in the terminal and kissing him until a woman with a stroller mutters at them.
+- Having the valet bring the Mercedes around, driving fast down 460 to *Riptide* with her hand high on his thigh.
+- Notice what happened when they walked into the house: *"In the den she turned and held out her hand. He took his phone out of his jacket, and it woke to his face and opened, and he put it in her palm."* Earlier, he unlocked it with Face ID and handed it to her so she could put on Pet Shop Boys, and *she* was the one who carried it down the hall and set it on the MagSafe charger by his bed! Was she already planning to come back for that photo once he fell asleep, because in the car he refused to show it to her?!
+YES! Look at the car scene:
+*"'Show me.' / 'Uh—' / 'Pace. I bought those shoes with her. I was on my knees for those shoes... I don't get to see?' / 'It's hers,' he said. 'She sent it to me.'"*
+Just like *"It was hers"* in Chapter 6 when Pace kept Vee's froyo confession to himself! Except this time he says *"It's hers"* right to Randi's face! And Randi's reaction in the dash light—after she literally paid for the four-inch heels on Vee's feet AND hid her own slick-stained silk strip inside that bodice—is to wait until he's dead asleep, slip out from under his heavy arm, and go get what he refused to share with her!
 
-And look at WHY she was even going through his phone in the middle of the night!
-Let's rewind to the car ride from the airport:
-1. First, notice the outfit Randi wore to pick him up: *"oxblood ultrasuede, cut in a deep wrap to the waist."* Remember Chapter 2 when Randi looked at her disciplined sorority closet of bone, camel, and oatmeal with *"one disciplined oxblood at the end"*?! She wore the one color in her closet that lives in the same family as Vee's burgundy silk, with nothing on underneath it and a fresh wax!
-2. And in the car, when Pace tells her Vee sent him a picture from the induction and Randi asks *"Show me,"* Pace does it AGAIN! For the fourth time in this book (first the froyo confession in Ch 6, then the truck unbuttoning in Ch 11, then the Saturday dress-fitting in Ch 16, and now the induction photo!), Pace guards Vee's intimacy like a dragon: *"It's hers. She sent it to me."* Even after Randi says *"Pace. I bought those shoes with her. I was on my knees for those shoes"*!
-3. And notice how Randi sets him up as soon as they walk into the house! In the den, she holds out her hand for his unlocked phone to put on music (Pet Shop Boys), and then *she* carries his phone down the hall ahead of him and sets it on the nightstand charger by his bed so she knows right where it is and how the magnet clicks! She was already planning to look at that photo the second he fell asleep!
+Wait—also, before we even get to the phone, look at the bedroom scene:
+First, Randi tells him *"I've got a fresh wax. Take me hard and quick"*—callbacks to Chapter 20 (*Colors*) when she guessed Vee had a narrow red strip *"Not smooth like me"*! She gives him the fast, hard, three-days-pent-up doggy-style fuck first, and then—when he's already spent—how does she get him hard for Round Two so she can ride him slow with her eyes locked on his?!
+By taking him in her mouth while he's still wet from her and telling him a *partially fabricated/embellished version* of Friday in Vee's dorm room!
+*"I ran my hand right down her hip in it, and there was nothing there. Nothing under it at all. Just the silk and then her."*
+In Chapter 22, Randi took a fold of the skirt between two fingers at the hip and ran her fingers up the seam to Vee's bare shoulder—she didn't run her hand down Vee's bare commando hip, or if she felt there were no panty lines, she's turning it into an explicitly erotic touch to paint the exact fantasy in Pace's head (Randi's dark head bent to Vee's pale pink nipple!) that gets him hard in her mouth in thirty seconds flat! Even Pace notices afterward as he's drifting off: *"He meant to say something. How glad he was to see her. That it had been kind of her to drive all that way in the dark to get him. Somehow Randi had gone right past all of it, and every conversation since the airport had gone just where she wanted it."*
 
-And then—oh my god—what she actually DOES once she gets the phone open with Vee's birthday!
-First, look at how Randi looks at the photo versus how Pace looked at it:
-Pace looked at it in Berkeley, didn't even realize her tits were practically out or why her face was flushed like that (*"They weren't out," he said*), and wrote the most formal, courtly Pace text imaginable: *Exquisite. I wish I'd been there.*
-Randi zooms in with two fingers and reads *every single molecule* of that photograph:
-— She sees her own four-inch black straps and the ankle buckle she fastened with two fingers on her knees.
-— She sees there is nothing under the silk.
-— She lingers for a long time on the way the burgundy charmeuse is poured over the full weight of Vee's breasts and the faint press of her nipples.
-— AND she recognizes the exact look on Vee's face—*"the moment before Vee leaned in and told her one of her hot little secrets: the eyes gone bright and dark, the lips come apart, the smile at one corner she could not keep down."* (Wait: Randi assumes *"Somewhere on that stage she had been thinking about him,"* when we were in Vee's head in Chapter 24 and know Vee was thinking about *both* of them—the dress he made AND *"at her ankle was the buckle where Randi's two fingers had been"*!)
-— And under the cashmere blanket, looking at Vee's breasts and Vee's flushed, secret-keeping face, Randi's own nipples draw up tight!
+And then he falls asleep, and she goes down the hall in her cashmere blanket to look at the photo he wouldn't show her, and gets gutted by the passcode before the screen even opens.
 
-First she forwards the photo to her own phone (and deletes the forwarded message from her thread on Pace's phone—which, side note, revealed that Pace hasn't texted Randi once since *"Landed."* on Monday afternoon while he's been texting with Vee!).
-And THEN.
-She opens Vee's thread. She starts typing as Pace (*The way that dress fits your breasts*), realizes that sounds like Pace admiring a seam, backspaces *breasts*, types *tits*, and sends Vee—from Pace's phone at past midnight!—her own voice:
-*The way that dress hugs your tits makes me wish I was a dress.*
+AND WHAT SHE DOES ONCE SHE'S IN THE PHONE.
+Oh, my God. My heart was hammering so loud I could hear it in my ears.
+First: She zooms in on the photo—just like in her midnight ritual in Chapter 20 (*Colors*, hence *Nachtmusik*—"night music," her second secret night-time transgression while Pace is dead asleep down the hall!). Look at how Randi reads that photo ten times better than Pace did:
+*"It was all there, Vee's long leg and Randi's shoes, and nothing at all under the silk, and he had looked at it on a bed in Berkeley and seen a dress."*
+Randi sees the press of Vee's nipples, the cross of the neckline where *her own silk strip* walked across that stage heated by Vee's skin, the frosted plum nails, AND she recognizes Vee's aroused, secret-telling face! She thinks Vee was thinking about Pace on that stage (*"Somewhere on that stage she had been thinking about him"*), when we know from Chapter 25 that Vee was also feeling Randi's two fingers at her ankle buckle and getting off on waking the whole dull room up!
+And look at Randi's pang of regret: *"She could have been there. She could have been in the third row with her hands together. Damn Brooke."* (And look at the text history between Randi and Pace from while he was in Berkeley: her *"Text me when you land, darling"* and his one-word *"Landed."* from Monday afternoon—he didn't text her once between Monday afternoon and Wednesday night!)
 
-WAIT A SECOND.
-Why did Randi send that text?!
-Look at her face while she's doing it, right after discovering he changed his passcode from her birthday to Vee's:
-At first she's grinning in the dark, breaking Pace's courtly *"Exquisite"* frame, putting *her* filthy, playful voice (*tits*, *makes me wish I was a dress*) directly into Vee's bedroom at midnight under Pace's name!
-And then Vee texts back immediately:
-*PACE.*
-*who are you and what did you do with him??*
-*I'm keeping this forever*
+Second: She forwards the photo of Vee to her own phone (so it buzzes in her bag on the chair in the foyer!).
+Third: She looks at Pace's polite, reverent text (*Exquisite. I wish I'd been there.*) and Vee's (*Me too.*), and she starts typing as Pace:
+*"The way that dress fits your breasts, she typed, and stopped, and read it, and it was him exactly, it was a man admiring a seam. She held her thumb on it and watched breasts go out letter by letter. She typed tits. She was grinning now, alone in the dark, the blanket slipping off one shoulder. She finished it. The way that dress hugs your tits makes me wish I was a dress."*
 
-And look at what happens to Randi when she reads those three texts from Vee:
-*She laughed. It came out of her without a sound, and she put her hand over her mouth, and her eyes stung.*
-*"Oh, honey," she said into her hand, and it came out long and soft, Kentucky all the way up in it.*
+HOLD EVERYTHING.
+Why did she erase *breasts* ("it was him exactly") and type *tits*?!
+Because *that isn't Pace's voice—that's RANDI'S voice*! In the car twenty minutes ago, Randi said *"tits out"* and Pace corrected her (*"They weren't out"*). Randi is texting Vee from Pace's phone in *her own voice*, saying what *Randi* wants to say to Vee's chest (where Randi IS literally inside the dress, pressed against Vee's tits as that hidden strip of silk!) AND deliberately breaking Pace's careful, reverent voice so Vee's response is:
+*"PACE. / who are you and what did you do with him?? / I'm keeping this forever"*
 
-MY HEART JUST SHATTERED INTO A MILLION PIECES.
-Her eyes stung and the real Kentucky voice came all the way up in the dark—*"Oh, honey"*—when she saw how thrilled, how delighted, how instantly happy Vee was to get a hungry, unguarded text like that from "Pace," and that Vee said *I'm keeping this forever*!
-Look at the contradiction tearing Randi apart in that chair:
-1. She just found out Pace replaced her birthday with Vee's birthday on his lock screen.
-2. She is genuinely, achingly turned on by Vee's photo and genuinely touched to tears (*"Oh, honey"*) by Vee's sweet, bewildered joy at her text.
-3. And then she systematically deletes every trace of the exchange from Pace's phone so Pace will never know it happened—while over in Vee's dorm room, Vee still has *The way that dress hugs your tits makes me wish I was a dress* sitting on her phone forever, believing Pace sent it to her at midnight on Wednesday!
+And when Vee replies instantly at past midnight with *"I'm keeping this forever"*, Randi laughs without a sound, puts her hand over her mouth, *and her eyes sting with tears*, and she whispers in her real Kentucky voice: *"Oh, honey."*
+Why do her eyes sting and why does Kentucky come all the way out on *"Oh, honey"*?!
+Because:
+1) Vee's instant, delighted, whole-hearted response to *Randi's* words (thinking they're from Pace!) kills her with tenderness and longing—Randi just got to flirt directly with Vee and make Vee ecstatic, and she can only do it wearing Pace's skin!
+2) AND look at the time bomb she just planted by deleting the messages from Pace's phone!
+Vee just said *"I'm keeping this forever."* That text—*"The way that dress hugs your tits makes me wish I was a dress"*—is still sitting on *Vee's* phone! And it's completely deleted from *Pace's* phone!
+The next time Vee sees Pace and brings up that midnight text—or shows him her phone, or teases him about saying *"tits"* and wishing he was a dress at 12:30 a.m. on Wednesday night while he was dead asleep next to Randi—PACE IS GOING TO HAVE NO IDEA WHAT SHE'S TALKING ABOUT!
 
-WAIT. Think about the ticking time bomb she just planted!
-Vee said *I'm keeping this forever*! Next time Vee sees Pace—probably Friday night!—Vee is going to bring up that midnight text (or quote it, or tease him about *"who are you and what did you do with him??"*), and Pace is going to have NO IDEA what she's talking about! AND wait: how was Pace at his house with Randi on Wednesday night if he told Vee he was gone for three days?! No, Monday-Tuesday-Wednesday is three days—so he flew back Wednesday night, didn't tell Vee he was back yet (or did he?), and Randi picked him up at the airport! If Vee realizes that text was sent at midnight Wednesday night while Randi was in Pace's bed—or when Pace says *I didn't send that*—everything is going to blow sky high!
+Wait: did Randi delete it just to cover her tracks tonight so Pace wouldn't see it in the morning, OR did she also realize (or not care!) that leaving *"I'm keeping this forever"* on Vee's phone while erasing it from Pace's is going to blow a hole right through Pace's secrecy when Vee mentions it to him?! Either way, that text on Vee's phone and that stolen photo on Randi's phone in the foyer are live grenades. I am losing my mind.
 
-Also, two smaller things from earlier in the chapter that I have to note:
-— Who was the "boy in a vest" driving Randi's dark-green Mercedes at the airport curb who got out of the driver's side and held the door for her right after she typed something on her phone?! Did she pay someone (or get a frat pledge / airport valet) to circle the terminal loop in her car so she wouldn't have to park in the garage and walk, just to give Pace "rockstar service" at the curb?!
-— And in bed between Round 1 and Round 2, when Pace went soft after coming fast and Randi took him in her mouth and told him about touching Vee in the dress in her dorm room (*"I ran my hand right down her hip in it, and there was nothing there. Nothing under it at all"*—which was actually a slight embellishment of Friday in the dorm room, or how it felt to her!), and Pace got hard again right in her mouth picturing Randi's mouth on Vee's pale pink nipple! Even Pace clocked afterward: *"He meant to say something. How glad he was to see her. That it had been kind of her to drive all that way in the dark to get him. Somehow Randi had gone right past all of it, and every conversation since the airport had gone just where she wanted it."* Because Randi is working overtime to steer every second of the night so she stays in control—right up until she types her birthday into his phone and the dots shake and clear.
-
-GATE 25 — Nachtmusik
+GATE 26 — Nachtmusik
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
 HEAT: 3
-ROMANCE: 1
+ROMANCE: 2
 ALMOST-STOPPED: none
-WHY: That midnight scene in the den—Randi watching her own birthday fail twice on Pace's lock screen before Vee's birthday opens it, stealing the induction photo, sending Vee a filthy text as Pace, and then tearing up with a Kentucky "Oh, honey" at Vee's "I'm keeping this forever" before deleting the evidence—had my jaw on the floor.
+WHY: The gut-punch of Randi trying her own birthday twice on Pace's phone only to have it unlock for Vee's birthday had my jaw on the floor. Watching her steal Vee's photo, send Vee a midnight text in her own voice ("tits") from Pace's phone, tear up with a Kentucky "Oh, honey" at Vee's "I'm keeping this forever," and then delete the evidence from Pace's end just planted the most delicious, terrifying time bomb in the book.
 
 LEDGER
-~ F6.2 DEEPENED: Pace's protection of Vee's privacy now extends to refusing to show Randi the induction photo ("It's hers. She sent it to me") even after Randi reminds him she was on her knees buckling those shoes—and more damningly, he has secretly changed his phone passcode from Randi's birthday to Vee's (`0729`).
-+ LOVE: The gut-punch five-line beat of Randi typing her birthday into Pace's phone twice, watching the dots shake and clear, and then typing in Vee's birthday (which she remembered from reading Vee's ID at brunch!) and watching it unlock.
-+ LOVE: Randi's silent, stinging-eyed laugh and full-Kentucky "Oh, honey" in the dark when Vee replies *PACE. who are you and what did you do with him?? I'm keeping this forever* to the text Randi sent from Pace's phone.
-+ FEAR: Randi deleted the midnight *makes me wish I was a dress* text exchange from Pace's phone, but Vee still has it on hers ("I'm keeping this forever")—the second Vee mentions that text to Pace, he's going to know someone was in his phone at midnight on Wednesday.
++ LOVE: The gut-punch beat of Randi typing her own birthday into Pace's phone twice, watching the dots shake and clear, and then typing in Vee's birthday (which she learned off Vee's ID at brunch in Chapter 18!) and watching it unlock.
++ LOVE: Randi starting to type "breasts" because "it was him exactly, it was a man admiring a seam," backspacing it to type "tits" in her own voice ("makes me wish I was a dress"—when her silk strip is literally inside that dress!), and then tearing up with a Kentucky "Oh, honey" when Vee instantly replies "I'm keeping this forever."
++ FEAR: Vee now has a midnight text on her phone ("The way that dress hugs your tits makes me wish I was a dress" / "I'm keeping this forever") that Pace never sent and that Randi just deleted from Pace's phone—the second Vee mentions that text to Pace, both of them are going to realize someone else was in his phone at midnight on Wednesday.
+~ F6.3 DEEPENED: Pace openly refused to show Randi Vee's induction photo ("It's hers. She sent it to me") and secretly changed his phone passcode from Randi's birthday to Vee's—and Randi retaliated while he slept by unlocking his phone with Vee's birthday, stealing the photo for herself, and impersonating him to text Vee at midnight before deleting the messages from his thread.
+~ F20.5 DEEPENED: Zooming in on Vee's induction photo on Pace's stolen phone, Randi stares right at the cross of the neckline knowing her slick-stained strip of silk walked across that stage heated by Vee's bare skin—and then texts Vee "makes me wish I was a dress" from Pace's phone.

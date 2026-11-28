@@ -1,42 +1,42 @@
 # Cold read (grounded) — Rock
 
-*scene: scenes/rock.md · model: claude-sonnet-5-5 · memory: consensus ck-ch020@25e475b3f436 + raw ch021..ch021 · reader-protocol: v3-grounded-checkpoint*
+*scene: scenes/rock.md · model: claude-sonnet-5-5 · memory: consensus ck-ch020@2fb0c9d2e5e4 + raw ch021..ch023 · reader-protocol: v3-grounded-checkpoint*
 
 ## Reader reaction
 
-I felt this as a long exhale after the last few chapters, and it worked on me.
+I loved this chapter, and it scared me a little because I loved it. Vee is as happy as she's ever been, and I know what she doesn't. Pace and Randi were in bed together last night talking about her. Randi said "Fuck Brooke." Now Vee is in Pace's quilt, in his robe, with his hand on her breast, saying "I've never been so fortunate." Every warm line works on me and also pinches. "She had not known it was a thing you could have" is the line that does both.
 
-**Characters.** Vee is the warmest she's been, and I love her for it. She trades her Ohio for his small, flat "My father works in a chemical plant." She catches that he "had taken his mother out of the answer" and lets him. She declines to say sorry because "sorry would have asked him to accept comfort for a thing he had not meant to open." Her tact here is real. Pace is at his most human and most disquieting. The hallway desk, the trig, and the paint-and-surface speech made me want him. The Daphne passage turned my stomach. Daphne was nineteen, Pace fifteen, and he says "Nothing happened. Nobody did anything wrong." He "named it luck." Vee holds the word "under her tongue" and I did too. The page doesn't tell me whether he's wrong or merely loyal to the only tenderness he had. It leaves that open, and I'll leave it open. His defending it "and he did not hear himself doing it" hurt. It also recolors his obsessive consent talk: maybe he's building the door Daphne never built.
+**Feelings about each person.** Vee moved most. She was hungry and ashamed before. Here she's quiet and generous. She won't say "sorry" for the hallway, and she holds the "clean ugly grown-up word" under her tongue. She sees that Pace is defending Daphne without hearing himself do it. Her tenderness is the best thing in the book so far. Pace is the hard one. He's lovely: the cumin, the paint-and-coastline monologue, "Less than staying." I believe all of it, and I can't make it sit beside what he's doing to her. His "I can't be there" feels honest, and it also leaves her alone on the night Randi will be at her side. I'm not sure I trust the timing, but the page doesn't say he arranged it. I'll hold that open. Randi is only present as Vee's love for her, in the last paragraphs, and that ached.
 
-**Swoon.** The quilt, the black glass, his palm on her breast "without pressing, without asking" all landed. The best moment was "That's how you are with me… It's the lift. It's the same face." Then his hand came to her hip and said everything. The scar beat ("Not tonight," with "a door with a time on it that wasn't now") is the book's trust in miniature. Her whispered "Peter," "the way you say a word to keep it," moved me.
+**Swoon.** The hand over her breast "without asking," the shared palm over the scar, and "Peter" said twice. I melted at "They took the thing you loved and made it the punishment." The not-tonight with "a door with a time on it" was the most trustworthy moment of consent in the book. The robe, the quilt, and the stars described as bodies moving like leaves all landed. The last paragraph about the first collision wrecked me, because I know it was staged. "She had stumbled into her" is now dramatic irony with real weight.
 
-**Suspicion and dread.** The dread comes from the closing paragraphs. Vee's gratitude is complete and wrong. "She had stumbled into her" and "a man had crossed a coffee shop for it" are the exact collision and substitution I watched being staged. I'm shown a woman calling herself fortunate "for no reason she had done anything to deserve." I read that as devastating dramatic irony, not authorial thumb-pressing. The text earns my unease about Pace and Randi's design. It doesn't earn any about Vee. I also notice that Pace's talk of fitting a room "brighter" and of Vee's shame sits oddly beside his own Daphne blind spot.
+**Suspicion.** What the text earned is that Pace answers the question about his mother with a single flat sentence and then gives his name as Peter. Daphne is now concrete: nineteen and fifteen, a tutor, two years. He calls it "the best two years." Vee nearly names it, and I wanted her to, though I'm glad she didn't push. The scar is untouched, which fits the earlier mystery about his body. I also don't fully trust how smooth the conversation is. "Without any sense of having been steered" is in the text, and it's a bit unnerving next to his secret. I should say plainly that I don't suspect Vee of anything.
 
-**Erotic charge.** Low. It's a simmer, with warm skin, the robe, the hand on her breast, and the scar under both palms. The charge is intimacy, and it's tender, not hot. Nothing goes clinical, but nothing peaks.
+**Erotic charge.** This is low and ambient, not explosive. The breast hand and the robe falling open keep a simmer going under the talk. It never peaks, and I didn't need it to. The warmth is the heat here.
 
-**Friction.** The Ohio and casserole bit is a little long and cute ("old enough to vote"). The math monologue is lovely but a bit lecture-shaped. "Twenty-two" and the prodigy backstory arrive neatly. The closing recap of "six weeks" is slightly on the nose. Small quibble: "tea gone cool" shows up more than once.
+**Friction.** The Ohio and casserole stretch runs a touch long and cute ("old enough to vote"). The math speech is a little lecture-shaped, though "the poem" lands. "Not quite a smile, because he was too precise..." felt a bit written. The ending is slightly over-explained: "so fortunate, or so happy" says out loud what the irony already does.
 
-**Titles.** "Rock" gave nothing away beforehand. Now it could be the hard fact under his life (the squat bar, Newton, the proven shape), or the ground she's standing on and thinks is solid. The "Rock" on its own is oblique. The series "With a Long Spoon" (the old line about supping with the devil) and "A Polite Invitation" now feel pointed. The invitation was polite, and she's being fed on schedule. There's no cover tagline in the packet.
+**Titles.** "Rock" puzzles me. Maybe it's the squat bar, the ridge, or Vee as a rock he steadies against. It could also be a rock that holds under pressure. I can't tell yet. Or it's him as her rock, which would be bitter. I don't know. The series line, "With a Long Spoon," promises that supping with the devil needs a long spoon, and "A Polite Invitation" sits over that politely. Both feel truer now. Pace is nearly too good, and the spoon is the length I can't see. There is no tagline in my packet.
 
-**Next.** I expect the induction and the unmasking. I dread the moment Vee learns Randi is in that other bed, and I'm unsure whether Randi's own feeling can survive it. A guess from here: Pace's "Peter" may matter to Randi too.
+**Next.** I dread Tuesday, with Randi in the audience and Pace in Berkeley. I want Vee to learn the truth from someone who loves her. I also dread the bodice strip I know is sewn in. I'm hooked.
 
-**Cast present (in person):** Vee, Pace. Mentioned only: Randi, Daphne, Vee's mother, father, brother, a trumpet-playing boyfriend, Cassie (implicit).
+**Cast present (in person):** Vee, Pace. Mentioned only: Randi, Daphne, Vee's parents and brother, his supervisor, the baby, the trumpet player.
 
-**Heat:** 1 — soft skin and a held breast, but the wanting is mostly intimacy and sharing.
+**Heat:** 1 — Low simmer, the robe and the hand on her breast, with real wanting that never peaks.
 
-**Romance:** 3 — mutual disclosure, her whispered "Peter," and her quiet declaration of happiness are a real turn in the bond.
+**Romance:** 3 — She says his name and he opens up. Their palms lie over the scar. She is happier than she has ever been.
 
 **Motifs & images:**
-- Repeat: Pace's scar (ch13, ch16), now touched and refused for "not tonight."
-- Repeat: the glass-walled sun porch, plus the heavy flannel/robe-with-his-smell.
-- Repeat: "mother's voice"/Vivienne, a name used as a leash.
-- Repeat: the dormitory, the Corolla, and the "unopened" saffron.
-- First sighting: "Peter," the leaf, the stars, and "one piece."
+- Repeats: the quilt and the robe as care (earlier the flannel and the blanket); the fire; "Peter" and "Vee" as names; Daphne (the first full account); the ragged thigh scar (ch17, now touched and deferred); the dress and Tuesday's induction; the cold glass.
+- First sightings: the hallway desk, the paint-and-coastline shape, the saffron jar, the spice carousel.
 
-**Symbolism:** Paint filling a shape whose outside can't be covered, and the coastline. They suggest a short ruler/longer coast, meaning the closer you look, the more edges appear. Daphne reads as "the outside," never finished.
+**Symbolism:**
+- The glass: warmth inside, cold outside.
+- The unopened saffron: never-tried desire.
+- Newton's leaf, ball and stars as "one piece": Vee's unity is false to the reader.
 
-**Characterization:** Vee deepens (Ohio, her tact, her gratitude). Pace deepens strongly and darkens. Randi is absent. She hasn't gone thin, but she's a ghost in Vee's memory.
+**Characterization:** Vee deepened a lot. Pace deepened, but he's now more troubling. He is both transparent and sealed. Randi is absent.
 
-**Pace — within the chapter:** It unfolds steadily and earns its length. It feels a touch long in the food and family stretch.
+**Pace — within the chapter:** It's slow but earns it. Ohio runs slightly long, and the Daphne beat is the strongest.
 
-**Pace — chapter to chapter:** A slow, intimate beat after the sex and shopping chapters. It holds and deepens, then the closing thoughts sharpen the dread. I want the next one.
+**Pace — chapter to chapter:** A deliberate quiet after Randi's heat-and-jealousy run. It holds tension by sagging it, and the dramatic irony builds well.
