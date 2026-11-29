@@ -73,7 +73,7 @@ PERSONAS = [cold_read_config.capture_default_persona()]
 RETIRED_PERSONAS = ["dark-romance-control"]
 # Every persona but the default runs only as a named --lane.
 ALL_PERSONAS = ["romance-graduate", "fsog-refugee", "relationship-first", "consent-sensitive",
-                "line-editor", "romantasy-refugee", "queer-woman"] + RETIRED_PERSONAS
+                "line-editor", "romantasy-refugee", "queer-woman", "literary-erotica"] + RETIRED_PERSONAS
 DECADE = 10
 
 

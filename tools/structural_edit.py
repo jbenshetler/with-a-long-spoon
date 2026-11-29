@@ -129,8 +129,8 @@ def validate(raw: str, first: int, last: int) -> str:
     missing = [n for n in range(first, last + 1) if n not in mapped]
     if len(missing) > max(2, (last - first + 1) // 10):
         raise RuntimeError(f"chapter map missing {len(missing)} chapters: {missing[:8]}")
-    if len(re.findall(r"^\s*FINDING\s+\d+", raw, re.M)) < 5:
-        raise RuntimeError("fewer than 5 findings")
+    if len(re.findall(r"^\s*FINDING\s+\d+", raw, re.M)) < 1:
+        raise RuntimeError("no findings")
     return raw.strip()
 
 

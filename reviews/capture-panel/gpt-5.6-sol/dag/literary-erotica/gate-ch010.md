@@ -1,0 +1,42 @@
+*capture-dag-v3-grounded · gate ch010 · gpt-5.6-sol · literary-erotica · prompt-sha b864adefd8ec · prose-sha 8729b33e970f · dated · memory grounded: facts none + raw ch001..ch009 · history ch001..ch009 · ledger no seed ffe54682fe4e · 2026-11-28*
+
+REACTION — This chapter gave Vee something dangerously close to an unspoiled day, and I spent the whole hike waiting for the hidden machinery to show itself. It never quite did. That may be worse.
+
+Pace walked “at the speed of her not knowing how.” Of course he did. He notices the bad boots, apologizes for not asking, kneels without making her embarrassment visible, teaches her the trail’s rule without making ignorance a humiliation, feeds her exactly when hunger has opened her, hears the wanting in the russet dress and does not seize it as an opportunity to provide. Every act is locally impeccable. He keeps creating situations in which Vee can surrender embarrassment, vigilance, choice, even bodily privacy, and discover that nothing bad happens. I understand why she is falling toward him. The chapter made me feel the relief of it, and that frightened me.
+
+The cherry pit was the clearest little demonstration of his power. She makes an error she does not know is an error, and the maternal voice instantly supplies shame: common, untaught, wrong. Pace simply puts his own pit beside hers. He gives her the rule without leaving her alone on the guilty side of it. Then she reaches for another cherry. That is beautiful care. It is also exactly how he is becoming the authority through whom the world stops hurting. He does not merely know more than she does; he makes knowing less feel survivable. Soon she may trust any structure he gives her because every previous one has released her from shame.
+
+But the truck did something more complicated, and much hotter. Pace gives her privacy without asking whether she wants it, and Vee calls him back. For once the choice cannot be credited to his exquisite administration. He is outside in the rain, facing away. She could change alone. Instead she names what she wants—first privately, then with the crooked finger—and makes him witness her. She keeps his eyes on hers, then deliberately takes them down to her body. The mother’s voice does not vanish; it becomes the heat. *Floozie* is no longer only a verdict imposed on other women to keep desire clean. Vee wants to become the condemned girl in front of him and wants him to know she chose it.
+
+That mattered enormously after Randi’s “because you couldn’t not.” Here Vee could not be clearer: she could have kept his gaze at her face, and she looked down. She could have put on the flannel alone, and called him inside. She could have let him imagine the body beneath the wet shirt, and showed him. The repeated *on purpose. Me.* when she tells Cassie felt like Vee taking authorship back after Randi quietly stole it at the smoothie shop. I was relieved enough to distrust my relief.
+
+And still Randi was inside the cab. *Ravish* came up before Pace touched Vee at all. Randi supplied the fantasy’s vocabulary, hung the picture over Vee’s desire, and then Vee carried it onto the mountain. The act Vee authors is genuinely hers, but its imaginative frame has already been furnished by one of the people concealing the plan from her. That is the book’s nastiest intelligence: manipulation does not have to replace authentic desire. It can give authentic desire the images through which it recognizes itself.
+
+Pace’s looking was ferociously erotic because he did nothing with it. He receives the display as a gift and does not convert receiving into entitlement. But I cannot forget that Randi has already imagined undressing Vee and presenting her to him with *Here*. Vee unknowingly stages a private version of the offering herself. Not Randi’s hands, not yet; Vee’s own. The plan is becoming real without either conspirator needing to push.
+
+Then his shaking hand stops the scene from becoming a perfect male fantasy. Vee has been so absorbed in what his gaze means that she does not notice the cost to his body. When she does, she abandons “the next thing” and warms him. That was tenderness I trusted more than the summit or the sandwiches because it interrupts the erotic script instead of completing it. For one beat he ceases to be the endlessly competent man carrying the day and becomes a cold animal whose needs can be seen. Vee sees him. I’m interested in that reciprocity because almost everything so far has trained her to receive his care, not perceive its cost.
+
+Cassie’s “Vee” undid me. Again she does not turn intimacy into extraction. She lets Vee tell it at her own speed, understands the magnitude without teasing it smaller, and tells her to keep the shirt. More importantly, Vee still brings the experience home to Cassie. Randi has begun removing Cassie socially, but she has not yet replaced the person to whom Vee’s joy naturally goes. And Vee tells Cassie the truth: not merely the hike, but the wanting, the stripping, the looking. That bond is not gone.
+
+I am wary now because this was an almost extravagantly lovely date: mountain, competent tenderness, food, rain, borrowed flannel, a man restraining himself beautifully. If the concealed plan were not present, I would suspect the book had begun selling me reassurance. But the chapter kept the poison active in subtler ways. Vee is learning that Pace can correct her without shaming her, choose for her without diminishing her, and look at her without taking. When she eventually learns what he and Randi did take—the right to know what event she was entering—she will have all this evidence that he is good. I fear she will use it against her own betrayal.
+
+And I am waiting for Randi to hear about the truck. She imagined Vee’s breasts in her hands, turned toward Pace. Vee has now shown herself to him willingly, alone, while wearing the fantasy Randi gave her. I don’t think Randi will hear this as merely progress. I think she will hear that something she meant to mediate has happened without her.
+
+GATE 10 — Leave No Trace
+DECISION: CONTINUE
+CAPTURE: 9
+NEXT: 10
+HEAT: 3
+ROMANCE: 3
+ALMOST-STOPPED: “He walked at the speed of her not knowing how. He didn't make her feel slow.”
+WHY: Pace’s nearly perfect care came close to becoming the kind of reassurance I distrust, but Vee’s deliberate display—and Randi’s language living inside it—kept the tenderness morally contaminated. Vee has taken authorship of her desire back, and I need to see what happens when Randi learns that Vee offered Pace something intimate without her there to arrange or collect it.
+
+LEDGER
++ WAITING: I need Randi to hear that Vee called Pace back into the truck, undressed for him on purpose, and kept his shirt—an intimacy that fulfilled Randi’s fantasy while excluding her completely.
+~ F1.1 DEEPENED: Pace’s attentiveness now teaches Vee that ignorance, mistakes, appetite, and exposure can all be safe with him; his local care is becoming powerful enough to outweigh the foundational deception before she even knows she must judge it.
+~ L4.1 DEEPENED: Cassie received Vee’s account of stripping for Pace without extracting, moralizing, or making it comic; “Keep the shirt” let Vee keep both the object and the meaning she had given it.
+~ F5.1 DEEPENED: Pace corrected the cherry-pit mistake without making Vee small, heard the desire for the russet dress without exploiting it, and gave her privacy without demanding gratitude—more real goodness she may later use to invalidate her own sense of betrayal.
+~ W7.3 SHIFTED: The self Vee once recovered underwater chose Pace’s gaze actively: she called him back, held his eyes, and undressed on purpose, reclaiming the “Me” Randi had rewritten six days earlier.
+~ F8.1 DEEPENED: Pace is no longer merely someone Vee trusts to choose food or carry an evening; he is becoming the person through whom being inexperienced, bodily, hungry, and exposed can feel free of shame.
+~ F9.2 SHIFTED: Vee did not override discomfort because Randi supplied a flattering interpretation; she moved directly through her mother’s condemning voice and used the shame itself as erotic charge, but Randi’s “ravish” fantasy still furnished the scene.
+~ W9.3 DEEPENED: Cassie has not yet challenged her exclusion, but Vee still brings her the unedited emotional truth of the date; the extraction is advancing socially without having displaced Cassie as Vee’s safest witness.
