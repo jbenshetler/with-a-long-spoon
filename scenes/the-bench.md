@@ -364,7 +364,7 @@ She went still.
 
 "Not yet."
 
-She did not say anything for a long moment. The breathing he could hear from her changed — the rhythm broke. He let it break. He kept his hand on her back. The small confusion worked in her body. He waited.
+She did not say anything for a long moment. The breathing he could hear from her changed — the rhythm broke. He let it break. The small confusion worked in her body.
 
 "I—" she said, and stopped.
 
@@ -390,7 +390,7 @@ She made a sound that was not a word.
 
 She did not answer.
 
-A sound came out of her that he had never heard before. It was small. It was raw. It was nothing like any sound she had ever made in his presence. He held very still. He kept his hand on her cheek. He waited.
+A sound came out of her that he had never heard before. It was small. It was raw. It was nothing like any sound she had ever made in his presence. He held very still.
 
 "I—" she said.
 
@@ -474,15 +474,13 @@ In the bathroom, Randi stood at the sink and looked at her face in the mirror.
 
 The face was the face she had been looking at every morning since she was thirteen. The black hair, slightly damp at the temples now, the pale skin, the oval, the slight permanent surprise of the resting expression which had once made a college admissions officer ask her if anything was wrong when nothing was wrong. The blue eyes, which were her best feature, which were the feature she had used. The eyes were red around the rims. The mascara had run from them upward, black at the lashes and thinning to gray toward her brows, as no tears of hers had ever run. But the blue was still the blue.
 
-The face was hers. She knew the face. She had known the face all her life.
-
-The face had just begged. The face had said *please, please, please* in a voice she had not used since she was a small child in tears asking her mother for something her mother was not going to give her. The face had said *I'm begging* out loud. The face had been heard saying it. The face was now the face of a woman who had begged a man whose last name her own sorority sisters did not know, while red and wet and facedown on a bench in his bedroom. 
+The face had just begged. The face had said *please, please, please* in a voice she had not used since she was a small child in tears asking her mother for something her mother was not going to give her. The face was now the face of a woman who had begged a man whose last name her own sorority sisters did not know, while red and wet and facedown on a bench in his bedroom. 
 
 The face had been called beautiful, on the bed, by the man who had put her on the bench, in a voice that had meant it.
 
 She fixed a piece of hair.
 
-She did not cry. She did not have any more crying available. The crying had gone somewhere where it was not currently accessible. There was, in the place where her crying had been, something that was not crying, that was not anything she had a name for, that was something like a low hum or a faint unbearable interior pressure that she could feel along the inside of her ribs.
+She did not cry. There was, in the place where her crying had been, something that was not crying, that was not anything she had a name for, that was something like a low hum or a faint unbearable interior pressure that she could feel along the inside of her ribs.
 
 She looked at her eyes. They had been somewhere they had not been before, and she could not — she could feel that she could not — get them back. She tried, briefly, by lifting her chin and arranging her mouth into the slight knowing half-smile she used in photographs, and the face in the mirror produced the smile, and the smile sat on top of the face that had begged, and she saw the disjunction and her eyes filled briefly and she heard herself make the sound she had made when he had said *there you are.*
 
@@ -494,7 +492,7 @@ She had come out. She had begged. And he was in the next room right now, waiting
 
 She did not understand yet what she would do with what had happened. She did not understand yet how she felt about him for having produced it. She knew she had to go back out, and that the longer she stayed in here the more he would know, and that something in her needed him not to know any more than he already did. Not tonight — and this arrived without words, quiet as a deadbolt going over — not ever. He could have the face. The face was very good. The one he had found was going back behind it, and she was not coming out again.
 
-She tried the smile again. The smile, this time, settled. The face, in the mirror, was the face of a woman who had just had an extraordinary evening with her boyfriend and was about to go back out and tell him so. The face was lying.
+She tried the smile again. The smile, this time, settled. The face, in the mirror, was the face of a woman who had just had an extraordinary evening with her boyfriend and was about to go back out and tell him so.
 
 She fixed her hair again, this time more deliberately, smoothing it into the shape she had walked in with. She wet the corner of one of his washcloths under the warm tap. She took the black away, eye by eye, up into her brows. She pressed the base back smooth along each cheek with her ring finger. She pressed her lips together over what was left of the color. She rinsed the cloth until it ran clear, wrung it hard, and left it in a knot on the edge of his sink. She did not look at her eyes again because she did not want to see what was there. She unlocked the door. She opened it. She walked back through the hall and around the corner and into the bedroom with the blanket around her shoulders and the smile arranged on her face, the bright slightly surprised smile that was her best smile. Pace looked up from where he was sitting on the bed and smiled back at her, warm, unguarded, the smile of a man who had just had a beautiful night with a beautiful woman and was deciding whether to ask if she wanted to stay or whether to ask if she wanted dinner first.
 

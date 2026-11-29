@@ -556,3 +556,13 @@ Applied:
 - **Second round (same day):** "He soothed the place with his other hand." cut before the second face visit (soothe now twice in the stretch plus "He soothed her and waited"); the aftercare's second "He stroked her hair." cut; "a sound that carried hunger without knowing it yet" cut (knowledge neither has). Two "the X of a woman" reads recast as Pace's plain statements: "She gasped — brief, breath-driven. She had been braced for pain and received it and was already recalibrating." and "She was deeper in something than she had expected to be, and still finding the surface." (author's wording; also removes the doubled "laugh").
 
 About 250 words out of the spanking stretch. Three re-armed info hits in the edited sentences acked under the standing sign-off.
+
+### Re-read and third round (2026-11-29; Opus considered, prior rulings reopened)
+
+Chapter-local capture re-read (sonnet rg + literary-erotica, opus rg, sol rg): the spanking "repetitive" / "mechanical" complaints gone; sonnet rg's almost-stop moved to the mirror; opus rg named "He waited" as a tic mid-edging and the mirror's "The face had…" run plus "The face was lying." The author ruled Opus in for this pass because it makes exactly the complaints being addressed.
+
+- **"He waited" three to one.** The standalone paragraph after the failed script stays; cut "He kept his hand on her back. … He waited." from the rhythm-break paragraph and "He kept his hand on her cheek. He waited." after the never-heard sound (now "He held very still.").
+- **Mirror front run thinned:** "The face was hers. She knew the face. She had known the face all her life." cut; "The face had said *I'm begging* out loud. The face had been heard saying it." cut. **"The face had just begged." stands** (author ruling, option a): it is her own system still placing it on the face; the section corrects it at "happened to *her*" and lands it at "She had come out. She had begged." Rewriting it to "She had begged" would spend that conclusion up front.
+- **Crying paragraph:** "She did not have any more crying available. The crying had gone somewhere where it was not currently accessible." cut.
+- **"The face was lying." cut** — supersedes the 2026-10-11 keep. The sentence before it says it, and Pace's matching smile ("the smile of a man who had just had a beautiful night…") delivers the irony without the tag.
+

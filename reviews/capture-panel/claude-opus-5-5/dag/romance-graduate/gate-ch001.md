@@ -1,18 +1,20 @@
-*capture-dag-v3-grounded · gate ch001 · claude-opus-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha b986a0613f03 · dated · memory grounded: facts none · history none · ledger no seed f9519cff5c66 · 2026-11-06*
+*capture-dag-v3-grounded · gate ch001 · claude-opus-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 4311f1ac0542 · dated · memory grounded: facts none · history none · ledger no seed f9519cff5c66 · 2026-11-29*
 
-## Reaction
+## REACTION
 
-I had it wrong for twenty pages, and I'm not even mad about it. The jacket tells me the book is about a twenty-one-year-old who's quietly starving, and here's a petite sorority girl who portions her apple slices and wears a matching set under her cashmere. I was sure I was watching Vee meet Pace. Then he says "There you are, Randi," and I literally said "oh" out loud. So this is the glamorous friend, the one who's supposedly running the game. Now I'm going back over the whole chapter as her story: the one with the face, the one who has never let anything reach her.
+Okay. *"There you are, Randi."* I actually said "oh" out loud. I'd read the whole chapter as Vee. The jacket primed me for a sorority girl and a mathematician, and here's a sorority girl and a guy who builds furniture and talks like a proof, so I filled in the name myself. The book never once stopped me. Then the name drops, and everything I'd read gets rearranged backwards. The bag monogrammed in a sorority hand, the blue eyes she's "built her whole adult life around being looked at for," the cashmere blanket she brought in week two. That's the glamorous friend, the one who's supposed to be steering. And she just got taken apart on a bench he built for her. That's the woman in the blurb who sits in Pace's lap at night demanding details? I don't trust anything now, and I love that.
 
-The heat delivered. It's explicit, nothing coy, nobody closes a door on me, and it's slow in a way that feels like he wants it slow, not like the author is stalling. The apple game in the kitchen is one of the hottest openings I've read in ages, mostly because it's funny. "You're doing that on purpose," with the Kentucky coming out in her voice, and him answering "Doing what?" and doing it again. The bench reveal gave me an actual shiver, with her working out what it's for one fitting at a time. And there's the turn on "please." He waits for her real "please" instead of the one she'd use to ask a waiter for water. That's what I've been begging these books for. It isn't just "he made her come." He wouldn't accept the act. That's real emotional intelligence, and it's welded right to the explicit stuff.
+The heat is real, and not the kind I can recite from memory. The apple game did more to me than most whole sex scenes do. Bite, kiss, bite, and his hands going up her sides and turning back before they arrive, and her finally putting his hands on her breasts herself. That's an actual negotiation happening in bodies. The bench reveal, her reading what it's for piece by piece, "an open middle where a surface should have been." I felt that low. It's explicit: slick, the thread breaking between his fingers, "the sea in it." No coyness anywhere, and it's written. The "please" said like you'd ask a waiter for water, versus the please that's "almost ugly"? That's the scene I've been starving for. It's about who's in the room, not what goes where.
 
-The mirror scene is where I got nervous for her. She cries, he tells her she's beautiful, and she flinches. Then she locks the bathroom door for the first time ever and decides, "quiet as a deadbolt going over," that she will never let him see her again. That's chilling. It makes the jacket click into place: maybe Vee is the game because Randi can't afford to be the one who's seen. She'll send someone else onto the bench. I also clocked the bottle cap pressed under her thumbnail, where it would hurt. Nobody says anything about it, and it scared me more than anything else in the chapter.
+Then the bathroom. Mascara running *upward* because she was hanging head-down. That's the kind of detail that makes me trust a writer. And then she wipes it off, leaves the washcloth in a knot on his sink, puts the photo smile back on, and decides "not ever." "Quiet as a deadbolt going over." That links back to the deadbolt she always turns first thing when she comes in, and it hit me hard. He thinks he fed her. She thinks he broke in. He's sitting there smug and tender with "a remarkably good evening." That gap between them is the story, and it's delicious and awful.
 
-I have two small gripes. The mirror section partly explains itself. "It had come from being seen" spells out what the bench scene already showed me, and "the face, the face, the face" goes on about three beats longer than it needs to. Then there's the last line, "the size of a key turning in a lock," which sounds like the author admiring herself. And Pace is almost too good. He checks on her, he builds furniture, he leaves water on the nightstand, he ignores his own hard-on. I don't trust him yet, and I think the book doesn't want me to: he's sitting there "quietly happy" and completely wrong about what just happened. That gap between them is delicious.
+Small gripes. Pace is a little too saintly: the water bottle placed in advance, the Daphne lesson about closed doors arriving neatly when he needs it. I'm waiting to see if the book knows he's too pleased with himself. I think it does, since "All he had done was find it, and answer it" reads like the author raising an eyebrow at him. The bathroom section also leans toward spelling her out once or twice ("That was what the face was for"). I flinched at that. It's a flinch, not a dealbreaker.
 
-What I'd text a friend at 1 a.m.: "the first chapter is a spanking scene that ends with the heroine deciding to emotionally lock her boyfriend out forever, and she's not even the heroine??"
+The thumbnail under the bottle cap scared me more than anything else in the chapter. She wanted pain afterward, on her own terms, alone. That's not aftercare. That's her taking control back.
 
-## Gate
+What I'd text a friend at 1 a.m.: "chapter one is NOT the heroine. it's the villain(?) getting wrecked and then deciding to lock herself up forever. i need to meet vee immediately."
+
+---
 
 GATE 1 — The Bench
 DECISION: CONTINUE
@@ -20,16 +22,15 @@ CAPTURE: 9
 NEXT: 9
 HEAT: 3
 ROMANCE: 3
-ALMOST-STOPPED: "The face had just begged. The face had said *please, please, please*…" — the mirror passage starts to lecture me about what I'd already felt.
-WHY: It's both things at once, explicit and smart about the person getting spanked, and the name reveal plus her decision in the mirror turned a hot scene into a hook. I need to know what Randi does with this, and how Vee ends up being the answer.
-
-## Ledger
+ALMOST-STOPPED: "Nothing ever happened to her. That was what the face was for." For half a second I thought it was going to start explaining her to me.
+WHY: It's both things at once: a properly explicit, slow, charged scene, and a woman with a real interior who walks away from the best night of her life choosing to shut it down. The name reveal turned the jacket's setup inside out, and now I need to see what a woman who just bolted that door does with Vee.
 
 LEDGER
-+ LOVE: Randi's Kentucky slipping out when something moves her, and the whole apple game in the kitchen
-+ SUSPICION: The "game" with Vee is how Randi gets out of this; she can't stand being seen, so she'll put someone else on the bench
-+ FEAR: The bottle cap under her thumbnail means Randi hurts herself to manage what she feels, and nobody is going to notice
-+ SUSPICION: Pace is too perfect. He reads her body flawlessly and completely misses what happened to her, and Daphne is the crack in him
-+ WAITING: Meeting Vee, and seeing whether she's the same kind of starving or a different kind
-+ WAITING: What Pace did to Daphne by going in "where he had not been asked"
-+ GRUDGE: The mirror scene explains its own subtext a beat too long, and the last line is pleased with itself
++ LOVE: The writing's eye for real things: mascara running upward, the washcloth in a knot, the fine hairs the razor never catches.
++ FEAR: Randi is going to use Vee to stay safe from Pace, aiming his attention at someone else so it's never on her again.
++ SUSPICION: Randi's "plan" for Vee was born in that bathroom. The blurb's version of her, in control and demanding details, is the face going back on.
++ SUSPICION: Pace is less wise than he thinks. He reads her hunger as something he answered and completely misses that she just locked him out.
++ GRUDGE: Pace is a touch too perfect so far, with the pre-placed water and the neat Daphne lesson. I want cracks in him.
++ WAITING: Daphne, and whatever door he broke into there.
++ WAITING: Vee herself. I haven't met the title woman yet, and I want to see her through Randi's locked-up eyes.
++ FEAR: The thumbnail under the bottle cap. Randi hurts herself quietly when she's lost control.
