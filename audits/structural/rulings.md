@@ -35,6 +35,33 @@ the target and finding id.*
   - Neither instrument is calibrated against people. A human beta round is the test
     that weights them.
 
+- **Useful feedback or a focus group? Triage every finding before it reaches the
+  author** (author ruling 2026-11-28). Blind editors and simulated readers all push
+  the same way: more legible, more explained, more even, every setup paid. Followed
+  without judgment, that pressure sands off what the book is for — its withheld
+  interiors, its quiet chapters, its deferred payoffs. Every finding gets one label:
+  - **reading-failure** — the page led a reader to a false belief or a confusion the
+    book does not intend (the tables merged with the bench). Act, at any editor count.
+  - **fix-not-landing** — the finding names something an earlier fix was meant to
+    answer, and the editors do not quote the fix, or misread it. Act on the fix.
+  - **editor-prior** — the editors converge, but no cold read and no capture
+    ALMOST-STOPPED shows a reader feeling it. The editors read a whole volume against
+    a standalone template; the readers report what reading it felt like. Record it;
+    act only with new reader evidence.
+  - **different-book** — complying would break the thesis, a dated ruling, or a
+    POV/interior rule (tell Vee, explain Cassie, open Randi's interior, make every
+    chapter hot). Record the ruling once; do not relitigate it.
+
+  Tests behind the label: (1) failure of reading, or wish for a different book? (2) do
+  the readers feel it, or only the editors? (3) did the fix register — do they quote
+  it, and if they quote it and still want more, the disagreement is with the design,
+  not the execution; (4) would complying break the thesis; (5) does the fix push the
+  book toward evenness — the volume needs its quiet chapters the way sound needs
+  dynamic range and a painting needs dark so the light can show. **Recurrence is not
+  severity:** a finding that returns after a ruling, with no new evidence, is the
+  template speaking. **Editor severity is a ranking within one letter, not a weight**
+  (see the diagnose prompt): never carry it to the author as importance.
+
 ## Volume 1
 
 - **vol1 C1 — the soft ending** (dress and induction build, Rock closes on
@@ -167,3 +194,17 @@ the target and finding id.*
   volume needs its quiet chapters: if every chapter is hot the heat tires, as sound needs
   dynamic range and a painting needs dark so the light can show. {{What to Wear}} is open
   to revision.
+- **vol1 C5 (2026-11-28 consensus) — Vee's academic ambition dropped:** deferred by
+  design (author ruling 2026-11-28). Her research comes back in the summer. The book is
+  busy and not about academics: they set the scene, they are not the story, and a
+  recurrence in Volume 1 would be a distraction.
+- **vol1 C7 (2026-11-28 consensus) — Randi's turn happens offstage:** designed (author
+  ruling 2026-11-28). Randi's deep interior is rationed to a few places by design, from
+  the beginning; more interior would rob the reader of Randi's lies to Pace and to
+  herself.
+- **vol1 C11 (2026-11-28 consensus) — Brooke shrinks into a scheduling device:**
+  answered (author ruling 2026-11-28). Randi misses {{The Induction}} because of Brooke's
+  executive board meeting (`nachtmusik.md:41`); that is the concrete cost. Brooke does
+  not schedule it against Randi: the pressure on Randi is the system, not a person.
+  Randi is fighting the system over who she is allowed to love and be — her parents,
+  acceptable society, the sorority — and a malicious Brooke would make it personal.

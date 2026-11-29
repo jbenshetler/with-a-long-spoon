@@ -22,7 +22,7 @@
 
 ## POV and Reader Positioning
 
-We are never inside Randi's POV. She is observed from outside — through Vee's experience of her, through Pace's, through behavior. **The reader must assemble her interior from surface tells.** The five instruments that make her interior legible are: the cup/nail-press, the locked door, the speech engine, the body, and the concealment-of-Pace-reports. Work these; do not narrate her interiority directly.
+We are rarely inside Randi's POV, and only by design: deep interior in a few places, and never in a room with Vee or Pace in it (author ruling 2026-10-12, `meta-plan-chronology.md:621`; rationing reaffirmed 2026-11-28). The rationing is load-bearing: more interior would rob the reader of Randi's lies to Pace and to herself. Everywhere else she is observed from outside — through Vee's experience of her, through Pace's, through behavior. **The reader must assemble her interior from surface tells.** The five instruments that make her interior legible are: the cup/nail-press, the locked door, the speech engine, the body, and the concealment-of-Pace-reports. Work these; do not narrate her interiority directly.
 
 She does not narrate her own appetite, her own restriction, or her own wound — not even in close third. She directs others' appetites outward while monitoring her own to nothing.
 
