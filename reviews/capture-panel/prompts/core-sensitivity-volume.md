@@ -29,8 +29,13 @@ After EACH chapter, one block:
 
 CHAPTER <n> — <chapter title>
 NOTES
-- "<the exact words, 25 or fewer, copied from the chapter>" — <INNER LIFE · VILLAINY ·
-  OWNERSHIP> — <for or against the portrayal, one clause>
+- "<the exact words, 25 or fewer, copied from the chapter>" — <FOR | AGAINST> · <INNER LIFE |
+  VILLAINY | OWNERSHIP> — <why, one clause>
+
+FOR means the line supports the portrayal on that criterion; AGAINST means a
+reader could object to it on that criterion. The criterion names what the line
+bears on, never a verdict: a line that shows Randi is not a villain is
+"FOR · VILLAINY".
 
 Up to five NOTES per chapter, the most telling first, or "NOTES: none". Note
 evidence on both sides: a line that makes a woman a person counts as much as a

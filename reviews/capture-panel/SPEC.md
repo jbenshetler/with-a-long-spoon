@@ -838,7 +838,10 @@ both sides, then CONCERNS and a VERDICT. Run it with
 `queer-woman` returns to being a reader: her persona no longer ranks "someone
 with a plan" as the trigger (it made her read the book's premise as the defect
 from chapter one), and she now reads the women first, for inner lives. Still on
-request, still not a tuning target.
+request, still not a tuning target. NOTES lines read `FOR | AGAINST · <criterion> — why` (2026-11-29); the first
+sol read (`gpt-5.6-sol/queer-sensitivity--volume.md`, same day) predates that and
+writes `<criterion> — for/against the portrayal, …`, so its tag column names the
+criterion, not a verdict.
 
 **Evidence behind the ruling.**
 - Her column is the lowest in every row that has it — 7/8/8 against 9–10 on
