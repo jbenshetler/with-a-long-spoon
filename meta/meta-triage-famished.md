@@ -268,3 +268,7 @@ Plan: Vee's want rendered by arc stage — body-before-mind order kept; remedy o
 
 ### Fixed
 - **:85** "…without consulting her… What told him was her hips. They had started without her, small greedy movements she had not authorized, and she could no more have called them back than she could have called her body's name." → "…What told him was her hips, small greedy movements, and this time she did not try to call them back." Second instance of the `:71` hips beat; after the shame stops closing her at `:71`, the second is hers. Also removes "without consulting her" (echo of `a-round.md:204`). Cut against glm-5.3 fsog-refugee praise of the lag; the lag stands at `:71`.
+
+## Structural C9 — 2026-11-29
+
+- **Left standing:** `:3` "Three days away" (his text Wednesday morning, dinner Friday). Opus counted two; Vee counts the days she has to live through, Wednesday, Thursday and Friday (author ruling).

@@ -82,7 +82,7 @@ He did glance at Randi then, briefly — the courtesy of a stranger acknowledgin
 
 "I'm Pace," he said.
 
-"Vivienne." It came out automatically, the full form, and then — because being looked at like that had loosened something, made her want to be a little more than herself, a little more like the kind of girl who was easy in a moment like this — she reached for the line. She had watched Randi do it the day they'd met, in the lecture hall, the practiced little swerve, and it had looked so easy and so good that some part of her had tucked it away to try on later. "Vivienne Thorne. V.T. Yes, like the university." A beat, the way Randi did the beat. "No, my parents didn't plan it. Yes, they find it funnier than I do."
+"Vivienne." It came out automatically, the full form, and then — because being looked at like that had loosened something, made her want to be a little more than herself, a little more like the kind of girl who was easy in a moment like this — she reached for the line. She had watched Randi do it in the lecture hall, the practiced little swerve, and it had looked so easy and so good that some part of her had tucked it away to try on later. "Vivienne Thorne. V.T. Yes, like the university." A beat, the way Randi did the beat. "No, my parents didn't plan it. Yes, they find it funnier than I do."
 
 It landed. Pace's mouth did something warm at the corner, and Vee felt the small lift of having pulled it off — the borrowed poise sitting on her better than she'd expected.
 

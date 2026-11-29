@@ -108,13 +108,9 @@ Behind her, Stephen began to type, fast and loud, on a screen that had gone dark
 
 Her mouth came open. "Oh," she said, hardly a sound at all, and then the grin came up through it, slow and lewd and all for him. Her hand went to her throat, to the neckline of the merino, the way a woman's goes to a necklace, and she was wearing no necklace. Her fingers came down an inch and crossed her nipple, once, through the knit, while she looked straight at him, and were back at her throat in the time it would have taken to find a clasp, and then in her lap.
 
-"The reader gets better tension," he said, "if the antagonist's peril is drawn out in parallel with the heroine's friction, before the story brings them into contact for the larger friction moment."
-
-"And who brings them into contact?"
-
 "This needs more work," he said, "and I wouldn't let it sit. I suggest you bear down on it tonight."
 
-"I agree. It needs to be whipped into shape." She took her little finger back from his, and stood, and smoothed the houndstooth down over her hips. "Sometimes the necessary changes are painful." She settled the beret. "I hear what you're saying. I'll bear down on it tonight."
+"I agree. It needs to be whipped into shape." She took her little finger back from his, and stood, and smoothed the houndstooth down over her hips. She settled the beret. "I'll bear down tonight on the necessary changes. Even the painful ones."
 
 She turned, and the bright voice came back on with her, for the room. "Thank you so much for your help," she said to Stephen.
 

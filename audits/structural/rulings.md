@@ -238,3 +238,13 @@ the target and finding id.*
   telling, and a gossip opener would not change the frame. Every story being a
   disappointing man is the design (`fed.md:71`). The frame breaks in Volume 2, where
   Randi "goes first until she doesn't need to" ({{The Practice Room}}) and Vee leads.
+- **vol1 C5 (2026-11-29 consensus) — the {{Colors}} wax scene runs long:** designed
+  (author ruling 2026-11-29). The wax and the talk are the chapter's long part by brief;
+  each drop carries a story beat, and every capture gate is CONTINUE at 9–10. The
+  office farce lands but ran one pun long (sonnet, muse): Pace's "parallel… larger
+  friction moment" exchange cut, Randi's exit folded to "I'll bear down tonight on the
+  necessary changes. Even the painful ones." (`meta-triage-colors.md`).
+- **vol1 C9 (2026-11-29 consensus) — date and place slips:** {{Substitution}} "the day
+  they'd met," cut (they met on the lawn); {{Sorority}} "Thursday" → "Tuesday" (the
+  induction). {{Famished}} "Three days away" stands: Vee counts the days she lives
+  through.

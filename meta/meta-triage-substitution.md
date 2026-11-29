@@ -200,3 +200,7 @@ reader's reaction, not a ruling. Author to rule; then move the item to Fixed or 
 ## Euler figure (author 2026-11-28)
 
 - **Fixed — `:129` the right-angles gloss cut.** Was: "…you push and they won't give, and neither one quite looks like what it is. Put them together, at right angles, and they turn into a single thing that's suddenly plain — easy to name, easy to know what to do with." Now: "…you push and they won't give. Put them together, at right angles, and they're one thing." Convergent across three vendors: sol capture ALMOST-STOPPED at CAPTURE 10 ("the book put a fluorescent arrow over it… Trust the image"), kimi cold ("comes close to underlining itself"), sonnet cold ("almost too neat"). Praise was for the image, not the gloss (opus capture: "grateful the book didn't say so"); "right angles" and "put them together" stay to carry it. "Suddenly plain" pre-stated `:133` ("It had gone easy. It had gone clear."); "neither one quite looks like what it is" pointed at the pair.
+
+## Structural C9 slip — 2026-11-29
+
+- **"the day they'd met," cut** (`:85`, author ruling; Vol 1 structural consensus C9, opus). They met on the lawn outside the dining hall the day before the lecture (`see-you-later.md:11–13`), so "the day they'd met, in the lecture hall" contradicted the prose. The line now reads "She had watched Randi do it in the lecture hall, the practiced little swerve". This supersedes the earlier Fixed entry ("On Monday" → "the day they'd met"), which followed the condensed brief rather than the prose.

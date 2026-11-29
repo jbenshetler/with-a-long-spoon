@@ -258,3 +258,7 @@ Cross-chapter copies of the Randi–Vee meal narration, ruled item by item (`aud
 - **Cut over praise, author's call:** Vee's credit-card debt (glm, argon, carbon, opus, sol all felt it; the readiness and the drawn card stay, the debt does not); "a girl who had never in her life bought a beautiful thing" (sol authorship audit) cut to "a girl who didn't trust the world with a beautiful thing" — "given/owned" variants rejected because they set the shoes against Pace's dress.
 - **Why:** with five volumes the Dressing Room's "first deployment" no longer needs protecting; a gift taken from her without asking is the rung below the offer. Later reader memory already drifted to "the heels Randi bought" (`ck-ch070.md:474`).
 - Follow-ons: `the-induction.md:9–13` (gift receipt, no price; the books; *taken it from her*), `across.md:23` (the gift recall).
+
+## Structural C9 slip — 2026-11-29
+
+- **"thought of Thursday" → "thought of Tuesday"** (`:189`, author ruling; Vol 1 structural consensus C9, opus and sol). The door, the room and the dress are the induction, Tuesday October 20. Thursday stays Vee's money day elsewhere (`fed.md:53`, `how-its-done.md:348`).
