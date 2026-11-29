@@ -53,3 +53,23 @@ Five-reader panel (opus-5-5, sol, argon, glm, deepseek), grounded on the consens
 reader's reaction, not a ruling. Author to rule; then move the item to Fixed or Left standing.
 
 - [ ] **opus-5-5** — the Violator cue (deepseek praises it). `reviews/cold-read/claude-opus-5-5/portion.md:15`: "…Some friction. The music cue (*Violator*, "every sound in it polished") felt a touch arranged, the album title doing a bit too much work. And "He had poured every glass she had drunk in this house" is…"
+
+## The salad becomes the cheese — 2026-11-29
+
+Author ruling: she rejects his care, not food. Most readers took salad-only as her
+restriction returning (the permitted food, after `the-bench.md:41`), and several then
+blamed Pace for serving a cream stew: sol literary-erotica gate-ch019 `:27` ("the
+permitted thing, the controlled thing"), opus romance-graduate gate-ch019 `:9`, and the
+argon, sonnet, deepseek and sol cold reads. Only a few readers had the care reading, and
+the salad was his too: he washed and dressed it.
+
+- `:43–45` After Friday: *"Do you have any cheese?"* He brings the wedge on a plate with a
+  knife, and she cuts her own pieces. She eats nothing he made.
+- `:47` "He watched her knife go to the wedge…"
+- `:91` "She ate the cheese, piece by piece, with the second glass…" and "The salad had gone
+  limp in its dressing." was added.
+
+Declined: having her fetch the cheese herself, because that would spend `:89`'s poured
+glass first. Also declined: a Pace thought placing cheese off her safe side (too close to a
+gloss); naming the cheese, or a paper or wax wrapping, because how he keeps it would make
+it his care again; and crackers, which would pre-echo `cropped.md:85`.

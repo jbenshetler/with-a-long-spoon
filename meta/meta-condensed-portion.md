@@ -22,13 +22,15 @@ answer it — and it reads two ways.
 She draws the spoon through the sauce along the top rather than down into the bowl, tastes
 what it brings up, sets the spoon on the cloth, and says ***"It's wonderful"*** — the
 bright coin she has never once spent on him in this kitchen, and the food has been better
-than this. He tears the end off the loaf onto her plate. She does not touch it. She eats
-the salad, leaf by leaf, and **the stew never moves.**
+than this. He tears the end off the loaf onto her plate. She does not touch it, and **the stew never moves.**
 
 *"How was this morning?"* / *"Good. She's happy."* / *"She told me about Friday."* It
 comes up in his face before he can do anything about it and he does not try; he is glad
 all the way down. **Randi watches him be glad** — and the rim of her glass goes in under
 her thumbnail and holds there until she sets the glass down (the press, in reaction).
+Then *"Do you have any cheese?"* He brings the wedge on a plate with a knife, and she
+cuts her own pieces: **she eats only what he did not make**, and the salad he dressed goes
+limp beside the bread.
 
 **The turn.** *"How long, Pace?" … "How long are you going to take?"* / *"As long as she
 needs. She's not ready."* / *"She's not ready."* — flat, with nothing on it, a register he
@@ -48,7 +50,7 @@ anything."* He hears how it came out and does not take it back.
 own glass, a full one. He has poured every glass she has drunk in this house. He watches
 her hand do it and it goes in somewhere and stays.
 
-She finishes the salad with the second glass, and then the bedroom: she is out of the
+She finishes the cheese with the second glass, and then the bedroom: she is out of the
 skirt before he has said her name, up over him, and she does **not** do the inch and the
 stop and the eyes — she puts him in in one motion and drives, eyes shut, nails in his
 chest. **And she does not say *tell me*.** Every night in this house she has said it; he

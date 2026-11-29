@@ -38,9 +38,13 @@ He waited. He did not ask what Vee had said. That was Vee's.
 
 It went through him and came up in his face before he could do anything about it, and he did not try. Friday, and her driving home Saturday with no bag, and by Sunday morning happy enough to sit across from her friend and tell it. He could see it. He was glad all the way down.
 
-Randi watched him be glad. She had the rim of her glass in under her thumbnail, pressing, and she held it there until she set the glass down. She did not say anything else about it. She took a fork to the salad and ate a leaf of it, and then another, and the bowl in front of her did not move.
+Randi watched him be glad. She had the rim of her glass in under her thumbnail, pressing, and she held it there until she set the glass down. She did not say anything else about it.
 
-He ate. The stew was good. He watched her fork go to the salad and come back and go to the salad, and her bowl sat where he had put it with the one line drawn through the top of the sauce, and he left it.
+"Do you have any cheese?"
+
+He got up and found the wedge in the refrigerator and brought it to her on a plate with a knife. She cut herself a piece and ate it, and cut another, and the bowl in front of her did not move.
+
+He ate. The stew was good. He watched her knife go to the wedge and come back and go to the wedge, and her bowl sat where he had put it with the one line drawn through the top of the sauce, and he left it.
 
 "How long, Pace?"
 
@@ -84,7 +88,7 @@ He heard how it had come out. He did not take it back, because it was true, and 
 
 She reached across the table and took the bottle by the neck and poured her own glass, a full one, and set the bottle down. He had poured every glass she had drunk in this house. He watched her hand do it and it went in somewhere and stayed.
 
-She ate the salad. All of it, down to the leaves at the bottom that had taken the most of the dressing, with the second glass, and when it was gone she laid the fork across the plate and sat back. The bowl had not moved. He finished his own, because it was in front of him, and it did not taste like anything.
+She ate the cheese, piece by piece, with the second glass, and when she had had enough she laid the knife across the plate and sat back. The salad had gone limp in its dressing. The bowl had not moved. He finished his own, because it was in front of him, and it did not taste like anything.
 
 She got up. She did not come around the table and put her mouth on his. She went out of the kitchen and he heard her heels go down the hall and around the corner, and he sat a moment with the two bowls, and then he got up and followed.
 

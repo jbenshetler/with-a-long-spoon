@@ -12,8 +12,8 @@ as the unspoken truce at {{Gone}}; never discussed by either of them.
 ## The shape
 
 Everything in the first half is **portioning**, and the title carries all of it: the small
-bowl, the spoon drawn along the top of the sauce, the salad eaten and the stew refused,
-the glass she pours herself, and the measure she is really objecting to — how much of Vee
+bowl, the spoon drawn along the top of the sauce, the stew and bread and dressed salad
+refused and the cheese she cuts for herself, the glass she pours herself, and the measure she is really objecting to — how much of Vee
 Pace is taking and how long he intends to take.
 
 ## Guards
