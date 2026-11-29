@@ -28,6 +28,8 @@
 
 **First-read clean.** No scene should pre-emptively cast him as predatory. The tenderness must be sustainable on the literal level. Re-read horror is built by structure, not by prose tipping its hand. The reader must love him on the first read to grieve him on the second.
 
+**Never in Pace's POV with Vee present (author ruling 2026-11-28).** No scene or section is rendered in Pace's POV while Vee is in it, with one exception: Vee unconscious (asleep). With Vee awake, the camera is never his. His reading of her, and anything he feels about the withholding, stay off the page whenever she is there; his interior around the scheme is available only with Randi or alone. The mirror of Randi's hard line (`meta-plan-chronology.md:621`).
+
 **Reader recognition, not reader accusation.** Render him so that recognition lands without being announced — a man the reader has encountered in life or fiction without previously having the vocabulary to name the type. The novel installs the vocabulary. Do not make the reader's work easy by signaling what they should see.
 
 ---

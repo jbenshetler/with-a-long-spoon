@@ -38,3 +38,7 @@ Authoring scaffolding was leaking to the blind cold-readers (and into the epub) 
 ## Placement / calendar
 
 Re-dated from the provisional October to **~June** (present timeline), and moved to the **first drafted summer-volume slot — right after {{Vee on the Bench}}** (author ruling 2026-08-23). Blacksburg still drops into the 30s at night this early in the summer, so the physical cold — and the camel coat, the denim jacket, the cold-outside/warm-inside apparatus — is preserved; only the month label and the origin interval changed (origin = {{The Pointing Game}}, that September; ~8 months back). Prose kept season-neutral ("May / late spring"). Chronology present-cast now reads Pace, Randi, **Vee** (Vee at the Tuesday goodbye only). **Downstream to resolve:** {{The Sheer Dress Brunch + The Dressing Room}} is dated ~early June and now sits *after* this ~June entry — its date/order wants a look at summer-drafting.
+
+## Pending at the next revision — the Tuesday goodbye vs the Pace POV rule
+
+`scenes/ignition-scalding.md:93–103` renders Vee awake in Pace's POV (he walks her to the car), which the Pace POV rule now forbids (`meta-craft-pace.md`, "Never in Pace's POV with Vee present", author ruling 2026-11-28). Decision deferred to the chapter's next substantial revision (author 2026-11-29; the chapter is a first draft). Options on file: (a) the goodbye in Vee's POV as its own section; (b) cut it and open Tuesday after she has gone — the *home safe* text at `:117` carries the departure; (c) a ruled exception.

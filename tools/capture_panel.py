@@ -50,7 +50,10 @@ PERSONAS = ["romance-graduate", "fsog-refugee", "relationship-first"]
 RETIRED_PERSONAS = ["dark-romance-control"]
 # `queer-woman` is selectable but NOT in the default panel — opt in with --personas,
 # so a bare --full never silently widens the run.
-ALL_PERSONAS = PERSONAS + ["consent-sensitive", "line-editor", "romantasy-refugee", "queer-woman"] + RETIRED_PERSONAS
+ALL_PERSONAS = PERSONAS + ["consent-sensitive", "line-editor", "romantasy-refugee", "queer-woman",
+                           "queer-sensitivity"] + RETIRED_PERSONAS
+# Volume-mode personas with their own frame (no gates): per-chapter NOTES + ACROSS THE VOLUME.
+NOTE_FRAMES = {"line-editor": "core-line-volume.md", "queer-sensitivity": "core-sensitivity-volume.md"}
 ARMS = ("jacket", "cold")
 import cold_read_config  # noqa: E402  (single roster)
 MODELS = list(cold_read_config.capture_models())
@@ -65,7 +68,7 @@ def volume_span() -> tuple[int, str, str]:
 
 def system_prompt(persona: str, core_file: str = "core.md") -> tuple[str, str]:
     core = (PANEL_ROOT / "prompts" / core_file).read_text(encoding="utf-8")
-    if core_file in ("core-volume.md", "core-line-volume.md"):
+    if core_file in ("core-volume.md", "core-line-volume.md", "core-sensitivity-volume.md"):
         core = core.replace("<<N>>", str(volume_span()[0]))
     pers = (PANEL_ROOT / "personas" / f"{persona}.md").read_text(encoding="utf-8")
     text = core.rstrip() + "\n\n" + pers.strip() + "\n"
@@ -179,9 +182,9 @@ def validate(text: str, label: str, arm: str = "") -> str:
         if "T3" not in t:
             raise RuntimeError(f"malformed interview for {label}: no T3")
         return t
-    if "line-editor" in label:
+    if "line-editor" in label or "queer-sensitivity" in label:
         if "CHAPTER 1 " not in t.upper() or "ACROSS THE VOLUME" not in t.upper():
-            raise RuntimeError(f"malformed line-editor volume read for {label}")
+            raise RuntimeError(f"malformed notes volume read for {label}")
         return t
     if "GATE 1" not in t.upper().replace("GATE  ", "GATE "):
         raise RuntimeError(f"malformed read for {label}: no GATE 1")
@@ -269,8 +272,7 @@ def main() -> None:
     elif args.volume:
         # line-editor reads the volume through her own frame (author ruling 2026-09-29):
         # per-chapter NOTES + ACROSS THE VOLUME, no gates.
-        prompts = {p: system_prompt(p, "core-line-volume.md" if p == "line-editor"
-                                    else "core-volume.md") for p in personas}
+        prompts = {p: system_prompt(p, NOTE_FRAMES.get(p, "core-volume.md")) for p in personas}
         user = {arms[0]: volume_user_prompt()}
         user["volume:line"] = volume_user_prompt(line=True)
     else:
@@ -289,7 +291,7 @@ def main() -> None:
     task_set = set(tasks)
 
     def get_user(m, p, a):
-        if a == "volume" and p == "line-editor":
+        if a == "volume" and p in NOTE_FRAMES:
             return user["volume:line"]
         if a == "volume-interview":
             return interview_user_prompt(m, p)

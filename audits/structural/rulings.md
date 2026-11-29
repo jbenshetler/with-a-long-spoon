@@ -208,3 +208,12 @@ the target and finding id.*
   not schedule it against Randi: the pressure on Randi is the system, not a person.
   Randi is fighting the system over who she is allowed to love and be — her parents,
   acceptable society, the sorority — and a malicious Brooke would make it personal.
+- **vol1 C8 (2026-11-28 consensus) — Pace's consent ethic insulated from his deception:**
+  designed; no change (author ruling 2026-11-29). The insulation is the thesis: his
+  architecture lets him narrate self-interest as principle, and the skeptical reader who
+  sees it is meant to (`meta-arch-bible.md:401`). Pace is poorly socialized, closer to a
+  high-school boy emotionally; he sees Vee happy, is confused by Randi, and takes the
+  scheme for a gift. Unease stays in the porch register (`meta-craft-pace.md:81`), on the
+  page at {{Remembrance}}, {{Portion}} and {{Colors}}; he pays a cost in Volume 1 and it
+  rises in Volume 2. A reckoning in Vee's presence is unavailable by rule: no Pace POV
+  with Vee present unless she is unconscious (`meta-craft-pace.md`, 2026-11-28).

@@ -828,6 +828,18 @@ two people with a plan, reads as **desire installed in her rather than hers**.
 Asking "is this portrayal defensible" is her job. Asking "is this portrayal
 satisfying to her" is not. Run her when you want the former; ignore the latter.
 
+**Split (author ruling 2026-11-29).** The sensitivity function now has its own
+instrument, `queer-sensitivity`: a volume-mode read (no gates) through
+`prompts/core-sensitivity-volume.md`, judging three things only — the queer
+women's INNER LIFE (people, not devices), VILLAINY (harm tied to queerness), and
+OWNERSHIP (the desire hers, judged across the volume) — with quoted NOTES on
+both sides, then CONCERNS and a VERDICT. Run it with
+`tools/capture_panel.py --volume --models <m> --personas queer-sensitivity`.
+`queer-woman` returns to being a reader: her persona no longer ranks "someone
+with a plan" as the trigger (it made her read the book's premise as the defect
+from chapter one), and she now reads the women first, for inner lives. Still on
+request, still not a tuning target.
+
 **Evidence behind the ruling.**
 - Her column is the lowest in every row that has it — 7/8/8 against 9–10 on
   {{The Bench}}'s full 7×4 grid.
