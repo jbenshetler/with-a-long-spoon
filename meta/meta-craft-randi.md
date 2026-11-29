@@ -13,6 +13,7 @@
 - **Warm, never cool.** Power wears warmth; never write her withholding, sarcastic, back-foot, or self-deprecating. (→ *The Speech Engine.*)
 - **Genuine love and the override are the same motion.** The friendship is the realest thing she has *and* the need/sadism beats it — both at full force. Never signal sinister on first read.
 - **Never inside her.** Interior assembled from tells (cup, lock, speech, body, concealment); it never opens in another's presence (containers).
+- **Her eating is a wall, never a goal.** Controlled intake is one of her instruments of safety, beside the bound hair and the locked door. She may read as disordered; the control must never read as aspirational, and the narration never rewards it. No numbers, nothing copyable. Pace feeds people because food is his gift. Her refusing it can hurt him and her eating can make him glad. But her eating is never his victory over her control, and never her cure. (→ *Food — a Wall, Not a Goal.*)
 - **Need, not want** — she's at ease with want; the engine is a need she can't be *seen* having.
 - **Submission to Pace is service to Vee by proxy** — effacing herself for Vee (e.g. cleaning her own night off him to hand him back ready, `in-her-place.md`); render as *position and service* — below him, under Vee — never the labeled word.
 - **`on-her-floor` is the reference scene for the sadism-love fusion** — calibrate any Randi/Vee sadism beat against it (care and cruelty in one gesture, an alibi under every step, Vee choosing every gate). Guards in *What the Prose Must Hold.*
@@ -148,7 +149,7 @@ Each tell has its own meaning; two of them grade pain — the bite below, the pr
 - **The turned glass** — arousal she is running (see The Cup).
 - **The hair touch** — *sexual arousal*: the classic straight-script signal, a half-performed habit that stays a tell when she is not performing it. Her bound hair never needs fixing, so the touch is pure signal. Instances: `fed.md:85`, `space.md:53` (in the den, excited to tell Pace about Vee's submissiveness — Pace reads the signal as for him), `practice-room.md:87`, `clean-plate.md:219` (the ponytail end wound around two fingers), `gesso.md:95` (the ponytail end rolled between her fingers). Space and {{The Practice Room}} are two chapters apart: never the same wording (no ponytail stroke in Space). Randi touching her *own* hair is never worded like her possession of *Vee's* hair (the strand-lift, the hank *like money*).
 - **The shoe** — the hair tell's form that crosses to Vee, built as a staircase that pays off at `gesso.md:115` (shoe gone, foot in Vee's lap): `all-the-time.md:119` (fall: a deliberate brush, bare sky-blue toes, the smile, talk resumed), `covering.md:201` (the ankle), `between.md:45` (the calf). **Never place a rung on foot-related talk** — the tell becomes farce. Backstory, never on the page: the spring rungs are moved by Vee's kiss at the door in {{My Friend Randi}} (four months of being the one who leaned in). Keep Randi's displayed foot distinct from Vee's nervous one (`gesso.md:159`).
-- **Not a tell: the plate.** Randi leaving food untouched is self-management that predates Vee and Pace (`portion.md:23`, `:59`).
+- **The plate** — a tell only at Pace's table, where it accepts or refuses his care (see *Food — a Wall, Not a Goal*). Elsewhere her precise intake is self-management that predates Vee and Pace, and is not a tell.
 - **Not a tell: the thumb at her lip** (`my-friend-randi.md:197`, after Vee's kiss). A one-time beat; it does not recur.
 
 ## The Bracelet
@@ -164,6 +165,17 @@ Whenever Randi lets herself into a space — Pace's house above all — she lock
 Render it as plain behavior, never as a stated symbol: his openness, her sealing. **The lock is the TOP's gesture** — control of perimeter, the active setting of who may enter. The cup is the BOTTOM's gesture — containment of overflow inside a perimeter already breached. She runs both because the configuration makes her both top (to Vee) and bottom (to Pace, to the configuration, to her own need).
 
 ---
+
+## Food — a Wall, Not a Goal (author ruling 2026-11-29)
+
+Randi seeks safety through invulnerability: control, regulation, identity, achievement. Controlled eating is one expression of it, the alimentary version of the bound hair (`meta-plan-satc-tracks.md:462`). Pace's safety is provision: on his own since fifteen, he taught himself to cook well as care for himself, and food is how he gives love, autonomy and security. Alone he still eats, but poorly (`the-usual.md:177`). Vee has no such wall. Her openness is a real vulnerability, and it is what lets her experience love in a way Randi cannot. Grief is the price of love.
+
+- **She may read as disordered.** Never let the control read as aspirational.
+- **No numbers and nothing copyable.** No weights, calories, sizes or tricks. The intake is shown as precision: a quantity decided and executed, the fork laid across the plate (`between.md:37`). It is never a token bite or a calorie thought.
+- **The narration never rewards her thinness.** Characters may admire or envy it. Vee is allowed to want to fit clothes that are cut for Randi's body and not for her own healthy, curvy one. The book's own gaze goes to appetite. Vee's own weight loss is never a prize (`cropped.md:21`, her mother's alarm).
+- **The cost is pleasure and intimacy**, shown and never diagnosed (`fairytale.md:91`, `:117`).
+- **His feelings, not his conquest.** He is glad when she eats and hurt when she refuses (`portion.md`). That is the gift landing or being turned away. It is never him overcoming her or finally getting her to eat, and his cooking does not cure her. When she eats at his table, the choice is hers (`gone.md`, "I'm going to let you feed me first").
+- **At Pace's table the plate is a tell.** Eating what he made accepts his care; refusing it refuses him (`portion.md`, the stew refused and the cheese she cuts herself).
 
 ## Physical Description
 
