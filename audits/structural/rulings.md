@@ -248,3 +248,39 @@ the target and finding id.*
   they'd met," cut (they met on the lawn); {{Sorority}} "Thursday" → "Tuesday" (the
   induction). {{Famished}} "Three days away" stands: Vee counts the days she lives
   through.
+- **vol1 C6 (2026-11-29 consensus) — Pace's competences at twenty-two; he never
+  misreads Vee:** designed (author ruling 2026-11-29). The standard is plausible, not
+  probable, and the book is built from composites of real people and situations.
+  **Time:** on his own since fifteen, Pace had none of what fills a teenager's hours: no
+  team sports (three sports with two-a-days come to roughly 1,000 hours a year), no
+  academic extracurriculars, no family life, no video games or social media (about
+  three hours a day for a typical teenager, some 1,100 hours a year; established
+  obliquely at `two-towels.md:39` and `all-the-time.md:89`). From fifteen to twenty-two
+  that is around 10,000 hours, several working years. His academic work doesn't tax
+  him; powerlifting is about an hour four days a week; cycling is a two-season sport. A
+  gifted boy alone in a house, with a patent's money, spends those hours learning to
+  cook, build and sew. **Precedent:** the author has known excellent cooks, a first
+  patent filed before eighteen, strong woodworkers and strong sewists, all young, and
+  three of these skills in one person; and a man who began a master's in mathematics at
+  sixteen, younger than Pace's eighteen. This is more plausible than the genre's
+  billionaire boyfriend or kidnap-victim-turned-mafia-bride. **Why he looks perfect:**
+  Vee is discovering him, and she idealizes him as she idealizes Randi. The reader
+  measures her idealizations of Randi through Pace's POV (he knows Randi is from
+  Kentucky; Vee hears the accent as Swiss). Her idealizations of Pace are measured by
+  his own POV, alone or with Randi (he eats alone after Randi leaves,
+  `swim-lanes.md:65`), and by clues on the page for a reread: the worn cookbooks, the
+  plain well-used kitchen, the tools, the shirt with no label, the scar she takes for a
+  birthmark. Randi's POV never shows Pace, by design. {{Rock}} is meant to land as a
+  surprise. His small failings with Vee (the irritation at her mess in the bathroom)
+  can only land in Volume 2, and the rupture is in Volume 2's last third. The camera is
+  never his while Vee is present (`meta-craft-pace.md:31`). Character facts:
+  `meta-arch-pace.md`, *Time and competence*.
+- **vol1 C7 (2026-11-29 consensus) — Vee held back until chapter 3–4:** designed
+  (author ruling 2026-11-29). The opening introduces the architects first: {{The
+  Bench}} and {{Standards}} motivate Randi's psychology, {{The Pointing Game}} shows
+  Pace's overconfidence, and {{See You Later}} gives Vee's interior. Capture readers take
+  the wait as pull: 48 gates across chapters 1–4 with no STOP, and none of the
+  ALMOST-STOPPEDs concerns the order. Readers wait for her ("WAITING: To meet Vee"), and
+  her arrival lands ("Watching the trap close from inside Vee's head is a completely
+  different kind of thriller"). Muse's own question names the design: Vee is "chosen
+  before she chooses."
