@@ -190,9 +190,9 @@ She had to figure out how to climb onto it. He could see the slight unsteadiness
 
 The dark walnut against her pale skin. The smell of the bench rose faintly in the warm air: the mineral tang of the oiled wood, the dark hide-smell of the new leather warming under her body. She was on it now, still in heels — the small high arches lifted, the calves tightening, the line of her doing what a decade of dance and cheer had trained the line of her to do under pressure.
 
-He watched her hands settle into the grips — the whisper of skin on leather, the delicate knuckles whitening and then relaxing. Her knees found the leg supports. Her hips settled onto the pelvis support, her torso bridging the gap between them, unsupported, her breasts taking their own weight in the open air as she found the load. He watched her feel it: the shallowness of the shelf, the nothing under her. Her thighs parted as the leg supports took her weight, and each small adjustment told him what her body was learning about the position. Her ass — pale, bare — clenched and released as she searched for the position, the small involuntary tightenings of a body that did not yet know how to be still under what was about to happen to it.
+He watched her hands settle into the grips — the whisper of skin on leather, the delicate knuckles whitening and then relaxing. Her torso bridged the open middle, unsupported, her breasts taking their own weight as she found the load. He watched her feel it: the shallowness of the shelf, the nothing under her.
 
-He adjusted the leg supports. The mechanisms had been his own design — well-oiled, silent, each piece moving under his hand with the precision he had built into it. He widened them slowly until her thighs were apart enough that he could see all of her. The cleft between her legs opened, and the scent of her began to reach him, unmistakable, the sea in it. She made a sound.
+Her hips settled onto the pelvis support, her ass clenching and releasing as she searched for the position, and her knees found the leg supports. He adjusted them. The mechanisms had been his own design — well-oiled, silent, each piece moving under his hand with the precision he had built into it. He widened them slowly until her thighs were apart enough that he could see all of her. The cleft between her legs opened, and the scent of her began to reach him, unmistakable, the sea in it. She made a sound.
 
 He set his palm flat against the small of her back and slid it slowly down to the curve of her ass and lifted it.
 
@@ -210,7 +210,7 @@ He set his palm flat against the small of her back and slid it slowly down to th
 
 He laid his palm against the round of her ass — not striking, just resting — and let it sit there. The skin was warm and soft with a smoothness that gave his hand no purchase. He could see her breathing in her back: the slow rise and fall of it, the small spaces between her ribs expanding and contracting. She settled further into the bench. The settling was good.
 
-He moved his hand up to her back, the palm flat, and ran it slowly the whole length of her. He could feel the muscle beside her spine, dense and warm under his palm, his hand running from the small of her back to her shoulders.
+He moved his hand up to her back, the palm flat, and ran it slowly the whole length of her.
 
 At the base of her neck, where the hair began, he found the first dampness: a hot patch where the sweat had started, darkening the fine black hair at the nape, the salt of it on the air. Her hair was lighter and smoother than he had expected, the smell of something expensive and clean in it, as he let his fingers move through it to her scalp. He worked them there for a long moment, the small sound of her breathing changing with the scratching, a slight deepening that came from somewhere in her chest. She let her head hang from the grips. He ran his hand back down her spine to the same place — the skin warmer now than when he had first touched it — and stayed there.
 
@@ -222,13 +222,13 @@ She had been in scenes before where the first strike came fast. He knew this bec
 
 She breathed.
 
-He kept his hand on her. He moved it slowly across the heat of her skin — the small of her back first, the shallow concave there still faintly damp from where his mouth had been earlier, then down to the right hip, the bone under the muscle, the lean line where the waist dipped in and the curve began. His palm slid around the outer thigh where the long muscle sat firm under the soft skin, the skin there cooler than the skin he had just left, catching faintly against his palm on the down-stroke. He brought the hand around the front, sliding between the leg support and her body, and let his fingers travel up the inside of her thigh until the tips found the wetness — the slick heat of it, the small sound as his fingers parted the lips and registered the slick of her. He did not linger. He brushed the place and moved on, hand rising to the left hip, the outside of the left thigh, the back of the leg.
+He kept his hand on her. He moved it slowly across the heat of her skin — the small of her back first, then down to the right hip, the bone under the muscle, the lean line where the waist dipped in and the curve began. His palm slid around the outer thigh where the long muscle sat firm under the soft skin, the skin there cooler than the skin he had just left, catching faintly against his palm on the down-stroke. He brought the hand around the front and let his fingers travel up the inside of her thigh until the tips found the wetness — the slick heat of it, the small sound as his fingers parted the lips and registered the slick of her. He did not linger. He brushed the place and moved on.
 
-He bent at her side and kissed the back of her neck where the hair had already begun to dampen. The skin there was hot. He tasted salt. She made a sound that was not the first sound she had made — lower, from farther down in her chest, a sound that carried hunger without knowing it yet. He let the kiss linger. The heat of her neck against his mouth.
+He bent at her side and kissed the back of her neck where the hair had already begun to dampen. The skin there was hot. He tasted salt. She made a sound that was not the first sound she had made — lower, from farther down in her chest. He let the kiss linger. The heat of her neck against his mouth.
 
 "Good," he said, against her skin.
 
-He straightened. He brought his hand down on her, the first strike, palm flat, not hard, on the right side of her ass. The sound was small and sharp in the warm room. She gasped — brief, breath-driven, a woman who had been braced for pain and received it and was already recalibrating. He watched the pink rise on her pale skin in the shape of his hand and soothed the place with his palm, three slow passes, the heat coming up under it.
+He straightened. He brought his hand down on her, the first strike, palm flat, not hard, on the right side of her ass. The sound was small and sharp in the warm room. She gasped — brief, breath-driven. She had been braced for pain and received it and was already recalibrating. He watched the pink rise on her pale skin in the shape of his hand and soothed the place with his palm, three slow passes, the heat coming up under it.
 
 Then the same place again, harder, the pink deepening; then the left side, twice. Goose bumps lifted across the cooler skin of her thighs and settled. Right, then left. Right, then left. The sound did not change and the skin did — pinker each time his palm lifted, hotter each time it came back. She held her breath through one pair and let it go through her nose on the next, with a sound in it now.
 
@@ -238,7 +238,7 @@ Her face was upside-down, the color high in her cheeks and running down her neck
 
 "Hi," he said.
 
-She made the small breath of a laugh — caught, then released. It was the laugh of a woman deeper in something than she had expected to be and still finding the surface. "Hi."
+She made the small breath of a laugh — caught, then released. She was deeper in something than she had expected to be, and still finding the surface. "Hi."
 
 "You with me?"
 
@@ -250,7 +250,7 @@ Her eyes closed. He stayed where he was. Twenty, thirty seconds. Longer than a s
 
 He bent and kissed her on the forehead — the warm damp of her temple against his lips. Her breath came apart against his mouth, unguarded, closer to the surface than it had been.
 
-He did not go behind her yet. He moved to the far end of the bench, where her feet were in the leg supports, and crouched, and worked the first buckle free and slid the heel from her foot, the soft sound of leather leaving skin. He took the second foot in both hands — the arch warm, fine-boned, the blue-polished toes curling once at the touch and releasing — and drew the heel off and set it beside the first, and held her bare foot in his palms a moment, the pale skin of the ankle where the strap had pressed. He set it down and walked back to her face.
+He did not go behind her yet. He moved to the far end of the bench, where her feet were, and crouched, and worked the first buckle free and slid the heel from her foot, the soft sound of leather leaving skin. He took the second foot in both hands — the arch warm, fine-boned, the blue-polished toes curling once at the touch and releasing — and drew the heel off and set it beside the first, and held her bare foot in his palms a moment, the pale skin of the ankle where the strap had pressed. He set it down and walked back to her face.
 
 "Okay," he said.
 
@@ -276,7 +276,7 @@ He hit her, hard, on the high point, where the skin was already the hottest, and
 
 He kept going, varying the rhythm and placement, strikes and then touch and then strikes again, until she stopped being able to tell which was coming.
 
-He did not begin the edging until her ass was beautifully red and she was trembling continuously, the small fine tremors of a body whose nervous system had reorganized around the situation it was in. He had been keeping his hand away from the front of her on purpose. Between strikes he checked only briefly, feeling how much wetter she was than at the beginning, wetter than ten minutes ago, getting wetter with every pair of strikes. He was building in her the kind of need that could not be denied. Could not be bargained down.
+He did not begin the edging until her ass was beautifully red and she was trembling continuously. He had been keeping his hand away from the front of her on purpose. Between strikes he checked only briefly, feeling how much wetter she was than at the beginning, wetter than ten minutes ago, getting wetter with every pair of strikes. He was building in her the kind of need that could not be denied. Could not be bargained down.
 
 He slid his fingers between her legs again.
 
@@ -284,7 +284,7 @@ The wet sound was immediate, thick and soft. She stopped breathing for a moment,
 
 She gripped the hand supports and pushed herself back into the empty space where his fingers had been — chasing what her body had just lost, before she'd decided to chase it. Then her thighs loosened against the leg supports and she slumped back into position.
 
-He soothed the place with his other hand. He came around to her face again. He crouched. He stroked her hair.
+He came around to her face again. He crouched. He stroked her hair.
 
 "How's your back?" he said.
 
@@ -300,7 +300,7 @@ He soothed the place with his other hand. He came around to her face again. He c
 
 "Just checking," he said.
 
-He went back behind her. He hit her three times in quick succession — left, right, center — and she gasped each time and the third gasp had a whimper in it. He brought his hand back between her legs and stroked her, longer this time, with more pressure, and at the moment he could feel her body beginning to gather toward something he stopped and took his hand away and laid it flat against the small of her back.
+He went back behind her. He hit her three times in quick succession — left, right, center — and she gasped each time and the third gasp had a whimper in it. Then he brought his hand back down between her thighs. Wetness had gathered there, and the light moved across it as his fingers parted the seam. He could see the slick shifting and catching with each slow pass of his hand, the seam parting and closing. A thin thread of it stretched between his fingers and her skin, then broke. He kept going until the shine thickened and began to run, then took his hand away and laid it flat against the small of her back.
 
 The wet warmth of his fingers pressed against her spine — her own heat, returned to her in the wrong place. She made a sound — not a word and not a moan, the complaint of a body that had been given something and had it taken back. He didn't think she knew she'd made it.
 
@@ -314,23 +314,11 @@ He kissed the spot where his hand had been. She inhaled sharply.
 
 "I'm not stopping. I'm taking my time."
 
-"That's not what—"
-
-"I know," he said, gently.
-
-He waited. He let her settle. He stroked her back. He watched. Then he brought his hand back down between her thighs. Wetness had gathered there, and the light moved across it as his fingers parted the seam. He could see the slick shifting and catching with each slow pass of his hand, the seam parting and closing. A thin thread of it stretched between his fingers and her skin, then broke. He kept going until the shine thickened and began to run, then pulled his hand back.
-
-The sound she made this time was different. Lower. Something from further down in her than the sounds that had come before.
-
-"Pace," she said, through her teeth.
-
-"Yes," he said.
-
-"Please," she said.
+"That's not what—Pace, please."
 
 "Not yet."
 
-He hit her — hard, on the high point, where it would sting brightest — and she cried out, the cry stretching into something past surprise, and he soothed the place with his palm and bent and kissed it. She had begun to push against his hand with her hips, the small involuntary motion of a woman who could not stay still anymore, and the bench's slight tilt did its work — every push pressed her further forward into the head-down position the bench had been designed for.
+He hit her, hard, and she cried out, the cry stretching into something past surprise. She had begun to push back with her hips, and the bench's slight tilt did its work — every push pressed her further forward into the head-down position the bench had been designed for.
 
 He came around to her side and put one hand at the back of her neck, holding her there, and reached the other hand under her, into the space the bench had been built to leave below her, and found her breast — small, soft in his palm, the nipple hard against his thumb. He stroked it. She shuddered.
 
@@ -454,7 +442,7 @@ She sat against him. He could feel her breathing. He could feel her crying conti
 
 After a while he reached over to the bedside table and got the water bottle he had left there in advance and held it out to her. She took it and drank. She drank more than he expected. He smiled, a little, that he had thought to leave the water — that he had known to, because she always drank more than she expected after they were together. She kept the bottle when she was done, turning the cap loose in her fingers, and set the sharp inner edge of the cap under her thumbnail and pressed — slow and steady, down into the nail bed, where it would hurt. He took the bottle when she set it down and pulled her closer. She let him.
 
-The crying tapered finally. She was very quiet against him, her face against the side of his neck, her hair against his collarbone, her body warm in the blanket. He could feel her breathing slow. She did not seem to want to talk. He did not push her to. He kissed the top of her head again. He stroked her hair.
+The crying tapered finally. She was very quiet against him, her face against the side of his neck, her hair against his collarbone, her body warm in the blanket. He could feel her breathing slow. She did not seem to want to talk. He did not push her to. He kissed the top of her head again.
 
 He looked at the wall opposite and felt the small warm pleasure of how much further she had gone than he had thought she would, and that he had helped her there — and he sat with that, quietly, while she sat with whatever she was sitting with, and the two of them shared the silence in the warm room.
 
