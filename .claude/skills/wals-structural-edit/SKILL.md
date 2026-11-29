@@ -70,9 +70,9 @@ for refusals and short reads.
     tools/structural_edit.py reconcile --volume N --model gpt-5.6-sol
 
 Letters may run alongside Steps 1–3; the reconcile waits for all of them.
-**gemini-4-carbon can spend its whole output cap on reasoning** (finish=length, missing
-LETTER) — retry it once at `--effort medium`; if it fails again, run consensus without it
-and say so. A letter from an older bundle is skipped by consensus; name it.
+**A paid editor can spend its whole output cap on reasoning** (finish=length, missing
+LETTER; gemini-4-carbon did on 2026-11-29 and left the panel for gemini-4-neon) — retry it
+once at `--effort medium`; if it fails again, run consensus without it and say so. A letter from an older bundle is skipped by consensus; name it.
 
 ## Step 5 — triage (the standing standard in `rulings.md`)
 

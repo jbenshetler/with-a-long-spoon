@@ -288,6 +288,15 @@ provider_model = "google/gemini-4-hydrogen"
 # exemption as gemini-4-argon.
 quantizations = []
 
+[readers."gemini-4-neon"]
+vendor = "google"
+provider_model = "google/gemini-4-neon"
+# Added 2026-11-29 (author): replaces gemini-4-carbon on the paid structural
+# panel (Google lineage for vendor diversity; carbon spent its whole 40k output
+# budget on reasoning with no letter). First run on the next structural pass. $3/M in, $15/M out. Same first-party exemption as
+# gemini-4-argon. Not on the cold-read or capture rosters.
+quantizations = []
+
 [readers."kimi-k3.1-pro"]
 vendor = "moonshot"
 provider_model = "moonshotai/kimi-k3.1-pro"
