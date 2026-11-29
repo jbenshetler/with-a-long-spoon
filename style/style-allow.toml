@@ -6241,6 +6241,13 @@ text = "She tried, briefly, by lifting her chin and arranging her mouth into the
 note = "Randi's POV; she saw / she heard herself - the filtering IS the dissociation the mirror passage is about"
 
 [[ok]]
+fp   = "0e0051c2f759"
+rule = "filter-verbs"
+file = "scenes/the-bench.md"
+text = "He felt the tension at the base of her skull let go."
+note = "author ruling 2026-11-29 (spanking-tightening pass): stands"
+
+[[ok]]
 fp   = "2fb9a6361f21"
 rule = "filter-verbs"
 file = "scenes/the-bench.md"
@@ -6395,6 +6402,20 @@ text = "\"What are we doing tonight,\" she said, her mouth still near his, the w
 note = "narration marks it not-a-question (a request); exemption per author ruling 2026-07-31"
 
 [[ok]]
+fp   = "931fb8d9bb92"
+rule = "in-her-chest"
+file = "scenes/the-bench.md"
+text = "She made a sound that was not the first sound she had made — lower, from farther down in her chest."
+note = "author ruling 2026-11-29 (spanking-tightening pass): stands"
+
+[[ok]]
+fp   = "e46cd1224cd3"
+rule = "in-her-chest"
+file = "scenes/the-bench.md"
+text = "He worked them there for a long moment, the sound of her breathing changing with the scratching, a slight deepening that came from somewhere in her chest."
+note = "author ruling 2026-11-29 (spanking-tightening pass): stands"
+
+[[ok]]
 fp   = "2a232ee8e0bf"
 rule = "look-at-her"
 file = "scenes/the-bench.md"
@@ -6430,6 +6451,13 @@ text = "She stood naked in the middle of his bedroom and let him look at her, wh
 note = "looking motif — 'let him look at her' sets up the lights/looking engine; intended"
 
 [[ok]]
+fp   = "86b3d84b29c3"
+rule = "not-x-but-y"
+file = "scenes/the-bench.md"
+text = "He could feel, in the movements of her body under his hand, that she was already starting to find this difficult — not the position, the position was easy, but the *waiting*, the slowness, the not knowing when."
+note = "author ruling 2026-11-29 (spanking-tightening pass): stands"
+
+[[ok]]
 fp   = "0e4c0a4c5cb4"
 rule = "register-verb"
 file = "scenes/the-bench.md"
@@ -6451,11 +6479,25 @@ text = "He brought the hand around the front, sliding between the leg support an
 note = "author ack 2026-09-26: re-armed by the scent-clause cut; 'registered the slick of her' stands"
 
 [[ok]]
+fp   = "6e61260f7369"
+rule = "register-verb"
+file = "scenes/the-bench.md"
+text = "He brought the hand around the front and let his fingers travel up the inside of her thigh until the tips found the wetness — the slick heat of it, the sound as his fingers parted the lips and registered the slick of her."
+note = "re-armed by author-approved 'small' cuts 2026-11-29; previously accepted hit, wording unchanged"
+
+[[ok]]
 fp   = "729cfbab4e92"
 rule = "register-verb"
 file = "scenes/the-bench.md"
 text = "He brought the hand around the front and let his fingers travel up the inside of her thigh until the tips found the wetness — the slick heat of it, the small sound as his fingers parted the lips and registered the slick of her."
 note = "re-armed by author-approved leg-support trim 2026-11-29 (clause cut earlier in the sentence; 'registered the slick' kept by the 2026-08-04 line-edit ruling)"
+
+[[ok]]
+fp   = "caf34c9b4c5b"
+rule = "register-verb"
+file = "scenes/the-bench.md"
+text = "They came down to his thighs, the outsides of them, and she pressed her palms against the muscle there and breathed out, and her expression did the thing it did when she was registering something her social vocabulary did not give her a phrase for."
+note = "re-armed by author-approved 'small' cuts 2026-11-29; previously accepted hit, wording unchanged"
 
 [[ok]]
 fp   = "0ed5e65adaaf"
@@ -6491,6 +6533,13 @@ rule = "the-way"
 file = "scenes/the-bench.md"
 text = "She looked at it the way a person looks at something whose price tag she cannot read."
 note = "price-tag class anaphora (the wood) — deliberate"
+
+[[ok]]
+fp   = "76541eea067d"
+rule = "the-way"
+file = "scenes/the-bench.md"
+text = "Her feet in the heels made the sharp sound of a woman who walked in heels the way other people walked in flat shoes — without thought, the weight falling where the weight was meant to fall."
+note = "re-armed by author-approved 'small' cuts 2026-11-29; previously accepted hit, wording unchanged"
 
 [[ok]]
 fp   = "77250db0c078"
