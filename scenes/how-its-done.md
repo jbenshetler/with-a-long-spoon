@@ -46,7 +46,7 @@ Vee pointed at her. "Don't."
 
 Cassie pulled her knees tighter, the small smile settling in. "Did he make that too?"
 
-"I didn't know until today." Vee dropped into her desk chair. "There's no tag in it. I went looking the first night I had it, turned the whole thing inside out — no brand, no size, nothing. And it's the softest thing I own, and it's made better than anything I've ever paid for, and none of it added up. So I gave up on it. Filed it under weird things about him." She shook her head. "He said he couldn't find a shirt he liked, so he made one."
+"I didn't know until today." Vee dropped into her desk chair. She shook her head. "He said he couldn't find a shirt he liked, so he made one."
 
 "So he made one," Cassie repeated.
 
@@ -56,13 +56,9 @@ Cassie didn't say anything. In the quiet Vee could hear the radiator and someone
 
 "Okay," Cassie said, when the quiet had gone on a beat too long. "So you went over today, and — ?"
 
-"The silk was out, on the long table in his sun porch. And he'd built a riser." Vee crossed to the window and back. "A little platform, in the corner, for me to stand on." She heard herself say it, and laughed. "For me to stand on."
+"He'd built a riser." Vee crossed to the window and back. "A little platform, for me to stand on." She heard herself say it, and laughed. "For me to stand on."
 
-"And the house was warm," she said, before Cassie could answer.
-
-Cassie blinked. "What?"
-
-"The house." Vee had not meant to say this part yet, or maybe not at all. "It was too warm when I walked in. I noticed and I didn't — I just filed it away. And then later I understood why." She looked at the radiator. "He turned the heat up before I got there. So I wouldn't be cold."
+"And the house was warm," she said, before Cassie could answer. Vee had not meant to say this part yet, or maybe not at all. "He turned the heat up before I got there. So I wouldn't be cold."
 
 Cassie went very still.
 
@@ -267,9 +263,9 @@ And Vee, who had spent a day building the version she would tell — the dress, 
 Randi listened the way she listened, which was completely — chin on her hand, eyes on Vee, going where Vee's animation took them, to her mouth when she talked, to her hands when they moved, down the line of her and back. There was something keyed-up in the attention today, a brightness wound a notch tighter than the coffee places had ever drawn out of her. Nobody else listened like that.
 
 "Mm," Randi said, settling in. "Start at the beginning. He measured you himself?"
-"He measured me himself," Vee said. "It's not like a store, there's no — he does all of it. He had the house warm for me when I got there, he'd thought of that, that I'd be cold, so he turned everything up before I came so I wouldn't be." The memory came up around her as she said it and she let it, because it was a good one and because Randi's whole face was turned to her like a lamp. "And he had me take my top off. For the fit. And, Randi — I wasn't even embarrassed. He just made it the most normal thing in the world, like of course, like it wasn't anything, and I stood there and he looked at me and I was just — fine. I was completely fine."
+"He measured me himself," Vee said. "It's not like a store, there's no — he does all of it. He had the house warm for me when I got there, he'd thought of that, that I'd be cold." The memory came up around her as she said it and she let it, because it was a good one and because Randi's whole face was turned to her like a lamp. "And he had me take my top off. For the fit. And, Randi — I wasn't even embarrassed. He just made it the most normal thing in the world, like of course, like it wasn't anything, and I stood there and he looked at me and I was just — fine. I was completely fine."
 
-She was rolling in it now, telling it the way you tell the best thing, slowing down on the good part, *I was fine, he looked at me and I was fine,* turning it over so it caught the light.
+She was rolling in it now, telling it the way you tell the best thing, slowing down on the good part.
 
 Across the table Randi was very still. She was smiling, still smiling, but something had gone tight behind it, some muscle she was holding, and her thumb had found the rim of her water glass and set the edge of it in under the nail, bearing down. Vee, surfacing for a second out of her own story, caught the tightness and the hand and did not know what to make of them. Her first thought, fast and cold, was *she thinks I'm awful* — that Randi was holding back a laugh, that any second the worldly face would break and Vee would see what she really thought of a girl who took her shirt off for a man she'd known seventeen days. Vee's stomach dropped toward it. And then she looked again and reached past it, the way you reach for the kinder thing because you want it to be true: maybe it wasn't a laugh she was holding. Maybe it was the opposite. Maybe Randi was *moved*, a little, holding back a smile, happy for her. That had to be it. Vee felt herself settle, warmed, certain now that she was sitting across from someone glad for her.
 
@@ -279,7 +275,7 @@ Across the table Randi was very still. She was smiling, still smiling, but somet
 
 "You do. Listen to you. *He looked at me and I was fine.*" She said it back in Vee's own voice, fond, delighted, and Vee felt her face go hot in a way that was not entirely unhappy. "There's nothing wrong with it, baby, God, I wish more girls had it. Most of them spend the whole time trying to disappear." She tipped her head, warm, conspiratorial, the room narrowing to the two of them. "So. What were you wearing while he looked at you?"
 
-And there it was — the door, swung open and waiting, and the thing Vee had planned to walk straight past. She had meant to keep this part folded up. She had meant to say *he fitted the top* and move on to the silk, the color, the safe parts. But the question was so soft, and the booth was so close, and she had wanted — she realized she had wanted, the whole drive over, maybe for days — to tell someone. To tell *her*. The wanting got there before the plan did.
+And there it was — the door, swung open and waiting, and the thing Vee had planned to walk straight past. But the question was so soft, and the booth was so close, and she had wanted — she realized she had wanted, the whole drive over, maybe for days — to tell someone. To tell *her*. The wanting got there before the plan did.
 
 "Just—" her voice came out smaller, and higher, and she heard it go and couldn't stop it, dropping down into something hushed, leaning across the table the way you lean to give up a secret "—you know. To fit it right he had to — he needed the real measurements, the actual ones, so it would sit the way it's supposed to, so—"
 

@@ -2531,6 +2531,13 @@ text = "Randi listened the way she listened, which was completely — chin on he
 note = "How It's Done — the instructive-simile grammar ('the way you X') is the chapter's subject: the narrator instructs the reader in how things are done while Randi instructs Vee, converging at :96 'it's just how it's done'. Measured 2.5/1k vs 1.6/1k book mean; high-normal, not an outlier. Author ruling 2026-08-06."
 
 [[ok]]
+fp   = "7ad19475c7d5"
+rule = "the-way"
+file = "scenes/how-its-done.md"
+text = "She was rolling in it now, telling it the way you tell the best thing, slowing down on the good part."
+note = "Re-armed by the approved C6 trim (2026-11-29); the sentence's 'the way' was previously accepted"
+
+[[ok]]
 fp   = "84713a837796"
 rule = "the-way"
 file = "scenes/how-its-done.md"

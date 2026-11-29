@@ -304,3 +304,16 @@ Cross-chapter copies of the Randi–Vee meal narration, ruled item by item (`aud
 Groups R and C (verbal habits, intended callbacks), 2026-11-22/23:
 - **29:** "'Mm,' Randi said, settling in" (`:269`, "warm" cut).
 - **32:** Cassie's "Walk me through this" becomes "Explain this to me." (`:163`); Cassie does not echo Randi.
+
+## Structural C6 trims: retold event summary — 2026-11-29
+
+Vol 1 structural re-run on the new diagnose prompt (opus-5-5, sol; `audits/structural/vol1/consensus.md` C1): both mark this chapter DRAG heavy for retelling. Sol: "Preserve the contrast between audiences, but reduce the amount of event summary required before reaching what changes in the telling." The Cassie/Randi contrast is fundamental (author, 2026-11-29); cut only the replayed facts, never the listeners' reactions or Vee's exposures. Author-approved cuts (line numbers from the text before these cuts):
+
+- `:49` the shirt-tag search ("There's no tag in it… Filed it under weird things about him."), which replayed `two-towels.md:121–127`. Cassie's deduction and `:55` stay.
+- `:65` "I noticed and I didn't — I just filed it away. And then later I understood why." It contradicted `a-round.md:19`, where she understands at once. "Oh, Vee" stays.
+- `:270` "so he turned everything up before I came so I wouldn't be". "He had the house warm for me" stays: it sets up the caught lie at `:302`.
+- `:272` ends at "slowing down on the good part." The italic *I was fine…* and "turning it over so it caught the light" are cut. The line is spoken at `:270` and Randi quotes it back at `:280`.
+- `:282` "She had meant to keep this part folded up. She had meant to say *he fitted the top*… the safe parts." It restated `:263`.
+- `:53–73` trimmed (option 2b, then partly restored by author ruling the same day): cut the silk on the table, "in the corner", Cassie's "What?", "The house… too warm when I walked in" and the radiator look. The riser stays, because "On a box" and "I was on a box" pay it off. **Restored** once three re-runs showed the drag ratings moving within run-to-run noise (ch15's unchanged text went from "some" to "heavy" between two runs): the quiet after the shirt ending "she'd decided it was a riddle and stopped looking" (Vee recognizing her own habit of filing things and not looking); Cassie's "when the quiet had gone on a beat too long"; and "Standing there… He thought of it then." (Vee dwelling on his forethought). Standard: structure-level drag never justifies losing a fact or characterization.
+
+**Left standing:** the bra-too comedy (`:77–87`); "He asked" (`:89–99`); the box, the rain and "I let him look"; "May I look", "worth it" and "Like I was supposed to be there" (`:123–151`), which Randi's pedestal at `:318–330` needs for its contrast; the gay question and the grinding (`:161–193`); the Randi half's drive and booth setup.

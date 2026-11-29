@@ -24,7 +24,33 @@ Across the room Theo lifted a hand at her, tray balanced, and she lifted hers ba
 
 "He's a powerlifter. An actual one." Vee shrugged like it was nothing, and it was not nothing. "You don't expect it off a man who does math for a living. Then again, I'd just spent a whole mountain climbing up behind him, so I'd had the time to believe it."
 
-Meg, who followed the Pace situation in installments like her shows, pointed the fork at Vee now. "Okay, but the shirt. You have to tell the shirt. You keep getting to it and going soft and skipping the middle."
+Her phone buzzed on the table, faceup, and her eyes were on it before she chose to look. His name. She read it, read it again, and the fry in her hand was just a thing in her hand now.
+
+Both of them were watching her face.
+
+"Oh, something happened," Kayla said, sitting up. "Look at her. What. What is it."
+
+"He's asking me to his house."
+
+A beat, and then the table came apart.
+
+"His house." Meg set her fork down. From Meg, that was an event.
+
+"When, is it a Saturday thing, is it a whole day, wait, you've never been there, you have never once been to his house—" Kayla had Vee by the arm and was going for the phone with her free hand. "Let me see it. What does it actually say."
+
+"I've never been." Vee held the phone out of reach. "This'd be the first time."
+
+"So what does it say?"
+
+"It says, would you come to my house Saturday. Two o'clock." She turned the phone over and back, as if the rest might have loaded. "That's it. That's the whole message."
+
+"That's not a message, that's a ransom note." Kayla was scandalized at a professional level. "What do you wear? What did he say to wear?"
+
+"He didn't say."
+
+"He didn't say what to wear. He's not even telling you what to put on to come to his house."
+
+Meg, who followed the Pace situation in installments like her shows, pointed the fork at Vee now. "Back up. Before his house, you have to tell the shirt. You keep getting to it and going soft and skipping the middle."
 
 The shirt. Vee felt the smile arrive before she'd cleared it.
 
@@ -67,32 +93,6 @@ Vee laughed, caught out. "Twelve." She hadn't even had to count, and that set th
 Meg smiled into her cheese, not unkindly. "Everybody's different at the start. I said it about Danny. Word for word, I think. He's different." She shrugged, a girl easy in her own thing. "Sometimes they even are."
 
 Vee let it go by. It didn't catch on anything.
-
-Her phone buzzed on the table, faceup, and her eyes were on it before she chose to look. His name. She read it, read it again, and the fry in her hand was just a thing in her hand now.
-
-Both of them were watching her face.
-
-"Oh, something happened," Kayla said, sitting up. "Look at her. What. What is it."
-
-"He's asking me to his house."
-
-A beat, and then the table came apart.
-
-"His house." Meg set her fork down. From Meg, that was an event.
-
-"When, is it a Saturday thing, is it a whole day, wait, you've never been there, you have never once been to his house—" Kayla had Vee by the arm and was going for the phone with her free hand. "Let me see it. What does it actually say."
-
-"I've never been." Vee held the phone out of reach. "This'd be the first time."
-
-"So what does it say?"
-
-"It says, would you come to my house Saturday. Two o'clock." She turned the phone over and back, as if the rest might have loaded. "That's it. That's the whole message."
-
-"That's not a message, that's a ransom note." Kayla was scandalized at a professional level. "What do you wear? What did he say to wear?"
-
-"He didn't say."
-
-"He didn't say what to wear. You've kissed the man one time and he's not even telling you what to put on to come to his house."
 
 "His house," Meg said, dry and delighted. "For what."
 

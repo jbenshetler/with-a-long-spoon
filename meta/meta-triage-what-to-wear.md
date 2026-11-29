@@ -77,3 +77,16 @@ evidence.**
   it on the page: "She could hear the story getting better in the telling
   and did not care" governs the whole session. Do not align the retelling
   with canon.
+
+## Structural C6: the invitation moved up — 2026-11-29
+
+The Vol 1 structural re-runs on the new diagnose prompt (opus-5-5, sol, muse-wonder) left this chapter the one still marked DRAG heavy (opus). Before the change, its middle replayed what the reader had seen: the rain, the shirt, the truck and the siren (`leave-no-trace.md:247–261`), and the kiss (ch8). His text arrived two-thirds of the way in, so the recap answered no question. Author-approved restructure (option 12b):
+
+- The phone buzzes straight after Vee's pride in his routine (`:19–25`, kept in place), so the text lands while they are talking about him.
+- The invitation block follows: the table coming apart, "ransom note", what to wear. Kayla's line drops "You've kissed the man one time and", so the one-kiss fact comes from Vee at "Once."
+- Meg's request then opens "Back up. Before his house, you have to tell the shirt." (was "Okay, but the shirt. You have to tell the shirt."). The shirt, the truck, the siren, "Once", "Twelve", "He asks me first" and Meg's "different at the start" now answer why the invitation is charged.
+- "His house," Meg said… "For what." through the close is unchanged.
+
+**Kept, author ruling:** `:19–25`, his doctorate, the six hours and the powerlifting. Ch8 has the facts in summary (`may-i-choose.md:93`, `:101`). What this chapter adds is Vee giving them "his voice for the last of it, flat and certain": his discipline, and her fondness and pride in front of her friends (sol's gate praised it).
+
+The existing Left-standing rulings (the summary telling at the shirt, the tree drift, both "for what" lines, the same-speaker tag) are unchanged.

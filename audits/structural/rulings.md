@@ -217,3 +217,24 @@ the target and finding id.*
   page at {{Remembrance}}, {{Portion}} and {{Colors}}; he pays a cost in Volume 1 and it
   rises in Volume 2. A reckoning in Vee's presence is unavailable by rule: no Pace POV
   with Vee present unless she is unconscious (`meta-craft-pace.md`, 2026-11-28).
+- **vol1 C6 (2026-11-28 consensus; C1 of the 2026-11-29 re-runs) — events retold to
+  Cassie and Randi:** designed (author ruling 2026-11-29). The Cassie/Randi contrast is
+  fundamental: what Vee gives each listener is the gauge of Randi's influence
+  (`meta-plan-satc-tracks.md:260`). Three re-runs on the new diagnose prompt rate it
+  moderate, and sol asks to keep the contrast: "How much of each retelling can be
+  omitted while preserving the crucial contrast between what Vee gives Cassie, what she
+  gives Randi, and what she keeps?" Standard: cut event summary only where it repeats a
+  fact and adds no characterization; structure-level drag never justifies losing a fact
+  or characterization. Passes under that standard: {{How It's Done}} (repeats cut, three
+  characterization beats restored) and {{What to Wear}} (the invitation moved up so the
+  recap answers "For what?"). Drag ratings moved within run-to-run noise: ch15's
+  unchanged text read "some" in one run and "heavy" in the next.
+- **vol1 C4 (2026-11-29 consensus) — the three brunches share one frame:** designed
+  (author ruling 2026-11-29). Randi going first is the renewable license
+  (`meta-plan-satc-tracks.md:212–226`): each story frames the disclosure it licenses.
+  {{Dear}}'s talker frames "I liked listening to him"; {{How It's Done}}'s scarf grants
+  permission to want and carries the band tell; {{Fed}}'s boy in a hurry sets up "He
+  wasn't in a hurry" and Randi's "running on fumes" leverage. None moves after Vee's
+  telling, and a gossip opener would not change the frame. Every story being a
+  disappointing man is the design (`fed.md:71`). The frame breaks in Volume 2, where
+  Randi "goes first until she doesn't need to" ({{The Practice Room}}) and Vee leads.
