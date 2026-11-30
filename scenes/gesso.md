@@ -250,7 +250,7 @@ The flush had gone down into the crewneck. Her mascara had run under one eye, he
 
 It was the best she could do. She very nearly looked like a girl who had gone to the ladies' room.
 
-Randi always knew, though. *All better?* she'd said once, so pleased to see her, before Vee had even sat back down. *Sticky fingers?* on the porch. And in the loft, with the check already on the table — *It's a good thing you got relief.* Vee had never once worked out how. Maybe she hadn't been all the way put back together, those other times. She had been careful this time, with what she had.
+Randi always knew, though. *All better?* she'd written once, and been gone before Vee could get back. *Sticky fingers?* on the porch. And in the loft, with the check already on the table — *It's a good thing you got relief.* Vee had never once worked out how. Maybe she hadn't been all the way put back together, those other times. She had been careful this time, with what she had.
 
 Randi would know anyway.
 

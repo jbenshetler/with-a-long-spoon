@@ -250,3 +250,36 @@ Cross-chapter copies of the Randi–Vee meal narration, ruled item by item (`aud
 - **:3** "in one of the tiered rooms" cut; **:13** "doing the thing he did before every class" cut, the road vehicle kept as "checking the road" (copies of `see-you-later.md:7`).
 - **:39** "with her attention coming on like a lamp" cut. **:85** "for a moment" cut.
 - Left standing: the cold tap (`:125`; the restroom staircase, One Bite turns it); the lighter second touch (`:135`; a recast was applied and reverted, author ruling).
+
+## Structural Vol 2 — the note ending — 2026-11-29
+
+Vols 1–2 C2 (four editors) and Vol 2 C5: {{The Practice Room}} and {{One Bite}} ran the
+same sequence: confession, Randi's story, bathroom, cold tap at the mirror, arch return
+line, goodbye kiss. Author ruling: loss allowed after approving the tradeoff. The close
+now differs in shape; {{One Bite}} keeps the bathroom, the sink and the return line.
+
+- **New close (`:125–137`).** The mirror stays; the cold tap is cut. Vee comes back to an
+  empty room: the heels gone with Randi, a page from Randi's class notebook on her chair
+  under a wintergreen Lifesaver, *"Ran out of time, babe. Wish we'd had a proper goodbye."*,
+  a heart drawn in one stroke, her name, and under that, smaller, *"P.S. All better?"* "Something caught in her throat,
+  absurdly, over a chair turned to face nobody." She hadn't known she was waiting for
+  "Randi's goodbye, the European one". The Pace-misattribution close stands.
+- **The note's wording (author).** *"All better?"* moves from Randi's mouth into the
+  note as a postscript: as the note's opening line it read flat on paper (no timing, no
+  look); a P.S. is the written form of the offhand line, and the question no one is there
+  to answer (2 praise kept; {{Gesso}} `:253` now
+  "she'd written once, and been gone before Vee could get back"). "I hope so" was
+  declined: it answers the question and shows too much of Randi. No "owe": she wishes for the proper goodbye (preferred
+  over missing it, or looking forward to it). "Babe" kept. *"Love you, gorgeous girl"*
+  in writing is saved for {{Fairytale}}; the spoken line is cut from this chapter.
+- **The Lifesaver** plants Volume Three (Vee's wintergreen roll, `clean-plate.md:53`;
+  the class handoffs, `coming-due.md:37`). Not lime: reserved. She pockets it; no taste,
+  which would spend {{One Bite}}'s glaze ending.
+- **The kiss is not inventoried.** Vee files it as "the European one" and does not go
+  over it; she is still in denial. The catch is "caught", not "went tight".
+- **Cut over praise (author: "I'm ok with the cuts").** The stairwell goodbye; the cold tap (supersedes its left-standing entry above); and the
+  Protected positive *"Vee's arms were slow coming down. She hadn't meant to hold on."*
+  (~13 praise), with the held-note simile. Not moved to {{One Bite}}: its ending is
+  already charged and stays as it is.
+- **Acks:** `x-not-y` on the mirror sentence and `there-was-were` on "until there was
+  none", re-armed by this edit.

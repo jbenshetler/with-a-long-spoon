@@ -55,7 +55,7 @@ Randi’s refusal of disgust is real friendship at full intensity. It is also pa
 - Randi never says *gross* about Vee — not even to deny it. Vee owns the word.
 - Randi prompts the gesso-taste question herself (walnut, parsley, grape… *what did he give you for the gesso?*) — she affirms and permits; she never corrects Vee or quotes her back to herself.
 - The phone: Vee forgets bag and phone in her haste (thought of, rushed past); Randi is still on the lit screen at the return. A lit screen is the only tell — never explained.
-- No more cold wrists at a restroom sink, and no third mirror vow: the ritual has run three times (Practice Room, {{Covering}}, the {{Gesso}} draft before 2026-10-15). The next broken promise takes another shape, or goes unsaid.
+- No more cold wrists at a restroom sink, and no third mirror vow: the ritual has run three times ({{One Bite}}, {{Covering}}, the {{Gesso}} draft before 2026-10-15). The next broken promise takes another shape, or goes unsaid.
 - The vow stays on the *sex brain / boyfriend* theory. The *don’t be weird about your best friend* frame is seeded only as self-teasing (*sex pervert*, *weirdo*) and is saved for the post-Spring-Break chapter.
 - Inversion stays off Vee’s page: Randi wants things as they were, and it shows only at the surface — warm, never back-foot, never inside her.
 

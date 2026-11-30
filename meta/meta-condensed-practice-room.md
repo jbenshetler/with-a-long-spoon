@@ -28,11 +28,11 @@ A soundproof music practice room — not the velvet booth. No staging, no waiter
 
 **Randi clocks when she left.**
 
-**On return: the close.** An arch look. *"All better?"* Deniable, hospitable, devastating. On first read: mild concern, solicitude. On reread: *did the condition get relieved, was it handled* — the practical question in a hospitable costume, and delivered the instant she sits it clocks the timing for free (*all better, already?*). Vee can confirm neither way; to deny it confirms it; to let it pass is to leave it on the table. She carries the unsettled note out of the room.
+**On return: the close.** The room is empty; the heels went with Randi. On her chair, a page from her class notebook held down by a single wintergreen Lifesaver: *"Ran out of time, babe. Wish we'd had a proper goodbye."* Under it a heart drawn in one stroke, her name, and smaller, *"P.S. All better?"* Two loaded phrases, both retrievable on reread: the postscript, the spoken line's offhand afterthought in written form, a question no one is there to answer; and "proper goodbye" (the kiss, and the finish). Randi lights the fire and withholds her half of the ritual. Vee pockets note and candy; something catches in her throat over the empty chair; she files the goodbye as "the European one" and puts the feeling down to no sleep and him. The Lifesaver plants Volume Three: Vee's own wintergreen roll and the class handoffs (`clean-plate.md:53`, `coming-due.md:37`). *"Love you, gorgeous girl"* in writing is saved for {{Fairytale}}.
 
 ## Departure / Physical Staircase
 
-Unlike the car-curb kiss in {{How It's Done}}, the music room has no audience risk — no window-scan possible on departure. Whatever the physical staircase delivers at the close happens in genuine privacy. Different texture: not the performance of deniability (the French-thing filing), but the simpler fact of two people leaving a sealed room.
+Unlike the car-curb kiss in {{How It's Done}}, the music room has no audience risk — no window-scan possible on departure. The physical staircase delivers nothing at the close: Randi leaves before Vee is back, and the goodbye kiss is the thing missing. Vee's filing stays in place (the French thing at {{How It's Done}}; "the European one" here).
 
 ## Pays Off
 
@@ -41,7 +41,7 @@ Unlike the car-curb kiss in {{How It's Done}}, the music room has no audience ri
 
 ## Plants
 
-Randi has now: (1) extracted that the swat excited Vee; (2) explicitly installed *spanking is better* as a named escalation; (3) witnessed physical arousal in retelling and its physical evidence; (4) filed the bathroom timing; (5) named it deniably on return. *"Sticky fingers?"* at the {{We Find Out}} debrief is collection on what was loaded here — Randi is not improvising, she is delivering.
+Randi has now: (1) extracted that the swat excited Vee; (2) explicitly installed *spanking is better* as a named escalation; (3) witnessed physical arousal in retelling and its physical evidence; (4) filed the bathroom timing; (5) named it deniably, in the note's "proper goodbye". *"Sticky fingers?"* at the {{We Find Out}} debrief is collection on what was loaded here — Randi is not improvising, she is delivering.
 
 ## Staircase Notes
 

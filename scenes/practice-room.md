@@ -122,20 +122,16 @@ The hall bathroom was a single room with a bolt, and the bolt was loud, and she 
 
 Her hand knew the way. It moved before she did. She caught it and put it flat against her own knee and held it there. Not here. Not over a story. To do that would be to say yes to it, and she would not say yes to it.
 
-She ran the cold tap and pressed her wrists under it and looked at the woman in the mirror, flushed to the throat, too bright in the eyes, not collected at all, and she stayed only as long as it took for the woman to pass for collected.
+She looked at the woman in the mirror, flushed to the throat, too bright in the eyes, not collected at all, and she stayed only as long as it took for the woman to pass for collected.
 
-When she came back Randi had her phone out and her bag already on her shoulder, and she looked up, so pleased to see her that Vee felt it land, warm all through.
+When she came back the practice room was empty. Randi's chair was still turned to face hers, and her eyes went to the carpet by its legs before she knew what she was looking for. The heels were gone. On the seat lay a page torn from Randi's class notebook, a single wintergreen Lifesaver set on it to hold it down.
 
-"All better?"
+*Ran out of time, babe. Wish we'd had a proper goodbye.*
 
-"Yeah." It came out too fast. "Sorry. Where were we."
+Under it, a heart drawn in one stroke, and her name, and under that, smaller: *P.S. All better?*
 
-But Randi had already let it go, was already on her feet, saying something easy about the time, about the people across campus she had to go be useful to, warm as anything, as if she'd meant nothing in the world by it. And Vee couldn't tell whether she had.
+Vee read it standing in the doorway, the quiet of the little room pressing at her ears, and then she read it again.
 
-They went out into the ordinary noise of the building, the bad fluorescent hum and somebody two doors down running scales, and at the top of the stairs Randi pulled her into the goodbye the way she always did, the long hug, the kiss easy on her mouth, then the lighter second touch after it, so worn-in now that Vee barely clocked it.
+She folded the page in half, and in half again, and put it in the pocket of her jeans with the Lifesaver. Something caught in her throat, absurdly, over a chair turned to face nobody. She hadn't known she was waiting for Randi's goodbye, the European one, until there was none.
 
-"Love you, gorgeous girl."
-
-Then she stepped back to the distance two people stand at, easy, already half-turned toward wherever she had to be.
-
-Vee's arms were slow coming down. She hadn't meant to hold on. She noticed it the way you notice a held note after the song has already moved on, and she let go. She'd hardly slept. She was still so full of him, of the whole weekend. She put it down to that.
+She'd hardly slept. She was still so full of him, of the whole weekend. She put it down to that.

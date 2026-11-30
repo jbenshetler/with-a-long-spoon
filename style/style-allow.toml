@@ -4561,6 +4561,13 @@ text = "She was still smiling, but something in her had gone very still and very
 note = "The cat-stillness simile: reader-protected (gpt-5.6-sol and gpt-5.6-terra both quoted it, both reported 'made my body tighten'). Parallelism of 'very still and very interested' is load-bearing — see meta-triage-practice-room.md. Author ruling 2026-08-09."
 
 [[ok]]
+fp   = "1f3cd95a8458"
+rule = "there-was-were"
+file = "scenes/practice-room.md"
+text = "She hadn't known she was waiting for Randi's goodbye, the European one, until there was none."
+note = "Practice Room note ending (author-approved 2026-11-29): 'until there was none'"
+
+[[ok]]
 fp   = "8e2448353630"
 rule = "there-was-were"
 file = "scenes/practice-room.md"
@@ -4573,6 +4580,13 @@ rule = "warm"
 file = "scenes/practice-room.md"
 text = "It went down through her like a swallow of something warm."
 note = "load-bearing warm — Randi's warmth swallowed; author 2026-07-28"
+
+[[ok]]
+fp   = "d11c6c414466"
+rule = "x-not-y"
+file = "scenes/practice-room.md"
+text = "She looked at the woman in the mirror, flushed to the throat, too bright in the eyes, not collected at all, and she stayed only as long as it took for the woman to pass for collected."
+note = "Practice Room note ending (author-approved 2026-11-29): mirror sentence kept from the cold-tap line"
 
 [[ok]]
 fp   = "1bfcc291121b"
