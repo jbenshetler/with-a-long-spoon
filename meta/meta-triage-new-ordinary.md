@@ -190,12 +190,12 @@ Design points, recorded so a later pass doesn't undo them:
   flagged as pre-spending her `:69` confession by eight lines. Author keep:
   hearing her say aloud what the reader already knows is its own kind of
   exposure.
-- **The confession's dialogue shape** (`:69`) — flagged as two statements of one
-  thing plus over-orderly syntax. Kept: *went stale / went to nothing / one day
-  last week it didn't smell like anything at all* are three stages of a process
-  and the third is **dated** — she noticed the day, which is the unbearable
-  part. Readers found the speech raw, not composed (sonnet-5 quoted "it went
-  stale, and then it went to nothing" as "raw, almost shameful").
+- **The confession's dialogue shape** (`:71`) — flagged as two statements of one
+  thing plus over-orderly syntax. Kept as a plain spoken sequence: *it went stale,
+  and I washed it, and it's smelled like nothing ever since.* The wash belongs to
+  {{Lesson}} (`lesson.md:247`, "fabric softener and no one"); this chapter is where
+  she asks him to put the smell back. Readers found the speech raw, not composed
+  (sonnet-5 quoted "it went stale" as "raw, almost shameful").
 - **"no dignity anywhere in any of it"** (`:31`, new prose) — kept, both against
   the intra-chapter pair with "one long undignified rush" ten lines later
   (reader-praised, protected) and against `still-life:103` (Volume Three; leave
@@ -220,3 +220,12 @@ The book was repeating "her palate woke up" in near-identical words across Book 
 
 ### Left standing — do not re-litigate
 - **:41** "a sound came out of her she could do nothing about" — a strong use (author), beside the deliberate "five nights coming out of her in one long undignified rush".
+
+## Structural Vol 2 — 2026-11-29
+
+- **The shirt washed twice** (Vol 2 C10). {{Lesson}} washes it before Oct 22;
+  `:71` had it washed "one day last week", in November. Author: she notices in
+  {{Lesson}} and gets it fixed here. `:71` → "I wore it every night I wasn't here and
+  it went stale, and I washed it, and it's smelled like nothing ever since." The
+  dated "one day back in October" was declined: it reads like a brief, not a lover
+  asking. Supersedes the three-stage keep above.

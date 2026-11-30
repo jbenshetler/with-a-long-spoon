@@ -155,3 +155,13 @@ double read all landed as designed across all four models.
   carry it in their ck-ch050 memory, and three volume records quote it. The objection
   (*"answer key"*, *"case file"*) comes from 3 gates, all Anthropic and all romance-graduate:
   opus and sonnet as ALMOST-STOPPED, and fable. Do not re-flag it on that complaint.
+
+## Structural Vol 2 — 2026-11-29
+
+- **Sheri's Randi aside** (`:91`, Vols 1–2 C5). Three editors merged encounters: "pale"
+  in {{Space}} (Oct 24) came before Sheri's November sighting, and "that brunette… the
+  sorority one" read as Vee. The outing moves to Sat Oct 17 (chronology, continuity
+  item 25), and `:91` → "That pale sorority chick you brought dancing back in October."
+  A pull at the straw. "Bet she's a lot." Sheri's own October phrase names the woman.
+  "Easy on the eye, I'll give her that" is cut: Sheri does not praise Randi; she is
+  attracted to Vee. "You met her?" stands, per the ruling above.

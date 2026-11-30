@@ -74,7 +74,7 @@ Randi winced — the wince of a friend hearing the worst available version — a
 
 Randi didn't say anything for a moment. She just held on.
 
-"There was a woman behind the bar," Vee said. "Older. Closing up. She set a glass of water in front of me and told me he was a good guy, and I gave her the same thing — *I don't need a man who gets all the girls home safe* — and she just kept stacking her glasses. And then she said the girls weren't looking at *him*. They were looking at my chair. They were jealous of *me*. And I'd spent the whole night —"
+"There was a woman behind the bar," Vee said. "Older. Closing up. She set a glass of water in front of me like I was the last drunk of the night and told me he was a good guy, the only one who didn't take advantage, practically, and I gave her the same thing — *I don't need a man who gets all the girls home safe* — and she just kept stacking her glasses. And then she said the girls weren't looking at *him*. Every woman in that place, Randi. They were looking at my *chair*. They were jealous of *me*. And I'd spent the whole night —"
 
 "— jealous of *them*," Randi finished, soft.
 

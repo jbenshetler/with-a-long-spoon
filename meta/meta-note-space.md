@@ -51,7 +51,6 @@ Randi gives everything, including the morning, and laundered counsel on top.
   first instance and the earlier, milder rung.
 - **Never inside Randi.** Her hand flat on the folded clothes, the glass stopped halfway
   while she watches his face, the voice going to *the place it went* — surface only.
-- **Open ruling, unresolved:** Randi says Vee *cried*, and {{Broken In}} has no crying
-  anywhere on the page. Either Randi is embellishing (in character, and she is reporting to
-  a man who was not there) or {{Broken In}} wants the beat. Not yet ruled; do not "fix"
-  either side without the author.
+- **"She cried" is Randi lying to Pace** (author ruling 2026-11-29): {{Broken In}} has no crying
+  anywhere on the page, and none is to be added. Randi is reporting to a man who was not there.
+  Do not add the beat to {{Broken In}} or cut it from here.

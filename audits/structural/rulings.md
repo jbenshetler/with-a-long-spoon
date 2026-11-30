@@ -284,3 +284,36 @@ the target and finding id.*
   her arrival lands ("Watching the trap close from inside Vee's head is a completely
   different kind of thriller"). Muse's own question names the design: Vee is "chosen
   before she chooses."
+
+## Volume 2
+
+Run 2026-11-29: `vol2/` (Vol 2 alone, 12 shared findings) and `vol1-2/` (Vols 1–2,
+Vol 2 judged, 9 shared findings); editors claude-opus-5-5, gpt-5.6-sol, muse-wonder,
+gemini-4-neon.
+
+- **vol2 C10 — the shirt washed twice:** slip, fixed (author ruling 2026-11-29). She
+  washes it in {{Lesson}}; {{The New Ordinary}} is where she asks him to put the smell
+  back (`new-ordinary.md:71`).
+- **vol2 C7 / vol1-2 C7 — the bartender retell:** designed, made more of a tell. Two
+  girlfriends, both given to hyperbole, telling a heartbreak dramatically
+  (`broken-in.md:77`; `meta-triage-broken-in.md`).
+- **vol2 C7 / vol1-2 C7 — "She cried":** designed. Randi is lying to Pace
+  (`meta-note-space.md`).
+- **vol2 C11 / vol1-2 C3 — {{The Outlier}} undated opening:** fixed; panel one is Mon
+  Nov 2 (stats is 11 MWF). The Sunday-sleep and class-hour items are not slips. The
+  group project stays a container.
+- **vol2 C8 — Pace hears at the Rusty Nail, not at Chili's:** canon clarified, no prose
+  change. Cacophony, not volume: one band is a single stream; screens, overhead music
+  and every booth talking is not (`meta-arch-pace.md`, The Acoustic Deficit).
+- **vol1-2 C5 — Sheri's timeline:** fixed. The outing moves to Sat Oct 17, before the
+  {{Lesson}} fight; `the-usual.md:91` names Randi by Sheri's own October phrase, and
+  Sheri does not praise Randi.
+- **vol2 C9 / vol1-2 C8 — the New Year's chapters:** designed; kept. The author loves
+  the whipsaw into Randi not knowing what happened with Vee, then the triptych; capture
+  readers score them highly. Prior rulings are open to reconsideration, but the bar is
+  high.
+- **Already ruled, recorded:** the cut-off declaration (vol2 C1, vol1-2 C1); Daphne
+  arriving late (vol2 C2, vol1-2 C4); Cassie passive (vol2 C4, vol1-2 C9); the cold-tap
+  staircase (vol2 C5); Randi's multiple motives (vol2 C6); the cruiser (vol2 C12); the
+  forged text deferred to the {{Gesso}} reveal (vol1-2 C6).
+- **Open:** vol2 C3 (the mid-volume plateau) and vol1-2 C2 (the confession repeat).

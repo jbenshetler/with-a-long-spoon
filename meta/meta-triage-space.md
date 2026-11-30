@@ -234,3 +234,11 @@ fact from the other side, filed by Vee as friendship.
 - The close was recast on **2026-10-03** after it was found to reproduce six
   elements of {{Tannin}}'s closing sequence; `meta-note-tannin.md` owns that
   ruling and that close. Not revisited this pass.
+
+## Structural Vol 2 — 2026-11-29
+
+- **Left standing: "She was a wreck. She cried."** (`:43`). Structural editors (Vol 2
+  C7) and two cold readers note that {{Broken In}} shows no crying. Author ruling: Randi
+  is lying to Pace. No beat is added to {{Broken In}} and the line stays. Sonnet's cold
+  read already takes it this way ("She edits Vee's morning for him",
+  `reviews/cold-read/claude-sonnet-5-5/space.md:7`).

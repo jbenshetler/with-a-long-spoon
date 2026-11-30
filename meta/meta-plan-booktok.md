@@ -310,7 +310,8 @@ Four worked clips, each a different job (b-roll + text overlay, no bodies — §
    (eyes on the shirt, not on him; the ask comes out "small and she couldn't help it").
    Ends on his agreement so the beat **resolves** instead of hanging on her request.
    > She kept her eyes on the shirt and not on him. "It stopped smelling like you. I
-   > wore it every night I wasn't here and it went to nothing, so I washed it." It came
+   > wore it every night I wasn't here and it went stale, and I washed it, and it's
+   > smelled like nothing ever since." It came
    > out small and she couldn't help it. "I need you to wear it for me. The whole
    > weekend. And give it back Sunday so it smells like you again."
    > "All weekend," he said. He pulled it on right then, over the shirt he already wore.

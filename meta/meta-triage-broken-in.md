@@ -312,3 +312,14 @@ Cross-chapter copies of the Randi–Vee meal narration, ruled item by item (`aud
 
 Groups R and C (verbal habits, intended callbacks), 2026-11-22/23:
 - **42:** "You sleep," cut (`:99`); "Tomorrow night" already gives her the night. My Friend Randi keeps the sleep advice.
+
+## Structural Vol 2 — 2026-11-29
+
+- **The bartender retell differs from {{Lesson}} on purpose** (Vol 2 C7, Vols 1–2 C7).
+  In {{Lesson}} Vee pulls the vindication out of the bartender with questions; at `:77`
+  she tells Randi it was handed to her. Author: two girlfriends, both given to
+  hyperbole, telling a heartbreak dramatically. The difference is made more of a tell
+  rather than reconciled: "like I was the last drunk of the night", "the only one who
+  didn't take advantage, practically", "Every woman in that place, Randi", "my
+  *chair*". Randi's wince at `:69` already marks the worst available version. Do not
+  reconcile the hard facts.

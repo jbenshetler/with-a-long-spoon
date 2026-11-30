@@ -68,7 +68,7 @@ He took it and looked at it, and something moved across his face. A puzzlement f
 
 He looked up at her.
 
-"I had to wash it." It came out small and she couldn't help it. She kept her eyes on the shirt and not on him. "It stopped smelling like you. I wore it every night I wasn't here and it went stale, and then it went to nothing, and one day last week it didn't smell like anything at all, so I washed it." The rest of it came fast then, shoved out all at once to be done with it. "I need you to wear it for me. The whole weekend. And give it back to me Sunday so it smells like you again."
+"I had to wash it." It came out small and she couldn't help it. She kept her eyes on the shirt and not on him. "It stopped smelling like you. I wore it every night I wasn't here and it went stale, and I washed it, and it's smelled like nothing ever since." The rest of it came fast then, shoved out all at once to be done with it. "I need you to wear it for me. The whole weekend. And give it back to me Sunday so it smells like you again."
 
 For a second he didn't say anything, and she made herself look up. His face had come open, the puzzlement gone and the hurt gone, and in their place the warm slow smile she only ever got a few of, the one that seemed to cost him something, that he didn't hand around. He had heard all of it. He had heard exactly how many of her nights had been spent breathing a dying shirt, and not one part of it embarrassed him on her behalf and not one part of it was going to be turned into a thing she had to defend.
 
