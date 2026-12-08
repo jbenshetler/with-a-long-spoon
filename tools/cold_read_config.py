@@ -103,18 +103,32 @@ def openrouter_routing(model_id: str | None = None) -> dict[str, Any]:
     `[readers."<id>"]` block: the filter protects against *third-party
     resellers* serving an open-weight model at reduced precision, which is
     not a risk that exists for a first-party proprietary model with a single
-    vendor. An empty list disables the filter for that reader.
+    vendor. An empty list disables the filter for that reader. A reader may
+    also pin specific endpoints with `provider_order` (+ optional
+    `allow_fallbacks`, default False); this is how a first-party-only pin
+    makes an empty `quantizations` safe.
 
     Passing no `model_id` returns the bare floor."""
     block = dict(load_config().get("openrouter", {}))
     block.pop("policy", None)
     if model_id:
-        override = reader_settings(model_id).get("quantizations")
+        settings = reader_settings(model_id)
+        override = settings.get("quantizations")
         if override is not None:
             if override:
                 block["quantizations"] = list(override)
             else:
                 block.pop("quantizations", None)
+        # A reader may pin specific OpenRouter endpoint(s) by tag (e.g.
+        # "amazon-bedrock/global"). `provider_order` maps to OpenRouter's
+        # `order`; `allow_fallbacks` defaults False so a pin is HARD — if the
+        # pinned endpoint is unavailable the call fails rather than silently
+        # routing to an unpinned (and, when the quant floor is lifted,
+        # lower-precision) reseller.
+        order = settings.get("provider_order")
+        if order:
+            block["order"] = list(order)
+            block["allow_fallbacks"] = bool(settings.get("allow_fallbacks", False))
     return block
 
 

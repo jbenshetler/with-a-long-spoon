@@ -105,7 +105,9 @@ models = [
 # gemini-4-carbon added 2026-11-11 (author request): paid OpenRouter lane, first run fsog-refugee Vol 1.
 # kimi-k3.1-pro added 2026-11-13 (author request): paid OpenRouter lane, first run fsog-refugee Vol 1.
 # claude-fable-5-1 on demand 2026-11-21 (author ruling).
-available = ["muse-spark-1.3", "muse-wonder", "claude-opus-5-5", "gemini-4-carbon", "kimi-k3.1-pro", "gemini-4-hydrogen", "claude-fable-5-1"]
+# ergo-1.0 added 2026-12-08 (author request): on-demand trial, romance-graduate on
+# Vol 1 capture to assess read quality. Paid OpenRouter lane.
+available = ["muse-spark-1.3", "muse-wonder", "claude-opus-5-5", "gemini-4-carbon", "kimi-k3.1-pro", "gemini-4-hydrogen", "claude-fable-5-1", "ergo-1.0"]
 # THE DEFAULT LANES (author ruling 2026-11-21; supersedes the 2026-10-10 "Standing
 # TWO" persona default). A bare `capture_dag.py` run reads exactly these
 # (model:persona) pairs: every [capture].models reader as `default_persona`. Any other
@@ -316,6 +318,28 @@ vendor = "meta"
 provider_model = "meta/muse-wonder"
 # Added 2026-11-01 (author): diversity-slot fallback, used only when glm-5.3
 # fails. First-party Meta only, quantization unknown.
+quantizations = []
+
+[readers."ergo-1.0"]
+vendor = "amazon"
+provider_model = "amazon/ergo-1.0"
+# Added 2026-12-08 (author): Amazon Ergo, open-weight 1.1T MoE. On-demand capture
+# trial (romance-graduate, Vol 1). OpenRouter: PAID, author-authorized per run.
+#
+# PINNED to Amazon's first-party Bedrock global endpoint (author pref 2026-12-08):
+# amazon-bedrock/global, $1.0/M in, $3.0/M out (cache-read $0.03/M). The cheaper
+# OpenRouter listings ($0.765/$2.385 Chutes, Relace, InferenceNet, …) are
+# third-party resellers serving the open weights at mxfp4/fp4 (4-bit) — the
+# precision class that corrupted kimi-k3 mints 2026-09-17 — so they are excluded.
+#
+# quantizations=[] lifts the global fp8/bf16 floor FOR THIS READER: Bedrock reports
+# quantization "unknown", and pinning to the single first-party vendor removes the
+# third-party-reseller risk the floor guards (same rationale as the Gemini/Meta
+# first-party exemptions). The pin is HARD (allow_fallbacks=false): lifting the
+# floor AND allowing fallbacks would let a Bedrock outage route to a 4-bit reseller
+# silently, so a pinned-endpoint outage must fail the run instead.
+provider_order = ["amazon-bedrock/global"]
+allow_fallbacks = false
 quantizations = []
 
 [readers."qwen3.8-max-0902"]
