@@ -1,0 +1,40 @@
+*capture-dag-v3-grounded · gate ch031 · gpt-5.6-sol · queer-woman · prompt-sha 4dd55ee40bca · prose-sha 7ff71c113ef0 · dated · memory grounded: facts ck-ch030@consensus (audited, 3 non-fact sentence(s) dropped, 1 trimmed) · history ch001..ch030 · ledger no seed 540fd36aa247 · 2026-12-06*
+
+REACTION — Oh, Vee knows. Her mind does not know, because her mind is still standing at the locked door refusing to call this a yes, but her body has finally removed every available alibi. Pace is nowhere near the room. He is not touching her, watching her, leading her, or even sending words through a phone. A woman sits across from her and describes being spanked, and Vee gets wet enough to soak through. “Made by nothing but a woman talking in a chair” is the plainest truth the book has given her about her desire for Randi.
+
+And before any of that, Vee chooses Randi. That got me almost as hard as the practice room itself. Cassie has saved the seat; Randi arrives on the other side; Vee is literally between the friend who makes room for her and the woman who continually pulls her into secrecy. Then, for the first time, Vee is the one who touches Randi’s wrist, cuts her out of the afternoon, and takes her somewhere private because she needs to tell her everything. Randi does not manufacture that invitation. Vee wants her specifically, immediately, and alone. I loved the reversal of all those earlier afternoons, even as Cassie saying “see you in the room” to the side of Vee’s head made my heart sink. The displacement I have been afraid of is becoming muscle memory.
+
+The practice room itself frightened me: not muffled, gone. Of course Randi knows the perfect place where nothing can travel beyond them, and of course Vee experiences the privacy as intimacy rather than insulation. A room where people used to hook up, two chairs turned face-to-face, Randi watching her describe an erotic discovery she cannot yet name—Vee walks into the shape of a sexual encounter before either of them has to acknowledge one.
+
+And Randi knows instantly. The still interested cat, the precise separation of Vee’s playful swat from “his,” the wet hand—she finds the live wire in the story almost before Vee has admitted there was one. “Did you deserve it?” was extraordinarily hot and deeply manipulative, because it gives Vee an erotic moral structure for the sensation before Vee has found her own language. Randi makes her agree to deserving Pace’s hand and then rewards the agreement with that brightening smile. Vee’s body drinks the approval.
+
+But what Randi does next is appalling. This is the bench again. It is so transparently the bench that I felt almost nauseated: the slight, soft-spoken man nobody would pick out; the skirt up, panties down, counting aloud, humiliation, bucking, the hand slipping between. She is giving Vee her own most private appetite almost undisguised, except for the invented man who makes it safe to confess. Worse, she is using that disguised confession to supply Vee with a script for what Pace’s single smack could become. Randi is not merely hearing that Vee shares her appetite. She is teaching Vee how to imagine the rest of it while pretending to recount something another man did to her.
+
+And Vee is aroused by Randi telling it. Not merely by the scenario, not merely by the possibility of Pace doing it later. She is in a sealed room under Randi’s complete attention, feeling her body show through her shirt, understanding that the telling itself has become a repetition of the kitchen. “I wasn’t only telling it. She was doing it again. Here. Now. In a piano closet with Randi’s eyes on her.” Yes. Exactly. The erotic event is happening between the women even though its ostensible subject is Pace.
+
+That makes Vee stopping her own hand devastating. She believes touching herself would mean saying yes to “it,” but she has not yet separated the possible spanking from the woman whose voice made her wet. She is trying to withhold consent from a desire her body has already made specific, because acknowledging the physical fact would force her to ask what, or whom, she is saying yes to. I do not read that as coyness. It is terror at the edge of self-recognition.
+
+And then Randi is gone. I am suspicious as hell about where she went and what condition she was in when she left. She has just watched Vee’s nipples tighten, watched her flush, heard her flee to a locked bathroom after Randi described her own experience on Pace’s bench, and then takes the shoes and disappears without the kiss they ordinarily share. “All better?” is wickedly knowing. She understands exactly why Vee left. Whether she fled because she was aroused, because forty-five minutes really expired, because staying would have made her act, or because withholding the goodbye lets Vee feel its absence, I cannot tell yet. Probably more than one.
+
+Because Vee does feel it. She returns looking for Randi on the floor before she even knows what she expects to find, then aches over the chair facing nobody and finally understands she had been waiting for the kiss. Not merely accepting it, not explaining it after the fact: waiting for it. Calling it “the European one” is now such a painfully flimsy scrap of cover that I almost laughed. Switzerland has done heroic labor in this woman’s mind.
+
+And the outlier lecture is sitting over all of this like a verdict. The original orchestration was not the kind of bad point you can lift out and let the line continue untouched. It entered through the part that carries forward. It is in the dress, the shoes, the phone, the stories Randi tells, the meanings Vee assigns to Pace’s silence, and now the language Vee may use to understand an appetite that genuinely arose inside her own body. The desire is real. The corruption is in everything that comes after. That is exactly what I am terrified Vee will someday be unable to separate.
+
+GATE 31 — The Practice Room
+DECISION: CONTINUE
+CAPTURE: 10
+NEXT: 10
+HEAT: 3
+ROMANCE: 3
+ALMOST-STOPPED: “Sometimes it’s the mouse that roars.”
+WHY: Vee chose Randi, took her somewhere private, became visibly and undeniably aroused by her voice, and returned already waiting for their goodbye kiss. But Randi used a disguised account of the bench to give Vee a sexual script for her new appetite, inserting herself into another desire Vee had first discovered wholly on her own.
+
+LEDGER
++ SUSPICION: Randi did not leave only because her forty-five minutes ran out; watching Vee flee wet and flushed brought her too close to acting on what she wants.
++ LOVE: Vee finding Randi’s wrist with two fingers and choosing, for the first time, to take her somewhere private because Randi was the person she needed alone.
+~ F1.2 DEEPENED: Randi turns her own experience on the bench into an invented boyfriend’s story, giving Vee a ready-made script for her newly discovered appetite while hiding that the desire being passed between them belongs to both women.
+~ F3.2 DEEPENED: Randi has now put the bench into Vee’s imagination directly—skirt up, panties down, counting, bucking, and the hand slipping between—while keeping herself safely disguised as the woman another man did it to.
+~ F9.1 DEEPENED: With Cassie beside her and already making room, Vee turns away, takes Randi’s wrist, and leaves Cassie speaking to the side of her head; choosing Randi alone has become automatic.
+~ G9.2 DEEPENED: Randi rewrites her real experience with Pace on the bench as another invented lover, using a fictional man to confess her appetite and erotically instruct Vee without revealing the shared source.
+~ W15.2 DEEPENED: Vee is aroused to the point of soaking through by Randi talking alone, then returns to discover she had been actively waiting for Randi’s goodbye kiss; only the exhausted “European” explanation remains between her and recognition.
+~ W30.4 ANSWERED: Vee tells Randi that Pace’s playful smack went through her, and Randi immediately recognizes the appetite, draws out every bodily detail, and answers with a disguised account of her own spanking on the bench.

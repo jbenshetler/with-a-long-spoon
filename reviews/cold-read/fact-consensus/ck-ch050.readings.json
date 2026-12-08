@@ -1,252 +1,48 @@
 {
  "boundary": 50,
- "bundle_sha256": "e025a000088415daf08217f56f3b87eef17399e99aa18b00287b336508239bc0",
+ "bundle_sha256": "2cf7d0ec462ccd7f7999f253dfff2da353f47ad83563c447190ee916857b5c8f",
  "slots": {
   "anthropic": {
    "model": "claude-opus-5-5",
    "letter": "A",
-   "parsed": 75,
-   "verified": 75
+   "parsed": 59,
+   "verified": 59
   },
   "openai": {
    "model": "gpt-5.6-sol",
    "letter": "B",
-   "parsed": 89,
-   "verified": 87
+   "parsed": 87,
+   "verified": 75
   },
-  "google": {
-   "model": "gemini-4-argon",
+  "moonshot": {
+   "model": "kimi-k3.1-pro",
    "letter": "C",
-   "parsed": 35,
-   "verified": 35
+   "parsed": 85,
+   "verified": 85
   },
   "diversity": {
    "model": "glm-5.3",
    "letter": "D",
-   "parsed": 36,
-   "verified": 32
+   "parsed": 41,
+   "verified": 37
   }
  },
  "quorum": 2,
  "matcher": "claude-opus-5-5",
  "prompt_sha256": "4b1c7ed67154858e04341e773e997a9dc7448ad346d2f6fddb61a191e4946ded",
  "match_prompt_sha256": "14744a6c7649e473c2d7161d5a80ab04bc359470c46e2ccef8cbc9b41f39e2d6",
- "date": "2026-11-18",
+ "date": "2026-12-06",
  "admitted": [
   {
    "section": "IMPRESSION",
-   "key": "Vee",
-   "ch": 0,
-   "text": "Vee reads as newly voracious for pleasure, food, beauty, and attention after years of mistaking deprivation for virtue.",
-   "detail_quote": "She had spent the entire afternoon being seen at her most ashamed and had not, once, been found wanting.",
-   "support": [
-    "A1",
-    "B1",
-    "C11",
-    "D1"
-   ],
-   "opposes": []
-  },
-  {
-   "section": "IMPRESSION",
-   "key": "Vee's mother",
-   "ch": 0,
-   "text": "Vee's mother seems to be the source of the shaming voice Vee carries inside her.",
-   "detail_quote": "the word arriving whole and in her mother's voice before she had finished forming the picture",
-   "support": [
-    "A45",
-    "B43"
-   ],
-   "opposes": []
-  },
-  {
-   "section": "IMPRESSION",
-   "key": "Vee",
-   "ch": 0,
-   "text": "Vee reads as a quick, practiced explainer-away of Randi's kisses, which suggests there is something she needs to explain away.",
-   "detail_quote": "It's a French thing, she does the kiss-kiss, she's been everywhere, that's all it is, that's just how women like her say goodbye.",
-   "support": [
-    "A3",
-    "B6",
-    "C13"
-   ],
-   "opposes": []
-  },
-  {
-   "section": "IMPRESSION",
-   "key": "Vee",
-   "ch": 0,
-   "text": "The kiss in the foyer reads as Vee's body getting ahead of every explanation she has built.",
-   "detail_quote": "under all those framed faces Vee kissed her best friend until the thing in her chest had somewhere to go.",
-   "support": [
-    "A5",
-    "D2"
-   ],
-   "opposes": []
-  },
-  {
-   "section": "IMPRESSION",
-   "key": "Vee",
-   "ch": 0,
-   "text": "Vee reads as tender and discreet; she shields Randi from shame she did nothing to earn.",
-   "detail_quote": "She didn't look back at the point, and she didn't say the name",
-   "support": [
-    "A7",
-    "B8"
-   ],
-   "opposes": []
-  },
-  {
-   "section": "IMPRESSION",
-   "key": "Vee",
-   "ch": 0,
-   "text": "Her account of the reconciliation reads as smoothed over: a happy surface laid over the unsaid word.",
-   "detail_quote": "The same name he'd said behind her in December as she walked out his door — the one that hadn't been the word she'd come for then, and hadn't been enough.",
-   "support": [
-    "A10",
-    "B7",
-    "C14"
-   ],
-   "opposes": []
-  },
-  {
-   "section": "IMPRESSION",
-   "key": "Pace",
-   "ch": 0,
-   "text": "Pace reads as loving Vee already, with his refusal to say so rooted in old loss rather than lack of feeling.",
-   "detail_quote": "He had hurt her because he was afraid of how much she could hurt him.",
-   "support": [
-    "A12",
-    "B14",
-    "C3",
-    "D4"
-   ],
-   "opposes": []
-  },
-  {
-   "section": "IMPRESSION",
-   "key": "Pace",
-   "ch": 0,
-   "text": "Pace seems sincere about consent, repeatedly leaving choices open even when his desire is strong.",
-   "detail_quote": "She chooses it, Randi. Every step of it. Or it isn't anything.",
-   "support": [
-    "A13",
-    "B11",
-    "C1"
-   ],
-   "opposes": []
-  },
-  {
-   "section": "IMPRESSION",
-   "key": "Pace",
-   "ch": 0,
-   "text": "Pace reads as a man who sees Vee clearly and with real tenderness.",
-   "detail_quote": "she's the most alive person standing there, and it never once occurs to her.",
-   "support": [
-    "A15",
-    "B10",
-    "D3"
-   ],
-   "opposes": [
-    9
-   ]
-  },
-  {
-   "section": "IMPRESSION",
-   "key": "Pace",
-   "ch": 0,
-   "text": "reads as a reader of women — he watched Randi's face when he pointed at Vee, and the reader is invited to wonder how much of his tenderness is aimed observation",
-   "detail_quote": "You clever bastard — you had me picking women off a lawn in broad daylight, and I was delighted with myself the whole way.",
-   "support": [
-    "C2",
-    "D5"
-   ],
-   "opposes": [
-    8
-   ]
-  },
-  {
-   "section": "IMPRESSION",
-   "key": "Pace",
-   "ch": 0,
-   "text": "With Randi's distress he seems to settle for the easy explanation, which reads as a convenient blindness.",
-   "detail_quote": "He let it be hormones.",
-   "support": [
-    "A18",
-    "C4"
-   ],
-   "opposes": []
-  },
-  {
-   "section": "IMPRESSION",
-   "key": "Pace",
-   "ch": 0,
-   "text": "His withdrawal in loud places reads as sensory overwhelm, not coldness, though Vee took it for rejection.",
-   "detail_quote": "In a room like that I listen as hard as I know how and I still can't hear you.",
-   "support": [
-    "A19",
-    "B18"
-   ],
-   "opposes": []
-  },
-  {
-   "section": "IMPRESSION",
-   "key": "Daphne",
-   "ch": 0,
-   "text": "Daphne reads as the older figure entrusted with a child, and the arrangement looks troubling.",
-   "detail_quote": "But that was the arrangement: an older student, to help the child find his feet.",
-   "support": [
-    "A39",
-    "B39"
-   ],
-   "opposes": []
-  },
-  {
-   "section": "IMPRESSION",
-   "key": "Sheri",
-   "ch": 0,
-   "text": "Sheri reads as Pace's one unimpressed, plain-spoken friend, the one who asks nothing of him.",
-   "detail_quote": "She didn't want him, she wasn't impressed by him, and she'd say so to his face",
-   "support": [
-    "A36",
-    "B36",
-    "C17"
-   ],
-   "opposes": []
-  },
-  {
-   "section": "IMPRESSION",
-   "key": "Sheri",
-   "ch": 0,
-   "text": "She seems to see Pace's evasion more clearly than he does.",
-   "detail_quote": "Then not saying it matters more to you than having her.",
-   "support": [
-    "A37",
-    "B35",
-    "D13"
-   ],
-   "opposes": []
-  },
-  {
-   "section": "IMPRESSION",
    "key": "Randi",
    "ch": 0,
-   "text": "Randi reads as someone who survives by showing a flawless face and hiding the real self behind it.",
+   "text": "Randi seems to crave being known beneath her social face and fears the exposure that such knowing brings.",
    "detail_quote": "He could have the face. The face was very good. The one he had found was going back behind it, and she was not coming out again.",
    "support": [
-    "A20",
-    "C6"
-   ],
-   "opposes": []
-  },
-  {
-   "section": "IMPRESSION",
-   "key": "Randi",
-   "ch": 0,
-   "text": "Randi seems constrained by class and sorority respectability, with Brooke making explicit the social price of being seen as queer.",
-   "detail_quote": "You've got a position in this house, and you've got her. You need to choose.",
-   "support": [
-    "B27",
+    "A1",
+    "B23",
+    "C27",
     "D6"
    ],
    "opposes": []
@@ -255,11 +51,24 @@
    "section": "IMPRESSION",
    "key": "Randi",
    "ch": 0,
-   "text": "Her \"it's for the threesome\" framing seems to be a cover story for wanting Vee for herself.",
-   "detail_quote": "For the threesome. For when she's ready. Somebody has to get her used to my mouth.",
+   "text": "Her eating seems tightly policed, a hunger she keeps cut down to almost nothing.",
+   "detail_quote": "Randi ordered smoked salmon on a single slice of dark rye bread, no butter",
    "support": [
-    "A21",
-    "B21",
+    "A3",
+    "C35"
+   ],
+   "opposes": []
+  },
+  {
+   "section": "IMPRESSION",
+   "key": "Randi",
+   "ch": 0,
+   "text": "Randi reads as socially brilliant, able to steer attention while making the steering feel like warmth.",
+   "detail_quote": "She had made herself not a woman who hungered for another woman",
+   "support": [
+    "A5",
+    "B18",
+    "C32",
     "D7"
    ],
    "opposes": []
@@ -268,12 +77,12 @@
    "section": "IMPRESSION",
    "key": "Randi",
    "ch": 0,
-   "text": "Underneath the performance she seems to have fallen in love with Vee.",
-   "detail_quote": "She loved Vee and she had told her so, more than once.",
+   "text": "Randi reads as possessive enough to trespass into Pace's phone and counterfeit his voice.",
+   "detail_quote": "The way that dress hugs your tits makes me wish I was a dress.",
    "support": [
-    "A22",
-    "B20",
-    "C8"
+    "A6",
+    "B22",
+    "C33"
    ],
    "opposes": []
   },
@@ -281,13 +90,12 @@
    "section": "IMPRESSION",
    "key": "Randi",
    "ch": 0,
-   "text": "Randi reads as a gifted guide who loosens Vee's shame while also steering where it goes.",
-   "detail_quote": "Nothing.\" It came out thick. Then she laughed, wet, and the laugh nearly came off. \"I'm fine. It's hormones.",
+   "text": "Her love for Vee reads as involuntary and transformative, exceeding the original scheme.",
+   "detail_quote": "For the threesome. For when she's ready. Somebody has to get her used to my mouth.",
    "support": [
-    "A23",
-    "B23",
-    "C10",
-    "D9"
+    "A7",
+    "B19",
+    "C28"
    ],
    "opposes": []
   },
@@ -295,12 +103,25 @@
    "section": "IMPRESSION",
    "key": "Randi",
    "ch": 0,
-   "text": "She seems jealous of Vee's place with Pace and is quietly punishing him for it.",
-   "detail_quote": "She had come from Vee's table this morning to his, and told him, and watched him be glad.",
+   "text": "Randi seems jealous of Pace's access to Vee's body, sleep, secrets, and weekends.",
+   "detail_quote": "You've got her all weekend, every weekend, and you're in no hurry, and I can't think why you would be.",
    "support": [
-    "A25",
+    "A8",
+    "B21",
+    "C34"
+   ],
+   "opposes": []
+  },
+  {
+   "section": "IMPRESSION",
+   "key": "Randi",
+   "ch": 0,
+   "text": "Under the scheming she seems to truly love Vee, with no hidden motive in it for once.",
+   "detail_quote": "Two hours in a booth with that girl and I don't think about one other thing the whole time.",
+   "support": [
+    "A9",
     "B24",
-    "C9"
+    "C29"
    ],
    "opposes": []
   },
@@ -308,11 +129,25 @@
    "section": "IMPRESSION",
    "key": "Randi",
    "ch": 0,
-   "text": "Randi reads as deeply shaped by her parents' coldness and fraud, performing a safe heterosexual fairytale that leaves her untouched.",
-   "detail_quote": "This was the best the acceptable world could do for her.",
+   "text": "Randi seems unwilling to risk a direct confession when ambiguity lets her keep Vee close.",
+   "detail_quote": "She was not brave enough to lose her.",
    "support": [
-    "B28",
+    "A10",
+    "B25",
+    "C38",
     "D8"
+   ],
+   "opposes": []
+  },
+  {
+   "section": "IMPRESSION",
+   "key": "Randi",
+   "ch": 0,
+   "text": "Randi reads as exhilarated when Vee finally initiates their kiss, because it offers evidence Randi has long wanted.",
+   "detail_quote": "That girl had kissed her.",
+   "support": [
+    "B26",
+    "C40"
    ],
    "opposes": []
   },
@@ -320,12 +155,25 @@
    "section": "IMPRESSION",
    "key": "John",
    "ch": 0,
-   "text": "John reads as polished and accomplished but holding something back, a lover who never reaches Randi.",
+   "text": "John's confident assumption seems briefly restful to Randi after the labor of wanting what cannot be safely named.",
+   "detail_quote": "This was the best the acceptable world could do for her.",
+   "support": [
+    "B37",
+    "C37"
+   ],
+   "opposes": []
+  },
+  {
+   "section": "IMPRESSION",
+   "key": "John",
+   "ch": 0,
+   "text": "He seems to be the perfect, acceptable match, and that very safety leaves Randi empty.",
    "detail_quote": "This man had taken a beautiful woman to bed, brought her pleasure, but never found her underneath.",
    "support": [
-    "A44",
-    "B40",
-    "C20"
+    "A33",
+    "B36",
+    "C54",
+    "D18"
    ],
    "opposes": []
   },
@@ -333,25 +181,258 @@
    "section": "IMPRESSION",
    "key": "Brooke",
    "ch": 0,
-   "text": "Brooke reads as a warm but watchful authority who keeps track of everything in her house.",
-   "detail_quote": "Brooke was the chapter president and did not need to stand to stop someone in her own common room.",
+   "text": "Brooke reads as warm authority sharpened into social surveillance.",
+   "detail_quote": "The not-standing was the move; Brooke was the chapter president and did not need to stand to stop someone in her own common room.",
    "support": [
-    "A34",
-    "B33",
+    "A29",
+    "B31",
+    "C47"
+   ],
+   "opposes": []
+  },
+  {
+   "section": "IMPRESSION",
+   "key": "Brooke",
+   "ch": 0,
+   "text": "Her warmth seems to hide a real threat, an ultimatum about Randi's place in the house.",
+   "detail_quote": "You've got a position in this house, and you've got her. You need to choose.",
+   "support": [
+    "A30",
+    "C49",
     "D12"
    ],
    "opposes": []
   },
   {
    "section": "IMPRESSION",
-   "key": "Brooke",
+   "key": "Pace",
    "ch": 0,
-   "text": "Her warmth seems to wrap a real threat to Randi's standing.",
-   "detail_quote": "You've got a position in this house, and you've got her. You need to choose.",
+   "text": "He seems truly committed to consent, insisting that Vee choose every step for herself.",
+   "detail_quote": "She chooses it, Randi. Every step of it. Or it isn't anything.",
    "support": [
-    "A35",
-    "B34",
+    "A11",
+    "B9",
     "C16"
+   ],
+   "opposes": []
+  },
+  {
+   "section": "IMPRESSION",
+   "key": "Pace",
+   "ch": 0,
+   "text": "He reads as complicit in the deception, defending his silence toward Vee as a kind of gift.",
+   "detail_quote": "So you helped it along a little, and kept quiet, and let it prove in its own time or not at all.",
+   "support": [
+    "A12",
+    "B14",
+    "C17"
+   ],
+   "opposes": []
+  },
+  {
+   "section": "IMPRESSION",
+   "key": "Pace",
+   "ch": 0,
+   "text": "His tenderness has a voyeuristic hunger under it, a wish to watch Vee with Randi.",
+   "detail_quote": "He wanted to hear her. He wanted to be in the room.",
+   "support": [
+    "A13",
+    "C18",
+    "D2"
+   ],
+   "opposes": []
+  },
+  {
+   "section": "IMPRESSION",
+   "key": "Pace",
+   "ch": 0,
+   "text": "He seems not to see Randi's distress, accepting the easiest explanation she offers.",
+   "detail_quote": "He let that be girl things.",
+   "support": [
+    "A14",
+    "B13",
+    "C21"
+   ],
+   "opposes": []
+  },
+  {
+   "section": "IMPRESSION",
+   "key": "Pace",
+   "ch": 0,
+   "text": "He reads as a man punished early for his gifts, carrying an old wound from being cast out.",
+   "detail_quote": "That was the first year of my life I wasn't in the hall.",
+   "support": [
+    "A15",
+    "C25"
+   ],
+   "opposes": []
+  },
+  {
+   "section": "IMPRESSION",
+   "key": "Pace",
+   "ch": 0,
+   "text": "His refusal to say \"love\" seems to come from fear of being hurt, not from coldness.",
+   "detail_quote": "He had hurt her because he was afraid of how much she could hurt him.",
+   "support": [
+    "A16",
+    "B12",
+    "C19",
+    "D1"
+   ],
+   "opposes": []
+  },
+  {
+   "section": "IMPRESSION",
+   "key": "Daphne",
+   "ch": 0,
+   "text": "Daphne reads through Pace's memory as both cherished first refuge and the wound that taught him defensive silence.",
+   "detail_quote": "She had been his tutor, then his best friend, his first girlfriend, his first lover, his first love.",
+   "support": [
+    "B35",
+    "C55",
+    "D20"
+   ],
+   "opposes": []
+  },
+  {
+   "section": "IMPRESSION",
+   "key": "Pace",
+   "ch": 0,
+   "text": "Pace seems to make care material through food, warmth, clothing, furniture, and prepared space.",
+   "detail_quote": "He hadn't told her it didn't matter. He'd gone and made her a place instead.",
+   "support": [
+    "B10",
+    "C14"
+   ],
+   "opposes": []
+  },
+  {
+   "section": "IMPRESSION",
+   "key": "Vee",
+   "ch": 0,
+   "text": "Vee's return to Pace reads as a bodily reconciliation that restores warmth without resolving the missing word.",
+   "detail_quote": "tonight there was no room in her for wanting anything he hadn't given.",
+   "support": [
+    "B8",
+    "C13"
+   ],
+   "opposes": []
+  },
+  {
+   "section": "IMPRESSION",
+   "key": "Sheri",
+   "ch": 0,
+   "text": "She reads as the one friend who will tell Pace the hard truth to his face.",
+   "detail_quote": "Sheri wanted none of it. She didn't want him, she wasn't impressed by him, and she'd say so to his face; she just liked him and gave him hell.",
+   "support": [
+    "A31",
+    "B33",
+    "C50",
+    "D13"
+   ],
+   "opposes": []
+  },
+  {
+   "section": "IMPRESSION",
+   "key": "Vee",
+   "ch": 0,
+   "text": "She reads as someone who has been starved her whole life, of food and of more than food.",
+   "detail_quote": "It kept going down and down into something that had been empty a lot longer than since noon.",
+   "support": [
+    "A20",
+    "B1",
+    "C3",
+    "D3"
+   ],
+   "opposes": []
+  },
+  {
+   "section": "IMPRESSION",
+   "key": "Vee",
+   "ch": 0,
+   "text": "She seems trusting to the point of blindness about Randi, treating her as a gift.",
+   "detail_quote": "that she had never once in her life had a friend like this",
+   "support": [
+    "A21",
+    "C6"
+   ],
+   "opposes": []
+  },
+  {
+   "section": "IMPRESSION",
+   "key": "Vee",
+   "ch": 0,
+   "text": "Her insecurity seems to invent rivals when she has no real evidence of any.",
+   "detail_quote": "I built her on the nights I felt stupid for missing him this badly.",
+   "support": [
+    "A23",
+    "B7",
+    "C9"
+   ],
+   "opposes": []
+  },
+  {
+   "section": "IMPRESSION",
+   "key": "Vee",
+   "ch": 0,
+   "text": "Her own desire for Randi seems to rise and then get quickly turned away from.",
+   "detail_quote": "Vee kissed her best friend until the thing in her chest had somewhere to go.",
+   "support": [
+    "A24",
+    "B6",
+    "C5"
+   ],
+   "opposes": []
+  },
+  {
+   "section": "IMPRESSION",
+   "key": "Vee",
+   "ch": 0,
+   "text": "Vee reads as increasingly brave about displaying the body she was taught to hide.",
+   "detail_quote": "For once she was not the one being shown; she was the one showing, and she watched what it did to him.",
+   "support": [
+    "A25",
+    "B2",
+    "C7",
+    "D5"
+   ],
+   "opposes": []
+  },
+  {
+   "section": "IMPRESSION",
+   "key": "Vee",
+   "ch": 0,
+   "text": "Vee seems wounded less by any lack of care than by Pace's refusal to give their care a public name.",
+   "detail_quote": "Out there. What is this relationship? What am I to you out there?",
+   "support": [
+    "B4",
+    "C8"
+   ],
+   "opposes": []
+  },
+  {
+   "section": "IMPRESSION",
+   "key": "Vee",
+   "ch": 0,
+   "text": "Vee reads as loyal enough to protect Randi from a shame Randi does not know she witnessed.",
+   "detail_quote": "the kindest thing a friend could do was not make her carry it in front of anyone.",
+   "support": [
+    "B5",
+    "C10"
+   ],
+   "opposes": []
+  },
+  {
+   "section": "IMPRESSION",
+   "key": "Meg",
+   "ch": 0,
+   "text": "She seems patient and loving, missing Vee without holding it against her.",
+   "detail_quote": "Miss you, is all.",
+   "support": [
+    "A32",
+    "B38",
+    "C59",
+    "D15"
    ],
    "opposes": []
   },
@@ -359,12 +440,24 @@
    "section": "IMPRESSION",
    "key": "Cassie",
    "ch": 0,
-   "text": "Cassie reads as loyal and protective; she spends her strength quietly on Vee's behalf.",
-   "detail_quote": "The whole forty seconds Vee had spent being a student, Cassie had spent watching what the dress had done to her friend",
+   "text": "Cassie seems protective without demanding possession or disclosure.",
+   "detail_quote": "Cassie never asked — asking was for people who wanted the sad version to get bigger.",
    "support": [
-    "A30",
-    "B30",
-    "C15",
+    "A26",
+    "B29",
+    "C43"
+   ],
+   "opposes": []
+  },
+  {
+   "section": "IMPRESSION",
+   "key": "Cassie",
+   "ch": 0,
+   "text": "Cassie reads as Vee's least glamorous but most reliable witness, attentive to the friend rather than the spectacle.",
+   "detail_quote": "Cassie had spent watching what the dress had done to her friend, because the friend was the only part of any of it Cassie had ever been able to see.",
+   "support": [
+    "B28",
+    "C45",
     "D10"
    ],
    "opposes": []
@@ -373,25 +466,24 @@
    "section": "IMPRESSION",
    "key": "Cassie",
    "ch": 0,
-   "text": "She seems to sense early that Vee is drifting away into Randi's orbit.",
-   "detail_quote": "the whole word, flat and finished, the word for a longer parting than a Wednesday.",
+   "text": "She seems to have watched Randi with suspicion from early on.",
+   "detail_quote": "Cassie was watching Randi thumb at her phone, her own pencil stopped in her hand.",
    "support": [
-    "A31",
-    "D11"
+    "A27",
+    "C44"
    ],
    "opposes": []
   },
   {
    "section": "IMPRESSION",
-   "key": "Meg",
+   "key": "Cassie",
    "ch": 0,
-   "text": "Meg reads as the steady, unhurried one among Vee's friends.",
-   "detail_quote": "Meg was the calm one, dark-haired and level, a girl who ate like she had all night and let a sentence finish before she picked it up.",
+   "text": "Cassie's blunt questions seem to expose gaps Vee's romantic narration would rather leave unnamed.",
+   "detail_quote": "Do you love him,\" she said, the same flat way she'd said the rest of it.",
    "support": [
-    "A42",
-    "B37",
-    "C18",
-    "D15"
+    "B30",
+    "C46",
+    "D11"
    ],
    "opposes": []
   },
@@ -399,25 +491,49 @@
    "section": "IMPRESSION",
    "key": "Kayla",
    "ch": 0,
-   "text": "Kayla reads as an exuberant, nonstop talker who is warm and nosy.",
-   "detail_quote": "Kayla let nothing finish. She was round-faced and blonde, a head of curls that moved when she did, and she was always moving",
+   "text": "reads as the outside of Vee's old life: noise and warmth and no idea that anything is wrong",
+   "detail_quote": "You love us,\" Kayla said. \"You just never see us.",
    "support": [
-    "A41",
-    "B38",
-    "C19",
+    "C60",
     "D14"
    ],
    "opposes": []
   },
   {
    "section": "IMPRESSION",
-   "key": "Theo",
+   "key": "Stephen",
    "ch": 0,
-   "text": "Theo seems a decent boy who took Vee's rejection gracefully.",
-   "detail_quote": "And I said let's be friends, and now we're friends, and he waves.",
+   "text": "reads as harmless witness to the office farce, an innocent audience Randi performed for",
+   "detail_quote": "Behind her, Stephen began to type, fast and loud",
    "support": [
-    "A43",
-    "B47"
+    "B39",
+    "D17"
+   ],
+   "opposes": []
+  },
+  {
+   "section": "IMPRESSION",
+   "key": "Vee's father",
+   "ch": 0,
+   "text": "He seems orderly and decent, a man who couldn't make sense of something like Pace.",
+   "detail_quote": "A boy doing a doctorate who does the right things with his daughter, that's something a father gets to be proud of.",
+   "support": [
+    "A35",
+    "B42",
+    "C57"
+   ],
+   "opposes": []
+  },
+  {
+   "section": "IMPRESSION",
+   "key": "Vee's mother",
+   "ch": 0,
+   "text": "Vee's mother reads as loving through vigilance while passing bodily shame into her daughter almost as a second voice.",
+   "detail_quote": "the second voice came, the one that lived in her mother's mouth and had moved into hers",
+   "support": [
+    "B41",
+    "C56",
+    "D19"
    ],
    "opposes": []
   },
@@ -425,26 +541,103 @@
    "section": "SYMBOL",
    "key": "ch1",
    "ch": 1,
-   "text": "The bench: the hidden apparatus of the game, patiently waiting for its next subject.",
+   "text": "the bench: a hidden appetite and truth disguised as respectable furniture",
    "detail_quote": "it would sit there in the middle of the room, full of what it was, doing what it would continue to do, waiting for the next time.",
    "support": [
-    "A47",
-    "B51",
-    "C21"
+    "A36",
+    "B45",
+    "C61"
    ],
    "opposes": []
   },
   {
    "section": "SYMBOL",
-   "key": "ch42",
-   "ch": 6,
-   "text": "The white-gold bracelet: a binding she never takes off and keeps out of her parents' sight.",
-   "detail_quote": "Randi felt her own bracelet, plain white gold, locked on her wrist, and kept it out of the light.",
+   "key": "ch1",
+   "ch": 1,
+   "text": "The thin apple slices: Randi rationing her own appetite and desires.",
+   "detail_quote": "a girl who had been portioning herself, weighing every want before she let herself have it",
    "support": [
-    "A50",
-    "B64",
-    "C27",
-    "D23"
+    "A37",
+    "B47",
+    "C62"
+   ],
+   "opposes": []
+  },
+  {
+   "section": "SYMBOL",
+   "key": "ch1",
+   "ch": 1,
+   "text": "the deadbolt: Randi's need to control access to the self Pace reaches",
+   "detail_quote": "she always locked it behind her, first thing, before anything else",
+   "support": [
+    "A38",
+    "B46",
+    "D27"
+   ],
+   "opposes": []
+  },
+  {
+   "section": "SYMBOL",
+   "key": "ch16",
+   "ch": 13,
+   "text": "error-correcting codes: the hope that repeated care can preserve a message words fail to carry",
+   "detail_quote": "Say it more than once so the noise can't kill it.",
+   "support": [
+    "A40",
+    "B54"
+   ],
+   "opposes": []
+  },
+  {
+   "section": "SYMBOL",
+   "key": "ch40",
+   "ch": 40,
+   "text": "The MIRA data point: hidden guilt that you only see if you know to look for it.",
+   "detail_quote": "the biggest one, off on its own in the white, easy to see if you knew to look for it, invisible if you didn't.",
+   "support": [
+    "A46",
+    "B61",
+    "C69",
+    "D29"
+   ],
+   "opposes": []
+  },
+  {
+   "section": "SYMBOL",
+   "key": "ch36",
+   "ch": 36,
+   "text": "The top bathroom drawer: reads as belonging offered through space rather than vows.",
+   "detail_quote": "He hadn't told her it didn't matter. He'd gone and made her a place instead.",
+   "support": [
+    "A44",
+    "B60",
+    "C64",
+    "D26"
+   ],
+   "opposes": []
+  },
+  {
+   "section": "SYMBOL",
+   "key": "ch39",
+   "ch": 39,
+   "text": "Vee's green panties in Randi's hand: Vee herself held between the two lovers without knowing it.",
+   "detail_quote": "The green was on the sheet where it had slid from her hand.",
+   "support": [
+    "A45",
+    "C66"
+   ],
+   "opposes": []
+  },
+  {
+   "section": "SYMBOL",
+   "key": "ch41",
+   "ch": 41,
+   "text": "the flannel's fading scent: the limit of objects as substitutes for an absent person",
+   "detail_quote": "It had promised him close and there was no one close.",
+   "support": [
+    "A47",
+    "B62",
+    "C65"
    ],
    "opposes": []
   },
@@ -452,220 +645,195 @@
    "section": "SYMBOL",
    "key": "ch20",
    "ch": 20,
-   "text": "Simpson's paradox: each pair in the triangle reads one way, while the whole tells a different truth.",
-   "detail_quote": "Each year on its own, the first man is the better hitter. Put the two years together and the second man is.",
+   "text": "the white-gold bracelet: a fixed, guarded history Randi carries through every role",
+   "detail_quote": "Randi felt her own bracelet, plain white gold, locked on her wrist, and kept it out of the light.",
    "support": [
-    "A53",
-    "C28"
+    "A48",
+    "B56",
+    "C71"
    ],
    "opposes": []
   },
   {
    "section": "SYMBOL",
-   "key": "ch33",
-   "ch": 33,
-   "text": "The bathroom drawer: Pace's wordless way of making room for Vee in place of a declaration.",
-   "detail_quote": "He'd given her the top one. The easy one. The one your hand goes to first.",
+   "key": "ch3",
+   "ch": 3,
+   "text": "the pointing game: desire made legible while still camouflaged as play",
+   "detail_quote": "I point. You pick.",
    "support": [
-    "A55",
-    "B63",
-    "D20"
-   ],
-   "opposes": []
-  },
-  {
-   "section": "SYMBOL",
-   "key": "ch16",
-   "ch": 16,
-   "text": "the green panties: Vee's offered appetite, later becoming the object through which Randi feels excluded and jealous",
-   "detail_quote": "the panties Vee had handed him the first night. Deep green satin with dark lace. Its edges dangled from her clenched hand.",
-   "support": [
-    "B58",
-    "C25"
-   ],
-   "opposes": []
-  },
-  {
-   "section": "SYMBOL",
-   "key": "ch37",
-   "ch": 10,
-   "text": "The flannel shirt: Vee rationing Pace's presence, a scent standing in for the word he won't say.",
-   "detail_quote": "It had promised him close and there was no one close.",
-   "support": [
-    "A57",
-    "B66",
-    "D19"
-   ],
-   "opposes": []
-  },
-  {
-   "section": "SYMBOL",
-   "key": "ch19",
-   "ch": 13,
-   "text": "the burgundy dress: Pace's ability to make Vee's hidden abundance publicly legible and unapologetic",
-   "detail_quote": "All of her was there, gathered up and set out like it had nothing to apologize for.",
-   "support": [
-    "B59",
-    "C23",
-    "D18"
-   ],
-   "opposes": []
-  },
-  {
-   "section": "SYMBOL",
-   "key": "ch45",
-   "ch": 24,
-   "text": "the borrowed black heels: Randi's authorship of Vee's reconciliation and the hidden erotic charge traveling with her advice",
-   "detail_quote": "Same feet, baby. Same size, same everything.",
-   "support": [
-    "B68",
-    "C24"
-   ],
-   "opposes": []
-  },
-  {
-   "section": "SYMBOL",
-   "key": "ch46",
-   "ch": 41,
-   "text": "the coat with nothing underneath: Vee's attempt to answer a crisis of language by making her body the entire declaration",
-   "detail_quote": "She had brought something he could not refuse.",
-   "support": [
-    "B69",
+    "B48",
     "D22"
+   ],
+   "opposes": []
+  },
+  {
+   "section": "SYMBOL",
+   "key": "ch13",
+   "ch": 13,
+   "text": "the burgundy dress: Pace's attention made wearable, shaped to Vee rather than to her fantasy of herself",
+   "detail_quote": "Everything she'd ever worn had been cut for no one in particular. This one had been cut to the actual shape of her, and to no one else's.",
+   "support": [
+    "B53",
+    "C63",
+    "D25"
+   ],
+   "opposes": []
+  },
+  {
+   "section": "SYMBOL",
+   "key": "ch7",
+   "ch": 7,
+   "text": "the pool: Vee's remembered self beyond judgment and the demands of being seen",
+   "detail_quote": "It never answered anything, the swimming. That was the whole use of it.",
+   "support": [
+    "B50",
+    "C70"
+   ],
+   "opposes": []
+  },
+  {
+   "section": "SYMBOL",
+   "key": "ch25",
+   "ch": 25,
+   "text": "the uncropped induction photograph: Vee's chosen public self, shared whole with Pace and edited for her parents",
+   "detail_quote": "Same picture, one house, and she was the one who had divided it.",
+   "support": [
+    "B57",
+    "C68"
    ],
    "opposes": []
   },
   {
    "section": "QUESTION",
    "key": "ch3",
-   "ch": 1,
-   "text": "Will Vee ever learn that she was chosen in a game Randi and Pace made together?",
-   "detail_quote": "She had made herself not a woman who hungered for another woman, which he could see was unsurvivable",
+   "ch": 3,
+   "text": "Will Vee find out that Randi and Pace chose her together, and how will she react?",
+   "detail_quote": "How are you going to tell her about us?",
    "support": [
-    "A75",
-    "B74",
-    "D25"
+    "A50",
+    "B66",
+    "C75",
+    "D30"
    ],
    "opposes": []
   },
   {
    "section": "QUESTION",
-   "key": "ch22",
-   "ch": 10,
-   "text": "What caused the scar on Pace's thigh?",
-   "detail_quote": "He kept it there under his, on the thing he wasn't going to tell her about yet",
+   "key": "ch26",
+   "ch": 26,
+   "text": "Will Vee discover that Randi, not Pace, wrote the dress text and deleted her replies?",
+   "detail_quote": "a man who'd written that alone in the dark with her picture in one hand",
    "support": [
-    "A70",
-    "B75",
-    "C29",
+    "A53",
+    "B70",
+    "C76"
+   ],
+   "opposes": []
+  },
+  {
+   "section": "QUESTION",
+   "key": "ch24",
+   "ch": 24,
+   "text": "What is the story behind Pace's scar?",
+   "detail_quote": "He did not take her hand away. He kept it there under his, on the thing he wasn't going to tell her about yet",
+   "support": [
+    "A52",
+    "C82",
     "D31"
    ],
    "opposes": []
   },
   {
    "section": "QUESTION",
-   "key": "ch1",
-   "ch": 1,
-   "text": "What happened with Daphne that taught Pace both to respect closed doors and to fear saying love?",
-   "detail_quote": "Daphne had built a door, once, and he had not respected it.",
-   "support": [
-    "B73",
-    "C30"
-   ],
-   "opposes": []
-  },
-  {
-   "section": "QUESTION",
-   "key": "ch33",
-   "ch": 33,
-   "text": "Will Pace ever give Vee the direct declaration he now knows she needs?",
-   "detail_quote": "He had believed keeping it unspoken would limit the hurt if she left.",
-   "support": [
-    "A63",
-    "B78",
-    "C35",
-    "D27"
-   ],
-   "opposes": []
-  },
-  {
-   "section": "QUESTION",
-   "key": "ch45",
-   "ch": 45,
-   "text": "Will Randi choose her place in the house or Vee?",
-   "detail_quote": "You've got a position in this house, and you've got her. You need to choose.",
-   "support": [
-    "A66",
-    "B81",
-    "C32",
-    "D29"
-   ],
-   "opposes": []
-  },
-  {
-   "section": "QUESTION",
-   "key": "ch44",
-   "ch": 35,
-   "text": "Will Randi come back to Pace after weeks of silence?",
-   "detail_quote": "He had not seen her since the November morning she came down his hall with Vee's green in her hand.",
-   "support": [
-    "A68",
-    "B79"
-   ],
-   "opposes": []
-  },
-  {
-   "section": "QUESTION",
    "key": "ch36",
-   "ch": 36,
-   "text": "Will Vee ever tell Randi that she recognized Miranda's name in the PPP records?",
-   "detail_quote": "she didn't tell Randi, then or after, what she'd seen.",
+   "ch": 24,
+   "text": "What drove Pace to refuse ever to return to his parents?",
+   "detail_quote": "There was no door left open for her to step through, and she felt, low and quick, that she had put her hand on something she wasn't meant to touch",
    "support": [
-    "A72",
-    "B80",
-    "D28"
-   ],
-   "opposes": []
-  },
-  {
-   "section": "QUESTION",
-   "key": "ch47",
-   "ch": 47,
-   "text": "What will Vee make of Pace's pleasure in her taste, and will she bring it to Randi?",
-   "detail_quote": "looking for something it did not name, and found — maybe — under the taste that was only him, a faint edge of sharp and salt",
-   "support": [
-    "A73",
-    "B83",
-    "C34"
-   ],
-   "opposes": []
-  },
-  {
-   "section": "QUESTION",
-   "key": "ch48",
-   "ch": 48,
-   "text": "What will happen when Pace and Randi meet at the same table in front of Vee's friends?",
-   "detail_quote": "Wednesday night. He's taking us all to dinner. Everybody. You two, Cassie, and Randi, Theo maybe.",
-   "support": [
-    "A65",
-    "B85",
-    "C33",
+    "A54",
+    "B69",
+    "C83",
     "D32"
    ],
    "opposes": []
   },
   {
    "section": "QUESTION",
-   "key": "ch45",
-   "ch": 45,
-   "text": "What meaning will Vee finally give the kiss she initiated with Randi?",
-   "detail_quote": "Vee kissed her best friend until the thing in her chest had somewhere to go.",
+   "key": "ch40",
+   "ch": 40,
+   "text": "Will Vee ever tell Randi what she saw about Randi's father?",
+   "detail_quote": "she didn't tell Randi, then or after, what she'd seen",
    "support": [
-    "B82",
-    "D30"
+    "A55",
+    "C84"
+   ],
+   "opposes": []
+  },
+  {
+   "section": "QUESTION",
+   "key": "ch48",
+   "ch": 29,
+   "text": "Will Randi come back to Pace after weeks of silence, and why did she pull away?",
+   "detail_quote": "She had not come out since, and she had not called.",
+   "support": [
+    "A56",
+    "B71",
+    "C78",
+    "D35"
+   ],
+   "opposes": []
+  },
+  {
+   "section": "QUESTION",
+   "key": "ch49",
+   "ch": 49,
+   "text": "Will Randi give up her place in the house or give up Vee after Brooke's ultimatum?",
+   "detail_quote": "Randi put the mug back in the cupboard, and went up the stairs, and shut her own door behind her.",
+   "support": [
+    "A57",
+    "B72",
+    "C80",
+    "D33"
+   ],
+   "opposes": []
+  },
+  {
+   "section": "QUESTION",
+   "key": "ch49",
+   "ch": 49,
+   "text": "What does Vee's lingering kiss mean, and will she admit what she feels for Randi?",
+   "detail_quote": "So she stayed, and Randi's breath stopped against her mouth",
+   "support": [
+    "A58",
+    "C81"
+   ],
+   "opposes": []
+  },
+  {
+   "section": "QUESTION",
+   "key": "ch50",
+   "ch": 42,
+   "text": "Was Pace about to say \"I love you,\" and will he ever finish saying it?",
+   "detail_quote": "I love how good we are together.",
+   "support": [
+    "A59",
+    "B73",
+    "C77"
+   ],
+   "opposes": []
+  },
+  {
+   "section": "QUESTION",
+   "key": "ch50",
+   "ch": 50,
+   "text": "Has Vee's bodily reconciliation with Pace healed their conflict or only postponed the demand for a name?",
+   "detail_quote": "tonight there was no room in her for wanting anything he hadn't given",
+   "support": [
+    "B74",
+    "D34"
    ],
    "opposes": []
   }
  ],
- "groups_raw": "A1 B1 C11 D1\nA45 B43\nA3 B6 C13\nA5 D2\nA7 B8\nA10 B7 C14\nA12 B14 C3 D4\nA13 B11 C1\nA15 B10 D3\nC2 D5\nA18 C4\nA19 B18\nA39 B39\nA36 B36 C17\nA37 B35 D13\nA20 C6\nB27 D6\nA21 B21 D7\nA22 B20 C8\nA23 B23 C10 D9\nA25 B24 C9\nB28 D8\nA44 B40 C20\nA34 B33 D12\nA35 B34 C16\nA30 B30 C15 D10\nA31 D11\nA42 B37 C18 D15\nA41 B38 C19 D14\nA43 B47\nOPPOSED A15 C2\nA47 B51 C21\nA50 B64 C27 D23\nA53 C28\nA55 B63 D20\nB58 C25\nA57 B66 D19\nB59 C23 D18\nB68 C24\nB69 D22\nA75 B74 D25\nA70 B75 C29 D31\nB73 C30\nA63 B78 C35 D27\nA66 B81 C32 D29\nA68 B79\nA72 B80 D28\nA73 B83 C34\nA65 B85 C33 D32\nB82 D30"
+ "groups_raw": "A1 B23 C27 D6\nA3 C35\nA5 B18 C32 D7\nA6 B22 C33\nA7 B19 C28\nA8 B21 C34\nA9 B24 C29\nA10 B25 C38 D8\nB26 C40\nB37 C37\nA33 B36 C54 D18\nA29 B31 C47\nA30 C49 D12\nA11 B9 C16\nA12 B14 C17\nA13 C18 D2\nA14 B13 C21\nA15 C25\nA16 B12 C19 D1\nB35 C55 D20\nB10 C14\nB8 C13\nA31 B33 C50 D13\nA20 B1 C3 D3\nA21 C6\nA23 B7 C9\nA24 B6 C5\nA25 B2 C7 D5\nB4 C8\nB5 C10\nA32 B38 C59 D15\nA26 B29 C43\nB28 C45 D10\nA27 C44\nB30 C46 D11\nC60 D14\nB39 D17\nA35 B42 C57\nB41 C56 D19\nA36 B45 C61\nA37 B47 C62\nA38 B46 D27\nA40 B54\nA46 B61 C69 D29\nA44 B60 C64 D26\nA45 C66\nA47 B62 C65\nA48 B56 C71\nB48 D22\nB53 C63 D25\nB50 C70\nB57 C68\nA50 B66 C75 D30\nA53 B70 C76\nA52 C82 D31\nA54 B69 C83 D32\nA55 C84\nA56 B71 C78 D35\nA57 B72 C80 D33\nA58 C81\nA59 B73 C77\nB74 D34"
 }

@@ -229,3 +229,12 @@ The book was repeating "her palate woke up" in near-identical words across Book 
   it went stale, and I washed it, and it's smelled like nothing ever since." The
   dated "one day back in October" was declined: it reads like a brief, not a lover
   asking. Supersedes the three-stage keep above.
+
+- **"It had been five nights" → "five days"** (`:9`, author ruling 2026-11-29). The
+  Thursday-to-Monday stay is four nights (`meta-note-four.md`), and the Monday-morning
+  sex is canon, so Vee leaves his bed Mon Nov 16: four nights apart (Mon–Thu), five
+  days, reunion Fri Nov 20. The re-date above counted the gap from Sun Nov 15; its
+  calendar stands, its count does not. The counted nights follow (author, 2026-12-01:
+  keep {{Four}}'s Monday morning as is): `:9` "Four nights. She'd lasted four.", `:11`
+  "as though four nights were nothing", `:41` "four nights coming out of her". Still
+  counted, still the point.

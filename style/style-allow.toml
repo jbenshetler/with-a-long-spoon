@@ -3833,6 +3833,13 @@ text = "He got all the way down her back with one hand, flat, taking his time ab
 note = "Author 2026-08-12 (line edit): literal spatial idiom ('all the way down her back'), not the filtered 'the way he…' construction the rule polices. False positive."
 
 [[ok]]
+fp   = "e76f186e8aba"
+rule = "there-was-were"
+file = "scenes/new-ordinary.md"
+text = "As though there were no hurry to any of it, as though four nights were nothing, as though she hadn't been counting them."
+note = "four nights (author-approved 2026-12-01): re-armed by the count change"
+
+[[ok]]
 fp   = "ce800c924767"
 rule = "unhurried"
 file = "scenes/new-ordinary.md"

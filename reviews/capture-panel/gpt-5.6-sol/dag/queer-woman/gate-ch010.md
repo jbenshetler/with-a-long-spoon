@@ -1,0 +1,47 @@
+*capture-dag-v3-grounded · gate ch010 · gpt-5.6-sol · queer-woman · prompt-sha 4dd55ee40bca · prose-sha 8729b33e970f · dated · memory grounded: facts none + raw ch001..ch009 · history ch001..ch009 · ledger no seed 0478b5bc0700 · 2026-12-06*
+
+REACTION — Oh, she called him back.
+
+That matters more to me than the undressing itself, though the undressing was very hot. Pace had already done the decent thing: handed her his only dry shirt, got out, turned his back, and stood in the rain so she could change unseen. He gave her privacy so completely that she had to actively revoke it. Vee looked at the shelter he had made for her and discovered that privacy was not what she wanted. *I want him in here with me. I want him to see me.* There is no ambiguity in that. No Randi interpreting her, no carefully timed withdrawal inviting a particular response, no question from Pace that her body answers before her mind. She knocks on the glass. She crooks her finger. She keeps his eyes on hers and opens every button herself.
+
+And I loved that her mother’s voice did not disappear. Vee does not become free because the shame suddenly stops speaking; she becomes free because she hears every filthy little inherited verdict and finds that the verdict is part of the heat now, not the authority. *Floozie* lands and her thighs press together. That is such a satisfying turn from the woman at Chi Latte who used the same word to close the picture of another woman’s body before she had to admit she was looking. Now she deliberately makes herself the woman the word was built to punish, and she wants Pace to witness it. That wanting is entirely hers.
+
+Pace’s stillness worked on me tremendously. The tiny change in his face when he realizes she has called him in to watch, his eyes following hers down only when she permits it, the slow return to her face—yes. He does not turn her gift into permission for the next thing. He lets looking be the whole act because that is what she offered. And then the moment she reaches for his hand, ready to begin more, and discovers he is shaking absolutely undid me. He has been so transfixed by what she gave him that he has apparently stopped registering his own cold. Vee changes the meaning of the touch immediately: not seduction now, warmth. She puts his hand under the flannel against her belly and takes care of him. That may be the first time their attention has felt fully reciprocal to me rather than Pace arranging a beautiful experience and Vee receiving it. She sees him. She interrupts her own momentum because his body matters too.
+
+The foot scene laid the ground for all of it perfectly. Vee’s shame prepares an entire catastrophe around the fact that her sock might be damp, and Pace simply treats her foot as a foot with a problem he knows how to solve. More importantly, he takes responsibility: he should have asked whether the boots fit. He does not make her ignorance cute, does not praise himself for rescuing her, does not let her conclude that pain is just the price of following him. He changes the lacing and keeps walking. The square of foam still holding at the end got me embarrassingly hard. His care remains on her body after he is gone.
+
+The cherry pit did the same thing at another scale. I felt Vee’s flash of humiliation because of course she hears a simple correction as evidence that everyone else received a manual she somehow missed. But Pace places his own pit beside hers. He gives her the rule without making her into the violation. *She had it and he hadn’t made her small to give it to her.* Yes. That is exactly what she has been starving for—not never being wrong, but being allowed to learn without wrongness becoming her identity.
+
+And the dress. I am now terribly invested in that russet silk dress, but I am also relieved he did not immediately offer to buy it, solve it, or turn her wanting into an occasion for his generosity. He sees the wanting and calls the dress beautiful. That is all. After so much of this book has involved people deciding what Vee wants and building the route toward it, his refusal to pick this desire up and carry it for her felt genuinely respectful. I am suspicious that the detail will return, obviously, but in the moment he lets her own the dress even if she cannot own the dress.
+
+The summit made me love Vee in a new way. Not because she conquered a mountain—although her proud little *Me* when she tells Cassie is becoming one of my favorite things—but because the world’s indifference gives her relief. She has spent so much of her life being looked at, evaluated, admitted, chosen. Up there, the valley swallows even Pace’s bright blue shirt and does not care about either of them. For one moment she is not the most or least anything in a room. She is simply a body that climbed and is hungry. Then Pace looks at her in front of all that beauty, lets her catch him, and turns away so the looking still belongs to her. That is romance to me.
+
+The food keeps getting to me too. Pace knows how to feed women, and I remain wary of what he makes that mean about his knowledge of them, but this time the hunger is earned in Vee’s own legs. She climbed. She needs. She eats because her body did work and asks to be answered. The sandwich is almost aggressively physical—the rye, mustard, meat, horseradish making her gasp—and she loves it. “The plain animal rightness of needing something and being handed it” is basically this entire book’s erotic theology, and I can see why it is so powerful for both Vee and Randi.
+
+The campus cop interruption frustrated me, but it did not feel like the book flinching from the moment. The moment happened. Vee chose exposure, Pace received it without taking more, and afterward she wanted to say something too large for her available language. The siren stole the sentence, not the turn in her. Still, I wanted that sentence. I want to know whether she was going to thank him, kiss him, tell him what she had wanted, or simply say his name in the voice Cassie uses at the end.
+
+And Cassie, again, understands the difference between being scandalized and being entrusted. Vee tells her everything with the pride intact: *I called him back. I did it on purpose. Me.* Cassie does not diminish it, tease it into heterosexual gossip, or make Vee justify herself. “Keep the shirt” is perfect. She recognizes the flannel as evidence of care and of Vee’s own audacity, and she lets it be both.
+
+I am euphoric for Vee, which is frightening because the concealed plan is now carrying even more weight. This day was real. Pace’s care was real. Her choice in the truck was gloriously real. And she still does not know that the friend who planted *ravish* in her imagination went home to this same man and demanded details about her. Vee has now handed Pace something intimate that she believes belongs only to the two of them. I need to know what he does when Randi asks.
+
+GATE 10 — Leave No Trace
+DECISION: CONTINUE
+CAPTURE: 10
+NEXT: 10
+HEAT: 3
+ROMANCE: 3
+ALMOST-STOPPED: none
+WHY: Vee actively called Pace back, asked with her body to be seen, and undressed under his gaze without surrendering authorship of a single beat. His restraint and her immediate care when she felt him shivering made their attention reciprocal at last—but now I desperately need to know whether this private gift stays hers.
+
+LEDGER
++ LOVE: Vee knocking on the rain-streaked window, crooking one finger, and choosing to become the girl her mother’s voice condemns because she wants Pace to see her.
++ LOVE: Pace placing his own cherry pit beside Vee’s, giving her the rule without making her small for not already knowing it.
++ WAITING: The russet silk dress Vee allowed herself to want, and whether anyone helps her reach it without taking ownership of the wanting.
+~ L4.1 DEEPENED: Vee climbs a mountain on her own legs, learns the trail’s rules without shame, and proudly brings Cassie another unguarded “Me.”
+~ L4.2 DEEPENED: Cassie receives Vee’s deliberate undressing without judgment or spectacle and understands that “Keep the shirt” is the only answer required.
+~ F4.3 SHIFTED: Vee can now separate wanting Pace from merely wanting to be chosen—she privately decides she wants him to see her and actively calls him back—but Randi’s “ravish” fantasy is still inside the desire she acts on.
+~ W4.5 DEEPENED: Vee has now created a profoundly intimate memory with Pace under the belief that it belongs only to them, making the concealed coordination with Randi even more capable of contaminating what was genuinely hers.
+~ F5.2 SHIFTED: Pace repeatedly notices the limits of his care—taking responsibility for the bad boots, correcting Vee without shaming her, and leaving her desire for the dress unsolved—yet he still has not confronted the hidden structure beneath their courtship.
+~ L8.1 DEEPENED: Vee again lets the thread go, this time by revoking the privacy Pace offered and choosing to be seen; his refusal to turn her exposure into permission for touch preserves the choice as hers.
+~ F8.2 DEEPENED: Vee no longer merely trusts that Pace’s care has no hidden bill; she gives him a deliberately intimate gift and keeps his flannel as proof of what she believes happened only between them.
+~ W9.4 SHIFTED: The most dangerous detail Randi could reveal now is not merely something about Pace, but knowledge of Vee’s private undressing in the truck—if Pace gives Randi this story, Vee may discover the entire configuration at once.
