@@ -1,0 +1,103 @@
+# Kernel
+
+Monday was the first of the nights she'd asked for. She came up from the laundry room with the basket on her hip, and the hall had the whole building's heat in it, the furnace running hard against the cold outside, the air close and dry. Sweatpants, clog slippers, a t-shirt, and she was too warm in all of it. The blue plastic basket was warm too, against her side, from the clothes packed underneath, and it smelled clean. Shirts on hangers lay across one half of it, his flannel on top. The detergent rode in a corner against the wool socks. The stats reading was on her desk, still shut.
+
+Two doors short of her own room she smelled popcorn. Butter and scorch, the microwave kind, coming out from under Meg's door into the heat of the hall, and behind the door a soundtrack, muffled, strings and voices she couldn't make out. Kayla's laugh went up over it. Meg's voice ran lower, under.
+
+Vee stopped, the basket on her hip, her free hand half raised.
+
+Move-in week, before classes had even started, boxes still taped in the corner of Meg's room and nobody owing anybody anything yet. September, Meg's laptop propped on the desk chair, the three of them crowded onto Meg's bed under the blanket Vee brought from her own. The last one, early in October: *Titanic*, and Kayla crying at the old couple in their bed with the water coming up, not at the end like everybody else, and Vee's phone face-up on her knee.
+
+She knocked.
+
+"Somebody's at your door!" Kayla said, much too loud, over the movie.
+
+The soundtrack stopped in the middle of a word. Then the door opened and it was Meg, in sleep pants and a sweatshirt, and when she saw who it was a smile came up on her slow, already half a joke. She took in the sweats and the clogs and the basket.
+
+"Cast out from Shangri-La?"
+
+Vee lifted the basket an inch. "Laundry."
+
+Behind Meg, Kayla came up onto her knees on the bed, both hands going. "*Here?* In the dryers that eat socks? Not at his place?"
+
+"We're not to the point of carrying my dirty undies out there."
+
+Kayla broke out laughing and fell over sideways into the pillows with it.
+
+"What are you watching?"
+
+"*Titanic*," Kayla said, from the pillows.
+
+"Again," said Meg.
+
+"Wanna join us?"
+
+Vee set the basket down just inside the door, the hangers across it, and climbed onto the bed between them, Kayla shifting one way and Meg the other until there was room for her. The bowl came to her. The popcorn had gone cool, and it was still good, and she ate a handful and then another. Meg reached past her and hit the spacebar, and the ship came back, lit up and listing, halfway into its night.
+
+In a slow stretch, with the band still playing on the tilted deck, Kayla's eyes went off the screen to the door and stopped.
+
+"Oh my God. Is that the shirt?"
+
+"That's the shirt."
+
+"Can I smell it?"
+
+"Go ahead."
+
+Kayla climbed off the end of the bed and lifted the hanger off the basket by its hook and put her nose down into the collar, eyes shut, serious about it. She opened them.
+
+"He smells kinda generic. I mean, clean, but nothing special." A beat. "To me."
+
+Meg didn't look away from the screen. "She just washed it."
+
+"Oh." Kayla hung it back on the basket with great care and squared it on its hook and gave it a small pat.
+
+Vee watched it settle there.
+
+Kayla came back and dropped onto the bed and slurped from her soda can. "I could watch this every week."
+
+"Vee's doing something more fun than *Titanic* for the third time," Meg told her.
+
+Kayla turned to Vee, all eyes. "So what do you and your boyfriend *do* every weekend?"
+
+Vee's hand stopped with the popcorn halfway up, something snagging under her ribs, and she was talking before it let go.
+
+"Movies? We'd have to get out of bed."
+
+Kayla shrieked. Meg laughed into her sleeve, and Vee laughed with them, pleased with herself.
+
+"He sits on the couch," she said, "and I lay my head in his lap—"
+
+Kayla was gone again, and she grabbed Meg by the arm and hauled her down into it until the two of them were shaking against the wall.
+
+"Face *up*!" Vee said. "Pervs." She waited them out. "He reads to me."
+
+Meg wiped her eyes. "What does he read?"
+
+"Last book was *Alice in Wonderland*."
+
+"That's so *sweet*," Kayla said.
+
+"He even does voices."
+
+They watched. The talk ran out somewhere, and the bowl went down to the hard kernels in the bottom, and the ship went on going down. When the water came up through the cabin floor around the old couple in their bed, holding on to each other, Kayla started crying right on time, and Meg passed her a tissue from the box on the comforter without taking her eyes off the screen. Vee watched Kayla instead of the old couple. Kayla cried with her whole face.
+
+By the time Jack slid away into the black water all three of them were crying, Kayla loudest, Meg with her jaw set hard.
+
+"I'm not crying," Meg said.
+
+Vee laughed, and it came out wet, and that set Kayla off worse. The credits came up over the music. Kayla reached for the tissue box and found it empty and got up, wailing, to hunt for more, and the bed came apart.
+
+Vee took up her basket. Kayla came back with a roll of toilet paper and her nose in a wad of it and hugged her one-armed around the hangers, hard.
+
+Meg leaned in the doorway. "Smell popcorn," she said. "Knock."
+
+"I will."
+
+The hall was still too hot. Her own room was dark and cold, the window at its two inches, Cassie asleep in the lower bunk with her face to the wall. Vee set the basket down by her desk and took the flannel off its hanger. It had cooled. She pulled her t-shirt off over her head, and her bra after it, and put the flannel on against her skin.
+
+It had gone soft past anything else she owned, worn thin at the elbows, and it moved over her breasts when she breathed, and in the cold room her nipples drew up tight under it. For a moment it was his bed and not the shirt: his arms around her from behind, his breath at the back of her neck, the whole warm weight of him. Then it was the shirt again. She did up two buttons and put her face down into the collar and breathed in. Fabric softener.
+
+She angled the lamp away from the bunks and opened the stats reading. Her face was still tight where the crying had dried.
+
+It was past two when she turned off the lamp.
