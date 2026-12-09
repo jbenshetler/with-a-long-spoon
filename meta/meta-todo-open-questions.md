@@ -716,3 +716,5 @@ Author ruling: rewrite the {{The Bench}}–{{Nachtmusik}} jacket in `meta-blurb.
 ## 55. "Sorority girl" in dialogue — editor review before Kindle (PENDING — 2026-11-24)
 
 Randi's pitch in `colors.md` says "a sorority girl." Author position: the term definitionally carries that she is an adult, as "girlfriend" does. Retail filters may still read "girl" as age-coded (`meta-blurb.md:214`). Leave it in until an experienced erotica editor reviews it, before the book is offered for sale on Kindle.
+
+Author position (2026-12-09): a scan for "girl" cannot be context-free. "Hot girl summer" and "Girl!" are false positives; "little girl" is a true one. "Sorority girl" denotes a sorority member, by definition in college and an adult. The age-coded sweep in `meta-plan-editorial-checklist.md` already excludes dialogue. The author keeps using the phrase in dialogue until the decision. Instances: `colors.md` (dialogue, ×9), `kernel.md` (Meg); in narration, `the-bench.md:153`.

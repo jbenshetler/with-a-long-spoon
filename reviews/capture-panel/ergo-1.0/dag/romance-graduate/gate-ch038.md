@@ -1,26 +1,30 @@
-*capture-dag-v3-grounded · gate ch038 · ergo-1.0 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 6a6aedf7c35c · dated · memory grounded: facts ck-ch030@consensus (audited, 3 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch037 · history ch001..ch037 · ledger no seed b4db7095760d · 2026-12-09*
+*capture-dag-v3-grounded · gate ch038 · ergo-1.0 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 7836f8087b8a · dated · memory grounded: facts ck-ch030@consensus (audited, 3 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch037 · history ch001..ch037 · ledger no seed b4db7095760d · 2026-12-09*
 
-This felt like opening a window. After all those rooms where somebody is watching, steering, or waiting to hear the report, Vee smells popcorn in a hot dorm hallway and knocks on a door just because she wants company. Meg’s “Smell popcorn. Knock.” got me. No lecture about how long she’s been gone, no bill for the weekend. Just: next time, do this. Kayla and Meg let her be bawdy and proud and completely ridiculous, and then she tells them he reads *Alice in Wonderland* aloud and does the voices. That may be the most romantic thing anybody has said in chapters. Her life with him has bedtime stories in it, not only the kind of weekends that leave her unable to sit still.
+REACTION — Oh, I liked this. After all that velvet-booth intensity, Vee gets a Monday with laundry soap and cold popcorn and her stats reading still shut, and nothing in it is a waiting room for either of them. She asked for these nights. That matters. She can want Pace desperately and still have a night whose shape is hers, and the sky does not fall.
 
-Kayla’s “boyfriend” snagged under my ribs too. Vee talks straight over it, and the room is laughing too hard to notice. She can let that word exist in a room full of girls, but she still hasn’t heard it from him. And she draws the line at carrying her dirty underwear out to his house while he has already given her the top drawer. Part of her is at home there; part of her is still a guest trying to behave correctly. That unevenness hurt more than another speech about being chosen would have.
+Meg and Kayla are such a relief. “Cast out from Shangri-La?”, the dirty-undies question, Vee’s appalled “Face *up*!”—they get to be funny and a little filthy without anybody turning the conversation into an extraction. Vee is proud of her weekends. She likes shocking them; she likes that Pace reads to her and does the voices. They don’t demand the unedited version or make her pay for having been absent. And Meg’s “Smell popcorn, knock” got me almost as much as Cassie’s quieter forms of care. There is a door here that opens without a hook hidden in it.
 
-I loved that she hasn’t simply moved her whole self into his house. Her laundry is still hers, her stats reading is still waiting, and her friends still know how to make room for her on a bed. Nothing here has to become a report for anybody. She gets to eat cold popcorn, cry at *Titanic*, and be the funny one without also being the fascinating one.
+Then Kayla says, “That’s your Pace face,” because Vee has just lit up over *Randi’s* name.
 
-And the washed flannel still working on her—that got me. Kayla smells fabric softener and calls it generic; Vee puts it on against her bare skin and for one breath has his arms around her anyway. Then it is cloth again, and she buttons it and opens the reading. The charge isn’t stored in some enchanted shirt. It’s in her. She can carry him and still come home, still have a cold room and a lamp burning at two in the morning and a self neither of them scheduled.
+That went straight through me. Vee isn’t only being steered toward Randi, and she isn’t only responding to being chosen by her. She is radiant about this woman. She says the name and her face changes before she can help it, and all she can do with Kayla’s recognition is stick out her tongue. Kayla can see it; Vee still can’t. Best friend, brunch, somebody fun—those are the containers she has, and they are getting less adequate by the week. It makes me more tender toward her and more afraid of what discovery will do to this particular happiness.
 
-My 1 a.m. text would be: *He reads Alice in Wonderland in voices, and Vee talked straight over the word “boyfriend.” Also the clean flannel still got me. I’m fine, just emotionally compromised by laundry.*
+The flannel undid me too. Kayla smells the collar and pronounces him generic—“To me”—and Meg, without even looking away from the movie, says, “She just washed it.” The whole history of that shirt is in those four words. Vee washed his smell away once and kept wearing it anyway. Now, for one second, the washed-soft cloth puts his sleeping arm back over her ribs, too heavy and completely welcome, and “she would never give it up” is doing about three things at once. The shirt. The weight of him. Him. Then it is fabric softener again, and she buttons it and opens the stats reading. That is attachment with nobody there to reward her for it.
+
+Even the crying fit works on me. Vee watches Kayla instead of the old couple, then ends up crying anyway; she wants the whole long thing, not merely the weekend voltage. And she doesn’t turn the evening into a phone call or a confession. She laughs until her face is wet, carries her laundry back, and works until past two. She has not vanished into either of them.
+
+This didn’t yank me forward with a hook, and the lower heat is real, but I don’t think it’s a stall. It gives me more to lose. I still need Randi’s head after that photograph, and the truth is getting heavier—but for one night Vee got to be a girl on a bed with her friends, not material.
 
 GATE 38 — Kernel
 DECISION: CONTINUE
-CAPTURE: 8
+CAPTURE: 7
 NEXT: 8
 HEAT: 1
 ROMANCE: 2
 ALMOST-STOPPED: none
-WHY: This gave Vee back a whole ordinary world—cold popcorn, bawdy friends, bedtime stories, stats at two—without making it feel like the consolation prize. The “boyfriend” snag and the clean shirt still conjuring him kept both the ache and the heat alive. I’m not restless yet, but I’m reading on.
+WHY: Vee gets an ordinary night with terms she asked for, friends who don’t extract anything, and a shirt that can still put Pace’s whole sleeping weight back over her ribs. Kayla’s “Pace face” made Randi’s place in Vee terrifyingly visible. I want the next chapter for the larger fuse, not because this one manufactured a cliffhanger.
 
 LEDGER
-~ L3.1 DEEPENED: Vee gets a whole ordinary world back: bawdy, proud, soppy about bedtime stories, crying at a movie, then alone with stats until two. She is so much more than the woman things happen to.
-~ F35.1 DEEPENED: “Boyfriend” catches under her ribs and she laughs straight over it. She has not made peace with the missing word; she has learned how to keep moving while it snags.
-~ L24.1 DEEPENED: *Alice in Wonderland*, the voices, and the soft old flannel made his care land in an ordinary, almost bedtime register. I love him more, which does not make his silence easier.
-~ W35.2 DEEPENED: Now I want Vee to bring that word to Pace himself—to ask what she is and let the answer exist in language, not only in drawers, weekends, and shirts.
++ LOVE: Meg and Kayla — cold popcorn, “Face up!”, and “Smell popcorn, knock”; their door opens without a hook in it, and they let Vee be funny, sexual, lovesick, tearful, and still one of them.
+~ L3.1 DEEPENED: The proud dirty joke, the wet laugh, and the two-in-the-morning stats reading keep Vee from disappearing into either romance; she is funny, ambitious, tender, and blind in one very specific place.
+~ W1.5 DEEPENED: Randi’s name now produces the same face Pace does. Kayla sees it; Vee answers with a stuck-out tongue, so the wanting is more visible without becoming any more sayable.
+~ F35.1 SHIFTED: Asking for Monday nights is a small ask with a real shape, and she keeps her friends and her work inside it. She is not only making peace with silence, though the larger missing word remains.

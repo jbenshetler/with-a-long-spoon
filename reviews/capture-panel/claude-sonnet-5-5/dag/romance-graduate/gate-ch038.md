@@ -1,29 +1,27 @@
-*capture-dag-v3-grounded · gate ch038 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 6a6aedf7c35c · dated · memory grounded: facts ck-ch030@consensus (audited, 3 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch037 · history ch001..ch037 · ledger no seed 907521f06c47 · 2026-12-09*
+*capture-dag-v3-grounded · gate ch038 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 7836f8087b8a · dated · memory grounded: facts ck-ch030@consensus (audited, 3 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch037 · history ch001..ch037 · ledger no seed 907521f06c47 · 2026-12-09*
 
 REACTION
 
-This is a very short, nearly static bridge, and it's the first chapter where Vee has no one touching her and no Randi on the page. I noticed.
+This is the second quiet chapter in a row, and it's a sweet one. It's also a pointed one. Vee carries her laundry down a hot hallway, smells popcorn, and almost doesn't knock. She thinks about the first nights, September and early October, when she was in there under the blanket. Then she's pulled in, and the old friends are still there, ready, with nothing held against her. I liked Meg and Kayla a lot. "Cast out from Shangri-La?" is a good line. Kayla sniffing the shirt and finding it "kinda generic" while Meg says "She just washed it" is the best small joke in the book, and it hurts, because the shirt is the whole thing and nobody else can smell it.
 
-What it did: it showed me, with a laundry basket, what the last few weeks have cost her. She's knocking on Meg's door like a visitor. Meg's line, "Cast out from Shangri-La?", has a little edge under the joke. Kayla sniffing the shirt and calling Pace "kinda generic" is a small, funny, true cruelty. Meg's "She just washed it" is the sharpest line in the chapter. The shirt smells of fabric softener and no one, same as it did in ch27, and now it's a joke instead of an ache. I clocked the echo.
+The ache is in what she tells them. "He reads to me." "He even does voices." She's giving the girls the soft version, the Alice in Wonderland version, and it's true, but the nights I've watched don't appear in it. She's editing again, the way she edited for Cassie. Everyone in her life gets a different Pace. Only Randi gets the heat, and I know where Randi sends it. She lights up at Randi's name, and Kayla calls it her Pace face. The book hands me that without comment, and I felt it.
 
-I liked Vee lying to them lightly. "He reads to me," Alice in Wonderland, doing voices. She hands them the sweet, edited Pace, just as she handed Cassie an edited one. Nobody gets the real story except Randi, which is exactly the problem. The popcorn and the old couple in the bed are tender, and Vee watching Kayla cry instead of the screen is a nice small beat.
+*Titanic* and the old couple on the bed, all three crying, is lovely. Her face stiff where it dried. Then she goes home and puts on the flannel with nothing under it and finds only fabric softener. That's the sad ending the chapter earns: she has already washed him out of the shirt. The old fear that she's loving a man made of wanting him is sitting right there in the smell.
 
-Then the ending, alone in the cold room, the flannel on bare skin, nipples tight, and the smell is just detergent. That's the whole chapter's point: she's wearing him and he isn't there. It's a quiet ache, and I'd have taken it in half the length.
-
-Mostly I'm waiting. It's a pause chapter after a run of glow chapters, and the ledger says that's the third or fourth soft one in a row. I haven't started skimming, but my thumb is itching for the collision. Where's Randi's head, where's the scar story? I'll give it one more.
+No Randi, no Pace, no heat beyond the nipples under flannel. I don't mind one breather, but this is the second soft one after the brunch, and I want the plot to turn. The scar, the bench, the photo. Something. Also, the chapter is short on stakes. I'll give it the pass, and I'm watching the next one.
 
 GATE 38 — Kernel
 DECISION: CONTINUE
-CAPTURE: 6
-NEXT: 7
+CAPTURE: 7
+NEXT: 8
 HEAT: 1
-ROMANCE: 1
-ALMOST-STOPPED: "Move-in week, before classes had even started, boxes still taped in the corner of Meg's room and nobody owing anybody anything yet." (the memory-montage throat-clearing before the knock)
-WHY: Meg's "She just washed it" and the shirt that smells of fabric softener and no one are small, true stings. It's a soft bridge with no Randi and no turn, so I need the plot to move next chapter.
+ROMANCE: 2
+ALMOST-STOPPED: "The popcorn had gone cool, and it was still good, and she ate a handful and then another." The movie-watching stretch is pleasant and slow, and nothing moves.
+WHY: Kayla sniffing the shirt and "she just washed it," then Vee finding only fabric softener, is a small, exact ache. It's a warm bridge with no turn, and I want the plot to move now.
 
 LEDGER
-+ LOVE: Meg's flat "She just washed it," and Kayla patting the shirt back on its hook
-+ SUSPICION: Vee is telling the dorm girls a sweetened Pace ("he reads to me, does voices"), so everyone gets an edited version except Randi
-+ WAITING: The anthro night class with Randi, and a plot turn, whether the scar story or a Randi-and-Pace collision, because the soft chapters are stacking up
-~ W33.3 DEEPENED: Another glow chapter on top of the brunch and the drawer, and the turn still hasn't come
-~ G9.3 SHIFTED: Cassie is asleep with her face to the wall, and Vee is finding her warmth with Meg and Kayla instead
++ LOVE: Kayla sniffing the flannel and finding it generic, and Meg saying "She just washed it."
++ LOVE: Vee knocking on Meg's door after weeks away and being pulled onto the bed, with nothing held against her.
++ SUSPICION: Vee gives Meg and Kayla a sanitized Pace, "He reads to me" and the voices, so each friend gets a different version of her life, and only Randi gets the heat.
++ WAITING: A real plot turn: the scar story, the bench, or the photo reaching Randi's hands. Two soft chapters in a row is my limit.
+~ F9.1 DEEPENED: Vee is out on laundry nights from Cassie's lower bunk too. She comes home to a sleeping Cassie facing the wall.
