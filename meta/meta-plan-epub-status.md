@@ -49,4 +49,3 @@ with `--allow-missing` while drafting; unwritten chapters are left out and liste
 - Check series grouping in Apple Books and Play Books.
 - The on-device proofread (Phase 6 checklist) has not started.
 - Volume Four and Five jacket copy to revise.
-- Typographic conversion at build: the source is written as the author types it and typeset when converted to epub. `tools/build_epub.py` smartens quotes but passes `...` through; `style/style-sheet.md` has the copyedit pass normalize it to `…` instead. Look into converting `...` (and any other typed forms) in the build, and align the style-sheet rule.

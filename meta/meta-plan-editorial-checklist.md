@@ -328,6 +328,7 @@ Run on the text Phases 1–2 leave.
 ### Proofread after typesetting
 - **Catches:** on-device (Books, Kindle) against the built epub: section-rule
   breaks, italics at chapter boundaries, curly quotes and apostrophes,
+  ellipses and em dashes converted from typed `...` and `--`,
   scene-break rendering, and **the date lines**: each later day's line at the
   right section break, and chapters without an exact date rendering as
   intended.

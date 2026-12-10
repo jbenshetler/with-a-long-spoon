@@ -393,8 +393,21 @@ def smarten(s: str) -> str:
     return "".join(out)
 
 
+# Typed forms in the source are converted here, never in the source itself
+# (style-sheet.md): "..." -> "…" and "--" / "---" inside a line -> "—". Runs
+# before smarten(), whose open/close decision reads a preceding em dash.
+# Block-level rules (a line that is only --- / ***) never reach inline():
+# scene_body_html() turns them into scene breaks first.
+_TYPED_DASH = re.compile(r"(?<!-)-{2,3}(?!-)")
+
+
+def typeset(s: str) -> str:
+    s = s.replace("...", "…")
+    return _TYPED_DASH.sub("—", s)
+
+
 def inline(s: str) -> str:
-    s = smarten(esc(s))
+    s = smarten(typeset(esc(s)))
     s = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", s)
     s = re.sub(r"\*([^*]+)\*", r"<em>\1</em>", s)
     return s

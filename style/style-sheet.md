@@ -20,12 +20,17 @@ enforces these, and flags anything not yet ruled rather than inventing a rule.*
   she possibly—", "*He is also—*") closes up the same way; the break, not
   the quotation marks, is what triggers it. (Ruled 2026-08-02.)
 - **Never dash + comma** (`—,`). The dash ends the fragment; the comma goes.
-- **No en dashes, no double hyphens** in prose.
+- **No en dashes** in prose.
 - **Ellipsis: the single character `…`**, closed up to the preceding word, space
   after ("used to… and"); leading ellipsis attaches to the following word
-  ("…Does he have a brother?"). Author-typed `...` is an accepted input form —
-  normalize to `…` whenever a copyedit pass touches the file; it is not an
-  error. (Ruled 2026-08-02.)
+  ("…Does he have a brother?").
+- **Typed forms in source; typeset at build (author 2026-12-09).** The source is
+  written as the author types it: `...` for `…`, `--` (or `---` inside a line)
+  for `—`, keeping the spacing the dash rules above call for. `build_epub.py`
+  converts them, before it smartens quotes. **Never normalize the source:**
+  rewriting a sentence re-arms its lint acks, breaks the quotes rulings anchor
+  to, and marks the chapter changed for the capture gates. Either form may
+  appear in the source; both are correct.
 - **Quotes/apostrophes: straight in source; smartened at typesetting.** Source
   files use `"` and `'` throughout. Typesetting proofread must check *leading*
   apostrophes, which naive smartening flips backward (`'em`, `'til`, `'90s`).
