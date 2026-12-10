@@ -48,7 +48,7 @@ That pulled a short laugh out of Cassie.
 
 "And it wouldn't even be that he'd think it was wrong. He'd think it was weird. In some ways weird is worse than wrong. Wrong is something he understands and rejects. Weird is something that doesn't fit anywhere in how he sees the world." She stopped. "I'm not ashamed of it. The opposite, if anything."
 
-Cassie had stopped eating. "So what is he," she said. Careful, exact, not prying. "Not to your dad. To you."
+Cassie had stopped eating. "So what is he?" she said. Careful, exact, not prying. "Not to your dad. To you."
 
 Vee looked at her tray. She had nothing that fit in Cassie's frame, not the right word for what he was, not the right story for how it had gone, not the version of herself that stood up cleanly in the telling.
 

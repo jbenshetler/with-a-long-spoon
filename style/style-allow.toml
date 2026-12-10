@@ -3910,13 +3910,6 @@ text = "How he noticed things before she did."
 note = "reported speech: 'he noticed things before she did' is Vee's claim to Cassie, the perceiving is the point"
 
 [[ok]]
-fp   = "615926dcff18"
-rule = "flat-interrogative"
-file = "scenes/not-in-your-bed.md"
-text = "\"Do you love him,\" she said, the same flat way she'd said the rest of it."
-note = "Cassie's characterized flatness ('the same flat way') — exemption, author-confirmed 2026-07-31"
-
-[[ok]]
 fp   = "2dfe82484611"
 rule = "warm"
 file = "scenes/not-in-your-bed.md"

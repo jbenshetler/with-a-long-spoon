@@ -278,7 +278,7 @@ Cassie's eyes went straight to the flannel — three sizes too big, not Vee's, a
 
 "No van. Up a mountain and back. With my shoes on."
 
-"I had your blood type ready." Cassie swiveled her chair around, warm and dry in her sweats, and took her in. "And he, what. Carried you."
+"I had your blood type ready." Cassie swiveled her chair around, warm and dry in her sweats, and took her in. "And he, what? Carried you?"
 
 So Vee told her: the boots that didn't fit, the blister, the trail where he'd knelt and taken her shoe off and fixed it without making it weird. Something moved across her face that she didn't bother to hide. "His hands, though. And he had this shirt on, this tight blue thing, and I was behind him the whole way up. Cass. I think there's a whole situation under there."
 

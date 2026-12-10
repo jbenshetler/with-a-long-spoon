@@ -126,7 +126,7 @@ Not a question. Vee opened her mouth to argue it and Cassie just waited, and Vee
 
 Vee tried to say it, and what came was the small word, fine. The ones before him had been fine. Nice enough, a good enough time, and she'd gone along thinking that was the whole of what there was to have. Pace wasn't fine. She reached for the word after it and didn't have one, and laughed at herself reaching. She put both hands up at all of it instead, at the cooking and the watching and the whole of himself turned on her until the rest of the room went dark around her.
 
-Cassie watched her run clean out of words, which Vee never did. She let it sit. "Do you love him," she said, the same flat way she'd said the rest of it.
+Cassie watched her run clean out of words, which Vee never did. She let it sit. "Do you love him?" she said, the same flat way she'd said the rest of it.
 
 And Vee, who hadn't stopped talking since the door, heard herself go small. "Maybe," she said. "I think so." And then, because that still wasn't the size of it, "It's all so fast."
 
@@ -146,7 +146,7 @@ She went in off the wall.
 
 The first hundred was always a small argument, the body objecting on principle, and then it stopped objecting and the thing turned over and ran. Breathe every third. Hand in front of the shoulder, not past it. The black line came under her and went. At the wall she rolled and drove off it and the wall went behind her, and then it came again, and she rolled again, and the room and the lights and the flat boom of the space folded down into a strip of blue about a yard wide, her own breathing, and the water going over the back of her neck with every stroke.
 
-*Do you love him.*
+*Do you love him?*
 
 It got in off the third wall, whole, in Cassie's voice, flat the way she'd said it with her book still facedown against her knees.
 
@@ -156,7 +156,7 @@ She took it into the set with her. There was nowhere else to take it. Her own be
 
 Off the wall. Breathe every third.
 
-*Do you love him.* The wall, and the roll, and the black line coming under her again. *Did he mind?* Breathe every third.
+*Do you love him?* The wall, and the roll, and the black line coming under her again. *Did he mind?* Breathe every third.
 
 By the fourth piece she was working too hard to hold the words on them. *Do you love him* was a pressure under her ribs with a dread riding it, and *did he mind* was nothing at all, and the count was there whether she wanted it or not. Sixty-one, sixty-two. Hand in front of the shoulder.
 
