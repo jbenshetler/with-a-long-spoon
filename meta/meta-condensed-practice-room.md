@@ -1,6 +1,6 @@
 # Condensed — The Practice Room
 
-*SCENE · Draft complete · `practice-room.md` · early November, within a few days of {{A Recognized Method}} · SATC · music practice room (soundproof)*
+*SCENE · Draft complete · `practice-room.md` · Mon Oct 26, the Monday after {{A Recognized Method}} · SATC · music practice room (soundproof)*
 
 *Craft/why and beat-by-beat: [[meta-note-practice-room]].*
 
