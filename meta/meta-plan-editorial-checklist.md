@@ -271,7 +271,8 @@ Run on the text Phases 1–2 leave.
 - **Catches:** a question closed with a period or comma where a person saying
   it would voice it as a question, in every register: dialogue, italic
   interiority, recalled speech (author ruling 2026-09-20). Flat only where the
-  page marks it as not really asked; recalled Cassie stays flat by design.
+  page marks it as not really asked. Cassie included, recalled Cassie too
+  (author ruling 2026-12-10): her flatness goes in the narration.
 - **Instrument:** `na.py style` rule `flat-interrogative` (its live hit list is
   the state). **Blind spot:** an elliptical question with no interrogative
   word (*Your folks coming up.*) needs a human eye. The assistant's bias is

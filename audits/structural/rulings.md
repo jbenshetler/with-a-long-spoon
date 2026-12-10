@@ -316,4 +316,11 @@ gemini-4-neon.
   arriving late (vol2 C2, vol1-2 C4); Cassie passive (vol2 C4, vol1-2 C9); the cold-tap
   staircase (vol2 C5); Randi's multiple motives (vol2 C6); the cruiser (vol2 C12); the
   forged text deferred to the {{Gesso}} reveal (vol1-2 C6).
-- **Open:** vol2 C3 (the mid-volume plateau) and vol1-2 C2 (the confession repeat).
+- **vol2 C3 — the mid-volume plateau:** acted on. {{Kernel}} (Mon Nov 16) breaks the
+  domestic run with the floor world; {{Forward and Backward}} (Mon Oct 26) adds a fight.
+  Whether the plateau is resolved is for the next structural pass to show.
+- **vol1-2 C2 — the confession repeat:** acted on. {{The Practice Room}} now ends on
+  Randi's note instead of a second goodbye.
+- **Cassie passive (vol2 C4 / D9, vol1-2 C9), addendum:** passive is not a pushover
+  (author 2026-12-10). {{Forward and Backward}} gives her one consequential challenge,
+  the sorority fight, as D9 asked; the passivity ruling otherwise stands.

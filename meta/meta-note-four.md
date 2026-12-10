@@ -203,7 +203,7 @@ she stepped into while he watched) and of the room he has never seen.
   bathroom counter, so Friday morning requires Thursday night. Moving it to Friday would
   **add** a night (Thu+Fri+Sat+Sun), not tidy the week. And the F-S-S discipline does not
   exist yet: `not-in-your-bed.md:23` (*"You don't come home school nights"*),
-  `strokes.md:23`, and the pattern *"doesn't bank until {{The New Ordinary}}"*. No
+  `not-in-your-bed.md:155`, and the pattern *"doesn't bank until {{The New Ordinary}}"*. No
   chronology change.
 - **Her knowing is kept explicit, not implied** (author). The passage is openly Pace's
   construction (*"He had never seen the room"*), so *"knowing what it was every time she
