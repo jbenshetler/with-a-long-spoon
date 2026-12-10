@@ -1,27 +1,31 @@
-*capture-dag-v3-grounded · gate ch038 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 7836f8087b8a · dated · memory grounded: facts ck-ch030@consensus (audited, 3 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch037 · history ch001..ch037 · ledger no seed 907521f06c47 · 2026-12-09*
+*capture-dag-v3-grounded · gate ch038 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 4ec3d9ade6b1 · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) (stale) + raw ch031..ch033 · history ch001..ch033 · ledger no seed e938d6f60752 · 2026-11-06*
 
 REACTION
 
-This is the second quiet chapter in a row, and it's a sweet one. It's also a pointed one. Vee carries her laundry down a hot hallway, smells popcorn, and almost doesn't knock. She thinks about the first nights, September and early October, when she was in there under the blanket. Then she's pulled in, and the old friends are still there, ready, with nothing held against her. I liked Meg and Kayla a lot. "Cast out from Shangri-La?" is a good line. Kayla sniffing the shirt and finding it "kinda generic" while Meg says "She just washed it" is the best small joke in the book, and it hurts, because the shirt is the whole thing and nobody else can smell it.
+Okay. This is the chapter where the book shows me its own hand, and I felt it. Vee walks in and tells Randi everything: the amount of it, the sheets in both fists, "sex brain," and then the line the blurb has been waiting for. "You're just finally hungry out loud." Randi says it like absolution, and I know whose mouth that sentence has been in all along. The jacket line landing in the text gave me a small cold thrill.
 
-The ache is in what she tells them. "He reads to me." "He even does voices." She's giving the girls the soft version, the Alice in Wonderland version, and it's true, but the nights I've watched don't appear in it. She's editing again, the way she edited for Cassie. Everyone in her life gets a different Pace. Only Randi gets the heat, and I know where Randi sends it. She lights up at Randi's name, and Kayla calls it her Pace face. The book hands me that without comment, and I felt it.
+The best beat is Randi coming apart a little. Vee says "like he wants *me*, with the body attached," and Randi's eyes go bright and unfixed, and she shakes her head, and her breath catches. "It doesn't," low and uneven. That's the leak. Vee reads it as pride that her story moved a sophisticated woman, and I'm sitting here knowing it's the opposite. Randi may be hearing Pace's own words about Vee come back to her, or she's hearing what she wants and can't have. Either way it's the first time a story hit Randi harder than she could hide, and the beat is quiet and perfect.
 
-*Titanic* and the old couple on the bed, all three crying, is lovely. Her face stiff where it dried. Then she goes home and puts on the flannel with nothing under it and finds only fabric softener. That's the sad ending the chapter earns: she has already washed him out of the shirt. The old fear that she's loving a man made of wanting him is sitting right there in the smell.
+Then the photo. Vee shows Randi the cropped one, then the whole thing, "I gave him *all* of it," and Randi looks long, past a verdict. My stomach dropped. Two chapters ago he promised never to share the photograph, and here it is in Randi's hand, shown by Vee herself. Fear F33.1 resolved in the cruelest way: Pace didn't have to break the promise. She did it for him. That's sly and I admire it, and I'm furious for her. "Miss November," the toes, the bare foot under the table. The foot under the table is the hottest thing in the chapter, a small deliberate touch with the sky-blue nails.
 
-No Randi, no Pace, no heat beyond the nipples under flannel. I don't mind one breather, but this is the second soft one after the brunch, and I want the plot to turn. The scar, the bench, the photo. Something. Also, the chapter is short on stakes. I'll give it the pass, and I'm watching the next one.
+Vee leaning up the last half-inch at the goodbye kiss, and Randi holding her eyes "a beat past" is the turn. Vee noticed, decided it was what she wanted, and didn't bother about it again. That's the romance beat, and it's the first time the kiss is Vee's choice. The Anthro night class, "just us," Randi's voice roughening: she's building more hours with her. This is escalating.
 
-GATE 38 — Kernel
+Complaints: it's a brunch-confession retread, third one, and the sex catalogue is a lot of telling. The book explains things (the "color switched on" paragraph, "she didn't think of the morning as a piece of Pace given up") a bit hard. Heat is real, though, because it's Vee's mouth saying it. Still no Randi head. Sixteen chapters. I've stopped asking and started suspecting that withholding is the design.
+
+GATE 34 — All the Time
 DECISION: CONTINUE
-CAPTURE: 7
-NEXT: 8
-HEAT: 1
-ROMANCE: 2
-ALMOST-STOPPED: "The popcorn had gone cool, and it was still good, and she ate a handful and then another." The movie-watching stretch is pleasant and slow, and nothing moves.
-WHY: Kayla sniffing the shirt and "she just washed it," then Vee finding only fabric softener, is a small, exact ache. It's a warm bridge with no turn, and I want the plot to move now.
+CAPTURE: 8
+NEXT: 9
+HEAT: 2
+ROMANCE: 3
+ALMOST-STOPPED: "The weeks in between ran gray; it was only Friday to Sunday that the color came up, saturated, almost too much" (the book narrating its own meaning, in a third brunch retread)
+WHY: Randi's breath catching at "the body attached" and Vee handing her the nude herself are the pipeline cracking in public, and Vee taking the extra half-inch of the kiss is the real turn. It's a familiar brunch format, but the stakes have moved enough to keep me.
 
 LEDGER
-+ LOVE: Kayla sniffing the flannel and finding it generic, and Meg saying "She just washed it."
-+ LOVE: Vee knocking on Meg's door after weeks away and being pulled onto the bed, with nothing held against her.
-+ SUSPICION: Vee gives Meg and Kayla a sanitized Pace, "He reads to me" and the voices, so each friend gets a different version of her life, and only Randi gets the heat.
-+ WAITING: A real plot turn: the scar story, the bench, or the photo reaching Randi's hands. Two soft chapters in a row is my limit.
-~ F9.1 DEEPENED: Vee is out on laundry nights from Cassie's lower bunk too. She comes home to a sleeping Cassie facing the wall.
+~ F33.1 RESOLVED: Pace didn't have to share the photo. Vee showed Randi the full nude herself, so the promise is moot and the harm is done.
+~ F6.3 DEEPENED: Randi's breath caught and her eyes went unfixed at "the body attached," the plainest physical leak yet.
+~ W18.4 DEEPENED: Sixteen chapters now without Randi's own head.
+~ F31.4 DEEPENED: Vee is again performing for Randi's gaze, offering the photo to win her approval.
++ LOVE: Randi's bare toes brushing Vee's leg under the table, sky-blue nails, and the smile that doesn't explain it.
++ SUSPICION: Randi has begun building extra hours with Vee, the Anthro night class, "just us," because the Saturday brunch no longer holds her.
++ LOVE: Vee leaning up the last half-inch of the kiss and deciding, without fuss, that it is what she wants.

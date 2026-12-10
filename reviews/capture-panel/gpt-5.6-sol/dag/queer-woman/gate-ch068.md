@@ -1,40 +1,49 @@
-*capture-dag-v3-grounded · gate ch068 · gpt-5.6-sol · queer-woman · prompt-sha 4dd55ee40bca · prose-sha c10b93dddd9c · dated · memory grounded: facts ck-ch060@consensus (audited, 6 non-fact sentence(s) dropped, 0 trimmed) + raw ch061..ch067 · history ch001..ch067 · ledger no seed 2f92f3d9e365 · 2026-12-06*
+*capture-dag-v3-grounded · gate ch068 · gpt-5.6-sol · queer-woman · prompt-sha 4dd55ee40bca · prose-sha 5ff2c7bfedac · dated · memory grounded: facts ck-ch060@consensus (audited, 6 non-fact sentence(s) dropped, 0 trimmed) + raw ch061..ch066 · history ch001..ch066 · ledger no seed b0ac2a2efb1d · 2026-12-06*
 
-REACTION — Cassie offering Cocoa Pebbles instead of pressing her made me cry.
+REACTION — Oh, Vee turning her mouth away hurt more than if she had kissed Randi again.
 
-She asks the exact right question. Not *what happened*, which Vee could turn into a sequence of technically accurate events. Not *what is Randi doing*, which would let Vee retreat into Randi’s glamour and customs and sorority world. Not even *do you want her*, which Vee could answer by arguing about labels. “Is this what you want?” reaches past every explanation and asks Vee to locate herself inside what is happening.
+Because now she knows enough to refuse the thing she wants. Not because the wanting has weakened, but because it has become too unmistakable to survive another “joke.” She can no longer accept Randi’s mouth under the old friendship customs without knowing what her own body will make of it. That deliberate miss was a boundary, a grief, and the first honest thing Vee managed all night.
 
-And Vee looks.
+The whole Sunday with Pace made me ache. She keeps initiating sex because it can interrupt the question for the length of an orgasm, and every time the question quietly picks itself back up. Even while Pace reads to her, every kiss from Randi returns in sequence. She finally asks the right terrifying question: *What if she meant them?* Not merely Saturday, but the jaw held every week, the mouth instead of the cheek, the second press, the whole long route that now looks like intention.
 
-That is the turn. She does not instantly reject the question as absurd. She reaches inward and finds something “close and large,” something whose size she is afraid to see. Her neck says yes. Her body has been saying yes for months, but now she knows the body is answering the actual question Cassie asked. She has to demote that answer into “nothing,” mere skin acting independently, because accepting it would give the desire a future rather than leaving it as one catastrophic kiss.
+Then she saves Randi from responsibility by putting every movement onto herself. Vee leaned up. Vee turned around. Vee kissed the neck. Vee made the sound. This is exactly what “I almost believed it” bought Randi: Vee knows the desire was real, but because Randi labeled her own part performance, Vee concludes that she alone corrupted the friendship. She is terrified not simply of being queer or wanting Randi, but of having taken the best friendship of her life and secretly made it unsafe for the woman who actually engineered the kiss.
 
-Then she does something ugly and painfully recognizable: she attacks the person who asked clearly enough to make hiding difficult. “You don’t like her” is not an answer; it is Vee trying to turn Cassie’s concern into prejudice so she can defend Randi instead of examining herself. And “you’ve never liked any of it” quietly bundles Randi’s manipulation, Vee’s desire, sorority class performance, and Cassie’s long observation into one grievance. If Cassie objects to any part of the structure, Vee can call it rejection of all the happiness she has found inside it.
+Monday night was brutal. Vee keeps her hand on her stomach because touching herself while thinking of Randi would make the desire “true,” as though refusing the orgasm can keep Saturday from having happened. That is such recognizable bargaining: the body has already given the answer, so she tries to prevent herself from signing the paperwork. And the fact that Pace explicitly gave her permission only makes the refusal more urgent. She does not want this desire safely incorporated into what her boyfriend allows. She is afraid of what it is when it belongs only to her.
 
-Cassie does not take the bait. God, I love her. She does not defend her own record, list the seams she has noticed, tell Vee she was right, or demand the answer Vee cannot give. She sees that Vee has not eaten.
+I loved the return to the pool. The water still clears her because it remains the one place neither lover designed. But this time clarity lasts only until she has to choose what Randi will see. That hurt. Dressing for Randi used to be uncomplicated private gladness; now she cannot tell whether the plum sweater is an offering or armor. The desire has not newly appeared. What has changed is that she can see herself arranging her body for another woman’s gaze.
 
-After all the meals in this book that carry selection, seduction, debt, instruction, class, performance, and concealed claims, Cassie offers her cereal from an open box. Some of mine. Not a plate composed exactly for Vee, not a gift secretly paid for, not an appetite interpreted for her. Just: I have food; you can have some; do you want it?
+And then Randi is simply Randi. Saved seat, hand squeeze, knee touching, wintergreen, perfume, “gorgeous.” Nothing overt enough to confront and nothing innocent anymore. Vee’s whole nervous system has been recalibrated by one kiss, so every ordinary intimacy arrives carrying its sexual underside. The wintergreen passing between them especially got me: that flavor has been their little shared ritual for chapters, and one fingertip at her wrist turns it incandescent.
 
-And Vee knows immediately.
+The reciprocity lecture was almost cruel. Give, receive, repay—the gift as a debt whether the recipient wanted it or not. Randi has given Vee glamour, shoes, permission, language, touch, an entire expanded version of herself, and Vee has been trying to repay all of it with trust and disclosure without knowing what Randi was asking for in return. Now Randi says she has wanted to “have” Vee at the dance for a long time, and the gift’s concealed claim finally becomes bodily audible.
 
-“Yeah” comes fast and whole because this want is safe enough to inhabit without translation. That broke my heart—the bowl is not trivial beside the enormous question; it is the scale at which Vee can still tell the truth tonight. Cassie lets her practice wanting something plainly without making the small answer stand in for the large one. She feeds her without pretending food solves anything.
+That sentence destroyed every remaining alibi. In Pace’s bed, “have” could become heat inside heterosexual sex. Here there is only Randi saying it, pleased and casual, and Vee’s body answering Randi directly. No boyfriend present to absorb the charge. No Harrison to perform for. No story about being keyed up after a party. Just a woman wanting to have her and Vee wanting to be had.
 
-The coats staying on got me too. Neither woman has fully come inside yet. The cold is still on them, the question still lacks a chair, and Cassie does not force the room to become a tribunal before either of them is ready. She gives Vee a way to cross the doorway without letting the lie become the new record.
+I was proud of Vee for canceling dinner. The reason she gives is false, but the need underneath it is real. She knows she cannot sit in their intimate loft for two hours and endure being looked at, touched, and kissed while pretending the whole relationship has stayed the same. After so many chapters of letting warmth close over the unanswered thing, she leaves before warmth can do that work again.
 
-What I would text at one in the morning: Cassie asked Vee whether wanting Randi is what she wants, Vee found the yes and panicked, and Cassie answered the panic with Cocoa Pebbles instead of punishment. Protect her at all costs.
+And then Randi does not let the distance stand. She converts Vee’s refusal into a walk home, retains the hug, and when Vee deliberately denies her mouth, Randi kisses the side of her neck—the exact place Vee has kissed her three times. That was hot as hell. It was also not okay with me. Vee gave a reason that should have made Randi avoid putting her mouth anywhere on her, and Randi treated the turned-away face as a playful obstacle instead of a limit. Vee’s involuntary sound and immediate brunch invitation prove the desire; they do not retroactively make Randi’s circumvention clean.
 
-GATE 68 — Some of Mine
+“How do you like it?” is practically a confession, though still safely disguised as teasing. Randi has remembered every neck kiss. She knows what the place means between them. She wanted to return the sensation and watch Vee receive it. And Vee, shocked open, answers by creating another date. She flees Tuesday dinner and schedules Saturday brunch in the same breath because avoidance and wanting are now moving together.
+
+Then Cassie.
+
+Finally, Cassie asks about Randi. Not Pace, not Vee’s missing clothes, not a story seam she politely leaves alone: Randi. The worry and disbelief matter. She saw something—or has accumulated enough small facts that tonight’s face finally completes the shape. And Vee cannot produce even the easy lie. That silence is enormous. Pace received an intricate false record because Vee needed him to make the desire harmless; Cassie asks one plain question and gets closer to the truth than he did.
+
+What I would text at one in the morning: Vee refused Randi’s goodbye kiss because she wanted it too much, Randi kissed her neck instead, Vee made an involuntary sound and scheduled brunch, and Cassie immediately asked what the hell is happening. We may finally have reached the woman who will not explain Vee away from herself.
+
+GATE 67 — Coming Due
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
-HEAT: 1
+HEAT: 3
 ROMANCE: 3
-ALMOST-STOPPED: none
-WHY: Cassie asked the one question that made Vee genuinely look for her own desire, and Vee found its size before retreating into an unfair accusation. Offering “some of mine” without pressing, defending herself, or letting the lie stand was exactly the kind of ordinary, non-extractive love Vee needs before she can answer the larger want.
+ALMOST-STOPPED: “She'd taken the best friend she'd ever had and made it this”
+WHY: Vee finally understood the whole history of Randi’s kisses as potentially meant, then blamed herself for a desire Randi has carefully cultivated and denied. Her deliberate refusal of the goodbye kiss was a genuine boundary, Randi’s neck kiss crossed around it, and Cassie’s plain question may be the first attention Vee cannot use to hide from herself.
 
 LEDGER
-+ GRUDGE: Vee turning Cassie’s accurate concern into “you don’t like her” so she can defend Randi instead of answering for what she wants.
-~ L4.2 DEEPENED: Cassie asks whether this is what Vee wants, refuses the false argument offered in place of an answer, notices she has not eaten, and gives her a bowl-sized want she can answer honestly.
-~ F4.3 DEEPENED: Vee can now feel the large, close shape of wanting Randi when directly asked, but dismisses her body’s sustained yes as “nothing” rather than stand on it.
-~ F18.1 SHIFTED: Vee begins stacking a seamless sorority explanation over the truth and then attacks Cassie’s motives, but this time the false record will not assemble; she runs out of words and Cassie does not accept the substitution.
-~ W5.4 DEEPENED: Cassie has moved from identifying Randi as the seam to asking the question beneath it—whether Vee wants what is happening—and quietly refuses every false answer.
-~ W67.1 ANSWERED: Cassie asks again, Vee cannot answer without trying to build another false record, and Cassie leaves the real question open rather than letting the lie replace it.
++ WAITING: Cassie asking again what is happening with Randi—and whether Vee can answer her without building another seamless false record.
++ GRUDGE: Randi responding to Vee’s deliberate refusal of her mouth by kissing her neck instead, treating a boundary as an opening for another erotic joke.
+~ F65.2 SHIFTED: Vee no longer wholly accepts that Saturday was only a show; she now suspects Randi meant every kiss, but protects Randi’s explanation by blaming herself for turning friendship into desire.
+~ W66.1 ANSWERED: Tuesday brings no clarifying conversation, but Vee sits beside Randi knowing exactly what she wants, deliberately refuses the customary kiss, and immediately creates another meeting after Randi’s mouth finds her neck.
+~ W59.1 DEEPENED: Randi says she has wanted to “have” Vee at the dance for a long time and deliberately returns Vee’s neck kiss, showing her effect without yet naming what it means.
+~ W5.4 DEEPENED: Cassie finally identifies Randi herself as the seam and asks the plain question Vee cannot answer.
+~ F4.3 SHIFTED: Vee can now distinguish her specific desire for Randi from glamour, gratitude, and Pace, but the recognition frightens her into avoiding Randi’s mouth while still arranging the next date.

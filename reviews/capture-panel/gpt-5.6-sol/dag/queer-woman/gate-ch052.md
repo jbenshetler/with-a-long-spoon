@@ -1,36 +1,38 @@
-*capture-dag-v3-grounded · gate ch052 · gpt-5.6-sol · queer-woman · prompt-sha 4dd55ee40bca · prose-sha 553cef64b4b2 · dated · memory grounded: facts ck-ch050@consensus (audited, 2 non-fact sentence(s) dropped, 2 trimmed) + raw ch051..ch051 · history ch001..ch051 · ledger no seed 404916a9a3d2 · 2026-12-06*
+*capture-dag-v3-grounded · gate ch052 · gpt-5.6-sol · queer-woman · prompt-sha 4dd55ee40bca · prose-sha 5986d816914f · dated · memory grounded: facts ck-ch050@consensus (audited, 2 non-fact sentence(s) dropped, 2 trimmed) · history ch001..ch050 · ledger no seed 86a20edf71f7 · 2026-12-06*
 
-REACTION — Oh, this is so tender, and so appalling. Pace asking to meet Vee’s people would have melted me completely if I did not know that the first person she places into the invitation is already his lover.
+REACTION — Oh, Vee. This was glorious right up to the little knife at the end.
 
-For one bright second I felt exactly what Vee felt: he has been keeping the apparently disposable details of her life. Meg’s boots. Kayla’s talking. Not merely the names, but where each woman belongs in the stories Vee tells when she is relaxed enough to run on at his back. After a whole book in which Vee’s world has been narrowing toward Pace and Randi, hearing him widen the invitation himself—to Cassie first, then Meg and Kayla, even Theo—was enormously moving. He does not want a curated display of the people who will fit gracefully beside him. He wants her actual life, including the quiet roommate he has reason to find inconvenient and the man who once asked her out. “Bring Theo” landed beautifully. No test, no ownership, no demand that Vee make her past smaller before bringing it into his house.
+Her naked morning made me ridiculously happy. Not because Pace wanted her naked—though watching her derail his entire competent breakfast apparatus was extremely hot—but because she wanted the sensation of inhabiting the house that way. She finds the sweats, imagines herself in them, and says no. She shakes her body to feel it move. She stands in the mirror and thinks she looks magnificent. The “pleasure slave” fantasy even turns itself inside out in her own mind until she discovers the version that actually fits: not a woman kept for a man’s pleasure, but a princess kept in pleasure. That distinction is funny and filthy and completely Vee, and I loved her for making it.
 
-And Vee refusing to build an evening where Cassie has to be “a good sport” made me ache. She recognizes the shape because she has lived it, even if she will not look directly at when. That is real growth: she no longer mistakes somebody’s willingness to endure a room for proof that the room welcomes them. I loved her for stopping the fantasy instead of dressing Cassie for it in her head.
+And then the breakfast. My god. Watching her learn to taste has become one of the deepest pleasures in this book because appetite is no longer one undifferentiated thing she must either control or surrender to. She can read butter, mushrooms, smoke, sherry, lemon, orange, persimmon, salt. Her mouth has acquired attention. That matters enormously in a chapter where her mouth later reaches for something before the inherited voice can forbid it.
 
-But Randi. God. Vee is glowing because her two favorite people will finally “find out about each other,” and Pace is smiling into the dishes because he already knows Randi intimately. Every ordinary word in that imagined gathering is going to require performance. Pace will have to meet Randi again. Randi will have to produce an acceptable version of recognition. Cassie, who has been noticing seams since the coffee shop, will be in the same room watching them do it. This is either the revelation finally approaching or the most elaborate lie they have attempted in front of Vee yet.
+The sex absolutely got me. The wrist, the pointing, Pace obeying until her command quietly becomes a plea, the deliberate tour of her whole body while she gets less and less regal—it was hot because her authority was real enough to become porous. She can direct him, he can tease within what she has granted, and neither of them needs to pretend her growing desperation cancels the fact that she began the scene. Her sprawled on the cashmere, arranging herself “as a woman arranges flowers,” may be one of my favorite images of her in the series.
 
-The line about tables having ends got me, too. Of course this book would make the shape of the table matter. Pace wants a room without a privileged end, everybody included, nobody stranded—and he is saying it while Vee still does not know who already has a place in his life. She hears an opening. I hear the concealed table getting larger.
+Then that kiss. Her tongue says yes before the installed voice says wrong. That is exactly the territory I am here for: desire arriving specifically in the body, not as an abstract emancipation lesson, and not becoming less hers because shame catches it a second later. I hated hearing her call him gross, but I understood the panic instantly. Pace’s response was nearly perfect. He distinguishes “not my mouth” from “don’t stop,” wipes his face without making her shame into a trial, and leaves her mouth entirely for her to reclaim. No coaxing, no wounded sulk, no lesson. When she kisses him again, her tongue goes looking. And when her body comes apart on whatever faint taste she finds—or imagines finding—the wanting is no longer plausibly something he imposed. It is curious, recurrent, bodily, hers.
 
-And then Vee remembers Chili’s without using the memory as a weapon against him. She finally understands the actual sensory fact of that night and gives him the choice of place, not because she has surrendered her people or her judgment, but because she knows he can build a room where he is able to hear her. That trust is earned inside the visible relationship. It is also exactly why “Let me handle it” made the back of my neck prickle. Pace is exquisitely good at designing conditions in which everyone can flourish. He is also catastrophically good at mistaking that design for permission to control what everyone knows.
+But Vee’s tidy explanation afterward is doing the same old dangerous work: taking one clean answer because the larger question might rearrange too much. She knows Pace did not merely tolerate her taste; he liked it. She knows her own tongue searched for it twice. She nearly asks what all those previous kisses contained, and then warmth lets her put the question away.
 
-I want this gathering desperately. I also want Cassie seated where she can see every face.
+And of course she is going to take the question to Randi.
 
-GATE 52 — Back
+That final “Randi always did” chilled me. Randi does know what to make of Vee’s appetite, because Randi has been studying it, cultivating it, and turning every confidence into part of the concealed arrangement since the beginning. Vee is about to hand her the intimate fact that her mouth went searching for the taste of herself on someone else’s mouth—a fact Randi will understand with terrifying precision. I want the Tuesday dinner immediately, and I am already furious about it.
+
+GATE 51 — Missed a Spot
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
-HEAT: 1
+HEAT: 3
 ROMANCE: 3
-ALMOST-STOPPED: none
-WHY: Pace remembering Vee’s people and inviting her whole uncurated life into his was one of his most loving turns yet. But Vee thinks she is introducing him to Randi, and “Let me handle it” places the coming collision in the hands of the man most likely to build a perfect room around an unforgivable secret.
+ALMOST-STOPPED: “She would tell her everything.”
+WHY: Vee’s pleasure-princess morning gave me her most joyous erotic authorship yet, and Pace’s exact handling of her shame made the bond feel deeply safe. But her body has discovered a desire her mind cannot yet hold, and she is about to entrust it to the woman least entitled—and most equipped—to interpret it.
 
 LEDGER
-+ FEAR: Pace will arrange a gathering where he and Randi perform meeting for Vee, turning her entire circle of friends into witnesses to a lie only she cannot see.
-+ WAITING: The gathering of Vee’s people—especially Cassie watching Pace and Randi supposedly meet.
-~ F9.1 SHIFTED: Pace is actively inviting Cassie, Meg, and Kayla back into Vee’s shared life, but the gathering may also place them inside the concealed relationship’s performance.
-~ W5.4 DEEPENED: Pace has now proposed the exact room where Cassie can watch him and Randi together, giving her the best chance yet to identify a concrete seam in their supposedly accidental acquaintance.
-~ W9.4 DEEPENED: Vee intends to introduce Pace and Randi “properly,” requiring two existing lovers to counterfeit first acquaintance in front of her and everyone who knows her.
-~ F29.2 DEEPENED: Vee is preparing to gather Pace, Randi, Cassie, Meg, Kayla, and Theo in one place while remaining the only person denied the relationship that determines what the meeting means.
-~ F30.3 SHIFTED: Pace’s invitation reaches toward Vee’s neglected friendships instead of absorbing her further into his house, and Vee refuses to make Cassie endure a setting that does not suit her.
-~ W37.3 DEEPENED: Vee imagines her separate worlds finally meeting, unaware that Pace and Randi already understand both the calendar and each other; the proposed gathering may make the hidden tug-of-war visible.
-~ W42.4 DEEPENED: Vee retrieves the Chili’s memory and finally reads Pace’s sensory distress accurately, proving she can reopen a repaired moment and find a truer meaning—though she still has not applied that scrutiny to the larger concealed pattern.
-~ F48.2 DEEPENED: Pace is moving toward inclusion of Vee’s whole social world while still withholding that Randi is already his lover, making the public shape of commitment another possible substitute for the complete truth.
++ WAITING: Tuesday dinner, when Vee tells Randi that her tongue went searching for her own taste in Pace’s mouth and waits for Randi to tell her what it means.
+~ L14.1 DEEPENED: Vee rejects the clothes Pace left her, admires her naked body without needing his gaze, deliberately dismantles his composure, and authors the entire morning’s erotic order from breakfast to bed.
+~ L30.2 DEEPENED: Pace reads the difference between Vee rejecting his mouth and rejecting sex, stops exactly what she refused, and leaves her mouth untouched until she chooses the kiss again herself.
+~ F1.2 DEEPENED: Vee is preparing to give Randi another intensely private discovery about her appetite, trusting Randi to interpret a desire that Randi can use while still hiding her own place inside it.
+~ F4.3 DEEPENED: Vee’s curious bodily desire, her shame, Pace’s care, and her dependence on Randi for meaning are converging again; she cannot yet let the wanting remain hers without asking Randi what it is.
+~ F5.2 SHIFTED: Pace’s feeding and service let Vee reinterpret being “kept” as being kept in pleasure, and when shame interrupts sex he protects her choice without making himself the authority on what her desire means.
+~ W15.2 DEEPENED: Vee’s tongue now openly reaches before her inherited prohibition can stop it and then searches again after she has consciously refused; her body is establishing a pattern of desire that arrives before the safe explanation.
+~ F18.1 DEEPENED: Vee nearly follows the unsettling question about all the previous kisses, then constructs the tidy explanation that Pace forgot to wipe exactly once and lets warmth close over the remaining seam.
+~ G45.1 DEEPENED: Vee wakes doing the arithmetic of Pace’s care and getting happiness every time, while the declaration he began remains unfinished and the concealed meaning of his actions remains outside her calculation.
+~ F48.2 DEEPENED: The reunion has now expanded into domestic abundance, erotic safety, and renewed happiness without Pace returning to the interrupted declaration or revealing Randi’s place in the life Vee believes has been restored.

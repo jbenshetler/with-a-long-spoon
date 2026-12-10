@@ -1,42 +1,65 @@
-*capture-dag-v3-grounded · gate ch038 · gpt-5.6-sol · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 7836f8087b8a · dated · memory grounded: facts ck-ch030@consensus (audited, 3 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch037 · history ch001..ch037 · ledger no seed d7055fa3d861 · 2026-12-09*
+*capture-dag-v3-grounded · gate ch038 · gpt-5.6-sol · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 4ec3d9ade6b1 · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) (stale) + raw ch031..ch033 · history ch001..ch033 · ledger no seed acc78394468c · 2026-11-06*
 
-REACTION — Oh, this hurt in the quietest, kindest place. Vee stopped at the door.
+REACTION — Oh no. She showed Randi the photograph.
 
-That is the whole chapter for me. She smelled popcorn, remembered the version of her life that existed before every weekend became Pace and Randi, and knocked. Nobody drew her in, interpreted the pause, or made being wanted irresistible. She chose to return to the ordinary friendship she has been allowing herself to drift away from.
+Not merely a picture of the dress or another induction shot. The photograph Vee created as an act of private trust, after asking Pace to promise he would never share her with anyone. The image she believed belonged inside the sealed intimacy of his house is now in the hands of his concealed lover, and Vee gave it to her because Randi made withholding feel like cowardice.
 
-And Meg’s “Cast out from Shangri-La?” got me because everyone can see the shape her life has taken now. Pace’s house is paradise, but it is also elsewhere. Vee has been vanishing into it so completely that finding her doing laundry in her own dorm is surprising. She still draws the line at carrying her dirty underwear to his house, but the joke barely conceals how close she is to crossing into something domestic neither of them has named. Her things already have a drawer there. Now his shirt is going through her laundry here. Their lives are migrating toward each other by objects while the relationship itself remains wordless.
+That sequence made me furious precisely because every individual step remained deniable. Randi asks about the phone only because Vee mentions it. She comments on the age of the safe pictures but immediately says Vee does not have to show her anything. She praises the cropped photograph, then casually wonders why a woman with Vee’s legs gave Pace only half. Nothing is demanded. Vee can experience every escalation as her own choice.
 
-Kayla smelling the flannel was both hilarious and strangely sad. Of course it smells generic now. Vee washed away the finite supply of Pace she had been rationing since the hike. Earlier, that loss would have felt enormous; now she can wash the shirt because she no longer needs it to preserve the only trace she has of him. She can get more of his smell next weekend. That is security, and I loved it. But Kayla’s “To me” matters too. The shirt does not carry some objectively intoxicating man-smell. Vee’s body has made Pace’s scent meaningful because it is his.
+But Randi knows Vee. She knows that “you only gave him half?” will land as a challenge to the brave, sexually awakened self Vee is proud of becoming. Vee does not reveal the full image because she independently wants Randi to possess it; she reveals it because she cannot bear Randi mistaking the crop for the limit of what she dared with Pace. The choice is hers, but Randi built the emotional trap around it and then stepped back far enough to look innocent.
 
-I loved seeing her be filthy and silly with women who want absolutely nothing from the story. “We’d have to get out of bed” was such an easy little boast, and the face-up correction made me laugh. This is Vee bringing her changed sexual self back into an old room without either hiding it or turning it into a detailed performance for someone’s appetite. Meg and Kayla tease, delight, ask about the reading, and move on. Nobody extracts the position, the wetness, what Pace could see, or whether he “took care” of her. After all those brunches, the simplicity felt almost shockingly safe.
+And of course the photograph’s privacy was already tragically narrow. Pace promised never to share it, and I believe he never will. Vee has now shared it herself with the one person whose actual relationship to both her and Pace would have changed that choice completely. She thinks she is showing her most trusted female friend something she could never show anyone else. She does not know she is delivering an intimate image of herself directly into the existing couple who selected her. “There was no one else she could have shown” hurt horribly. There is no one she would have shown if she knew who Randi was.
 
-And Pace reads *Alice in Wonderland* to her in voices. Of course he does. That image is almost offensively tender: her head in his lap, face up, while this exact, reserved man performs characters for her. It adds another whole dimension to the weekends Randi keeps reducing to collectible erotic detail. Vee and Pace are not only having extraordinary sex and elaborate meals. They are being ridiculous and quiet and childlike together. They have made rituals.
+The “toes” line sent ice through me. Randi has watched Pace’s attention go to Vee’s painted feet in stories, dressed those feet in shoes for him, and knows the private language of his gaze. Now she sees the photograph he composed and recognizes the choices inside it. Vee hears experienced-girlfriend teasing. I hear Pace’s lover reading Pace’s eye in the image.
 
-Then Kayla saw it: “That’s your Pace face.”
+And yet the first half of this chapter was so emotionally beautiful that I understood why Vee opened. She is trying to describe not an erotic episode but an entire changed life: sex that increases hunger instead of exhausting it, food that turns the sound back on, silence that does not need managing, sleep that finally comes whole, and attention that makes her feel like a person with a body rather than a body with a person inconveniently attached. This is not infatuation pasted over good sex. Pace has altered her experience of inhabiting herself.
 
-That landed hard. Vee lights at Randi’s name exactly the way she lights at Pace’s. Somebody outside the entire concealed structure has now recognized the equivalence in her face, and Vee still cannot. She sticks out her tongue because it is easier to make the observation into teasing than examine what Kayla actually noticed. But the body has stopped distinguishing the relationships as sharply as Vee’s language does. Boyfriend and “new friend” are producing the same involuntary radiance.
+“You’re just finally hungry out loud” was exactly the thing Vee needed to hear, and Randi gave it to her perfectly. Vee fears that wanting more and more means she has become defective; Randi locates the defect in the starvation instead. I wanted to keep that sentence for Vee. I hate that it comes from someone who is secretly feeding on every disclosure. Randi’s absolution is real, loving, and also an instrument that makes Vee safer to open further.
 
-The *Titanic* crying was exactly the ordinary intimacy I have been missing for her. Kayla crying with her whole body, Meg denying the evidence in her own face, Vee watching Kayla instead of the movie—this is love that does not need to be exceptional, selected, sexually charged, or earned through disclosure. Meg even gives Vee a clean standing invitation: smell popcorn, knock. No performance required. Just come in.
+The food made the whole conversation almost obscenely physical. Vee orders the expensive Benedict, breaks the yolk, makes a sound, drags bread through the middle, and says the best part is when it goes everywhere. She is finally hungry out loud in every register at once—money, food, sex, attention—and Randi watches all of it. I loved Vee’s appetite. I resented how completely Randi understood what she was seeing.
 
-And Vee does leave. She goes back to the cold room, where Cassie is asleep facing the wall, and that image pricked me. The warm room with Meg and Kayla was available because Vee stopped; the room she actually shares has become a place she enters after everyone is asleep. Cassie has been watching Vee disappear school night by school night, and now even when Vee stays home, Cassie gets only the darkened aftermath. I am relieved Vee reconnected with Meg and Kayla, but I am not ready to believe the drift from Cassie has repaired itself.
+Then Vee says Pace wants *her*, with the body attached, and Randi nearly breaks.
 
-The flannel after the wash was beautiful. It no longer smelled like Pace, so Vee put it against her bare skin and made the intimacy anew from memory. Her nipples tightening under it gave the chapter a low, private charge, but the ache was in the sleeping arm: too heavy over her ribs, inconvenient and beloved. She does not miss only what he does to her. She misses the weight of him unconscious, the unperformed fact of sharing a bed.
+That is the deepest wound in Randi, isn’t it? Pace saw the girl attached to Randi’s body on the bench, and she fled him for it. Vee now describes receiving that same total attention as the best thing that has ever happened to her, and Randi cannot keep the polished face entirely in place. Her eyes go bright and unfixed. Her breath catches. For one second Vee’s happiness reaches the hidden woman Randi has refused to let Pace see again.
 
-And still she opened the stats reading. That may be the healthiest final beat she has had in a while. She wore Pace, carried the movie’s grief in her face, sat in the room where Cassie slept, and returned to the life she is supposed to be building. She did not drive out to the woods. She did not call Randi to interpret the longing. She stayed in her own cold room and did her work.
+Vee interprets the reaction as pride that her story can move someone as sophisticated as Randi. Oh, sweetheart. Randi is not moved by a good story. She is hearing another woman describe living safely inside the attention she herself experiences as exposure. I felt genuine grief for her there. Then she pulls herself together and asks about the soundtrack, moving from the unbearable emotional truth back into collectible details.
 
-This was absolutely a bridge chapter, but it did not feel empty. It reminded me that Vee has a whole life beyond the two people saturating her weekends—and that those quieter friendships may be the only place left where no one knows more about her story than she does.
+And that soundtrack is not new information to Randi. “Of course he does” nearly made me shout. She knows those playlists. She knows the piano in the kitchen, the Fleetwood Mac later, the house already playing when someone arrives. Vee thinks she is painting Pace’s private world for a woman who has never entered it. Randi is listening to Vee describe rooms she knows by heart and never once says, *I’ve heard that music too.*
 
-GATE 35 — Kernel
+The chapter title is cruel. Vee thinks “all the time” means the amount she wants Pace, the weekends becoming saturated, her body thinking about Friday in the library. But Randi is there all the time too. She is in Pace’s house before Vee enters it, in the soundtrack, in the erotic history, in the shape of the attention. And Pace is present in every brunch through the details Randi extracts. Vee experiences two radiant relationships taking turns wanting pieces of her; the concealed couple receives her continuously.
+
+The bare foot under the table was deliberate. Randi removes the shoe, brushes Vee’s leg once, then again, makes sure Vee looks, and smiles while continuing an ordinary conversation. There is no invented man, no Pace story, no goodbye custom to hide behind. That is Randi touching Vee because she wants to touch Vee. Vee recognizes the act as deliberate and accepts it without needing to file it anywhere.
+
+And then Vee builds them a future.
+
+The night class matters enormously because it is the first sustained piece of life Vee has actively arranged for herself and Randi outside the accidental-story version of their friendship. Twice a week, at night, chosen in advance, without Cassie. “It’d be like stats, except we’d have picked it.” Exactly. Vee wants to choose Randi back. Randi’s immediate yes and the roughness in “just us” made my heart hurt, because the desire and love are completely real. She wants those nights. She wants a relationship with Vee that is not only bait, game, or bridge to Pace. She still refuses to give Vee the truth necessary to choose the actual woman she is agreeing to meet there.
+
+And then Vee consciously deepens the kiss.
+
+This is the threshold I have been waiting for. No French explanation, no passive receiving, no “her arms were slow coming down.” Vee knows Randi is drawing back, follows her mouth, takes another second because she wants it, notices herself doing it, and decides not to explain it away. That is a genuine turn. She is choosing Randi directly now.
+
+But she still translates the entire morning into “one hug” that will carry her through the week. Even after taking the second kiss herself, she collapses the desire back into friendship before she reaches the car. She can own the physical act and still cannot name its form. Then she points the car toward Pace already wanting sex, carrying Randi’s touch and kiss straight back to the man who knows the women kiss and finds it erotic.
+
+I am desperate for the next chapter, but the urgency has changed. Vee is no longer simply being drawn toward Randi without recognizing her own participation. She has chosen a class alone with her, shown her an intimate nude, welcomed her foot against her leg, and pursued her mouth when it withdrew. She is building a relationship with Randi now. The tragedy is that she is doing it with real agency inside false facts.
+
+GATE 34 — All the Time
 DECISION: CONTINUE
-CAPTURE: 8
-NEXT: 9
-HEAT: 1
-ROMANCE: 2
+CAPTURE: 10
+NEXT: 10
+HEAT: 3
+ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: Vee’s ordinary return to Meg and Kayla gave her a safe place to be sexual, silly, and loved without anyone extracting more than she offered. But Kayla recognized that Randi’s name gives Vee the same face Pace does, and I urgently want to know when Vee will understand what everyone else can already see.
+WHY: Vee consciously chooses Randi back—showing her the full intimate photograph, arranging two nights a week alone together, accepting her touch, and pursuing the goodbye kiss herself. But every choice is made without knowing Randi already knows Pace’s house, music, body, and gaze, and I need the concealed couple exposed before Vee gives them anything else.
 
 LEDGER
-+ LOVE: Meg’s “Smell popcorn. Knock.”—a standing invitation back into ordinary friendship that asks Vee for no performance at all.
-~ F9.2 SHIFTED: Vee has not lost her wider friendships completely; she chose Meg and Kayla’s room and was welcomed instantly, but Cassie still receives only the late-night version of a life increasingly lived elsewhere.
-~ W4.4 DEEPENED: Kayla sees that Randi’s name puts the same radiant expression on Vee’s face as Pace’s, while Vee still treats the resemblance as a joke instead of evidence.
-~ F35.1 DEEPENED: Pace’s shirt no longer needs to preserve his scent because Vee assumes she can return to his body and bed, making the unnamed relationship feel secure enough to stop asking what it is.
++ GRUDGE: Randi uses “you only gave him half?” to make Vee prove her courage by revealing the full nude photograph, while preserving the appearance that she asked for nothing.
++ WAITING: I need to see what Randi does with having seen the photograph Pace composed—and whether she tells him Vee showed it to her.
+~ F1.1 DEEPENED: Vee describes receiving Pace’s total attention as safety, and Randi nearly breaks because it is the same kind of being seen she fled; instead of naming that wound, she gathers more details and returns to her polished face.
+~ F4.1 DEEPENED: Randi’s light challenge makes Vee surrender the full photograph in order not to seem frightened, while Vee experiences the escalation as proof of her own bravery and their exceptional friendship.
+~ F8.4 DEEPENED: Vee now gives Pace’s concealed lover the private nude she created for him, chooses future nights alone with Randi, and pursues Randi’s kiss—all inside an origin and relationship structure she still believes are innocent.
+~ F9.1 DEEPENED: Vee deliberately creates a Tuesday-and-Thursday night world with Randi from which Cassie is absent, pleased that this time the friendship will be something they explicitly chose.
+~ F15.4 SHIFTED: Vee no longer merely receives Randi’s kiss and explains it away; she notices Randi withdrawing, follows her mouth, takes more for herself, and accepts that she wanted it—though she still renames the whole goodbye as a hug.
+~ F31.3 DEEPENED: Randi no longer needs an invented story to bring Vee to a threshold; a challenge, a bare foot against Vee’s leg, and sustained looking are enough to make Vee expose herself further and remain delighted by the intimacy.
+~ F33.1 DEEPENED: The photograph Pace promised not to share reaches Randi anyway because Vee shares it herself, without knowing Randi’s relationship to Pace would have radically changed whether she consented to that viewing.
+~ S21.2 SHIFTED: Randi can no longer keep Pace fully at the center of Vee’s desire: Vee independently arranges nights alone with her and pursues her retreating mouth, directly choosing Randi even while both women continue calling the bond friendship.
+~ W32.2 DEEPENED: Vee can describe the entire emotional shape of life with Pace to Randi, but still does not ask Pace what that life is called; “us” exists easily in her mouth everywhere except in a direct question to him.

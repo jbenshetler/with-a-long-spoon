@@ -1,34 +1,36 @@
-*capture-dag-v3-grounded · gate ch042 · ergo-1.0 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha d47aa1f67e81 · dated · memory grounded: facts ck-ch040@consensus (audited, 11 non-fact sentence(s) dropped, 1 trimmed) (stale) + raw ch041..ch041 · history ch001..ch041 · ledger no seed 71ca69d29435 · 2026-12-08*
+*capture-dag-v3-grounded · gate ch042 · ergo-1.0 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 8b0c013d0037 · dated · memory grounded: facts ck-ch040@consensus (audited, 11 non-fact sentence(s) dropped, 1 trimmed) (stale) · history ch001..ch040 · ledger no seed d7535d870147 · 2026-12-08*
 
-REACTION — This one hurt in a clean, quiet place. Cassie asking, “So what is he… Not to your dad. To you,” was the exact question, and Vee’s “Both” got me before Pace ever opened his mouth. She can give her parents a boyfriend with an audible question mark attached; she can crop the photograph at the waist and the story wherever it stops fitting. What she cannot tell her father is that Pace *made* the dress, because that is the part that reveals how extravagantly she has been known. “Too good is its own kind of suspicious” went straight through me. She thinks she’s protecting Pace from her father’s suspicion. I know there is a catch—just not one her father would know how to find.
+REACTION — Oh, this got me in the soft place and left a splinter in it.
 
-Her mother watching every second helping and asking whether Vee is making herself sick hurt too. Vee is finally eating, sleeping, and happier than she has ever been, and her mother can only read the change as danger. Cassie looking at that mostly empty tray did more than a speech could have. And then there was Vee solemnly explaining the dancing before Cassie’s “How many times have you actually gone dancing?” made me laugh out loud. Once. Of course it was once. “How am I supposed to tell her it’s the sex? The amount of sex?” is funny and also the whole problem: there is no respectable version of Vee’s actual life that she knows how to hand across a table.
+After MIRA, Vee’s warm homecoming felt almost illicit. She chose the four nights; she knew she needed them; and some unreasonable part of her still wanted Pace to object. Not punish her, not sulk—just want her out loud. Instead he gives her *Take the time you need* and a door standing open when she comes back. It is gracious. It is also exactly the thing that keeps happening: he gives her everything she could use except the sentence she could keep.
 
-Then the porch, and that cracker sentence. It is enormous. It is not *thank you for dinner*; it is *I was living on almost nothing and you showed me what enough felt like.* She keeps telling herself it is not *I love you*, not a test. Of course it is a test—not a cruel one, just the kind you build when you want somebody to meet you without having to jump first.
+The hallway is scorching because it is ravenous and ridiculous and completely unembarrassed. Vee towing him along by two fistfuls of shirt, hopping on one leg with her jeans inside out, laughing too hard to get her socks off—this is not some polished seduction she has to perform correctly. His slowness never turns her into an object being expertly handled, either. He holds the back of her bra and makes her turn herself out of it; he stops the frantic march and makes her feel what four nights did to her. When her first orgasm arrives “far too soon,” he does not tease her or turn it into a verdict. He just keeps loving her through it. I felt that restraint all the way down.
 
-Pace’s hand stopping, the two abandoned responses, those two breaths: something reached him. I don’t think he was bored, or cold, or smoothly managing her. That is what makes “I love how good we are together” hurt so much. It is not nothing. It may be as close as he can get. But it moves her sentence from *you know me* to *we work*, and then “what your body does” takes them back into the country where he is fluent. He gives her something real too—he has never had this either, and her response undoes him—but it is not the same shape as what she offered. They are both so articulate, and both trying to be known without going first.
+And then that green thong lands on the “heavy, unusually proportioned table,” and my blood went cold for half a second. Vee never looks to see where it went. I know exactly where it went. After Randi’s hand on that table, after the green satin clenched in her fist two chapters ago, that little piece of furniture is not scenery to me. Vee can walk through this house believing its private corners belong to her and Pace; I cannot.
 
-Her little *wait* behind the breastbone was the most honest thing in the chapter. And then the quilt and his arms make it go away. Of course they do. That is the danger: his tenderness keeps arriving just in time to anesthetize the question. Two days later, standing over a dryer, she can finally hear the mismatch. “I do not know what just happened” is exact. So is the fact that she immediately decides never to ask. She puts it with the other flickers and refuses to look at the pile. That pile is now a loaded thing.
+The pizza made me mutter, *Of course he also makes pizza like this.* The flavor inventory goes on a little longer than my appetite does. But “He’d have made the pizza exactly like this for an empty house” saved it for me. He is not putting on a domestic performance for her. She gets to sit inside his attention without being its sole object, and she does not mind sharing it with a ball of dough. Then she tastes every separate thing, holds out her plate, and takes another slice. That is still the same miracle as the first restaurant: Vee eating without apologizing for being hungry.
 
-The repeated “received warmly” and the final explanation of the retired sentence press a little harder than they needed to; I had already felt it. Not enough to break the spell. Now I need Pace’s head—did he understand and choose the safer answer, or did it genuinely go past him?—and I still need Randi after MIRA. This chapter moved the central wound, so it was not a stall. Another beautiful morning that only adds to Vee’s pile without changing the information would start to feel like one.
+And then the shirt. I have been carrying that washed flannel since chapter 27, and the popcorn smell from chapter 38 is still on it in my head. Her putting it into his hands looked, for one terrible second, like another woman trying to return something before it could be taken away. But no—she corrects him. *This is still my shirt. You don’t get to keep it.* Then she asks for exactly what she needs, including the faintly absurd, devastating logistics of it. The whole weekend. Sunday. Smelling like him.
 
-My 1 a.m. text would be: *She built a sentence around “I love you” and called it not a test. He needed two breaths and still said “good together.” Cassie asked the right question. I need his head now.*
+He hears how many nights she spent breathing a dying shirt, and he does not make her defend one of them. He just puts it on over the shirt he is already wearing. Two shirts in his warm kitchen because she asked. I actually had to put the book down for a second. It is such a complete answer, and it still is not *I missed you*, and it certainly is not *what are we?* She has made a ritual for the nights that are not his without either of them naming the nights that are.
 
-GATE 42 — Cropped
+So yes: I am warm all over and more frightened for her. Vee has just protected Randi by deciding what Randi can bear; now I am back inside Vee being lovingly protected from a fact she needs. Everybody in this book calls the management care. Sometimes it is care. That is what makes my teeth hurt.
+
+My 1 a.m. text would be: *He put the flannel on over his other shirt and I forgot how to breathe. Also Vee threw her underwear onto the bench without looking. Give me Randi’s head before I start biting the furniture.*
+
+GATE 41 — The New Ordinary
 DECISION: CONTINUE
 CAPTURE: 9
 NEXT: 9
-HEAT: 0
+HEAT: 3
 ROMANCE: 3
-ALMOST-STOPPED: none
-WHY: Cassie’s “To you?” and Vee’s “Both” set the ache up; the cracker sentence and Pace’s warm, differently shaped answer finished me. I wasn’t close to quitting—I was pinned—but Vee filing the mismatch with the other flickers is now a loaded little pile.
+ALMOST-STOPPED: “From water buffalo,” he said, near the only thing he’d said in ten minutes.
+WHY: The hallway is ravenous, funny, and explicit, and the flannel pays off with one of the tenderest answers this relationship has managed. But the word is still missing, that thong landed on the bench, and after MIRA I need Randi’s interior before this beautiful ordinary can make me feel safe.
 
 LEDGER
-~ L3.1 DEEPENED: Vee cropping the photograph, the story, and finally her own declaration broke my heart; she is not less hungry, just getting better at making hunger fit the available frame.
-~ L7.1 DEEPENED: Cassie asks the one exact question and then lets “Both” stand. Vee being grateful and a little not is the surest sign that Cassie’s care is reaching her.
-~ L24.1 SHIFTED: The stopped hand and two breaths say the sentence reached him. What he gave back was real, but smaller than what she offered; I love him and trust the silence less.
-~ F35.1 DEEPENED: She builds a safe sentence instead of asking the unsafe one, then decides never to revisit the mismatch. Not-asking is becoming the proof of love I was afraid it would.
-~ W35.2 SHIFTED: Vee finally says a sentence built to carry “I love you,” and Pace answers in words rather than only touch—but not with the word, or with what she is to him. The direct question is still ahead.
-+ FEAR: Vee’s pile of flickers will keep doing its quiet “repair work” until one more warm morning makes the whole structure collapse at once.
-+ SUSPICION: Pace understood more of the cracker sentence than Vee is willing to hope; his two breaths and abandoned hand-responses may have been the answer he could not say.
-+ WAITING: Pace’s own account of the porch—whether he understood and chose the safer answer, or truly did not hear what she was offering.
++ FEAR: Randi will experience Vee’s drawer-and-flannel ordinary as proof that Pace has made a home without her, and Vee will end up paying for that homelessness.
++ SUSPICION: The green thong landing on the unusually proportioned table puts the bench back in play; Vee still does not see the furniture underneath her happiness.
+~ L3.1 DEEPENED: Vee hopping out of her jeans, taking a second slice, and asking plainly for the shirt made me love her appetite and her growing nerve even more.
+~ L24.1 DEEPENED: Pace hears exactly how many nights were inside that request and answers without teasing or making her beg twice; the two-shirt tenderness is real.
+~ F35.1 SHIFTED: She still swallows “fight for me,” but “This is still my shirt” and the whole-weekend request are real cracks in her habit of making not-asking look like peace.
+~ W35.2 DEEPENED: The shirt gets another eloquent answer without language; “I missed you” and “What am I to you?” remain unspoken.

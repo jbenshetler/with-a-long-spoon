@@ -1,42 +1,30 @@
-*capture-dag-v3-grounded · gate ch034 · ergo-1.0 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 91b5e0fb413a · dated · memory grounded: facts ck-ch030@consensus (audited, 3 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch033 · history ch001..ch033 · ledger no seed b2f30c1a531a · 2026-12-08*
+*capture-dag-v3-grounded · gate ch034 · ergo-1.0 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha f36f1d62f78c · dated · memory grounded: facts ck-ch030@consensus (audited, 3 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch032 · history ch001..ch032 · ledger no seed 7a9f6b0dc89f · 2026-12-08*
 
-REACTION — Oh, this was filthy, and the filthiest thing in it is how little Randi has to do. One *vanilla* and Vee is defending her romantic man by handing over the exact parts of Friday she had kept private. And Vee isn’t only being milked—that’s what makes it so good. She loves the pantsing story. She loves making Randi shriek, holding the pause, landing *Not at all.* Her pride and play are all over it. She thinks she’s showing Randi how desired she is, while Randi sits there with makeup that passes for bare skin, watching every degree of it arrive on Vee’s completely exposed face.
+REACTION — Oh, this was beautiful, and then it dropped my stomach straight through the floor. Vee bringing the dress but no overnight bag is so perfectly her: she can want the whole weekend as long as she calls it half a plan. And the private encore for its maker got me. The dress crossed a stage without him; now she dumps out her backpack, does her makeup, puts him in the recliner, and gives him the walk herself. She is not being unwrapped or discovered. She directs the whole thing. That one flat hand when he starts to rise—God.
 
-The mimosa got me before any of that: Vee’s cheapest available yes, ordered as lightly as if she’d had a thousand of them, and Randi’s “Two” making them the same. Vee warming because they match is such a small, real thing. Randi gives her that without knowing the arithmetic underneath it. Or without appearing to know. This whole relationship is in that little exchange—real sameness offered across an inequality Vee can feel but cannot make visible.
+The brighter lamp, the closed bathroom door, no footsteps in the hall, the hand he puts away: he lets her wanting fill the house without grabbing at it. Then she comes back in nothing but those heels and stands there. After everything her body has cost her, after all the hiding and editing and apologizing, she does not cover one inch. That felt like a triumph all the way through me. “Sunrise and sunset” is exactly the sort of too-smooth line I would normally side-eye, but it worked. He sees the finished dress *and* the woman who made the private showing; when forced to choose, he chooses the part that is not for the world, and she lets herself receive that as a gift rather than a consolation prize.
 
-Then Vee says, “He checked,” in broad daylight, and her body gives under the tablecloth. By *Not at all* I was gripping the book. She is proud of being that wet, that easy, that much—and still ashamed of all three. Randi gets to hear the pride and watch the shame, and Vee experiences the whole thing as showing off. What Vee keeps matters too: the actual *how* of him taking care of her fire stays behind her face, and Saturday’s private show is not laid out on this table. She is still trying to keep a country, even if she doesn’t know she’s defending the borders.
+And then: “does it still make you wish you were a dress?”
 
-Radford is where I felt the machinery most. The blond dancer, the interruption, the stranger’s bed, the “private dance”—it is all so perfectly aimed at Vee that for half a second I was outside the book, watching the author aim it. But then it becomes characterization: whether it happened, didn’t happen, or happened differently, Randi knows exactly how to deploy it. *Do what you need to* made my stomach drop. She can send Vee out of the room without appearing to send her anywhere.
+I said *oh, no* out loud. Vee thinks she has caught him being shy. I know she is quoting Randi. His face going still cannot be simple embarrassment to me, and Vee laughing, putting the phone face down, and protecting his future dirty talk instead of showing him the exchange made me want to shake the book. So close. So horribly close.
 
-And the bathroom is not a simple victory for Randi. Vee starts this time; she doesn’t merely catch her hand and leave. But at the first give of her own body, Randi’s face arrives—clear, fond, near, looking at her like she’s the best thing in the room. Vee can be seen by Pace and survive it. Randi’s gaze still turns her wanting into something she has to obey. *Ashamed and obedient* hurt. In the practice room, stopping felt like Vee keeping a limit. Here it feels much less free. And still: she came back unfinished. That matters, even if Randi never learns it.
+Randi is all over this scene she is not in: the heels she buckled, the silk hidden inside the dress, the stolen sentence Vee has turned into the second costume. “This is just for me” is romantic and unbearable at once. It does not make Vee’s desire less hers—she made this, every step of it—but I can already see how discovery could rewrite the whole night as another scene Randi authored. Please let Vee keep the knowledge that she did this herself.
 
-“Sticky fingers?” made me actually yelp. The pastry explanation is diabolical because it might be innocent. Vee cannot tell whether Randi has opened a door or shown her there was never one, and neither can I. Then Randi takes one neat bite, calls it delicious, and leaves the rest. Vee is all hunger; Randi portions hers. She can taste, stop, drink her coffee, and let that one corner of her mouth stay pleased while Vee loses whole sentences watching it.
+No sex, and the charge never dipped once. I would text somebody: *She gave him the private induction walk, came back naked in the heels, and then quoted Randi’s fake text to his face and thought she’d made him shy. I need the next chapter before she gets dressed.*
 
-And then *best friend.* I believe Randi might mean it completely. That is why it works on Vee, and why it got me too. Vee has just been told she is the closest person in the world to the woman who walks into rooms and rearranges them. Of course the cold goes luminous. Of course she has no guard up against being picked in that particular place. Then the kiss stays, leaves, comes back with more in it, and Vee is left tasting glaze from a pastry she never touched. Randi has fed her, marked her, and left her wanting without Vee being able to say that any of those things happened.
-
-Tender, filthy, sinister. I need Randi’s head so badly: Was Radford real? Did she know Vee didn’t finish? Was “Sticky fingers?” kindness, a test, or a leash? And when Vee finally wants Randi out loud, I want that yes to be as unforced and as fully hers as her appetite was at that table.
-
-GATE 34 — One Bite
+GATE 33 — Made-Up
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
 HEAT: 3
 ROMANCE: 3
-ALMOST-STOPPED: “Dress up, panties to the side, knees wide, doing a private dance.”
-WHY: Radford nearly felt too perfectly tooled, but the bathroom turns that artifice into characterization: Randi may be building the script, and Vee’s response is still completely real. “Sticky fingers?”, the one bite, and that final glaze left me scorching, suspicious, and desperate for Randi’s head.
+ALMOST-STOPPED: none
+WHY: Vee turns the induction dress into a private gift, then walks back naked and unashamed; Pace’s restraint and “just for me” make it scorching and romantic without a single touch. Then she quotes Randi’s stolen sentence to his face and calls his stillness shyness—I am reading on at a sprint.
 
 LEDGER
-~ L1.1 DEEPENED: Randi may mean “best friend” completely and still know exactly what she is doing with the timing; the double kiss made me love the wanting and trust the deniability less.
-~ F1.3 DEEPENED: She no longer needs Pace’s house or the bench: “vanilla,” a story, and an imagined gaze can put Vee at the edge and turn her own wanting into obedience.
-~ W1.5 SHIFTED: Vee now reaches Randi in fantasy and lights up at being chosen by her, but she still calls it friendship; this time her stopping feels more cowed than sovereign.
-~ L3.1 DEEPENED: The cheap mimosa, the crowing over Pace’s shorts, and the pride in “Not at all” keep Vee’s appetite and authorship alive even while Randi steers the telling.
-~ S6.1 DEEPENED: “Vanilla” is the finder’s move in miniature: Vee defends Pace by surrendering the private report, and Randi ends up inside the fantasy as the watcher.
-~ F8.1 DEEPENED: Vee has now handed over the wet check, the slow stripping, and the spanking; discovery could turn even this proud, playful telling into retroactive “proof” that she wanted everything.
-~ S15.1 DEEPENED: Radford may be memory, invention, or a memory sharpened for this room; either way, it works as a script that puts Randi’s body and gaze inside Vee.
-~ W16.1 DEEPENED: The arrangement is still undisclosed, while Vee’s best-friend longing and response to Randi give discovery even more intimacy to curdle.
-~ S26.1 DEEPENED: Randi will not leave “romantic” alone; she turns it into “vanilla” until Vee produces sexual proof, as if Pace’s private happiness with Vee must pass back through her.
-~ G29.1 DEEPENED: Vee’s private life is still being spent without her informed consent, only now she supplies it in daylight while Randi watches it move through her body.
-~ S31.2 DEEPENED: The missing goodbye has become a longer double kiss and a best-friend claim; withdrawing the form and restoring it keeps Vee moving toward Randi without Randi having to ask.
-~ W31.3 DEEPENED: I still need Randi’s head: whether she engineered the bathroom exit, whether “Sticky fingers?” was a door or a warning, and whether she knew Vee came back unfinished.
-+ SUSPICION: Randi’s one neat bite looks like portion control: she can taste, stop, and leave Vee carrying the sweetness, while Vee is left with all the hunger and none of the release.
-+ WAITING: For Vee to want Randi out loud without being cornered into it—and for this unfinished stop to count as much as any yes she eventually gives.
+~ L3.1 DEEPENED: Vee did not merely endure being looked at; she built the show, stopped him with one hand, and stood in the lamplight without covering herself. Her appetite and authorship were completely hers.
+~ L24.1 DEEPENED: The brighter lamp, the chair he stays in, and the hand he puts away make his restraint feel like reverence. “Just for me” got me; what he does with that quoted sentence will decide whether the moment stays clean.
+~ F8.1 DEEPENED: Discovery now has this private encore to poison too. Vee may learn that Randi was in the shoes, the silk, and the sentence while Vee believed she was giving Pace something that belonged only to them.
+~ W26.2 SHIFTED: Vee finally spoke Randi’s stolen line to Pace and watched his face change—but she filed it under shyness and put the phone away. The full exchange is still unexploded.
+~ W31.3 DEEPENED: Randi’s stolen sentence is now inside Vee and Pace’s private ritual. I need Randi’s own account more than ever, and I need to know what she thought that sentence would do.
++ SUSPICION: Pace’s stillness may be recognition that he never sent that line; if so, he now has to ask Vee, ask Randi, or let Vee’s “I made you shy” explanation stand.

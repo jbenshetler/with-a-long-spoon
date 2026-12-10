@@ -1,46 +1,34 @@
-*capture-dag-v3-grounded · gate ch043 · ergo-1.0 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 82fcb0be4c34 · dated · memory grounded: facts ck-ch040@consensus (audited, 11 non-fact sentence(s) dropped, 1 trimmed) (stale) + raw ch041..ch042 · history ch001..ch042 · ledger no seed b56b241bd45c · 2026-12-08*
+*capture-dag-v3-grounded · gate ch043 · ergo-1.0 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha d47aa1f67e81 · dated · memory grounded: facts ck-ch040@consensus (audited, 11 non-fact sentence(s) dropped, 1 trimmed) (stale) + raw ch041..ch041 · history ch001..ch041 · ledger no seed 71ca69d29435 · 2026-12-08*
 
-REACTION — Oh, this got me, mostly because Vee finally asks the question and asks it *badly*. Not in a carefully built cracker sentence. Not in a way he can receive as a gift. “Is this what we are now?” comes out too loud, with an edge she didn’t mean to put there, followed by “just sex” and “really good sex” and the fear underneath both. My whole body sat up. She said it.
+REACTION — This one hurt in a clean, quiet place. Cassie asking, “So what is he… Not to your dad. To you,” was the exact question, and Vee’s “Both” got me before Pace ever opened his mouth. She can give her parents a boyfriend with an audible question mark attached; she can crop the photograph at the waist and the story wherever it stops fitting. What she cannot tell her father is that Pace *made* the dress, because that is the part that reveals how extravagantly she has been known. “Too good is its own kind of suspicious” went straight through me. She thinks she’s protecting Pace from her father’s suspicion. I know there is a catch—just not one her father would know how to find.
 
-And Pace thinks. He doesn’t immediately soothe her, doesn’t reach for her, doesn’t make her regret the volume. That still matters to me. But “Where do you want to go tonight?” is a real answer and an escape hatch at once. Public can be solved. Public has an address and a time. He can take her there without ever saying what she is to him.
+Her mother watching every second helping and asking whether Vee is making herself sick hurt too. Vee is finally eating, sleeping, and happier than she has ever been, and her mother can only read the change as danger. Cassie looking at that mostly empty tray did more than a speech could have. And then there was Vee solemnly explaining the dancing before Cassie’s “How many times have you actually gone dancing?” made me laugh out loud. Once. Of course it was once. “How am I supposed to tell her it’s the sex? The amount of sex?” is funny and also the whole problem: there is no respectable version of Vee’s actual life that she knows how to hand across a table.
 
-Then he goes. No hesitation, no steering her toward some quieter restaurant he would prefer, no making her pay for the ugly way she asked. Chili’s. That matters too.
+Then the porch, and that cracker sentence. It is enormous. It is not *thank you for dinner*; it is *I was living on almost nothing and you showed me what enough felt like.* She keeps telling herself it is not *I love you*, not a test. Of course it is a test—not a cruel one, just the kind you build when you want somebody to meet you without having to jump first.
 
-At first I was completely inside Vee’s reading of the restaurant: his eyes lifting to the screen, the fork being squared and squared again, “Sorry, say it again?”, that unprecedented flicker of irritation. She has never seen him fail to manage a room. She has no category for him except attentive or withdrawing, so his overload becomes proof that he doesn’t want to be seen with her. “The just-sex of it, proven in fluorescent light” hurt because the evidence is real and the conclusion is not.
+Pace’s hand stopping, the two abandoned responses, those two breaths: something reached him. I don’t think he was bored, or cold, or smoothly managing her. That is what makes “I love how good we are together” hurt so much. It is not nothing. It may be as close as he can get. But it moves her sentence from *you know me* to *we work*, and then “what your body does” takes them back into the country where he is fluent. He gives her something real too—he has never had this either, and her response undoes him—but it is not the same shape as what she offered. They are both so articulate, and both trying to be known without going first.
 
-His explanation rearranged the whole night for me. “The whole of it, all at once.” The silent television, the controlled quiet of his house, the way he listens with his entire attention — suddenly those aren’t just more rooms in the competence palace. Sometimes he can’t filter the world down to one person. Sometimes listening costs him something. And he went anyway, because she asked.
+Her little *wait* behind the breastbone was the most honest thing in the chapter. And then the quilt and his arms make it go away. Of course they do. That is the danger: his tenderness keeps arriving just in time to anesthetize the question. Two days later, standing over a dryer, she can finally hear the mismatch. “I do not know what just happened” is exact. So is the fact that she immediately decides never to ask. She puts it with the other flickers and refuses to look at the pile. That pile is now a loaded thing.
 
-“Somewhere quieter, I can. And I do.” That little *I do* nearly took me out. For half a second it sounds like the vow she wants, and it means he listens. It is a beautiful answer to a question adjacent to the one she asked. And I know Randi is standing behind any honest noun he could give Vee. He can’t say *girlfriend* in the way Vee means it without opening the door he has kept shut all fall. His sensory truth is real. It is also convenient.
+The repeated “received warmly” and the final explanation of the retired sentence press a little harder than they needed to; I had already felt it. Not enough to break the spell. Now I need Pace’s head—did he understand and choose the safer answer, or did it genuinely go past him?—and I still need Randi after MIRA. This chapter moved the central wound, so it was not a stall. Another beautiful morning that only adds to Vee’s pile without changing the information would start to feel like one.
 
-The fight before that made me want to shake Vee and hold her at the same time. She knows he wasn’t cold after the Rusty Nail. She knows who carried the pie up whose steps. But she needs him more than he appears to need her, and needing him makes her mean. Then comes “she had forgiven him,” and I understood that too, which didn’t make it less infuriating. If she is the injured party graciously granting forgiveness, she doesn’t have to be the hungry woman asking to be chosen. It gives her a clean shape to cross the room inside. It also lets the real question off the hook.
+My 1 a.m. text would be: *She built a sentence around “I love you” and called it not a test. He needed two breaths and still said “good together.” Cassie asked the right question. I need his head now.*
 
-The nachos were almost unbearable. He never sneers at them; her own changed appetite does the damage. “Fine had been plenty” once, and now fine tastes like salt and packet heat and a chip collapsing under the weight. She can’t go back to not knowing, and she still can’t get all the way forward. The billboard-and-painting sentence was the one place I felt the prose admiring its own metaphor — the dead chip had already told me.
-
-And then the sex. It is scorching because Vee is asking with her body for something she couldn’t get in language: proof that his wanting can exceed his management of it. She wants his control to give. She wants to be the thing that makes him forget himself. For a long time he stays maddeningly careful, and then he doesn’t. That urgency isn’t just another expert technique. He is overwhelmed too. I felt the difference.
-
-Which is why “the name for what they were, whole, pushing for the surface” and her orgasm drowning it — “as she let it” — landed so hard. She isn’t only being silenced by him. Some part of her uses the release to get through another night without making him answer. I can want everything he does to her and still see what the wanting is being asked to cover.
-
-The aftermath wrecked me. Vee can say *I belong to him* without hesitation. The question is whether he belongs to her, and nothing in that bed can prove it. He has given her his body, his control, his food, his drawer, his flannel, his listening. All of it is real. Almost all of it stops at the front door. Last chapter’s cropped photograph and audible question mark on *boyfriend* are sitting right behind her now. She doesn’t want a noun because she’s conventional. She wants a reciprocal claim she could hold up in daylight.
-
-This wasn’t a stall: she asked, he took her out, he disclosed something new and costly, and his control genuinely broke. But I felt the circuit closing again — question, beautiful partial answer, sex, word put away. I need Randi now, MIRA and all. And I need Vee, just once, to ask without attaching the question to a restaurant or letting her body make the silence survivable.
-
-My 1 a.m. text would be: *She finally asked if they were just sex. He took her to Chili’s without blinking, got quietly wrecked by the noise, and told her he listens. Then his control broke and I forgot language for a while. Vee didn’t. She’s still lying there with no noun. Randi’s head. Now.*
-
-GATE 43 — Under the Rug
+GATE 42 — Cropped
 DECISION: CONTINUE
 CAPTURE: 9
 NEXT: 9
-HEAT: 3
-ROMANCE: 2
+HEAT: 0
+ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: Vee finally asks out loud, and Pace’s immediate outing plus that sensory answer are real; his control breaking is scorching. But she turns a false accusation into “forgiveness,” lets release drown the word again, and ends with the same unnamed bond—moved, frustrated, and still reading.
+WHY: Cassie’s “To you?” and Vee’s “Both” set the ache up; the cracker sentence and Pace’s warm, differently shaped answer finished me. I wasn’t close to quitting—I was pinned—but Vee filing the mismatch with the other flickers is now a loaded little pile.
 
 LEDGER
-+ FEAR: Vee will keep accepting evidence of desire and attention as evidence of reciprocal claim until she has a whole life with Pace that cannot be spoken about outside his house.
-+ SUSPICION: Pace’s sensory explanation is true and also lets him answer the public-behavior question without touching the name; any honest noun would force Randi into the room.
-+ WAITING: For Vee to ask “What am I to you?” with no restaurant attached, and for Pace to answer before her body can make the silence feel survivable.
-~ W35.2 SHIFTED: She finally asks whether they are “just sex.” He answers with action, listening, and an honest limitation, but not love or a name; the direct question has arrived without being directly answered.
-~ F35.1 SHIFTED: She can ask now, but she still converts the partial answer into “forgiveness” and lets release put the word away. The not-asking has become not-making-him-answer.
-~ L24.1 DEEPENED: He takes her out without hesitation, absorbs a false accusation without cruelty, and admits the room overwhelms him. I love him more; the structural silence is worse.
-~ L3.1 DEEPENED: Vee is wrong, sharp, hungry, and still exact about the thing she cannot prove. Asking badly did not make the need less true.
-~ F42.1 DEEPENED: She no longer merely files this away; she lies awake naming the whole asymmetry. She still will not take it back to him, but “nothing happened” is no longer available.
+~ L3.1 DEEPENED: Vee cropping the photograph, the story, and finally her own declaration broke my heart; she is not less hungry, just getting better at making hunger fit the available frame.
+~ L7.1 DEEPENED: Cassie asks the one exact question and then lets “Both” stand. Vee being grateful and a little not is the surest sign that Cassie’s care is reaching her.
+~ L24.1 SHIFTED: The stopped hand and two breaths say the sentence reached him. What he gave back was real, but smaller than what she offered; I love him and trust the silence less.
+~ F35.1 DEEPENED: She builds a safe sentence instead of asking the unsafe one, then decides never to revisit the mismatch. Not-asking is becoming the proof of love I was afraid it would.
+~ W35.2 SHIFTED: Vee finally says a sentence built to carry “I love you,” and Pace answers in words rather than only touch—but not with the word, or with what she is to him. The direct question is still ahead.
++ FEAR: Vee’s pile of flickers will keep doing its quiet “repair work” until one more warm morning makes the whole structure collapse at once.
++ SUSPICION: Pace understood more of the cracker sentence than Vee is willing to hope; his two breaths and abandoned hand-responses may have been the answer he could not say.
++ WAITING: Pace’s own account of the porch—whether he understood and chose the safer answer, or truly did not hear what she was offering.

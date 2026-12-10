@@ -1,44 +1,64 @@
-*capture-dag-v3-grounded · gate ch038 · gemini-4-argon · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 7836f8087b8a · dated · memory grounded: facts ck-ch030@consensus (audited, 3 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch037 · history ch001..ch037 · ledger no seed 50478741ee7e · 2026-12-09*
+*capture-dag-v3-grounded · gate ch038 · gemini-4-argon · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 4ec3d9ade6b1 · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) (stale) + raw ch031..ch033 · history ch001..ch033 · ledger no seed 943c8584b21c · 2026-11-06*
 
 REACTION
 
-Oh, this little chapter just went straight into my chest like a splinter—a "kernel" at the bottom of the bowl that won't break down.
+Oh, my God. This chapter had so many layers happening underneath that dark green velvet booth that I kept gasping and rereading paragraphs!
 
-After the intense, velvet-booth high of Chapter 34, stepping out into the overheated dorm hallway with a warm plastic basket of laundry and smelling burnt-butter microwave popcorn under Meg's door felt like waking up in the real world. Look at the first sentence: *"Monday was the first of the nights she'd asked him for."* After Cassie told her flatly last Monday (*"You don't come home school nights"*), Vee asked Pace for some nights back in her own life so she could do her laundry and her stats reading—and the second she comes back up from the basement, she realizes how long it's been since she sat on Meg's bed watching *Titanic* with her actual peers! Look at how generous Meg and Kayla are when they open the door: *"Cast out from Shangri-La?"* and immediately shifting apart on the bed to make room for her without an ounce of resentment that she's been MIA for a month.
+First, THE JACKET LINE JUST DROPPED!
+*"You're not greedy. You're just finally hungry out loud."*
+And watching it land in context—when Vee confesses she has "sex brain" on a Tuesday afternoon in the library and asks if she's turning into a "sex pervert," and Randi softens and tells her *"You've been starving your whole life and calling it fine, and now you're not, and you've gone and decided that's the flaw"*—was so genuinely generous and healing! That's what makes Randi such an unforgettable character: even when she's manipulating the chessboard, her affection for Vee and her validation of Vee's appetite are 100% real. And right after that absolution, Vee cuts into the expensive eggs Benedict she finally let herself order (on that credit card!), drags her toast through the pooled gold yolk and hollandaise, and groans *"this is the best part. The middle, when it goes everywhere."* Pure sensory heaven.
 
-And Kayla solemnly climbing off the bed to smell Pace's legendary flannel shirt on the hanger, shutting her eyes, and saying:
-*"He smells kinda generic. I mean, clean, but nothing special... To me."*
-*"She just washed it,"* Meg says without even looking away from the screen! I laughed out loud—and then Kayla smoothing it flat with both palms and giving it a respectful little pat!
+And then watch what happens when Vee moves past the sex and starts describing the *domestic, emotional intimacy* she has with Pace—the exact things Randi refused or walled herself off from!
+- Watching him cook real food from nothing: *"Like my mouth had been asleep since I was born and nobody told me. Like I'd been eating with the sound off."*
+- Sitting in his kitchen in comfortable silence without having to perform.
+- Sleeping whole nights there, "just him and the trees out there, nobody else, all woods."
+- And then the line she thought in bed in Chapter 33, now spoken right into Randi's face:
+*"Like he wants me. With the body attached. Not — the other way around. God, that sounds unhinged."*
 
-AND THEN THE TWO SNAGS IN THE CONVERSATION. Both of them made my breath catch:
-First, Kayla asks:
-*"So what do you do? Watch movies? All those weekends with your boyfriend?"*
-*"Vee's hand stopped with the popcorn halfway up, something snagging under her ribs, and she was talking before it let go."*
-WHY DID SOMETHING SNAG UNDER HER RIBS?! Because of the word **boyfriend**! The exact word from the jacket blurb (*"He gives her everything but a word for what they are"*). Kayla calls Pace her boyfriend as the most natural, obvious thing in the world after "all those weekends," and it snags right under Vee's ribs because Pace has *never* called himself her boyfriend or given her a word for what they are! And notice how Vee talks right past the snag by making a sex joke ("Movies? We'd have to get out of bed") and then telling them about how Pace reads *Alice in Wonderland* to her with her head in his lap and does the voices! (Which, by the way—Pace reading *Alice in Wonderland* aloud to Vee with voices while her head is in his lap?! My heart!)
+AND LOOK AT WHAT THAT DOES TO RANDI:
+*"Randi didn't answer. Vee looked up. Randi's eyes had gone bright and a little unfixed, held on her, and she gave her head one small shake, as if to clear it, and there was a catch in her breath she didn't quite smooth over. It stopped Vee — she had never watched a story land on Randi like this. 'It doesn't,' Randi said. Low, and not quite even."*
+While naive, big-hearted Vee thinks her romantic story just moved Randi to tears like a good movie, WE know why Randi's eyes just went bright with unshed tears and her breath caught! Because in Chapter 1, Randi locked herself in Pace's bathroom and vowed never to let him see the vulnerable person inside her body again; she reduced what she and Pace had to sex and control so she could never be hurt, and now she is sitting across a booth listening to Vee describe being loved *whole*—person first, body attached—in the exact house where Randi kept herself behind a wall!
 
-And then the SECOND snag, two seconds later, when Meg asks:
-*"What about your new friend? The sorority girl?"*
-*"Vee lit before she could help it. 'Randi.' The name alone did something to her face, and Kayla saw it. 'We do brunch Saturdays. She's so much fun. You'd love her.'*
-*'That's your Pace face,' Kayla said, and pointed a piece of popcorn at her."*
-**"THAT'S YOUR PACE FACE."**
-Out of the mouths of babes! Kayla—sweet, round-faced Kayla who cries at the old couple in *Titanic*—takes one look at Vee's face when Vee says the name *Randi* and clocks that Vee is making the exact same lovesick, lit-up face for her "Saturday brunch friend" that she makes for the man she's sleeping with!
+And notice how Randi recovers! She asks what music Pace plays, and Vee says:
+*"When he's cooking it's piano, mostly, old and soft... And then later it's Fleetwood Mac, or some Garth Brooks song I grew up on, and it's never wrong — like the house knows what the evening is before I do. It's going when I walk in. Every time. I've never once heard it start."*
+Wait—in Chapter 6, when Randi walked into Pace's house, **Steely Dan** was playing low in the front rooms! For Vee, he plays soft piano and Fleetwood Mac and the Garth Brooks songs *she grew up on*!
 
-And the way they all cry together at the end of *Titanic*—Kayla wailing into a roll of toilet paper, Meg with her jaw set insisting *"I'm not crying,"* and Meg leaning in the doorway as Vee leaves to say *"Smell popcorn. Knock."* What a quiet, aching contrast between real, unmanipulated female friendship in a dorm room and the velvet-booth theatre of Saturday brunch.
+AND THEN THE PHOTOGRAPH.
+Remember last chapter when Vee made Pace swear *"Only if you promise you'll never share me with anyone"* and Pace promised *"Never. I'd never share your photograph"*?!
+Pace didn't share the photograph with Randi—**VEE JUST SHARED IT WITH RANDI HERSELF!**
+And look at *how* Randi got her to do it! It is the exact reverse-psychology move Randi used in Chapter 15 ("You don't have to tell me")!
+First, Vee had already cropped a waist-up version of the pinup photo *the morning after* ("had had it ready since the morning after") specifically to show Randi! Stop and think about that: on Friday morning, Vee cropped her naked pinup photo for Pace so she could show her top half to Randi at Saturday brunch!
+Second, Randi slides the phone back across the tablecloth and says, *"You don't have to show me."* Which immediately makes Vee show her the waist-up cropped photo ("bare to the waist, the red mouth, the swept-back hair").
+Third, after staring at Vee's bare breasts on the screen until she has to draw a breath and come up "as if from a distance" (*"Okay, Miss November"*), Randi taps the exact nerve she knows Vee can't resist:
+*"Legs like yours, though — and you only gave him half?"*
+And because Vee refuses to let Randi think she's a girl who flinched, Vee pulls up **the full, uncropped naked pinup photo** and puts the phone right into Randi's hand: *"I gave him all of it."*
 
-And that ending in Vee's dark, cold room with Cassie asleep in the lower bunk: Vee taking off her t-shirt and bra to put Pace's freshly washed flannel shirt against her bare skin so her nipples tighten under it, feeling the phantom weight of his sleeping arm over her ribs, and breathing into the collar only to get *fabric softener* while she sits up past two in the morning doing the stats reading she fell behind on.
+And what happens five minutes later under the tablecloth?!
+*"Under the table something brushed Vee's leg, deliberate as a fingertip, and came back and did it again. She looked down. Randi's shoe lay on its side on the floor, and above it her bare toes were wriggling, the nails painted sky blue. When she looked up, Randi was smiling at her, and went on with what she'd been saying."*
+Right after Randi says *"Showing him your toes, eh?"* over Vee's naked photo, Randi slips her own shoe off under the booth table and strokes Vee's leg twice with her bare, sky-blue-painted toes while smiling straight into her eyes!
 
-That "boyfriend" snag under her ribs is the exact kernel at the bottom of the bowl. Now that Kayla said the word out loud, Vee isn't going to be able to un-feel its absence. Where are we going next—stats class, or asking Pace what they are?!
+And THEN Vee invites Randi to take a Tuesday/Thursday night Anthropology class with her next semester—7:00 to 8:20 p.m., *without Cassie*!
+*"'Just us,' Randi said — and it came out softer than the plan called for, a small roughness under it, there and gone"*
+AND THEN OUTSIDE ON THE SIDEWALK:
+*"And then Randi's mouth, easy, only what they did — except that this time, when it should have ended, Vee was the one who wouldn't let it, leaning up the last half-inch after Randi as she started to draw back, taking a second of it for herself, not ready to give the morning up. She noticed it, and decided it was what she wanted, and didn't bother about it again."*
+VEE CHASED RANDI'S MOUTH FOR THE SECOND KISS! And she noticed herself doing it, *decided it was what she wanted*, and didn't even make an excuse for it in her head! And the way Randi pulls back just far enough to break the kiss and holds Vee's eyes from an inch away—"close, steady, a beat past what a goodbye needed"—before smiling and saying *"See you soon, gorgeous"*...
 
-GATE 38 — Kernel
+And now Vee is driving right back to Pace's house on Saturday afternoon after leaving him for two hours while he was at the gym! Wait—she didn't even mention the top bathroom drawer to Randi because she was too busy telling her about the sex, the sleeping, and showing her the naked pinup photo! What happens when Randi tells Pace she saw the photo—or when Randi shows up at Pace's house next?! I need the next chapter right now!
+
+GATE 34 — All the Time
 DECISION: CONTINUE
-CAPTURE: 9
-NEXT: 9
-HEAT: 1
+CAPTURE: 10
+NEXT: 10
+HEAT: 2
 ROMANCE: 2
 ALMOST-STOPPED: none
-WHY: This was a pitch-perfect, quietly aching dorm chapter where two tiny moments hit like thunderclaps: the snag under Vee's ribs when Kayla casually calls Pace her "boyfriend," and Kayla pointing a piece of popcorn at Vee when she says Randi's name and declaring, "That's your Pace face." Plus, finding out Pace reads *Alice in Wonderland* to her with voices while she lies in his lap made me melt.
+WHY: This chapter was packed with unforgettable payoffs—the jacket line ("You're just finally hungry out loud"), Randi's breath catching in real pain when Vee says Pace "wants *me*. With the body attached," Randi reverse-psychologizing Vee into handing over the full uncropped naked pinup photo and then stroking Vee's leg under the table with her bare sky-blue toes, and Vee actively chasing Randi's mouth to deepen their goodbye kiss!
 
 LEDGER
-+ LOVE: Kayla solemnly burying her nose in Pace's freshly washed flannel shirt ("He smells kinda generic... To me") and Meg deadpanning "She just washed it" without looking away from *Titanic*.
-+ LOVE: The reveal that Pace reads *Alice in Wonderland* aloud to Vee—doing the voices!—with her head in his lap on the couch, and Kayla immediately pointing a piece of popcorn at Vee when she lights up over Randi's name ("That's your Pace face").
-+ FEAR: The snag under Vee's ribs when Kayla casually says "your boyfriend"—the unpopped kernel of having no word from Pace for what they are has just lodged itself in Vee's chest.
++ LOVE: The jacket line landing in full context ("You're not greedy. You're just finally hungry out loud"), followed immediately by Vee cutting into the expensive eggs Benedict she dared to order and dragging her toast through the running gold yolk.
++ LOVE: Randi's eyes going bright and unfixed and her breath catching ("It doesn't," low and uneven) when Vee says Pace wants *her* with the body attached, not the other way around—and Vee innocently feeling proud that her love story moved Randi.
++ LOVE: The hilarious and devastating twist on "Never. I'd never share your photograph"—Pace kept his promise, only for Vee herself to pre-crop a topless version for brunch and then let Randi bait her ("and you only gave him *half*?") into handing over the full, uncropped naked pinup photo.
++ LOVE: Randi slipping her shoe off under the booth table right after saying "Showing him your toes, eh?" and brushing Vee's leg twice with her bare, sky-blue-painted toes while smiling into her eyes.
++ LOVE: Vee leaning up a half-inch to chase Randi's mouth when the goodbye kiss starts to end, taking a second kiss for herself, noticing she did it, and simply deciding "it was what she wanted."
+~ F20.6 DEEPENED: Vee's old budget caution is dissolving under Randi's influence—she now skips right past the cheap soup to order the expensive eggs Benedict and puts her card down to pay and tip well without even looking at the number.
+~ F33.4 SHIFTED: Pace didn't share Vee's naked pinup photo with Randi—Vee shared it with Randi *herself* after Randi used "You don't have to show me" and "you only gave him *half*?" to coax the full uncropped image onto the brunch table!

@@ -4,7 +4,7 @@ She carried it all the way back from the music building and none of it went anyw
 
 The lock stuck and she put her hip into it.
 
-Cold met her at the door. Cassie was at her desk with the reading and the highlighter, her ball cap pulled low, and the window behind her stood open on the gray afternoon, wider than it had any business being. Or it looked wider. The highlighter didn't go down.
+Cold met her at the door. Cassie was at her desk with the reading and the highlighter, her short brown hair shoved back any which way, and the window behind her stood open on the gray afternoon, wider than it had any business being. Or it looked wider. The highlighter didn't go down.
 
 "Hey," Vee said.
 
@@ -30,21 +30,27 @@ Then she got up and crossed the room, and she had to come right past Vee to do i
 
 Vee's face went hot again, a different hot. "You're just jealous."
 
-"Hardly." Cassie didn't move. "Girls like her owned my high school. Wrong phone, wrong car, wrong jacket, and you weren't in the group chat, you were in somebody's TikTok. My friends spent four years trying not to be seen. Then those girls graduated and pledged."
+"Hardly." Cassie didn't move. "Girls like her owned my high school. Wrong phone, wrong car, wrong jacket, and you weren't in the group chat. Or worse, you were the joke of somebody's TikTok. My friends spent four years trying not to be seen. Then those girls graduated and pledged."
 
 "Randi isn't—"
 
-"So why you?" Flat. Not unkind. Cassie said it like she was reading it off a list. "Your car didn't get better. Your shoes didn't get sharper. You didn't rush."
+"Then why you?" Cassie cut across her, louder than Vee had ever heard her get. "Your car didn't get better. Your shoes didn't get sharper. You didn't rush."
 
-Vee's hand went up to her collarbone and stayed there.
+It went in exactly where she kept it. Freshman fall, the girls in the dining hall with their letters on, the boots and the bags and the coats, and Vee had known what every bit of it cost without anybody telling her. She'd never registered. She'd never set foot inside a sorority house until Friday, and that one was Randi's. Cassie knew all of it. Cassie was the one she'd told. Her face burned, and she was standing there in her underwear in front of her, and she got the robe on and yanked it shut.
 
-"What does she want from *you*?"
+"Wow," she said. "So I'm not good enough for her. That's what you think."
 
-There wasn't anything in Vee to answer it with. There was the robe in her fist and the gooseflesh going down slow on her arms and her throat doing something she didn't want Cassie to see.
+"That's not—"
+
+"You don't even *know* her. You've never said ten words to her."
+
+Cassie's voice dropped. "What does she want from *you*?"
+
+Vee's throat was doing something she didn't want Cassie to see.
 
 "Randi is my friend," she said. "I *like* her."
 
-She turned her back and got the rest of her clothes off and the robe on, and she took her things and went through the bathroom door and locked it, and then locked the other one, and ran the water as hot as it would go. She stood under it a long time. She didn't do anything about anything. She stayed until her fingers had gone to prunes.
+She turned her back and got her underwear off under the robe, and she took her things and went through the bathroom door and locked it, and then locked the other one, and ran the water as hot as it would go. She stood under it a long time. She didn't do anything about anything. She stayed until her fingers had gone to prunes.
 
 ---
 
@@ -58,13 +64,13 @@ Vee opened the closet. His shirt hung on its hook where she'd left it, washed so
 
 *You didn't rush.*
 
-And her own voice in there with them, loud. *You're just jealous.* She had heard herself say it. She'd known while it was coming out of her that it wasn't true, and she'd said it anyway, because it was the thing that was nearest.
+And her own voice in there with them, loud. *You're just jealous.* She'd meant it as the cheapest thing she could find. Up here it didn't sound cheap. It sounded true, only not the way she'd meant it. Not jealous of Randi. Jealous of every time Vee turned the other way in her seat after stats, and today she'd done it with Cassie right there, mid-sentence about the problem set. But she'd had to tell somebody. She couldn't have told Cassie, not the kitchen, not his wet hand and what it had done to her. Cassie wouldn't have known where to look. Randi hadn't been shocked. Randi had leaned in and laughed and told her one back, and it had all made sense.
 
-Senior year. The cafeteria with the long windows and the good table under them, the one you didn't have to save, and all of them at it, her friends, and Vee in the middle laughing so hard she had to put her head down on her arms. She could see it so clearly. The light on the table. She had never once looked over.
+Senior year. The cafeteria, and the good table, good because of who sat at it, and all of them at it, her friends, a seat saved for her every day, and Vee in the middle laughing so hard she had to put her head down on her arms. She could see it so clearly. She had never once looked over.
 
-She looked now. Across the room by the tray return there was a table where nobody was laughing. Five or six kids, eating, most of them with their phones out, looking down. She knew one of them. A girl from chem lab, junior year, the same lab bench for a whole semester, a girl who'd lent her a pencil and never asked for it back. Straight brown hair. A purple hoodie she wore every day. Vee couldn't find her name. She went after it, lying there, and it wouldn't come, and that was worse than anything Cassie had said. Bree. It came late. Brianna. She couldn't get the last name at all.
+She looked now. Across the room by the tray return there was a table where nobody was laughing. Five or six kids, eating, most of them with their phones out, looking down. She knew one of them. A girl from chem lab, junior year, the same lab bench for a whole semester, a girl who'd lent her a pencil and never asked for it back. Straight brown hair. A purple hoodie she wore every day. Vee couldn't find her name. She went after it, lying there, and it wouldn't come. Something with a B. That was as close as she got, and it was worse than anything Cassie had said.
 
-Cassie's friends had sat at a table like that. Four years of it. Four years of eating fast with your head down and listening to a table across the room laugh, not knowing if it was at you, and knowing it didn't matter if it wasn't, because it could be.
+Cassie's friends had sat at a table like that. Four years of it. Four years at the edges of everything, out of the way in the halls, getting the parties in scraps of overheard conversation, outside every laugh in the room, not knowing if it was at you.
 
 She held the note up over her face and unfolded it.
 
@@ -72,7 +78,9 @@ She held the note up over her face and unfolded it.
 
 The heart in one stroke. Her name. *P.S. All better?*
 
-What could Randi want? She turned it over the way you turn over a rock, and there was nothing under it. Randi came down the row in stats and her whole face changed when she saw Vee, every time, like Vee was the good news she'd been waiting on all morning. Randi listened to every word. Randi told her things she said she'd never told anybody, and Vee told her things back, and there wasn't anything either of them had to hold back from the other, not one thing. Randi had a car like that and a house full of girls and a seat on the board and a life that looked like a picture of a life, and she could have spent her afternoons with anyone at all, and she spent them with Vee. Vee couldn't think of anything she had that Randi didn't already get from her for free. She knew Randi liked her. When she was with Randi she felt like the best thing in the room, and she didn't know what you were supposed to do with that except want more of it.
+What could Randi want? She turned it over the way you turn over a rock, and there was nothing under it. Randi came down the row in stats and her whole face changed when she saw Vee, every time, like Vee was the good news she'd been waiting on all morning. Randi listened to every word. Randi told her things she'd never told anybody, and Vee told her things back, and there wasn't anything either of them had to hold back from the other, not one thing.
+
+Randi had the new Mercedes and a house full of girls and a seat on the board and a life that looked like a picture of a life, and she could have spent her afternoons with anyone at all, and she spent them with Vee. Vee couldn't think of anything she had that Randi didn't already get from her. She knew Randi liked her. When she was with Randi she felt like the best thing in the room, and she didn't know what you were supposed to do with that except want more of it.
 
 She folded the note back up along its creases and held it on her chest under her hand.
 
@@ -82,7 +90,7 @@ A little after six she hung his shirt back on its hook and got dressed and went 
 
 The room was hot when she let herself in. The radiator had had it all evening with the window shut, and the air was close and dry, and Cassie was on the bottom bunk turned to the wall, in shorts, with the blanket kicked down to her feet.
 
-Vee opened the closet door wide so it stood between the bunk and the sink, and took his shirt down off the hook, and turned on the light over the mirror. She brushed her teeth with the water running thin so it wouldn't make noise, and spat, and turned the light off, and got out of her clothes and into his shirt in the dark.
+Vee opened the closet door wide and set it so the light wouldn't reach Cassie's bunk, and took his shirt down off the hook, and turned on the light over the mirror. She brushed her teeth with the water running thin so it wouldn't make noise, and spat, and turned the light off, and got out of her clothes and into his shirt in the dark.
 
 She had her hand on the ladder when she stopped.
 

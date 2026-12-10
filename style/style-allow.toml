@@ -2034,6 +2034,48 @@ text = "She went off fast between the tables, not looking back, and Vee watched 
 note = "Randi's quick exit; author-approved Fed beat 2026-11-21"
 
 [[ok]]
+fp   = "fc2b8bef645b"
+rule = "could-not-have-said"
+file = "scenes/forward-and-backward.md"
+text = "She couldn't have told Cassie, not the kitchen, not his wet hand and what it had done to her."
+note = "author sign-off 2026-12-10, Forward and Backward revision round"
+
+[[ok]]
+fp   = "d8f8b8136af1"
+rule = "register-verb"
+file = "scenes/forward-and-backward.md"
+text = "She'd never registered."
+note = "author sign-off 2026-12-10, Forward and Backward revision round"
+
+[[ok]]
+fp   = "32b0c578fc90"
+rule = "the-way"
+file = "scenes/forward-and-backward.md"
+text = "Four years at the edges of everything, out of the way in the halls, getting the parties in scraps of overheard conversation, outside every laugh in the room, not knowing if it was at you."
+note = "author sign-off 2026-12-10, Forward and Backward revision round"
+
+[[ok]]
+fp   = "bba1b5b6dc41"
+rule = "the-way"
+file = "scenes/forward-and-backward.md"
+text = "It sounded true, only not the way she'd meant it."
+note = "author sign-off 2026-12-10, Forward and Backward revision round"
+
+[[ok]]
+fp   = "1917baa82493"
+rule = "x-not-y"
+file = "scenes/forward-and-backward.md"
+text = "She couldn't have told Cassie, not the kitchen, not his wet hand and what it had done to her."
+note = "author sign-off 2026-12-10, Forward and Backward revision round"
+
+[[ok]]
+fp   = "c358d65a5350"
+rule = "x-not-y"
+file = "scenes/forward-and-backward.md"
+text = "Four years at the edges of everything, out of the way in the halls, getting the parties in scraps of overheard conversation, outside every laugh in the room, not knowing if it was at you."
+note = "author sign-off 2026-12-10, Forward and Backward revision round"
+
+[[ok]]
 fp   = "43236c3e4c10"
 rule = "filter-verbs"
 file = "scenes/four.md"

@@ -1,36 +1,46 @@
-*capture-dag-v3-grounded · gate ch040 · ergo-1.0 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 5b79a5e7f92a · dated · memory grounded: facts ck-ch030@consensus (audited, 3 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch039 · history ch001..ch039 · ledger no seed a0b4afee7a50 · 2026-12-08*
+*capture-dag-v3-grounded · gate ch040 · ergo-1.0 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha b29cb00cede3 · dated · memory grounded: facts ck-ch030@consensus (audited, 3 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch038 · history ch001..ch038 · ledger no seed 67a7a41c0d41 · 2026-12-08*
 
-REACTION — After that green-satin morning, a stats project sounded like a punishment. Then MIRA opened, and I forgot I had ever wanted to be anywhere else.
+Oh, this is filthy, and then it becomes unbearable. Randi can call the kisses work, call the whole thing *for him*, call Tuesday morning hormones; the sentence that stays in the room is “God, I want her.” The “For us” arrives a second too late to put it back. I don’t think she’s lying when she adds it. I think she needs it to be true so the first sentence doesn’t have to belong only to her.
 
-Cassie’s “My dad got laid off in 2020,” laid down without a handle for anyone to pick up, got me immediately. Randi’s easy certainty got me too—the girl who grew up inside the thing, already prepared to make Cassie’s story more complicated. And Vee between them, loving both, feeling the room step somewhere she cannot follow. That is such a clean little arrangement of class, loyalty, and who gets to call somebody else’s evidence simplistic.
+The part that made me queasy was Vee at stats. Randi takes a private weekend, uses it to make Vee blush in a classroom, then brings the blush home as foreplay. Vee’s body answering does not tell me she agreed to any of that. And I felt the whole problem tighten when Pace asked, “Does she want it?” and refused to accept *she’d be sad if we stopped* as an answer. Expecting their goodbye kiss is not wanting the threesome. Choosing that extra half-inch is not a blanket yes. He can make that distinction when he’s questioning Randi, then say “She consents — every time — or I’m done” while the central fact remains hidden. I wanted to put my fist through the page.
 
-Then Randi aims the whole project at home, expecting the bright counterexample, and home turns around and proves Cassie.
+And still, Saturday’s kiss is real. Vee standing in the sun with her eyes shut, waiting for Randi to come back; Vee leaning up and taking the last half-inch herself. That was hers. That is exactly why hearing it converted into evidence of readiness made me so angry. Both things can be true: she wanted the kiss, and she has not agreed to what they are using it to predict.
 
-MIRA becoming MIRANDA put my stomach on the floor. Randi has spent this entire book controlling what other people see: the makeup, the voice, the story, the exit. Now she is sitting beside a screen with her color gone and no idea Vee is watching her. That stillness—the withdrawal of all the little movements a person makes without knowing—was more exposing than anything she has deliberately taken off. And “Cheating bastards” did not sound polished or performative. It sounded new. Too close. Like fury at people near enough to have done it to her, or with her name.
+Randi respecting Vee’s hand flat on the check matters too. So does “Saturdays are mine.” So does the thing that actually undoes her being Vee’s sleep — twenty-one years old and only now discovering that a person can sleep through the night. That doesn’t sound like a woman efficiently delivering somebody to Pace. It sounds like love, with desire running all through it and no safe name available for either.
 
-The title and the outlier lecture were waving fairly hard at me by then. Randi’s hand stopping on the trackpad made me forgive all of it.
+Pace with his hands on Randi’s breasts, drawing the goodbye out of her degree by degree, is the two of them in one image: he sees her, and he makes being seen erotic labor. “You don’t have to do it for me” is a real kindness. It also takes away her last respectable cover. Her coming on “but I’m *doing the work*” was so perfectly Randi that I almost laughed and then couldn’t. She can have the wanting as long as she calls it a job.
 
-Vee’s response got me in a completely different place. She does not show Cassie. She does not make Randi say it. She gives her answerable questions and sections to assign, a stack of ordinary decisions to hold until she can come back into her own face. That is such exact, practical love. It also made me uneasy, because Vee has just decided what another woman can bear and managed the room around it. She has done the thing I keep hating when Pace and Randi do it to her. The difference—for now—is that she does not spend what she saw. She does not turn it into a lesson, leverage, or material. She keeps Randi covered.
+The blanket got me. “It makes me feel real” is not a request to be adored; it is the terrifying thing underneath all her direction. And “You are extraordinary” landed because he thought about it first. For a few minutes they weren’t two people managing Vee. They were two people with a history, holding on in the dark.
 
-But I am not ready to co-sign Vee’s “no hand in it, none of it earned.” That is Vee being generous, not something the record established. Randi’s name is there. She may have been used. She may have signed something, known something, or suspected for years. Her certainty at the beginning and her collapse at the record can hold more than one history. This makes her more exposed; it does not automatically make her innocent.
+Then Tuesday morning. Vee’s first-night satin clenched in Randi’s fist while she rides him in total silence, won’t let him use his mouth, won’t let him turn her, keeps her eyes on the wall. She puts Vee between them and still cannot say what she is doing. That new high, thin sound and the tears afterward are not *nothing*. His keepsake theory may be part of it — he has something of Vee’s, and Randi never gave him anything equivalent — but it feels painfully small beside the other evidence.
 
-And Cassie is still right. That is what keeps this from becoming a simple “be kind to the rich girl” turn. Cassie cannot see the screen, so she says “That’s the whole thing, right there,” and she is correct about the data and unknowingly brutal about the person beside her. Now Cassie may need that point in the project, Randi may need it gone, and Vee is the only one carrying both truths.
+I do not believe the house opened Vee’s bathroom drawer. Randi was in there a long time. She may have seen the pins and cream laid out in that top drawer, Pace’s whole ordered life compressed underneath it, and understood that Vee has a *here* that isn’t hers. Then she found the green satin. Jealousy, longing, homelessness, desire: all of it in one morning, and Pace shuts the drawer with two fingers and blames the autumn. Oh, Peter.
 
-Not one degree of heat, and I read the last pages holding my breath. My 1 a.m. text would be: *Vee finally saw Randi without the mask and covered her instead of using it. Her name was on the loans. I need Randi’s head immediately.*
+The untouched coffee finished me. She can leave dressed, made up, smiling, kiss him thoroughly, and still leave the entire truth standing on the counter. He lets “hormones” be the end of it, then folds the satin exactly as Vee did and puts it back where it was. Tenderness and evidence-tampering in the same gesture.
 
-GATE 40 — The Outlier
+My 1 a.m. text would be: *She said “God, I want her,” called it work, came, then cried with Vee’s panties in her hand and blamed hormones. He blamed the open drawer on the weather. I need Randi’s head so badly it hurts.*
+
+GATE 39 — Four
 DECISION: CONTINUE
-CAPTURE: 8
-NEXT: 9
-HEAT: 0
-ROMANCE: 2
-ALMOST-STOPPED: none
-WHY: Randi being seen without knowing it is a real reversal, and Vee’s protection is tender enough to make me uneasy. I need Randi’s account of Miranda—and the moment she discovers Vee saw her.
+CAPTURE: 10
+NEXT: 10
+HEAT: 3
+ROMANCE: 3
+ALMOST-STOPPED: “She consents — every time — or I’m done.”
+WHY: Randi calling it work until “God, I want her” broke through is the most exposed she has been; the blanket and the green-satin morning make that wanting cost blood. But their consent talk keeps stepping around the one fact Vee doesn’t know, and I need Randi’s interior before anyone turns this into another tidy yes.
 
 LEDGER
-~ L1.1 DEEPENED: That unpracticed “Cheating bastards” and Randi’s hand going still made me want to cover her from the room; seeing her exposed did not make her harmless or innocent.
-~ L3.1 DEEPENED: Vee gives Randi answerable questions instead of pity or exposure. It is exact, practical love—and the first time Vee has held a secret about Randi, which makes the tenderness dangerous too.
-+ SUSPICION: Miranda on those loans may mean Randi was used, but it may also mean she signed, knew, or has suspected more than Vee’s “no hand in it” allows.
-+ FEAR: Vee’s protective silence will become another kindness Randi never got to choose, and Cassie’s true point will turn into a fight over whether love means hiding the evidence.
-~ W11.1 DEEPENED: I still need Randi’s own head—now for what she recognized in that record, what she did or did not know, and whether she realizes Vee saw her.
-+ WAITING: For Vee to say “I saw” out loud, and for Randi to get to answer instead of being silently protected.
++ LOVE: Randi and Pace under the blanket — “real” and “extraordinary,” with nobody else required to pay the price of their intimacy.
++ FEAR: “For us” and “hormones” will become the official account, and Randi’s own wanting will go underground until it comes out sideways at Vee.
++ SUSPICION: Randi opened Vee’s bathroom drawer before the green satin appeared; Pace’s “the house shifts” is another comforting explanation that lets him close the question without asking it.
++ WAITING: Tuesday morning from inside Randi — the drawer, the satin, that new high cry, the tears — and whether she can ever say “I want her” without immediately adding “for us.”
+~ L1.1 DEEPENED: Vee’s sleep undoing her and that uncensored “God, I want her” made me love Randi more; the instant cover of work, us, and hormones made me ache for her.
+~ G1.2 DEEPENED: Pace can distinguish Vee wanting a kiss from Vee wanting the plan, then declares consent solved while the arrangement stays hidden; letting “hormones” stand is the same care-and-avoidance gesture in domestic form.
+~ S6.1 CONFIRMED: Randi wants Vee and wants to be the one uncovering her; the choreographed kisses and unguarded confession settle what the pointing game started.
+~ F8.1 DEEPENED: Discovery can now poison even the kiss Vee consciously chose, because by Monday it had been replayed in Pace’s bed as evidence that she is ready.
+~ W16.1 DEEPENED: They now say “when she’s ready” out loud, and there is still no sentence in which Vee is first told what Randi and Pace are to each other.
+~ G29.1 DEEPENED: Vee’s classroom blush and freely chosen goodbye kiss are still being spent without her knowledge; Randi’s desire makes the report more honest between her and Pace, not more consensual for Vee.
+~ W34.2 SHIFTED: Vee took the second kiss without being physically cornered, but Randi immediately converted it into readiness; Vee still hasn’t said “I want you,” and Randi can only say it to Pace before taking it back.
+~ F37.2 DEEPENED: This is the retroactive erasure I feared: a freely chosen kiss between friends becomes, in another room, proof of appetite for exposure and for them.
+~ L24.1 DEEPENED: “You are extraordinary” and the blanket are real; so is his decision to let the morning go. I love him more and trust his silences less.
+~ G38.3 FADED: This chapter arrived clean, and the draft seams stopped breaking the spell.
