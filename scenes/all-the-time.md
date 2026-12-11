@@ -112,7 +112,7 @@ Randi went quiet over it, and looked, and kept looking — past a glance, past w
 
 "Course it was." Randi looked back at the screen. "Legs like yours, though — and you only gave him *half*?"
 
-And that landed wrong — that she'd lost her nerve, that Randi, who'd done God knew what with God knew whom, would file her as a girl who flinched. She was not going to be that girl, not at this table. She took the phone back and pulled up the real one, the whole uncropped length of her — and then she sat with it a second, her thumb over it, working up to it, the thrill and the shame running together — before she turned the phone around and put it in Randi's hand. "I gave him *all* of it."
+And that landed wrong — that she'd lost her nerve, that Randi, who'd done God knew what with God knew whom, would file her as a girl who flinched. She was not going to be that girl, not at this table. She took the phone back and pulled up the real one, the whole uncropped length of her — and then she sat with it a second, her thumb over it, working up to it, the thrill and the shame running together — before she turned the phone around and put it in Randi's hand. "I gave him *all* of me."
 
 Randi took it. Her eyes went the length of it, and the grin came slow. "God, those *legs*." Then, softer: "Showing him your toes, eh?"
 
