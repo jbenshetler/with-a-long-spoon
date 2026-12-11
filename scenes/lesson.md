@@ -1,6 +1,6 @@
 # Lesson
 
-*Vee's POV, close third. After {{Rock}}, before {{Broken In}} — the dawn resolve is its hard cut. Pace teaches Vee the three-step on the concrete pad by the dark gym, then the Rusty Nail: the erroneous proprietary jealousy, the displaced fight, his walk-out, the older bartender's correction. Plants the threesome's phrase — "don't think, just feel the lead."*
+*Vee's POV, close third. After {{Rock}}, before {{Broken In}} — the dawn resolve is its hard cut. Pace teaches Vee the three-step on the concrete pad by the dark gym, then the Rusty Nail: the erroneous proprietary jealousy, the displaced fight, his walk-out, the cab money sent by Keith and refused, the older bartender's correction. Plants the threesome's phrase — "don't think, just feel the lead."*
 
 ---
 
@@ -126,15 +126,15 @@ The Rusty Nail was loud and warm when they walked in, the kind of warm that came
 
 He paid at the door, and a girl at the till stamped the backs of their hands and said *hey, Pace* like she'd been waiting all night to. They went looking for a table along the wall and didn't get there quickly. People knew him. A man caught his shoulder going past; two women came off the rail with their arms already open, and there was a round of hugs — the easy collision of people glad to see somebody. *This is Vee,* he said, each time, and each time she got a handshake or a one-armed hug meant mostly for him.
 
-One of them kept a hand on his arm and tipped her head at Vee. "Did he tell you he taught the class? He's the reason half of us can dance." She said it like a gift and was gone before Vee could do anything with it.
+One of them kept a hand on his arm and tipped her head at Vee. "Did he tell you he's been coming Thursdays longer than most of us? There's not a girl in here he hasn't danced with." She said it like a gift and was gone before Vee could do anything with it.
 
 It was more women than men, and they hugged him longer, with more of themselves, and he took it the way he took everything — unhurried, even, no more for one than for another — and moved them gently along. By the time they had a table she had a count going she hadn't meant to start.
 
 Her mother arrived on the tail of it, flat as ever: *a man like that has girls, and you'd be one of them.*
 
-"You taught the class?" she said.
+"How long have you been coming here?" she said.
 
-"Two semesters." He pulled out a chair for her. "Beginner country, a little swing."
+"A few years." He pulled out a chair for her. "Mostly Thursdays."
 
 Then the band came back and he took her hand and led her onto the floor.
 
@@ -200,7 +200,19 @@ She knew what she was doing, and she did it anyway. She'd thought she was specia
 
 ---
 
-She gave up the wall for a stool at the end of the bar. She nursed one drink and made it last. Men came by the way they do for a woman sitting alone — she turned each of them down without quite looking at them, until they quit coming. The band packed up. The floor thinned out. She stayed until the lights began to come up.
+She gave up the wall for a stool at the end of the bar. She nursed one drink and made it last. Men came by the way they do for a woman sitting alone — she turned each of them down without quite looking at them, until they quit coming. The band packed up. The floor thinned out.
+
+Near closing one more came along the bar to her, tall, easygoing, taking his time about it, and she had him placed before he got there: the last of them, the one who'd waited to see who'd still be sitting alone at the end. She didn't look up.
+
+"Pace says take a cab." A folded bill went down on the wood by her glass. "On him."
+
+She looked at the bill. Then at him, for the first time — big and patient and a little put-upon, a man running an errand.
+
+"Tell him no, thank you." She slid it back across. "I said I'd handle it."
+
+He didn't argue. He picked it up and went.
+
+She sat a few minutes with the wet ring where her glass had been and the place beside it where the bill had been. The lights began to come up.
 
 The woman behind the bar was older, and moved with the economy of someone who'd worked this room a long time. She cleared the empties from around Vee without a word, and would have gone on down the bar.
 

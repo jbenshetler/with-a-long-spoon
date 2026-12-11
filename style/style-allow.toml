@@ -3315,6 +3315,13 @@ text = "He began to dance with her."
 note = "Lesson line-edit pass 2026-08-07: author sign-off on full sweep. x-not-y density thinned at :245 (cut 'not touching it'); remaining antitheses each precise and spread. warm x4: :125 pair is a deliberate definition, :157/:161 are different senses (body/tone) — load-bearing per the Rock appositive precedent. began-to x2 both genuinely inceptive."
 
 [[ok]]
+fp   = "a95c456f9849"
+rule = "began-to"
+file = "scenes/lesson.md"
+text = "The lights began to come up."
+note = "Author 2026-12-10: carried from the existing bar-stool ending; answered by 'came up the rest of the way'."
+
+[[ok]]
 fp   = "b51e1361a80c"
 rule = "began-to"
 file = "scenes/lesson.md"
