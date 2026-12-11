@@ -492,3 +492,7 @@ The book was repeating "her palate woke up" in near-identical words across Book 
 
 ### Fixed
 - **:15** cut "with no say from her," — seventh of the no-say/permission family in Vol 2; "spent as she was" carries the involuntary. No reader mentions.
+
+## Food-beat pass (author 2026-12-11)
+
+- **:77 recipe trimmed** (Vols 1–2 drag 8/8; ALMOST-STOPPED opus at the lemon line, sonnet at the opening): one detail Vee notices, the lemon grating ("a great image and well praised", author), plus the wine banter and "bright to silk". Chicken, garlic, onion, stock and pasta steps cut.

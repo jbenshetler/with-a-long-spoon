@@ -54,13 +54,11 @@ Vee laughed, the worry breaking up and out of her, and her throat did something 
 
 The plates came, the Benedict glossy under a hollandaise gone slack and shining, and Vee cut into the near egg and the yolk broke and ran, thick and gold, out over the ham and the muffin and down into the sauce. A low sound got out of her. She tore a corner off the toast and dragged it through the pooled gold — yolk and hollandaise together — and closed her mouth over it, and it was almost too much, and her hand had gone back for more before she'd decided anything. "God," she said, chasing the last of the run across the plate with the bread, "this is the best part. The middle, when it goes everywhere."
 
-"And it's not only that," she said, and here her voice did something softer, because the rest of it was harder to say and mattered more. "When he cooks — he cooks for me, every time, from nothing, real food — I just *watch* him. And that's almost the best part, which is insane. He gets this look, all his attention down on the one thing, getting it exactly right, and it's — it's for me. And then I eat it and it doesn't even look that different from stuff I've had my whole life, and it's like—" She stopped, found it. "Like my mouth had been asleep since I was born and nobody told me. Like I'd been eating with the sound off."
+"And when he cooks," she said. "From nothing, every time. I just *watch* him. He gets this look, all his attention down on the one thing, getting it exactly right, and it's for me. And then I eat it, and it doesn't even look that different from what I've had my whole life, but I can taste every single thing in it. Separately. Like I never tasted anything before him." She laughed at herself. "That doesn't even make sense."
 
-"He woke you up," Randi said. Not a question.
+"Like you've been eating with the sound off," Randi said.
 
-"Yeah." The word came out small. "Yeah. That's it exactly."
-
-Randi said nothing for a second, letting Vee have it.
+Vee looked up. "Yeah." It came out small. "That's it exactly."
 
 "And it's—" She reached for it, because this one had no shape at all. "Talking to him is the easiest thing in the world. It just comes out of me, all of it — I'd confess anything, honest, just to have him hear me. But that's not even the strange part. Half the time we don't talk at all. I'll be sitting in his kitchen while he cleans up and neither of us has made a sound in I couldn't tell you how long, and it's not the kind of quiet you're supposed to hurry up and fill. I'm just there. Floating off."
 

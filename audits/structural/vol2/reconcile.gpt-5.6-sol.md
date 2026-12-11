@@ -1,171 +1,152 @@
-*structural-reconcile-v1 · vol2 · model gpt-5.6-sol · consensus 8fbaa43c25f6 · prompt 1c0ef8d16d82 · 2026-11-29*
+*structural-reconcile-v1 · vol2 · model gpt-5.6-sol · consensus 21b8ff489ad5 · prompt 1c0ef8d16d82 · 2026-12-10*
 
-### C1 — The declaration remains unfinished
-VERDICT: already-ruled
-FEEDBACK: different-book
-READERS: Current readers register the exact intended wound. Sonnet says, “She resolves the fight with a body instead of a word” and “Warmth and food stand in for the sentence” (`reviews/cold-read/claude-sonnet-5-5/nothing-underneath.md:13-15`). Kimi calls the reunion real while preserving “the possibility that she has accepted bodily certainty in place of the answer” (`reviews/cold-read/kimi-k3.1-pro/nothing-underneath.md:11-15`). Sol ALMOST-STOPPED on “nothing needed saying now” because “sex, food, and care have once again filled every space where truth might fit” (`reviews/capture-panel/gpt-5.6-sol/dag/romance-graduate/gate-ch049.md:41-42`).
-PLAN: The current chronology explicitly defines the close as “the incomplete reconciliation… real on both sides, unfinished — not false” and says the demand is set down, “not the hope” (`meta/meta-plan-chronology.md:245-247`). The word is now planned for `Grace`: “Vee, I love you,” explicitly inverting this interruption (`meta/meta-plan-chronology.md:361-363`). An older note says “the word is spent in Volume Two” (`meta/meta-note-vol2-consequences.md:121`, last changed 2026-10-07); the later `Grace` ruling (`meta/meta-plan-chronology.md:363`, last changed 2026-11-18) wins.
-PRIOR RULING: “The non-declaration vow holds all year; the Cabin key is the eventual object-answer. Not friction — the instrument reading the machine. No edit, ever, on this axis from review pressure.” (`meta/meta-triage-nothing-underneath.md:162-170`)
-COUNTS: Chapter 49: capture z +0.67, ALMOST 4 resolved/0 standing, drag 0/4 (`audits/structural/metrics-vol1-2-3.md:88`).
+### C1 — Middle plateau and delayed naming pressure
+VERDICT: already-ruled  
+FEEDBACK: fix-not-landing  
+READERS: The naming arc itself lands: “she turns every action into an unspoken declaration… while twice noticing that ‘He never said’” (`reviews/cold-read/gpt-5.6-sol/not-in-your-bed.md:9`). The plateau still registers: “a sharp turn after a stretch of the same domestic loop” (`reviews/cold-read/claude-sonnet-5-5/believe-me.md:43`), and the pizza walkthrough produced an ALMOST-STOPPED because “it's another glow chapter with no turn” (`reviews/capture-panel/claude-sonnet-5-5/dag/romance-graduate/gate-ch042.md:23-24`).
+PLAN: The late pressure is intentional: the label first snags in `Kernel`, while “pressing it earlier would spend the build” (`audits/structural/rulings.md:335-341`). `Forward and Backward` supplies the Cassie fight (`meta/meta-plan-chronology.md:159-161`), and `Kernel` was added expressly to “Break[] the domestic run” and carry the first “boyfriend” snag (`meta/meta-plan-chronology.md:192-194`). The food-awakening repetition has already been narrowed to `All the Time` and `The New Ordinary` (`meta/meta-triage-new-ordinary.md:212-214`).
+PRIOR RULING: “**vol2 C3 — the mid-volume plateau:** acted on. {{Kernel}} (Mon Nov 16) breaks the domestic run with the floor world; {{Forward and Backward}} (Mon Oct 26) adds a fight. Whether the plateau is resolved is for the next structural pass to show.” (`audits/structural/rulings.md:319-321`). Also: “**the naming question starts late:** designed; editor-prior” (`audits/structural/rulings.md:335-341`).
+COUNTS: The metrics snapshot lists only 23 Volume 2 chapters and therefore omits both added fixes (`audits/structural/metrics-vol1-2-3.md:62-88`). In that older snapshot, `The New Ordinary` is −0.17 capture z with 2/0 ALMOST and 0/4 drag; `Believe Me` is +0.56 with 1/0 and 2/4 drag (`audits/structural/metrics-vol1-2-3.md:79,83`).
+OPTIONS:
+
+1. Trim only the procedural middle of `The New Ordinary`’s pizza sequence, retaining the first-bite palate seed, disguised bench, flannel exchange, and settled-routine turn. Risk: the pizza’s duration was expressly protected as the hyperfocus and empty-house vehicle (`meta/meta-triage-new-ordinary.md:73-76`).
+2. Re-scope `Made-Up` into the closing movement of `We Find Out`, reducing one return to Pace’s house while preserving the nude-in-heels threshold. Risk: `Made-Up` is the first rung of the nude-in-heels ladder and deliberately re-stages the induction (`meta/meta-plan-chronology.md:171-173`).
+3. Sharpen the existing “boyfriend” snag in `Kernel` without letting Vee formulate the naming question. Risk: any explicit self-question spends the later build the author protected (`audits/structural/rulings.md:335-341`).
+
+RECOMMENDATION: Option 1, narrowly. The naming arc should remain late, but the new structural pass plus a live capture hover shows that the plateau fix did not fully clear the pizza chapter’s local recurrence.
+
+### C2 — Retellings and repeated repair sequences
+VERDICT: already-ruled  
+FEEDBACK: fix-not-landing  
+READERS: One capture reader nearly stopped at “the whole bet retold from the last chapter” (`reviews/capture-panel/claude-sonnet-5-5/dag/romance-graduate/gate-ch035.md:23`). Against that, current cold readers call `The Practice Room` correctly tightened (`reviews/cold-read/gpt-5.6-sol/practice-room.md:32`) and `One Bite` controlled and earned (`reviews/cold-read/claude-sonnet-5-5/one-bite.md:46`).
+PLAN: Retellings are the gauge of what Vee gives Cassie versus Randi, but pure repeated mechanics should be cut unless the reception depends on hearing them in Vee’s voice (`meta/meta-plan-retell-pass.md:7-13`). The chapter-by-chapter pass ruled `The Practice Room` and `One Bite` “leave,” compressed `My Friend Randi`, and concluded that no further cross-chapter retelling remained to cut (`meta/meta-plan-retell-pass.md:56-58,81-87`). The bathroom sequence is an intentional escalation (`meta/meta-plan-satc-tracks.md:195-199`).
+PRIOR RULING: “Standard: cut event summary only where it repeats a fact and adds no characterization; structure-level drag never justifies losing a fact or characterization.” (`audits/structural/rulings.md:220-231`). “**vol1-2 C2 — the confession repeat:** acted on. {{The Practice Room}} now ends on Randi's note instead of a second goodbye.” (`audits/structural/rulings.md:322-323`).
+COUNTS: `The Practice Room` is +0.37 capture z, `One Bite` +0.50, `My Friend Randi` +0.52, and `Nothing Underneath` +0.67; all have zero standing ALMOST-STOPPEDs and zero structural drag votes (`audits/structural/metrics-vol1-2-3.md:70,73,87-88`).
+OPTIONS:
+
+1. Cut only the beat-by-beat bet mechanics from `One Bite`, entering the account at “He checked” and preserving Randi’s reaction, the restroom interruption, and what Vee omits. Risk: losing the exact shame escalation that makes the reception legible (`meta/meta-plan-chronology.md:175-177`).
+2. Compress the December-fight recap further in `My Friend Randi`, leaving Randi’s reframe and Vee’s new fear of Sheri. Risk: the chapter’s counsel must remain intelligible enough for Randi’s body-over-word advice to produce the reunion (`meta/meta-plan-chronology.md:247-251`).
+3. Break the second repair’s resemblance by letting Vee choose the coat before Randi chooses the shoes. Risk: this weakens the confidante track’s central payoff—Randi’s words producing the act that saves the relationship (`meta/meta-plan-chronology.md:247-249`).
+
+RECOMMENDATION: Option 1. It follows the standing retell rule and answers the only direct reader hover without dismantling the matched-telling gauge or the deliberately repeated repair architecture.
+
+### C3 — The interrupted declaration
+VERDICT: already-ruled  
+FEEDBACK: different-book  
+READERS: Readers notice exactly what the editors fear is unnoticed. Sol calls “Vee, I l—” “swoony and deeply uneasy” because she stops the declaration she once needed (`reviews/cold-read/gpt-5.6-sol/nothing-underneath.md:11`). Sonnet says, “She cut him off. That detail stung” (`reviews/cold-read/claude-sonnet-5-5/nothing-underneath.md:13`).
+PLAN: Vee’s interruption is the intended cost of Randi’s counsel: “The obstacle is **hers**” and “Randi's counsel costs Vee the words she came for” (`meta/meta-plan-chronology.md:253-255`). The reader must make the connection alone; “Nothing connects the two beats on the page” (`meta/meta-plan-chronology.md:255`). The close is “real on both sides, unfinished — not false” (`meta/meta-plan-chronology.md:255`).
+PRIOR RULING: “**Dramatic irony over the whole reunion** … sex-replaces-speech … Pace giving no answer, the name-not-the-word. All four readers sat inside exactly the unease the design submerges… **No edit, ever, on this axis from review pressure.**” (`meta/meta-triage-nothing-underneath.md:162-171`).
+COUNTS: `Nothing Underneath` is +0.67 capture z, with 4 resolved ALMOST-STOPPEDs, zero standing, and 0/4 drag (`audits/structural/metrics-vol1-2-3.md:88`).
 OPTIONS: none — record the ruling.
-RECOMMENDATION: Retain. The editors correctly identify the unresolved question, but the plan requires exactly that incompleteness, and current readers experience it as unease plus forward pull rather than a failed ending.
+RECOMMENDATION: Record the ruling. Having Vee or Pace interpret the interruption would replace structural irony with explanation and break the explicit reader-only design.
 
-### C2 — Daphne is a late confirmation
-VERDICT: designed-and-landing
-FEEDBACK: editor-prior
-READERS: Sonnet says, “I'd already guessed there was more under Daphne” and “The Daphne recap repeats what I already know” (`reviews/cold-read/claude-sonnet-5-5/the-usual.md:17`). Kimi says the fuller story “worked on me” and was “slightly explanatory but emotionally earned” (`reviews/cold-read/kimi-k3.1-pro/the-usual.md:15,31`). No current capture ALMOST/WHY says Daphne appeared from nowhere.
-PLAN: The architecture makes the lateness deliberate: the wound is seeded unnamed, named factually in `Rock`, and “becomes reader-visible in `The Usual`’s second panel” (`meta/meta-arch-pace.md:183,194-197`). The chronology reserves the full Daphne-conditioned explanation for Pace’s New Year’s morning realization (`meta/meta-plan-chronology.md:232-236`).
-PRIOR RULING: none.
-COUNTS: Daphne appears in 2/26 Volume 1 chapters, first in ch1 and last in ch24; in Volume 2 she appears in 1/23 chapters, with six mentions in ch47 (`audits/structural/metrics-vol1-2-3.md:36-56,90-103`). The claim is true only if Volume 2 is severed from the series setup.
+### C4 — The Outlier’s backward opening
+VERDICT: already-ruled  
+FEEDBACK: editor-prior  
+READERS: No current reader reports calendar confusion. Sonnet’s capture hover concerns the long project setup, not the date (`reviews/capture-panel/claude-sonnet-5-5/dag/romance-graduate/gate-ch041.md:21-22`); Kimi reports no friction and says the setup earns the reveal (`reviews/cold-read/kimi-k3.1-pro/outlier.md:15`).
+PLAN: The chronology deliberately keeps an earlier assignment panel inside the later diptych: “panel two” is November 18 and “panel one earlier in the term” (`meta/meta-plan-chronology.md:200-202`). `The Practice Room` distinguishes two kinds of outlier (`scenes/practice-room.md:15-17`); `The Outlier` assigns exploratory data analysis and the semester project (`scenes/outlier.md:9-15`), so the lectures are related but not duplicates.
+PRIOR RULING: “**vol2 C11 / vol1-2 C3 — {{The Outlier}} undated opening:** fixed; panel one is Mon Nov 2… The group project stays a container.” (`audits/structural/rulings.md:302-304`). The schematic lecture wording was separately trimmed (`meta/meta-triage-outlier.md:49-52`).
+COUNTS: The metrics confirm the nonlinearity—`The Outlier` has `+days -13`—but show −0.40 capture z, 1 resolved/0 standing ALMOST, and 1/4 drag (`audits/structural/metrics-vol1-2-3.md:78`).
 OPTIONS:
 
-1. No prose change; rely on the two Volume 1 seeds. Risk: a long gap may defeat readers with weak series recall.
-2. Add one unnamed declaration-fear trace to `Space` or `Four`. Risk: weakens `The Usual` as the designed opening of that interior.
-3. Add a brief `Rock` callback inside `The Usual`. Risk: worsens the current complaint that the passage already repeats known material.
-4. Reduce explanatory summary in `The Usual` while retaining the concrete Daphne memories. Risk: removes the specificity readers say keeps the retrospective human.
+1. Add a plain “Two weeks earlier” bridge beside the November 2 heading. Risk: minor over-signaling of a relation the diptych note already states (`scenes/outlier.md:3`).
+2. Move only the assignment panel to chronological position after `One Bite`, leaving the November 18 discovery as `The Outlier`. Risk: separates the premise from its payoff and creates another small chapter.
+3. Fold the assignment into the opening of `Not in Your Bed`, then let `The Outlier` open directly in the library. Risk: burdens a four-movement romance/Cassie chapter whose experiential ordering was already author-set (`meta/meta-plan-chronology.md:179-182`).
 
-RECOMMENDATION: Option 1 unless human series readers—not volume-isolated editors—forget Daphne. The current grounded readers remember the seed and receive the late explanation as confirmation.
+RECOMMENDATION: Option 1 if the printed date line is visually abrupt; otherwise leave it. The metrics prove the jump exists, but current readers do not report losing the calendar.
 
-### C3 — The domestic middle plateaus
-VERDICT: designed-not-landing
-FEEDBACK: reading-failure
-READERS: Sonnet ALMOST-STOPPED on `Above Him`’s “long cooking walkthrough” (`reviews/capture-panel/claude-sonnet-5-5/dag/romance-graduate/gate-ch036.md:21-22`) and called `The New Ordinary` “another glow chapter with no turn” whose cooking was “a skim” (`reviews/capture-panel/claude-sonnet-5-5/dag/romance-graduate/gate-ch040.md:23-24`). Opus likewise started skimming the pizza passage as “the cooking paragraph again” (`reviews/capture-panel/claude-opus-5-5/dag/romance-graduate/gate-ch040.md:21-22`). These readers are not merely asking for more plot; the distinct planned risers are reading as one repeated template.
-PLAN: The chapters have distinct intended functions: `Not in Your Bed` carries the love admission, Cassie’s audit, and the domestic territory riser (`meta/meta-plan-chronology.md:175-178`); `Above Him` carries the photo, family shadow, and drawer (`meta/meta-plan-chronology.md:180-182`); `All the Time` is a format-break plus the photo handoff and anthropology binding (`meta/meta-plan-chronology.md:184-186`); `Four` breaks Pace/Randi and starts their silence (`meta/meta-plan-chronology.md:188-190`); `The New Ordinary` deliberately establishes the ordinary baseline, taste seed, and shirt re-scenting (`meta/meta-plan-chronology.md:195-197`).
-PRIOR RULING: “Pizza set piece length… Designed: the hyperfocus cooking is the vehicle for the taste-seed and the empty-house characterization beat… Shortening it would cut the point.” (`meta/meta-triage-new-ordinary.md:75`) A later pass nevertheless found repeated palate language and reassigned each meal a distinct job (`meta/meta-triage-new-ordinary.md:212-217`); `Above Him`’s recipe-like chronology was already compressed (`meta/meta-triage-above-him.md:389`).
-COUNTS: Ch35–40 capture z values are −0.28, +0.28, +0.28, +0.67, −0.40, −0.17; drag votes are 1/4, 1/4, 0/4, 1/4, 1/4, 0/4 (`audits/structural/metrics-vol1-2-3.md:74-79`). This is a cross-chapter recurrence problem, not universal local drag.
-OPTIONS:
-
-1. Cut procedural cooking duration from `Above Him` and `The New Ordinary`, preserving the drawer, taste, and shirt beats. Risk: reopens explicit rulings and may damage the food language.
-2. Plant a small public/private naming-pressure beat in `The New Ordinary`. Risk: shortens the designed held breath and may over-signal the later crisis.
-3. Re-scope `Not in Your Bed` around Cassie’s audit and the unanswered mirror question, surrendering some domestic inventory. Risk: praised Peter/Cassie material and the confidante-sort mechanism.
-4. Merge `Made-Up` into `We Find Out` as a second panel. Risk: collapses two distinct erotic modes and creates one overlong chapter.
-
-RECOMMENDATION: Option 2 at minimal scale. Preserve the chapters’ unique triangle work and protected domestic proofs, but let the naming pressure nick the comfort before chapter 41 so the run no longer reads as ten chapters of reassurance.
-
-### C4 — Cassie and the project are not missing subplots
-VERDICT: already-ruled
-FEEDBACK: different-book
-READERS: Current capture readers treat `The Outlier` as a completed character turn, not an unfinished academic plot: sol praises the discovery and Vee’s protective silence (`reviews/capture-panel/gpt-5.6-sol/dag/romance-graduate/gate-ch039.md:35-36`). No current cold reaction or capture ALMOST/WHY through ch49 asks for the presentation, grade, layoff payoff, or a late-volume Cassie confrontation; searches covered `project|grade|semester|laid off|Cassie|MIRA|Miranda|PPP`.
-PLAN: The chronology expressly says `The Outlier` is “pure character/relationship,” with “No plan-acceleration here,” and that Vee says nothing “then or after” (`meta/meta-plan-chronology.md:192-194`). Cassie’s role is to deliver the true verdict without seeing whom it indicts, not to prosecute Randi. The project is the container for that reversal (`meta/meta-plan-chronology.md:193-194`).
-PRIOR RULING: “Cassie stays passive… She does not criticize Pace: that would drive a real wedge between her and Vee. Audit each Cassie chapter for its unheeded true sentence on those terms.” (`audits/structural/rulings.md:92-97`) “The book is busy and not about academics: they set the scene, they are not the story.” (`audits/structural/rulings.md:197-200`)
-COUNTS: Cassie appears in 13/23 Volume 2 chapters, with 76 mentions and a longest gap of two chapters (`audits/structural/metrics-vol1-2-3.md:90-97`). She is present in ch43 and ch49 (`audits/structural/metrics-vol1-2-3.md:82,88`), so “virtually disappears” is not supported volume-wide.
+### C5 — Randi’s offstage withdrawal
+VERDICT: already-ruled  
+FEEDBACK: different-book  
+READERS: Readers register the absence and preserve its ambiguity. Sol questions Pace’s passive reading of six weeks’ silence (`reviews/cold-read/gpt-5.6-sol/the-usual.md:11`), while Sonnet holds open whether Randi engineers the reunion “for Pace’s sake, her own, or both” (`reviews/cold-read/claude-sonnet-5-5/my-friend-randi.md:15`). No current cold read or capture WHY asks for another Randi POV.
+PLAN: `Four` identifies the green-panties morning as the cause of the Pace/Randi silence (`meta/meta-plan-chronology.md:196-198`). `My Friend Randi` carries her two-month silence indirectly while keeping the counsel scene opaque; the hard rule forbids entering Randi’s interior with Vee or Pace present because it “kills the double register” (`meta/meta-plan-chronology.md:629`). `Fairytale` is the sanctioned solitary aperture (`meta/meta-plan-chronology.md:232-234`).
+PRIOR RULING: “**Randi's turn happens offstage:** designed (author ruling 2026-11-28). Randi's deep interior is rationed to a few places by design, from the beginning; more interior would rob the reader of Randi's lies to Pace and to herself.” (`audits/structural/rulings.md:201-204`). The ledger also records “Randi's multiple motives” as already ruled (`audits/structural/rulings.md:315-318`).
+COUNTS: `Four`, `Fairytale`, `The Usual`, and `My Friend Randi` have capture z values +0.67, −0.05, +0.54, and +0.52 respectively, with no standing ALMOST-STOPPEDs (`audits/structural/metrics-vol1-2-3.md:77,84,86-87`). Randi appears in 18/23 measured chapters, with a maximum mention gap of three (`audits/structural/metrics-vol1-2-3.md:92-99`).
 OPTIONS: none — record the ruling.
-RECOMMENDATION: Retain. Making Cassie challenge the coat plan or converting MIRA into immediate action would break the passive-Cassandra rule; adding a project result would promote an academic container into a subplot the author has explicitly declined.
+RECOMMENDATION: Record the ruling. The editors’ requested access to Randi’s motive inside `My Friend Randi` would violate the hard interior rule; the current readers already infer both the withdrawal and the unresolved motive.
 
-### C5 — The cold-tap repetition was retained deliberately
-VERDICT: already-ruled
-FEEDBACK: editor-prior
-READERS: Sol calls the first retreat exactly timed and reports “almost no friction” in the second (`reviews/cold-read/gpt-5.6-sol/practice-room.md:32`; `reviews/cold-read/gpt-5.6-sol/one-bite.md:15`). Kimi notices the repeated arousal-and-suppression shape without treating it as drag (`reviews/cold-read/kimi-k3.1-pro/one-bite.md:26`). No current capture ALMOST/WHY names the two cold-tap wrist actions as duplication.
-PLAN: `The Practice Room` is explicitly the “First bathroom trip; quick suppression” (`meta/meta-plan-chronology.md:155-157`). `One Bite` turns it: Vee touches herself, Randi’s imagined gaze stops her, she returns still aroused, and “Sticky fingers?” names the danger (`meta/meta-plan-chronology.md:171-173`).
-PRIOR RULING: “Left standing: the cold tap (`:125`; the restroom staircase, One Bite turns it)” (`meta/meta-triage-practice-room.md:246-252`). `One Bite` already cut its duplicated stand-up trigger as the “second arousal-to-bathroom stand-up after `practice-room.md:115`,” while leaving its cold tap standing (`meta/meta-triage-one-bite.md:169-183`).
-COUNTS: Ch31: capture z +0.37, ALMOST 2/0, drag 0/4; ch34: +0.50, 2/0, 0/4 (`audits/structural/metrics-vol1-2-3.md:70-73`).
-OPTIONS:
-
-1. Retain both under the existing staircase ruling. Risk: binge readers continue to hear the duplicated choreography.
-2. Cut only the wrist-under-water action from `The Practice Room`, retaining the bathroom and quick suppression. Risk: weakens the deliberate physical rhyme.
-3. Give `The Practice Room` a different quick physical suppression while reserving cold water for `One Bite`. Risk: substitutes variation for a ruled echo and may produce weaker prose.
-
-RECOMMENDATION: Option 1 pending human-beta evidence. The structural editors are the right instrument for recurrence, but this exact recurrence has already been isolated, partially reduced, and retained because the second scene changes both tactic and consequence.
-
-### C6 — Randi’s motive must remain multiple
-VERDICT: designed-and-landing
-FEEDBACK: different-book
-READERS: Sol reads Randi as helping “beautifully, tenderly, manipulatively” and sees that her certainty about Pace has a hidden foundation (`reviews/cold-read/gpt-5.6-sol/my-friend-randi.md:9`). Sonnet holds open whether she engineers the reunion “for Pace’s sake, her own, or both” (`reviews/cold-read/claude-sonnet-5-5/my-friend-randi.md:15`). GLM’s capture read sees her constructing “her rival’s reconciliation out of her own love for the man” without stopping (`reviews/capture-panel/glm-5.3/dag/romance-graduate/gate-ch048.md:25-26`).
-PLAN: The scene is designed so “the rival comforts her rival’s fear and coaches her rival’s rescue” (`meta/meta-note-my-friend-randi.md:13-15`). Randi’s “Not a word” already leaks her own long silence from Pace while Vee misfiles it as some other boy (`meta/meta-note-my-friend-randi.md:289-296`). Panel one requires “Randi opaque. No interior crack”; the reader must infer the motive through double-register behavior (`meta/meta-note-my-friend-randi.md:46-51`). The chronology restricts panel two’s aperture to her joy at Vee’s kiss and Brooke’s consequence (`meta/meta-plan-chronology.md:239-243`).
-PRIOR RULING: none on the exact motive question. The related shoe ruling says the handoff is “working as designed and architecturally load-bearing” (`meta/meta-triage-my-friend-randi.md:84-98`).
-COUNTS: Ch48: capture z +0.52, ALMOST 2/0, drag 0/4 (`audits/structural/metrics-vol1-2-3.md:87`).
-OPTIONS: none — record the rule.
-RECOMMENDATION: Retain. Naming whether Randi acts for Vee, Pace, herself, or the threesome would collapse the live double register that current readers are already assembling correctly.
-
-### C7 — The Rusty Nail retell has one unresolved contradiction
-VERDICT: defect
-FEEDBACK: reading-failure
-READERS: Sol notices that Randi says Vee cried although the prior chapter showed no crying (`reviews/cold-read/gpt-5.6-sol/space.md:9`); Sonnet likewise reads “She cried” as Randi editing Vee’s morning (`reviews/cold-read/claude-sonnet-5-5/space.md:7`). Kimi reads the harsher service wording and added water as Vee “shame polishing the story” (`reviews/cold-read/kimi-k3.1-pro/broken-in.md:13`). Thus one divergence lands as unreliable retelling, but the crying remains unresolved enough to be read as manipulation.
-PLAN: The retell rules permit sorting and characterization but distinguish that from accidental mechanics drift (`meta/meta-plan-retell-pass.md:9-13`). `Space` currently plans Vee as a wreck who cried because Pace’s emotional response depends on hearing it (`meta/meta-condensed-space.md:16-31`). The chapter note itself leaves the issue open: either Randi embellishes or `Broken In` wants the beat (`meta/meta-note-space.md:54-57`).
-PRIOR RULING: “Left standing: `:69` ‘whether his services ended at the door, or carried on inside’… Author: the retelling is shame inflating the memory; Randi’s ‘wince of a friend hearing the worst available version’ marks it. Do not re-litigate.” (`meta/meta-triage-broken-in.md:302-304`) That ruling does not cover the bartender’s water/good-guy claim or the unshown crying.
-COUNTS: Ch27–29 capture z values are −0.13, +0.25, +0.30; all have drag 0/4 and ALMOST 2 resolved/0 standing (`audits/structural/metrics-vol1-2-3.md:66-68`).
-OPTIONS:
-
-1. Keep the ruled service inflation and decide that “She cried” is Randi’s embellishment, adding only a deniable surface cue in `Space`. Risk: over-signals her information management.
-2. Add the smallest crying beat to `Broken In`. Risk: changes Vee’s composed confession and removes productive suspicion of Randi.
-3. Remove “She cried” and its dependent Pace response from `Space`; reconcile the bartender retell to the revised `Lesson`. Risk: loses Pace’s protected emotional reaction.
-4. Reconcile the bartender facts but leave the crying question open. Risk: fixes only half the verified confusion.
-
-RECOMMENDATION: Discuss whether the cry is fact or Randi’s edit; the repository explicitly records that decision as unresolved. Independently reconcile the bartender account to the revised `Lesson`, while preserving the already-ruled shame-inflated “services” wording.
-
-### C8 — The acoustic rule contradicts the Rusty Nail
-VERDICT: defect
-FEEDBACK: reading-failure
-READERS: GLM explicitly notices that Pace answers hearing rather than Vee’s demand to be seen in public (`reviews/cold-read/glm-5.3/under-the-rug.md:19`). Other readers believe the sensory explanation in isolation—sol says it “clicked” and removed immediate suspicion that Pace was hiding her (`reviews/cold-read/gpt-5.6-sol/under-the-rug.md:7-9`)—which makes the unaddressed loud-bar comparison a real continuity risk rather than a failed Chili’s scene.
-PLAN: The acoustic rule is broad: in “a restaurant, a bar, a crowded party” Pace cannot resolve words from background noise (`meta/meta-arch-pace.md:234-240`). `Under the Rug` intentionally puts him in “the loud room that defeats his listening” (`meta/meta-plan-chronology.md:208-210`). The public-visibility wound is deferred: `Among Friends` has him enter Vee’s world and publicly name himself “Vee’s boyfriend” (`meta/meta-plan-chronology.md:280-282`).
-PRIOR RULING: none on the Rusty Nail inconsistency. The existing ruling protects the Chili’s loud-room/quiet-house architecture (`meta/meta-triage-under-the-rug.md:159-162`).
-COUNTS: Ch42: capture z +0.12, ALMOST 2/0, drag 0/4; ch47: +0.54, 2/0, 0/4 (`audits/structural/metrics-vol1-2-3.md:81,86`).
-OPTIONS:
-
-1. Re-scope the acoustic canon to layered, competing sound sources rather than generic loudness. Risk: changes a canonized physical trait and future staging.
-2. Keep the broad rule and plant concrete coping behavior in `Lesson`—positioning, visual leading, or missed speech—so the Rusty Nail is difficult but workable. Risk: adds machinery to a praised chapter.
-3. Move the public answer no earlier, but fix only the acoustic inconsistency and let `Among Friends` pay visibility. Risk: Volume 2 still intentionally leaves Vee’s public-status demand unanswered.
-
-RECOMMENDATION: Option 2 unless the author’s intended lived distinction truly is layered Chili’s noise versus structured dance-hall sound. Do not add a quiet public date to Volume 2; that answer already belongs to `Among Friends`.
-
-### C9 — The three isolations are a ruled triptych
-VERDICT: already-ruled
-FEEDBACK: different-book
-READERS: Sonnet ALMOST-STOPPED during the long ball/dress inventory because it was “itching to know where Vee drove” (`reviews/capture-panel/claude-sonnet-5-5/dag/romance-graduate/gate-ch045.md:23-24`) and again on `Old Acquaintances` as “another static night in bed” (`reviews/capture-panel/claude-sonnet-5-5/dag/romance-graduate/gate-ch046.md:21-22`). Against that, sol says the ascent earns its space and the aftermath does not drag (`reviews/cold-read/gpt-5.6-sol/fairytale.md:32-34`); GLM and Kimi likewise say the long courtship is earned (`reviews/cold-read/glm-5.3/fairytale.md:37-39`; `reviews/cold-read/kimi-k3.1-pro/fairytale.md:32`).
-PLAN: `Fairytale` must build the perfect experience long enough for the mirror to act as a trapdoor (`meta/meta-note-fairytale.md:5-9`). The chronology requires the New Year diptych with `Old Acquaintances` and then makes `The Usual` its third panel (`meta/meta-plan-chronology.md:224-236`). `The Usual` was already merged into a diptych specifically to shorten this quiet run because “no added chapter” could supply an up beat (`meta/meta-plan-chronology.md:232-236`).
-PRIOR RULING: “Length/lavishness of the build (ski, dinner, ball, sleigh) and John’s storybook perfection. All four reviewers noted it ran long/too-perfect and all four concluded it was earned… ‘Almost too much, but earned’ is the mechanism landing.” (`meta/meta-triage-fairytale.md:120`)
-COUNTS: `Fairytale`: 4,192 words, capture z −0.05, ALMOST 3/0, drag 0/4; `Old Acquaintances`: 2,490, −0.41, 1/0, 0/4; `The Usual`: 4,499, +0.54, 2/0, 0/4 (`audits/structural/metrics-vol1-2-3.md:84-86`).
+### C6 — Porch aftermath and Daphne
+VERDICT: already-ruled  
+FEEDBACK: different-book  
+READERS: Current readers do not experience Daphne as unseeded. Sol says she makes Pace’s fear comprehensible without excusing it (`reviews/cold-read/gpt-5.6-sol/the-usual.md:13-15`); Sonnet says the fuller recap repeats material already known (`reviews/cold-read/claude-sonnet-5-5/the-usual.md:17`). The porch aftermath drew one complaint but roughly thirteen readers’ praise before its restoration (`meta/meta-triage-seconds.md:115-117`).
+PLAN: Daphne is seeded in Volume 1 and named in `Rock`; the full sequence is unnamed seed → contained factual disclosure → Pace-only interior in `The Usual` → later disclosure in `Excavations` (`meta/meta-arch-bible.md:180-182`). Daphne’s relationship is backstory only, never a dramatized scene (`meta/meta-arch-pace.md:185-189`). The porch paragraph was restored as the chapter’s close (`meta/meta-triage-seconds.md:115-117`).
+PRIOR RULING: “Already ruled, recorded: … Daphne arriving late (vol2 C2, vol1-2 C4)” (`audits/structural/rulings.md:315-317`).
+COUNTS: Daphne appears in 2/26 Volume 1 chapters, first in chapter 1 and last in chapter 24, then in 1/23 Volume 2 chapters (`audits/structural/metrics-vol1-2-3.md:38-56,90-103`). That contradicts the editors’ “only earlier hint” premise.
 OPTIONS: none — record the ruling.
-RECOMMENDATION: Retain the triptych and itinerary. The new evidence is one current capture lane feeling the macro delay, but the cold-panel counts do not show broad drag, and shortening the perfect ascent directly weakens the mirror’s planned reversal.
+RECOMMENDATION: Record the ruling, and separately reconcile the planning-language conflict: the Bible’s “NEVER narrate as backstory” headline (`meta/meta-arch-bible.md:176`, last changed 2026-11-18) conflicts with the later chronology-mandated retrospective (`meta/meta-plan-chronology.md:240-244`, last changed 2026-11-29); chronology wins. Do not dramatize Daphne or re-cut the protected porch close.
 
-### C10 — The shirt is washed twice
-VERDICT: defect
-FEEDBACK: fix-not-landing
-READERS: No current reader explicitly identifies the double wash; searches covered current `Lesson`, `Broken In`, and `The New Ordinary` cold reads and ch27/28/40 capture gates. Sonnet calls the first “fabric softener and no one” a “fine small grief” (`reviews/cold-read/claude-sonnet-5-5/lesson.md:13`), while also treating the later flannel exchange as `The New Ordinary`’s center (`reviews/cold-read/claude-sonnet-5-5/new-ordinary.md:11`), so both sides carry praise risk.
-PLAN: `The New Ordinary` intends its shirt scene to “pay off” the washed-out shirt at the close of the dance night (`meta/meta-plan-chronology.md:195-197`), not to create an unmarked second first wash.
-PRIOR RULING: “`what was left of him` → `whatever was left of him in the cloth` — cross-scene: `Lesson` establishes the shirt washed (‘fabric softener and no one’), so a flat remainder-claim the next morning reads as contradiction.” (`meta/meta-triage-broken-in.md:24-28`) That fix reconciled ch27–28 but failed to catch ch40’s later “one day last week… so I washed it.”
-COUNTS: n/a.
+### C7 — Deliberately unstable Rusty Nail retellings
+VERDICT: already-ruled  
+FEEDBACK: editor-prior  
+READERS: Current readers understand the discrepancies as deliberate. Kimi calls the water and harsher insult “little embellishments… shame polishing the story” (`reviews/cold-read/kimi-k3.1-pro/broken-in.md:13`); Sonnet reads “She cried” as Randi editing Vee’s morning for Pace (`reviews/cold-read/claude-sonnet-5-5/space.md:7`). No capture WHY reports confusion.
+PLAN: The later, scene-specific ruling overrides the Bible’s older general preference for soft-only retelling drift. Vee’s inflated account and Randi’s lie are meant to expose how each woman tells heartbreak (`meta/meta-triage-broken-in.md:316-325`; `meta/meta-triage-space.md:238-244`).
+PRIOR RULING: “Author: two girlfriends, both given to hyperbole, telling a heartbreak dramatically… Randi's wince… already marks the worst available version. **Do not reconcile the hard facts.**” (`meta/meta-triage-broken-in.md:316-325`). “Author ruling: Randi is lying to Pace. No beat is added to {{Broken In}} and the line stays.” (`meta/meta-triage-space.md:238-244`).
+COUNTS: `Lesson`, `Broken In`, and `Space` have capture z values −0.13, +0.25, and +0.30; each has 2 resolved/0 standing ALMOST and 0/4 drag (`audits/structural/metrics-vol1-2-3.md:66-68`).
 OPTIONS:
 
-1. Revise only `The New Ordinary` so its request refers to the October wash and current loss of scent. Risk: slightly weakens the vulnerability of “I had to wash it.”
-2. Plant an off-page re-scenting before ch40, making ch40 clearly a second wash. Risk: adds bookkeeping for a prop.
-3. Cut the wash from `Lesson` so ch40 owns the first wash. Risk: removes praised material and contradicts the chronology’s intended payoff.
+1. Leave the accounts unstable; the current readers already catch both forms of unreliability. Risk: another volume-only structural reader may continue to mistake design for draft residue.
+2. Add one more behavioral self-catch or Randi wince in `Broken In`, without explanatory narration. Risk: over-signals unreliability already legible to current readers.
+3. Remove only the invented water while retaining the inflated “services” line and Randi’s false “She cried.” Risk: weakens the deliberately escalating girlfriend version and reopens a settled ruling.
 
-RECOMMENDATION: Option 1. Preserve both praised scenes while making ch40 a re-scenting request whose history begins with the wash already established in `Lesson`.
+RECOMMENDATION: Option 1. The legibility fix has landed with actual readers; the new objection is editor-prior rather than evidence that the page still misleads.
 
-### C11 — One intended backtrack lacks a cue
-VERDICT: designed-not-landing
-FEEDBACK: reading-failure
-READERS: No current reader explicitly flags `The Outlier` backtrack; searches covered all current `Outlier` reactions and ch39 capture gates. Sonnet reports a nearby but different timeline stumble in `A Recognized Method` (`reviews/cold-read/claude-sonnet-5-5/recognized-method.md:15,42`). The editors’ evidence supplies the verified misplacement caused by the undated panel.
-PLAN: `A Recognized Method` runs Saturday through Monday, with the nine o’clock class on Monday (`meta/meta-plan-chronology.md:151-153`); `The Practice Room` is the eleven o’clock stats class later that same Monday (`meta/meta-plan-chronology.md:155-157`). Those are compatible, and “had not slept Sunday night, or not much” is compatible with staying at Pace’s. The actual backtrack is intentional: `Four` is Nov 16–17, while `The Outlier` panel one is Wed Nov 4 but undated, and panel two is Nov 18 (`meta/meta-plan-chronology.md:188-194`).
-PRIOR RULING: none on the undated `Outlier` panel. The related chronology correction confirms `The Practice Room` as late October and the same Monday (`meta/meta-triage-practice-room.md:14-23`).
-COUNTS: Ch38 is dated Nov 16; ch39’s first panel is Nov 4, producing a measured −13-day jump (`audits/structural/metrics-vol1-2-3.md:77-79`). Ch30 and ch31 both have positive capture z and no drag (`audits/structural/metrics-vol1-2-3.md:69-70`).
+### C8 — Genuine logistics slips mixed with ruled differences
+VERDICT: defect  
+FEEDBACK: reading-failure  
+READERS: No current cold reader or capture gate flags these logistics directly. The editors’ evidence nevertheless verifies two hard contradictions: the disguised bench is “against the wall” in `Space` (`scenes/space.md:65`) but “in the middle” in `The New Ordinary` (`scenes/new-ordinary.md:37`), and “across town” (`scenes/bare.md:49`) conflicts with the house outside town (`meta/meta-plan-pace-house.md:17-22`).
+PLAN: Current set authority places the house outside town and the bench at the bedroom’s center (`meta/meta-plan-pace-house.md:17-22`; `meta/meta-triage-new-ordinary.md:122-124`). Boston is Pace’s November 1–5 seminar (`meta/meta-plan-chronology.md:645`), though `Not in Your Bed` leaves the possessor implicit (`scenes/not-in-your-bed.md:9`). Pace’s house and competence are already grounded in Volume 1 through modest patent payments; they are not unexplained canon (`meta/meta-plan-pace-house.md:17-27`). “Person” becoming “thing” is an intentional objectifying ledger tell (`meta/meta-note-the-usual.md:13-16`), and Sheri’s “throwing things” is protected hyperbole (`meta/meta-triage-the-usual.md:93-100`).
+PRIOR RULING: “**‘Throwing things’ / ‘four seconds of her’** … Sheri's hyperbole, in-register; consistent with {{Lesson}}” (`meta/meta-triage-the-usual.md:93-100`). No ruling found for the bench position, “across town,” or the ambiguous Boston antecedent.
+COUNTS: n/a for spatial facts and antecedents. The relevant chapter rows have no standing ALMOST-STOPPEDs and at most 1/4 drag (`audits/structural/metrics-vol1-2-3.md:68,74,79,82-83,86`).
 OPTIONS:
 
-1. Add a reader-facing date or “earlier that term” marker to `The Outlier` panel one. Risk: makes the diptych mechanics slightly more visible.
-2. Split the assignment panel out before `Four`, leaving the Nov 18 library panel after it. Risk: separates setup and payoff and creates another chapter boundary.
-3. Move the assignment into an earlier stats chapter and open `The Outlier` at the library. Risk: overloads another chapter and weakens the ordinary-class baseline before MIRA.
+1. Harmonize only the genuine slips: keep the bench centered by correcting `Space`; replace `Bare`’s “across town” with the established outside-town geography; clarify “his seminar in Boston.” Preserve “person”→“thing,” Sheri’s hyperbole, and the existing patent grounding. Risk: minimal; these changes follow current set and chronology authority.
+2. Move the bench canon to the wall instead, changing `The New Ordinary` and the set reference. Risk: damages the bench payload—Vee’s underwear landing on the disguised object in the room’s center—and overturns the newer continuity ruling (`meta/meta-triage-new-ordinary.md:105-124`).
 
-RECOMMENDATION: Option 1. Dismiss the supposed sleep and 9-versus-11 conflicts; cue only the real, planned backtrack.
+RECOMMENDATION: Option 1. It separates three real continuity defects from three deliberate or already-grounded details instead of treating the bundle as one wholesale problem.
 
-### C12 — The cruiser detour is a retained escalation
-VERDICT: already-ruled
-FEEDBACK: different-book
-READERS: Sol says the danger “briefly broke the erotic spell” (`reviews/cold-read/gpt-5.6-sol/nothing-underneath.md:15`). Sonnet calls the siren and purse “a bit sitcom” and ALMOST-STOPPED on the cruiser (`reviews/capture-panel/claude-sonnet-5-5/dag/romance-graduate/gate-ch049.md:9,21-22`). Against that, GLM says the fake-out made her gasp (`reviews/cold-read/glm-5.3/nothing-underneath.md:9`), and Kimi says it strips away disgrace until only wanting remains (`reviews/cold-read/kimi-k3.1-pro/nothing-underneath.md:7`).
-PLAN: The approach is the scene’s engine: mirror denial followed by “a reckless drive with a police-cruiser false alarm that leaves her wound tighter, denied twice” (`meta/meta-plan-chronology.md:245-247`). In the plan, therefore, the cruiser’s payoff is the second denial and increased tension before the door.
-PRIOR RULING: “The driving-masturbation passage… left standing… objections are to the recklessness, not the prose — a content reaction to a danger the chapter stages on purpose and punishes one paragraph later with the cruiser.” (`meta/meta-triage-nothing-underneath.md:370-382`) “Author: she is taking an emotional risk, and a normally safe Vee being physically reckless with it is in character; the complaint reads as safety training, not a reader reaction.” (`meta/meta-triage-nothing-underneath.md:417-418`)
-COUNTS: Ch49: 5,676 words, capture z +0.67, ALMOST 4/0, drag 0/4 (`audits/structural/metrics-vol1-2-3.md:88`).
+### C9 — Cassie and the PPP project
+VERDICT: already-ruled  
+FEEDBACK: different-book  
+READERS: The alleged disappearance is contradicted by current readers. Sol notes that Vee still knows about the fraudulent money when she texts Randi (`reviews/cold-read/gpt-5.6-sol/old-acquaintances.md:9`); Kimi reads the text as protection offered despite the loan discovery (`reviews/cold-read/kimi-k3.1-pro/old-acquaintances.md:9`). At `The Outlier`, four capture lanes have no standing hover; Sonnet’s only issue is setup length (`reviews/capture-panel/claude-sonnet-5-5/dag/romance-graduate/gate-ch041.md:21-22`).
+PLAN: The project is explicitly “pure character/relationship,” with “No plan-acceleration” (`meta/meta-plan-chronology.md:200-202`). Its knowledge recurs when Vee knows whose money funded Gstaad and envies it anyway (`meta/meta-note-old-acquaintances.md:48`). Cassie now gets the consequential confrontation in `Forward and Backward` (`meta/meta-plan-chronology.md:159-161`), but remains the unheeded Cassandra rather than an agent who changes Vee’s conduct.
+PRIOR RULING: “**MIRA changes nothing later:** designed and landing; editor-prior… The discovery shapes Vee's silence and her New Year's text… The fuse is long by design.” (`audits/structural/rulings.md:327-334`). “{{Forward and Backward}} gives [Cassie] one consequential challenge…; the passivity ruling otherwise stands.” (`audits/structural/rulings.md:324-326`).
+COUNTS: `The Outlier` is −0.40 capture z with 1 resolved/0 standing ALMOST and 1/4 drag (`audits/structural/metrics-vol1-2-3.md:78`). Cassie appears in 13/23 measured chapters, with only a two-chapter maximum mention gap (`audits/structural/metrics-vol1-2-3.md:96`).
 OPTIONS: none — record the ruling.
-RECOMMENDATION: Retain. The current tonal objection is real but split, and it is the same objection the author has already weighed against the scene’s denial-and-escalation design.
+RECOMMENDATION: Record the ruling. Turning the project into a submitted-and-resolved subplot or making Cassie’s warning alter Vee’s conduct now would erase the long fuse and the Cassandra function already protected.
+
+### C10 — Fairytale’s compressed family and instrumental prince
+VERDICT: designed-and-landing  
+FEEDBACK: editor-prior  
+READERS: All current readers report the breakfast landing: “masterful and horrible” (`reviews/cold-read/glm-5.3/fairytale.md:11`) and “awful in the most polished way” (`reviews/cold-read/kimi-k3.1-pro/fairytale.md:9`). John also lands as intended: “a bit of a template… and he's meant to be” (`reviews/cold-read/claude-sonnet-5-5/fairytale.md:17`). No reader objects to the breakfast’s compressed mode.
+PLAN: Breakfast is meant to display Randi’s first performance of the day and the origin of her invented-boy stories (`meta/meta-note-fairytale.md:11-15`). John is a one-scene proper-world comparison whose genuinely good ski, dance, and sex all reach nothing (`meta/meta-note-fairytale.md:7-9,21-32`; `meta/meta-condensed-fairytale.md:13-17`).
+PRIOR RULING: “The breakfast table” was protected, and “John's deliberate hollowness read as intent by all four” (`meta/meta-triage-fairytale.md:98-105`). His storybook perfection was left standing because “Almost too much, but earned” is the mechanism (`meta/meta-triage-fairytale.md:118-120`).
+COUNTS: `Fairytale` is −0.05 capture z, with 3 resolved/0 standing ALMOST and 0/4 drag (`audits/structural/metrics-vol1-2-3.md:84`).
+OPTIONS:
+
+1. Leave the breakfast compressed and John deliberately thin. Risk: structural editors may continue preferring conventional scene dramatization over the designed performance montage.
+2. Convert two existing parental summaries into two or three live lines without lengthening the breakfast. Risk: dialogue may individuate the parents beyond their structural job and slow the false dawn.
+3. Fully dramatize breakfast. Risk: delays John’s entrance, overweights the family, and weakens the scene’s progression toward the mirror trapdoor (`meta/meta-note-fairytale.md:5-9`).
+
+RECOMMENDATION: Option 1. The complaint names the intended design, and every current reader reports that design reaching them.
+
+### C11 — Brooke’s hook and the warm final page
+VERDICT: designed-and-landing  
+FEEDBACK: different-book  
+READERS: The series pressure survives the final chapter. Sol expects “Randi's threatened place in the sorority to return” (`reviews/cold-read/gpt-5.6-sol/nothing-underneath.md:17`); GLM says Brooke’s ultimatum and the reunion are “on a collision course” (`reviews/cold-read/glm-5.3/nothing-underneath.md:21`). Sonnet calls Cassie’s “Hmm” perfect and still dreads the eventual discovery (`reviews/cold-read/claude-sonnet-5-5/nothing-underneath.md:17-19`). The final capture gate explicitly retains both the missing truth and “Randi’s shoes… still on Vee’s feet” (`reviews/capture-panel/gpt-5.6-sol/dag/romance-graduate/gate-ch051.md:41-42`).
+PLAN: Brooke’s choice is deliberately loaded for thirteen chapters and answered at `On Her Floor` (`meta/meta-note-my-friend-randi.md:242-251`; `meta/meta-plan-chronology.md:251`). Volume 2 closes instead on the incomplete reconciliation: “real on both sides, unfinished — not false” (`meta/meta-plan-chronology.md:253-255`). Cassie’s closing “Hmm” is protected (`meta/meta-triage-nothing-underneath.md:233-240`).
+PRIOR RULING: none on this exact formulation. Standing standard: “A reader must be satisfied at the end of each volume, and the volume must end with a hook into the next one.” (`audits/structural/rulings.md:9-11`).
+COUNTS: `My Friend Randi` is +0.52 capture z and `Nothing Underneath` +0.67; both have zero standing ALMOST-STOPPEDs and 0/4 drag (`audits/structural/metrics-vol1-2-3.md:87-88`). Brooke appears in 3/23 measured chapters (`audits/structural/metrics-vol1-2-3.md:99`).
+OPTIONS: none — record the ruling.
+RECOMMENDATION: Record the ruling. Adding an ominous Brooke/Randi glance to the final page would pre-contaminate a reconciliation designed to be genuinely warm; the unfinished word, unseen configuration, Randi’s shoes, and remembered ultimatum already supply the hook.
 
 ### Cross-cutting
 
-- C1, C6, C9, and C12 all ask the novel to make a deliberately withheld or unresolved mechanism more explicit or efficient; doing so would flatten the non-declaration vow, Randi’s double register, the New Year triptych, or the reunion approach.
-- C3 and C5 are both recurrence findings, but only C3 has current reader evidence that distinct chapters are collapsing into “another glow chapter.” C5’s exact echo was already isolated and retained as a staircase.
-- C7, C10, and C11 are local continuity problems that can be repaired without moving the volume’s architecture: resolve the cry, reconcile the shirt’s wash history, and cue the backtrack.
-- C8 contains two different issues: the acoustic contradiction is live, while public recognition is intentionally deferred to `Among Friends`.
-- Any C3 compression must protect the drawer, shirt, photo, anthropology invitation, and food thread; cutting whole chapters would collide with more architecture than it solves.
-- C4’s project-result request and C11’s date-cue request should not be conflated: the latter clarifies chronology, while the former would enlarge an academic container into a subplot.
+- C1 and C2 are the same practical revision question: whether one more surgical reduction can preserve the domestic/SATC architecture while removing repeated procedure. Neither supports moving the naming conflict earlier.
+- C4 and C9 converge on `The Outlier`: its flashback setup may be locally compressible, but the project must remain a character container and its MIRA fuse must remain long.
+- C3, C5, C6, C9, and C11 all ask the book to explain, dramatize, or promptly pay material whose withholding is governed by explicit rules. Those should not become prose actions.
+- C7 and C8 must remain separate: C7’s factual drift is authored unreliability; C8 contains actual spatial and antecedent slips.
+- C8’s “person”→“thing,” Sheri hyperbole, and patent grounding are false positives inside an otherwise valid continuity finding.
+- The metrics file predates `Forward and Backward` and `Kernel`; it cannot measure whether those two plateau fixes worked. The new structural pass and current capture evidence therefore matter more for C1.
 
-FEEDBACK tally: reading-failure 4; fix-not-landing 1; editor-prior 2; different-book 5.  
-Action items: C3, C7, C8, C10, C11.
+Findings by FEEDBACK label: reading-failure 1 (C8); fix-not-landing 2 (C1, C2); editor-prior 3 (C4, C7, C10); different-book 5 (C3, C5, C6, C9, C11).  
+Action items for the author: C1, C2, C8.

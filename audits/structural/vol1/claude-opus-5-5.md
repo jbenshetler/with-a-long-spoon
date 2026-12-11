@@ -1,214 +1,194 @@
-*structural-diagnose-v1 · vol1 · model claude-opus-5-5 · chapters 1-26 · bundle f69d409ff50a · prompt b8d4e6a8108e · quotes verified 64/66 · 2026-11-29*
+*structural-diagnose-v1 · vol1 · model claude-opus-5-5 · chapters 1-26 · bundle 8f96fae5f89d · prompt b8d4e6a8108e · quotes verified 62/63 · 2026-12-10*
 
 LETTER
 
 Dear Helen,
 
-This is a confident, controlled first volume. The prose is careful, and its small objects come back with interest: the apple, the flannel with no tag, the Euler cross, the frosted plum, a gift receipt with no price on it. Most of my notes are about proportion and promise rather than craft. The most important one comes first.
+This is a confident first volume. Before the problems, here is what I take its question to be, because everything else follows from it. Chapter 1 hides a woman behind her face: Randi, found on the bench, decides "He could have the face. The face was very good." Chapter 4 brings on a second woman hiding behind a cardigan. Chapter 3 sets the plot engine: "Go get her." / "For us?" / "For us." So the volume question is: will the hidden woman let herself be seen, and will the plan to bring Vee to them take hold?
 
-**The volume question.** Your opening chapters raise a specific question. In Chapter 1 Randi is found on the bench and decides "she was not coming out again". In Chapter 3 she and Pace pick a woman, and Randi asks, "Do you think she'll like the bench?" So the question these pages pose is this: will Randi and Pace bring Vee into what they have, will Vee come to want it, and what will it cost Randi, who has just sworn never to be seen?
+The first half of that question is answered, and answered by choices. Vee's "She took a breath, and made the second step long" in Chapter 25 is earned by a ladder of exposures: the truck, the fitting, the green set traded across the kitchen. Randi answers too, in Chapter 26, with the reverse choice. She sends her want out under Pace's name and wipes it from his phone. The mirroring is elegant, and the last image is a real reason to buy Book Two. The jacket's promises (Pace who asks, brunch confessions, Randi in Pace's lap demanding "Tell") are all kept. "That was the problem" belongs to the series, and I don't fault it.
 
-By Chapter 26 none of that has reached a decision. Pace's real choice on the plan, "I don't tell her" (Ch 16), is made at the midpoint. After that the plan sits where it was. Vee has had two goodbye kisses from Randi. She has not been told anything, and she has not been asked anything. The bench never comes back into play.
+My main concern is the plot half of the question. After Chapter 5, Pace, Randi and Vee are never in a room together. Everything the triangle does happens in pairs and in reports. Pace's one real decision about the plan, "I don't tell her" in Chapter 16, is made in bed with Randi. Randi's demand in Chapter 19, "How long, Pace?", gets no answer in action until her secret moves in Chapters 20 and 26. Vee never comes near suspecting anything. A reader feels the plan's danger only through dramatic irony. That irony is excellent: Randi texting at Wilson, Cassie's "great-aunt" line, "who'd walked right past Randi, Randi!" But irony is not escalation. I'd ask whether one scene in the back third could put all three in a room so the plan risks being seen.
 
-The volume does have a strong climax built on a character's choice, but it answers a different question. Vee's walk across the stage, "She took a breath, and made the second step long" (Ch 25), completes her arc of being seen, which runs from the pool to the truck to the riser to the stage. That is earned and lovely. But your opening never asked that question; Vee doesn't appear until Chapter 4. Chapter 26's text sent from Pace's phone is a superb hook, but it raises the stakes rather than settling them. It is also partly undone on the page when Randi deletes the thread.
+Second, the climax is emptied by coincidence. Randi misses the induction because of a Brooke meeting, and Pace misses it because his supervisor's baby came early. Two outside authorities clear the stage. For Vee this works, since she chooses alone. But it costs you a scene, and it tells the reader the plot is being arranged. Randi's "Fuck Brooke" in Chapter 23 hints that her absence might be a choice. If it is, the page should let a careful reader get there. If it isn't, consider whether one of the two absences can come from a character's decision.
 
-You have two options:
-- Let the plan reach a real decision point inside this volume.
-- Reshape the opening so that Vee's "will she let herself be seen" is the question the book announces. Then Chapter 25 answers it, and Chapter 26 opens the series question.
+Third, the shape repeats. Many events are dramatized and then retold. The kiss is retold to Cassie in 9, the hike to Cassie in 10 and again to Meg and Kayla in 12, the fitting to Cassie and then Randi in 15, the first night to Cassie and then Randi in 18. The Randi retellings earn their place, because what Randi pulls out and what Vee holds back are the story. The Cassie and Meg/Kayla retellings mostly don't. Chapter 12 in particular re-runs the rain and the shirt we read two chapters earlier. Separately, the café scenes (Chi Latte in 4, Smoothie Bird in 9, the velvet booth in 15, the sun porch in 18) follow one template. Vee reads the prices or the room, Randi opens with a dating anecdote, extracts a confession, and kisses her goodbye at the curb. Each one escalates, but Chapter 9 nearly re-stages Chapter 4: a high table in the window, girls dressed alike, Vee feeling put on display.
 
-**The retellings.** Almost every event in Vee's life is told twice more after it happens: to Cassie, then to Randi, and sometimes to Meg and Kayla too.
-- Chapter 12 retells the hike.
-- Chapter 15 retells the fitting from Chapter 14 twice, first to Cassie and then over lunch.
-- Chapter 18 retells the night from Chapter 17 twice.
+Fourth, the threads you open with weight. In Chapter 2 Brooke files Pace's name ("like she was filing it"), Sloane knows the white pickup, and Vee fears being seen kissed at the curb in Chapter 15. That sorority-exposure danger never tightens. Cassie's "Goodbye, Vee" (Chapter 4) and her watching Randi text (Chapter 5) promise a reader who sees. Cassie never acts on it, never says it, and by the end she is mostly there to receive Vee's reports.
 
-Some of these earn their place. Randi pulling things out of Vee ("Nobody measures over a bra," Ch 15) is dramatic irony at full strength. But the Cassie versions mostly repeat what we have just read, and they are the main reason the middle of the book (Chs 12–15 and 18) sags. Keep each retelling that changes what someone knows. Cut or shrink the ones that only replay a scene.
+Fifth, Randi's interior. She is the jacket's engine, yet she has no point-of-view section between Chapter 6 and the porch in Chapter 20. Her turn from co-conspirator to rival and lover is the volume's best secret. It happens in Chapter 19, which is told only through Pace's confusion. Some readers will take her anger for plain jealousy of Pace and miss what Chapter 20 reveals. Withholding is a fair strategy, but one short Randi beat near the middle would make Chapter 19 land as it should.
 
-**Randi's inner life.** Randi is the most charged figure in the book, yet after Chapter 2 we are inside her head only three times: the drive in Chapter 6, the sun porch in Chapter 20, and the phone in Chapter 26. Her central change, from the mirror's resolve to "She got past me before I could help it" (Ch 23), is shown mostly through Pace's puzzlement and Vee's misreadings. Holding her back is a real strategy, and Chapter 26 pays it off. Still, Chapter 19's "It's selfish, Pace" and the strip of silk she hides in Chapter 20 would hit harder if we had been inside her once between Chapters 6 and 20. The Chapter 1 vow is never revisited from the inside.
+A smaller risk is Pace himself. Prodigy, patent holder, cabinetmaker, tailor, cook, powerlifter, and the most attentive lover in the book. Seen through Vee, he has no flaws. His only real blind spot is Randi ("He took it for the want," Chapter 11; "he took it for appetite," Chapter 16). That blind spot is a good one. Make sure it stays the lever and doesn't read as the author shielding him.
 
-**Pace doesn't change.** The narration marks his blind spot well: he keeps "setting aside" the signals (Chs 11, 20, 26). But he never picks one up. Randi calls him selfish in Chapter 19, and his behavior afterward is the same as before. His decision to keep the secret costs him nothing on the page. The jacket line "Every yes was freely given. That was the problem" promises a reckoning with what he and Randi are doing. In this volume only Randi pays for it, and nobody is ever made to face what the secrecy means for Vee.
-
-**The repeated evening.** The Randi-at-Pace's evenings follow a fixed pattern: the deadbolt, the chair by the door, music "going low in the front rooms," "Tell me," the chill afterward. Mostly this works as a barometer, and I'll come back to that under strengths. Chapter 23 is where the pattern stops paying: Randi gushes about Vee, and Pace pictures the three of them together, which he already did in Chapter 16 and does again in Chapter 26.
-
-**The jacket.** It says Randi makes Pace "tell her every detail of his afternoons with Vee." On the page he refuses again and again ("It was hers," Ch 6; "It's hers," Ch 26), and Randi gets her details from Vee instead. That refusal is better than what the jacket describes, so fix the copy, not the book.
-
-**The secondary cast and the stakes.** Cassie's "Goodbye, Vee" (Ch 4) and her watching Randi text in the coffee shop (Ch 5) both carry weight, and then she settles into being the person Vee reports to. Brooke's suspicion in Chapter 2 does little until it surfaces again at the end of Chapter 23. Between Chapters 7 and 15 almost nothing external is at risk.
-
-**What to protect.** The dramatic irony of Randi's invented love life. Food as Randi's thermometer. The tight timeline. The office scene. The last chapter. I'll list these below; please don't edit them away.
-
-Warmly,
-Your editor
+Protect these: the Chapter 1 reveal, the day/night rhythm, Vee's ladder of exposures, the food motif, and the silk-strip setup that pays off in Chapter 26. Most of all, protect the dramatic irony, which is the volume's best tool.
 
 CHAPTER MAP
-1 | Hook: Pace and the hidden bench, Randi broken open and resolving to hide; the name is withheld until the last beat | DRAG: some
-2 | Randi under Brooke's grilling; the sorority as threat; her numb retreat | DRAG: none
-3 | The threesome question; the pointing game picks Vee | DRAG: none
-4 | Vee's POV begins: Randi woos her over coffee; Cassie's "Goodbye" | DRAG: none
-5 | The staged meeting with Pace; the integral; froyo | DRAG: none
-6 | Randi's fantasy drive; "Tell me" at Pace's; she is jealous of Vee's ease | DRAG: none
-7 | Pool: Vee's body history, her friendship with Cassie, "Don't answer tonight" | DRAG: some
-8 | First dinner; "May I choose"; the first kiss is Vee's choice | DRAG: none
-9 | Debrief with Cassie; smoothie with Randi; Brooke meets Vee; "dear friend" | DRAG: some
-10 | Hike: the dress wish planted; Vee undresses in the truck | DRAG: none
-11 | Randi takes the details and leaves early; Pace is hurt | DRAG: none
-12 | Dining-hall debrief; the invitation to his house | DRAG: some
-13 | House tour; patent; reveal of the bolt of cloth and the shirt | DRAG: none
-14 | The fitting; Vee's shame turns into power | DRAG: some
-15 | Cassie retells the fitting; Randi pulls it out of Vee at lunch; first kiss on the mouth | DRAG: heavy
-16 | Pace and Randi: "How are you going to tell her" / "I don't tell her"; the bite | DRAG: none
-17 | Vee and Pace sleep together; the panties traded | DRAG: none
-18 | Cassie, then a brunch retelling; the ID read; the induction invitation | DRAG: some
-19 | Randi won't eat; "selfish"; a cold rupture | DRAG: none
-20 | Office farce; wax scene; Randi hides a strip of silk in the bodice | DRAG: none
-21 | The finished dress; sex in the dress | DRAG: some
-22 | Showing the dress; shoe shopping; Vee now owes Randi | DRAG: some
-23 | Randi gushes about Vee; she eats the whole plate | DRAG: some
-24 | Peter, Daphne, the scar; Vee's family | DRAG: some
-25 | The induction: Vee chooses to be seen | DRAG: none
-26 | Randi breaks into Pace's phone and texts Vee as him | DRAG: none
+1 | Randi's breakthrough on the bench; reveal; her retreat behind the face | DRAG: some
+2 | Randi's sorority cover; Brooke's probing; the held-back crying | DRAG: some
+3 | Admission of want; the pointing game; Vee chosen | DRAG: none
+4 | Vee meets Randi; Chi Latte; Cassie's "Goodbye" | DRAG: some
+5 | Arranged meeting with Pace; integral; froyo | DRAG: none
+6 | Randi's fantasy drive; first "Tell" | DRAG: none
+7 | Pool with Cassie; Vee's body history; "don't answer tonight" | DRAG: some
+8 | First dinner, "May I choose," first kiss | DRAG: none
+9 | Kiss retold to Cassie; Smoothie Bird; Brooke; "dear friend" | DRAG: some
+10 | Hike, rain, Vee bares herself in the truck | DRAG: none
+11 | Randi extracts details; leaves without staying | DRAG: none
+12 | Dining-hall retelling with Meg and Kayla; the house invitation | DRAG: heavy
+13 | House tour; patent; silk reveal | DRAG: some
+14 | Fitting; shame turned into power | DRAG: some
+15 | Fitting retold to Cassie; Randi extracts it, withholds; curb kiss | DRAG: some
+16 | Pace chooses not to tell Vee; Randi's bite | DRAG: none
+17 | First night for Pace and Vee; underwear trade | DRAG: none
+18 | Retold to Cassie; brunch extraction; the bench mentioned; Randi declines the induction | DRAG: some
+19 | Randi won't eat; "selfish"; the rupture | DRAG: none
+20 | Office farce; wax; Randi's secret with the dress | DRAG: some
+21 | Dress finished; sex | DRAG: some
+22 | Stats triangle; Randi sees the dress; shoes; Randi pays | DRAG: some
+23 | Randi confides her feeling for Vee, eats, stays | DRAG: none
+24 | Fireside: Peter, Daphne; Pace's Berkeley absence | DRAG: some
+25 | Induction walk | DRAG: none
+26 | Airport; Randi breaks into the phone and texts Vee as Pace | DRAG: none
 
 FINDINGS
 FINDING 1
-CATEGORY: opening-ending
-CHAPTERS: 1–3, 16, 25–26
-SEVERITY: major
-CLAIM: The question the opening raises (will Randi and Pace bring Vee in, and what will it cost Randi?) is never settled by anyone's choice in this volume; the climax answers Vee's separate arc instead, and the last chapter raises the stakes rather than resolving them.
-EVIDENCE: Ch 1: "she was not coming out again" and the bench "waiting for the next time." Ch 3: "Do you think she'll like the bench?" Ch 16: "I don't tell her," after which the plan does not move. Ch 25's climax answers a different question: "She took a breath, and made the second step long." Ch 26: Randi deletes everything she sent, so the only lasting change is a message Vee has received.
-QUESTION: What does this volume promise in its first three chapters, and which character's choice keeps that promise before the last page?
+CATEGORY: stakes
+CHAPTERS: 5-26
+SEVERITY: moderate
+CLAIM: After Chapter 5 the three principals never share a scene, so the plan the volume is built on advances only in pairs, in reports, and in secret, and never risks being seen.
+EVIDENCE: Chapter 5 is the only scene with all three. Since then the triangle runs entirely through pairings: Vee/Pace (8, 10, 13-14, 17, 21, 24), Vee/Randi (4, 9, 15, 18, 22), Randi/Pace (6, 11, 16, 19, 20, 23, 26). The plan's one decision, "I don't tell her" (Ch 16), is made without Vee. Randi's "How long, Pace?" (Ch 19) gets no answer in action until her covert moves in Chapters 20 and 26.
+QUESTION: What does Book One lose if the plan is never once put at risk with all three in the same room?
 
 FINDING 2
-CATEGORY: repetition
-CHAPTERS: 9, 10, 12, 15, 18, 22
+CATEGORY: opening-ending
+CHAPTERS: 18, 24, 25, 26
 SEVERITY: moderate
-CLAIM: Most of Vee's events are retold once or twice to friends, and the Cassie and Meg/Kayla versions mostly repeat what the reader has just seen.
-EVIDENCE: Ch 15 retells Ch 14 to Cassie ("He was on his knees") and then again to Randi. Ch 12 retells the hike and the truck. Ch 18 retells Ch 17 to Cassie and then to Randi. Ch 12 even names the device: "Meg, who followed the Pace situation in installments like her shows."
-QUESTION: Which retellings change what someone knows, and which only replay a scene?
+CLAIM: Both absences that empty the induction come from outside events, not from character choices, so the reader can see the climax being arranged.
+EVIDENCE: Ch 18: "Brooke has the officers in a meeting at the house that afternoon." Ch 24: "My supervisor's baby came early." Ch 26: "Brooke called an executive board meeting for that afternoon, and I'd already missed one." Against this, Ch 23 has "Fuck Brooke," which hints Randi could have chosen otherwise.
+QUESTION: Is Randi's absence a choice? If so, can the page let a careful reader see it?
 
 FINDING 3
-CATEGORY: pov
-CHAPTERS: 2–26
+CATEGORY: repetition
+CHAPTERS: 9, 10, 12, 15, 18
 SEVERITY: moderate
-CLAIM: After Chapter 2 Randi's inner life appears only in Chapters 6, 20 and 26, so the change from her vow at the mirror to falling for Vee is read mostly from outside.
-EVIDENCE: The Ch 1 vow is never revisited from inside her. Ch 19's "It's selfish, Pace" reaches us only through "He did not know what he had done." Her line in Ch 23, "She got past me before I could help it," is spoken aloud to Pace.
-QUESTION: Is one interior Randi passage between Chapters 6 and 20 worth what it would cost in suspense?
+CLAIM: Events are often dramatized and then retold. The retellings to Cassie and to Meg and Kayla add little beyond recap.
+EVIDENCE: Ch 9 opens by retelling the Ch 8 kiss to Cassie. Ch 10 ends by retelling the hike to Cassie. Ch 12 retells it again: "told them the rest of it: the rain coming down in sheets." Ch 15 retells the fitting twice, first to Cassie ("Burgundy," she said), then to Randi. Ch 18 retells Ch 17 to Cassie, then to Randi.
+QUESTION: Which retellings change something, the way Randi's extractions do, and which only replay a scene we just read?
 
 FINDING 4
-CATEGORY: characterization
-CHAPTERS: 11, 16, 19, 20, 26
+CATEGORY: repetition
+CHAPTERS: 4, 9, 15, 18
 SEVERITY: moderate
-CLAIM: Pace's blindness is marked well, but he never acts on what he sees; Chapter 19's accusation leaves his behavior unchanged, and the secrecy costs him nothing on the page.
-EVIDENCE: Ch 11: "saw the chair by the door with nothing on it, and set that aside". Ch 20: "Whatever Sunday had been, she had come out the far side of it in heels, on purpose, and he set it down." Ch 26: "every conversation since the airport had gone just where she wanted it."
-QUESTION: What does Pace understand at the end of this volume that he didn't understand at the start?
+CLAIM: The Vee-and-Randi café scenes share one template, and Chapter 9 nearly re-stages Chapter 4.
+EVIDENCE: Ch 4: "The high table was by the window, two stools, tall." Ch 9: "The only seats left were a high white table in the window." Each scene has the same beats: Vee reads the prices or the room, Randi opens with a dating anecdote (the lacrosse date in 9, the headboard in 15, the ex-boyfriend in 18), extracts a confession, then a goodbye hug or kiss at the curb.
+QUESTION: Could one of these meals be cut or moved to a different kind of place, so each scene does a job the others don't?
 
 FINDING 5
-CATEGORY: repetition
-CHAPTERS: 6, 11, 16, 19, 20, 23, 26
+CATEGORY: threads
+CHAPTERS: 2, 9, 15
 SEVERITY: moderate
-CLAIM: The Randi-at-Pace's evening repeats its pattern, and Pace's fantasy of the three of them recurs three times; Chapter 23 adds little that Chapters 16 and 26 don't already do.
-EVIDENCE: Ch 16: "Vee on her back in this bed, Randi's dark head between her thighs". Ch 23: "Then he had them both in this bed, Randi over Vee". Ch 26: "The two of them in this bed, the black hair and the red on his pillows."
-QUESTION: Can the clean plate and "Fuck Brooke" from Chapter 23 move into a neighboring chapter?
+CLAIM: The danger of sorority exposure is set up heavily in Chapter 2 and never tightens.
+EVIDENCE: Ch 2: "'Pace,' said Brooke, like she was filing it," and Sloane asks "is that the white pickup I keep seeing parked behind Hahn?" Ch 9 has Brooke's silent companion sizing Vee up, and in Ch 15 Vee panics at the curb: "had anyone seen?" After that, nothing follows.
+QUESTION: Is Brooke a threat or only a scheduling device? If she is a threat, where does she close in?
 
 FINDING 6
-CATEGORY: other
-CHAPTERS: Jacket; 6, 11, 16, 26
+CATEGORY: secondary-cast
+CHAPTERS: 4, 5, 9, 18, 22, 25
 SEVERITY: moderate
-CLAIM: The jacket says Randi makes Pace tell her every detail; on the page he refuses, and the jacket's "That was the problem" promises a reckoning this volume doesn't reach.
-EVIDENCE: Ch 6: "did not hand it over. It was hers." Ch 11: "he kept it." Ch 16: "It was not his to hand across." Ch 26: "It's hers."
-QUESTION: Should the copy describe the triangle you actually wrote?
+CLAIM: Cassie is given foresight and then mostly used to receive Vee's reports.
+EVIDENCE: Ch 4: "Goodbye, Vee." Ch 5: "Cassie was watching Randi thumb at her phone, her own pencil stopped in her hand." Ch 9: her look at Randi is "folded away." Ch 18: "something crossed her face and was gone." By 22 and 25 she is a warm escort, with no follow-through.
+QUESTION: What does Cassie know, and what will she do with it, inside this volume?
 
 FINDING 7
-CATEGORY: stakes
-CHAPTERS: 2, 7–15
+CATEGORY: pov
+CHAPTERS: 6-20
 SEVERITY: moderate
-CLAIM: The external threat introduced in Chapter 2 (Brooke, Standards) goes quiet for the whole middle, so there's little at risk until Chapter 19.
-EVIDENCE: Ch 2: "'Pace,' said Brooke, like she was filing it." Brooke next matters in Ch 9's single meeting, then not until the end of Ch 23: "Brooke asked what time I'd be back."
-QUESTION: Could one middle chapter tighten Brooke's grip?
+CLAIM: Randi has no interior point of view between Chapter 6 and Chapter 20, so the volume's key turn, her want for Vee overtaking the shared plan, happens off the page and is easy to misread in Chapter 19.
+EVIDENCE: Ch 19 is told entirely through Pace: "It's selfish, Pace," and "He did not know what he had done." Her motive becomes clear only on the porch in Chapter 20 and in Chapter 23 ("I didn't think I'd like her this much").
+QUESTION: Would a short Randi beat around Chapters 15-18 sharpen Chapter 19 without spoiling it?
 
 FINDING 8
-CATEGORY: secondary-cast
-CHAPTERS: 4, 5, 9, 25
+CATEGORY: characterization
+CHAPTERS: 5, 13, 24
 SEVERITY: moderate
-CLAIM: Cassie's early suspicion is given weight and then left alone; she settles into being the person Vee reports to.
-EVIDENCE: Ch 4: "Goodbye, Vee." Ch 5: "Cassie was watching Randi thumb at her phone". Ch 9: "whatever had been in them was folded away." After this she mostly listens.
-QUESTION: What does Cassie want this semester, apart from Vee?
+CLAIM: Pace piles up competences with no cost or flaw visible from Vee's side, which risks idealization. His real flaw, misreading Randi, is phrased the same way each time.
+EVIDENCE: Ch 13: "I license a patent," plus the furniture, the shirt, the dress. Ch 24: "I took the SAT for a summer program when I was fourteen." On Randi: Ch 11, "He took it for the want"; Ch 16, "he took it for appetite."
+QUESTION: Where does Vee see something in Pace that she doesn't like?
 
 FINDING 9
-CATEGORY: characterization
-CHAPTERS: 5, 15, 18, 22
+CATEGORY: repetition
+CHAPTERS: 4, 10, 14, 17, 21
 SEVERITY: minor
-CLAIM: Vee's habit of noticing a sign and misreading it repeats often enough to risk making her look obtuse.
-EVIDENCE: Ch 5: "she's bored, this is going on too long for her". Ch 18: "She's a little drunk, Vee thought". Ch 22: "it came to her that it might be jealousy. Not of her. Of him".
-QUESTION: Could one misreading make Vee hesitate, even briefly?
+CLAIM: The mother's-voice "floozie" device recurs until it reads as a mechanism.
+EVIDENCE: Ch 4: "Floozies, Vee thought." Ch 10: "The voice said floozie in her mother's exact word." Ch 17: "floozie, quick and flat, her mother's word exactly" (and repeated within the chapter). Ch 21: "Floozie. The word flared up automatic."
+QUESTION: Can the word appear less often so each appearance lands harder?
 
 FINDING 10
-CATEGORY: threads
-CHAPTERS: 16, 18, 24
+CATEGORY: time
+CHAPTERS: 9, 15, 18, 22
 SEVERITY: minor
-CLAIM: A few small beats are left dangling: Randi abruptly leaving the brunch table, the oyster silk "she did not know about," and two versions of Daphne that don't line up.
-EVIDENCE: Ch 18: "Hold that thought, babe. I'll be right back." Ch 16: "the part she did not know about, waiting on him." Ch 1: "Daphne had built a door, once, and he had not respected it." Ch 24: "Nothing happened. Nobody did anything wrong."
-QUESTION: Is the Daphne contradiction deliberate self-deception?
+CLAIM: Several chapters dated to one day run into a later day under the same date line.
+EVIDENCE: Ch 9 (Sept 19) has "Six days later." Ch 15 (Oct 3) has "The next day, the Mercedes was at the curb." Ch 18 (Oct 10) has "Sunday's bistro." Ch 22 (Oct 16) has "On Saturday the Mercedes sat in the bypass lot."
+QUESTION: Should these be split, or given a second date line?
 
 FINDING 11
-CATEGORY: time
-CHAPTERS: 5, 17, 22
+CATEGORY: other
+CHAPTERS: 3, 15, 22, 25
 SEVERITY: minor
-CLAIM: Three small slips in dates and places.
-EVIDENCE: Ch 5: "the day they'd met, in the lecture hall" (they met on the lawn). Ch 17: "Three days away" (Wednesday to Friday is two). Ch 22: "thought of Thursday, the door and the room turning" (the induction is on Tuesday).
-QUESTION: Do you keep a timeline?
+CLAIM: Small continuity and plausibility slips.
+EVIDENCE: Randi's sorority years conflict: Ch 3 has "three years of whatever sorority actually taught," Ch 22 has "four years of never being the one they waited on." Ch 15 says "seventeen days," but Sept 17 to Oct 3 is sixteen. Ch 25 says "The flight cost more than they had," but the parents are in Ohio, which is a drive from Blacksburg.
+QUESTION: Are these deliberate?
 
 FINDING 12
 CATEGORY: threads
-CHAPTERS: 18, 26
+CHAPTERS: 2, 5, 12
 SEVERITY: minor
-CLAIM: Randi knowing Vee's birthday is set up; Pace knowing it well enough to make it his passcode is not.
-EVIDENCE: Ch 18: "Ooh. A Leo." Ch 26: "Then she put in Vee's."
-QUESTION: Where does Pace learn it?
-
-FINDING 13
-CATEGORY: secondary-cast
-CHAPTERS: 2, 9, 12
-SEVERITY: minor
-CLAIM: Theo, Kayla, Sloane and Brooke's tall silent friend are introduced with some weight and then dropped.
-EVIDENCE: Ch 12: "Theo waved at you". The tall friend in Ch 9 watches Vee closely and never speaks.
-QUESTION: Is the tall friend meant to matter later?
+CLAIM: Small threads are opened and dropped.
+EVIDENCE: Ch 2, Brooke's "you're not in one of his sections—"; Ch 5, Vee's "research project she wanted to do"; Ch 12, "Theo asked you to the fall thing."
+QUESTION: Will any of these return, or can they be trimmed?
 
 STRENGTHS
 STRENGTH 1
-CHAPTERS: 9, 15, 18
-CLAIM: Randi's invented love life works as coded confession, which drives the volume's dramatic irony.
-EVIDENCE: Ch 9: "a man who can't be bothered to listen to you across a dinner table, honey, is not going to bother taking care of you anywhere else." The scarf (Ch 15) and the old boyfriend (Ch 18) do the same work.
+CHAPTERS: 1
+CLAIM: The opening reveal turns the jacket upside down and states the book's theme of the face and the hidden self.
+EVIDENCE: "There you are, Randi," followed by the mirror vow: "He could have the face. The face was very good."
 
 STRENGTH 2
-CHAPTERS: 1, 3, 19, 23
-CLAIM: Food tracks Randi's state of mind with precision.
-EVIDENCE: Ch 3: "I can't eat that." Ch 19: "Do you have any cheese?" Ch 23: "When she set it down, there was nothing left on it."
+CHAPTERS: 3, 5, 14
+CLAIM: The dramatic irony of the setup is precise and pleasurable.
+EVIDENCE: Ch 5: Randi texting before Pace appears, and Cassie's "the way you'd look at somebody's great-aunt." Ch 14: "who'd walked right past Randi, Randi!, without even looking."
 
 STRENGTH 3
-CHAPTERS: 5, 10, 13, 18, 20, 22, 25, 26
-CLAIM: Disciplined setups and payoffs.
-EVIDENCE: The dress Vee wishes for on the summit (Ch 10) becomes the bolt of cloth (Ch 13). The shirt with no tag leads to "You made the shirt" (Ch 13). The strip in the bodice (Ch 20) crosses the stage (Ch 26). "The least I could do" (Ch 22) comes back as the gift receipt (Ch 25). The ID (Ch 18) becomes the passcode (Ch 26).
+CHAPTERS: 6, 11, 16, 19, 23, 26
+CLAIM: The alternation of Vee's days with Randi's nights escalates, and each "Tell" scene changes the relationship.
+EVIDENCE: Ch 6 has "Tell." In Ch 19, "She did not say tell me." In Ch 23 Randi does the telling ("I didn't think I'd like her this much"). The deadbolt and the bag-on-the-chair motif track whether she stays.
 
 STRENGTH 4
-CHAPTERS: 7, 10, 14, 25
-CLAIM: Vee's arc of being seen is earned step by step and ends with her own choice.
-EVIDENCE: Ch 25: "She took a breath, and made the second step long."
+CHAPTERS: 10, 14, 17, 21, 25
+CLAIM: Vee's move from shame to chosen exposure is shown step by step and earned.
+EVIDENCE: The truck unbuttoning (10), the fitting (14), the underwear trade (17), the mirror (21), and "She took a breath, and made the second step long" (25).
 
 STRENGTH 5
-CHAPTERS: 26
-CLAIM: The ending is an excellent reason to buy the next book: the passcode is a reveal, the impersonation is a violation, and the deletion leaves the damage in Vee's phone.
-EVIDENCE: "Then she put in Vee's. / It opened." "The way that dress hugs your tits makes me wish I was a dress."
+CHAPTERS: 1, 3, 19, 23
+CLAIM: Food works as quiet characterization for Randi.
+EVIDENCE: The thin-sliced apple (1); "I can't eat that" (3); "the bowl in front of her did not move" (19); "When she set it down, there was nothing left on it" (23).
 
 STRENGTH 6
-CHAPTERS: 1
-CLAIM: Holding back the woman's name lets the jacket's Vee-centered framing mislead the reader into the reveal.
-EVIDENCE: "There you are, Randi."
+CHAPTERS: 10, 13, 20, 26
+CLAIM: Setups are planted cleanly and paid off.
+EVIDENCE: The dress Vee mentions over cherries (10) becomes the silk on the table (13). Randi's hidden strip, "slid the strip up inside it, between the burgundy and the pale lining" (20), pays off in Ch 26: "the strip had gone across that stage with her."
 
 STRENGTH 7
-CHAPTERS: 20
-CLAIM: The office scene does several jobs at once: it repairs the rift after Chapter 19, shows Pace's academic world, and plays sex as farce.
-EVIDENCE: "The heroine's ass is on the line."
+CHAPTERS: 2-26
+CLAIM: The setting is concrete and the timeline is anchored.
+EVIDENCE: Draper, Prices Fork, Hahn, Vawter, 460 and Roanoke, plus dated chapter heads that make the six-week span easy to follow.
+
+STRENGTH 8
+CHAPTERS: 26
+CLAIM: The final chapter turns the series question with a choice and plants a working bomb.
+EVIDENCE: "The way that dress hugs your tits makes me wish I was a dress." Randi then deletes it from Pace's phone, so Vee has a message Pace doesn't know exists.
 
 
 ## Unverified quotes
 
-- “will she let herself be seen”
-- “setting aside”
+- “) are all kept. ”

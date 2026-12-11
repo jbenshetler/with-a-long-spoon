@@ -18,8 +18,8 @@ bed: hair half-pinned and wet, having missed her earlier classes, carrying his c
 steel cup, failing to hide her grin. Randi tucked Vee's hair behind her ear — *"because it
 was an excuse and I took it"* — and told her she had come to class still full of him; Vee
 put her hands in her lap and went scarlet. Saturday's brunch was the best they have had:
-Vee talked for twenty minutes about his cooking, said her mouth had been asleep since she
-was born, and said she *sleeps* out here, whole nights, having not known she could.
+Vee said she sits in the library on a Tuesday afternoon with her whole body thinking about
+Friday ("sex brain"; she hasn't told Pace that, and Randi is pleased), and said she *sleeps* out here, whole nights, having not known she could.
 
 **The pointing game, reopened.** Randi asks how he knew to point at Vee. He didn't — he
 read *her*: the hand going slack at the two who went everywhere together, the breath

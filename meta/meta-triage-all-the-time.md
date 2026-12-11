@@ -237,3 +237,8 @@ Cross-chapter copies of the Randi–Vee meal narration, ruled item by item (`aud
 
 - **:43** "her eyes going to Vee's mouth when she talked and her hands when they moved" cut (copy of `how-its-done.md:267`); the doubling "listened the way she listened" stays per the entry above.
 - **:59** "Setting it down where Vee could see it" cut. **:141** "folding down into" → "in" (copy of `one-bite.md:157`).
+
+## Food-beat pass (author 2026-12-11)
+
+- **:57–:63 cut** (the cooking talk, "mouth asleep" / "eating with the sound off", Randi's "He woke you up", the silence). The realization belongs in close third, in {{The New Ordinary}}, which takes "sound off". The yolk (:55) runs straight into "And it's—" (:65). {{Four}}'s relay is rebuilt on the library line (:45).
+- **Randi coins "eating with the sound off" (author 2026-12-11).** Restored as a short exchange after the yolk: Vee describes watching him cook and tasting "every single thing in it. Separately," and can't make sense of it; Randi names it; Vee: "That's it exactly." Randi shapes the image before Vee's crackers-and-meal to Pace in {{Cropped}}. {{The New Ordinary}} :57 ends on "It was nothing like the pizza she knew."

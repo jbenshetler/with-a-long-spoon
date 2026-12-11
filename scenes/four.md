@@ -58,11 +58,15 @@ Something happened to her mouth and was gone again.
 
 "Hm," Randi said, and let it lie, and after a moment she was running again. Everywhere else she filled the air. He had watched her do it: handing out her approval across a room like a woman passing a tray, making whoever she was looking at the whole subject of the hour. In his house the machine switched off and she went quiet and sat with her feet up and let him be the one to talk. But tonight it had been running since the kitchen counter.
 
-"Saturday was the best brunch we've had," she said. "She's so happy she can't hold it. She just can't keep it to herself. She talked for twenty minutes about *food.* About you cooking." The laugh came up out of her chest, a real one. "I got the one about her mouth being asleep her whole life."
+"Saturday was the best brunch we've had," she said. "She's so happy she can't hold it. She just can't keep it to herself." The laugh came up out of her chest, a real one. "She says she's in the library on a Tuesday afternoon and her whole body's thinking about Friday. Sex brain, she calls it. She used to be a person with thoughts."
 
-"She told me that one."
+He could see it. The book open in front of her and the page not turning. Her hair coming down out of whatever she'd put it up in, and her not noticing.
 
-"Did she?" A small pause with something in it. "Well. She told me first."
+"She hasn't told you that," Randi said.
+
+"No."
+
+Randi looked pleased with that, and didn't hide it.
 
 He let that go by.
 

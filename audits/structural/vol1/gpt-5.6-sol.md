@@ -1,139 +1,137 @@
-*structural-diagnose-v1 · vol1 · model gpt-5.6-sol · chapters 1-26 · bundle f69d409ff50a · prompt b8d4e6a8108e · quotes verified 14/15 · 2026-11-29*
+*structural-diagnose-v1 · vol1 · model gpt-5.6-sol · chapters 1-26 · bundle 8f96fae5f89d · prompt b8d4e6a8108e · quotes verified 15/15 · 2026-12-10*
 
 LETTER
 
-Dear Helen,
+This volume satisfies. Its volume question is: Will Vee accept the polite invitation to stop living inside “fine” and choose the appetite, exposure, and agency Pace and Randi awaken in her? Chapter 25 answers that question through Vee’s choice: “She took a breath, and made the second step long.” She does not merely wear the dress; she chooses how to cross the room in it. The unanswered series question is different: What will happen when Vee learns that Randi and Pace selected and managed her before she knowingly chose either of them? That question advances sharply through Pace’s decision to conceal the plan, Randi’s contamination of the dress, and the phone intrusion in Chapter 26. It should remain open.
 
-The volume question is: will Vee choose the appetites and visibility that Randi and Pace awaken in her, or retreat into the “fine” life and body-shame that have kept her safe? The answer is yes: at the induction, Vee deliberately lengthens her stride, opens the slit, and accepts the room’s attention. That choice completes the volume. It is hers, it has been earned through the dinner, hike, fitting, first sex, dress, and shoes, and it cannot be reduced to something Pace or Randi merely did to her.
+The principal structural problem is recursion in the middle. Chapters 13–14 deliver the fitting as a sustained erotic and emotional set piece. Chapter 15 then recounts it first to Cassie and again to Randi. Both conversations reveal something—the safer version Vee gives Cassie and the sexual disclosure Randi extracts—but the reader has just experienced every important beat firsthand. The second half of Chapter 15 consequently feels like a third pass through the same material. A similar, broader pattern governs Chapters 9, 15, and 18: Randi takes Vee to a socially aspirational venue, solicits a report about Pace, eroticizes what Vee tells her, relieves Vee’s shame, and closes with greater physical intimacy. This repetition exposes Randi’s method, but Chapters 15 and 18 are close enough in shape and function that the method begins to feel scheduled rather than stealthy.
 
-The series question is different: what will happen when Vee discovers that Randi and Pace were lovers before either “accidentally” entered her life, and that they have been managing her desires together? You correctly leave that open. Indeed, Chapter 26 makes it substantially more urgent: Randi does not merely continue the plan but impersonates Pace, manipulates Vee’s private correspondence, and erases the evidence. That is an irreversible choice and an excellent next-volume hook. The jacket’s central promise—that Vee’s yeses are freely given while the circumstances around them are not—is kept.
+The other point requiring clarification is Pace’s theory of consent. His contradiction is dramatically rich: in Chapter 16 he decides, “I don’t tell her,” yet in Chapter 19 insists, “She chooses it, Randi. Every step of it. Or it isn’t anything.” Local consent is meticulous; informed consent about the relationship’s origin is deliberately withheld. That is exactly the novel’s moral engine, but Pace’s turn toward concealment happens quickly, during sex, through the attractive metaphor of not explaining a gift before giving it. The page needs to make unmistakable whether this is his self-deception, his ethical blind spot, or the standard the novel itself endorses. The later series may confront him, but this volume should more firmly establish what he believes he is doing.
 
-The principal structural problem is excess duration in the middle. Chapters 13–15 dramatize the house tour and fitting across two long chapters, then immediately retell the fitting to Cassie and begin processing it again with Randi. Chapters 17–18 repeat the shape: Vee and Pace have sex, Vee gives Cassie a curated report, then Randi extracts a more erotic one. These retellings are not empty: they reveal what Vee withholds, what Cassie respects, and how Randi steers. But the reader has just lived the events in close detail, so recounting them at length delays the next consequential action. Preserve the different versions; reduce the amount of event that must be replayed before each conversation reaches its new information.
+The run immediately before the induction also plateaus. Once Vee has worn the finished dress in Chapter 21, Chapter 22 adds the shoes, Chapter 23 gives Randi a domestic breakthrough with Pace, and Chapter 24 supplies Pace’s childhood, Daphne, mathematics, lifting, and the scar boundary. All are valuable, especially Chapter 24, but together they postpone the already-prepared ceremony for three chapters. The issue is placement and cumulative momentum, not expendability.
 
-Chapter 20 is the other substantial pacing concentration. The office flirtation, bondage scene, wax interrogation, aftercare, Randi’s solitary masturbation, contamination of the dress, and return to Pace could almost constitute a novella’s entire escalation. The scene’s necessary endpoint is Randi hiding bodily evidence inside Vee’s dress; that is a serious boundary violation and a decisive turn in her characterization. The long repeated wax-and-question sequence delays that turn after its emotional meaning is already established.
+The induction itself is slightly over-arranged. Randi cannot attend because Brooke has scheduled a board meeting; Pace cannot attend because his supervisor’s baby arrives early. Removing both allows Vee’s choice to belong entirely to Vee, which is structurally right, but two separate scheduling devices clearing the room can be felt as machinery. Cassie’s presence helps, though one absence arising from a character’s consequential choice would carry more pressure than two external obligations.
 
-The opening is powerful but proportionally risky. Chapter 1 is an exceptionally long Randi/Pace scene, followed by Chapter 2’s sorority aftermath; Vee does not enter until Chapter 3, and the active plan does not begin until Pace says, “Go get her.” Because the jacket centers Vee, some readers will spend a long time waiting for the advertised story to start. Chapter 1 earns its place by establishing Randi’s divided self, Pace’s attentive dominance, and the foundational mismatch between what he believes happened and what she decides happened. Even so, its duration makes it feel like a separate opening movement rather than the beginning of Vee’s volume.
+Vee’s transformation is excellent and earned. Her progression runs through many distinct choices: answering Pace, making the exception for the kiss, removing her shirt in the truck, agreeing to the fitting, initiating sex, removing her underwear for the dress, and finally lengthening her stride in public. The erotic material consistently performs character work; explicitness is never the problem.
 
-Vee’s change is unusually well shown. Food, clothing, touch, and being looked at all carry the same structural movement: she begins by policing herself and ends by choosing exposure. The induction works because it gathers dozens of earlier permissions into one public act. Randi changes just as clearly, from a woman disguising her desire as a gift for Pace to someone willing to violate both lovers to secure her imagined place between them. Pace’s change is subtler and darker: the man who distinguishes a bodily response from consent persuades himself that concealment protects Vee’s choice. His contradiction is productive, not a continuity error.
+Randi’s development is equally strong and darker. She begins determined never again to let Pace see the self exposed on the bench. Her desire for Vee nevertheless keeps forcing that self toward the surface. Her increasing tenderness, appetite, jealousy, and invasiveness all belong to the same hunger for control and surrender. Chapter 23’s empty plate is an especially effective small reversal. Pace’s repeated domestic and sexual scenes with Randi also earn their recurrence: whether she says “tell me,” stays afterward, eats, or leaves becomes a precise measure of the relationship.
 
-Pace does, however, accumulate an extraordinary number of exceptional competencies at twenty-two: finishing a doctorate, licensing a valuable patent, powerlifting, cooking, tailoring, woodworking, sexual expertise, and unusually sophisticated care. The book partially interrogates this idealization through his ethical blindness, but the accumulation occasionally makes him feel designed to satisfy every need rather than formed by a limited human life. His history with Daphne and his inability to read Randi are the useful fractures; they may need to bear still more weight.
+The secondary world is vivid, particularly Cassie, Brooke, the sorority house, the math department, and the social geography of campus. Meg and Kayla arrive with considerable personality in Chapter 12 and then disappear, leaving that part of Vee’s life feeling more instrumental than inhabited. Time, however, is exceptionally clear throughout.
 
-Cassie is the strongest secondary character. Her plain speech, swimming scenes, and refusal to force confidences give Vee a relationship not organized around glamour or appetite. The gradual displacement is legible without becoming melodramatic. Brooke, Stephen, Meg, and Kayla perform narrower but clear social functions. The campus, sorority, restaurants, dorms, house, workshop, and mathematical institution are concrete enough that the novel never feels staged in an erotic vacuum.
-
-Protect the final two-chapter architecture. Chapter 25 answers the volume question through Vee’s choice. Chapter 26 then changes the meaning of what follows without taking that choice away from her. The reader finishes satisfied by Vee’s transformation and alarmed by the machinery surrounding it—which is precisely the right combination for Book One.
+The jacket accurately promises this volume. Pace asks before physical escalation; Vee’s yeses are freely given; the problem is the knowledge withheld from her. Chapter 26 then supplies an excellent hook by making Randi’s violation irreversible while Pace sleeps beside her. Protect that ending, the appetite motif, Cassie’s unsentimental loyalty, and the novel’s exact distinction between being looked at and being seen.
 
 CHAPTER MAP
 
-1 | Establishes Randi and Pace’s intimacy, masks, and dangerous misreading | DRAG: some
-2 | Shows Randi rebuilding her social mask after the bench | DRAG: none
-3 | Launches the plan and lets Randi choose Vee | DRAG: some
-4 | Brings Vee into Randi’s orbit and begins Cassie’s displacement | DRAG: some
-5 | Engineers Pace and Vee’s meeting and first date | DRAG: some
-6 | Eroticizes Pace’s report and exposes Randi’s jealousy | DRAG: none
-7 | Grounds Vee’s body-shame and Cassie friendship before the date | DRAG: none
-8 | Lets Vee surrender choice at dinner and actively choose the kiss | DRAG: none
-9 | Contrasts Vee’s honest report to Cassie with Randi’s guided extraction | DRAG: some
-10 | Builds trust through the hike and lets Vee choose to be seen | DRAG: some
-11 | Turns Vee’s intimacy into fuel for Randi and Pace | DRAG: none
-12 | Frames Pace through Vee’s peers and raises anticipation for his house | DRAG: some
-13 | Reveals Pace’s world and offers the handmade dress | DRAG: some
-14 | Transforms Vee’s exposure and shame into erotic agency | DRAG: heavy
-15 | Processes the fitting through Cassie and begins Randi’s deeper probing | DRAG: heavy
-16 | Makes Pace and Randi choose concealment over disclosure | DRAG: none
-17 | Consummates Vee and Pace’s relationship and seals it with the trade | DRAG: some
-18 | Shows Vee curating the same event differently for Cassie and Randi | DRAG: some
-19 | Brings Randi’s jealousy and disordered eating into open conflict | DRAG: none
-20 | Escalates Randi through bondage, confession, and violation of the dress | DRAG: heavy
-21 | Gives Vee the finished dress and a new image of herself | DRAG: some
-22 | Converges Cassie and Randi around Vee, then creates material debt through the shoes | DRAG: some
-23 | Lets Randi admit love, eat fully, and briefly inhabit domestic intimacy | DRAG: none
-24 | Deepens Pace’s history and intimacy while removing him from the induction | DRAG: some
-25 | Answers the volume question through Vee’s public choice of visibility | DRAG: none
-26 | Makes Randi impersonate Pace and erase evidence, creating the series hook | DRAG: none
+1 | exposes Randi beneath her performed self | DRAG: some
+2 | shows Randi rebuilding her social mask | DRAG: none
+3 | turns shared fantasy into the choice of Vee | DRAG: none
+4 | establishes Vee’s hunger for Randi’s attention | DRAG: none
+5 | engineers Pace’s meeting and invitation | DRAG: none
+6 | eroticizes Randi’s first report about Vee | DRAG: none
+7 | lets Vee weigh Pace without outside pressure | DRAG: none
+8 | earns Vee’s first deliberate exception | DRAG: none
+9 | contrasts Cassie’s concern with Randi’s influence | DRAG: some
+10 | makes Vee choose exposure and physical challenge | DRAG: none
+11 | reveals Randi’s jealousy through abrupt departure | DRAG: none
+12 | builds anticipation for Pace’s house | DRAG: some
+13 | turns the dress into an act of attentive courtship | DRAG: none
+14 | converts measurement into erotic self-acceptance | DRAG: none
+15 | reprocesses the fitting through Cassie and Randi | DRAG: heavy
+16 | makes Pace choose concealment over disclosure | DRAG: none
+17 | consummates Vee and Pace’s relationship | DRAG: none
+18 | contrasts what Vee withholds and reveals | DRAG: some
+19 | externalizes Randi’s impatience with Pace | DRAG: none
+20 | turns Randi’s desire into covert violation | DRAG: some
+21 | lets Vee claim the finished dress and Pace | DRAG: none
+22 | binds Vee more tightly to Cassie and Randi | DRAG: some
+23 | gives Randi domestic appetite and tenderness | DRAG: none
+24 | deepens Pace through history and disclosure | DRAG: some
+25 | answers the volume question through Vee’s stride | DRAG: none
+26 | converts seduction into an irreversible privacy breach | DRAG: none
 
 FINDINGS
 
 FINDING 1
-CATEGORY: pacing
-CHAPTERS: 13-15, 17-18
+CATEGORY: scene-function
+CHAPTERS: 13-15
 SEVERITY: moderate
-CLAIM: The middle repeatedly dramatizes an intimate event and then recounts much of it again before reaching the new information contained in each listener’s response.
-EVIDENCE: Chapters 13-14 cover the house tour and fitting in extensive real time; Chapter 15 retells the fitting first to Cassie and then through Vee’s lunch with Randi. Chapter 17 dramatizes Vee and Pace’s first sex; Chapter 18 then gives Cassie a curated version and Randi a more detailed version. The changing omissions and reactions matter, but the events themselves occupy substantial space twice.
-QUESTION: How much of each retelling can be omitted while preserving the crucial contrast between what Vee gives Cassie, what she gives Randi, and what she keeps?
+CLAIM: Chapter 15 repeats the fitting too extensively after Chapters 13–14 have already dramatized it in full.
+EVIDENCE: Chapters 13–14 cover the gift, undressing, measuring, arousal, shame, Pace’s response, and Vee’s new confidence; Chapter 15 then recounts those events first to Cassie and again at length to Randi before producing new action.
+QUESTION: Which single retelling contains the indispensable new change, and how much of the other can remain implicit?
 
 FINDING 2
-CATEGORY: pacing
-CHAPTERS: 20
+CATEGORY: repetition
+CHAPTERS: 9, 15, 18
 SEVERITY: moderate
-CLAIM: The wax scene repeats its erotic question-and-pain cycle beyond the point at which its relationship meaning is clear, delaying Randi’s decisive violation of the dress.
-EVIDENCE: Chapter 20 contains the office seduction, undressing, cuffs, extended wax play structured around repeated questions about the imagined redhead, aftercare, Randi’s solitary return to the porch, masturbation, concealment of the stained silk, and return to Pace. The hidden strip is the chapter’s irreversible turn, but it arrives only after several iterations of the same tease, answer, wax, and escalation pattern.
-QUESTION: Which repetitions are necessary to extract Randi’s confession, and which can be shortened so the concealed strip lands sooner and harder?
+CLAIM: Randi’s report-gathering encounters repeat the same social and dramatic shape closely enough to become predictable.
+EVIDENCE: Each chapter places Vee with Randi in an aspirational food or drink venue, has Randi demand the latest Pace story, turns Vee’s account toward sexual confession, reassures her, and ends with increased intimacy; Chapter 15 says, “Start at the beginning and don’t you dare clean it up,” while Chapter 18 demands, “Tell me everything.”
+QUESTION: Can one encounter break the established shape or force Vee to resist, mislead, or question why Randi needs these details?
 
 FINDING 3
 CATEGORY: characterization
-CHAPTERS: 8, 10, 13-14, 24
+CHAPTERS: 16, 19
 SEVERITY: moderate
-CLAIM: Pace’s accumulation of exceptional abilities at twenty-two risks making him feel constructed to meet every need rather than limited by a credible life.
-EVIDENCE: He cooks, powerlifts, repairs hiking injuries, masters woodworking and tailoring, is finishing a doctorate, and says, “I license a patent” (Chapter 13) and “I couldn't find a shirt I liked, so I made one” (Chapter 13). When Vee asks his age, he answers, “Twenty-two” (Chapter 24).
-QUESTION: Which of Pace’s competencies are indispensable to the plot and erotic design, and where can the book show more cost, incompleteness, or limitation?
+CLAIM: Pace’s commitment to choice conflicts with his concealment of the plan, but his awareness of that contradiction remains under-dramatized.
+EVIDENCE: In Chapter 16 he decides, “I don’t tell her,” while in Chapter 19 he insists, “She chooses it, Randi. Every step of it. Or it isn’t anything.”
+QUESTION: Is Pace knowingly distinguishing physical permission from informed consent, or is this a blind spot he has not yet recognized?
 
 FINDING 4
-CATEGORY: opening-ending
-CHAPTERS: 1-3
+CATEGORY: threads
+CHAPTERS: 18, 24-25
 SEVERITY: moderate
-CLAIM: The volume delays its central Vee-facing dramatic engine until Chapter 3 after an exceptionally long opening centered on the preexisting couple.
-EVIDENCE: Chapter 1 is occupied by Randi’s bench scene and its aftermath; Chapter 2 follows her return to the sorority and renewed masking. Vee enters the story in Chapter 3, where the active volume plot begins with the pointing game and Pace’s instruction, “Go get her.”
-QUESTION: Can the opening reach the choice of Vee sooner without losing the crucial mismatch between Randi’s experience and Pace’s interpretation?
+CLAIM: The climax clears both Pace and Randi from the induction through separate external scheduling devices, making their joint absence feel convenient.
+EVIDENCE: Randi reports in Chapter 18 that “Brooke has the officers in a meeting at the house that afternoon,” while Pace announces in Chapter 24, “My supervisor’s baby came early,” requiring the Berkeley trip.
+QUESTION: Could one absence arise from a consequential character choice rather than a second unavoidable appointment?
 
 FINDING 5
-CATEGORY: pov
-CHAPTERS: 1
-SEVERITY: minor
-CLAIM: Chapter 1 shifts from Pace’s close interiority into Randi’s and back without a section break, briefly weakening the otherwise disciplined POV system.
-EVIDENCE: After Pace decides not to intrude on the locked bathroom, the narration moves directly to “In the bathroom, Randi stood at the sink and looked at her face in the mirror” (Chapter 1), remains inside her decision to remask, and then returns to Pace’s private interpretation once she rejoins him.
-QUESTION: Would a visible scene break preserve the vital dramatic irony while clarifying that the POV has changed?
+CATEGORY: pacing
+CHAPTERS: 22-24
+SEVERITY: moderate
+CLAIM: Three substantial character chapters form a plateau immediately before the induction climax.
+EVIDENCE: Chapter 22 supplies extended shoe shopping, Chapter 23 returns to Randi and Pace for sex and a domestic meal, and Chapter 24 delivers Pace’s long biographical disclosure; only the shoes directly advance the impending ceremony.
+QUESTION: Could some of Pace’s history or Randi’s domestic breakthrough occur earlier so the finished dress pulls more directly toward the induction?
 
 FINDING 6
-CATEGORY: time
-CHAPTERS: 18, 22, 25
+CATEGORY: secondary-cast
+CHAPTERS: 12
 SEVERITY: minor
-CLAIM: One reference places the induction on Thursday although the surrounding chronology consistently places it on Tuesday.
-EVIDENCE: Vee invites Randi by saying, “A week from Tuesday, in the afternoon. Will you come?” (Chapter 18), and Chapter 25 is dated Tuesday, October 20. During the shoe purchase, however, Vee “thought of Thursday, the door and the room turning to find her” (Chapter 22).
-QUESTION: Should “Thursday” in Chapter 22 be changed to Tuesday?
+CLAIM: Meg and Kayla are introduced with enough personality to imply an ongoing social circle but disappear after serving the house-invitation conversation.
+EVIDENCE: Chapter 12 gives both women distinct voices, histories, and reactions to Pace; neither participates in the dress, induction, or Vee’s subsequent emotional life.
+QUESTION: Are they intended as recurring friends, or should their introduction carry less apparent weight?
 
 STRENGTHS
 
 STRENGTH 1
-CHAPTERS: 3, 16, 19, 25-26
-CLAIM: The volume cleanly separates Vee’s genuine choices from the concealed manipulation surrounding them.
-EVIDENCE: Pace initially recognizes, “He knew her body's answer. He did not take it for her answer” (Chapter 3), later chooses “I don't tell her” (Chapter 16), and insists, “She chooses it, Randi. Every step of it. Or it isn't anything” (Chapter 19). Vee then makes her own climactic choice in Chapter 25, while Chapter 26 exposes how thoroughly Randi has violated its context.
+CHAPTERS: 3-5, 25-26
+CLAIM: The volume answers Vee’s internal question while preserving and intensifying the series question.
+EVIDENCE: Chapter 3 turns Vee into the chosen target; Chapter 25 answers her agency arc with “She took a breath, and made the second step long”; Chapter 26 leaves the concealed plan more dangerous than before.
 
 STRENGTH 2
-CHAPTERS: 8, 10, 14, 17, 21, 25
-CLAIM: Vee’s movement from self-surveillance to chosen visibility is cumulative, physical, and convincingly earned.
-EVIDENCE: The progression runs through surrendering the menu choice, undressing in the truck, standing on the fitting riser, choosing sex, removing her underwear for the finished dress, and finally: “She took a breath, and made the second step long” (Chapter 25).
+CHAPTERS: 4-25
+CLAIM: Vee’s change from self-surveillance to chosen visibility is incremental, physical, and earned.
+EVIDENCE: Her choices accumulate from “I’m making an exception” in Chapter 8 to deliberately opening the dress’s slit before the induction audience in Chapter 25.
 
 STRENGTH 3
-CHAPTERS: 1, 19, 23
-CLAIM: Randi’s food thread gives her emotional movement a precise embodied structure.
-EVIDENCE: Chapter 1 establishes the thin apple slices and the “thing behind her face that policed her relationship to food.” In Chapter 19 she leaves the stew untouched and eats only cheese; in Chapter 23 she accepts Pace’s meal, and “When she set it down, there was nothing left on it.”
+CHAPTERS: 1, 5, 8, 10, 17-18, 23
+CLAIM: Hunger and feeding form a coherent structural language for emotional and erotic permission.
+EVIDENCE: Apples, frozen yogurt, unfamiliar dishes, mountain food, fra diavolo, and Randi’s emptied plate each measure what a woman can allow herself to want; Chapter 23 ends the meal with “nothing left on it.”
 
 STRENGTH 4
-CHAPTERS: 4, 7, 9, 15, 18, 22, 25
-CLAIM: Cassie provides a fully characterized counterweight to Randi’s glamour and Pace’s attentiveness without becoming a simple moral mouthpiece.
-EVIDENCE: She protects Vee’s privacy, restores her through play in the pool, notices omissions without forcing them, and answers Vee’s conflicted relief about her mother with, “Not horrible. Just honest” (Chapter 25).
+CHAPTERS: 1, 6, 11, 16, 19-20, 23, 26
+CLAIM: Repeated Randi–Pace encounters function as precise gauges of their changing relationship.
+EVIDENCE: Whether Randi asks “Tell me,” stays afterward, accepts food, or leaves changes from scene to scene; Chapter 11 explicitly marks that “She had never left after,” while Chapter 23 lets her ask to be fed.
 
 STRENGTH 5
-CHAPTERS: 1-26
-CLAIM: Food, clothing, doors, locks, gifts, and being looked at operate as coherent structural motifs rather than decorative sensual detail.
-EVIDENCE: Apples, restaurant choices, the flannel, dress, shoes, locked bathroom, concealed bench, hidden silk strip, and opened phone all change meaning as control passes among the principals.
+CHAPTERS: 4, 7, 9-10, 15, 22, 25
+CLAIM: Cassie is a fully characterized moral and emotional counterweight rather than a generic confidante.
+EVIDENCE: Her ominous “Goodbye, Vee” in Chapter 4, practical care throughout, and understated “Honor student” in Chapter 25 track both her concern and her loyalty.
 
 STRENGTH 6
-CHAPTERS: 25-26
-CLAIM: The ending first completes the volume and then creates a powerful series-level threat without undoing Vee’s accomplishment.
-EVIDENCE: Chapter 25 gives Vee the public act she chooses for herself. Chapter 26 makes Randi’s breach irreversible when she sends messages as Pace and then “deleted the line about the dress,” restoring the thread “exactly as she had found it.”
+CHAPTERS: 2-5, 10, 13, 20, 25
+CLAIM: Campus, class, sorority, road, house, workshop, and ceremony are concrete enough to make the social differences consequential.
+EVIDENCE: The repeated contrast among the sorority house, Vee’s dorm, Pace’s handmade home, and status-coded cafés and shops gives every relationship its own physical world.
 
-
-## Unverified quotes
-
-- “accidentally”
+STRENGTH 7
+CHAPTERS: 16, 20, 26
+CLAIM: The final hook escalates through increasingly serious violations rather than merely withholding information.
+EVIDENCE: Pace chooses secrecy in Chapter 16, Randi hides the used silk inside Vee’s dress in Chapter 20, and in Chapter 26 she enters Pace’s phone, impersonates him, and deletes the evidence.

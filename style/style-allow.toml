@@ -501,6 +501,13 @@ text = "She heard how much she wanted it and didn't mind."
 note = "All the Time finalized: fixable tics recast; remainder are authorial keeps (the-way 4/5, file motif, Vee fumbles, there-was anaphora, in-voice antithesis)"
 
 [[ok]]
+fp   = "6895ac6f69ef"
+rule = "flat-interrogative"
+file = "scenes/all-the-time.md"
+text = "\"And when he cooks,\" she said."
+note = "Author 2026-12-11: false positive — 'when' opens a clause, not a question."
+
+[[ok]]
 fp   = "2f43e83286c7"
 rule = "held-past"
 file = "scenes/all-the-time.md"

@@ -238,3 +238,9 @@ The book was repeating "her palate woke up" in near-identical words across Book 
   keep {{Four}}'s Monday morning as is): `:9` "Four nights. She'd lasted four.", `:11`
   "as though four nights were nothing", `:41` "four nights coming out of her". Still
   counted, still the point.
+
+## Food-beat pass — structural editors and capture readers (author 2026-12-11)
+
+The pizza was the template's long cooking stretch (Vols 1–2 drag 8/8; ALMOST-STOPPED opus at the cheese, sonnet at the dough). This supersedes the left-standing "pizza set piece length" and the protection of "cotton candy and a bowl of cut strawberries" (:184).
+- **:47–:49 making cut** to the dough, the sauce brought down, "From water buffalo," and the snap of the peel; toppings, cornmeal and peel description cut.
+- **:57 the realization, in close third:** flavors without names for the base (a bright acid, the sweetness of the long cooking, "something faintly sour and alive"), the toppings found by taste as a pair (onion, mushroom "holding the wine"), obvious to subtle; the inventory's "late heat" cut (the curry owns it, `we-find-out.md:143`); cotton candy cut; ends "It was nothing like the pizza she knew." The "sound off" line glossed what the paragraph showed; Randi coins it in {{All the Time}} instead.
