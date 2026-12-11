@@ -324,3 +324,18 @@ gemini-4-neon.
 - **Cassie passive (vol2 C4 / D9, vol1-2 C9), addendum:** passive is not a pushover
   (author 2026-12-10). {{Forward and Backward}} gives her one consequential challenge,
   the sorority fight, as D9 asked; the passivity ruling otherwise stands.
+- **vol2 C4 (B9, D5) — MIRA changes nothing later:** designed and landing; editor-prior
+  (author ruling 2026-12-10). The discovery shapes Vee's silence and her New Year's text
+  and is held knowingly at `old-acquaintances.md:21–23` ("she knew whose money it was. And
+  she envied the mountains anyway"); "eating her revulsion" (`fairytale.md:7`) carries
+  Randi's side without opening her interior. Four capture readers (glm, opus, argon, ergo)
+  and one cold read (kimi) make the link. The fuse is long by design. The rest of C4:
+  Cassie is answered by {{Forward and Backward}}; the layoff is never grown into a wound
+  (`meta-arch-cassie.md:12`); the project stays a container (vol2 C11).
+- **vol1-2 C2 (A3, B5, D3) — the naming question starts late:** designed; editor-prior
+  (author ruling 2026-12-10). Seeded by resonance in {{Lesson}} (`lesson.md:155`, :163)
+  and at the pool in {{Not in Your Bed}} (`not-in-your-bed.md:129–161`); the label first
+  snags in her at `kernel.md:63–65` ({{Kernel}}, written after the 2026-11-29 run); the
+  question builds after Thanksgiving, with actions-for-words running sweet before it
+  becomes the rub. No capture ALMOST-STOPPED in ch27–40 concerns it. Vee does not put the
+  question to herself; pressing it earlier would spend the build.
