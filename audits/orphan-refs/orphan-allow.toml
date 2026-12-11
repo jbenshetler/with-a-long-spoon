@@ -6,6 +6,14 @@
 # Entries for findings not currently flagged are KEPT on purpose; only --prune-allow removes them.
 
 [[ok]]
+fp     = "c53f60b25041"
+slug   = "leave-no-trace"
+term   = "rock at"
+text   = "They sat on the rock at the edge of it."
+cut_by = "eaa2fc84"
+note   = "summit rock, introduced at :75 ('a shelf of black rock'); not the trail boulder cut in eaa2fc84 (now :49). Author 2026-12-10."
+
+[[ok]]
 fp     = "9d7f3abcfbfa"
 slug   = "may-i-choose"
 term   = "he'd already"
