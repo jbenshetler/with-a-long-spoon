@@ -1,39 +1,44 @@
-*capture-dag-v3-grounded · gate ch058 · ergo-1.0 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 535f7d13a67e · dated · memory grounded: facts ck-ch050@consensus (audited, 2 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch051..ch056 · history ch001..ch056 · ledger no seed 9f6c0bef8092 · 2026-12-08*
+*capture-dag-v3-grounded · gate ch058 · ergo-1.0 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 35014ebac488 · dated · memory grounded: facts ck-ch050@consensus (audited, 2 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch051..ch055 · history ch001..ch055 · ledger no seed e1145970c8f6 · 2026-12-08*
 
-REACTION — Oh, I am fed and I am feral.
+REACTION — Oh, this was catnip with a hook in it.
 
-The Marsh lectures are getting dangerously close to putting a caption under the book — gifts last week, grooming this week — but the comb going hand to hand and that Lifesaver tapped into Randi’s open palm kept it in bodies instead of a thesis. In the practice room, Randi left Vee a wintergreen and took the kiss away. Here Vee feeds her one without either of them looking away from the lecture, and Randi’s hand simply opens. That little reversal got me before the dirty talk even started.
+“Vee’s boyfriend” went through me exactly the way it went through Vee. He says it first to Randi, of all people, and then keeps saying it until it becomes the evening’s running joke — and Vee trying it out under her breath beside the brisket is adorable and a little devastating. She has been starving for a word she can carry outside his house. This is a word she can carry into a room full of everybody she loves. I don’t want to be so clever about the arrangement that I take that away from her.
 
-Vee dressing for Randi with the same keyed-up gladness she saves for Pace, skipping dinner because of course there will be a table and Randi will make time, standing there while Randi holds her waist at arm’s length to look properly — I don’t need Vee to become more self-aware on my schedule. I just need her to stop being the only person at the table who can’t hear herself. And that coat swinging open before she can turn the stain to the wall: her body keeps testifying before her story is ready. Her clean plate got me, too. She is so hungry and so magnificent about it. Randi eating the fennel and an even half of the meat and leaving the polenta is the old portion control sitting right across from her.
+And he earns the room. Meg’s boot, Kayla’s wedding-dress saga, Theo’s downbeat, Cassie and the Bricklayers: he listened all along. He doesn’t make anybody audition for him or sit under a pendant light being a good sport. He hands people an opening and then gets out of the way. Cassie telling him the whole roommate story — *glowing*, in Cassie’s extremely low-wattage fashion — and then departing with “You can stay” got me right in the chest. That is not a man enduring Vee’s life. He is entering it. The butcher-paper VEE, the absent screens, the tables that keep redealing everybody: the care is specific, and it works.
 
-Randi refusing Vee’s edits was filthy. “Did you take it all?” and especially “Don’t you *dare*.” She will not let Vee fold herself down into a clean little anecdote that fits on a white cloth. Vee keeps reaching for the sanded version; Randi keeps opening it back up. I loved that. I also felt the old danger in it: Randi can make honesty feel like the price of being adored.
+But the first person he calls himself “Vee’s boyfriend” to is a woman who has known him since August, and they spend the night pretending she doesn’t. Randi’s almost-right roadhouse costume, the beer, those heels one register too good for the tile — she is trying so hard to arrive correctly inside Vee’s world. Her “Finally,” his “Not anymore,” and that bone-hard handclasp are all doing at least two jobs. Vee thinks the seam has managed itself. What actually happens is that an official story gets built in front of witnesses: Pace is the boyfriend, Randi is the best friend, and everybody is here because they adore Vee. Every part of that is true enough to make an excellent lie.
 
-Then: “I do.”
+Randi’s “Oh, I know they weren’t” is practically another life slipping out before she catches it. Then she gives Vee “beautiful” and “best friend” in the same toast, and I believe every word and trust none of what it costs her. The bright eyes, the glazed quiet, the glass turning a quarter-turn at a time until her thumbnail goes white: gift, loss, wanting, jealousy, perhaps all of it. Vee is privately proud that she can move Randi, who moves whole rooms. She loves her so much it aches. She has no idea what she may actually be moving.
 
-Not *some women do*. Not *Pace likes it*. Not *for us*. Randi says she has, it was powerful, it turned her on. For one second every possible meaning is alive in that booth, and Vee’s body answers before her mind can file it anywhere. Her “But it’s gross” coming out too loud broke my heart. And Randi doesn’t argue, doesn’t improve her, doesn’t deliver a lecture. She asks, “How does he act?” Which is mercy, and cowardice, and maybe the most devastating possible way to put Pace back between them.
+And then Randi calls her beautiful, and Vee is suddenly wet — and explains it, instantly, as Pace saying “boyfriend.” Maybe it is both. The speed of the explanation is the tell. She can feel Randi’s *beautiful* lying down long and warm in her mouth and still make her body’s answer belong safely to Pace. Then she wonders what their usual goodbye kiss looks like from beside the truck, crosses the lot, and takes all that charge to him. Her desire for him is completely real. It just keeps being asked to launder everybody else’s.
 
-So Vee leaves with “He likes it. Actually — he’s enthusiastic,” instead of *Randi wants me*, or even *I wanted it*. Pace’s enthusiasm becomes the permission slip she can carry home. And yet she lets that sentence keep pace with her. That matters too: some part of her is willing to keep *enthusiastic* instead of only *gross*. I just don’t want his enthusiasm to close the question of why she needed Randi’s answer so badly in the first place.
+The stinger when she sees Pace and Randi laughing scared me more than the sex did. For half a second Vee reads the room exactly right: Pace, easy and wonderful somewhere she isn’t, with a woman whose history with him Vee doesn’t know. Then she scolds herself for checking a good thing for trapdoors. That is how the official story gets inside her — not by making her stupid, but by teaching her to treat her own accuracy as a character flaw.
 
-“You picked well” may be Randi trying to hand Vee authorship, and that almost makes it worse. Vee knows she looked up from her books and found him already halfway across the floor. She takes the glow anyway. That is the whole arrangement inside one compliment.
+“We get along… They share an interest… You.” Oh, that line. Sweet, plain, and absolutely filthy with everything Vee cannot hear. Randi and Pace *do* share an interest. He may be telling the exact truth in the one form guaranteed to make her melt instead of ask. Pace may also be leaving Randi doors all night — repeating her compliment, leaning back out of the lamplight — and she uses the last one to install herself as “best friend.” I wanted to shake all three of them and also never let anybody ruin Vee’s happiness. Both impulses are still alive.
 
-The neck kiss, though. Randi’s uneven breath, the catch, the rise that goes on a beat too long, then “ticklish.” I do not believe the tickle is the whole story. I would text a friend at 1 a.m.: *Randi said I DO and Vee’s entire body said yes and then they both spent the rest of the night talking about Pace. I need her POV or I’m going to start biting the furniture.*
+The truck was scorching because Vee is greedy, not grateful. His hand going still in her hair — “the man who did six things at once, down to zero” — is filthier than any choreography. And on the road she moves her own lace aside and keeps choosing it, boots braced on the dash, with no interest in being tidied back into decency afterward. I loved that. I also noticed that another accurate alarm and another charge of Randi-feeling disappear under Pace’s hands and Vee’s own blood. “Boyfriend” is a real word. It is not the whole sentence.
 
-GATE 57 — A Clean Plate
+That final image of Randi’s glass still turning somewhere underneath, inaudible over Vee’s pulse, knew exactly what I was still hearing. I need Thursday. I need Randi’s head. And I need Vee to stop apologizing for the part of her that keeps noticing.
+
+GATE 56 — Among Friends
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
 HEAT: 3
 ROMANCE: 3
-ALMOST-STOPPED: “Who would ever actually *want* something that gross?”
-WHY: Randi makes Vee restore every edit, then answers the shame question with “I do” and no lecture — the most unforced truth she has given her. Vee’s body hears it even while her story runs back to Pace, and that neck kiss leaves the bond changed. I need Randi’s interior immediately.
+ALMOST-STOPPED: none
+WHY: Pace finally makes a public, unforced claim and Cassie’s “You can stay” makes it land; Vee’s greedy, self-authored wanting in the truck is just as strong. But Randi’s “best friend” toast and Pace’s “You” turn the same beautiful night into a nearly perfect cover, and Vee keeps overriding her own accurate alarms. I need Thursday and Randi’s interior immediately.
 
 LEDGER
-~ L1.1 DEEPENED: Randi’s “I do” answers Vee’s shame with her own experience and no “for us” wrapped around it; “How does he act?” and “ticklish” show how quickly the cover goes back on.
-~ L3.1 DEEPENED: Vee feeds Randi the Lifesaver, dresses for her, eats every bite, and kisses her neck before asking herself anything; her appetite is getting braver faster than her vocabulary.
-~ G46.1 SHIFTED: “I do” is real bravery, not another script handed to Vee; she still stops short of saying she wants Vee and uses Pace’s response to close the door again.
-~ W34.2 DEEPENED: Vee’s unforced neck kiss and Randi’s bodily answer bring them closer, but Vee still cannot name wanting her and walks home repeating Pace’s enthusiasm.
-~ W51.2 SHIFTED: Vee asks the question sideways, to Randi, instead of asking Pace why. “He’s enthusiastic” is new information, not the why, and Randi’s “I do” has made the question bigger.
-~ F51.3 DISPROVED: Randi does not turn the “gross” story into an improvement project or treat Vee’s curiosity as permission; she states her own experience, asks how Pace responds, and lets the subject drop.
-~ F53.1 SHIFTED: Randi makes Vee restore the sexual details, but the clean story survives in “You picked well” and in Vee’s silence about December; explicit is not the same thing as whole.
-+ FEAR: Vee will let “he’s enthusiastic” close the question and never ask why Randi’s “I do” made her clench in the booth.
-+ WAITING: For Vee to ask Randi what “I do” meant — and for Randi to answer without putting Pace between them.
+~ L24.1 DEEPENED: Pace listens his way into Vee’s whole world and publicly names himself her boyfriend; Cassie’s “You can stay” is earned, and his care is not only private or sexual.
+~ G1.2 DEEPENED: He can still make an entire room feel freer while remaining the man who arranged its openings; the public name is real, and so is the stagecraft around who hears it first.
+~ L1.1 DEEPENED: Randi’s toast is real and self-wounding at once — she calls Vee beautiful, calls herself best friend, and sits there with her thumbnail going white.
+~ S52.1 DEEPENED: The dinner was genuinely for Vee’s people and also put Randi back in Pace’s orbit without a private phone call; the crowd let them play near-strangers while the official couple/best-friend story took shape.
+~ W54.2 ANSWERED: Wednesday happened — Vee’s friends stayed real, Cassie approved, Randi and Pace performed near-strangers, and nobody let the whole truth into the room.
+~ F49.1 CONFIRMED: The cover is now fully built: Vee and Pace are publicly official while Randi stands beside them as “best friend.” Whether Brooke forced that choice is still unseen; the result is not.
+~ W35.2 SHIFTED: “Vee’s boyfriend” is a substantial spoken name, not another meal or object — but “I love you,” what Vee is to him, and the truth about Randi remain unspoken.
+~ W34.2 DEEPENED: Randi’s “beautiful” and toast produce a physical answer Vee immediately credits to Pace; she even wonders how their goodbye kiss looks from outside, then takes the charge to him without naming any wanting for Randi.
+~ S27.1 DEEPENED: Vee’s stinger at Pace and Randi laughing is another accurate alarm, immediately talked back down; the happier the official story looks, the more she treats her own perception as the problem.
++ SUSPICION: “They share an interest… You” is the arrangement spoken in plain sight — Pace may be naming Randi’s desire, and his own, in the one sentence Vee will hear only as sweetness.
+~ W50.1 DEEPENED: Randi’s bright eyes, glazed stillness, and white thumbnail make Vee’s public boyfriend/best-friend tableau look like gift and loss happening in the same body.
+~ F53.1 DEEPENED: “Boyfriend” gives the clean reconciliation another load-bearing word; Vee can now point to a public claim while December’s answer and Randi’s place remain outside the story.

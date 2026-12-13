@@ -1,35 +1,33 @@
-*capture-dag-v3-grounded · gate ch056 · ergo-1.0 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 79b431b16d23 · dated · memory grounded: facts ck-ch050@consensus (audited, 2 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch051..ch054 · history ch001..ch054 · ledger no seed 2965cd207b11 · 2026-12-08*
+*capture-dag-v3-grounded · gate ch056 · ergo-1.0 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha a9d5b7f369fd · dated · memory grounded: facts ck-ch050@consensus (audited, 2 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch051..ch053 · history ch001..ch053 · ledger no seed ffed1b46e22a · 2026-12-08*
 
-Oh, this was filthy and sad and funny, sometimes in the same sentence. Vee can tell herself she dressed for dinner; she dressed for Randi. The saved seat, *the* scarf, skipping the dining hall because of course there would be dinner and Randi would make time — she can want all that and still call it friendship without blinking. Then Randi puts a hand high on her chest and says, “This did it,” and I’m right back in that country where being adored and being handled are the same touch.
+Two quiet chapters in a row, and I’m still not skimming. This one fed me and then left a splinter in it.
 
-“Laundered. Folded. Robin’s-egg blue.” I stopped breathing for a second. That woman had those panties for *days* and waited until the boy was sitting at the table. No wonder Randi can turn a room into a performance before anybody else gets a vote; no wonder being seen and being destroyed are the same event in her body. It doesn’t excuse one thing she’s done. It made her flat “Nothing,” and the way she changed the light back to Vee before Vee could possibly comfort her, even more heartbreaking. She handed over a real wound and still didn’t let anybody hold her.
+Vee saying “It’s a little expensive. Is that okay?” before Kayla has even seen the porch got me. She wants the occasion, she has the Christmas money, and for once she doesn’t do the arithmetic — but she gives the other two the price before they’re committed. Then she grabs the check and they make it three ways. After Randi’s shoes, that little terminal going around the table felt like another country: nobody secretly purchased, nobody indebted, nobody having to be a good sport. Vee gets to be generous without buying her place, and she gets to be treated without becoming somebody’s grateful guest. The orange juice arriving in a flute, Kayla rising an inch off her chair, Meg’s maple-bacon penance — I was happy just being there.
 
-Vee showing her the stained lining was such an act of trust. Randi’s hoarse “Wow” felt completely real; so did the foot under the table and the questions that kept taking the story out of Pace’s house and putting it into Randi’s mouth. “How much could he see?” is not a neutral question. By the time Vee got to that bathroom, Randi’s face was what tipped her over. And then: “Because that had been about Pace, obviously.” Oh, honey. *Obviously* is doing more work than the coat did. The promise to control herself hurt even worse. She can let herself come and still not let herself know.
+And Vee is not a guest in this chapter. She drives, chooses, tells the story on herself, and ends with the middle of it. “In front of God” had me laughing at her nerve and Kayla’s whole laundry-basket reenactment. I love that she can be ridiculous and sexually bold with these women. I love that Meg can call the gesture big without making Vee feel foolish for having made it. This is a real world, not a waiting room outside Pace’s house.
 
-“It’s a good thing you got relief” stopped my heart too. For one second Vee thinks she’s been read through the floor; then Randi hands her the innocent explanation. Whether Randi knew, or merely knows how to sound as if she knows, it’s the same old mercy-and-cover trick. And at the end Randi can survive the entire explicit report without turning a hair, but one soft kiss on her neck makes her say “tickles” and send Vee home. I do not believe the tickle was the whole story.
+But “We talked all night” made my stomach dip. It may be emotionally true; it is not the whole truth of what I watched. Then Meg calls her return “a big apology,” and Vee lets that stand too. Meg’s story is hilarious and loving, and she doesn’t have the missing half, so of course her moral is “make it right in their language.” Except Vee asked for language. Now her friends are admiring her for repairing the fight with her body, and nobody in the room knows there was anything left unrepaired. “Looking exactly true” is doing so much work in that sentence. Vee knows what size story she brought.
 
-What made me angry was “You got what you wanted.” She got him back, yes. She did not get the answer she asked for in December, and Randi — who knows exactly what Vee asked for — turns the first thing into the whole thing and kisses her. Vee glowing instead of correcting her is the no-words plan still working. It’s warm, it’s romantic, and it’s another little theft.
+Kayla gets the coat and the porch. Cassie got the doll-sized sweater. Randi is supposed to get nearly everything. Vee is portioning the account according to what each friendship can hold — and what she needs each woman to think of her. That is completely human. It also means the only person about to receive enough pieces to challenge the story is the person who wrote the plan.
 
-I was relieved the chairs went up before Vee handed over the strange small thing. For once, keeping something back looked like a boundary instead of only fear. Let it stay hers until she knows what she thinks; Thursday doesn’t have to become another performance review. I also noticed the porch acquiring a better scene in this telling — I remember the couch — which means even “nearly everything” is still being shaped for its audience.
+I even caught myself snagging on “his treat, all of it — he was very clear.” Maybe he said more after I left them. I only heard “Let me handle it,” and now it has become a fully specified promise. That may be nothing. It may also be Vee starting to polish Pace’s intentions along with her own account. Either way, her pleasure in saying “He’s handling it” is real, and I don’t want to take it away from her. I want her to get to put something down.
 
-That last “very good semester” made me say *oh, baby* out loud. Tomorrow Randi and Pace have to meet as near-strangers while Randi is carrying all this and Vee still doesn’t know they know each other. I need Wednesday now.
+So yes, I want Wednesday. I want Randi and Pace having to discover each other across a table while Vee watches. I want Cassie there, seeing everybody’s face. And first I want Tuesday, when Vee hands the nearly-everything version to the one person who may hear exactly what has been left out.
 
-GATE 55 — Covering
+GATE 54 — Across
 DECISION: CONTINUE
-CAPTURE: 10
+CAPTURE: 8
 NEXT: 10
-HEAT: 3
-ROMANCE: 3
-ALMOST-STOPPED: “Because that had been about Pace, obviously. All of it. About Pace.”
-WHY: Randi’s mother and that flat “Nothing” got all the way in, and Vee putting Randi’s face at the center of her orgasm while calling it “obviously” Pace was scorching and exposing. I’m furious at “You got what you wanted” and reading straight into Wednesday.
+HEAT: 0
+ROMANCE: 2
+ALMOST-STOPPED: none
+WHY: This was nourishing, not filler: Vee gets a whole social world and a table where nobody owes anybody. But “we talked all night” and the uncorrected “big apology” make the missing answer disappear in real time. Tuesday with Randi and Wednesday’s introductions are now loaded.
 
 LEDGER
-~ L1.1 DEEPENED: The laundered blue underwear and “They’re not mine. They’re your color” show me exactly how Randi’s family made desire into public punishment; her flat “Nothing” and quick return to Vee’s story made me ache without excusing her.
-~ L3.1 DEEPENED: Vee dressed for Randi, trusted her with the stained lining, and still tried to turn Randi’s face in her orgasm into “obviously” Pace; the promise to control herself made me fiercely protective of her.
-~ W34.2 SHIFTED: Alone and uncornered, Vee’s fantasy has now put Randi at the point of no return, but she still cannot say she wants her; the neck kiss is another approach, and Randi’s “tickles” another retreat.
-~ W50.1 SHIFTED: Randi hears that the coat worked and looks genuinely happy, aroused, and immediately involved; whether it also feels like losing Vee remains hidden behind her questions.
-~ F53.1 DEEPENED: “You got what you wanted” turns getting Pace back into the whole reconciliation; Randi knows what Vee originally asked for, and Vee’s glowing silence makes that missing answer harder to raise.
-~ W51.2 SHIFTED: Vee nearly hands the strange small thing to Randi, then feels relief when closing time prevents it; Thursday is now the possible handoff, and for once the delay also looks like a boundary.
-+ S55.1: Vee’s porch account has acquired a porch carry-in I don’t remember—I remember the couch—so even her “nearly everything” version is being shaped for Randi.
-~ W54.2 DEEPENED: Wednesday now means Randi and Pace performing near-strangers while Randi carries Vee’s full erotic report and Vee carries a desire she hasn’t named.
-+ F55.1: Vee will turn Randi’s appearance in her orgasm into a shame-and-control project and let Randi supply the interpretation instead of discovering her own.
+~ L3.1 DEEPENED: Vee originates the whole morning, tells the story on herself, and sits in the middle of her friends without being anyone’s guest; I love her more for it.
+~ L38.1 DEEPENED: Meg’s level “Absolutely not” and Kayla’s three-way split make their love practical: Vee can offer generosity without buying belonging or leaving anyone indebted.
+~ W22.2 SHIFTED: Vee names the cost before anyone is committed and the check is split without shame; a flat “I can’t afford this” remains untested, but this is a real alternative to Randi’s secret payment.
+~ F53.1 DEEPENED: “We talked all night” is now the public account, and “a big apology” goes uncorrected; Vee’s return is becoming a story in which her body repaired the fight and the missing answer has no place.
+~ W50.1 DEEPENED: Tuesday now carries two incompatible accounts: Vee means to give Randi nearly everything, while her friends have received a version in which Randi’s plan and the unanswered question do not exist.
++ SUSPICION: “His treat, all of it — he was very clear” may be Vee smoothing “Let me handle it” into a more complete promise; she may be starting to co-author Pace’s intentions as well as her own account.
++ WAITING: Wednesday’s crowded table — whether Vee’s friends can keep her world real when Randi and Pace must meet as near-strangers, and whether anyone lets the truth into the room.

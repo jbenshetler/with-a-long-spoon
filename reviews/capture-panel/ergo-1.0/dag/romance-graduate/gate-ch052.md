@@ -1,32 +1,41 @@
-*capture-dag-v3-grounded · gate ch052 · ergo-1.0 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 5986d816914f · dated · memory grounded: facts ck-ch050@consensus (audited, 2 non-fact sentence(s) dropped, 2 trimmed) (stale) · history ch001..ch050 · ledger no seed a1b90eb3a833 · 2026-12-08*
+*capture-dag-v3-grounded · gate ch052 · ergo-1.0 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha e790cf65f074 · dated · memory grounded: facts ck-ch040@consensus (audited, 11 non-fact sentence(s) dropped, 1 trimmed) (stale) + raw ch041..ch049 · history ch001..ch049 · ledger no seed c8feaaab917a · 2026-12-08*
 
-Oh, this one got me. I was grinning before I was turned on. Vee alone in that house — laughing at herself, swinging her painted toes onto his floor, deciding that *kept* might mean kept **in** pleasure — felt like something nobody had scripted for her. The coat got her through the door. This morning was hers. And “pleasure princess” is ridiculous and filthy and exactly the sort of thought I want a woman to get to have without immediately being punished for it.
+REACTION — Oh, this was scorching, and for most of it Vee got to be the one doing the wanting out loud. Then the ending tried to make that wanting do the work of an answer, and I nearly threw the book.
 
-Pace being outranked is so good for him. “I got mushrooms.” The dropped-change composure. The burnt toast. That puzzled face at the sink. I have loved the care in him for ages, but I love him more when he is not conducting the entire universe. And Vee using the fitting’s old breast-to-cheek accident as a deliberate little weapon? Perfect. The breakfast went on just long enough for me to think *yes, darling, he can cook* — and then she set his toast on fire and I was right back inside it.
+The mirror scene is not simply Randi’s script being obeyed. Vee becomes the author and the audience. She lets *stripper’s body* be said without immediately apologizing for it; she takes herself all the way to the edge and then chooses not to finish because she wants Pace to be the one. That is not passivity. It is a decision, and carrying it unspent into the cold takes more nerve than simply getting herself off would have. After chapter 44, where being bare was punishment and endurance, here it is appetite, intention, even play. The plum toenails, “last thing, only thing,” that helpless giggle alone in the dorm—I loved her so much. Terrified, ridiculous, powerful, still checking whether her breasts are enough while knowing Pace has never once made her feel they weren’t.
 
-The long scene on the cashmere could have been an anatomy lesson. Instead it was about being relished rather than pardoned. Her pointing starts as command and ends as a shaking, helpless plea, and the book never treats that as her losing. The performance and the wanting simply stop being separable. And when all that old shame arrives with the wetness — *there was so much of her* — his answer is not a speech about how beautiful she is. He drinks. He groans. He looks up her body at her face and keeps going. Nothing in his hands asks her to be less. That got me more than the orgasms, and the orgasms were considerable.
+The county-road masturbation and the cruiser were where I felt the author’s hand instead of Vee’s. The fake-out is contrived, and “could not have made her stop for anything short of God” made me wince: recklessness suddenly being offered as the final proof of desire. For a page I was outside the book. But the unlit porch pulled me straight back in. The invented blonde arrives, tan and laughing, and this time cannot get a grip. Vee does not knock twice and she does not run. She stands there with one card and nothing smaller behind it.
 
-Then “Ugh — gross” knocked the air out of me. That voice arriving from so far back, after her tongue had already reached for the taste, is horribly exact. Her body says yes; the installed voice shuts it down; her legs say a completely different no when he starts to withdraw. And Pace reads **which no is which**. He stops, he checks, he wipes his mouth, he says “Okay,” and he neither sulks nor tries to talk her out of it. Leaving her mouth alone until she comes and takes it herself is one of the most romantic things he has done. Her tongue going hunting again afterward is hers. Not his patient conversion project. Hers.
+Then: “Vee, I l—”
 
-I do not need this to become a story about Vee learning that she *ought* to like tasting herself. I need the recoil and the curiosity both to stay real. Which is why that tidy little “he must have forgotten to wipe” made me sit up. Of course that is the explanation she would take. It lets everybody be innocent and the morning stay perfect. The question underneath — why he likes it so much, how many times, how carefully, whether there has always been some faint trace — is much less comfortable. It stayed lit after she stopped looking at it. Good. Let it.
+I sat straight up. Was that *love*? She never lets him finish, and that is going to itch.
 
-And still: a kingdom is not a name. This whole magnificent morning happens because Vee made the drive, took the risk, and shelved the question again. Pace can meet her inside his house with astonishing tenderness and still leave Randi outside the sentence. Now Vee is planning to hand Tuesday’s account to Randi, including perhaps the strange small thing, and “Randi always did” landed warm and ominous at once. Vee thinks she is bringing her best friend a love story. She may be handing her a live coal.
+The coat reveal is still a triumph. For once she is not being shown; she is showing, and she watches what it does to him. His wall coming down, that starving-and-forgiven look, his going to his knees—God. The graceless three steps toward the bed and the collapse onto the couch are better than any smoothly choreographed reunion could have been. Both of them are past managing the impression. His urgency is not another expert technique; he is overwhelmed too. I felt that difference all the way through.
 
-GATE 51 — Missed a Spot
+And Randi is all over a night she never enters: those heels, that coat, the explicit ban on words. Vee’s desire is not fake, and I refuse to let the setup retroactively steal it from her. She made this. She stood in the mirror, denied herself, drove there, opened the coat, stayed on the porch. But she is also walking a road Randi built, and the peace at the end protects Randi from ever having to be named. That is why “nothing needed saying now” hurt so much. In December, Vee needed the word badly enough to walk out into the cold. Now his body, his cracked voice, and a plate of pancakes have made the question seem unnecessary again.
+
+Because Pace *did* move. “I’m sorry” and “I missed you so much,” with his voice breaking on it, are not nothing. He comes around the counter and kneels beside her after the sex; he does not turn her return into a joke or simply collect it as his due. He feeds her at midnight. I loved him there, and I believed Vee’s relief completely. But there is still no *I love you*, no public noun, no Randi. He gets to be believed by what he does, exactly as he demanded on the doormat—and Vee once again supplies all the approach, all the risk, and all the courage. Her deciding there is “no room” left to want anything he hasn’t given is the old starvation dressed up as fullness.
+
+Cassie’s “Hmm” made me laugh. She sees the entire story, does not shame Vee, and lets her be happy. I am happy for Vee. I also do not trust this happiness to hold. I need Randi’s head next: does hearing that her no-words plan worked feel like generosity, vindication, or loss? Does she ask for every detail? Can she bear Vee glowing? And Brooke’s *choose* is still sitting in that house.
+
+My 1 a.m. text would be: *She opened the coat and he went to his knees. He said “I missed you so much” and made midnight pancakes. Then she decided nothing needed saying, and I nearly put my fist through the wall. Randi’s shoes. Randi’s script. Give me her head.*
+
+GATE 50 — Nothing Underneath
 DECISION: CONTINUE
 CAPTURE: 10
-NEXT: 10
+NEXT: 9
 HEAT: 3
 ROMANCE: 3
-ALMOST-STOPPED: “Ugh — gross.”
-WHY: That recoil was my one full-body flinch, but what followed was too exact and too hot to leave: Vee’s play, Pace’s slipped composure, and a no handled without punishment or persuasion. The question under “he forgot to wipe” has me by the throat, and Tuesday with Randi cannot come fast enough.
+ALMOST-STOPPED: “nothing needed saying now.”
+WHY: Vee’s chosen exposure and denial made this scorching, and Pace’s cracked apology and “I missed you” are a real turn. But Randi’s script produced a wordless reconciliation and Vee called it everything; I need Randi’s interior before that happiness becomes another retroactive yes.
 
 LEDGER
-~ L3.1 DEEPENED: Vee alone and delighted, then imperious, then blindsided by “wrong,” then curious again — I love how many true selves she gets to be without any one of them becoming the final verdict.
-~ L24.1 DEEPENED: “I got mushrooms,” the burnt toast, his open relish, and that exact reading of her no: he is less serene and more present here, and I trust him more for it.
-~ F42.1 DEEPENED: The new flicker gets filed under “he forgot to wipe,” but it does not go out; now the pile includes what he may always have been bringing back to her mouth.
-~ W48.2 DEEPENED: Another reconciliation happens inside Pace’s house with Vee supplying the approach and the risk. He can meet her magnificently and still has not named her or brought Randi into the room.
-+ SUSPICION: Vee’s tidy explanation is covering a sharper possibility: that Pace has always loved the taste of her and has sometimes — perhaps always — let a trace of it reach her without her knowing.
-+ WAITING: For Vee to ask why he likes it out loud, and for the answer to leave her “gross” as real as her curiosity rather than turning her into a project for becoming unshockable.
-~ W50.1 DEEPENED: Tuesday is now the handoff. Vee means to tell Randi nearly everything; whether Randi receives it as gift, loss, or material is still ahead.
-+ FEAR: Randi will hear the “gross” story as another script to improve and Vee’s returning curiosity as permission she never actually gave.
+~ L3.1 DEEPENED: Vee authors the mirror, the denial, and the open coat; terrified, funny, and powerful, even while walking Randi’s script.
+~ L24.1 DEEPENED: His cracked “I missed you so much,” the apology, and midnight pancakes are real; he still leaves the name and Randi outside the room.
+~ F35.1 DEEPENED: “Nothing needed saying now” turns his partial answer into permission to stop needing language again.
+~ F49.1 DEEPENED: Vee has gone back exactly as Randi scripted, making the cover stronger; Brooke’s “choose” still has no visible aftermath.
+~ S49.2 DEEPENED: The no-words plan worked: Vee’s body reopened the house and Randi never had to be named.
+~ W35.2 SHIFTED: “I’m sorry” and “I missed you” are new words, but “what am I to you?” remains unanswered and Vee stops pressing.
+~ W48.2 DEEPENED: Vee again supplies the approach, risk, and reconciliation; Pace’s unforced move and the whole truth about Randi remain ahead.
+~ W49.3 SHIFTED: The door is answered—Vee gets him back and shelves the question; what Randi does after Brooke is still open.
++ WAITING: Randi hearing that her no-words plan worked—whether Vee’s glowing return feels like a gift, a loss, or both.

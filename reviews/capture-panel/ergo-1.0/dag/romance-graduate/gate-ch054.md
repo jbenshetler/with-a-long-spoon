@@ -1,27 +1,35 @@
-*capture-dag-v3-grounded · gate ch054 · ergo-1.0 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 213059ecdcb4 · dated · memory grounded: facts ck-ch050@consensus (audited, 2 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch051..ch052 · history ch001..ch052 · ledger no seed 1b4e41a7ec84 · 2026-12-08*
+*capture-dag-v3-grounded · gate ch054 · ergo-1.0 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 553cef64b4b2 · dated · memory grounded: facts ck-ch050@consensus (audited, 2 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch051..ch051 · history ch001..ch051 · ledger no seed f4c8a1c7bd99 · 2026-12-08*
 
-REACTION — I noticed this was the second quiet chapter running. I didn’t skim, but I felt the book taking its time — and Cassie turning the whole chair around was exactly the right way to spend it. Vee’s face getting to say the thing before she can steer it, then “I got mushrooms” and the blood-orange jewels: she sounds so happy it’s almost ridiculous. Good. Let her be ridiculous.
+REACTION — Oh, I liked this. Then I got suspicious of how much I liked it.
 
-The draft and the miserable shower got me more than I expected. She has just come from a house where everything is abundant and arranged around her, and she can still stand in that thin line of cold air and think *I missed this*. Less water pressure, less privacy, a bunk exactly one girl wide — and she is happy anyway. That matters. Pace has not ruined the rest of the world for her. She has a life to come back to, and she isn’t treating it as the consolation prize.
+Vee naked on that lacquered chair, drinking the last of her wine and talking at his back, is such an easy, unperformed kind of intimacy. She isn’t arranging herself for him or enduring being looked at. She’s just *there*, in his ordinary evening, and “His back was a good listener” got me. This is what all those magnificent mornings might become if they ever make it into an actual life.
 
-Then Cassie asks where her bag was and Vee produces an entire laundry catastrophe. I laughed at “Pace… Shrank your sweater,” and then felt the laugh turn. This is more than her usual editing. “We talked” already starts polishing Friday night into something cleaner than the night I read; now she’s inventing dye and doll-sized wool so nobody has to look at the coat, the risk, or Randi’s hand in the plan. I don’t know how much Cassie knows. She doesn’t have to know about the coat to hear that laundry story wobble. She laughs and lets it stand. That is mercy. It also means Vee has just brought the happiness home without bringing the whole truth — and been loved anyway.
+Then he says, “I want to meet your people,” and I sat up. He originates something. Not food, not sex, not an answer to a need Vee has already risked stating — he asks to enter the life she has when she isn’t inside his house. After December, that matters.
 
-Cassie’s mother nearly took me out. “She wants to know when she gets to see you again” is belonging with no performance attached, and Vee’s answer is visibly too small for what it does to her. Cassie recapping the highlighter before either of them has to make a meal of it is such exact care. Maybe it’s the same care as the laugh. I love her for it and I’m uneasy about what it lets Vee avoid.
+And Vee goes straight to Randi. Not Cassie, not Meg. Randi. “I missed her” is still warm in the air, and suddenly her mind is building a little table with real napkins and her two favorite people “finally getting to find out about each other.” That sentence made me wince. They know each other. They knew each other before she knew either of them. Her happiness is completely real, and the lie underneath it just got another beautiful room to live in.
 
-The flannel is already going faint; Vee’s hand hits cinderblock; Friday will come. She isn’t lying there heartbroken. She’s settled. Which makes Tuesday more interesting, not less: Cassie gets mushrooms and a fable, Randi is supposed to get nearly everything, and Pace wants to meet Vee’s people while the account Vee gives them keeps getting less true. I’m ready for that little table.
+Then Pace adds Cassie. I don’t know what to do with that yet, which is why I’m still chewing on it. It may be exactly the right instinct: he has listened to Vee’s whole life, not merely collected the parts that feed the arrangement. It may also mean there will now be no little table for three — no enclosed space in which Randi, Pace, and Vee might have to stop pretending. And Pace has not seen Randi since November. I have not forgotten that. He may want Vee’s whole world, and he may want Randi back in a room without having to call her and ask. A crowd could accomplish both.
 
-GATE 53 — Unpacking
+But the specifics of his listening undid me anyway. Meg’s boot. Kayla’s own borrowed line handed back in his flat, certain voice. He kept the small dumb news of Vee’s life; he didn’t just wait politely for her to finish making it. “Bring Theo,” without looking around or making her pay for having once been wanted by somebody else, was its own quiet kind of security. Very attractive on him.
+
+Vee’s restaurant arithmetic might be my favorite beat. She refuses to build an evening where Cassie has to sit under a pendant light being fine, or where Randi has to put her hands on a menu in somebody else’s idea of a good time. She sees the whole social board — money, ease, who will perform good sportsmanship for whom — and she won’t make either woman do it. That is practical love, and it makes her so much more than the naive girl walking through everybody else’s architecture.
+
+Then Chili’s comes back: the fork being squared to the table, the noise, Pace unable to hear her. She doesn’t accuse him or make him repeat the explanation. She remembers, and hands him the part he can actually do. “Let me handle it” is both a relief and a warning. He isn’t merely agreeing to endure her public life; he’s taking charge of making a place inside it. That almost-visible happiness on his face felt like a real turn.
+
+It is not the name. It is not the truth about Randi. But it is not nothing, either, and I can’t dismiss it as another meal or object standing in for an answer. If he builds one big warm room full of everybody Vee loves and uses it to avoid the one conversation, I will be livid. For now, I need Tuesday — and I need to see what he thinks “handling it” entitles him to decide.
+
+GATE 52 — Back
 DECISION: CONTINUE
-CAPTURE: 8
+CAPTURE: 9
 NEXT: 10
-HEAT: 0
-ROMANCE: 2
+HEAT: 1
+ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: Cassie’s whole attention, that disbelieving laugh, and her mother’s card made a small chapter land. But Vee has moved from editing to inventing, and Cassie lovingly lets it stand; Tuesday now has a live wire in it because Randi is the one person who knows what Vee’s reconciliation cost and what it didn’t answer.
+WHY: Pace finally originates a public, future-facing move, and Vee’s refusal to make anyone be “fine” gives it real emotional intelligence. But Randi is the first person in Vee’s mind and the one person Pace has not seen since November, so the same invitation may be care, claiming, and stagecraft at once.
 
 LEDGER
-~ L3.1 DEEPENED: The missed draft, the happy trickle-shower, and the one-girl bunk kept Vee’s ordinary life from becoming a consolation prize. She can be wildly happy with Pace and still belong here; the card nearly undid her.
-~ L7.1 DEEPENED: Cassie gives Vee her whole attention, lets the impossible sweater stand, and closes the card before it can become a demand. Her care is exact — and now it also gives Vee room to avoid the truth.
-~ S4.1 SHIFTED: Cassie still doesn’t know the arrangement, but “Pace… Shrank your sweater” sounds like she can hear this particular account wobble. Her laugh is permission, not proof that she believes it.
-+ FEAR: Vee will keep telling the cleaner version until “we talked” becomes the official reconciliation and the missing answer is something she can no longer raise without exposing her own story.
-~ W50.1 DEEPENED: Cassie got the food and a laundry fable; Tuesday now carries the nearly-everything version Vee means to give Randi, who scripted the coat and knows a wordless return was never the same thing as an answer.
++ SUSPICION: Pace’s wish to meet Vee’s people may be genuine and may also be his way of getting Randi back into a room; adding Cassie and the others prevents the three-person dinner where the truth would be hardest to avoid.
+~ L24.1 DEEPENED: Meg’s boot, Kayla’s line, “Bring Theo,” and his willingness to enter Vee’s peopled life made his care specific and future-facing; he is originating something now, not only answering what she brings.
+~ L3.1 DEEPENED: Vee sees exactly who would have to perform being fine and refuses to build that dinner. Her social intelligence and practical love are as alive as her appetite.
+~ W48.2 SHIFTED: He has made an unforced move into Vee’s public world and offered to handle the venue, but the whole truth about Randi — and room for Vee’s informed anger and no — is still absent.
+~ W35.2 SHIFTED: A place among her people is new and substantial, but he still has not said what she is to him; public inclusion is not the missing sentence.

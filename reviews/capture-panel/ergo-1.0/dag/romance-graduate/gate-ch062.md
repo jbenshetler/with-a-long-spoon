@@ -1,37 +1,38 @@
-*capture-dag-v3-grounded · gate ch062 · ergo-1.0 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha a34f4cd3dd24 · dated · memory grounded: facts ck-ch060@consensus (audited, 6 non-fact sentence(s) dropped, 0 trimmed) (stale) · history ch001..ch060 · ledger no seed e9293743405b · 2026-12-08*
+*capture-dag-v3-grounded · gate ch062 · ergo-1.0 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 3caf882505bd · dated · memory grounded: facts ck-ch050@consensus (audited, 2 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch051..ch059 · history ch001..ch059 · ledger no seed e10bd72830e1 · 2026-12-08*
 
-REACTION — This was a hangover chapter with a trapdoor in the kitchen floor.
+Oh, Sheri. I would follow that woman into a ditch.
 
-The water on its folded paper towel, the mascara he didn’t quite get off, the cinnamon-raisin bread: I loved seeing Vee cared for when she had nothing available but a ruined face and a gravelly voice. “You made *bread*” made me laugh, and then the fact of it got me. She doesn’t have to be impressive, or grateful in precisely the right way, or even conscious for him to keep showing up. The counter she wants between them at breakfast is the same counter she crosses at the end. I felt that whole distance in my body.
+Vee buckling on Randi’s induction heels to fight a six-foot blonde who does not exist is so painfully, recognizably her — the whole armory, the borrowed skirt, the face done the brave way. And then Sheri looks at her. Not pricing her, not placing her, not doing any of the rapid female arithmetic Vee has been fluent in since high school. Just *enjoying* her, all the way down to the ridiculous shoes, until Vee laughs a month of invented rivalry out of her ribs. That was such a release.
 
-Sheri is still fizzing under my skin. Vee liked being looked at. She says so, and Pace’s easy “That way too” lets it remain simple: yes, Sheri desires women; yes, you noticed; no, nobody has to make you ashamed of enjoying it. But Vee’s *I don’t have to be jealous* is too neat for me. Sheri being unavailable to Pace that way doesn’t make their history less intimate, and it doesn’t erase the country they share that Vee hasn’t seen. Vee can be relieved without making the whole thing safe. And she is carrying that look—the keyhole, the leg, the shoes—straight to Randi, planning to hand over the win with both hands. Randi is not going to hear only *you were right.*
+But the chapter doesn’t make the jealousy stupid by making its object wrong. The blonde was false; the *we* is real. Sheri hugs Pace like his body is a place she knows, and his hand goes down on her back like it has a place there. Vee can be relieved and still have to sit with the fact that he has a whole country she hasn’t seen. I loved that the heat in her chest didn’t magically disappear just because Sheri turned out to be five feet tall and wearing crooked makeup.
 
-Then Vee asks for his other friends. After everything he did to enter her world, she reaches toward his—and finds one person.
+“And you get to motorboat them things?” followed by Pace actually blushing may be my favorite thing that has ever happened to his composure. Not because it humbled him for my entertainment — though I did enjoy that — but because Vee gets to see him off duty. Not hosting, not cooking, not carefully receiving somebody. Just leaning inside a friendship where a small loud woman has a license to tease him and he takes it without defense. “The philosophy of his food” got me, too. He talks about Vee when she isn’t there. He has been taking her seriously in rooms she hasn’t entered.
 
-I believe the loneliness. I don’t believe every brick Vee immediately lays around it. His explanation is lucid and worn smooth: too young for the men around him, too finished when the boys his own age finally arrived, all those ordinary questions with gaps under them. It explains the empty room. It also leaves very little space for anything he might have done with the doors that did open. Vee hears the good order as the tell, and so did I. He can make abandonment sound like a theorem and still be the boy eating alone inside it.
+I already knew Sheri didn’t speak to her family. Hearing the tablecloth come off in her own voice was different. *Nobody caught a dish.* And “There. That’s all a body can be for you at a point like that. There.” Pace driving her home without questions, then showing up with coffee and donuts and fixing the lock — that is care with dirt under its nails. No epiphany, no beautiful speech, no promise that everybody will come around. He was simply still there the next morning.
 
-And Randi is standing in the omission. Pace may mean that Sheri is his only platonic friend and Randi is his lover; those may be separate categories in his head. But Vee takes away *not one, not ever,* and nothing in his answer makes room for the woman I know is in his life. A technically true sentence can still do false work. Vee then turns Sheri into the only kind of woman the world ever let him keep, which is an enormous conclusion to build on “my one friend.” She is doing what she does: taking real evidence, feeling it all the way down, and completing the picture faster than the evidence can bear.
+And Sheri does **not** turn that into another case against Vee wanting words. She is furious about the words she was owed; Pace’s gift was that he didn’t counterfeit any. Sheri needed presence without false promises. Vee needed an actual answer. Both things can be true. I felt my old chapter-twenty-seven hackles lift at another witness testifying to Pace’s spotless dance-hall conduct, but Sheri’s account has too much life and loss in it to feel like the bartender’s affidavit. I still don’t want decency in one room treated as immunity in another.
 
-The Daphne part hurt because she doesn’t simplify it. She holds the best two years he had and the wrong shape of them in the same hands, without letting either one cancel the other. She doesn’t force the ugly word just to prove she’s clever, and she doesn’t let his “luck” become the whole story. Then she understands the particular devastation of Daphne leaving: not only losing the person who was everything, but having nobody left to take the heartbreak to. One person cannot be Meg and Kayla and Cassie and Randi. Nobody should have to be. All those tables Pace builds, and underneath them is a boy who never learned how to be one person among several.
+The small splinter is that Vee learns “he hasn’t been home since he was sixteen” from Sheri. She already knew he didn’t go back; now she gets the number, and the shape of what he understood, through somebody else. He can open his whole world to her and still let another person say the exposing sentence. That is so Pace it almost made me laugh.
 
-Which is why the hug wrecked me. Vee doesn’t apologize at him. She doesn’t make him explain Peter, or his father, or the mother-shaped blank. She crosses the kitchen and commits her whole weight, the way Sheri did. His arms don’t come immediately. He doesn’t brighten and announce himself healed. He stands there with his chin on her head, thinking, and lets her hold him without either of them improving the moment. That is romance without a cure attached.
+Randi is absent except for the shoes on Vee’s feet, which is exactly the sort of absence this book knows how to make loud. And Sheri is the one who asked Pace whether Vee knew about Randi. So “I’ll tell you the rest another time” did not slide past me. It may be more about his father. It may be about why he never collects on a dance. It may be the thing Vee most needs and least expects. Valentine’s Saturday is now a lit match.
 
-Now Tuesday is a lit match. Vee thinks she’s bringing Randi a funny victory lap and a real face for the imaginary blonde. She may also be bringing Pace’s edited loneliness, her own pleasure in another woman’s look, and a whole new version of events for Randi to hear with information Vee doesn’t have. I need that conversation immediately.
+The ending undid me anyway. Affection and ballast were never two different things with him. Vee keeping Sheri’s confidence instead of immediately spending it back to Pace. *Bacon cheeseburgers*, said to the window like a private little prayer. His hands at ten and two, carrying something full without spilling it. I am completely gone for all three of these odd people.
 
-GATE 61 — Hangover
+This wasn’t the Randi interior I was begging for after chapter 59, and I did not care while Sheri was talking. Now I want the rest of her sentence, the dance, and Randi’s head — preferably before anybody decides Vee has been made sufficiently comfortable again.
+
+GATE 60 — Another Round
 DECISION: CONTINUE
 CAPTURE: 9
-NEXT: 10
-HEAT: 0
+NEXT: 9
+HEAT: 1
 ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: The care, the table-for-one loneliness, and that unhurried hug got all the way in; Vee’s compassion is as exact as her desire. But “one friend” leaves a Randi-shaped hole, and Vee’s “not one, not ever” outruns what he actually said. Tuesday just became dangerous.
+WHY: Sheri detonates Vee’s invented rival without making the jealousy itself ridiculous, and her own history gives Pace’s care a whole life outside Vee. The blush, the headlights, and Vee keeping Sheri’s confidence got me; now “the rest” and Randi’s silence are live wires.
 
 LEDGER
-+ SUSPICION: “One friend” works only if Randi is filed strictly under lover and therefore doesn’t count. Vee takes away “not one, not ever,” and nothing in Pace’s answer leaves room for the woman I know is in his life.
-+ WAITING: Tuesday with Randi — Vee thinks she’s bringing a funny victory lap, but she’s also bringing Pace’s edited loneliness and her own pleasure in Sheri’s look.
-~ L24.1 DEEPENED: The water, the imperfect care, the bread, and the hug he doesn’t rush make the competent man feel heartbreakingly young. I love him more; the edited account makes me trust the moment less.
-~ L3.1 DEEPENED: Vee doesn’t apologize at him or force the ugly word. She crosses the kitchen and holds him, while still noticing that his good order is the tell.
-~ S24.2 DEEPENED: Daphne is now two unreconciled truths in Vee’s mind: the best two years he had and the wrong shape. What that taught him about one person becoming the whole world is more frightening, not less.
-~ F8.1 DEEPENED: Discovery could curdle this morning too — Vee may learn that she comforted him inside an account with Randi removed, and feel her own compassion was used.
-~ W48.2 DEEPENED: He can speak at length about everything that made him alone and still not say Randi’s name. The unforced move that includes the whole truth remains ahead.
+~ L29.3 DEEPENED: In person Sheri is appetite, nerve, and exact calibration all at once; she enjoys Vee without competing with her and gives Pace a friendship where he gets to be off duty.
+~ L24.1 DEEPENED: The blush, the donuts-and-lock story, and the headlights held on Sheri’s door show Vee a Pace whose care predates her and doesn’t require an audience.
+~ F48.1 SHIFTED: He is anything but passive with Sheri; that makes his continuing failure to speak to Vee about Randi look more like a choice and less like a limitation.
+~ G27.2 DEEPENED: Another witness makes Pace’s dance-hall decency spotless. Sheri’s version is warmer and messier than the bartender’s, but I still don’t want it used as immunity for the questions he has earned.
++ SUSPICION: Sheri’s “rest” includes Randi; she is the one person who has already asked Pace whether Vee knows.
++ WAITING: Valentine’s Saturday at the hall — Vee entering Pace and Sheri’s world, and Sheri deciding what else Vee gets to hear.
