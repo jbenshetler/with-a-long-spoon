@@ -295,6 +295,30 @@ def mint_prompt(d: Path, n: int) -> str:
 # --borrow-history are retired with them. SPEC "Memory v3".
 MEMORY = "chain"
 BORROW = False
+# Donor-history trial (author ruling 2026-12-12, SPEC "Borrowed history for new-model
+# trials"): `--borrow-from DONOR` with one named `--lane MODEL:PERSONA` reads as MODEL,
+# writes to <MODEL>-on-<DONOR>/dag/<PERSONA>/, and takes any earlier chapter the lane has
+# not read itself (WHAT I SAID and LEDGER deltas) from DONOR's own lane, same persona.
+DONOR: str | None = None
+
+
+def lane_name(model_id: str) -> str:
+    return f"{model_id}-on-{DONOR}" if DONOR else model_id
+
+
+def donor_dir(persona: str) -> Path:
+    return PANEL_ROOT / DONOR / ("dag-full" if MEMORY == "full" else "dag") / persona
+
+
+def ranges(ns: list[int]) -> str:
+    out, i = [], 0
+    while i < len(ns):
+        j = i
+        while j + 1 < len(ns) and ns[j + 1] == ns[j] + 1:
+            j += 1
+        out.append(f"ch{ns[i]:03d}" + (f"..ch{ns[j]:03d}" if j > i else ""))
+        i = j + 1
+    return ",".join(out)
 PROTOCOL_V3 = "capture-dag-v3"
 LEDGER_KINDS = {"FEAR": "F", "LOVE": "L", "GRUDGE": "G", "SUSPICION": "S", "WAITING": "W"}
 OPEN_STATUSES = {"DEEPENED", "SHIFTED"}
@@ -312,8 +336,8 @@ GATE_LINE_RE = re.compile(r"(?m)^\W*GATE\s+\d+")
 def v3_root(model_id: str) -> Path:
     sub = "dag-full" if MEMORY == "full" else "dag"
     if EXPERIMENT:
-        return PANEL_ROOT / "split-experiments" / EXPERIMENT / model_id / sub
-    return PANEL_ROOT / model_id / sub
+        return PANEL_ROOT / "split-experiments" / EXPERIMENT / lane_name(model_id) / sub
+    return PANEL_ROOT / lane_name(model_id) / sub
 
 
 def fact_model() -> str:
@@ -390,10 +414,16 @@ def gate_block(text: str) -> str:
 
 
 def history_source(d: Path, model_id: str, persona: str, i: int) -> tuple[Path, bool] | None:
-    """(gate file for chapter i, borrowed?) — the v3 gate, or None. Borrowing from
-    the chain era is retired with it, so nothing is ever borrowed."""
+    """(gate file for chapter i, borrowed?) — the lane's own v3 gate; failing that, under
+    --borrow-from, the donor lane's gate for the same persona; else None."""
     own = gate_path(d, i)
-    return (own, False) if own.exists() else None
+    if own.exists():
+        return own, False
+    if DONOR:
+        lent = gate_path(donor_dir(persona), i)
+        if lent.exists():
+            return lent, True
+    return None
 
 
 def history(d: Path, model_id: str, persona: str, n: int) -> tuple[str, list[int]]:
@@ -495,9 +525,9 @@ def ledger_for(d: Path, model_id: str, persona: str, n: int) -> tuple[Ledger, st
             k0, note = k, f"seed ch{k:03d}"
             break
     for i in range(k0 + 1, n):
-        gp = gate_path(d, i)
-        if gp.exists():
-            _, lines = split_ledger(strip_header(gp.read_text(encoding="utf-8")))
+        src = history_source(d, model_id, persona, i)
+        if src is not None:
+            _, lines = split_ledger(strip_header(src[0].read_text(encoding="utf-8")))
             led.apply(lines, i)
     return led, note
 
@@ -550,7 +580,7 @@ def read_prompt_v3(d: Path, model_id: str, persona: str, n: int) -> tuple[str, s
     prompt = "\n".join(parts)
     hist = f"history ch001..ch{n - 1:03d}" if n > 1 else "history none"
     if borrowed:
-        hist += f" (borrowed from chain ch{borrowed[0]:03d}..ch{borrowed[-1]:03d})"
+        hist += f" (borrowed from {DONOR} {ranges(borrowed)})"
     lsha = hashlib.sha256(led.render().encode()).hexdigest()[:12]
     prov = f"memory {MEMORY}: facts {facts} · {hist} · ledger {note} {lsha}"
     if led.unmatched:
@@ -750,13 +780,13 @@ def run_reader_v3(model_id: str, persona: str, agent_fn, to_n: int,
         if not gp.exists() or n == fresh:
             if BORROW and n > 1:
                 ensure_seed(model_id, persona, agent_fn, n)
-            label = f"{model_id}·{persona}·ch{n:02d}·{MEMORY}"
+            label = f"{lane_name(model_id)}·{persona}·ch{n:02d}·{MEMORY}"
             prompt, prov = read_prompt_v3(d, model_id, persona, n)
             raw = call_with_retry(agent_fn, read_sys, prompt, label,
                                   gate_problem, d, n, "gate")
             if not LEDGER_HEAD_RE.search(raw):
                 print(f"  note: {label} wrote no LEDGER", flush=True)
-            write_doc(gp, f"*{PROTOCOL_V3}-{MEMORY} · gate ch{n:03d} · {model_id} · {persona} · "
+            write_doc(gp, f"*{PROTOCOL_V3}-{MEMORY} · gate ch{n:03d} · {lane_name(model_id)} · {persona} · "
                           f"prompt-sha {read_sha} · prose-sha {chapter_sha(n)}{variant_tag()} · "
                           f"{prov} · {date.today().isoformat()}*", raw)
             print(f"  gate {label} (~{len(prompt) // 4} tokens in)", flush=True)
@@ -823,7 +853,7 @@ def assemble(model_id: str, persona: str) -> Path:
                 f"{n} -----\n"
                 + clean_markdown(ck_path(d, n).read_text(encoding="utf-8")).rstrip()
             )
-    out = PANEL_ROOT / model_id / f"{persona}--volume-dag.md"
+    out = PANEL_ROOT / lane_name(model_id) / f"{persona}--volume-dag.md"
     out.write_text(
         f"# Capture DAG record — {persona}\n\n*model: {model_id} · protocol: "
         f"{PROTOCOL} · assembled {date.today().isoformat()}*\n\n"
@@ -938,12 +968,16 @@ def main() -> None:
                          "(pre-pub reads), in dag-full/; chain = retired (refused)")
     ap.add_argument("--borrow-history", action="store_true",
                     help="retired with the chain era (refused)")
+    ap.add_argument("--borrow-from", metavar="DONOR",
+                    help="new-model trial: with exactly one --lane MODEL:PERSONA, read as MODEL "
+                         "into <MODEL>-on-<DONOR>/, taking chapters the lane has not read from "
+                         "DONOR's own lane (same persona). SPEC 'Borrowed history'.")
     ap.add_argument("--show-prompt", type=int, metavar="N",
                     help="v3: print the assembled prompt for chapter N of the first "
                          "model/persona and its token estimate, then exit (no calls)")
     args = ap.parse_args()
 
-    global EXPERIMENT, DATED, MEMORY, BORROW
+    global EXPERIMENT, DATED, MEMORY, BORROW, DONOR
     EXPERIMENT = args.experiment
     MEMORY = args.memory
     BORROW = args.borrow_history
@@ -956,6 +990,17 @@ def main() -> None:
     DATED = args.dated if EXPERIMENT else True
     lanes = resolve_lanes(args.models, args.personas, args.lane, args.with_defaults,
                           args.allow_retired)
+    if args.borrow_from:
+        if MEMORY == "chain":
+            raise SystemExit("--borrow-from is for --memory grounded|full")
+        if not args.lane or len(lanes) != 1 or args.with_defaults or args.models or args.personas:
+            raise SystemExit("--borrow-from needs exactly one --lane MODEL:PERSONA and nothing else")
+        (m0, p0), = lanes
+        if args.borrow_from == m0:
+            raise SystemExit("--borrow-from names the reader itself; drop it for a native read")
+        DONOR = args.borrow_from
+        if not donor_dir(p0).is_dir():
+            raise SystemExit(f"no donor lane at {donor_dir(p0).relative_to(REPO)}")
     if args.show_packet:
         print(chapter_block(args.show_packet))
         return
