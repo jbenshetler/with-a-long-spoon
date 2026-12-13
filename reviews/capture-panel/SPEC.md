@@ -990,7 +990,8 @@ evening. That is the structure; it is not being changed. Both sentences were rem
    boundary checkpoint below it must exist. For a one-chapter diagnostic it may be
    **borrowed** from the same model's parent persona and must say so in its first line
    (`claude-fable-5-1/dag/line-editor/ck-ch010.md`, `ck-ch020.md`). Borrowed memory is
-   never used for a capture reader's real run.
+   never used for a capture reader's real run. (Exception: new-model trials, see "Borrowed history for
+   new-model trials", 2026-12-12.)
 
 **Findings from the first runs (fable-5-1, low effort).** Whole-volume Book A: 121/121
 per-chapter quotes verified; ACROSS THE VOLUME 95/97 chapter attributions correct (two
@@ -1538,3 +1539,22 @@ Every blind instrument reads the chapter as the book ships it:
 `DATED` path; `--undated` experiments still read bare prose); `cold_read_grounded.py` uses
 it for the raw window and the chapter; `structural_edit.py` builds its bundle from it.
 `prose-sha` and checkpoint minting stay on the undated clean prose.
+
+## Borrowed history for new-model trials (author ruling 2026-12-12)
+
+Models retire months after they arrive, and a new model is not a uniform improvement,
+so a new reader has to be tried on chapters the author can still read fresh, not only on
+ch1–3. Reading Volumes 1–2 first just to reach Volume 3 is not required for a trial.
+
+`capture_dag.py --lane MODEL:PERSONA --borrow-from DONOR` (one lane only) calls MODEL and
+writes to `<MODEL>-on-<DONOR>/dag/<PERSONA>/`. For any earlier chapter the lane has not
+read itself, WHAT I SAID and the LEDGER deltas come from DONOR's own lane with the same
+persona. The lane's own gates win wherever they exist, so reading forward from a volume
+start leaves only earlier-volume gate blocks and the ledger borrowed. The prompt is
+unchanged ("your own reactions"): at the first chapter it is byte-identical to the
+donor's native prompt. Gate headers record `(borrowed from DONOR chNNN..chNNN)`.
+
+Borrowed reads are not expected to match native reads; they show how the model reads.
+The `-on-` lane is not on the roster, so `capture_stats` leaves it out of panel totals
+(inspect with `--model`). First run: `gemini-4-neon-on-gpt-5.6-sol`, romance-graduate,
+ch52 Missed a Spot (CAPTURE 10, NEXT 10; $0.19).

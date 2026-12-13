@@ -107,7 +107,10 @@ models = [
 # claude-fable-5-1 on demand 2026-11-21 (author ruling).
 # ergo-1.0 added 2026-12-08 (author request): on-demand trial, romance-graduate on
 # Vol 1 capture to assess read quality. Paid OpenRouter lane.
-available = ["muse-spark-1.3", "muse-wonder", "claude-opus-5-5", "gemini-4-carbon", "kimi-k3.1-pro", "gemini-4-hydrogen", "claude-fable-5-1", "ergo-1.0"]
+# gemini-4-neon added 2026-12-12 (author request): borrowed-history trial on Vol 3,
+# `--lane gemini-4-neon:romance-graduate --borrow-from gpt-5.6-sol`, gates under
+# gemini-4-neon-on-gpt-5.6-sol/ (SPEC "Borrowed history for new-model trials").
+available = ["muse-spark-1.3", "muse-wonder", "claude-opus-5-5", "gemini-4-carbon", "kimi-k3.1-pro", "gemini-4-hydrogen", "claude-fable-5-1", "ergo-1.0", "gemini-4-neon"]
 # THE DEFAULT LANES (author ruling 2026-11-21; supersedes the 2026-10-10 "Standing
 # TWO" persona default). A bare `capture_dag.py` run reads exactly these
 # (model:persona) pairs: every [capture].models reader as `default_persona`. Any other
@@ -296,7 +299,8 @@ provider_model = "google/gemini-4-neon"
 # Added 2026-11-29 (author): replaces gemini-4-carbon on the paid structural
 # panel (Google lineage for vendor diversity; carbon spent its whole 40k output
 # budget on reasoning with no letter). First run on the next structural pass. $3/M in, $15/M out. Same first-party exemption as
-# gemini-4-argon. Not on the cold-read or capture rosters.
+# gemini-4-argon. Not on the cold-read roster; on demand for capture
+# (2026-12-12, borrowed-history trial).
 quantizations = []
 
 [readers."kimi-k3.1-pro"]
