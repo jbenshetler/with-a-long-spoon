@@ -22,7 +22,7 @@ He put both hands on her then, properly, his palms moving slowly down her back t
 
 "You're early," he said.
 
-"I left right after chapter dinner, Pace. I told Brooke I had a paper."
+"I left the sisterhood thing early, Pace. I told Brooke I had a paper."
 
 "Do you?"
 
