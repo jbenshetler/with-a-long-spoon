@@ -6,7 +6,7 @@
 
 He stripped the bed before it was light. The musk came up off the pillow when he lifted it, and the gardenia after it, fainter, a night old. She had left a little before eleven, her taillights going down the gravel, and the sheets had held her all night without her. He balled them against his chest and carried them to the washer and set it going. Then he raised the bedroom window two inches, and the one over the sink, and let the cold start in.
 
-The bag sat by the kitchen door where he had dropped it Saturday. He settled the day's raisins in the bottom of it, a sandwich bag of them, enough for one day, and as he laid the clean hand towel on top he saw what was under: the knee wraps smeared pale with chalk where his hands had been, the wrist straps gone gray and curled, the chalk block in its plastic tub with the lid that no longer quite seated, and down in the bottom the squat suit, crammed in a black wad, which he carried to the gym four mornings a week and had not put on since the summer. He pulled the zip shut.
+The bag sat by the kitchen door where he had dropped it Saturday. He settled the day's raisins in the bottom of it, a sandwich bag of them, enough for one day, and as he laid the clean hand towel on top he saw what was under: the knee wraps smeared pale with chalk where his hands had been, the wrist straps gone gray and curled, the belt rolled on itself, the chalk block in its plastic tub with the lid that no longer quite seated, and down in the bottom the squat suit, crammed in a black wad, which he carried to the gym four mornings a week and had not put on since the summer. He pulled the zip shut.
 
 He had opened that zip on his knee once, in the rain, in the cab of the truck, and handed her the dry shirt out of it. She had come up onto her knees on the bench seat with her wet shirt open, and one drop had come down out of her hair and rolled between her breasts, slow, growing as it went, and gone under the cup.
 
@@ -90,7 +90,7 @@ He pulled deadlifts until his shirt was dark from the collar to the hem.
 
 On the way home the sun was up over the ridge, low and white, and the cab had the heat going full now that he didn't need it. He drove with the window cracked an inch and the cold coming in on his wet shirt. His legs were gone to that heavy good ache, and his hands were tired on the wheel, and his head was clear, and in the clear he could see her.
 
-Not her body. Her. Vee at his table with her feet on the rung, telling him about Cassie's goal like a thing she had made herself. Vee eating. She ate now until she was done and then she stopped, and he had watched that come into her over the weeks the way you watch a plant turn on a sill. She slept at his house like a dropped coat. She came up the steps with something to tell him and was already telling it before he had the door all the way open. He wanted all of that to go on. He wanted her to have more of it. More than she had thought there was.
+Not her body. Her. Vee at his table with her feet on the rung, telling him about Cassie's goal like a thing she had made herself. Vee eating. She ate as if every plate were news, all of it, the last of the sauce chased around with bread, and the pleasure came up into her face and stayed there, and he could have watched it every night of his life. She slept at his house like a dropped coat. She came up the steps with something to tell him and was already telling it before he had the door all the way open. He wanted all of that to go on. He wanted her to have more of it. More than she had thought there was.
 
 And she had been lit up last night. *It's for being looked at.* Her face had been so open, telling it. She hadn't heard herself. She had described a sweater to him down to the gauge of the knit, with her eyes somewhere past his shoulder, and stopped in the middle of it to say *like skin*, and gone on.
 
@@ -104,7 +104,7 @@ And he meant to be there.
 
 Someone should be. Someone who knew her. If she startled, someone to put a hand on her and slow it down. Someone to see that it was good for her, that it went the way it should go, that nobody rushed her past the part she would want to keep. He had thought about it carefully, and he wanted all of those things for her, and under all of them he wanted to see her face. He wanted to be in the room when it happened to her and watch her find it out.
 
-He would have to tell her, someday, all of it. Not today. But he could see a way it might go. Some evening at his table, her feet on the rung, her face lit up over something Randi had worn or said, and him telling her, plainly, the whole of it. He saw her face go three ways in the space of a breath. The want coming up in it, because she would see it all at once, the kiss and the shrug and the looking. Then the hurt, because she would see the rest. Then something he couldn't name, happy, maybe, or only relieved. He couldn't tell which would come first. He turned it over and couldn't tell, and under the turning over was the thing he wanted and did not say: this house with both of them in it, and nobody leaving.
+He was not going to tell her. You did not tell someone what a gift was. She was coming to want it, and then they would give it to her. But there would come a moment when she understood what she was being given, and what it had been all along, and he could not see past that moment. He could see her face in it, though. He could see it three ways. Wanting, because she would see it all at once, the kiss and the shrug and the looking, and know it for hers. Hurt, because she would see the rest. Or only happy, as she was happy at his table. He turned the three over and could not make any one of them stay, and under the turning over was the thing he wanted and did not say: this house with both of them in it, and nobody leaving.
 
 Vee lit up over the shrug. Randi on his couch saying *I already do.*
 
@@ -112,11 +112,15 @@ The gravel came up under the tires. He let the truck roll the last of the way to
 
 ---
 
+His legs did not want the steps up to the stoop. They went, but they went late, as if each one had to be asked twice. Tomorrow they would be sore, and the day after sorer; legs were always sorer the second day.
+
+Inside, the house had gone cold. He went around and shut the windows, the bedroom and the one over the sink, and turned the heat back up. The air had gone clean while he was out, and smelled of nothing. He pulled the sweatshirt back on over the wet shirt; his body had cooled in the truck, and the house had no warmth yet to give him.
+
 The washer had finished. He moved the sheets to the dryer and set it running, and the house took up its low tumbling hum.
 
-In the kitchen he got the shaker down and the tub of powder and the milk, and opened the freezer, and the cold came out of it at his hand while he got a few cubes out of the tray. They rattled in the shaker the whole time he shook it. He drank it standing at the counter, all of it, with his free hand flat on the counter and his legs humming under him, and when the glass was empty he went around the house and shut the windows. The air inside had gone cold and clean, and smelled of nothing.
+In the kitchen he got the shaker down and the tub of powder and the milk, and opened the freezer, and the cold came out of it at his hand while he got a few cubes out of the tray. They rattled in the shaker the whole time he shook it. He drank it standing at the counter, all of it, with his free hand flat on the counter and his legs humming under him.
 
-In the shower he stood with his head down and his hands on the tile and let the water run as hot as it went. It came down over his shoulders where the bar had been and over his back and his legs, and it went into him, and the shake went into him, and his blood came up out of the bottom of the morning to meet it. He felt it arrive. The warm came first, and then the rest of him with it, and his mind came back up the stairs and opened the door on the room he had left it in.
+In the shower he stood with his head down and his hands on the tile and let the water run as hot as it went. It came down over his shoulders where the bar had been and over his back and his legs, and it went into him, and the shake went into him, and his blood came up out of the bottom of the morning to meet it. He felt it arrive. The warm came first, and then the rest of him with it, and his mind went back to the rack and picked up what it had set down there.
 
 The curb. Randi up on her toes. The second kiss that did not leave. Vee gone still, and then soft, and then her mouth answering, her eyes closing, her hand at Randi's waist.
 
@@ -152,13 +156,17 @@ He looked at it now.
 
 He opened the lotion and put some in his palm and took himself in his hand.
 
-Randi on her knees in front of her. The heel already on, the little strap at the ankle, and Randi's two fingers doing the buckle, neat, then her hand staying. Her hand going up. Up the back of the calf and the bend of the knee and on, high, under the silk, the long leg warm under her palm and soft the whole way, and Vee standing there in the dress he had made her, looking down at the black head between her knees and not stepping away.
+Randi on her knees in front of her. Her two fingers at the little strap, undoing the buckle, neat, and the heel coming off into her hand, and then her hand staying. Going up. Up the back of the calf and the bend of the knee and on, high, under the silk, the long leg warm under her palm and soft the whole way, and Vee standing there in the dress he had made her, one foot bare now on his floor, looking down at that pretty face turned up to her and not stepping away.
 
 He moved his hand slowly.
 
 The dress coming off over her head. Randi reaching up for it, and Vee lifting her arms, and the silk going, and Randi standing back on her heels to look at her. Then Randi's hands. Vee's breasts in them, the weight of them filling Randi's small hands, and Vee's breath going out of her, surprised, and then not surprised.
 
-Both of them on this bed. Naked, Randi's black hair and the dark red spilled together across his pillows, Randi narrow and pale against all of Vee. Kissing. Randi's mouth on hers and her hands going everywhere they liked, down Vee's side, over the round of her hip, and Vee's hands coming up into the black hair and holding on. *Then she kisses her. Till she's wet.* Randi had said that once with his wax cooling on her skin. *Got herself wet telling me, too.*
+*Then she kisses her.* Randi had said that once with his wax cooling on her skin.
+
+Both of them on this bed. Naked, Randi's black hair and the dark red spilled together across his pillows, Randi narrow and pale against all of Vee, the long curves of her, the full breasts with their nipples so pale they were nearly no color at all, gone pink now, and Randi's small and dark and hard. Kissing. Randi's mouth done in its deep berry and Vee's in its tomato red, the two of them meeting, and Randi's hands going everywhere they liked, down Vee's side, over the round of her hip, and Vee's hands coming up into the black hair and holding on.
+
+*Then she kisses her. Till she's wet.*
 
 His breath had gone short.
 
@@ -166,10 +174,10 @@ The two of them lying back. Breathing. Randi's hand on Vee's leg, high, the insi
 
 And then they turned. Both of them, together, Randi's hand still on Vee's leg, Vee's breath still caught, and they found him in the room. There at the foot of the bed. Vee's eyes coming to him, and Randi's, and in both faces the same thing, glad, wanting him there.
 
-He came into the towel with his breath loud in the empty room.
+He came over his hand and his thigh with his breath loud in the empty room.
 
-He lay a while after with his arm over his eyes. The house ticked. The phone had gone dark on his chest.
+For a while he did not move. He lay with his arm over his eyes, emptied out and easy, and stayed there in it, and it was good there, quiet. The house ticked. The phone had gone dark on his chest. He wiped himself with a corner of the towel.
 
 Down the hall the dryer buzzed.
 
-He got up and wiped himself off with the corner of the towel and went and got the sheets, and brought them back warm in his arms, and made the bed. Fitted sheet, corners square. Top sheet, the fold turned down and smoothed with the flat of his hand. The pillows in their cases, and the blanket over all of it, tight and square, with nobody in it.
+He got up and stood under the shower a minute, no more, and dried off with the other towel, and dropped the first one in the hamper on his way down the hall. He brought the sheets back warm in his arms and made the bed. The fitted sheet went on wrong, as it always did, the short side stretched to the long, as if somewhere there were a law that the wrong corner went first. He stood a moment with the elastic in his fist and said something short to it under his breath, and pulled it off, and turned it, and did it again. Corners square. Top sheet, the fold turned down and smoothed with the flat of his hand. The pillows in their cases, and the blanket over all of it, tight and square, with nobody in it.
