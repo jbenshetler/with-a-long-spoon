@@ -10,7 +10,7 @@ Peter
 
 ## Fixed Surface Facts
 
-- **Truck: an old white pickup** — the white gone dull with age (reads gray at a distance or in bad weather; planted at {{Leave No Trace}}). Canon color is white everywhere.
+- **Truck: an old white pickup** — a compact 2011, smaller than the trucks people buy now and chosen for that; worked hard (lumber, stone, the gravel road twice a day) and kept mechanically sound; fuel-injected, so it turns over slow in the cold and catches (author 2026-12-12) — the white gone dull with age (reads gray at a distance or in bad weather; planted at {{Leave No Trace}}). Canon color is white everywhere.
 
 ## Core Claim
 
