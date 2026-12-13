@@ -29,7 +29,7 @@
   The forward is both the proof and the possession made visible. The timestamps put everything at an hour when his phone was on the bedside charger and Randi was in his bed.
 - **His memory brings {{Made-Up}} back** in one italic recall: the hall, the shake inside the silk, *does it still make you wish you were a dress?*, and his own face going still. He had filed it under the costume game. Now he knows the first one was hers too. The recall carries a reader who forgot. The two scenes are 35 chapters and about 126,000 words apart ({{Made-Up}} is ch32, {{Gesso}} ch68), so the reveal must not depend on the reader remembering.
 - **Deed before words.** He changes his passcode (Vee's birthday) before he says anything to Randi, per his rule of deeds, not words.
-- **Don't seed it in between.** No rereads or passing mentions of the first message between {{Made-Up}} and the reveal. The payoff depends on nobody watching that thread.
+- **One recall in between, misfiled (author 2026-12-13).** In {{Presence}} Pace turns the line over, cannot find where she got it, notes *tits* is not her word, and files it as costume talk ("somebody else that night, in costume"). He never thinks of his phone: she said it aloud, as something he had said, so he searches what he said, not what he sent. No other mentions between {{Made-Up}} and the reveal; the reveal's recall becomes the third step (plant, misfiled recall, payoff).
 
 ## Open questions for the author
 

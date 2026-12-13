@@ -6,6 +6,8 @@
 
 He stripped the bed before it was light. The musk came up off the pillow when he lifted it, and the gardenia after it, fainter, a night old. She had left a little before eleven, her taillights going down the gravel, and the sheets had held her all night without her. He balled them against his chest and carried them to the washer and set it going. Then he raised the bedroom window two inches, and the one over the sink, and let the cold start in.
 
+Randi was coming tonight. She wanted Vee; he had watched it come up in her for two months, in every story she brought him and in her voice going where it went when she told them. But wanting a woman was one thing, and lying down with him on a pillow that still held her was another, and he did not know that Randi was there yet. He did not mean to find out by accident.
+
 The bag sat by the kitchen door where he had dropped it Saturday. He settled the day's raisins in the bottom of it, a sandwich bag of them, enough for one day, and as he laid the clean hand towel on top he saw what was under: the knee wraps smeared pale with chalk where his hands had been, the wrist straps gone gray and curled, the belt rolled on itself, the chalk block in its plastic tub with the lid that no longer quite seated, and down in the bottom the squat suit, crammed in a black wad, which he carried to the gym four mornings a week and had not put on since the summer. He pulled the zip shut.
 
 He had opened that zip on his knee once, in the rain, in the cab of the truck, and handed her the dry shirt out of it. She had come up onto her knees on the bench seat with her wet shirt open, and one drop had come down out of her hair and rolled between her breasts, slow, growing as it went, and gone under the cup.
@@ -152,6 +154,12 @@ In Berkeley he had looked at it and seen a dress.
 
 He looked at it now.
 
+*The way this dress hugs my tits — does it still make you wish you were a dress?*
+
+She had said it in his hall on Halloween with the silk on her, and gone back down the hall before he could answer. He had never said any such thing to her. He had turned it over since and could not find where she had got it, and Vee did not say *tits*; it was not her word, it was nowhere in her. That was what had stayed with him. She had come down the hall as somebody else that night, in costume, and the somebody else had a mouth on her and wanted him to know it.
+
+The silk had moved on her the whole way across that stage, every step, laid against her and lifted and laid again, and he put his face where it had been. The soft give of her. His face surrounded, and the heat of her coming up into it, and him breathing her.
+
 *I was on my knees for those shoes.* Randi had said that, laughing. And in his bed with her voice gone low: *She does not skip a night of lotion, that one.*
 
 He opened the lotion and put some in his palm and took himself in his hand.
@@ -164,7 +172,7 @@ The dress coming off over her head. Randi reaching up for it, and Vee lifting he
 
 *Then she kisses her.* Randi had said that once with his wax cooling on her skin.
 
-Both of them on this bed. Naked, Randi's black hair and the dark red spilled together across his pillows, Randi narrow and pale against all of Vee, the long curves of her, the full breasts with their nipples so pale they were nearly no color at all, gone pink now, and Randi's small and dark and hard. Kissing. Randi's mouth done in its deep berry and Vee's in its tomato red, the two of them meeting, and Randi's hands going everywhere they liked, down Vee's side, over the round of her hip, and Vee's hands coming up into the black hair and holding on.
+Both of them on this bed. Naked, Randi's black hair and the dark red spilled together across his pillows, Randi narrow and pale against all of Vee, the long curves of her, the full breasts with their nipples so pale they were nearly no color at all, gone pink now, and Randi's small and dark and hard. Kissing. Randi's mouth in its cool pink and Vee's in its orange red, the two of them meeting, and Randi's hands going everywhere they liked, down Vee's side, over the round of her hip, and Vee's hands coming up into the black hair and holding on.
 
 *Then she kisses her. Till she's wet.*
 
