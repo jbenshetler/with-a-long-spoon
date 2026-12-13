@@ -26,8 +26,13 @@ the target and finding id.*
   - **Macro allocation** (how much of a volume one object or thread takes): **the
     structural editors only.** Capture can show no single chapter loses the reader,
     nothing more.
-  - **Both agree: act.** Structural drag of 2+ editors on a chapter whose capture z is
-    also low (Vol 1: ch7, ch12) is the strongest signal either instrument gives.
+  - **Both agree: act — but not on a breather.** Structural drag of 2+ editors on a
+    chapter whose capture z is also low is the strongest signal either instrument gives,
+    **only when the readers' stops name what the editors name.** A breather that widens
+    Vee's world (friends, the floor, the pool), with NEXT high and no ALMOST-STOPPED about
+    that world itself, scores low on capture because it has no heat, not because it stalls
+    (author ruling 2026-12-13). {{Water Wings}}, {{What to Wear}} and {{Kernel}} are
+    breathers of this kind, and readers praise them for widening her world.
   - **They disagree on a pacing or sag claim:** check whether the finding is really
     repetition (then the structural read stands) or local momentum (then capture
     stands). Structural editors read a whole volume in one sitting and are prompted to
@@ -244,6 +249,12 @@ the target and finding id.*
   office farce lands but ran one pun long (sonnet, muse): Pace's "parallel… larger
   friction moment" exchange cut, Randi's exit folded to "I'll bear down tonight on the
   necessary changes. Even the painful ones." (`meta-triage-colors.md`).
+- **vol1 C8 (2026-12-11 run) — multi-day chapters under one date line:** {{Dear}}'s
+  six-day seam now shows its own date line, *Friday, September 25* (author ruling
+  2026-12-13): three cold readers (sol, glm, sonnet) recalculated there. The next-day
+  turns ({{How It's Done}}, {{Fed}}, {{Sorority}}) stay quiet under the 2026-10-25
+  ruling: the prose names the day itself, and no reader stumbled. {{The Bench}} is one
+  continuous night.
 - **vol1 C9 (2026-11-29 consensus) — date and place slips:** {{Substitution}} "the day
   they'd met," cut (they met on the lawn); {{Sorority}} "Thursday" → "Tuesday" (the
   induction). {{Famished}} "Three days away" stands: Vee counts the days she lives
@@ -284,6 +295,27 @@ the target and finding id.*
   her arrival lands ("Watching the trap close from inside Vee's head is a completely
   different kind of thriller"). Muse's own question names the design: Vee is "chosen
   before she chooses."
+
+**Run of 2026-12-11 (letters only: opus, sol, muse-wonder, gemini-4-neon; $5.15)**
+- **The re-run results for the five that were waiting:** C7 heat sag, **landed** (the
+  finding is gone). C10 Pace never uneasy, **gone** in that form (the residue is C5
+  competence, ruled designed 11-29). C1 debrief stacks, **partly landed** (the remaining C1
+  retellings are ruled designed 11-29). C8 Brooke, **persists**, answered by the 11-28
+  ruling (the system, not a person); recurring without new evidence. C15 forged message,
+  **registered** (the editors quote Made-Up); its in-between recall is now in {{Presence}},
+  misfiled as costume talk (`meta-plan-forged-message-reveal.md`).
+- **vol1 C6 (2026-12-11), What to Wear is a stall:** left standing (author ruling
+  2026-12-13). Trimmed twice already (11-20, 11-29). The two ALMOST-STOPPEDs are one vendor
+  (opus, sonnet), at CAPTURE 6 with NEXT 9, and both land on beats the author protects: the
+  shirt told with pride, and Pace's routine in his voice. Every remaining retelling is a
+  different version for this audience. It's a breather (see the standing standard).
+- **vol1 C7 (2026-12-11), slips:** the Ohio flight stands (`the-induction.md:33`): from
+  parts of Ohio it's a ten-hour drive, and the flight's cost is about class and how Vee grew
+  up. The Bench's "chapter dinner" on a Friday is now "the sisterhood thing"
+  (`the-bench.md:25`): Randi leaves a house obligation for Pace in ch1, and Standards checks
+  her excuse. Portion's "Friday to Sunday… every weekend" is Randi's jealous exaggeration,
+  left standing. Sheri's "four seconds of her at the bar" fits with her watching
+  afterwards, left standing.
 
 ## Volume 2
 
@@ -339,3 +371,30 @@ gemini-4-neon.
   question builds after Thanksgiving, with actions-for-words running sweet before it
   becomes the rub. No capture ALMOST-STOPPED in ch27–40 concerns it. Vee does not put the
   question to herself; pressing it earlier would spend the build.
+
+**Run of 2026-12-11 (letters only)**
+- **vol2 C1 / vol1-2 C2, the middle sag (4 of 4 editors):** acted on, not ruled away. The
+  editors are right about repetition, which they can see and capture readers can't.
+  Actions (author 2026-12-11/13): the food pass ({{Above Him}} and {{The New Ordinary}}
+  recipes cut; "eating with the sound off" moved to Randi in {{All the Time}}, ahead of
+  Vee's crackers line); {{Presence}} (ch37, Pace POV), which breaks the run with dramatic
+  irony rather than friction between the couple, so the couple stays lovely for the
+  breakup. {{Forward and Backward}} registered with the editors (zero drag). {{Kernel}} did
+  not (drag 3/3, no editor quoted the "boyfriend" snag); it's a breather by capture, and its
+  "boyfriend" beat is to be sharpened.
+- **The triptych ({{Fairytale}}, {{Old Acquaintances}}, {{The Usual}}) stays:** one editor
+  (sol) calls it long; two name it the volume's best architecture; capture is flat to
+  positive with no ALMOST-STOPPED. A momentum claim the readers don't share. Once the middle
+  is quicker, its slowness reads as contrast.
+- **The bench's position:** against the wall right of the bedroom door, halfway to the
+  bed, pulled out only for use (`meta-plan-pace-house.md`). `space.md:65` was right;
+  {{The New Ordinary}} and {{Presence}} are fixed.
+- **vol2 C8, slips:** "across town" is now "twenty minutes away" (`bare.md:49`); Boston is
+  "his seminar" (`not-in-your-bed.md:9`; Pace away ~Nov 2–5).
+- **vol2 C4 / vol1-2 C4, The Outlier's Nov 2 opening:** left standing. The editors follow
+  the back-step and none is confused; the 11-29 dating stands.
+- **Different-book, recorded once:** vol2 C10, Fairytale's breakfast in summary (the
+  "eating her revulsion" paragraph, ruled 12-10); vol2 C11 / vol1-2 C8, the hook in ch50
+  (the volume satisfies and hooks, per the standing standard); vol1-2 C10, wanting Vee to
+  "form and reject" a thought about Randi (breaks the attraction rule: readers see it, Vee
+  doesn't acknowledge it, `meta-note-vee-attraction-thread.md:48`).
