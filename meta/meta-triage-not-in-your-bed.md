@@ -126,6 +126,7 @@ Line 17's post-sex chill beat ("he'd worked out she went cold the minute they'd 
 ## Fact audit (gpt-5.6-sol, 2026-11-08) — both fixed (author)
 
 - `:103` "the warmth of his car" → "his truck" — Pace drives a truck.
+  **Superseded (author 2026-12-13):** → "the warmth of his house". Vee drives herself to and from his house (`:11`), so no vehicle of his carries her home. Do not revert to *truck*.
 - `:151` Cassie's recalled question "with her book still open on her chest" → "still facedown against her knees" — matches `:105`/`:109`.
 
 ## Protected positives — heavily praised lines (author ruling 2026-11-14)

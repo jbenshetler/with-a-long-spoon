@@ -126,7 +126,7 @@ toward the bedroom ({{Four}}, the morning panel).
 **One room.** The **bed** and the **bench** are here; the whole bench scene plays out in
 this single space (the bathroom is off the hall, not in the room). **Layout (author ruling 2026-11-28):** the largest enclosed room in the house, and still small — a single door, the floor taken up by the bed and the bench. From the door: the **headboard wall** is the wall to the right, the **closet** on the wall to the left; **two windows** in the headboard wall and **two** in the wall opposite the door. (The sun porch is the biggest space, `two-towels.md`; `we-find-out.md` calls the bedroom small, and it is.) **There is no separate "study"**
 (see Fixtures: "study" was an old object-word, now *trestle*). Contents on the page:
-- **The bench**, in the middle of the room (`the-bench.md`, `new-ordinary.md`, `vee-on-the-bench.md`) — with its top on, a working side table (see Fixtures). The women see it repeatedly, and use it, before they understand what it is.
+- **The bench**, against the wall to the right of the bedroom door, about halfway from the door to the bed (author ruling 2026-12-13). With its top on, a working side table. Pulled out into the room only for use, its top leaned against the wall ({{The Bench}}, {{Vee on the Bench}}). **Never write "the middle of the room" for its resting place** — it reads as a table in the way. The women see it repeatedly, and use it, before they understand what it is.
 - A **bed**, ~three steps from the bench, on a frame Pace built (`remembrance.md`); **cashmere blanket** at its foot; a
   **bedside table** (water bottle pre-staged for aftercare; his phone on a magnetic charger, his alarm — {{Nachtmusik}}).
 - A **chair** he folds her clothes onto.

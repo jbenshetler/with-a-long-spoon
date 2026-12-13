@@ -134,7 +134,7 @@ The bed was bare. The mattress lay in its quilted cover with nothing on it, the 
 
 He spread the towel and lay down on it.
 
-The table stood in the middle of the room where it always stood, the heavy top on it, his own work, a thing no one looked at twice.
+The table stood against the wall where it always stood, halfway to the door, the heavy top on it, his own work, a thing no one looked at twice.
 
 *Do you think she'll like the bench?*
 
