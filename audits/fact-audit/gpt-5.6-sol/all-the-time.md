@@ -1,19 +1,28 @@
 # Fact audit — All the Time
 
-*model: gpt-5.6-sol · ch012 · 2026-11-18 · prose-sha ~0b4b98d30169*
+*model: gpt-5.6-sol · ch013 · 2026-12-14 · prose-sha ~0cb3212cd748*
 
 ---
 
-No contradictions found. The chapter is consistent with the ledger and with itself on attributes, referents, presence, and knowledge.
+## Contradiction
+
+### Awaited brunch dish
+
+**WHERE** — “She dropped her voice, leaned in over the soup that wouldn't come.”
+
+**AGAINST** — “She let her eye climb the page, the old caution giving, and ordered the eggs Benedict…” Later: “The plates came, the Benedict glossy under a hollandaise…”
+
+**WHY** — The awaited and delivered dish is eggs Benedict, not soup; the same order cannot be both.
+
+**CONFIDENCE** — HIGH
 
 ## NOTED (not errors)
 
-- Randi’s “Not what I imagined” response about Pace’s music could be feigned ignorance to conceal her relationship with him; it does not show that she actually lacks the knowledge.
-- “The soup that wouldn’t come” refers to the cheap soup Vee chose not to order; her actual eggs Benedict order remains consistent.
-- Randi’s cream coat and deep red-purple top are compatible with her recorded neutral-to-oxblood wardrobe.
-- Randi’s sky-blue toenails match her established blue polish.
-- The low green Mercedes and Vee’s Corolla with clean cloth seats match their recorded vehicles.
-- Pace’s piano, Fleetwood Mac, and Garth Brooks playlists are compatible with the recorded music played in his house.
-- Vee shows Randi both cropped and uncropped versions of the photograph voluntarily, exactly as recorded.
-- Randi’s intimate questions about Pace do not reveal her concealed relationship to Vee; Vee remains unaware.
-- The unused den television matches Vee’s recorded observation that she has never seen it switched on.
+- Vee “leaning up the last half-inch after Randi” does not contradict their height difference; it describes following Randi’s withdrawing mouth, while the later memory correctly says Vee bends to hug her.
+- Randi first imagines Pace attending the formal in flannel, then explicitly corrects herself: “the flannel wasn't even true, and she knew it.” This is a deliberate imagined humiliation, not competing factual renderings.
+- Pace’s imagined “beater” is compatible with his recorded pale truck; its condition was not otherwise established.
+- Randi’s knowledge of Pace’s house, sexual habits, strength, patience, cooking, and preference for quiet is firsthand and does not give her information she lacks.
+- Vee remains unaware of Randi’s sexual relationship with Pace; nothing in her conversation or thoughts shows that she has learned it.
+- Randi’s bare fingernails do not conflict with her sky-blue toenails.
+- The nude photograph’s pose, Vee’s pale-pink nipples, and frosted toenails agree with the ledger.
+- Vee prolongs an already initiated goodbye kiss here; this does not contradict her later initiating a prolonged kiss for the first time.
