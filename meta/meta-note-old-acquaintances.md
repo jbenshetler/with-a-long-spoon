@@ -63,7 +63,7 @@ Tuned exchange (calibration reference, not locked):
 >
 > *(the reply comes back almost at once — she's already six hours into tomorrow)*
 >
-> **Randi:** *you ANGEL 😇 it's honestly a fairytale out here — dad's got us in this insane chalet, mountains for days, i'm never coming home. miss your face most though, gorgeous 💋*
+> **Randi:** *you ANGEL 😇 it's honestly a fairytale out here — dad's got us in this insane chalet, mountains for days, i'm never coming home. love you, gorgeous girl 💋*
 >
 > So she was okay. Better than okay — a fairy tale, chalets and mountains, while Vee lay in her childhood bed under a shelf of swimming trophies. How fast it came, warm and instant and still a whole world away, sat in the gap like the distance it was.
 

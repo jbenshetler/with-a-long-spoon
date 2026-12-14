@@ -174,7 +174,7 @@ So she turned around and went back.
 
 She got her arms all the way around her and held on and said it into her hair, thank you, thank you, and then she took Randi's face in both hands and kissed her.
 
-She only knew she wasn't finished. So she stayed, and Randi's breath stopped against her mouth, and Randi's hands came up and shut on the back of her coat, and under all those framed faces Vee kissed her best friend until the thing in her chest had somewhere to go.
+She only knew she wasn't finished. So she stayed, and Randi's breath stopped against her mouth, and Randi's hands came up and shut on the back of her coat, and fifty years of sisters went on looking to the left while Vee kissed her best friend until the thing in her chest had somewhere to go.
 
 Then she let go and laughed at herself, wet-eyed. "Sorry. God. I'm such a mess."
 

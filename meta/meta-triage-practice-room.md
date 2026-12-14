@@ -271,7 +271,7 @@ now differs in shape; {{One Bite}} keeps the bathroom, the sink and the return l
   "she'd written once, and been gone before Vee could get back"). "I hope so" was
   declined: it answers the question and shows too much of Randi. No "owe": she wishes for the proper goodbye (preferred
   over missing it, or looking forward to it). "Babe" kept. *"Love you, gorgeous girl"*
-  in writing is saved for {{Fairytale}}; the spoken line is cut from this chapter.
+  in writing is saved for {{Fairytale}} (placed 2026-12-14 in the midnight text, `fairytale.md:145`, and `old-acquaintances.md:31`); the spoken line is cut from this chapter.
 - **The Lifesaver** plants Volume Three (Vee's wintergreen roll, `clean-plate.md:53`;
   the class handoffs, `coming-due.md:37`). Not lime: reserved. She pockets it; no taste,
   which would spend {{One Bite}}'s glaze ending.

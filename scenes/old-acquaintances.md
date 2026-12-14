@@ -28,7 +28,7 @@ She did the math without deciding to. Six hours ahead — going on six in the mo
 
 It lit the ceiling near midnight.
 
-*you ANGEL 😇 it's honestly a fairytale out here — dad's got us in this insane chalet, mountains for days, i'm never coming home. miss your face most though, gorgeous 💋*
+*you ANGEL 😇 it's honestly a fairytale out here — dad's got us in this insane chalet, mountains for days, i'm never coming home. love you, gorgeous girl 💋*
 
 She was fine. Better than fine — off somewhere in all that snow with a man she'd just met, a devastatingly handsome billionaire, a weekend so wild Vee wouldn't recognize half of what they did, and it sounded wonderful to her, while she lay here alone with her flannel sheets and old lady air freshener. And Randi had taken the time out of whatever amazing thing she was doing to write back to Vee. Randi, the year's gift she had literally stumbled into. Randi, the only girl she could talk to about real things.
 

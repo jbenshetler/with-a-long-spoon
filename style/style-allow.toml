@@ -1950,6 +1950,13 @@ text = "She could say it plainly, over eggs, the way Vee said every plain true t
 note = "Author-approved 2026-07-30 (cold-read feedback pass): load-bearing — Randi invoking Vee's plain-true register"
 
 [[ok]]
+fp   = "5a83091d8942"
+rule = "warm"
+file = "scenes/fairytale.md"
+text = "She could see the room it came from, the warm kitchen, the parents who loved Vee out loud."
+note = "author 2026-12-14: 'the warm kitchen' stands; re-armed by the love-you text edit"
+
+[[ok]]
 fp   = "ab8e9f2fba5a"
 rule = "filter-verbs"
 file = "scenes/famished.md"
@@ -3880,6 +3887,13 @@ rule = "filter-verbs"
 file = "scenes/my-friend-randi.md"
 text = "I built her on the nights I felt stupid for missing him this badly.\""
 note = "Author-approved: 'file' = the sorority-folder image (canon callback to broken-in); dialogue and realization filter verbs; retained 'whole of it'; info-level existentials."
+
+[[ok]]
+fp   = "44172a6f53ec"
+rule = "in-her-chest"
+file = "scenes/my-friend-randi.md"
+text = "So she stayed, and Randi's breath stopped against her mouth, and Randi's hands came up and shut on the back of her coat, and fifty years of sisters went on looking to the left while Vee kissed her best friend until the thing in her chest had somewhere to go."
+note = "author 2026-12-14: 'the thing in her chest' stands; re-armed by the framed-faces rephrase"
 
 [[ok]]
 fp   = "6c896e162603"

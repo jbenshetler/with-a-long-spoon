@@ -255,7 +255,7 @@ What still holds, unchanged:
 - **Calculation-flavor is the failure mode to guard.** The decision must read as a flinch with a lifetime of engineering behind it, not a strategist devising. The wrapper is fear: "She was not brave enough to lose her. She had never had to be brave; she had arranged her whole life so she would never have to be." Fear is compulsive; calculation is clever. Keep the plan phrased as a shape already forming that she declines to interrupt ("Let the thing keep the shape it was already taking"), never as devised strategy.
 - **Doc vocabulary stays off the page.** "Need," "aliveness," "contingency," "configuration" — narrator-knowledge words, never in her interior.
 - **The word is never spoken to be received.** She has said "I love you" only in the register where it passes as friendship; "tell her" means *say it plainly, so it cannot be misheard* — and that she never does. The distinction is installed by "She could say it plainly, over eggs" and never explained.
-- **"Vee was her gorgeous."** The reserved endearment (Vee-only, always meant) named as a possession in interior — the epithet rhyme with "the perfect nothing" (John). It arms the closing text's "miss your face most though, gorgeous 💋" as the one true coin.
+- **"Vee was her gorgeous."** The reserved endearment (Vee-only, always meant) named as a possession in interior — the epithet rhyme with "the perfect nothing" (John). It arms the closing text's "love you, gorgeous girl 💋" as the one true coin.
 - **The return is still enacted, not deliberated.** The choice's *statement* lives in the mirror interior; its *enactment* is unchanged — she fixes the hair, turns off the light, walks back to the bed without breaking stride.
 
 ---
