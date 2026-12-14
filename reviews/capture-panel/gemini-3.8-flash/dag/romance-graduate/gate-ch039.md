@@ -1,39 +1,34 @@
-*capture-dag-v3-grounded · gate ch039 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 4ec3d9ade6b1 · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) (stale) + raw ch031..ch033 · history ch001..ch033 · ledger no seed 62475c014e37 · 2026-11-06*
+*capture-dag-v3-grounded · gate ch039 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 0cb3212cd748 · dated · memory grounded: facts ck-ch030@consensus (audited, 3 non-fact sentence(s) dropped, 1 trimmed) (stale) + raw ch031..ch038 · history ch001..ch038 · ledger no seed ff7ddb8efc5e · 2026-12-14*
 
-REACTION:
+**REACTION**
 
-THE BLURB LINE. SHE FINALLY SAID THE BLURB LINE.
+Oh, the absolute, agonizing brilliance of this chapter. I am sitting in the dark just letting the ache of it wash over me.
 
-*"You're not greedy. You're just finally hungry out loud."*
+First, that brunch booth. The psychological layering between these two women has gotten so deep it’s practically tectonic. Vee coming in so radiant, so completely saturated in the color and warmth of her weekends with Pace, finally feeling safe enough to admit her hunger out loud. Watching her confess that she’s having "too much sex," terrified she’s turning into a "sex pervert," and Randi handing her that absolute gift of an absolution—telling her she’s just finally hungry out loud—was so profoundly kind. And then, the gut-punch of the pinup photo.
 
-I gasped so loud I scared my cat. Hearing that line land in the middle of this dark, velvet-walled booth, right after Vee had her little spiral over being a "sex pervert" because she's having three-a-days with Pace and carrying a raging case of sex-brain through the library on a Tuesday... it felt like an absolute lightning strike. It is the ultimate poisoned gift. Randi gives Vee total absolution, washes away twenty-one years of church-basement maternal shame with one gentle stroke, and makes herself the sole godmother of Vee's blooming appetite. *“If you’re a sex pervert, you’re my sex pervert.”* Diabolical. Brilliant.
+Pace promised he would *never* share that picture. It was a sacred pact between them. And here is Vee, so completely starved for female intimacy and validation from a woman she reveres, handing her phone across the table and showing Randi the entire uncropped image herself! The dramatic irony is suffocating: Pace kept his word, but the picture landed in Randi’s hands anyway, delivered by the very girl they’re both obsessing over. And Randi drinking it in, looking past the legs straight to Vee’s heavy, soft, unarranged breasts, while her bare, blue-polished toes stroke Vee’s calf under the tablecloth... the erotic charge between them is so thick it makes my throat tight.
 
-AND THE PHOTO. I CANNOT BREATHE.
+And then the second half of the chapter—getting that long, solitary look inside Randi’s head in the sorority house—was utterly devastating.
 
-Last chapter, Pace gave Vee his sacred, solemn vow: *“Never. I'd never share your photograph.”* And I was sitting there sweating bullets, terrified that Pace would betray her trust and show it to Randi. But Helen Rivers pulled the ultimate psychological judo flip: *Pace didn't show her. Vee did.*
+Randi is trapped in a gilded cage of her own making. The contrast between the rigid, performative surveillance of the sorority (Brooke making marks on clipboards, Sloane circling with venom, Mallory clinging for survival) and the absolute peace of Pace’s house in the woods is tearing Randi apart. Seeing Randi lying in her cold room in silk pajamas, touching herself to the memory of Vee’s breasts and that lingering goodbye kiss at the curb, only to freeze when she realizes Vee went straight from that kiss into Pace’s arms... god, it hurts.
 
-Vee handing over the cropped version, Randi baiting her with that little flick of competitive sorority venom (*“and you only gave him half?”*), and Vee—terrified of being filed as a girl who flinches, desperate to prove her nerve to this worldly goddess—handing over the FULL, uncropped, stark-naked pinup shot directly into Randi's manicured hands!
+She isn't just the puppet master anymore. Randi is hopelessly, helplessly in love with both of them, and she’s looking at the life they have together at the end of that gravel road—the cooking, the quiet, the complete lack of performance—and realizing she has built an erotic paradise that might end up leaving her freezing outside the door. When she laid out how Pace would rent a poorly fitting tuxedo just because it mattered to her, and how he wouldn't care what anyone thought, and admitted that he’s the only man she’s ever been *naked* with instead of just nude... I had tears in my eyes. The trap is closing, and all three of them are inside it now.
 
-My heart dropped into my stomach. Randi sitting there in a booth under Tony Bennett, staring at Vee’s bare breasts, waist, bare thighs, and polished toes, murmuring, *"God, those legs... showing him your toes, eh?"* Randi knows *exactly* what those toes looked like in Pace's bed because Randi has gripped those same sheets. And then Randi casually kicking off her heel under the tablecloth and running her bare toes—painted that signature sky-blue lacquer from chapter one!—right up Vee's calf like a deliberate, electric shockwave! The sensory voyeurism of this chapter was scorching.
+***
 
-And the ending! The slow-motion conditioning is completely finished. At the curb, when Randi goes to break the kiss, *Vee is the one who leans up the extra half-inch to chase Randi's mouth.* She isn't just accepting Randi's kisses anymore; she is actively hungry for them. She’s addicted to both of them, completely blind to the fact that she just locked in an Anthro class for next semester to ensure they have Tuesday and Thursday nights together forever ("just us"), and now she’s driving her little Corolla straight back out to the woods to get fed and fucked by the other half of the syndicate.
+**GATE 34 — All the Time**
+**DECISION:** CONTINUE
+**CAPTURE:** 10
+**NEXT:** 10
+**HEAT:** 2
+**ROMANCE:** 3
+**ALMOST-STOPPED:** none
+**WHY:** The tragic symmetry of Vee voluntarily handing Pace's sacred pinup photo to Randi at brunch, paired with Randi’s devastating late-night realization of how deeply she loves Pace and craves Vee, was absolute literary and emotional perfection.
 
-The three of them are in an absolute freefall, and nobody is pulling the parachute. I need the next chapter right now.
+***
 
-GATE 34 — All the Time
-DECISION: CONTINUE
-CAPTURE: 10
-NEXT: 10
-HEAT: 2
-ROMANCE: 3
-ALMOST-STOPPED: none
-WHY: The jaw-dropping dramatic irony of Vee herself handing over her full naked pinup photo to Randi, followed by Randi's bare foot stroking her under the table and Vee chasing Randi's mouth on the sidewalk, was a masterclass in psychological seduction.
-
-LEDGER
-+ LOVE: Randi delivering the blurb line ("You're just finally hungry out loud") to absolve Vee's lifelong sexual shame.
-+ LOVE: Randi kicking her shoe off to run her bare, blue-lacquered toes up Vee's calf under the tablecloth.
-+ FEAR: Vee chasing Randi's mouth on the sidewalk proves she is completely, actively addicted to Randi's physical affection without even realizing it's romantic/sexual.
-+ FEAR: Vee enrolling in the Tuesday/Thursday Anthro class with Randi ("just us") cements Randi's permanent claim over her schedule, shutting Cassie out completely.
-~ [F17.2] DEEPENED: Vee actively leaned forward to prolong the mouth-to-mouth kiss with Randi on the curb; she is now the initiator, cementing how deeply normalized their physical intimacy has become.
-~ [F33.2] RESOLVED: Pace didn't break the promise—Vee herself handed the full, uncropped naked pinup photo directly to Randi across the brunch table.
-~ [S1.3] DEEPENED: Randi's reaction to Vee's domestic happiness—the bright, unfixed eyes and catch in her breath—proves how deeply and painfully Randi is slipping into genuine love and longing for both Vee and Pace.
+**LEDGER**
++ LOVE: Randi's heartbreaking internal defense of Pace—admitting he is the only man she has ever been truly naked with rather than merely nude.
++ FEAR: Randi’s mounting heartbreak and isolation in the sorority house will cause her to detonate the triad before they ever find a way to share each other openly.
+~ [F38.2] SHIFTED: The pinup photo did cross over to Randi, but not through Pace breaking his promise—Vee gave it away herself out of her desperate need to be seen by Randi.
+~ [S37.1] FADED: The Tuesday confrontation between Pace and Randi passed off-page without explosion, leaving Randi to privately stew over her secret touches and the growing bond.
