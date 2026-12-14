@@ -1,6 +1,6 @@
 # All the Time
 
-*Vee POV, close third. ~mid-to-late November, a few days after In His Hands. A brunch at the green-velvet place — the tenor of a thing, not the thing.*
+*Diptych. Panel one: Vee POV, close third — a brunch at the green-velvet place, the tenor of a thing, not the thing. Panel two: Randi POV, close third — the same afternoon, a chapter litter pickup at a park, then her room that night; Vee is not present.*
 
 ---
 
@@ -14,13 +14,11 @@ Vee nodded — and warmed, a little, that Randi had been thinking about her — 
 
 Randi was the first thing to come clear, before the room did: half-risen in the back booth, waving, cream coat and a top the deep red-purple of mulberries. The rest of it arrived behind her as Vee crossed the floor — the walls a green so dark they read nearly black, the beams overhead black too, the Saturday murmur coming soft and edgeless off all that velvet, and Tony Bennett somewhere up in the dark leaving his heart in San Francisco. The smell had her before the booth did: coffee and warm bread and something roasting far back in the kitchen, a smell that reached the stomach before the eyes.
 
-They hugged — the so-good-to-see-you hug they did now as greeting — and Vee slid onto the enclosed side across from her. Two mimosas stood on the cloth already, pale gold and beading.
+They hugged, and Vee slid onto the enclosed side across from her. Two mimosas stood on the cloth already, pale gold and beading.
 
 She'd left him thirty minutes ago — his Saturday was the gym, hers was this — and that was the easy division; the rest of the weekend was the happy tug-of-war, the man wanting all of her and the friend wanting her piece. The weeks in between ran gray; it was only Friday to Sunday that the color came up, saturated, almost too much, as if she stepped through a door each week and the far side had all been switched on. She didn't think of the morning as a piece of Pace given up. She thought of it the other way around: that a woman like Randi, who could be anywhere, with anyone, had set her Saturday down in a dark green room to hear the small news of Vee's life. That was the luck of it. She still couldn't get over being the one Randi picked.
 
-Randi lifted her mimosa and Vee lifted hers and they touched the rims — they always touched the rims first, some private rite neither of them had ever proposed out loud — and drank. It was cold and bright and barely there, orange and a thread of the wine under it, gone almost before it was a taste.
-
-Then the ordering, which was its own slow pleasure and half the reason to come. Randi ordered without once opening the menu, decisive, from the inside of the place — the menu a thing for other people. Vee read the right-hand column first — the prices, always the prices first — and this time didn't stop at the soup, the safe cheap thing you ordered so you could afford the chair. She let her eye climb the page, the old caution giving, and ordered the eggs Benedict, the good one, the one that cost, and felt the illicit lift of it — the daring a little easier each time.
+This time Vee didn't stop at the soup, the safe cheap thing you ordered so you could afford the chair. She let her eye climb the page, the old caution giving, and ordered the eggs Benedict, the good one, the one that cost, and felt the illicit lift of it.
 
 The waiter took the menus. Randi settled back into the corner of the booth and took Vee in all at once. "You look so *happy*," she said, a little greedy with it. "Tell me why, so I can grab some."
 
@@ -130,7 +128,13 @@ They ate. The talk went easy and elsewhere for a while, the pressure bleeding of
 
 "Just us," Randi said — and it came out softer than the plan called for, a small roughness under it, there and gone — and Vee took it for the ordinary pleasure of a plan made.
 
-The checks came in their leather folders. Vee had her card down on hers before Randi's hand could drift toward it, and she signed and tipped well and said nothing about the number.
+When the folders came Vee took both, before Randi's hand could drift toward either, stacked them, and laid her card on top.
+
+Randi looked up.
+
+"It's the least I could do," Vee said, and couldn't quite keep the grin down.
+
+Randi laughed, caught, and let her. Vee signed and tipped well and said nothing about the number.
 
 Out in the bright noon, on the walk in front of the low brick face of the place, Randi turned her into the goodbye — and this was the part Vee had come, without ever quite admitting it, to wait on all week. The hug first, long, her face in Randi's fine hair and the bitter orange of her close in. And then Randi's mouth, easy, only what they did — except that this time, when it should have ended, Vee was the one who wouldn't let it, leaning up the last half-inch after Randi as she started to draw back, taking a second of it for herself, not ready to give the morning up. She noticed it, and decided it was what she wanted, and didn't bother about it again. Randi drew back just far enough to break the kiss, and looked right into her eyes from there — close, steady, a beat past what a goodbye needed — until Vee had almost begun to feel it as strange, and then the smile came.
 
@@ -139,3 +143,49 @@ Out in the bright noon, on the walk in front of the low brick face of the place,
 Then Randi was in the low green Mercedes and Vee was crossing to the Corolla with its clean cloth seats, and that was that: one hug to carry her the whole week to the next one. She'd see Randi Monday in stats — but stats wasn't this. Stats was blue academic lighting and full of other people. This was the thing itself.
 
 She got in and sat a second and found she was smiling, and started the car, and pointed it back toward Pace, and the house in the trees, and dinner, and the long slow thing that came before dinner in that house every time, that she was already, thirty minutes out, beginning to want.
+
+---
+
+Mallory had waited for her. The van had left the house at half past twelve with everyone else in it, and Mallory had sat on the bottom stair of the foyer in her puffer coat with her phone in her lap until Randi came down dressed, and then she stood up and said, "Oh my God, look at you," as though that was what she had stayed behind to say.
+
+It was what the outfit was for. The boots were new that week, tan suede that zipped up the inside of the calf, on a lug sole that had never met mud. The jacket was khaki cotton, belted, with flapped pockets at the chest and the hips and a little stand of collar, the kind of thing a woman in an old movie wore to watch the elephants. A cream turtleneck under it. She had looked at herself in the long mirror and thought: litter. That was the joke, and the joke was the point. Anyone who wanted to say she had dressed wrong would have to say it to a woman who had so plainly dressed on purpose.
+
+The van was nosed in at the end of the row with its side door still open. Randi put the Mercedes two spaces down, where the whole field could watch it come in, and Mallory was out before the engine had quit, bouncing a little in the cold.
+
+The sisters were strung out across the grass toward the creek in a loose line, twenty of them in the house's sweatshirts, with orange bags and grabbers. Brooke came across to meet them with a clipboard held against her chest. She had on a fleece vest over a quarter-zip, both the color of wet slate, and trail shoes, and leggings that had cost what the shoes had, and across both knees there was a dark print of wet ground where she had already knelt in the leaves for something. She had not once looked down at it. Randi would have bet the car she had knelt on purpose.
+
+"There she is," Brooke said. "So glad you could make it." She said it the way she said it to everyone who came, and made a mark on the clipboard. "And you found her, sweetie."
+
+Mallory beamed.
+
+"We missed you at the nail salon this morning," Brooke said. She was looking at Randi's face, pleasantly. She did not look at her hands. "I'm sure Caroline or Kinsey would love to go with you this week, if you wanted a touch-up."
+
+She did not need to look. Randi's nails were bare and had been bare in every composite she had sat for, and inside the new boots her toes were blue. None of it had ever been an issue. It had become one in September, when her Fridays started ending at the end of a gravel road, with a man the house could not have put in a photograph. If Pace had been the right kind of man, they would have stayed nails.
+
+"I'll let them know when I'm ready," Randi said, and gave Brooke the whole of her smile.
+
+Brooke sent them down to the stretch below the footbridge and went back up the line.
+
+They took one grabber and one bag between them. Mallory held the bag open in both hands, her nails a fresh glossy pink against the orange plastic, and Randi went along the bank snapping the grabber shut on the air to get the feel of it. The first thing she found was a bottle cap, and it took her three tries.
+
+"How do you always know what to wear?" Mallory said. "I'd never have thought of that jacket. And it's so right."
+
+"Look at you, though." Randi tipped her head at the bag. "That pink. You did good this morning."
+
+Mallory turned one hand over to look at it, pleased, and then the pleasure went out of her face. "Did you hear her? She didn't even use my name."
+
+"Brooke?"
+
+"She calls everybody sweetie when she doesn't know who they are." Mallory looked down into the bag, at the bottle cap. "I've been to everything. Every single thing since my bid. And two of the girls in my pledge class stopped talking this morning when I sat down at the salon. I heard my name before they stopped."
+
+Randi went after a gum wrapper in the leaves and missed it and let it lie. "Honey. Listen to me. You have a bid. All you have to do between now and initiation is get through the semester and not get cut, and nobody gets cut who isn't somebody's problem. An officer has to know your name before she can make you one." She straightened. "Brooke not knowing your name is the best news you've had all week."
+
+Mallory considered that.
+
+"And the other thing. Let me ask you something." Randi pointed the grabber at her, gently. "Since middle school, have you ever once been in a room with twenty-five girls where a couple of them weren't talking about you?"
+
+Mallory thought about it honestly, which Randi liked her for. "No."
+
+"No. Nobody talks about a girl who doesn't matter. If they'd never talked about you, this house would never have asked you." She went back to the leaves. "So let them."
+
+Mallory laughed, surprised into it, and held the bag a little higher.

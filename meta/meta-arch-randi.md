@@ -14,9 +14,9 @@ AKA Miranda
 
 Randi is the wound that learned to walk. The wound walked out of her mouth as a single bare *Yes* in a campus pointing-game, before she had named it, before she had a plan, before she had any conscious understanding of why she had said it. The whole year is the elaboration of that one syllable.
 
-She hates Pace. She envies Vee. She is sadistic with Vee in the SATC scenes. She is also *genuinely in love with the friendship* — the SATC lunches are the most important real thing in her life, and she organizes her week around them more than around Pace, more than around the sorority. Because the lunches are the first thing in her adult life that have texture. Because they are *real,* and her body and mind now know the difference.
+She wants what Pace offers and cannot bear being seen by him. She envies Vee. She is sadistic with Vee in the SATC scenes. She is also *genuinely in love with the friendship* — the SATC lunches are the most important real thing in her life, and she organizes her week around them more than around Pace, more than around the sorority. Because the lunches are the first thing in her adult life that have texture. Because they are *real,* and her body and mind now know the difference. She lies to everyone, herself included: what she sees is more than she will say out loud ({{Four}}), and what she says is more than she admits to herself.
 
-The hate, the envy, the sadism, and the genuine like are not four separate engines. They are four faces of one wound, refracted through whichever party she is currently in proximity to. She does not see the wound at depth. But she does see, at one critical moment midway through the year, what the alternative would look like — the *nothing* of the throttled life — and she chooses against it. She is not driven into the catastrophe by a wound she cannot see. She is *walked* into it by a wound whose channel she has chosen, half-seeing. **The choosing is her dignity. The cost is her bleakness. Both are hers.**
+The fear of being seen, the envy, the sadism, and the genuine like are not four separate engines. They are four faces of one wound, refracted through whichever party she is currently in proximity to. She does not see the wound at depth. But she does see, at one critical moment midway through the year, what the alternative would look like — the *nothing* of the throttled life — and she chooses against it. She is not driven into the catastrophe by a wound she cannot see. She is *walked* into it by a wound whose channel she has chosen, half-seeing. **The choosing is her dignity. The cost is her bleakness. Both are hers.**
 
 ---
 
@@ -59,7 +59,7 @@ The bench was the original event. Pace saw past the surface she had spent twenty
 
 She begged. *Please. Please, Pace. Please.* The first and only verbal admission of the need, in real time, produced by the operation. Pace misread it as deprivation-finally-ending. It was need being created in the room. The distinction is the whole architecture.
 
-**The wound is continuously updated.** Every time Vee describes a moment with Pace at the SATC lunches — the warm room, the dress, the way he welcomed her wetness — Randi receives fresh evidence that Pace's seeing was *real* and that the failure to hold open was *Randi's.* He has done with Vee what he could not complete with Randi, because Vee had the constitutional capacity to stay open. Pace is the proof, every week, that the failure was hers. The hate compounds. Vee delivers the evidence in good faith because she does not know what it does to the friend receiving it. Randi cannot stop the operation without losing the friendship. She cannot tell anyone because the only person she could tell is the person delivering the evidence.
+**The wound is continuously updated.** Every time Vee describes a moment with Pace at the SATC lunches — the warm room, the dress, the way he welcomed her wetness — Randi receives fresh evidence that Pace's seeing was *real* and that the failure to hold open was *Randi's.* He has done with Vee what he could not complete with Randi, because Vee had the constitutional capacity to stay open. Pace is the proof, every week, that the failure was hers. The hurt compounds. Vee delivers the evidence in good faith because she does not know what it does to the friend receiving it. Randi cannot stop the operation without losing the friendship. She cannot tell anyone because the only person she could tell is the person delivering the evidence.
 
 ---
 
@@ -75,7 +75,7 @@ So the operation is **sadism on Vee and masochism on herself in one gesture** �
 
 **The volunteering keeps the bench singular.** She authors every rung, which makes each one hers and deniable — the opposite of the bench, where the need was drawn out of her unframed. She may beg again inside the disguise; she does not produce the begging-voice again. The bench stays the one time the wrapper was absent.
 
-**She plays at the edge of being seen.** The charge with Pace is being seen, and it runs all year — real kink, real games — metered by the one instrument his architecture always honors: **her consent.** She consents to a dose and no further, working the edge of the line and never over it; Pace is lit by exactly that (a woman at the edge of her own rule, by free will), so the register runs hot for both and stays wrapped. What she caps is not the kink but the **seeing**: the wrapper stays on, and the bench remains the once it came off. The cap holds out of a fear she could not name if asked; what the fear becomes is *The Hate* below.
+**She plays at the edge of being seen.** The charge with Pace is being seen, and it runs all year — real kink, real games — metered by the one instrument his architecture always honors: **her consent.** She consents to a dose and no further, working the edge of the line and never over it; Pace is lit by exactly that (a woman at the edge of her own rule, by free will), so the register runs hot for both and stays wrapped. What she caps is not the kink but the **seeing**: the wrapper stays on, and the bench remains the once it came off. The cap holds out of a fear she could not name if asked; the fear is the subject of *Pace — Wanting to Be Seen, Unable to Bear It* below.
 
 *Entry rung: `scenes/in-her-place.md` (spring; the fall Randi/Pace material relocated and grown into a full scene). High rung: the kneeling and the* sloppy seconds *line (`ignition-scalding.md`).*
 
@@ -107,15 +107,25 @@ Her attitude toward this is the load-bearing thing, and it is pure operator. She
 
 ---
 
-## The Hate — Structurally Orphaned
+## Pace — Wanting to Be Seen, Unable to Bear It
 
-Randi hates Pace for making her into a person who needs. He undid her at the level of her organizing principle. She did not consent to the transformation. He did not ask. The permission could not have been asked because the transformation requires the experience, and the experience is what the transformation is.
+*(author ruling 2026-12-13; supersedes "The Hate — Structurally Orphaned")*
 
-**The hate is the second laundering.** Toward Vee, unbearable need re-files as *want* (🔒 Need Engine). Toward Pace it cannot — he is not someone she acquires; he is the one who did it to her — so the need, and the fear of the depth that installed it, re-file as *hate.* Hate is the box that carries: you can hold it without exposing contingency, where naked need would. And its size is the tell — you do not hate what does not reach you; indifference is the mark of the un-reached. The magnitude measures how far in he got. The hate is the negative of a love she can neither hold nor admit — so she cannot even keep it clean; the thing she hates him for is the realest she has ever been.
+It is more complicated than hate. She badly wants what Pace offers and finds being seen intolerable.
 
-**The hate is therefore structurally orphaned.** Pace is too good, by every metric her world recognizes, to be a legible target of hatred. Her own apparatus's evaluation was correct; she cannot blame herself either. No protocol was violated by anyone. The wound was produced by two carefully-built apparatuses in a register where neither's protocols extended. She cannot articulate it to any standard the world or even she would accept. No one will accept her testimony if she gives it.
+**What he offers.** He makes her feel like a unique person: not a social queen, not a rich bitch, not arm candy, not a man's reward for achieving. He treats her as an equal and as someone he is glad to be with. The other men fall three ways: besotted, treating her like a queen; taking her for granted; or lacking the spark. With Pace the sex has spark and invention the others never had. It is not porn-minded, not the woman serving the man, not missionary only.
 
-The hate persists to the end — unspent because it has nowhere to discharge, private because no one would accept the account, held against a man whose excellence produced her need to hate him. But it is a charge she cannot resolve, not what sustains her. What she carries forward is in *The Future* below: the knowledge of what real is, and the seeking it condemns her to.
+**What she cannot bear.** He sees the real person under the performance, and she fears how well. She hates that she wants to be seen; the hate is turned on her own wanting, not on him. She tries to skirt the edges of being in love with him, and that does not work.
+
+**How it runs.** As fear, and as hurt about Vee. Every SATC report is fresh proof that his seeing is real, and that Vee can stay open under it.
+
+**The word is shared on purpose (author 2026-12-13).** For Randi, *seen* means known: the real person under the performance, which she fears. For Vee, *seen* means recognized, which she wants (`meta-arch-vivienne.md:69–71`). Keep the one word for both. Don't swap in "known" or "recognized."
+
+**Still structurally orphaned.** No protocol was violated by anyone. The wound came from two apparatuses working correctly where neither's protocols reached. She cannot give the account to anyone: no one would accept it, and giving it would be being seen.
+
+**It survives the novel.** The fear and the want persist to the end, unresolved and unspoken: she does not articulate them to Pace, to Vee, or to anyone. They are a charge she cannot resolve, not what sustains her. What she carries forward is in *The Future* below: the knowledge of what real is, and the seeking it condemns her to.
+
+**How she sees him** (what his own blindness and Vee's infatuation hide). He is provincial, not rude and not a rube. He is courteous, but he never learned the conventions her world runs on: the salad fork, or that you don't wrap a bride's present in red even if it's her favorite color (`meta-arch-pace.md`, *Provincial, not rude*). Not one of her beautiful boys. Frustratingly precise. Render it as her reading, never as narrator verdict. It may be partly wrong.
 
 ---
 
@@ -216,9 +226,9 @@ While Pace sleeps she unlocks his phone, finds the induction photo Vee sent him,
 
 ## The Concealment of the Sadism from Pace
 
-Randi tells Pace a sanitized version of the SATC scenes — the closeness, the increasing intimacy, not the humiliations, not the bathroom breaks. Two motives converge: protecting the project (Pace might shut it down if he saw how far it had gone); protecting her interior (admitting the sadism would expose what hates him). She would conceal if only one motive were active; both make it inevitable.
+Randi tells Pace a sanitized version of the SATC scenes — the closeness, the increasing intimacy, not the humiliations, not the bathroom breaks. Two motives converge: protecting the project (Pace might shut it down if he saw how far it had gone); protecting her interior (admitting the sadism would expose the hurt and the fear she keeps from him). She would conceal if only one motive were active; both make it inevitable.
 
-This gives her one of the rare structural positions in the novel where she has agency Pace cannot access. The hate is the one thing he has not been allowed. The concealment of the sadism is the daily, weekly *operation* of the hate.
+This gives her one of the rare structural positions in the novel where she has agency Pace cannot access. The fear is the one thing he has not been allowed to see. The concealment of the sadism is its daily, weekly *operation*.
 
 ---
 

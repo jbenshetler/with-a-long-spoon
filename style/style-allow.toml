@@ -4,6 +4,62 @@
 # Written by `na.py style --ack`; view hidden hits with `--show-suppressed`.
 
 [[ok]]
+fp   = "22d9873e78a5"
+rule = "look-at-her"
+file = "/tmp/drafts/atl-p2-beat1.md"
+text = "She did not look at her hands."
+note = "Panel two beat 1 (Randi at the park); author acked all 2026-12-13"
+
+[[ok]]
+fp   = "4c8e6c244820"
+rule = "look-at-her"
+file = "/tmp/drafts/atl-p2-beat1.md"
+text = "The van had left the house at half past twelve with everyone else in it, and Mallory had sat on the bottom stair of the foyer in her puffer coat with her phone in her lap until Randi came down dressed, and then she stood up and said, \"Oh my God, look at you,\" as though that was what she had stayed behind to say."
+note = "Panel two beat 1 (Randi at the park); author acked all 2026-12-13"
+
+[[ok]]
+fp   = "859e9df14333"
+rule = "the-way"
+file = "/tmp/drafts/atl-p2-beat1.md"
+text = "She said it the way she said it to everyone who came, and made a mark on the clipboard."
+note = "Panel two beat 1 (Randi at the park); author acked all 2026-12-13"
+
+[[ok]]
+fp   = "01158028c52f"
+rule = "there-she-is"
+file = "/tmp/drafts/atl-p2-beat1.md"
+text = "\"There she is,\" Brooke said."
+note = "Panel two beat 1 (Randi at the park); author acked all 2026-12-13"
+
+[[ok]]
+fp   = "f71149833efe"
+rule = "there-was-were"
+file = "/tmp/drafts/atl-p2-beat1.md"
+text = "She had on a fleece vest over a quarter-zip, both the color of wet slate, and trail shoes, and leggings that had cost what the shoes had, and across both knees there was a dark print of wet ground where she had already knelt in the leaves for something."
+note = "Panel two beat 1 (Randi at the park); author acked all 2026-12-13"
+
+[[ok]]
+fp   = "0ccbc321bdfb"
+rule = "whole-of"
+file = "/tmp/drafts/atl-p2-beat1.md"
+text = "\"I'll let them know when I'm ready,\" Randi said, and gave Brooke the whole of her smile."
+note = "Panel two beat 1 (Randi at the park); author acked all 2026-12-13"
+
+[[ok]]
+fp   = "0340e62cb8ca"
+rule = "filter-verbs"
+file = "/tmp/drafts/atl-p2-beat2.md"
+text = "I heard my name before they stopped.\""
+note = "Panel two beat 2 (Randi and Mallory); author acked 2026-12-13"
+
+[[ok]]
+fp   = "ff5e6b740bd6"
+rule = "look-at-her"
+file = "/tmp/drafts/atl-p2-beat2.md"
+text = "\"Look at you, though.\""
+note = "Panel two beat 2 (Randi and Mallory); author acked 2026-12-13"
+
+[[ok]]
 fp   = "e25afa1f742a"
 rule = "filter-verbs"
 file = "/tmp/ohf/gesso-2.md"
@@ -443,6 +499,13 @@ rule = "a-small"
 file = "scenes/all-the-time.md"
 text = "And when he actually—\" she made a small hopeless gesture \"—he changes it up the whole time, fast then slow then some way I don't have a word for, and he's *strong,* he can hold me anywhere he wants me, and then a minute later he's so gentle I could cry."
 note = "All the Time finalized: fixable tics recast; remainder are authorial keeps (the-way 4/5, file motif, Vee fumbles, there-was anaphora, in-voice antithesis)"
+
+[[ok]]
+fp   = "f4c21965fcad"
+rule = "a-small"
+file = "scenes/all-the-time.md"
+text = "She thought of it the other way around: that a woman like Randi, who could be anywhere, with anyone, had set her Saturday down in a dark green room to hear the small news of Vee's life."
+note = "Vee's self-ranking against Randi; reread irony against what her news is to Randi (author 2026-12-13)"
 
 [[ok]]
 fp   = "8f6a69205903"

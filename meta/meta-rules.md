@@ -97,7 +97,7 @@
 
 **What the prose must hold**
 - [ ] She is tragic, not fated — the wound presented its channel and she chose it, half-seeing
-- [ ] The hate survives the novel intact — do not let her spend it or articulate it to anyone
+- [ ] The fear of being seen survives the novel intact — do not let her resolve it or articulate it to anyone
 - [ ] The sadism and the genuine love are the same motion — do not flatten her into pure operator or sentimentalize her into victim
 - [ ] POV is outside Randi in every scene where Pace or Vee is present — assemble her interior from surface tells, never render it directly. **Containers exception:** a designated Randi-POV scene is permitted ONLY when neither Pace nor Vee is on the page; what the page may do inside her there is governed by chronology flag 15 (a warning, not a shackle — author 2026-10-12). Even inside a sanctioned container, keep the plan and the chiasmus from surfacing as narrator statement — render at experience level
 

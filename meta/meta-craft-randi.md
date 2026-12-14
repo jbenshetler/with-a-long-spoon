@@ -17,7 +17,7 @@
 - **Need, not want** — she's at ease with want; the engine is a need she can't be *seen* having.
 - **Submission to Pace is service to Vee by proxy** — effacing herself for Vee (e.g. cleaning her own night off him to hand him back ready, `in-her-place.md`); render as *position and service* — below him, under Vee — never the labeled word.
 - **`on-her-floor` is the reference scene for the sadism-love fusion** — calibrate any Randi/Vee sadism beat against it (care and cruelty in one gesture, an alibi under every step, Vee choosing every gate). Guards in *What the Prose Must Hold.*
-- **Feeling-register vocabulary → `meta-arch-eros-ladder.md`.** Randi's arc runs *only-heat (need denied) → eros* under a philos cover she progressively stops believing — a performance, never a blindfold. The tier words, the reserved `desire`/`yearning`, and the mutual-disguise contract live there; load it before rendering any Randi feeling-beat for Vee.
+- **Feeling-register vocabulary → `meta-arch-eros-ladder.md`.** Randi's arc runs *only-heat (need denied) → eros* under a philos cover she progressively stops believing — a performance, never a blindfold. Her desire for Vee is owned and, by {{Four}}, said aloud; what she cannot admit, even to herself, is love, until {{Fairytale}} (author 2026-12-13). The reserved words are Vee's track. The tier words and the mutual-disguise contract live there; load it before rendering any Randi feeling-beat for Vee.
 
 ---
 
@@ -209,7 +209,7 @@ The sadism is **present from the start, not discovered.** Do not stage it as an 
 
 **The genuine like is real.** Render her actually enjoying the lunches, actually liking Vee, actually preferring Vee's company to anyone else's. The sadism and the love coexist. Show both.
 
-**The hate is continuously updated.** Each SATC scene in which Vee glows about Pace is a fresh injury. The reader can see Randi receiving the injury and converting it into the next operation of the sadism.
+**The hurt is continuously updated.** Each SATC scene in which Vee glows about Pace is a fresh injury. The reader can see Randi receiving the injury and converting it into the next operation of the sadism.
 
 **The lunches are the most important real thing in Randi's life.** When the prose places Randi anywhere else — sorority event, in bed with Pace, in class — let the reader feel she is elsewhere. Not by stating it. By texture.
 
@@ -262,9 +262,9 @@ What still holds, unchanged:
 
 ## The Closing Image
 
-Leave her ambulant. Not destroyed. Not redeemed. Walking. Carrying the knowledge of what real is, and the hate that has nowhere to discharge. Walking into a seeking she has already chosen. The last beat of her presence in the novel should be motion into a future she has already started — not stepping into it from a stable present.
+Leave her ambulant. Not destroyed. Not redeemed. Walking. Carrying the knowledge of what real is, and a want she could not bear to have met, with nowhere to go. Walking into a seeking she has already chosen. The last beat of her presence in the novel should be motion into a future she has already started — not stepping into it from a stable present.
 
-**The keeper is the knowledge of what real is, and the seeking it condemns her to.** The hate persists to the end, but it is not what sustains her: it is unspent because it has nowhere to discharge. Do not let her spend it, do not let her articulate it to Pace, to Vee, to anyone, and do not let it carry the ending. What she walks forward on is the knowing.
+**The keeper is the knowledge of what real is, and the seeking it condemns her to.** The fear and the want persist to the end, but they are not what sustain her: they are unspent because they have nowhere to go. Do not let her resolve them, do not let her articulate them to Pace, to Vee, to anyone, and do not let them carry the ending. What she walks forward on is the knowing.
 
 ---
 
