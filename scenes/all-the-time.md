@@ -32,7 +32,7 @@ And here was the thing Vee had not planned for, driving over: that there was not
 
 Randi's mouth curved. "The amount."
 
-"We have so much sex, Randi." It came out plain and a little helpless and she laughed at it. "Like — more than I knew people did. More than I've ever. And it's not—" She hunted for it. "You know how you think a guy who wants it that much would be, like, quick. Selfish about it. It's the opposite of that. He takes *forever*. He builds the whole thing, slow, like he's got nowhere to be, until I'm—" She dropped her voice, leaned in over the soup that wouldn't come. "Until I've got the sheets in both hands before he's even really started. And then it's never just the once. We get through dinner and it's again, and sometimes again after that, and *then* we sleep."
+"We have so much sex, Randi." It came out plain and a little helpless and she laughed at it. "Like — more than I knew people did. More than I've ever. And it's not—" She hunted for it. "You know how you think a guy who wants it that much would be, like, quick. Selfish about it. It's the opposite of that. He takes *forever*. He builds the whole thing, slow, like he's got nowhere to be, until I'm—" She dropped her voice and leaned in. "Until I've got the sheets in both hands before he's even really started. And then it's never just the once. We get through dinner and it's again, and sometimes again after that, and *then* we sleep."
 
 "Twice in a night."
 
@@ -245,7 +245,7 @@ And then out on the walk in the noon light, the hug. Vee had to bend to her, she
 
 Her thumb had quickened.
 
-She had started to take her mouth away, after, the way she always did, and Vee's had come with it. Only a little way. Enough that Randi felt her decide. She had drawn back far enough to see her, and looked at her from that close, and for a second she could not find the smile at all. Then she found it. *See you soon, gorgeous.* Her breath had gone short with it.
+She had started to take her mouth away, after, as she always did, and Vee's had come with it. Only a little way. Enough that Randi felt her decide. She had drawn back far enough to see her, and looked at her from that close, and for a second she could not find the smile at all. Then she found it. *See you soon, gorgeous.* Her breath had gone short with it.
 
 And Vee had crossed the lot to the Corolla and got in and sat there a moment, and then pulled out and turned west, toward the end of a gravel road and Saturday night. Randi knew what Saturday nights were like at the end of that road.
 

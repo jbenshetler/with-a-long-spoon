@@ -508,6 +508,13 @@ text = "She thought of it the other way around: that a woman like Randi, who cou
 note = "Vee's self-ranking against Randi; reread irony against what her news is to Randi (author 2026-12-13)"
 
 [[ok]]
+fp   = "79a7f4e8d13a"
+rule = "began-to"
+file = "scenes/all-the-time.md"
+text = "She had started to take her mouth away, after, as she always did, and Vee's had come with it."
+note = "author acked 2026-12-14 (panel review, group 3)"
+
+[[ok]]
 fp   = "8f6a69205903"
 rule = "began-to"
 file = "scenes/all-the-time.md"
@@ -592,6 +599,20 @@ text = "Randi drew back just far enough to break the kiss, and looked right into
 note = "PROTECTED: pair with :105 'past what a verdict needed' — see that ack. Author ruling, line edit 2026-08-12."
 
 [[ok]]
+fp   = "d1a492561069"
+rule = "not-x-but-y"
+file = "scenes/all-the-time.md"
+text = "Not the quick hello squeeze but both arms, held, as if she meant it, and with her ear pressed there Randi had heard her heart going, fast, hard under all that softness."
+note = "author acked 2026-12-14 (All the Time panel review, group 1)"
+
+[[ok]]
+fp   = "15dbfe6dba0e"
+rule = "the-way"
+file = "scenes/all-the-time.md"
+text = "The long legs laid together, one knee a little ahead of the other, all the way down to the frosted toes."
+note = "author acked 2026-12-14 (All the Time panel review, group 1)"
+
+[[ok]]
 fp   = "25a05747c02a"
 rule = "the-way"
 file = "scenes/all-the-time.md"
@@ -632,6 +653,13 @@ rule = "the-way"
 file = "scenes/all-the-time.md"
 text = "Randi listened the way she listened, which was total, her wine forgotten, her eyes going to Vee's mouth when she talked and her hands when they moved, and Vee felt herself open under it like she always did, the best listener she'd ever had."
 note = "All the Time finalized: fixable tics recast; remainder are authorial keeps (the-way 4/5, file motif, Vee fumbles, there-was anaphora, in-voice antithesis)"
+
+[[ok]]
+fp   = "d01b8fdd2505"
+rule = "the-way"
+file = "scenes/all-the-time.md"
+text = "Not proud of her, the way you were proud of a car."
+note = "author acked 2026-12-14 (panel review, group 4)"
 
 [[ok]]
 fp   = "0dbfccdda356"
@@ -683,6 +711,13 @@ text = "There was just — all of it."
 note = "All the Time finalized: fixable tics recast; remainder are authorial keeps (the-way 4/5, file motif, Vee fumbles, there-was anaphora, in-voice antithesis)"
 
 [[ok]]
+fp   = "ca4cad9698fc"
+rule = "there-was-were"
+file = "scenes/all-the-time.md"
+text = "She had kept her ear there and listened to it, the quick hard knock of it, and pulled her in tighter, and for a moment that was all there was."
+note = "author acked 2026-12-14 (panel review, group 2)"
+
+[[ok]]
 fp   = "e24d6d00598d"
 rule = "there-was-were"
 file = "scenes/all-the-time.md"
@@ -695,6 +730,13 @@ rule = "there-was-were"
 file = "scenes/all-the-time.md"
 text = "There was no scene."
 note = "All the Time finalized: fixable tics recast; remainder are authorial keeps (the-way 4/5, file motif, Vee fumbles, there-was anaphora, in-voice antithesis)"
+
+[[ok]]
+fp   = "457063b35c06"
+rule = "unhurried"
+file = "scenes/all-the-time.md"
+text = "Vee going in without knocking, because by now she wouldn't, out of the cold and into all that heat he kept the house at, and him coming down the hall from wherever he had been, and his hands on her, and his mouth on hers, unhurried, as if he had the whole afternoon."
+note = "author acked 2026-12-14 (panel review, group 3)"
 
 [[ok]]
 fp   = "00d602e269e1"
@@ -730,6 +772,20 @@ rule = "warm"
 file = "scenes/all-the-time.md"
 text = "The hug first, long, the whole warm length of her, that bright green scent Vee had stopped trying to name folding around them both."
 note = "Author accepted 2026-07-29: 'warm length of her' — goodbye hug, load-bearing"
+
+[[ok]]
+fp   = "aff37f58c71f"
+rule = "warm"
+file = "scenes/all-the-time.md"
+text = "Her mouth would still have been warm from Randi's."
+note = "author acked 2026-12-14 (panel review, group 3)"
+
+[[ok]]
+fp   = "b4da4198efc0"
+rule = "warm"
+file = "scenes/all-the-time.md"
+text = "The gardenia, warm off her skin, and under it Vee herself."
+note = "author acked 2026-12-14 (panel review, group 2)"
 
 [[ok]]
 fp   = "c47625089f5a"
@@ -774,11 +830,25 @@ text = "I feel *looked at.* Not creepy-looked-at, not like a guy at a bar."
 note = "All the Time finalized: fixable tics recast; remainder are authorial keeps (the-way 4/5, file motif, Vee fumbles, there-was anaphora, in-voice antithesis)"
 
 [[ok]]
+fp   = "34f7d3dcdfa6"
+rule = "x-not-y"
+file = "scenes/all-the-time.md"
+text = "Panel one: Vee POV, close third — a brunch at the green-velvet place, the tenor of a thing, not the thing."
+note = "author acked 2026-12-14 (All the Time panel review, group 1)"
+
+[[ok]]
 fp   = "38b0cb21a3b5"
 rule = "x-not-y"
 file = "scenes/all-the-time.md"
 text = "She was not going to be that girl, not at this table."
 note = "All the Time finalized: fixable tics recast; remainder are authorial keeps (the-way 4/5, file motif, Vee fumbles, there-was anaphora, in-voice antithesis)"
+
+[[ok]]
+fp   = "42bc38bac490"
+rule = "x-not-y"
+file = "scenes/all-the-time.md"
+text = "She was not the queen of anything at his house, not the girl with the money, not something to walk into a room on his arm or what he had earned by doing well."
+note = "author acked 2026-12-14 (panel review, group 4)"
 
 [[ok]]
 fp   = "73ea4cb1a977"
