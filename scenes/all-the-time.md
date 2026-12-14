@@ -250,3 +250,21 @@ She had started to take her mouth away, after, the way she always did, and Vee's
 And Vee had crossed the lot to the Corolla and got in and sat there a moment, and then pulled out and turned west, toward the end of a gravel road and Saturday night. Randi knew what Saturday nights were like at the end of that road.
 
 Randi's hand went still.
+
+After a while she took her hand out from under the silk.
+
+Her hair was still up. She had forgotten it coming out of the shower, and if she slept on the knot she would wake with a crease in it. She sat up to see to it, and her eyes stung before she had her hands up, and she sat there and waited until they stopped. Then she reached back and worked the scrunchie down the length of the ponytail and off, and shook her hair out, and put the scrunchie on the nightstand. She turned off the lamp and lay back down under the duvet in the dark.
+
+In the dark she could see it anyway. The Corolla coming up the gravel a little after noon, slow over the ruts on the last stretch. The door he would have left unlocked. Vee going in without knocking, because by now she wouldn't, out of the cold and into all that heat he kept the house at, and him coming down the hall from wherever he had been, and his hands on her, and his mouth on hers, unhurried, as if he had the whole afternoon. Her mouth would still have been warm from Randi's. Randi had lit her, out on the walk, and sent her up that road with it, and he would find it there, and maybe smell the orange on her collar.
+
+He did have the whole afternoon.
+
+Not that he was anything special. He wasn't even six foot. The boys she brought to things were beautiful, actually beautiful, lacrosse and crew, boys who had to fold themselves down to kiss her and did it in front of people. Boys on their way to law school or into their fathers' firms or up to New York to make the kind of money that moved things, from families whose names meant something in the rooms she meant to be in. She could have had anyone. She had had nearly anyone.
+
+And she could see exactly what the house would see, if she ever brought him. She had never once let herself picture it, and here it came anyway, the formal: the cars pulling up to the house one after another to let the dates out, a new Porsche, the big one, and behind it a lifted truck so new the chrome still had the showroom in it, and between them, his. The beater, idling in the line as if it had come to see about the plumbing, with the whole house out on the steps in their gowns and the photographer working. And him getting out of it in a flannel shirt and his good jeans, pressed, a crease down the front of each leg he had put there himself with an iron, among boys in tuxedos they owned.
+
+She could have screamed.
+
+And the flannel wasn't even true, and she knew it. If she told him it mattered, he would go and rent the tuxedo. He had never worn one in his life. They would hand him trousers cut for the chest he had, and the legs would come out like a clown's, and the jacket would hang off his waist with room in it for a second man, and he would buy the shirt himself, because the shirt was the one thing he could buy that would fit. He would come up the steps in that, with his hair combed wet, having done every single thing right because it mattered to her, and it would still show. Every girl on the steps would see it. He would see them see it, and he would not care.
+
+She laughed once, in the dark, and it came out wrong.
