@@ -480,7 +480,7 @@ Vee's **first *authored* retell** — and it nudges Randi's territory: Randi's f
 
 ### [EVENT] End of Spring Semester
 *Wed May 5 last day of classes · Thu May 6 reading day · Fri May 7–Wed May 12 finals · Wed May 12 commencement · calendar landmark · not a scene* · slug: end-of-spring
-**Tentative** — real VT dates, adopted provisionally (see the calendar anchor's open decision; an extend-by-a-week ruling moves all four). Closes Volume Four. Commencement is Randi's — she is a senior, and the date is the outer wall of her remaining time on this campus, whether or not the page ever says so. Vee and Randi do not disperse: both stay for Dr. Marsh's summer fieldwork, so the usual end-of-year scattering is precisely what does *not* happen to them. Cassie does leave (nursing internship) — the departure {{Cassie — May}} is days ahead of.
+**Tentative** — real VT dates, adopted provisionally (see the calendar anchor's open decision; an extend-by-a-week ruling moves all four). Closes Volume Four. Commencement is not Randi's: she is a junior, like Vee, with a senior year ahead (author 2026-12-13; "senior sister" is house rank, not class year). Vee and Randi do not disperse: both stay for Dr. Marsh's summer fieldwork, so the usual end-of-year scattering is precisely what does *not* happen to them. Cassie does leave (nursing internship) — the departure {{Cassie — May}} is days ahead of.
 
 ### [VIGNETTE] Cassie — May (working title)
 *~mid-May · days before Cassie leaves for the summer nursing internship* · Unwritten · Cassandra track · slug: cassie-may · present: ?

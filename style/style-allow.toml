@@ -627,6 +627,13 @@ text = "Randi listened the way she listened, which was total, her wine forgotten
 note = "All the Time finalized: fixable tics recast; remainder are authorial keeps (the-way 4/5, file motif, Vee fumbles, there-was anaphora, in-voice antithesis)"
 
 [[ok]]
+fp   = "0dbfccdda356"
+rule = "there-was-were"
+file = "scenes/all-the-time.md"
+text = "She turned and swung her legs up onto the bed, and the slippers dropped to the rug, and there were her toes going under the duvet, blue and subversive, the polish bright in the lamplight."
+note = "R1 'there were her toes' — re-armed in author-approved edit ('blue and subversive', 2026-12-14)"
+
+[[ok]]
 fp   = "11d75bf2422c"
 rule = "there-was-were"
 file = "scenes/all-the-time.md"

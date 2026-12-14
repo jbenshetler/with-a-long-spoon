@@ -248,6 +248,8 @@ One thread of that cost is still to be developed: acting on the attraction *open
 
 **Brooke was her friend and mentor** (author ruling 2026-11-21): a year ahead, the one who brought her up in the house. The friendship broke the August before Volume One, when Randi, on Standards, would not let Sloane's drinking-in-letters post slide as she had Sloane's trouble the year before for Brooke's sake. Full entry: Brooke, `meta-arch-bible.md`.
 
+**She wants the presidency** (author 2026-12-13). Randi is a junior; Brooke graduates in May, and Randi is the obvious successor. She works her own constituency, the younger sisters and the new members who adore her, and the page never names it as a campaign: on first read it is warmth, on reread it is votes. It raises what {{Inversion}} costs her (probation, and the seat forfeit on a further violation, close the presidency too) and gives Sloane a reason beyond the grudge.
+
 ---
 
 ## The Villain-Guard — Let the Warm Love Surface (the affirmative half)

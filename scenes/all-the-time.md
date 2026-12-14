@@ -189,3 +189,64 @@ Mallory thought about it honestly, which Randi liked her for. "No."
 "No. Nobody talks about a girl who doesn't matter. If they'd never talked about you, this house would never have asked you." She went back to the leaves. "So let them."
 
 Mallory laughed, surprised into it, and held the bag a little higher.
+
+They had worked their way down nearly to the footbridge, and the bag held the bottle cap, the gum wrapper on a second try, half a paper cup and a good many leaves, when Mallory caught her sleeve.
+
+"Oh my God. Look."
+
+Up on the open grass above the creek a man stood with his hands in his coat pockets. He was old enough to be somebody's grandfather, in jeans and a brown canvas work coat gone pale along the seams, and out on the grass in front of him a young golden retriever was running with two other people's dogs, all legs, flinging himself after them and turning too wide and going over in the leaves and coming up again delighted. His coat shone. Bits of leaf and grass were stuck all down one side of it from the last time he'd gone over.
+
+That wasn't what Mallory meant. The man's coat was zipped halfway, and out of the top of it, just under his chin, peered a white Maltese, black eyes and a black button of a nose, the hair on her head drawn up into a topknot and tied with a pink ribbon. Only her head was out. The rest of her was in there with him, out of the cold. He took a hand from his pocket and put one finger under her chin and said something down to her, and she licked the finger once and went back to watching the retriever.
+
+Randi stood with the grabber hanging from her hand and smiled, and said nothing at all, and was still smiling when Mallory said they should probably go get the bottle by the bridge.
+
+They were carrying the bag back up toward the lot, Mallory swinging it, when Sloane fell in beside them. She had her grabber over her shoulder like a rifle and a bag twice as full as theirs, and she smiled down at Randi from her height, which was considerable.
+
+"Love the jacket," she said. "Very *Out of Africa*."
+
+"Thank you."
+
+"Are you still hanging out with the ginger?"
+
+Randi had been ready for it since she parked. In August Sloane had sat at the foot of the Standards table with her phone face down in front of her, and on it the picture of herself in letters with a red cup in her hand, and Randi had sat at the head and read her the rule. Sloane had not forgotten a word of it. Neither had Randi.
+
+"Every chance I get," Randi said. "You'd love her." She smiled up at her, all of it. "We should have drinks sometime."
+
+Sloane's smile went, for half a second, and came back a size too tight. Then she lengthened her stride and went on up the slope to the van. Mallory looked from one of them to the other and said nothing, and held the bag a little tighter.
+
+---
+
+Supper was sushi on trays at the long table, and she sat at the far end among the new members, with Mallory at her elbow, and was charming for an hour.
+
+By ten she had showered, and she sat on the edge of the bed in her silk pajamas with the door locked and the lamp on and her hair still up in its scrunchie from the shower, and went back over the day.
+
+*The ginger.*
+
+Her hands had gone flat on the mattress on either side of her.
+
+She looked down, a line drawn between her brows, at her feet in their shearling slippers on the rug. She sat and looked at them for a minute while it went out of her, and it went slowly.
+
+The cold got to her first. Up here the old house had never once kept its heat. She turned and swung her legs up onto the bed, and the slippers dropped to the rug, and there were her toes going under the duvet, blue and subversive, the polish bright in the lamplight. Under the covers she spread them, remembering where they had been at noon: under a table, looking for Vee's leg, twice, and finding it, and Vee looking down, and then up at her, and Randi smiling and going on with what she was saying.
+
+She lay back on the pillows and let herself have it.
+
+Miss November. Vee had sat with her thumb over the screen a second, working up to it, and then put the phone in her hand, and there she had been, all of her, laid out on her side on a man's sheets like the girl on a garage calendar: the elbow under her, the hair swept back off her face, the red mouth, one hand lying along the swell of her hip as if she were showing it off, which she was. The long legs laid together, one knee a little ahead of the other, all the way down to the frosted toes.
+
+*Showing him your toes, eh?* And Vee had gone pink to the hairline and laughed.
+
+Randi's hand had found its way under the silk. The nipple was already hard, from the room. She took her breast in her hand, small enough to cup whole, and held her palm over it until the cold went out of it and it eased, and then thumbed it slowly until it came up again, and this time it wasn't the room.
+
+*God, those legs,* she had said, because she could hardly have said the other thing across a tablecloth at noon. It wasn't the legs she had looked at. It was Vee's breasts, bare in the picture, full and pale and lying heavy one against the other with the weight of her on her side, the nipples a pink so faint the camera had barely found it. Nothing over them, nothing lifting them or pressing them together, nothing arranged. Everything Vee hid all week under loose clothes, simply there. Randi had looked as long as she dared with Vee across the table watching her look.
+
+
+But Vee kept getting up out of the picture and sitting down across the table again, in her clothes, talking, chasing the yolk around her plate with a corner of toast and making that low sound over it, pleased with everything.
+
+And then out on the walk in the noon light, the hug. Vee had to bend to her, she always did, and Randi had come up into it, and her face had gone where it always went, against the front of her, into the soft give of her breasts. The gardenia, warm off her skin, and under it Vee herself. And Vee had held on. Not the quick hello squeeze but both arms, held, as if she meant it, and with her ear pressed there Randi had heard her heart going, fast, hard under all that softness. She had kept her ear there and listened to it, the quick hard knock of it, and pulled her in tighter, and for a moment that was all there was.
+
+Her thumb had quickened.
+
+She had started to take her mouth away, after, the way she always did, and Vee's had come with it. Only a little way. Enough that Randi felt her decide. She had drawn back far enough to see her, and looked at her from that close, and for a second she could not find the smile at all. Then she found it. *See you soon, gorgeous.* Her breath had gone short with it.
+
+And Vee had crossed the lot to the Corolla and got in and sat there a moment, and then pulled out and turned west, toward the end of a gravel road and Saturday night. Randi knew what Saturday nights were like at the end of that road.
+
+Randi's hand went still.
