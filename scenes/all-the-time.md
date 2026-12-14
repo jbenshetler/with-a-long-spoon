@@ -261,10 +261,24 @@ He did have the whole afternoon.
 
 Not that he was anything special. He wasn't even six foot. The boys she brought to things were beautiful, actually beautiful, lacrosse and crew, boys who had to fold themselves down to kiss her and did it in front of people. Boys on their way to law school or into their fathers' firms or up to New York to make the kind of money that moved things, from families whose names meant something in the rooms she meant to be in. She could have had anyone. She had had nearly anyone.
 
-And she could see exactly what the house would see, if she ever brought him. She had never once let herself picture it, and here it came anyway, the formal: the cars pulling up to the house one after another to let the dates out, a new Porsche, the big one, and behind it a lifted truck so new the chrome still had the showroom in it, and between them, his. The beater, idling in the line as if it had come to see about the plumbing, with the whole house out on the steps in their gowns and the photographer working. And him getting out of it in a flannel shirt and his good jeans, pressed, a crease down the front of each leg he had put there himself with an iron, among boys in tuxedos they owned.
+She could see exactly what the house would see, if she ever brought him: the formal, every sister in the house downstairs in her gown, waiting for her date to come for her, and Randi among them in hers. The cars pulling up one after another outside the front windows, a new Porsche, the big one, and behind it a lifted truck so new the chrome still had the showroom in it, and between them, his. The beater, idling in the line as if it had come to see about the plumbing, with the photographer out on the steps and every girl at the windows watching it come. Him getting out of it in a flannel shirt and his good jeans, pressed, a crease down the front of each leg he had put there himself with an iron, among boys in tuxedos they owned.
 
 She could have screamed.
 
-And the flannel wasn't even true, and she knew it. If she told him it mattered, he would go and rent the tuxedo. He had never worn one in his life. They would hand him trousers cut for the chest he had, and the legs would come out like a clown's, and the jacket would hang off his waist with room in it for a second man, and he would buy the shirt himself, because the shirt was the one thing he could buy that would fit. He would come up the steps in that, with his hair combed wet, having done every single thing right because it mattered to her, and it would still show. Every girl on the steps would see it. He would see them see it, and he would not care.
+And the flannel wasn't even true, and she knew it. If she told him it mattered, he would go and rent the tuxedo. He had never worn one in his life. They would hand him trousers cut for the chest he had, and the legs would come out like a clown's, and the jacket would hang off his waist with room in it for a second man, and he would buy the shirt himself, the one thing that fit. He would come up the steps in that, with his hair combed wet, having done every single thing right because it mattered to her, and it would still show. Every girl at the windows would see it. He would see them see it, and he would not care.
 
 She laughed once, in the dark, and it came out wrong.
+
+He would not care. That was the whole trouble with him, and lying there she knew it was also why she kept going back up that road.
+
+He was never in a hurry with her. The boys she brought to things were in a hurry for her, and then in a hurry to be done, and then in a hurry to tell somebody. Pace took his time as if she were what he had come for and not the thing standing between him and something else. He was strong enough to put her anywhere he liked, and he did, and the same hands could go so careful she had to shut her eyes against it. She had given up trying to work out how one man was both.
+
+And he played. Nobody had ever played with her. The others wanted her on her back, grateful, or on her knees, subservient, and either way it was over when they said so. With Pace there were games she had never heard of and a few she made up herself, and they played them together, and every time they both won. He argued with her to her face and then fed her. Afterward he was glad of her. Not proud of her, the way you were proud of a car. Glad. She was not the queen of anything at his house, not the girl with the money, not something to walk into a room on his arm or what he had earned by doing well. She was only herself, and he seemed to think that was plenty.
+
+And he let her be quiet. Everywhere else she talked; it was what she was for. At his table she could sit with nothing at all to say, and he would go on with the pan, and nobody needed her to be anything.
+
+And he saw her. She had been nude with a great many men. He was the only one she had ever been naked with.
+
+But he never asked, after. He had that much grace.
+
+Damn him.

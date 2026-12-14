@@ -557,6 +557,13 @@ text = "She noticed it, and decided it was what she wanted, and didn't bother ab
 note = "All the Time finalized: fixable tics recast; remainder are authorial keeps (the-way 4/5, file motif, Vee fumbles, there-was anaphora, in-voice antithesis)"
 
 [[ok]]
+fp   = "c1662a41fd78"
+rule = "filter-verbs"
+file = "scenes/all-the-time.md"
+text = "And he saw her."
+note = "R10 'And he saw her' — author acked 2026-12-14"
+
+[[ok]]
 fp   = "df50c72e92e9"
 rule = "filter-verbs"
 file = "scenes/all-the-time.md"
@@ -660,6 +667,13 @@ rule = "there-was-were"
 file = "scenes/all-the-time.md"
 text = "And here was the thing Vee had not planned for, driving over: that there was nothing to *give*, not the way there usually was."
 note = "All the Time finalized: fixable tics recast; remainder are authorial keeps (the-way 4/5, file motif, Vee fumbles, there-was anaphora, in-voice antithesis)"
+
+[[ok]]
+fp   = "9a3b6d3e2592"
+rule = "there-was-were"
+file = "scenes/all-the-time.md"
+text = "With Pace there were games she had never heard of and a few she made up herself, and they played them together, and every time they both won."
+note = "R9 'there were games' — re-armed in author-directed edit 2026-12-14"
 
 [[ok]]
 fp   = "bbb5f32395c2"
