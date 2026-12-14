@@ -3126,6 +3126,13 @@ text = "She had watched him be unhurried with someone else since — the waiting
 note = "Pace's word, load-bearing — the regret beat turns on his slowness vs. Randi's haste (author ack 2026-11-14)"
 
 [[ok]]
+fp   = "99b4813741d4"
+rule = "held-past"
+file = "scenes/kernel.md"
+text = "Meg thought about that, a beat longer than anyone else would have."
+note = "author 2026-12-14: Meg's slower beat stands"
+
+[[ok]]
 fp   = "0b522636dc4f"
 rule = "a-small"
 file = "scenes/leave-no-trace.md"

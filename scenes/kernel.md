@@ -38,7 +38,7 @@ Vee set the basket down just inside the door, the hangers across it, and climbed
 
 In a slow stretch, with the band still playing on the tilted deck, Kayla's eyes went off the screen to the door and stopped.
 
-"Oh my God. Is that it? Is that the shirt?"
+"Oh my God. Is that it? Is that your boyfriend's shirt?"
 
 "That's the shirt."
 
@@ -100,9 +100,25 @@ By the time Jack slid away into the black water all three of them were crying, K
 
 Vee laughed, and it came out wet, and that set Kayla off worse. The credits came up over the music. Kayla reached for the tissue box and found it empty and got up, wailing, to hunt for more, and the bed came apart.
 
-Vee took up her basket. Kayla came back with a roll of toilet paper and her nose in a wad of it and hugged her one-armed around the hangers, hard.
+Vee took up her basket. Kayla came back with a roll of toilet paper and her nose in a wad of it and hugged her one-armed around the hangers, hard, and went off down the hall to her own room, honking.
 
-Meg leaned in the doorway. "Smell popcorn," she said. "Knock."
+Vee was half through the door when Meg said, "Hey. Stay a sec?"
+
+She stopped, the basket on her hip.
+
+Meg kept her voice down under the credits. "Is everything okay? Each time Kayla said *boyfriend*, you didn't look happy."
+
+Vee's throat went tight. "Yeah, I'm great. It's just..."
+
+"He hasn't said it?"
+
+Vee looked down at the flannel on top of the basket. "It's... we're new."
+
+Meg thought about that, a beat longer than anyone else would have. "Do you want him to?"
+
+Vee shifted the basket on her hip, and the hangers slid and knocked together.
+
+Meg didn't make her answer. She leaned in the doorway. "Smell popcorn," she said. "Knock."
 
 "I will."
 
