@@ -127,3 +127,9 @@ Follow-on tweak (same session): the decision paragraph was reconciled with the t
 Lines with heavy reader praise whose criticism does not rise above NOISE under the lane rules (`tools/friction_check.py`; `reviews/cold-read/SPEC.md:577`; `reviews/capture-panel/SPEC.md` rules 2–3a). Do not cut or reword without a new author ruling. Counts are approximate praise mentions across cold reads and capture gates, as of 2026-11-14.
 
 - **:121 "felt her own mouth do it from a long way off. Her body had spent itself on him and she remained unmoved."** — ~9 praise; complaints: one Google, outweighed by two Google praise: NOISE.
+
+## The midnight text: "love you, gorgeous girl 💋" (author 2026-12-14)
+
+`:145` *miss your face most though, gorgeous 💋* → *love you, gorgeous girl 💋*, matched word for word in `old-acquaintances.md:31` (the seam rule). Author: Fairytale calls for it more than anywhere, because it is where Randi admits to herself she loves Vee. It enacts `:141` ("Vee heard it one way; Randi meant it two ways… as long as the word kept its cover"): the first time she writes the word, sent as a routine sign-off. Places the line {{The Practice Room}} cut on 2026-11-29 and saved for here.
+
+- **Replaced over praise, author-ruled.** Pre-change praise check: "miss your face most though" quoted in 6 reviews of Fairytale (6 verbatim; e.g. sonnet, ergo, gemini-3.8-flash capture gates) and 6 of Old Acquaintances (5 verbatim, 1 fragment; e.g. opus-5-5, ergo, glm). Every quote praises the *function* — the one honest sentence inside the gloss, which Vee reads as friendship — and the new line keeps that function and the narration's "the one line she meant." Check this was not lost if a re-read is run. Commit `5a40bd7c`.

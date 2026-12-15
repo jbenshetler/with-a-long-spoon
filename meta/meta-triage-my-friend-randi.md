@@ -254,3 +254,7 @@ Groups R and C (verbal habits, intended callbacks), 2026-11-22/23:
 - **38:** "unremarkable now," cut (`:165`).
 - **41:** "under all those framed faces" (`:177`) kept; Brooke's "always" (`:213`) rests on it.
 - **42:** "Not like this" and the sleep advice (`:119-123`) kept. "my love" in the raccoon line (`:123`) kept: it defangs the criticism of how Vee looks.
+
+## Framed-faces rephrase (author 2026-12-14)
+
+Supersedes item **41** above. "under all those framed faces" (`:177`) repeated `broken-in.md:203` word for word; rephrased to "fifty years of sisters went on looking to the left while Vee kissed her best friend", picking up `:167` ("every one of them photographed looking slightly to the left") so the foyer stays identifiable and Brooke's "You always say goodbye under the composites" (`:213`) still rests on it. Praise check: one verbatim quote (argon capture gate, quoting the kiss sentence whole as the initiation beat, not the phrase); the triage entry was the only weight. Commit `5a40bd7c`.

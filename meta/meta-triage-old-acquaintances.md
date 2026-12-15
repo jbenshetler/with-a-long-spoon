@@ -69,3 +69,7 @@ True line-edit pass (`audits/line-edit/old-acquaintances.md`), enriched with the
 
 - **`:13` "come home to a place that no longer fit her" + "fit" ×3 (`:13`/`:15`)** — **reader-praised** (opus-4-8: "exactly rendering the childhood-room homesickness"). Author ruled: stands. The "fit" recurrence reads as a designed belonging-motif (room doesn't fit her / no answer that fits anywhere), not a tic; the praised line does real work.
 - **`:49` "the strong warm weight of them"** (echo #5 "warm weight of") — already ruled load-bearing warmth in the 2026-07-30 triage; re-confirmed here. The doubled modifier "strong warm" is the conjured bodily heaviness, not decoration. Echo-ruling #5 updated: `old-acquaintances` ruled to stand on its own merits, no quota. Author ruled: stands.
+
+## The midnight text (author 2026-12-14)
+
+`:31` now ends *love you, gorgeous girl 💋*, word-identical with `fairytale.md:145`; Vee's paragraph after it (`:33`) unchanged — she hears it one way. Praise for the old line ("miss your face most though") weighed in `meta-triage-fairytale.md`. **Left standing:** Vee's "a man she'd just met, a devastatingly handsome billionaire" (`:33`), which the text never mentions: she is projecting (author 2026-12-14). Do not re-flag.

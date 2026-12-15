@@ -62,6 +62,8 @@ import tomllib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "tools"))
+import capture_gate  # noqa: E402  (the shared gate-field parser)
 PANEL = "reviews/capture-panel"
 CONFIG = ROOT / "reviews/cold-read/ensemble-config.toml"
 METRICS = ("CAPTURE", "NEXT")
@@ -87,11 +89,10 @@ def parse_gate(text: str | None) -> dict | None:
     for k, pat in (("prose", r"prose-sha (\w+)"), ("prompt", r"prompt-sha (\w+)")):
         m = re.search(pat, text)
         out[k] = m.group(1) if m else None
+    fields = capture_gate.parse_fields(text)   # the shared gate-field parser
     for k in METRICS:
-        m = re.search(rf"^{k}: (\d+)", text, re.M)
-        out[k] = int(m.group(1)) if m else None
-    m = re.search(r"^ALMOST-STOPPED: (.*)$", text, re.M)
-    out["almost"] = m.group(1).strip() if m else ""
+        out[k] = capture_gate.score(fields.get(k))
+    out["almost"] = fields.get("ALMOST-STOPPED", "")
     return out
 
 

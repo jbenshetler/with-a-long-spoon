@@ -36,6 +36,7 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO / "tools"))
+import capture_gate  # noqa: E402  (the shared gate-field parser)
 import checkpoint_bundle  # noqa: E402
 import cold_read_config  # noqa: E402
 
@@ -56,15 +57,14 @@ class Gate:
 
     def __init__(self, model, persona, n, text):
         self.model, self.persona, self.n = model, persona, n
-        self.capture = _int(text, r"CAPTURE:\s*\**\s*(\d+)")
-        self.next_ = _int(text, r"NEXT:\s*\**\s*(\d+)")
-        self.heat = _int(text, r"HEAT:\s*\**\s*(\d+)")
-        self.romance = _int(text, r"ROMANCE:\s*\**\s*(\d+)")
-        m = re.search(r"ALMOST[- ]STOPPED:\s*(.*)", text)
-        self.almost = m.group(1).strip() if m else ""
-        m = re.search(r"WHY:\s*(.*?)(?:\n[A-Z][A-Z -]{2,}:|\Z)", text, re.S)
-        self.why = " ".join(m.group(1).split()) if m else ""
-        self.stop = bool(re.search(r"DECISION:\s*\**\s*STOP", text, re.I))
+        f = capture_gate.parse_fields(text)   # the shared gate-field parser
+        self.capture = capture_gate.score(f.get("CAPTURE"))
+        self.next_ = capture_gate.score(f.get("NEXT"))
+        self.heat = capture_gate.score(f.get("HEAT"))
+        self.romance = capture_gate.score(f.get("ROMANCE"))
+        self.almost = f.get("ALMOST-STOPPED", "")
+        self.why = " ".join(f.get("WHY", "").split())
+        self.stop = capture_gate.is_stop(f)
 
     @property
     def reader(self) -> str:
@@ -76,11 +76,6 @@ class Gate:
         if not self.almost or NONE_RE.match(self.almost):
             return False
         return not DISQUALIFY_RE.search(self.almost)
-
-
-def _int(text: str, pat: str) -> int | None:
-    m = re.search(pat, text)
-    return int(m.group(1)) if m else None
 
 
 def load(model=None, persona=None) -> list[Gate]:

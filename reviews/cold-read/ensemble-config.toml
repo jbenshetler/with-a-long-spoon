@@ -42,7 +42,7 @@ checkpoint_source = "consensus"
 # claude-opus-5-5 (author ruling 2026-11-03): REVISION READS. After a substantive
 # revision, run it on the rewritten chapter(s) (`--models claude-opus-5-5`); its
 # line-level criticism is the panel's best. Routine reads use sonnet.
-available = ["claude-opus-5-5", "gemini-4-argon", "deepseek-v4-pro-0813"]
+available = ["claude-opus-5-5", "gemini-4-argon"]
 # Enforced by cold_read_grounded.py (author ruling 2026-11-21): a review run on an
 # on-demand reader needs `--on-demand` (pass it only when the author named that model
 # for the run), a retired reader is refused, and any OpenRouter reader needs
@@ -70,7 +70,9 @@ available = ["claude-opus-5-5", "gemini-4-argon", "deepseek-v4-pro-0813"]
 # so searches cannot pick them up). `reviews/cold-read/gpt-5.5/checkpoints/` is
 # KEPT until `core` is rebuilt on gemini-4-argon: the shipped core manifests
 # (ck-ch010/050/060) still hash against it.
-retired = ["claude-opus-4-8", "claude-opus-5", "claude-sonnet-5", "gpt-5.6-terra", "qwen3.8-max-0902", "glm-5.3-flash", "claude-fable-5", "kimi-k3", "gpt-5.5"]
+# deepseek-v4-pro-0813 retired 2026-12-14 (author ruling): superseded by
+# deepseek-v4.1-flash-1214.
+retired = ["claude-opus-4-8", "claude-opus-5", "claude-sonnet-5", "gpt-5.6-terra", "qwen3.8-max-0902", "glm-5.3-flash", "claude-fable-5", "kimi-k3", "gpt-5.5", "deepseek-v4-pro-0813"]
 
 [capture]
 models = [
@@ -107,10 +109,12 @@ models = [
 # claude-fable-5-1 on demand 2026-11-21 (author ruling).
 # ergo-1.0 added 2026-12-08 (author request): on-demand trial, romance-graduate on
 # Vol 1 capture to assess read quality. Paid OpenRouter lane.
+# deepseek-v4.1-flash-1214 added 2026-12-14 (author request): on-demand, first run
+# queer-woman ch1-8. Paid OpenRouter lane. Replaces deepseek-v4-pro-0813 (retired).
 # gemini-4-neon added 2026-12-12 (author request): borrowed-history trial on Vol 3,
 # `--lane gemini-4-neon:romance-graduate --borrow-from gpt-5.6-sol`, gates under
 # gemini-4-neon-on-gpt-5.6-sol/ (SPEC "Borrowed history for new-model trials").
-available = ["muse-spark-1.3", "muse-wonder", "claude-opus-5-5", "gemini-4-carbon", "kimi-k3.1-pro", "gemini-4-hydrogen", "claude-fable-5-1", "ergo-1.0", "gemini-4-neon"]
+available = ["muse-spark-1.3", "muse-wonder", "claude-opus-5-5", "gemini-4-carbon", "kimi-k3.1-pro", "gemini-4-hydrogen", "claude-fable-5-1", "ergo-1.0", "gemini-4-neon", "deepseek-v4.1-flash-1214"]
 # THE DEFAULT LANES (author ruling 2026-11-21; supersedes the 2026-10-10 "Standing
 # TWO" persona default). A bare `capture_dag.py` run reads exactly these
 # (model:persona) pairs: every [capture].models reader as `default_persona`. Any other
@@ -354,6 +358,21 @@ can_mint_checkpoint = false
 review_effort = "low"
 review_max_output_tokens = 18000
 
+[readers."deepseek-v4.1-flash-1214"]
+vendor = "deepseek"
+provider_model = "deepseek/deepseek-v4.1-flash-1214"
+# Added 2026-12-14 (author). Author-quoted price $0.018/M in, $0.45/M out — that is
+# the cheapest OpenRouter listing (Inferact vLLM, quantization "unknown"), not one of
+# the pinned endpoints below. PINNED to the author's providers (2026-12-14):
+# InferenceNet fp8 ($0.088/$0.698), Featherless fp8 ($0.10/$0.60, 262k context),
+# Cloudflare ($0.15/$0.60, quantization "unknown"). quantizations=[] lifts the fp8/bf16
+# floor FOR THIS READER so Cloudflare is reachable; the hard pin (allow_fallbacks=false)
+# keeps the 4-bit resellers (Relace fp4) out, as with ergo-1.0.
+provider_order = ["inference-net/fp8", "featherless/fp8", "cloudflare"]
+allow_fallbacks = false
+quantizations = []
+
+# RETIRED 2026-12-14 (author ruling): superseded by deepseek-v4.1-flash-1214.
 [readers."deepseek-v4-pro-0813"]
 vendor = "deepseek"
 provider_model = "deepseek/deepseek-v4-pro-0813"

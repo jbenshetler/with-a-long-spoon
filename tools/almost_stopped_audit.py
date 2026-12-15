@@ -43,12 +43,13 @@ from __future__ import annotations
 import argparse
 import random
 import re
+import sys
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(REPO / "tools"))
+import capture_gate  # noqa: E402  (the shared gate-field parser)
 PANEL = REPO / "reviews" / "capture-panel"
-
-FIELD_RE = re.compile(r"^(DECISION|CAPTURE|NEXT|ALMOST-STOPPED|WHY)\s*:\s*(.*)$")
 
 # ---------------------------------------------------------------------------
 # CLASSIFIER DIRECTION (measured 2026-09-25, do not re-invert without remeasuring)
@@ -102,19 +103,8 @@ RESOLVED_RE = re.compile("|".join(RESOLVED_MARKERS), re.IGNORECASE)
 
 
 def parse_gate(path: Path) -> dict[str, str]:
-    """Field name -> value, folding continuation lines into the field."""
-    out: dict[str, str] = {}
-    current = ""
-    for line in path.read_text(encoding="utf-8").splitlines():
-        m = FIELD_RE.match(line)
-        if m:
-            current = m.group(1).upper()
-            out[current] = m.group(2).strip()
-        elif current and line.strip():
-            out[current] += " " + line.strip()
-        elif not line.strip():
-            current = ""
-    return out
+    """Field name -> value, via the shared gate-field parser (capture_gate.py)."""
+    return capture_gate.parse_fields(path.read_text(encoding="utf-8"))
 
 
 def is_none(value: str) -> bool:

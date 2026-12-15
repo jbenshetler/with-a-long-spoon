@@ -1,17 +1,19 @@
 # Fact audit — Kernel
 
-*model: gpt-5.6-sol · ch012 · 2026-12-09 · prose-sha ~6a6aedf7c35c*
+*model: gpt-5.6-sol · ch014 · 2026-12-14 · prose-sha ~a7767854789e*
 
 ---
 
-The chapter contradicts nothing in the fact ledger or within itself.
+No contradictions of fact found.
 
 ## NOTED (not errors)
 
-- “his flannel” is consistent with Vee treating the shirt as hers while continuing to think of it as his.
-- The freshly washed shirt smelling only of fabric softener is consistent with its recorded loss of Pace’s scent.
-- Meg’s door being two doors from Vee’s room matches the ledger.
-- The window open “at its two inches,” Cassie in the lower bunk, and the resulting cold room all match the recorded dorm layout.
-- Vee’s imagined return to Pace’s bed—his arms behind her and breath at her neck—contains no detail conflicting with the ledger or with another rendering in the chapter.
-- Kayla’s use of “your boyfriend” does not establish that Vee herself has resolved the relationship’s label; Vee neither adopts nor confirms the term.
-- Vee’s joking account of spending time in bed does not contradict the established frequency or character of her visits to Pace.
+- “his flannel” does not contradict Vee treating the shirt as hers after their trade; the ledger explicitly says she continues to think of it as his.
+- The freshly washed shirt smelling only of fabric softener is consistent with its recorded loss of Pace’s scent and precedes her request that he wear it again.
+- Meg’s room being two doors from Vee’s is consistent with the ledger.
+- Vee’s room is correctly rendered with Cassie in the lower bunk, the window open approximately two inches, and cold air despite the building’s heat.
+- Vee calling Pace her “boyfriend” socially does not contradict her private uncertainty about the relationship’s label.
+- Meg and Kayla knowing about Pace and Randi does not exceed any recorded knowledge restriction.
+- Vee saying she does not carry dirty laundry to Pace’s house does not conflict with spending many nights there or keeping toiletries in his bathroom.
+- The imagined moment in Pace’s bed—his arm over Vee’s ribs—has no competing rendering or incompatible recorded attribute.
+- No contradictory vehicle, garment, physical mark, age, room layout, presence, or knowledge claim appears in the chapter.

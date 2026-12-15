@@ -242,3 +242,14 @@ Cross-chapter copies of the Randi–Vee meal narration, ruled item by item (`aud
 
 - **:57–:63 cut** (the cooking talk, "mouth asleep" / "eating with the sound off", Randi's "He woke you up", the silence). The realization belongs in close third, in {{The New Ordinary}}, which takes "sound off". The yolk (:55) runs straight into "And it's—" (:65). {{Four}}'s relay is rebuilt on the library line (:45).
 - **Randi coins "eating with the sound off" (author 2026-12-11).** Restored as a short exchange after the yolk: Vee describes watching him cook and tasting "every single thing in it. Separately," and can't make sense of it; Randi names it; Vee: "That's it exactly." Randi shapes the image before Vee's crackers-and-meal to Pace in {{Cropped}}. {{The New Ordinary}} :57 ends on "It was nothing like the pizza she knew."
+
+## Diptych pass (author 2026-12-13/14)
+
+Panel two added (Randi POV, Vee not present): the chapter's litter pickup at a park, supper offstage, her room that night; ends on "Damn him." Panel one trimmed of template beats (commits `adbc7eb7`…`d8cd51da`).
+
+- **Panel one cuts.** The toast paragraph; the price-line ("She still reads the prices first") — cut over one ergo praise after 2026-11-28, author: "leave the prices cut." The ordering paragraph now has her climb the menu to the eggs Benedict. The check: Vee takes both folders, lays her card on top, "It's the least I could do" (Randi's {{Sorority}} line handed back).
+- **Fact audit (gpt-5.6-sol):** one contradiction, "leaned in over the soup that wouldn't come" (she had ordered the Benedict); author found it too clever by half: "She dropped her voice and leaned in."
+- **Panel two style hits** reviewed in groups of three and acked with the author; one recast ("as she always did").
+- **Capture re-read (ch39, 6 lanes incl. paid ergo):** all CONTINUE; CAPTURE improved (p=0.009, P=0.97, +0.28/lane), NEXT noise. Sonnet's almost-stop on the brunch monologue as retelling: lone Anthropic complaint, noise. Ergo's almost-stop at "you only gave him half?" is appetite.
+- **Sweeps:** orphans clean; praise check on the panel-one cuts clean; continuity pass on panel two clean (the beater is the planned misread of the truck; the one shirt that fits is intentional).
+- **Left standing:** the arrival (hosts at the door recur in {{How It's Done}} and {{One Bite}}; author kept it as the least templated beat).

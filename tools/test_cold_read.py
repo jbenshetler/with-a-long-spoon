@@ -878,7 +878,10 @@ class HarnessParsingTests(unittest.TestCase):
         self.assertEqual(augment.PANEL_MODELS, expected)
         active, _sources = qa._panel_config()
         self.assertEqual(set(active), expected)
-        self.assertIn("deepseek-v4-pro-0813", qa.discover_models(None, "read"))
+        # On-demand readers are discovered; retired ones are not (deepseek-v4-pro-0813
+        # retired 2026-12-14).
+        self.assertIn("gemini-4-argon", qa.discover_models(None, "read"))
+        self.assertNotIn("deepseek-v4-pro-0813", qa.discover_models(None, "read"))
         self.assertNotIn("claude-sonnet-5", qa.discover_models(None, "read"))
         checkpoint_models = qa.discover_models(None, "checkpoint")
         # One shared memory for the whole panel (consensus, 2026-11-02; core retired).

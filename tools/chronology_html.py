@@ -43,6 +43,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import volume_scenes  # noqa: E402  (the volume-membership authority)
 import chapter_dates  # noqa: E402  (the stable source for chapter dates)
+import capture_gate  # noqa: E402  (the shared gate-field parser)
 
 def _panel_models() -> frozenset[str]:
     # The shared loader (tomllib), not a regex: a "]" in a comment inside
@@ -589,7 +590,6 @@ def scene_review_texts(slug: str, reviews_root, scene_stamp=None, scene_commit=N
 
 
 CAPTURE_HEADER_RE = re.compile(r"(?m)^\s*\*capture-.*\*\s*$")
-GATE_DECISION_RE = re.compile(r"(?m)^DECISION:\s*(\S+)")
 _CLEAN_SHA = {}
 
 
@@ -669,9 +669,9 @@ def capture_reads(chapter_no, capture_root, scene_stamp=None, scene_commit=None,
             text = f.read_text(encoding="utf-8")
             sm = re.search(r"prose-sha ~?([0-9a-f]{12})", text.split("\n", 1)[0])
             stale = (sm.group(1) != cur_sha) if (sm and cur_sha) else (fresh is False)
-            dm = GATE_DECISION_RE.search(text)
+            dec = capture_gate.decision(capture_gate.parse_fields(text))
             kind = "default" if (model_dir.name, persona_dir.name) in defaults else "named"
-            label = (f"{model_dir.name} — {dm.group(1) if dm else '?'} · {kind} · "
+            label = (f"{model_dir.name} — {dec or '?'} · {kind} · "
                      f"{_mtime_label(f)}")
             body = _strip_capture_header(text)
             out.append((persona_dir.name, label, body, stale))

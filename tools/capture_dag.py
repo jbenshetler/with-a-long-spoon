@@ -36,6 +36,7 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO / "tools"))
 
+import capture_gate  # noqa: E402  (the shared gate-field parser)
 import checkpoint_bundle  # noqa: E402
 import authorship_audit  # noqa: E402  (run_claude, CLAUDE_PREFIX)
 import cold_read_config  # noqa: E402  (rosters + OpenRouter map — the single source)
@@ -749,7 +750,7 @@ def run_reader(model_id: str, persona: str, agent_fn, to_n: int,
                           f"prompt-sha {read_sha} · prose-sha {chapter_sha(n)}{variant_tag()} · "
                           f"{date.today().isoformat()}*", raw)
             print(f"  gate {label}", flush=True)
-        if re.search(r"DECISION:\s*STOP", gp.read_text(), re.I):
+        if capture_gate.is_stop(capture_gate.parse_fields(gp.read_text())):
             return note_stop(stopped, model_id, persona, n)
         if n % DECADE == 0:
             cp = ck_path(d, n)
@@ -790,7 +791,7 @@ def run_reader_v3(model_id: str, persona: str, agent_fn, to_n: int,
                           f"prompt-sha {read_sha} · prose-sha {chapter_sha(n)}{variant_tag()} · "
                           f"{prov} · {date.today().isoformat()}*", raw)
             print(f"  gate {label} (~{len(prompt) // 4} tokens in)", flush=True)
-        if re.search(r"DECISION:\s*STOP", gp.read_text(), re.I):
+        if capture_gate.is_stop(capture_gate.parse_fields(gp.read_text())):
             return note_stop(stopped, model_id, persona, n)
     return f"{model_id}·{persona}: through ch{to_n}"
 
