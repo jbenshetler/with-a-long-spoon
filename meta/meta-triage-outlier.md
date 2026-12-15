@@ -104,3 +104,7 @@ Edits re-fingerprinted two previously-accepted hits; all left standing, prose in
   - **The singular is too specific.** It would name one man and turn the cover into an admission. Cassie could no longer take the words as agreement (:77). It would also orphan :75 ("no *these*, no *those*, no clause to fold the plural down").
   - **Reader evidence (capture v3, ch36).** `gpt-5.6-sol`·romance-graduate read it as designed: *"came out ragged and plural because she could not yet say* my father*. She had to put him among strangers."* `claude-opus-5-5`·romance-graduate went looking for a second target: *"It's plural, and the book makes a little fuss about the plural. Is that the father and the mother?"*
   - **The opus misread is one lane and stands.** The considered alternative was to keep the word and lighten :75 so it stops pointing at the grammar. It was not taken.
+
+## The trio sentence (author 2026-12-14)
+
+`:17` "They'd been a three since September — the middle seat Vee's without discussion, the texts that assumed the other two." → "No one had to propose the three of them: the middle seat had been Vee's since September, without discussion." Structural run 2026-12-14 (vol2 C3 / vol1-2 C4): the trio read as settled friends, against `forward-and-backward.md:45` "You've never said ten words to her." The group now forms from where they sit. Kept the praised "middle seat… without discussion" (deepseek-pro authorship audit, deepseek capture); "the texts that assumed the other two" cut, over its one authorship-audit quote.

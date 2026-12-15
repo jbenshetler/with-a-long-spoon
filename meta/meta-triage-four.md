@@ -79,3 +79,8 @@ Protected after review with the author. The one complaint came from the sol quee
 
 - **:161 "she had not decided to do it and could not have stopped it, and he felt all of it happen from the inside"** — ~12 praise.
 - **:207 "he felt what it did to her go through her before she had any say in it at all"** — ~7 praise.
+
+## Daphne seed (author 2026-12-14)
+
+Added `:311`, before "He let it be hormones.": *"Daphne had lied to him like that once, the kind of lie that asks to be left alone. He had pushed on it to get closer, and he had pushed her out."* Seeds Daphne before {{The Usual}} in Pace's interior only; his not asking Randi becomes the bench lesson, and Rock's "Nobody did anything wrong" his defense. Draft (a) of three; the longer rendered ending (bars, the fight, "I can't do this anymore") was workshopped and cut down to this.
+

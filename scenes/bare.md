@@ -26,7 +26,7 @@ Randi's came at dinnertime.
 
 *brunch tomorrow has to be a no 😭 two finals monday, one tuesday, and i haven't cracked a book. flying out wednesday. january is too far, gorgeous*
 
-Vee sat with it. Wednesday, and her own exams running through Thursday, and no hour anywhere in between that belonged to either of them. Last Saturday had been the last one, then, and she hadn't known it while she was sitting in it.
+Vee sat with it. Wednesday, and her own exams running through Thursday, and no hour anywhere in between that belonged to either of them. Last Saturday had been the last one, then, the antlers and all, and she hadn't known it while she was sitting in it.
 
 *good luck!! i'll miss you so much 💛*
 

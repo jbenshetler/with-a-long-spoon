@@ -310,6 +310,8 @@ He looked down at what he could see of her: the black hair, the edge of her chee
 
 "Mm-hm." She found his forearm and pulled it in tighter around her, and then tighter again.
 
+Daphne had lied to him like that once, the kind of lie that asks to be left alone. He had pushed on it to get closer, and he had pushed her out.
+
 He let it be hormones.
 
 After a while she pushed up off his chest and put the hair back out of her face. "Go eat your breakfast," she said. "Go on. I have to get ready."

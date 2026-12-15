@@ -1768,6 +1768,132 @@ text = "They sat there until the pale became pink and the pink became gold on th
 note = "sanctioned gold-light keeper (author ruling 2026-11-05)"
 
 [[ok]]
+fp   = "0b73ae915519"
+rule = "filter-verbs"
+file = "scenes/dancer.md"
+text = "It was soft against her everywhere it touched, over her chest, down over her belly to the band of her skirt, and every time she moved, every time she laughed, it moved with her and she felt it go."
+note = "author 2026-12-15: stands (Dancer group 5)"
+
+[[ok]]
+fp   = "108b1b49f33b"
+rule = "filter-verbs"
+file = "scenes/dancer.md"
+text = "\"I didn't even know I wanted one until I saw him, and now I want one more than anything.\""
+note = "author 2026-12-15: stands (Dancer group 2)"
+
+[[ok]]
+fp   = "704ae844bf3a"
+rule = "filter-verbs"
+file = "scenes/dancer.md"
+text = "She watched Randi's eyes go where hers had gone, down to Santa's lap, the leg still up in the air, and then come back up to Vee's face, and Randi broke into a cackle."
+note = "author 2026-12-15: stands (Dancer group 6)"
+
+[[ok]]
+fp   = "ff6a456832b0"
+rule = "filter-verbs"
+file = "scenes/dancer.md"
+text = "She felt it come up in her the way it had come up on the stage on the long step, the slit opening, the room looking, and her body saying *yes, this*."
+note = "author 2026-12-15: stands (Dancer group 5)"
+
+[[ok]]
+fp   = "d22ee05fff44"
+rule = "held-past"
+file = "scenes/dancer.md"
+text = "Randi looked at her a beat longer than the moment wanted."
+note = "author 2026-12-15: stands (Dancer group 3)"
+
+[[ok]]
+fp   = "6eb4823b70c7"
+rule = "in-her-chest"
+file = "scenes/dancer.md"
+text = "She sang it badly and on purpose, low in her chest, leaning on every line like a fellow at a piano who'd had two drinks and believed in himself, one wrist on the wheel and the other hand conducting the dashboard."
+note = "author 2026-12-15: stands (Dancer group 1)"
+
+[[ok]]
+fp   = "445a893ec9cb"
+rule = "look-at-her"
+file = "scenes/dancer.md"
+text = "Randi paid before Vee could get her phone out, and didn't look at her while she did it."
+note = "author 2026-12-15: stands (Dancer group 6)"
+
+[[ok]]
+fp   = "2c91b38b419c"
+rule = "the-way"
+file = "scenes/dancer.md"
+text = "Randi in white fuzz to the hip and the pleated skirt and red legs all the way down into her little boots, the antlers tipped a degree to one side."
+note = "author 2026-12-15: stands (Dancer group 4)"
+
+[[ok]]
+fp   = "3beda8cd7ad4"
+rule = "the-way"
+file = "scenes/dancer.md"
+text = "On the way she stopped dead in front of a wall of hosiery, cardboard packets hung on pegs in every color ever made, and stood with her head on one side, considering, the bell on her antlers ticking."
+note = "author 2026-12-15: stands (Dancer group 4)"
+
+[[ok]]
+fp   = "8193d832b918"
+rule = "the-way"
+file = "scenes/dancer.md"
+text = "She felt it come up in her the way it had come up on the stage on the long step, the slit opening, the room looking, and her body saying *yes, this*."
+note = "author 2026-12-15: stands (Dancer group 5)"
+
+[[ok]]
+fp   = "99249ea03c0a"
+rule = "the-way"
+file = "scenes/dancer.md"
+text = "She'd come in a beat late the first time, laughing, and then not late at all, and by the second verse they were at it properly, Randi pleading and Vee refusing, all the way down the long hill into town with the defroster roaring and the wipers going at nothing."
+note = "author 2026-12-15: stands (Dancer group 1)"
+
+[[ok]]
+fp   = "c488ba60465c"
+rule = "the-way"
+file = "scenes/dancer.md"
+text = "The elf printed them while they stood at the little counter by the sleigh with their noses still on, Santa behind them already saying hello to a dachshund in a voice that had not quite come all the way back."
+note = "author 2026-12-15: stands (Dancer group 7)"
+
+[[ok]]
+fp   = "fc2ea3f627b8"
+rule = "the-way"
+file = "scenes/dancer.md"
+text = "\"Morning,\" Randi said, and handed him the key with two fingers, the way you'd hand someone a cherry by the stem."
+note = "author 2026-12-15: stands (Dancer group 2)"
+
+[[ok]]
+fp   = "5be12efaf7f4"
+rule = "warm"
+file = "scenes/dancer.md"
+text = "At the doors the cold hit them and Vee laughed out loud at the shock of it on her face, and Randi pulled her coat tight and said something filthy about the valet, and they stood under the big red bow and waited for the car with their shoulders pressed together for the warmth."
+note = "author 2026-12-15: stands (Dancer group 7)"
+
+[[ok]]
+fp   = "670abcb50703"
+rule = "warm"
+file = "scenes/dancer.md"
+text = "The foam nose was in there, still warm."
+note = "author 2026-12-15: stands (Dancer group 7)"
+
+[[ok]]
+fp   = "ba2bc8c5352d"
+rule = "warm"
+file = "scenes/dancer.md"
+text = "Randi in a short pleated skirt and black tights and a cropped jacket the color of good cream, with her hair down for once, glossy and black over the collar; Vee in a skirt shorter than she'd have dared in October, bare-legged, because she ran warm and the cold only made her feel it, boots, and the olive coat open over a fitted sweater she'd bought for herself and not yet worn."
+note = "author 2026-12-15: stands (Dancer group 2)"
+
+[[ok]]
+fp   = "e999b034f347"
+rule = "whole-of"
+file = "scenes/dancer.md"
+text = "The green went up her legs dark and smooth and disappeared under the hem, and the whole of her in the long mirror was white and green and red-haired and tall, a girl who had been gift-wrapped and knew it."
+note = "author 2026-12-15: stands (Dancer group 4)"
+
+[[ok]]
+fp   = "a387e6ffae51"
+rule = "x-not-y"
+file = "scenes/dancer.md"
+text = "Randi turned it down a notch, not off."
+note = "author 2026-12-15: stands (Dancer group 1)"
+
+[[ok]]
 fp   = "82132e2c9a8d"
 rule = "a-small"
 file = "scenes/dear.md"

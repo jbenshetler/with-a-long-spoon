@@ -14,7 +14,7 @@ Pick a subject that means something to you, he said. It had to have data — he 
 
 Vee wrote down *25%* and boxed it, and under it *something that means something to you,* and lost the rest of it to Randi, who had tipped her head against Vee's shoulder to murmur something unrepeatable about the boy two rows down.
 
-The groups picked themselves. No one had to propose the three of them. They'd been a three since September — the middle seat Vee's without discussion, the texts that assumed the other two.
+The groups picked themselves. No one had to propose the three of them: the middle seat had been Vee's since September, without discussion.
 
 The subject took the walk out of the building, the wait at the crosswalk, and half the coffee after.
 

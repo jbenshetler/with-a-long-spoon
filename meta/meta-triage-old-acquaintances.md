@@ -73,3 +73,7 @@ True line-edit pass (`audits/line-edit/old-acquaintances.md`), enriched with the
 ## The midnight text (author 2026-12-14)
 
 `:31` now ends *love you, gorgeous girl 💋*, word-identical with `fairytale.md:145`; Vee's paragraph after it (`:33`) unchanged — she hears it one way. Praise for the old line ("miss your face most though") weighed in `meta-triage-fairytale.md`. **Left standing:** Vee's "a man she'd just met, a devastatingly handsome billionaire" (`:33`), which the text never mentions: she is projecting (author 2026-12-14). Do not re-flag.
+
+## The ch47 replay (author 2026-12-14)
+
+`:35` cut: "She went back through the last night — the fight, if it was a fight, her mother's question in her own mouth by then, *what am I to you?* … not a word across the whole break." Readers (sonnet cold and capture, almost-stop "the same name-loop I've had for six chapters"; kimi cold) heard it as a replay of {{Believe Me}}. The three "Maybe" sentences keep the designed result: she can't settle where she stands with him (`meta-note-old-acquaintances.md:72`). Praise check clean. `:25` (waiting on Randi's reply) left standing.
