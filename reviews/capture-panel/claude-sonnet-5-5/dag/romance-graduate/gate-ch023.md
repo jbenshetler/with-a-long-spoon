@@ -1,16 +1,20 @@
-*capture-dag-v3-grounded · gate ch023 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 906a4897fb74 · dated · memory grounded: facts ck-ch020@consensus (audited, 5 non-fact sentence(s) dropped, 1 trimmed) + raw ch021..ch022 · history ch001..ch022 · ledger no seed a9a6231285b6 · 2026-11-28*
+*capture-dag-v3-grounded · gate ch023 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 906a4897fb74 · dated · memory grounded: facts ck-ch020@consensus (audited, 6 non-fact sentence(s) dropped, 1 trimmed) + raw ch021..ch022 · history ch001..ch022 · ledger no seed d346a68b18e2 · 2026-12-14*
 
-REACTION
+Okay, so she ate the food. That's what I'm still looking at.
 
-Oh, this one hurts, and it's quiet and short and I didn't skim a word. This is the first time Randi's been in the bed *as herself* in a long while. She stays down, she doesn't leave, and she talks about Vee in that undefended voice, "She got past me before I could help it." That's the truest thing she's said aloud in the whole book, and she says it to the one person who can't hear it. Pace nods along and files it as appetite. "She's so free." "I keep thinking of things to tell her." That is not a woman setting up a threesome. That's a woman in love, narrating it into a man's chest.
+Last chapter she drew one line through his stew and put the spoon down. This time she asks him to make her something, and she cleans the plate, gathers the last bits with her fork, says "lovely," and takes his hand. Pace is delighted, and I'm relieved. I also don't trust it for a second. She was never going to say what was wrong on Sunday. She's repairing it with her mouth instead, and the "Pace, darling," the second glass she doesn't need, and the hand on his wrist are all her charm turned on him. Chapter 20 told me she works in code. Tonight the code is a clean plate, and he reads it as being forgiven for something he never understood. Hasn't she said how hard it is to hurt him without trying? I felt that, and I'm fond of her for it.
 
-The turn I felt in my stomach: Pace says "You know what she does to a room... like somebody found the lamp," and Randi goes still, "the kind that takes holding." He gave her Vee, beautifully, and it cost her. And then she says "So soon?" and sleeps with him anyway. Same machine as ever.
+The part under the performance is true, and it's the best thing in the chapter. "I keep waiting to get bored of her... and it doesn't come." "She got past me before I could help it." "I keep thinking of things to tell her. Stupid things. Just to hear her laugh." That's not a lap-scene voice. That's a woman falling, saying it out loud to the man who's supposed to be her whole reason. Then Pace says "She comes in and the whole thing goes brighter, like somebody found the lamp," and she goes still. The stillness is longer than the loose after-sex kind. She says "Yeah. She is." and then she rides him. I watched it work the same way as in chapter 11. The telling gets too good, so she uses her body to shut it off. He thinks "So soon?" is a smile. I think it's an exit.
 
-The new thing is the food. She eats it all. The plate is empty, and she asks for it herself. After the stew ch19, I read that as her letting him have something. But she also asked him to cook for her, so I think she's trying to make it up to him, or to herself. "Fuck Brooke" is a nice flare, and a little brave. Is that the title, "Gone"? Gone on Vee, gone from the sorority? Both, I think.
+The thing I noticed most is what's missing. Thursday afternoon, the dress, the hung silk, the bare leg and the finger-cleaning, all of it is in the room, and Randi never asks. She doesn't say "tell me" about Thursday. She gives him Saturday, the shoes, Vee's laugh, and the older couple, and she asks about Chicago like a woman who's playing wife. I don't know whether she's protecting herself or whether Pace has quietly kept Thursday from her, the way he kept the truck, the stomach and the fitting. Both of them are editing what the other hears now. And the one thing Pace says plainly, "Somebody taught her to be ashamed of her body," is exactly right, and he doesn't hear that it applies to the woman on his chest too.
 
-Dramatic irony again: Pace says "She's ashamed. Somebody taught her" and he's right, and it's about Randi too, and he doesn't see it. And the shoes and the tab, "Randi paid" — nobody mentions it to him. Also "the strip" is still in the dress, and the induction is Thursday.
+Her sitting in his undershirt with her feet drawn up, and her saying "Fuck Brooke" into the dark, are small and real. Brooke is still the pressure outside the door, and that's the one honest sentence she's said to him in a week.
 
-It's a heat-1-to-2 chapter and a breather. No new plot, but the ache is real.
+The heat is quieter than the office or the wax. The breasts-dragging-down-him moment, then Pace's head building two women in his own bed, is the simmer, and the slow ride at the end is warm and a little sad. Fine, but I wasn't breathless. The Chicago exchange ("my grandsupervisor") is cute but sat there. Pace is still too good. Nothing new.
+
+The title is the real ache. Vee is gone over Pace, and Randi is gone over Vee, and Pace is the one in the middle who thinks it's all going well. I want the induction now, and I want to know what happens when Vee sees what's against her skin.
+
+1 a.m. text: "She cleaned her plate and said she was falling for the redhead and then rode him so he'd stop talking about her."
 
 GATE 23 — Gone
 DECISION: CONTINUE
@@ -18,13 +22,14 @@ CAPTURE: 8
 NEXT: 9
 HEAT: 2
 ROMANCE: 2
-ALMOST-STOPPED: none
-WHY: Randi finally says "She got past me before I could help it" into Pace's chest, and he hears only appetite. She stays, eats everything, and swears at Brooke. It's quiet and sad and I want the induction.
+ALMOST-STOPPED: none. The nearest was the Chicago "grandsupervisor" exchange, which was pleasant filler.
+WHY: Randi admitting she's falling for Vee, then shutting it off with sex when Pace says it back too well, is lovely and sad. The cleaned plate repairs last chapter's bowl, and I don't trust it. It's a gentler heat than the last few, but I'm racing toward the induction.
 
 LEDGER
-+ LOVE: Randi saying "She got past me before I could help it," undefended, into his chest.
-+ LOVE: Randi eating the whole plate this time, and asking him to feed her.
-+ SUSPICION: "Fuck Brooke" means Randi is turning toward Vee and away from the sorority, and Brooke will push back before the induction.
-~ F19.2 SHIFTED: Randi stayed down, ate, and was soft again, so the cracking has eased into plain longing for now.
-~ F11.2 SHIFTED: She stayed and ate, so the pulling-away fear eases, but what's pulling her now is Vee.
-~ W22.4 DEEPENED: The induction is Thursday and the strip is still in the dress.
++ SUSPICION: Randi's cleaned plate and "Pace, darling" are a performance to patch Sunday, not proof she's okay.
++ FEAR: Randi is really falling for Vee, with no idea how to hold both that and Pace, and she can't take hearing it said back to her.
++ SUSPICION: Neither of them brought up Thursday's afternoon with Vee, so Pace and Randi are both editing what the other hears.
++ WAITING: Whether Randi comes to the induction after all, and what happens when Vee finds the strip.
+~ G19.4 SHIFTED: Pace is still blind, and says Vee's shame was taught, not seeing it fits Randi too.
+~ W19.5 SHIFTED: Randi got her Sunday hurt patched with a plate and a "Fuck Brooke," but she still hasn't said it plainly.
+~ S19.2 FADED: Never mentioned again; the bench knowledge seems to be staying with her.

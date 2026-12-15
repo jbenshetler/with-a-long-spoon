@@ -1,32 +1,33 @@
-*capture-dag-v3-grounded · gate ch011 · glm-5.3 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha f069f89a5632 · dated · memory grounded: facts ck-ch010@consensus (audited, 1 non-fact sentence(s) dropped, 1 trimmed) · history ch001..ch010 · ledger no seed a9069c17692d · 2026-11-28*
+*capture-dag-v3-grounded · gate ch011 · glm-5.3 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha f069f89a5632 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 1 trimmed) · history ch001..ch010 · ledger no seed 4992d29ee907 · 2026-12-14*
 
 REACTION
 
-Okay. *Okay.* The blurb scene. The actual "in Pace's lap, making him tell her every detail" scene — and the book did it again, refused to do it the way I'd imagined, and the way it chose is worse and better.
+Okay. I have been waiting for the debrief of the hike and the book gave it to me from inside Pace's head, and I need to talk about the two worst words in this chapter: "he kept it."
 
-Because she doesn't sit in his lap and make him narrate the hike. She *fucks the narration out of him.* The tell me is inside her, riding him, her eyes on his face "not at what she held" — and he gives her Vee in sensory: gardenia and musk, chlorine under shampoo. That's not a report. That's a woman taking the other woman's body through the man's mouth while she takes the man's body onto hers. The triangle is finally running at full voltage and Vee has no idea she's in the room. The chapter even structures it that way: the sex is a device for transmission. Randi is inside Vee's perfume. And when she comes — "I want us," torn out of her — I sat up. Not "I want her." *Us.* The first unguarded word she's said in eleven chapters about the plan, and it slipped out mid-orgasm where the face can't reach. That word is doing more work than entire chapters.
+That's the whole moral architecture of this book in one sentence. She says *tell me* and he feeds her Vee's scent — gardenia and musk, the chlorine hint, which is such an intimate theft, he's selling Vee's body heat to the woman riding him — and then "Her stomach is soft," and the narrator steps in cold: *he did not say how he knew. She had given him herself, in the truck with the rain coming down, and he kept it.* So we finally get the answer to L6.2/F6.1 in the negative: he's not stockpiling Vee's confessions to spend later — he's *curating which parts get spent.* The truck unbuttoning was Vee's private yes, the hottest thing in the book, and Pace has classified it. He'll sell the perfume and the stomach but the shirt, the fourth button, the rain — that stays in the vault. It is the most ethical thing he's done and the creepiest, exactly like "it was hers" was, and I hate how much I love him for it.
 
-And he withheld the truck. "He did not say how he knew. That she had given him himself, in the truck with the rain coming down, and he kept it." THE TRUCK STAYS SECRET. The confidential channel just took its biggest shipment — the most erotic thing Vee has ever done is Pace's alone, and he kept it out of the feed while still giving Randi the sensory file she demanded. He gave her what she wanted and protected what was Vee's. Two of my open threads just collided in one sentence. This man is running his own ethics *inside* someone else's conspiracy and I don't think he fully knows he's doing it.
+And Randi — the laugh. She laughs mid-ride and *it comes out thin, not her laugh, and she kissed him before it was finished.* That's the mask machinery jamming in real time. She kissed him to swallow the wrong laugh. And then the clench, the full-body stall with her eyes shut — the book literally writes "he took it for the want... if it was something else he could not have said what" — Pace, the man who reads women like sheet music, couldn't read that. "Her stomach is soft" while she's got him inside her: she heard Vee's softness described against her own earned, worked-for tightness, and it did something to her that her body had to contain. The "I want us" — torn out of her, at his ear, mid-stroke — I don't know if she meant it as "us three" or just panicked at the word "her" inside the sex, and I don't think she does either. That's the realest thing she's said in eleven chapters and she said it with her eyes shut.
 
-But the thing that got me the worst: "the thing their bodies knew." Not tenderness — *calibration.* The same two people, the same choreography, and she still leaves. She has never left after. Not once. And he knows it's wrong — "she had come for it and got it, more than she could lie still under" — and he can't name what's underneath, which is that the face can't stay. The aftercare is where the real thing lives and the real thing can't be witnessed. He gets the shell of his doorframe and a cold chest. He eats twice. He was hungrier after than the food fixed. That last line — "He was still hungry after and made more" — is the bathroom mirror all over again, him mistaking her exit for his problem to swallow. I'm grieving for him a little and I'm terrified for her.
+Then she leaves. For the first time ever. Refuses food — there's the "I can't eat that" girl again, refusing him twice in one night — dresses fast, kisses him *warmly*, and bolts into the night with the deadbolt behind her. And the thing that got me: he eats. He's still hungry after and makes more. The book ends on a man alone eating double portions because the woman who never leaves just left, and he can't parse it. He, the professional reader of women, got the read wrong, and I think we just watched Randi's compartmentalization hit a wall. She came for the debrief-as-foreplay and got the truck withheld from her and "us" slipped out of her, and she couldn't lie still under any of it.
 
-Also — Steely Dan is gone. Blondie. He put on Blondie for a different girl's perfume to be recited over. The house changed its own soundtrack and I don't think the book did that by accident.
+Also filing: her coming *to him* this time. She walked him backward out of the kitchen with her mouth on his — she needed to run the script herself tonight, control the tempo, take him at her own inch-by-inch pace. The woman who spent the bench scene begging spent this scene administering. That's not desire's shape; that's management's shape.
 
 GATE 11 — Swim Lanes
 DECISION: CONTINUE
 CAPTURE: 9
 NEXT: 9
 HEAT: 3
-ROMANCE: 2
+ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: The lap scene finally arrived and inverted — she asks for the telling *while riding him*, the triangle running at full power through a man's mouth — and "I want us" is the first true word the face has let slip. And the truck stayed secret, which means the confidential channel is now load-bearing.
+WHY: The "Tell me" sex scene is the debrief I was owed, and it split open on schedule — the withheld truck confession, the laugh that wasn't her laugh, "I want us," and Randi leaving for the first time ever. Heat and psychological damage in the same breath, which is the only mode this book has and the only one I want.
 
 LEDGER
-+ FEAR: Randi's orgasm-word "I want us" — the first unarmored want she's ever said, and she said it during sex she immediately fled; the closer she gets to the real thing, the faster she runs from the after
-~ S6.3 DEEPENED: Pace withheld the truck — the confidential channel took its biggest shipment; he fed Randi Vee's perfume and kept the parking lot for himself
-~ F1.1 SHIFTED: Randi left after sex for the first time ever — the armor didn't crack, it converted "stay" into flight; the want is now too big for the face to lie still under
-~ W6.2 SHIFTED: The withheld truck — he kept it; whether Randi ever learns the parking lot happened is now the plan's live wire
-+ LOVE: The last image — Pace standing in his open door, then eating twice, still hungry; the loneliest kitchen scene in the book
-+ WAITING: When Randi finds out the truck happened and was kept from her — the confidential channel has a shipment she'd kill to know about
-~ S10.6 SHIFTED: The report question answered — he reported the perfume and kept the parking lot; the question now is what she does when she learns what he withheld
-~ W3.3 SHIFTED: The cost-of-yes clock is now running through Randi too — her yes cost her the ability to stay in the room afterward
++ FEAR: that Randi's "I want us" was a slip she'll have to silence — and Randi silencing things in herself is what built the mirror face
++ LOVE: Pace keeping the truck — classifying Vee's most private yes as not-for-sale
+~ L6.2 DEEPENED: the vault confirmed and specified — the perfume and the stomach are currency, the truck stays his
+~ F8.1 SHIFTED: the banking has a firewall now — some of Vee's yeses are banked, some are buried; Pace decides which, and that power is exactly F6.1
+~ W10.4 RESOLVED: the debrief happened — and the shirt never came up
+~ F5.1 DEEPENED: Randi came for the want and left because it was "more than she could lie still under" — she's not compounding anymore, she's overflowing
+~ W1.4 SHIFTED: Randi ran the plan tonight and couldn't stay in the room afterward — "figure out what to do about this" is now running HER
++ SUSPICION: the title, "Swim Lanes" — parallel tracks that never touch; Randi and Vee are both in Pace's pool and he intends to keep the lanes separate
++ WAITING: what Randi does with the night she broke pattern — and whether she tells Vee about Pace's "more or less" PhD or goes looking herself

@@ -1,36 +1,31 @@
-*capture-dag-v3-grounded · gate ch039 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 0cb3212cd748 · dated · memory grounded: facts ck-ch030@consensus (audited, 3 non-fact sentence(s) dropped, 1 trimmed) (stale) + raw ch031..ch038 · history ch001..ch038 · ledger no seed ec49745b72e9 · 2026-12-14*
+*capture-dag-v3-grounded · gate ch039 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 29ea1f88e825 · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch038 · history ch001..ch038 · ledger no seed a380dcc15206 · 2026-12-14*
 
 REACTION
 
-Oh, there it is. Randi's head, finally, after what felt like fifteen chapters of starvation, and it's worth the wait. It's also the first time the book has handed me the other side of a brunch I've watched Vee have.
+This is the chapter where the book finally turns the camera around, and it's the best thing in a while. Vee's brunch is pure dramatic irony. She gives Randi "the amount of it" and "he wants *me*, with the body attached," and I watched it land on Randi like a slap. The catch in her breath, "It doesn't," low and uneven, is the whole book in two words. Randi's "you're just finally hungry out loud" is the jacket line, and now I know what it costs her to say it so warmly.
 
-The brunch is the jacket's line made flesh: "you're just finally hungry out loud," handed back as absolution, and Vee glowing. The part that got me is Randi's slip. Vee says "he wants *me*, with the body attached," and Randi goes unfixed, shakes her head, says "It doesn't," low and uneven. That's the first time a story has landed on her like a blow instead of a meal. Then the Miss November photo, and Randi looking too long. Vee thinks she's impressing her. I wanted to put a hand over the page. And I noticed: Vee shows her the nude Pace promised never to share. It went from Pace to Randi through Vee's own thumb. His promise holds, technically, and the book knows it.
+Vee leaning up the extra half-inch at the goodbye is the turn I've been reading toward. She decided she wanted it and didn't bother about it again. Randi's face from that close, with no smile for a second, is perfect.
 
-Then the sorority half. I loved Mallory and the litter-pickup, the "she calls everybody sweetie" advice that's real kindness, and Sloane's "the ginger" landing like a slap. Randi's "We should have drinks sometime" is a threat in a smile. Brooke's nail-salon needling confirms the squeeze is on.
+The sorority half is the payoff for my Brooke fear. The nails, the toes, "the ginger" from Sloane. Her reaction to that is real. Then the bed scene is the hottest and saddest thing she's done. Her hand under the silk, the photo, her ear on Vee's heartbeat. The long run on the formal and the beater truck is excellent. She's ashamed of him and loves him for it. "He was the only one she had ever been naked with" is the line I'm keeping. "He never asked, after. Damn him." It's a gut punch.
 
-And the bed. The heat is solitary, and not just about sex: she's counting everything Pace is that her boys aren't, the playing, the glad, "He was the only one she had ever been naked with." The tux fantasy, the flannel in the line of Porsches, "She could have screamed." Her eyes sting and she waits for them to stop. "Damn him." This is the best she's been written. The wound under the polish is finally on the page, and it's love, not appetite. Real interiority, and it's heat too.
-
-Small gripes: Vee's sex-talk speech is long and a little rote after the last few brunches, and the card-grab and Anthro plan felt like checklist. The book also explains a bit ("that was the whole trouble with him"). But the Randi section made up for it.
-
-I'm scared now. She's falling, Pace doesn't know, Vee doesn't know, and "Just us" came out rough.
+Gripes: the litter-patrol scene runs long, with Mallory and the dog. The first half's tidy symmetry is slightly overexplained. And the nude photo is now in Randi's hands again, visibly, which sets up the nasty bit about his promise.
 
 GATE 39 — All the Time
 DECISION: CONTINUE
 CAPTURE: 9
-NEXT: 10
-HEAT: 2
+NEXT: 9
+HEAT: 3
 ROMANCE: 3
-ALMOST-STOPPED: "There was no scene. There was no dress, no swat, no afternoon that started one way and ended another." (Vee's long sex-talk monologue is more retelling than action)
-WHY: Randi's own head at last, with "It doesn't," the long look at the photo, and "He was the only one she had ever been naked with," is the wound I've waited sixteen chapters for. The brunch is a little talky, but the second half pays it back.
+ALMOST-STOPPED: none. The nearest was the cleanup-field stretch with the Maltese and the golden retriever.
+WHY: Seeing Vee's brunch land on Randi, then Randi alone in the dark with "the only one she had ever been naked with," is the best double-vision yet. The goodbye kiss Vee prolonged is the turn. I want Randi and Pace face to face now.
 
 LEDGER
-+ LOVE: Randi alone in the dark, listing what Pace is that no boy was, ending "Damn him."
-+ LOVE: Randi's advice to Mallory, "let them," real kindness from a hard woman.
-+ FEAR: Randi is in love with Pace, not just wanting Vee, and nobody knows. It's going to break her.
-+ FEAR: Vee showed Randi the full nude, so Pace's "never share" has already been routed around by her own hand.
-+ SUSPICION: Sloane's "the ginger" means the sorority has seen Vee and Randi together, and Randi's "drinks sometime" is a threat she'll follow through on.
-+ GRUDGE: Vee's brunch monologue retells the sex I've already seen, again.
-+ WAITING: Randi telling Pace about the nude, and the Anthro class where Vee and Randi are "just us."
-~ W11.3 DEEPENED: Randi's head finally shows what she feels about Pace, and it's more than I guessed.
-~ F35.4 DEEPENED: Randi's gaze still governs Vee. She leaned in for a longer kiss, wanting it.
-~ F38.1 SHIFTED: The nude went to Randi through Vee herself, so the fear is now Randi keeping or using it.
++ LOVE: "He was the only one she had ever been naked with." Randi alone in the dark, finally saying it to herself, then "Damn him."
++ LOVE: Randi's "you're just finally hungry out loud," with the catch in her breath when Vee says "with the body attached."
++ FEAR: Vee showed Randi the full nude Pace took, so the photo he promised never to share is now in a second person's hands, and Randi may recognize the pose.
++ FEAR: Sloane's "the ginger" and Brooke's nails and the Friday-evening gravel road mean the house is closing on Randi's secret.
++ SUSPICION: Randi lying there knows Pace "never asked, after" and thinks he has grace. She'll test it by being in the room with Vee.
+~ F2.2 DEEPENED: Brooke's nails jab and Sloane's "ginger" show the house is circling.
+~ L36.2 SHIFTED: The loved one is now said aloud only by Randi in her head, not by Pace.
+~ W37.5 SHIFTED: Randi's night with Pace is still offstage; this chapter shows her alone in her room.
+~ W38.4 SHIFTED: Randi still hasn't come to Pace's house on the page.

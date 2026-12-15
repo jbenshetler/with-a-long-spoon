@@ -1,156 +1,246 @@
 # Structural consensus — vol1
 
-*Letters: A = claude-opus-5-5, B = gemini-4-neon, C = gpt-5.6-sol, D = muse-wonder. Matcher: claude-opus-5-5. A finding is listed when two or more editors raise it. Single-editor findings are in the letters, not here. 2026-12-10.*
+*Letters: A = muse-wonder, B = claude-opus-5-5, C = gpt-5.6-sol, D = gemini-4-neon (order shuffled per bundle; no model is fixed as A); letters diagnosed from the current bundle 87874177b336. Matchers: claude-opus-5-5, gpt-5.6-sol, judging pairs of findings from different editors on the full finding (claim, evidence, question); a pair counts when both matchers call it the same complaint, or one says same and the other part-of. Groups are maximal cliques (every member judged the same complaint as every other), never chains; a pair only one matcher called the same, or both called part-of in the same direction, is put to the sign-off rather than dropped. Sign-off (claude-opus-5-5): the heading is a neutral statement of the shared complaint, and an editor is counted only if its finding signs it with a verbatim quote from its own claim or evidence, checked by code. Signed groups that share a member get one more sign-off on their union: they merge only if every member signs one shared statement, else they stay separate, marked "overlaps". Votes are shown as opus/sol. Single-editor findings are in the letters, not here. 2026-12-14.*
 
 ## Findings raised by two or more editors
 
-### C1. Events are often dramatized and then retold. The retellings to Cassie and to Meg and Kayla add little beyond recap.
-*4 editors (A, B, C, D) · severity moderate · chapters 4, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18*
+### C1. Pace decides to hide his relationship with Randi from Vee too quickly and easily, without enough inner struggle or self-examination against his own consent ethic.
+*3 editors name this (A muse-wonder, C gpt-5.6-sol, D gemini-4-neon) · severity moderate · chapters 3, 16, 19, 20, 24 · votes: A2–C4 same/same; A2–D6 same/same; C4–D6 same/same*
 
-- **A3** (claude-opus-5-5, repetition): Events are often dramatized and then retold. The retellings to Cassie and to Meg and Kayla add little beyond recap.  
-  Evidence: Ch 9 opens by retelling the Ch 8 kiss to Cassie. Ch 10 ends by retelling the hike to Cassie. Ch 12 retells it again: "told them the rest of it: the rain coming down in sheets." Ch 15 retells the fitting twice, first to Cassie ("Burgundy," she said), then to Randi. Ch 18 retells Ch 17 to Cassie, then to Randi.  
-  Question: Which retellings change something, the way Randi's extractions do, and which only replay a scene we just read?
-- **A4** (claude-opus-5-5, repetition): The Vee-and-Randi café scenes share one template, and Chapter 9 nearly re-stages Chapter 4.  
-  Evidence: Ch 4: "The high table was by the window, two stools, tall." Ch 9: "The only seats left were a high white table in the window." Each scene has the same beats: Vee reads the prices or the room, Randi opens with a dating anecdote (the lacrosse date in 9, the headboard in 15, the ex-boyfriend in 18), extracts a confession, then a goodbye hug or kiss at the curb.  
-  Question: Could one of these meals be cut or moved to a different kind of place, so each scene does a job the others don't?
-- **B1** (gemini-4-neon, repetition): The middle third relies on a repetitive multi-stage recap loop and recurring scene templates that make Vee's dates play out three or four times and stall narrative momentum.  
-  Evidence: Ch 8's dinner and first kiss are recapped to Cassie in Ch 9 Part 1, to Randi in Ch 9 Part 2, and again to Meg and Kayla in Ch 12; Ch 10's hike, flannel shirt, and siren are recapped to Cassie at the end of Ch 10, debriefed in Ch 11, and retold in Ch 12; Ch 13-14's fitting is retold beat-by-beat to Cassie in Ch 15 Part 1 and again to Randi in Ch 15 Part 2; Ch 17's night is retold to Cassie and Randi in Ch 18. Additionally, Ch 4 (Chi Latte) and Ch 9 (Smoothie Bird) repeat the same bright drink shop full of matching-leggings girls, the same high window stool ("up at the bright window like something in a display" Ch 4; "set up on a shelf" Ch 9), and the same cardigan self-consciousness, while Randi opens Ch 9, 15, and 18 with the same fabricated anecdote gambit ("Before you give me your good news, you have to hear my catastrophe" Ch 9; "So. Guess what I got up to Saturday" Ch 15; "I have to tell you my sad little story first, to clear the air" Ch 18).  
-  Question: Where can you cut or compress Vee's Cassie recaps so they don't duplicate the Randi meals, and can Ch 9's meeting with Randi move to a distinct setting with a fresher conversational opening?
-- **C1** (gpt-5.6-sol, scene-function): Chapter 15 repeats the fitting too extensively after Chapters 13–14 have already dramatized it in full.  
-  Evidence: Chapters 13–14 cover the gift, undressing, measuring, arousal, shame, Pace’s response, and Vee’s new confidence; Chapter 15 then recounts those events first to Cassie and again at length to Randi before producing new action.  
-  Question: Which single retelling contains the indispensable new change, and how much of the other can remain implicit?
-- **C2** (gpt-5.6-sol, repetition): Randi’s report-gathering encounters repeat the same social and dramatic shape closely enough to become predictable.  
-  Evidence: Each chapter places Vee with Randi in an aspirational food or drink venue, has Randi demand the latest Pace story, turns Vee’s account toward sexual confession, reassures her, and ends with increased intimacy; Chapter 15 says, “Start at the beginning and don’t you dare clean it up,” while Chapter 18 demands, “Tell me everything.”  
-  Question: Can one encounter break the established shape or force Vee to resist, mislead, or question why Randi needs these details?
-- **D1** (muse-wonder, repetition): Three chapters repeat the same debrief structure — encounter already shown, retold to Cassie, retold to Randi — and the repetition flattens momentum.  
-  Evidence: Chapter 9 fills itself with Vee narrating the dinner of Chapter 8 twice over; Chapter 15 does the same for the fitting of Chapter 14; Chapter 18 does it again for the first night of Chapter 17, in each case with Vee omitting the sexual middle for Cassie and Randi drawing it out.  
-  Question: Can one of these debrief cycles be cut or radically compressed so Randi's extraction escalates rather than recurs?
+- **A2** (muse-wonder, characterization; ch 16, 19-20, 24): Pace's decision to withhold his relationship with Randi from Vee is made once, in bed, and is never re-examined on the page, leaving his central ethical choice structurally underweighted.  
+  Evidence: In Chapter 16 Randi asks, "How are you going to tell her about us?" and, after imagining the honest dinner-table speech, Pace answers only, "I don't tell her," while still inside her; Chapters 19–20 show Randi pressing the schedule and Pace restating the principle, but no later chapter gives him a solitary or non-erotic scene weighing the withholding against the asking ethic established in Chapter 5's "May I call you?"  
+  Question: Where can Pace be seen choosing the silence at a cost to himself, so the reader reads it as a decision rather than as Randi winning an argument with her body?  
+  Signs with: “is never re-examined on the page, leaving his central ethical choice structurally underweighted”
+- **C4** (gpt-5.6-sol, characterization; ch 3, 16): Pace’s move from consent absolutist to active concealment is thematically apt but happens with too little internal resistance.  
+  Evidence: Chapter 3 states, “He knew her body's answer. He did not take it for her answer.” In chapter 16, after one erotic argument with Randi, he concludes, “I don't tell her.”  
+  Question: What emotional cost, rationalization, or failed attempt at honesty would make Pace’s abandonment of his own defining rule feel fully earned?  
+  Signs with: “happens with too little internal resistance”
+- **D6** (gemini-4-neon, stakes; ch 16, 19): Pace's decision to keep his relationship with Randi secret from Vee relies on a brief "don't spoil a gift" rationalization that skirts the real deception too easily, softening the moral tension of his consent ethic.  
+  Evidence: In Chapter 16, Pace insists "he was not going to be talked round by it; he would keep his head, and think it through," yet decides within two paragraphs that "You did not tell someone what a gift was" and tells Randi, "I don't tell her." He never confronts the fact that Vee believes Randi is an independent friend and their coffee-shop encounter was accidental—even though he later tells Randi, "She chooses it, Randi. Every step of it. Or it isn't anything." (Ch 19).  
+  Question: Is Pace genuinely blind to the contradiction between his consent ethic and staging a secret courtship, and if so, should Chapter 16 make him step visibly past the actual lie so the reader feels the weight of his self-deception?  
+  Signs with: “skirts the real deception too easily, softening the moral tension of his consent ethic”
 
-### C2. Both absences that empty the induction come from outside events, not from character choices, so the reader can see the climax being arranged.
-*3 editors (A, B, C) · severity moderate · chapters 18, 24, 25, 26*
+  Related, not counted:
+  - **B3** (claude-opus-5-5; ch 19-20): The volume's sharpest Randi–Pace conflict is dropped without being dealt with. *Matchers vs A2: different/related; C4: different/related; D6: different/related*
+  - **B6** (claude-opus-5-5; ch 5, 8, 13, 14, 24): Pace is an unbroken run of skills and kindnesses and barely changes; his one flaw, misreading Randi, never costs him anything on the page. *Matchers vs A2: related/different; C4: related/different*
 
-- **A2** (claude-opus-5-5, opening-ending): Both absences that empty the induction come from outside events, not from character choices, so the reader can see the climax being arranged.  
-  Evidence: Ch 18: "Brooke has the officers in a meeting at the house that afternoon." Ch 24: "My supervisor's baby came early." Ch 26: "Brooke called an executive board meeting for that afternoon, and I'd already missed one." Against this, Ch 23 has "Fuck Brooke," which hints Randi could have chosen otherwise.  
-  Question: Is Randi's absence a choice? If so, can the page let a careful reader see it?
-- **B8** (gemini-4-neon, stakes): Removing both Pace and Randi from Vee's induction—the one public event where their hidden relationship would collide—relies on two separate offstage scheduling coincidences that expose the plotting machinery.  
-  Evidence: Randi misses Tuesday's induction because Brooke called an unmovable officers' meeting (confirmed as genuine in Randi's own Ch 26 thought, "*Damn Brooke.*"). Pace then misses the same afternoon because "My supervisor's baby came early" on Sunday (Ch 24), sending him to Berkeley Monday through Wednesday—simultaneously preventing Pace and Randi from being in the same room with Vee and putting Pace out of town so Vee sends the photo Randi steals in Ch 26.  
-  Question: Could at least one of these absences stem from a character's deliberate choice (for instance, Randi intentionally bowing out to avoid sharing a room with Pace and Vee, or Pace deciding his presence would complicate the deception) rather than twin strokes of external timing?
-- **C4** (gpt-5.6-sol, threads): The climax clears both Pace and Randi from the induction through separate external scheduling devices, making their joint absence feel convenient.  
-  Evidence: Randi reports in Chapter 18 that “Brooke has the officers in a meeting at the house that afternoon,” while Pace announces in Chapter 24, “My supervisor’s baby came early,” requiring the Berkeley trip.  
-  Question: Could one absence arise from a consequential character choice rather than a second unavoidable appointment?
+### C2. Cassie is set up early as the one character who sees the danger clearly, but the volume never develops that role after the setup.
+*3 editors name this (A muse-wonder, B claude-opus-5-5, C gpt-5.6-sol) · severity moderate · chapters 4, 5, 9, 15, 22, 25 · votes: A6–B4 same/part-of (B4 narrower); A6–C5 same/part-of (C5 narrower); B4–C5 same/same*
 
-### C3. The danger of sorority exposure is set up heavily in Chapter 2 and never tightens.
-*3 editors (A, B, D) · severity moderate · chapters 2, 9, 15, 18, 20, 23, 25, 26*
+- **A6** (muse-wonder, secondary-cast; ch 4, 9, 15, 22, 25): Cassie is established as the one person who sees clearly and is then reduced to a framing device, so the volume loses its only unobligated witness.  
+  Evidence: Cassie's "Goodbye, Vee." in Chapter 4 and her refusal of the coffee invitation mark her as the counterweight to Randi's warmth; Chapters 9, 15 and 22 use her chiefly to receive reports, raise an eyebrow, and leave for labs or practice, and Chapter 25 gives her only the walk to the doors and the photograph.  
+  Question: What does Cassie want, apart from Vee's safety, that could put her in a scene where Vee must choose in front of her?  
+  Signs with: “Cassie is established as the one person who sees clearly and is then reduced to a framing device”
+- **B4** (claude-opus-5-5, secondary-cast; ch 4, 5, 9, 22): Cassie is introduced as the one person who sees through Randi, and that perception is dropped.  
+  Evidence: Chapter 4: "Goodbye, Vee." Chapter 5: Cassie "was watching Randi thumb at her phone, her own pencil stopped in her hand," and Pace looked at Randi "the way you'd look at somebody's great-aunt." Chapter 9: Cassie's look at Randi is "folded away." By chapter 22 she only watches Vee.  
+  Question: Is Cassie's suspicion a series thread? If so, can it advance even one step in this volume so it doesn't read as forgotten?  
+  Signs with: “Cassie is introduced as the one person who sees through Randi, and that perception is dropped”
+- **C5** (gpt-5.6-sol, threads; ch 4, 9, 22, 25): Cassie’s early recognition of danger is strongly set up but does not materially develop across the rest of the volume.  
+  Evidence: Chapter 4 emphasizes her anomalous warning, “Goodbye, Vee.” Chapter 9 again shows her watching Randi, and chapter 22 gives her a reserved eyebrow at the shoe plan; by chapter 25 she is primarily Vee’s loving witness and photographer instead of applying pressure to the threat she first perceived.  
+  Question: What additional observation or choice could advance Cassie’s suspicion without requiring this volume to resolve the larger deception?  
+  Signs with: “Cassie’s early recognition of danger is strongly set up but does not materially develop”
 
-- **A5** (claude-opus-5-5, threads): The danger of sorority exposure is set up heavily in Chapter 2 and never tightens.  
-  Evidence: Ch 2: "'Pace,' said Brooke, like she was filing it," and Sloane asks "is that the white pickup I keep seeing parked behind Hahn?" Ch 9 has Brooke's silent companion sizing Vee up, and in Ch 15 Vee panics at the curb: "had anyone seen?" After that, nothing follows.  
-  Question: Is Brooke a threat or only a scheduling device? If she is a threat, where does she close in?
-- **B6** (gemini-4-neon, secondary-cast): Brooke and the sorority Standards board are introduced in Chapter 2 with heavy surveillance stakes that go almost completely dormant for the rest of the volume.  
-  Evidence: Ch 2 gives an entire chapter to Brooke interrogating Randi in the common room, filing Pace's name ("*Pace.* That's actually his name?"), connecting him to "the white pickup I keep seeing parked behind Hahn," and probing whether Randi is in one of his math sections ("He doesn't *teach*, does he — you're in math this term, aren't you, you're not in one of his sections—"). After one sharp appearance in Ch 9, Brooke never appears onstage again in Ch 10-26, acting only as an offstage calendar excuse in Ch 18 and Ch 26 and a one-line dismissal ("Fuck Brooke.") in Ch 23.  
-  Question: If Brooke's threat is mainly a Book Two engine, should Ch 2's surveillance hooks be dialed back slightly—or should Brooke exert one more piece of onstage pressure in the second half so Chapter 2's setup pays forward?
-- **D5** (muse-wonder, threads): Brooke is built as an institutional threat but her only effect on events is scheduling, which undercuts the “Damocles” stakes the text itself names.  
-  Evidence: After the seated interrogation of Chapter 2, Brooke reappears to smile at a smoothie table in Chapter 9, and thereafter operates only through meetings — “Brooke has the officers in a meeting at the house that afternoon” (Chapter 18) — keeping Randi from the induction in Chapters 25–26.  
-  Question: What concrete thing can Brooke do, or credibly nearly do, within this volume to make the threat felt rather than cited?
+  Related, not counted:
+  - **D12** (gemini-4-neon; ch 4, 7-10, 15, 18, 22, 25): Cassie's heavily weighted farewell in Chapter 4 telegraphs an imminent friendship fracture that the rest of Volume 1 largely leaves warm and intact. *Matchers vs A6: related/related; B4: related/related; C5: related/related*
 
-### C4. Randi has no interior point of view between Chapter 6 and Chapter 20, so the volume's key turn, her want for Vee overtaking the shared plan, happens off the page and is easy to misread in Chapter 19.
-*3 editors (A, B, D) · severity moderate · chapters 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 26*
+### C3. The three Randi–Vee meals in chapters 9, 15 and 18 follow the same formula: Randi tells a story about her own bad luck with a man, then questions Vee.
+*2 editors name this (A muse-wonder, B claude-opus-5-5) · severity moderate/minor · chapters 9, 15, 18 · votes: A3–B9 part-of (B9 narrower)/part-of (B9 narrower) · overlaps C4 (shares A3)*
 
-- **A7** (claude-opus-5-5, pov): Randi has no interior point of view between Chapter 6 and Chapter 20, so the volume's key turn, her want for Vee overtaking the shared plan, happens off the page and is easy to misread in Chapter 19.  
-  Evidence: Ch 19 is told entirely through Pace: "It's selfish, Pace," and "He did not know what he had done." Her motive becomes clear only on the porch in Chapter 20 and in Chapter 23 ("I didn't think I'd like her this much").  
-  Question: Would a short Randi beat around Chapters 15-18 sharpen Chapter 19 without spoiling it?
-- **B2** (gemini-4-neon, pov): Randi is set up in Chapters 1 and 2 as a co-protagonist with an acute internal crisis, but loses her point of view for fourteen consecutive chapters, pushing her emotional transformation offstage.  
-  Evidence: Ch 1 ends on Randi's vow ("The one he had found was going back behind it, and she was not coming out again" / "she was going to have to figure out what to do about this") and Ch 2 is wholly hers; after the first half of Ch 6, Randi has no POV across Ch 7-19 or the first three-quarters of Ch 20, returning only for the midnight silk-strip scene at the end of Ch 20 and the phone hack in Ch 26. Her growing jealousy (Ch 11, 19), her emotional softening toward Vee (Ch 23), and her navigation of her Ch 1 armor are observed only from outside.  
-  Question: Would one or two concise Randi POV scenes in the middle third (for example, after Ch 11's abrupt departure or Ch 15's lunch) let readers experience her shift from defensive performance to genuine attachment and envy from inside?
-- **D4** (muse-wonder, pov): Randi, the most compelling interiority of the opening, largely disappears as a POV presence for the long middle and functions mainly as an extractor at lunches.  
-  Evidence: Chapters 1–3 give Randi's bathroom-mirror decision and the pointing game from inside; Chapters 4–18 fill themselves with Vee's courtship and retellings, with Randi present chiefly to ask questions, until her return in Chapters 19–20.  
-  Question: Can one middle chapter restore Randi's interior wanting before Chapter 19, so her confrontation doesn't arrive underprepared?
+- **A3** (muse-wonder, repetition; ch 9, 15, 18) (also in C4): Three Randi–Vee meals run the same extraction pattern, so the middle of the volume repeats a scene-shape instead of escalating it each time.  
+  Evidence: Chapters 9, 15 and 18 are each filled with Randi opening on her own disastrous date, turning the full attention on Vee, and drawing the confession further with a softened leading question; only Chapter 15 varies the outcome, when the confession is stopped mid-sentence — "You don't have to tell me." — and Chapter 18 largely replays the Chapter 15 movement from dress to underwear at greater length.  
+  Question: Which of these three meals can lose its opening movement or its interrogation, so that each recurrence changes what Randi knows or what Vee knows she has given?  
+  Signs with: “Three Randi–Vee meals run the same extraction pattern”
+- **B9** (claude-opus-5-5, repetition; ch 9, 15, 18): Each Randi–Vee meal opens the same way, with Randi telling a self-deprecating story about a man before she interrogates Vee.  
+  Evidence: "My love life is a disaster." (9); "So I let this beautiful idiot take me home." (15); "I ran into an old boyfriend on campus." (18)  
+  Question: Is the pattern doing deliberate work? If so, can the third one break it?  
+  Signs with: “Each Randi–Vee meal opens the same way, with Randi telling a self-deprecating story about a man before she interrogates Vee.”
 
-### C5. Pace piles up competences with no cost or flaw visible from Vee's side, which risks idealization. His real flaw, misreading Randi, is phrased the same way each time.
-*3 editors (A, B, D) · severity moderate · chapters 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26*
+  Related, not counted:
+  - **B1** (claude-opus-5-5; ch 9, 10, 12, 15, 18) (in C9): Nearly every Vee–Pace event is dramatized and then retold once or twice to friends, so the middle repeatedly covers ground the reader has already walked. *Matchers vs A3: related/related*
+  - **C2** (gpt-5.6-sol; ch 15, 18) (in C4): Randi’s confession-extraction scenes repeat nearly the same shape closely enough that the second loses unpredictability. *Matchers vs A3: part-of (C2 narrower)/part-of (C2 narrower); B9: related/related*
+  - **D4** (gemini-4-neon; ch 4, 9, 12, 15, 18) (in C9): Following almost every date with back-to-back debriefs and opening Randi's outings on the same template makes the middle of the volume feel procedurally patterned. *Matchers vs A3: related/part-of (A3 narrower); B9: part-of (B9 narrower)/part-of (B9 narrower)*
 
-- **A8** (claude-opus-5-5, characterization): Pace piles up competences with no cost or flaw visible from Vee's side, which risks idealization. His real flaw, misreading Randi, is phrased the same way each time.  
-  Evidence: Ch 13: "I license a patent," plus the furniture, the shirt, the dress. Ch 24: "I took the SAT for a summer program when I was fourteen." On Randi: Ch 11, "He took it for the want"; Ch 16, "he took it for appetite."  
-  Question: Where does Vee see something in Pace that she doesn't like?
-- **B7** (gemini-4-neon, characterization): Pace's habit of noticing Randi's distress or calculation and shelving it repeats with nearly identical phrasing, making an otherwise hyper-observant character feel selectively obtuse in service of the plot.  
-  Evidence: Although Pace reads microscopic shifts in Randi's posture and breath in Ch 1 and Ch 3, he repeatedly bypasses major red flags with the same verbal reflex: "and set that aside" (Ch 11), "He set that aside" and "He had seen it and he set it down." (Ch 16), "He did not know what he had done" after she calls him selfish and turns her back (Ch 19), "and he set it down." (Ch 20), and "he caught something go across her face in the dash light, there and gone, and set it down." (Ch 26).  
-  Question: Can you differentiate Pace's principled restraint (from Daphne's closed door in Ch 1) from his growing willful avoidance, and vary how his blind spot registers so it reads as a tragic flaw rather than a repeated reset button?
-- **B9** (gemini-4-neon, characterization): Pace's ability to draft, line, and hand-tailor a couture-grade bias-cut silk evening gown in ten days stretches plausibility alongside his already extraordinary list of accomplishments.  
-  Evidence: By age twenty-two, Pace is finishing a math PhD, licensing an MRI patent, competing in powerlifting, crafting hand-cut white-oak furniture and custom BDSM gear, and cooking sophisticated meals (Ch 8, 13, 19, 20, 24). Unlike his math, lifting, and woodworking, his garment-making receives only a throwaway line ("I couldn't find a shirt I liked, so I made one," Ch 13), which makes the leap to an invisible-closure, oyster-lined, bias-cut silk charmeuse gown that "looked finished, store-finished... no seam of effort showing on it anywhere" (Ch 21) feel slightly wish-fulfillment adjacent.  
-  Question: Can you briefly anchor how Pace learned real tailoring—or leave one small, human sign of handwork in the gown—so the skill sits as credibly in his character as his woodworking and lifting do?
-- **D3** (muse-wonder, characterization): Pace's stacked competences — prodigy, patent, powerlifting, furniture, dressmaking, cooking — leave him without failure or cost, which drains tension around him.  
-  Evidence: Across Chapters 5 through 25 he solves every problem presented (the integral, the blister, the dress, dinner) correctly the first time; no scene shows a misjudgment with consequences for him.  
-  Question: What is Pace bad at, or wrong about, in a way the reader is allowed to see before Chapter 16's decision?
+### C4. Randi's scenes of drawing a confession out of Vee keep following the same pattern, so the later ones lose force instead of escalating.
+*2 editors name this (A muse-wonder, C gpt-5.6-sol) · severity moderate · chapters 9, 15, 18 · votes: A3–C2 part-of (C2 narrower)/part-of (C2 narrower) · overlaps C3 (shares A3)*
 
-### C6. Chapter 12 stalls the volume's pacing by devoting a full chapter to recapping earlier dates to minor characters who never reappear, solely to deliver Pace's Saturday text invitation.
-*3 editors (B, C, D) · severity minor/moderate · chapters 12*
+- **A3** (muse-wonder, repetition; ch 9, 15, 18) (also in C3): Three Randi–Vee meals run the same extraction pattern, so the middle of the volume repeats a scene-shape instead of escalating it each time.  
+  Evidence: Chapters 9, 15 and 18 are each filled with Randi opening on her own disastrous date, turning the full attention on Vee, and drawing the confession further with a softened leading question; only Chapter 15 varies the outcome, when the confession is stopped mid-sentence — "You don't have to tell me." — and Chapter 18 largely replays the Chapter 15 movement from dress to underwear at greater length.  
+  Question: Which of these three meals can lose its opening movement or its interrogation, so that each recurrence changes what Randi knows or what Vee knows she has given?  
+  Signs with: “Three Randi–Vee meals run the same extraction pattern”
+- **C2** (gpt-5.6-sol, repetition; ch 15, 18): Randi’s confession-extraction scenes repeat nearly the same shape closely enough that the second loses unpredictability.  
+  Evidence: In chapter 15 Randi says, “Start at the beginning. He measured you himself?” In chapter 18 she again supplies a disappointing sexual story and demands, “Give me something to live on. Be cruel. Tell me everything.” Both scenes move from Vee’s edited account through Randi’s guided sexual questioning to increased physical intimacy.  
+  Question: Can one encounter produce its escalation through a different social situation, conflict, or reversal rather than another intimate meal and interrogation?  
+  Signs with: “Randi’s confession-extraction scenes repeat nearly the same shape”
 
-- **B5** (gemini-4-neon, scene-function): Chapter 12 stalls the volume's pacing by devoting a full chapter to recapping earlier dates to minor characters who never reappear, solely to deliver Pace's Saturday text invitation.  
-  Evidence: In Ch 12, Vee eats with Meg and Kayla while Theo waves across the dining hall, and retells Pace's background (Ch 8), the hike, flannel shirt, and police siren (Ch 10), and the first kiss (Ch 8). The chapter's sole new plot development is Pace's text ("would you come to my house Saturday. Two o'clock."). Kayla and Theo appear in no other chapter, and Meg never reappears after Ch 12.  
-  Question: Could Pace's Saturday invitation move into the opening of Ch 13 (or a brief Cassie beat), or if you want Vee's wider social world represented, could Meg and Kayla reappear at the induction in Ch 25 to justify the real estate?
-- **C6** (gpt-5.6-sol, secondary-cast): Meg and Kayla are introduced with enough personality to imply an ongoing social circle but disappear after serving the house-invitation conversation.  
-  Evidence: Chapter 12 gives both women distinct voices, histories, and reactions to Pace; neither participates in the dress, induction, or Vee’s subsequent emotional life.  
-  Question: Are they intended as recurring friends, or should their introduction carry less apparent weight?
-- **D7** (muse-wonder, secondary-cast): Kayla and Meg are introduced with energy and specificity, then dropped entirely.  
-  Evidence: Chapter 12 gives them a full dinner-table scene, names, habits, and the “shirt” story; Chapters 13–26 fill themselves with Cassie, Randi, and Pace, and neither woman reappears or is mentioned.  
-  Question: Are Kayla and Meg series furniture to seed, or can one beat later keep Vee's dorm world populated?
+  Related, not counted:
+  - **B1** (claude-opus-5-5; ch 9, 10, 12, 15, 18) (in C9): Nearly every Vee–Pace event is dramatized and then retold once or twice to friends, so the middle repeatedly covers ground the reader has already walked. *Matchers vs A3: related/related; C2: related/related*
+  - **B9** (claude-opus-5-5; ch 9, 15, 18) (in C3): Each Randi–Vee meal opens the same way, with Randi telling a self-deprecating story about a man before she interrogates Vee. *Matchers vs A3: part-of (B9 narrower)/part-of (B9 narrower); C2: related/related*
+  - **D4** (gemini-4-neon; ch 4, 9, 12, 15, 18) (in C9): Following almost every date with back-to-back debriefs and opening Randi's outings on the same template makes the middle of the volume feel procedurally patterned. *Matchers vs A3: related/part-of (A3 narrower); C2: related/part-of (C2 narrower)*
 
-### C7. Small continuity and plausibility slips.
-*2 editors (A, B) · severity minor/moderate · chapters 3, 15, 19, 22, 23, 25*
+### C5. Chapter 24 stops for a long fireside exchange of backstory that slows the story's momentum just before the induction climax.
+*2 editors name this (A muse-wonder, D gemini-4-neon) · severity moderate · chapters 22, 24 · votes: A5–D7 part-of (D7 narrower)/part-of (D7 narrower)*
 
-- **A11** (claude-opus-5-5, other): Small continuity and plausibility slips.  
-  Evidence: Randi's sorority years conflict: Ch 3 has "three years of whatever sorority actually taught," Ch 22 has "four years of never being the one they waited on." Ch 15 says "seventeen days," but Sept 17 to Oct 3 is sixteen. Ch 25 says "The flight cost more than they had," but the parents are in Ohio, which is a drive from Blacksburg.  
-  Question: Are these deliberate?
-- **B4** (gemini-4-neon, other): Two direct continuity contradictions in the back half—Randi's accusation about Pace's weekends in Chapter 19 and her retelling of the shoe-store gag in Chapter 23—clash with events established on the page.  
-  Evidence: On Sunday, October 11 (Ch 19), Randi tells Pace, "You've got her Friday to Sunday" and "You've got her all weekend, every weekend," and Pace absorbs the charge without question, even though Vee has stayed over only once (Friday night Oct 9 to Saturday morning Oct 10, Ch 17-18) and Randi herself spent Sunday Oct 4 (Ch 15) and Sunday morning Oct 11 (Ch 18) with Vee. In Ch 22, Vee sets a giant shoe in front of Randi ("set it down in front of her without a word") and has "a little flush, there and gone" when an older couple looks; in the very next chapter (Ch 23), Randi tells Pace "she finds this canoe of a shoe and gets it *on* and does the whole bigfoot for me" and "She went so red I thought she'd go up. Hand over her mouth," with no indication that Randi is fabricating.  
-  Question: Are these holdovers from earlier drafts of Chapters 17-22, and can you adjust Ch 19's accusation to fit the actual calendar and bring Ch 22 and Ch 23's shoe-store beats into alignment?
+- **A5** (muse-wonder, pacing; ch 22, 24): Two late chapters stall the approach to the induction — one with a shopping set-piece that outlasts its turn, one with a fireside biography dump.  
+  Evidence: Chapter 22 spends its bulk on stats-class banter, two shoe shops, a size joke and a secret payment to arrive at the heels; Chapter 24, the last chapter before the induction, fills its pages with cumin, casseroles, Pace's mother and father, the name Peter, college at fifteen, Daphne, lifting and the scar, none of which alters what Vee does in Chapter 25.  
+  Question: Which of Chapter 24's five revelations does this volume need, and which are Book Two material currently borrowing climax-time?  
+  Signs with: “one with a fireside biography dump”
+- **D7** (gemini-4-neon, pacing; ch 24): Chapter 24 packs nearly all of Vee's and Pace's backstories into a single late fireside conversation, slowing pre-climax momentum and moving past the hurt of Pace missing the induction too quickly.  
+  Evidence: After Pace tells Vee he must fly to Berkeley and miss her induction ("The idea of Pace's face missing from the audience as she walked the stage left her hollow," Ch 24), the chapter pivots almost immediately into a comprehensive biographical exchange covering Vee's Ohio food, church, parents, brother, name, and fifteen-year-old boyfriend, followed by Pace's parents, real name ("My real name is Peter," he said), age ("Twenty-two"), college at fifteen, seventh-grade hallway punishment, three math metaphors, Daphne, powerlifting origin, and thigh scar.  
+  Question: Which pieces of Vee's family background and Pace's prodigy/lifting history could be threaded naturally into earlier dates (Chapters 8, 10, or 13) so Chapter 24 can stay tighter and more emotionally concentrated on the missed induction, Daphne, and the scar?  
+  Signs with: “slowing pre-climax momentum and moving”
 
-### C8. Several chapters dated to one day run into a later day under the same date line.
-*2 editors (A, B) · severity minor · chapters 1, 9, 15, 18, 22*
+  Related, not counted:
+  - **A9** (muse-wonder; ch 24): The scar, Daphne and Pace's real name are all introduced inside one late conversation and none is taken up again, crowding the volume's close with unopened doors. *Matchers vs D7: related/related*
+  - **B7** (claude-opus-5-5; ch 21-24): The four chapters before the climax are warm and low in tension, and the only friction is the late news of Pace's absence. *Matchers vs A5: related/part-of (A5 narrower); D7: related/part-of (D7 narrower)*
+  - **B12** (claude-opus-5-5; ch 1, 24): The two accounts of Daphne conflict, and the volume doesn't signal whether that is deliberate. *Matchers vs D7: different/related*
 
-- **A10** (claude-opus-5-5, time): Several chapters dated to one day run into a later day under the same date line.  
-  Evidence: Ch 9 (Sept 19) has "Six days later." Ch 15 (Oct 3) has "The next day, the Mercedes was at the curb." Ch 18 (Oct 10) has "Sunday's bistro." Ch 22 (Oct 16) has "On Saturday the Mercedes sat in the bypass lot."  
-  Question: Should these be split, or given a second date line?
-- **B14** (gemini-4-neon, time): Several chapters cross into later days—including a six-day jump in Chapter 9—under a single date header, and sorority chapter night shifts slightly between Chapter 1 and Chapter 9.  
-  Evidence: Ch 9 opens under *Saturday, September 19* before jumping "Six days later" to Friday, September 25; Ch 15 (*Saturday, October 3*), Ch 18 (*Saturday, October 10*), and Ch 22 (*Friday, October 16*) each cross into the next day without an updated date line. Separately, on Friday, September 4 (Ch 1), Randi says "I left right after chapter dinner," whereas in Ch 9 Brooke says "We missed you Thursday" and Randi clarifies "Thursday's chapter."  
-  Question: Would adding date sub-headers after multi-day breaks keep your impressively tight chronology effortless to track, and should Friday's "chapter dinner" align with Thursday's chapter?
+### C6. Brooke and the sorority are set up as a threat to Randi, but she ends up as nothing more than a scheduling obstacle and the threat never escalates into anything that happens on the page.
+*2 editors name this (A muse-wonder, B claude-opus-5-5) · severity moderate · chapters 2, 9, 18, 23, 25, 26 · votes: A7–B5 same/same*
+
+- **A7** (muse-wonder, secondary-cast; ch 2, 9, 18, 25-26): Brooke is built as the institutional power over Randi but operates only as an offstage scheduling obstacle, so the sorority threat never becomes an event.  
+  Evidence: Chapter 2 gives Brooke the seated interrogation that stops Randi in her own common room; after that she appears as the meeting that keeps Randi from the induction in Chapters 18 and 25, is cursed in Chapter 26 — Vee's absence from that room is blamed on her — but never again shares a scene with Vee or confronts Randi on the page.  
+  Question: Is Brooke a character or a calendar, and if a character, where does she act on someone in this volume rather than merely convene?  
+  Signs with: “operates only as an offstage scheduling obstacle, so the sorority threat never becomes an event”
+- **B5** (claude-opus-5-5, stakes; ch 2, 9, 23, 26): Brooke and the sorority are set up as a threat to Randi's secret life and never escalate beyond scheduling meetings.  
+  Evidence: Chapter 2: "'Pace,' said Brooke, like she was filing it." Chapter 9: Brooke sizes up Vee, and her taller friend gives "one last look." Chapter 23: "Brooke asked what time I'd be back." / "Fuck Brooke." No consequence follows.  
+  Question: Brooke now knows Randi dates Pace and has seen Randi claim Vee. What could she find out, and what would it cost Randi?  
+  Signs with: “never escalate beyond scheduling meetings”
+
+  Related, not counted:
+  - **B8** (claude-opus-5-5; ch 18, 24, 25): The climax is cleared of both principals by one coincidence and one convenience on the same afternoon. *Matchers vs A7: related/related*
+  - **C7** (gpt-5.6-sol; ch 18, 25-26): The concrete consequence that prevents Randi from attending the induction arrives after her absence has already served the plot. *Matchers vs A7: related/related; B5: related/related*
+
+### C7. Randi's point of view is absent for most of the middle chapters, so her inner changes toward Vee happen off the page and her later shift isn't earned.
+*2 editors name this (A muse-wonder, D gemini-4-neon) · severity moderate · chapters 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 23 · votes: A8–D2 same/same*
+
+- **A8** (muse-wonder, pov; ch 4-15): Randi's interiority, dominant in Chapters 1–3, largely vanishes for the long middle, so her turn from using Vee to wanting her must be reported in bed scenes rather than lived in her own chapters.  
+  Evidence: Chapters 4–15 are filled almost entirely from Vee's side — stats, pool, dinner, mountain, fitting, reports — with Randi present as smile, questions and text messages; her wanting is shown in-scene only in the single driving chapter, Chapter 6, until the Pace-centred Chapters 16 and 20 restore her indirectly.  
+  Question: Would one Randi chapter inside Chapters 7–14, where she is alone with what she is doing to Vee, earn the Chapter 23 admission that Vee "got past me"?  
+  Signs with: “Randi's interiority, dominant in Chapters 1–3, largely vanishes for the long middle”
+- **D2** (gemini-4-neon, pov; ch 7-19, 20, 23): Excluding Randi's point of view for thirteen consecutive chapters obscures the psychological turns driving her escalation and leaves the swing from Chapter 20's transgression to Chapter 23's warmth unbridged.  
+  Evidence: Randi holds POV in parts of Chapters 1 and 6 and all of Chapter 2, then disappears as a POV character from Chapter 7 through Chapter 19 while her major shifts happen entirely from outside (leaving after sex in Ch 11, pressing her thumbnail into the glass and cutting Vee off with "You don't have to tell me" in Ch 15, trying to bite Pace's shoulder in Ch 16, bolting when Vee mentions the bench in Ch 18, and refusing stew in Ch 19). When her POV returns in Chapter 20, it stays largely behavioral through the dress-lining act, leaving no interior bridge to her sudden tenderness and clean plate in Chapter 23.  
+  Question: Where in the middle stretch (Chapters 11 through 19) would stepping back inside Randi's head let the reader feel her jealousy, her real affection for Vee, and the logic connecting Chapter 20's transgression to Chapter 23's thaw?  
+  Signs with: “Excluding Randi's point of view for thirteen consecutive chapters obscures the psychological turns driving her escalation”
+
+  Related, not counted:
+  - **B3** (claude-opus-5-5; ch 19-20): The volume's sharpest Randi–Pace conflict is dropped without being dealt with. *Matchers vs D2: related/different*
+
+### C8. Chapter 12 mostly re-tells events the reader has already seen, so the story stalls.
+*2 editors name this (A muse-wonder, D gemini-4-neon) · severity moderate/minor · chapters 12, 13 · votes: A11–D3 same/part-of (A11 narrower)*
+
+- **A11** (muse-wonder, scene-function; ch 12): Chapter 12's dinner with Kayla and Meg repeats exposition the reader already has and delays the house visit it announces.  
+  Evidence: The chapter is filled with retelling the shirt, the kiss-count and Pace's daily routine for friends who function as audience, and its only new event is the text — "would you come to my house Saturday. Two o'clock." — which Chapter 13 then begins from.  
+  Question: What can Kayla and Meg learn, or cause, that Vee's reports to Cassie in Chapters 9 and 15 have not already covered?  
+  Signs with: “repeats exposition the reader already has”
+- **D3** (gemini-4-neon, scene-function; ch 12, 13): Chapter 12 stalls forward momentum by recapping events already dramatized and debriefed in Chapters 8 through 10, and introduces a secondary-cast setup that is immediately dropped.  
+  Evidence: Chapter 12 consists almost entirely of Vee retelling Pace's lifting/writing routine (established in Ch 8), the tree kiss (dramatized in Ch 8 and already retold to Cassie and Randi in Ch 9), and the mountain rain, flannel shirt, and campus-cop siren (dramatized in Ch 10 and already retold to Cassie at the end of Ch 10). At the close of Chapter 12, Kayla promises, "We're doing hair Saturday. I'm coming to your room. This is happening." Chapter 13 opens straight on Vee driving to Pace's house with no mention of Kayla, and Meg, Kayla, and Theo never appear again in Chapters 13 through 26.  
+  Question: What job does Chapter 12 do that cannot be folded into the opening of Chapter 13 or a tighter beat with Cassie, and if Meg and Kayla are meant to populate Vee's world, shouldn't they reappear—or at least follow through on Saturday morning?  
+  Signs with: “stalls forward momentum by recapping events already dramatized”
+
+  Related, not counted:
+  - **B1** (claude-opus-5-5; ch 9, 10, 12, 15, 18) (in C9): Nearly every Vee–Pace event is dramatized and then retold once or twice to friends, so the middle repeatedly covers ground the reader has already walked. *Matchers vs A11: part-of (A11 narrower)/part-of (A11 narrower); D3: related/related*
+  - **B13** (claude-opus-5-5; ch 12): Kayla, Meg and Theo get a full chapter and then disappear, and Kayla's announced plan is never shown. *Matchers vs D3: part-of (B13 narrower)/part-of (B13 narrower); A11: related/related*
+  - **C1** (gpt-5.6-sol; ch 12-15): The dress-fitting sequence expands into four chapters of anticipation, event, and repeated recounting, creating the volume’s clearest central sag. *Matchers vs A11: related/part-of (A11 narrower); D3: related/related*
+  - **D4** (gemini-4-neon; ch 4, 9, 12, 15, 18) (in C9): Following almost every date with back-to-back debriefs and opening Randi's outings on the same template makes the middle of the volume feel procedurally patterned. *Matchers vs A11: related/part-of (A11 narrower)*
+
+### C9. Most of Vee's dates with Pace are shown on the page and then retold to one or more friends, so the middle of the book keeps going over events the reader has already seen.
+*2 editors name this (B claude-opus-5-5, D gemini-4-neon) · severity moderate · chapters 4, 9, 10, 12, 15, 18 · votes: B1–D4 part-of (B1 narrower)/part-of (B1 narrower)*
+
+- **B1** (claude-opus-5-5, repetition; ch 9, 10, 12, 15, 18): Nearly every Vee–Pace event is dramatized and then retold once or twice to friends, so the middle repeatedly covers ground the reader has already walked.  
+  Evidence: Chapter 8's date is retold to Cassie in chapter 9 ("And I didn't go," "Cass. I stopped.") and to Randi in the same chapter ("I kissed him." It came out flat and proud.). Chapter 10's truck is retold to Cassie at the chapter's end ("So Vee told her: the boots that didn't fit") and again in chapter 12 ("It started raining on the way down," she said, and told them the rest of it). Chapter 14 is retold twice in chapter 15. Chapter 17 is retold twice in chapter 18.  
+  Question: Which retellings change something, such as Randi's "You don't have to tell me" in chapter 15, and could the rest be cut to a line of summary?  
+  Signs with: “Nearly every Vee–Pace event is dramatized and then retold once or twice to friends”
+- **D4** (gemini-4-neon, repetition; ch 4, 9, 12, 15, 18): Following almost every date with back-to-back debriefs and opening Randi's outings on the same template makes the middle of the volume feel procedurally patterned.  
+  Evidence: Vee debriefs the dinner/kiss to Cassie (Ch 9), Randi (Ch 9), and Meg/Kayla (Ch 12); the hike to Cassie (Ch 10) and Meg/Kayla (Ch 12); the fitting to Cassie (Ch 15) and Randi (Ch 15); and first sex to Cassie (Ch 18) and Randi (Ch 18). Meanwhile, Chapters 4 and 9 both place Vee in a bright drink shop full of matched-leggings girls perched uncomfortably on a high window stool, and Chapters 9, 15, and 18 all open Randi's meal with a fabricated guy story ("Before you give me your good news, you have to hear my catastrophe" in Ch 9; "Guess what I got up to Saturday" in Ch 15; "I have to tell you my sad little story first, to clear the air" in Ch 18) before pivoting to Vee's Pace report, with Chapters 15 and 18 both repeating Vee's menu-price arithmetic.  
+  Question: How can you preserve the sharp contrast between Cassie and Randi while varying how Vee's stories reach them—skipping a Cassie debrief or starting a Randi outing mid-action instead of with another fabricated date story?  
+  Signs with: “Following almost every date with back-to-back debriefs”
+
+  Related, not counted:
+  - **A3** (muse-wonder; ch 9, 15, 18) (in C3, C4): Three Randi–Vee meals run the same extraction pattern, so the middle of the volume repeats a scene-shape instead of escalating it each time. *Matchers vs D4: related/part-of (A3 narrower); B1: related/related*
+  - **A11** (muse-wonder; ch 12) (in C8): Chapter 12's dinner with Kayla and Meg repeats exposition the reader already has and delays the house visit it announces. *Matchers vs B1: part-of (A11 narrower)/part-of (A11 narrower); D4: related/part-of (A11 narrower)*
+  - **B9** (claude-opus-5-5; ch 9, 15, 18) (in C3): Each Randi–Vee meal opens the same way, with Randi telling a self-deprecating story about a man before she interrogates Vee. *Matchers vs D4: part-of (B9 narrower)/part-of (B9 narrower)*
+  - **C1** (gpt-5.6-sol; ch 12-15): The dress-fitting sequence expands into four chapters of anticipation, event, and repeated recounting, creating the volume’s clearest central sag. *Matchers vs B1: related/related; D4: different/related*
+  - **C2** (gpt-5.6-sol; ch 15, 18) (in C4): Randi’s confession-extraction scenes repeat nearly the same shape closely enough that the second loses unpredictability. *Matchers vs D4: related/part-of (C2 narrower); B1: related/related*
+  - **D3** (gemini-4-neon; ch 12, 13) (in C8): Chapter 12 stalls forward momentum by recapping events already dramatized and debriefed in Chapters 8 through 10, and introduces a secondary-cast setup that is immediately dropped. *Matchers vs B1: related/related*
+
+### C10. Randi's visits to Pace repeat the same set of ritual details (deadbolt, music, sex, the chill, the blanket) so often that they now feel mechanical rather than meaningful.
+*2 editors name this (B claude-opus-5-5, D gemini-4-neon) · severity minor · chapters 1, 6, 11, 16, 19, 20, 23, 26 · votes: B10–D8 same/same*
+
+- **B10** (claude-opus-5-5, repetition; ch 11, 16, 19, 20, 23, 26): Randi's visits to Pace's house repeat one ritual (the deadbolt, the named album, sex, the chill, the blanket), and the ritual is starting to feel mechanical.  
+  Evidence: "The chill took her fast, as it always did after." (11); "The chill took her as it always did." (16); "The chill took her, as it did" (19); "The chill took her before he had finished." (20); "After, the chill took her fast." (23)  
+  Question: Which of these recurrences carry a variation the reader should notice, and could the others be varied or cut?  
+  Signs with: “the ritual is starting to feel mechanical”
+- **D8** (gemini-4-neon, repetition; ch 1, 6, 11, 16, 19, 20, 23, 26): Replaying the same five arrival-and-afterglow details across nearly every Pace/Randi scene wears evocative motifs down into a predictable checklist.  
+  Evidence: Across Chapters 1, 6, 11, 16, 19, 20, 23, and 26, scenes repeatedly cycle through 1980s music playing low in the front rooms, the deadbolt turning over ("she always locked it behind her, first thing" in Ch 1 and nearly verbatim "She always locked it behind her, first thing" in Ch 6, plus Ch 11, 16, 26), checking the chair by the door for her overnight bag (Ch 1, 11, 16, 19, 26), her "sharp citrus and something colder underneath" (Ch 1, echoed in Ch 11, 16, 19), and "The chill took her" followed by the cashmere blanket from the foot of the bed (Ch 1, 11, 16, 19, 20, 23, 26).  
+  Question: Which of these recurring beats do you want to reserve for moments when they meaningfully change (such as the missing overnight bag or the skipped post-sex chill) so the rest don't feel automatic?  
+  Signs with: “wears evocative motifs down into a predictable checklist”
+
+  Related, not counted:
+  - **A4** (muse-wonder; ch 6, 11, 20): The "Tell me" bed scenes recur three times with the same distribution of roles, and the pattern becomes predictable before the stakes inside it change. *Matchers vs B10: related/related; D8: related/related*
+  - **D10** (gemini-4-neon; ch 1, 17, 21, 23, 24, 26): Randi's domestic traces in Pace's bedroom silently disappear whenever Vee stays over, missing a chance to ground the practical reality of Pace's concealment. *Matchers vs B10: different/related*
 
 ## Strengths named by two or more editors
 
-- **AS2** (claude-opus-5-5): The dramatic irony of the setup is precise and pleasurable. · **DS6** (muse-wonder): Randi's desire is dramatized through deflection — the pointing game, the car-ride inventory, the “story” told during the wax scene — so the reader always knows more than Vee without a single explanatory speech.
-- **AS3** (claude-opus-5-5): The alternation of Vee's days with Randi's nights escalates, and each "Tell" scene changes the relationship. · **CS4** (gpt-5.6-sol): Repeated Randi–Pace encounters function as precise gauges of their changing relationship.
-- **AS4** (claude-opus-5-5): Vee's move from shame to chosen exposure is shown step by step and earned. · **BS2** (gemini-4-neon): Vee's transformation from internalized shame to chosen, unguarded self-possession is paced with remarkable precision and pays off through her own decisive action. · **CS2** (gpt-5.6-sol): Vee’s change from self-surveillance to chosen visibility is incremental, physical, and earned. · **DS1** (muse-wonder): The being-seen motif escalates cleanly from bench to truck to fitting to stage, so the induction step pays off four set-pieces at once.
-- **AS5** (claude-opus-5-5): Food works as quiet characterization for Randi. · **CS3** (gpt-5.6-sol): Hunger and feeding form a coherent structural language for emotional and erotic permission. · **DS3** (muse-wonder): Food and appetite reliably track each woman's willingness to want, giving the editor-free reader a legible emotional gauge.
-- **AS7** (claude-opus-5-5): The setting is concrete and the timeline is anchored. · **CS6** (gpt-5.6-sol): Campus, class, sorority, road, house, workshop, and ceremony are concrete enough to make the social differences consequential.
-- **AS8** (claude-opus-5-5): The final chapter turns the series question with a choice and plants a working bomb. · **CS1** (gpt-5.6-sol): The volume answers Vee’s internal question while preserving and intensifying the series question. · **CS7** (gpt-5.6-sol): The final hook escalates through increasingly serious violations rather than merely withholding information. · **DS5** (muse-wonder): The series question is advanced by choice and by act, not exposition: Pace's decision not to tell, and Randi's impersonating text, make the covert plan materially worse by the last page.
-- **CS5** (gpt-5.6-sol): Cassie is a fully characterized moral and emotional counterweight rather than a generic confidante. · **DS4** (muse-wonder): Cassie is an economical counterweight whose dry plainness calibrates every scene she enters and keeps Vee's world from becoming a two-hander.
+- **CS1. Vee's change from hiding her body in shame to choosing to show it is built through a clear, step-by-step series of scenes.** *(4 editors name this)*  
+  - **AS3** (muse-wonder): Vee's arc is tracked through the body in set-pieces that each change her relation to being looked at.
+  - **BS3** (claude-opus-5-5): Vee's move from shame to display is earned in graded choices and ends in a climax she chooses.
+  - **CS3** (gpt-5.6-sol): Vee’s transformation is built through progressively more deliberate choices, so the public climax feels earned.
+  - **DS3** (gemini-4-neon): Vee's transformation from bodily shame to self-ownership is earned step by step and culminates in a choice-driven volume climax.
+- **CS2. The ending sets up a strong pull into the next book when Randi poses as Pace in a message to Vee and then deletes it.** *(3 editors name this)*  
+  - **BS7** (claude-opus-5-5): The final chapter makes an irreversible change and gives a strong reason to buy the next volume: Randi reaches Vee only in Pace's voice and then erases it.
+  - **CS1** (gpt-5.6-sol): The volume cleanly answers Vee’s question while escalating the separate series question.
+  - **DS6** (gemini-4-neon): The closing two chapters deliver a satisfying volume resolution while planting an urgent, character-driven hook for Book Two.
+- **CS3. Appetite and eating work as a consistent organizing motif that shapes the book's characterization and themes, not just decorative imagery.** *(2 editors name this)*  
+  - **AS5** (muse-wonder): Hunger is a disciplined governing metaphor, carried in food, cloth and sex without being announced.
+  - **CS2** (gpt-5.6-sol): Appetite unifies the erotic, emotional, and character structures rather than functioning as decorative imagery.
+- **CS4. Because the reader knows the plan that the characters inside a scene don't see, seemingly innocent scenes carry dramatic irony.** *(2 editors name this)*  
+  - **BS2** (claude-opus-5-5): Dramatic irony runs through the book: the reader knows the plan, so innocent scenes carry a second charge.
+  - **CS5** (gpt-5.6-sol): Dramatic irony intensifies steadily as Vee experiences care while the reader sees the design and violations around it.
+- **CS5. Randi's character is shown through recurring physical habits and handling of objects rather than stated outright.** *(2 editors name this)*  
+  - **BS4** (claude-opus-5-5): Randi's hidden interior is told through objects, which suits a character who will not speak it.
+  - **DS4** (gemini-4-neon): Randi's physical tells and recurring behavioral motifs create a sharp, haunting character portrait that rewards attentive reading.
+- **CS6. The book's erotic scenes do structural work because they change character, power, or what characters know, rather than standing apart from the story.** *(2 editors name this)*  
+  - **CS4** (gpt-5.6-sol): The principal erotic set pieces alter character, power, or knowledge and therefore carry structural weight.
+  - **DS1** (gemini-4-neon): Every explicit and erotic scene earns its place structurally by shifting character, power, or plot rather than pausing the narrative.
 
 ## Drag votes (chapter map)
 
 | ch | A | B | C | D | votes |
 |---|---|---|---|---|---|
-| 1 | some | none | some | some | **3** |
-| 2 | some | none | none | some | **2** |
-| 3 | none | none | none | none | 0 |
-| 4 | some | none | none | some | **2** |
+| 1 | none | none | some | none | 1 |
+| 2 | none | some | none | none | 1 |
+| 3 | none | none | some | none | 1 |
+| 4 | some | some | some | none | **3** |
 | 5 | none | none | none | none | 0 |
-| 6 | none | none | none | some | 1 |
-| 7 | some | some | none | some | **3** |
-| 8 | none | none | none | none | 0 |
-| 9 | some | some | some | heavy | **4** |
-| 10 | none | none | none | none | 0 |
-| 11 | none | none | none | some | 1 |
-| 12 | heavy | heavy | some | some | **4** |
-| 13 | some | none | none | some | **2** |
-| 14 | some | none | none | none | 1 |
-| 15 | some | some | heavy | heavy | **4** |
-| 16 | none | none | none | some | 1 |
-| 17 | none | none | none | none | 0 |
-| 18 | some | some | some | heavy | **4** |
-| 19 | none | none | none | none | 0 |
-| 20 | some | none | some | some | **3** |
-| 21 | some | none | none | none | 1 |
-| 22 | some | some | some | some | **4** |
-| 23 | none | none | none | some | 1 |
-| 24 | some | some | some | some | **4** |
+| 6 | some | none | none | none | 1 |
+| 7 | some | some | none | none | **2** |
+| 8 | none | none | some | none | 1 |
+| 9 | some | some | some | some | **4** |
+| 10 | none | none | some | none | 1 |
+| 11 | some | none | none | none | 1 |
+| 12 | some | heavy | some | heavy | **4** |
+| 13 | some | some | some | none | **3** |
+| 14 | none | some | heavy | none | **2** |
+| 15 | some | some | heavy | some | **4** |
+| 16 | none | none | none | none | 0 |
+| 17 | none | none | some | none | 1 |
+| 18 | some | some | some | some | **4** |
+| 19 | some | none | none | none | 1 |
+| 20 | some | some | some | none | **3** |
+| 21 | none | some | some | none | **2** |
+| 22 | heavy | some | some | none | **3** |
+| 23 | some | some | none | none | **2** |
+| 24 | heavy | some | some | some | **4** |
 | 25 | none | none | none | none | 0 |
-| 26 | none | none | none | none | 0 |
+| 26 | some | none | some | none | **2** |
+
+## Matching log
+
+*23 pairs counted, 9 candidate pairs (one matcher said same, or both said part-of the same way), 20 groups put to sign-off.*
+
+- Dropped at sign-off (fewer than two editors signed): A11 B1 — “Scenes in which Vee retells events to her friends go back over material the reader has already seen.” — A11: Its point is limited to the Chapter 12 dinner, which is only one case of the book-wide retelling pattern in the shared statement.
+- Dropped at sign-off (fewer than two editors signed): B13 D3 — “The secondary cast set up in chapter 12 (Kayla, Meg, Theo) is dropped right away, and Kayla's announced plan never happens on the page.” — D3: Its main complaint is that chapter 12 recaps earlier chapters; the dropped secondary cast is only its second clause.
+- Dropped at sign-off (fewer than two editors signed): AS6 CS7 — “Cassie is a grounded, believable outside presence who helps steady Randi and Vee's story.” — AS6: Its point is that Cassie and Brooke are tools for gauging the social temperature of each scene, not that Cassie supplies an affectionate world outside the triangle.
+- Dropped at sign-off (fewer than two editors signed): B8 C7 — “A character's absence from the climactic event feels convenient to the plot.” — C7: Its point is that one absence's reason is revealed too late, which is a single case and a different fix from B8's two chance absences.
+- alternate clique B9 D4 not kept: B9 is the same editor's less central finding than B1 in B1 D4
+- merge sign-off round 1 (groups A3 B9; A3 C2, sharing A3): union A3 B9 C2 not merged — “Randi's meals where she draws Vee's confession out follow the same scene shape each time, so the repeats don't escalate or surprise.” — B9: Its main point is only the repeated opening move, which is one part of the full scene pattern.

@@ -1,29 +1,30 @@
-*capture-dag-v3-grounded · gate ch044 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 6b5caaa161cd · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) (stale) + raw ch031..ch037 · history ch001..ch037 · ledger no seed 3edc59081208 · 2026-11-06*
+*capture-dag-v3-grounded · gate ch044 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 1253ac8cc2aa · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch043 · history ch001..ch043 · ledger no seed 035f99087cf9 · 2026-12-14*
 
 REACTION
 
-Oh, that stings, and it's the first chapter in a while where the plot actually moved. The "I love you" that Vee can't say comes out as a built sentence about crackers and a meal. Pace's answer is "I love how good we are together," and then "what your body does." She says gratitude and he hears sex, and the book never stops to tell me so, which I appreciate. The two held breaths are the best touch in the chapter. He heard it, started two answers, and put both down. He's not oblivious, he's choosing. That's worse than the blindness I'd been giving him credit for. The kiss held a beat too long is him managing her.
+Oh, that one landed in my stomach. The whole chapter is Vee's sentence. "I had been eating crackers my whole life, and you fed me a meal." She builds it for weeks around the words she can't say. Then he answers "I love how good we are together," and the small *wait* behind her breastbone is the best, most exact beat in a while. He gets two breaths, two half-started responses with his hand, and then picks the safe sentence. He heard her. He chose. And he kissed her hair a beat too long, which is what a man does when he's being kind instead of honest.
 
-Her dryer-room reckoning is exactly right: "the words went through him first." She can't ask, because asking is saying it. The pile of small repairs she doesn't look at is the blurb's dread made physical. I'm furious for her. I'm also a little irritated that she shelves it so fast again. Fine, but I want the shelf to overflow.
+It's the jacket premise made flesh. She has made a rule, that he says it first, and then she is the one who obeys it. The laundry-room scene, "not the same shape," is quiet and brutal. She won't test it because the one person who could answer is the one she can't ask. I'm furious at Pace and I understand him, because I just watched him let Randi's crying be "hormones." He's a man who absorbs and withholds, and every kindness is a small lie of omission.
 
-The cafeteria opener is a recap-heavy bridge. The crop in the photo her mother carried is a good detail, the parents seeing only the top half of a girl who's mostly bottom-half secrets. Cassie's "that you can't say, or that you don't want to?" is quietly the best line there. Dad pricing the dress, fine, but it runs long.
+The Cassie dinner is lovely and does real work. "Is it that you can't say, or that you don't want to?" "Both." Cassie is the one asking the true question again, and gently this time, and Vee is grateful and a little not. The lie to her mother about dancing, "How am I supposed to tell her it's the sex?", is funny. "Boyfriend" with a question mark is the other small wound. Her father pricing the dress is sharp.
 
-Heat is basically nil, and I'd have wanted one touch of it, but the ache substituted. Still no Randi at all, and I don't care as much as I did, because this chapter finally scratched at the wall. The ending summarizes its own meaning a little ("the sentence retired into her body"), and I'd have trusted me to get it.
+Gripes: no heat at all, and the narration explains her own silence a lot ("the not-saying had a particular shape"). The dinner recaps the induction photo, and cropping it is a nice echo of the nude she cropped, though I wanted that said. And it's another soft chapter with Randi and Pace offstage. But it's loaded, and it's short enough that it didn't wear on me.
 
-GATE 38 — Cropped
+GATE 44 — Cropped
 DECISION: CONTINUE
-CAPTURE: 8
-NEXT: 9
+CAPTURE: 7
+NEXT: 8
 HEAT: 0
 ROMANCE: 3
-ALMOST-STOPPED: "He'd think it was weird. In some ways weird is worse than wrong." (the long father-pricing monologue at the cafeteria)
-WHY: Her careful "crackers and a meal" sentence meeting his "I love how good we are together," with his two held breaths in between, is the turn I've wanted. No heat, but the ache earned it, and Vee finally feels the crack.
+ALMOST-STOPPED: none. The nearest was the long run-up to the sentence: "She had been thinking about it for weeks. It had assembled itself in her piece by piece."
+WHY: Vee's "crackers to a meal" confession, and Pace's two held breaths before the safe "I love how good we are together," is the jacket premise in one small beat. Cassie's "can't or don't want to" is the other good one. It's heat-free and Randi's absent, so I'm owed the collision.
 
 LEDGER
-+ FEAR: Pace heard the love in her sentence and chose to answer with sex-talk, so the silence is deliberate, not blindness.
-+ LOVE: The two held breaths and the half-started answers in his hand on her shin.
-+ LOVE: Cassie asking "is it that you can't say, or that you don't want to?"
-+ WAITING: Vee's pile of small repairs overflowing, and whether she ever asks him straight.
-~ F37.3 DEEPENED: She wanted him to fight for the nights, and now she can't even say the word, so she reads his silence as a rule.
-~ F32.3 DEEPENED: Her kind reading of his silence finally shows a seam in the dryer room, though she shelves it.
-~ W32.6 DEEPENED: She tried to prompt the word with a gratitude sentence, and he answered with "how good we are together."
++ LOVE: Vee's "crackers... and you fed me a meal," and Pace's two breaths and the dodge. The jacket premise in one small beat.
++ LOVE: Cassie asking "Is it that you can't say, or that you don't want to?" and not pushing.
++ FEAR: Vee has filed this beside her other small repairs and won't ask, so the not-saying is compounding toward a break.
++ GRUDGE: Narration explains her silence and the not-saying's "shape" more than the scenes needed.
+~ L36.2 DEEPENED: She loves him, tried to say it sideways, and he answered with a different sentence.
+~ F36.4 DEEPENED: His withholding is now aimed at her direct offer, and she reads it, then buries it.
+~ F43.4 SHIFTED: The bench and thong stay offstage this chapter.
+~ F32.3 SHIFTED: Cassie is warm and asking the true question again, so the drift is paused.

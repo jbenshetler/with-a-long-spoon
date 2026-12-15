@@ -1,12 +1,12 @@
-*capture-dag-v3-grounded · gate ch002 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 17f83d064d79 · dated · memory grounded: facts none + raw ch001..ch001 · history ch001..ch001 · ledger no seed 32de7b1b3a1d · 2026-11-28*
+*capture-dag-v3-grounded · gate ch002 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 17f83d064d79 · dated · memory grounded: facts none + raw ch001..ch001 · history ch001..ch001 · ledger no seed 9ae5b7e66216 · 2026-12-14*
 
-REACTION
+The chapter is a come-down after the bench, and it works as one. I've read plenty of "morning after" chapters that just recap, and this isn't that. Randi walks into the sorority house and gets cross-examined for four minutes, and nobody raises their voice. Brooke never even stands up. I loved "the not-standing was the move." Every question is friendly, and every one lands him a notch lower: "Chase," "engineering, isn't it," "he doesn't *teach*, does he." Randi is on the Standards board herself, so she can see exactly how the knife is being held. She's good at this game, and it still takes her a beat too long to answer. I read Brooke as someone who already knows something, or is fishing very well. I'm suspicious of how much she knows. The pickup truck behind Hahn means somebody has been watching.
 
-Okay, this is the Vee-less chapter I was dreading, and it's still good. Short, no sex, and I didn't mind. Brooke interrogating Randi in a warm voice is the best thing in it. She never raises her voice and she never sits up. It's a quiet kind of cruelty. The paper lie from chapter 1 comes straight back. I like that Brooke got the name right and then said "Chase" on purpose. Randi's laugh matching Kinsey's pitch before she can choose it is the line that stayed with me. Randi is performing in every direction now, and the cost shows.
+The ending is where it gets me, even though it's quiet. She lies under a synthetic duvet in her cardigan and her shoes. She doesn't cry, and the book says it isn't a held door, it's no door at all. That's the lock from last chapter turned into an entire personality. "He's hard to say no to" in a different key made my stomach drop. It's the same woman as the bathroom, doing the same thing she did there.
 
-The ending hurt. She lies there in her shoes and cardigan under a synthetic duvet, not crying, and the book says it doesn't feel like a door, it feels like there being no door. That's good. "He's hard to say no to" turning into a different key is good too. I did notice some over-explaining ("The whole exchange had taken less than four minutes. Most of it had been smiling"), and a lot of "She walked to the vanity. She did not sit," but the stillness suits the moment.
+I'm also a bit itchy. This is the first quiet chapter, so I'm not worried yet. The pacing of the pacing is a little much, though: she walks to the vanity, doesn't sit, walks to the bed, doesn't sit. We could have gotten that in half the space. There's zero heat, and I did notice. And I still haven't met Vee. The jacket promised her, and I'm two chapters in and waiting. If chapter 3 is another Randi-alone chapter, I'll start skimming.
 
-I miss the heat, and I miss Pace. It's a bridge chapter and I know it, but I'm still waiting for Vee. Two quiet chapters in a row and I'd start skimming. I'm also suspicious of how Brooke knows so much. "Chase" feels like a probe, and someone may have seen her.
+For the 1 a.m. text: "Her sorority sisters are interrogating her like a deposition and she's smiling through all of it."
 
 GATE 2 — Standards
 DECISION: CONTINUE
@@ -14,12 +14,13 @@ CAPTURE: 7
 NEXT: 7
 HEAT: 0
 ROMANCE: 0
-ALMOST-STOPPED: none
-WHY: The sorority interrogation is sharp, and the shoes-on, not-crying ending is exact. It's a quiet chapter, though, and Vee still hasn't shown up. I'll give it one more chapter before I get impatient.
+ALMOST-STOPPED: none. The closest was the vanity-and-closet pacing: "She walked to the vanity. She did not sit. She walked to the bed. She did not sit."
+WHY: The Brooke scene is real social menace, and the not-crying ending follows straight on from the bathroom lock. It's a bridge chapter with no heat, so I'm giving it one chapter's credit. I want Vee on the page next.
 
 LEDGER
-+ FEAR: Brooke already suspects, or knows, more than she's saying, and the sorority could expose Randi.
-+ LOVE: Randi lying in her shoes under the cheap duvet, not crying, because there's no door left to hold shut.
-+ SUSPICION: Brooke's "Chase" and her questions about whether he teaches were a deliberate probe, not an accident.
-~ F1.1 DEEPENED: Randi is already lying to everyone and sealing herself shut, and it's costing her.
-~ W1.5 DEEPENED: Still no Vee, and I want her soon.
++ SUSPICION: Brooke already knows more than she's saying about Pace, and the "Chase" slip and the truck behind Hahn are her probing.
++ FEAR: The sorority is going to find out about Pace and use it against Randi, and her standing on the Standards board is what's at stake.
++ LOVE: The Brooke interrogation, where the friendliness is the weapon and the not-standing is the move.
++ WAITING: Vee, finally. A second Randi-only chapter would test me.
+~ F1.1 DEEPENED: Randi is now shown living inside the face, with the not-crying running like a held breath.
+~ G1.5 SHIFTED: Her interior is shown through action this time instead of mirror monologue, and that's better. Some pacing overwrite remains.

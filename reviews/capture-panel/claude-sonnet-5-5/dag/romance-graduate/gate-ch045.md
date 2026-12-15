@@ -1,32 +1,32 @@
-*capture-dag-v3-grounded · gate ch045 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha abb1b2754206 · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) (stale) + raw ch031..ch038 · history ch001..ch038 · ledger no seed 8b17e3d720a1 · 2026-11-06*
+*capture-dag-v3-grounded · gate ch045 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 82fcb0be4c34 · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch044 · history ch001..ch044 · ledger no seed 5b15c62f0802 · 2026-12-14*
 
 REACTION
 
-Okay, this is the chapter the "he never said" thread has been building toward, and I'm glad it finally blows up out loud. Vee wakes in the dark and asks "Is this what we are now?" at the wrong volume. That is the funniest, truest detail in it. She meant it light and it came out sharp enough to ring. Pace taking the question seriously and saying "Where do you want to go tonight?" is classic him. He answers the logistics and skips the question.
+Okay, this is the one I wanted. Vee finally says something out loud, too loud, in the dark, and it's ugly and true. "I'd just like to know if we'll ever be seen in public again." That's the question under all of Randi's brunches, and Vee puts it to the one person who can't answer it. I winced at "if we're just sex," because she's half right and wrong about the half that matters.
 
-The Chili's scene is the one that got me. The TV over her head, his eyes sliding past her, the fork squared to the table edge. She reads it as irritation at being seen with her. I know that's wrong, because he told her himself that a loud room means he can't hear. But the book makes me sit in her misreading for pages. Then he says it plainly, "I'm listening now," and she takes it as near enough to the word. Dread: she has now defined his silence as listening. Also, the nachos "to food what a billboard is to a painting" is a lovely line. He ruined it for her, as I said, and that cuts both ways.
+The Chili's scene is the best thing here, and the book is smart to run it from inside her misreading. I know what she can't: the television above her head, his eyes sliding up, the fork squared to the table edge, the flicker of irritation he hides. That isn't coldness. It's noise and sensory overload, and he tells her so, "I listen as hard as I know how and I still can't hear you." She reads it as shame at being seen with her. It's the jacket premise as a lovely, awful misunderstanding, and he answers with "I'm listening now" instead of the word. Her taking it as nearly enough, and calling it forgiveness, made my chest hurt.
 
-Her lie in the front room, "you went cold on me after the Rusty Nail," when she knows it isn't true, is the book trusting me to see her get mean out of fear. I liked that a lot. "You know what happened after the dance" is Pace at his most infuriating and his most reasonable. Both.
+The nachos are good. "To food what a billboard is to a painting." She's been ruined for her old life, and she says it to herself as a grudge: "He had ruined it for her."
 
-The sex is hot, and the best part is her wanting him to lose control and then getting it. But the book keeps handing me her thoughts about it ("the control she'd been begging him to lose") when the scene could have trusted itself. And the closing page, the "marked all over" paragraph and "he'd given her all of it and not the name," tells me what I already got from chapters 32 to 38. That's a grudge. Same beat again, third time.
+The sex is hot and has a new turn. She wants him rough and he's careful, then he breaks, and she has "the control she'd been begging him to lose." But the ending is the point: she lies awake, marked all over, and she doesn't have a name. "He'd given her all of it and not the name." I'm sick about it.
 
-Still no Randi at all, and nothing moves in the plot. The word is still unsaid, the forgiveness is hollow, and she's lying awake. I'm hooked on her but I want a turn.
+Gripes: it's the third chapter in a row of Vee wondering about the name. I've now had this beat in 43, 44 and 45, and the narration says it twice more here (the "belonged to him, but did he belong to her" stretch). I got it. Pace has also withheld again, the fourth or fifth time. Randi, MIRA and the photo are all still offstage, and my patience is thinning. The heat saves it.
 
-GATE 39 — Under the Rug
+GATE 45 — Under the Rug
 DECISION: CONTINUE
-CAPTURE: 8
-NEXT: 8
+CAPTURE: 7
+NEXT: 7
 HEAT: 3
-ROMANCE: 2
-ALMOST-STOPPED: "She had no name for the best thing in her life, not the big one he wouldn't give her and not the small one she couldn't find" (the closing paragraph restating the book's central ache for the third time)
-WHY: The misread Chili's dinner and "I'm listening now" are exactly the dramatic irony I read for, and the sex lands. But the unnamed-thing ache is now a loop, and I need Randi, the scar, or the plan to break through.
+ROMANCE: 3
+ALMOST-STOPPED: none. The nearest was the closing lie-awake paragraph: "She had no name for the best thing in her life, not the big one he wouldn't give her and not the small one she couldn't find."
+WHY: The Chili's misreading, with his overload read as shame, is a sharp, painful use of dramatic irony, and the sex is properly hot. But it's the third "he won't say the name" chapter in a row, and I need Randi and the collision back.
 
 LEDGER
-+ LOVE: Her "Is this what we are now?" coming out at the wrong volume, and him answering with "Where do you want to go tonight?"
-+ GRUDGE: The "he never named it" ache has now been restated in at least four chapters, and I want it to move.
-+ SUSPICION: Pace's noise trouble in loud rooms ("I still can't hear you") may be hearing or sensory trouble tied to the scar or his past, not just a preference.
-+ FEAR: Vee's "forgiven" is a cover for not asking, and the silence is now something she has agreed to live inside.
-~ F32.3 DEEPENED: She now reads "I'm listening now" as near enough to the word, so his non-answers are officially love in her ledger.
-~ W32.6 DEEPENED: She nearly said the word and asked "what are we" aloud, and he answered with dinner plans.
-~ F37.3 DEEPENED: She now asks outright about being seen in public and he agrees without saying anything about the nights.
-~ W30.3 DEEPENED: Another glow chapter with no turn, so I need a plot move soon.
++ LOVE: Chili's: the TV over her head, his eyes sliding up, the fork squared to the table. Vee reads overload as shame, and I read it as him.
++ LOVE: "I'm listening now." It's the nearest he gets to the word, and it's true.
++ FEAR: Vee has decided "forgiven" is enough for tonight, but she's counting what he hasn't given her, and the count will break something.
++ GRUDGE: Third chapter in a row on "he won't say the name"; the lying-awake paragraphs repeat the beat from 43 and 44.
++ SUSPICION: Pace's sound trouble at loud rooms is why he stays home, not shame, and he hasn't told her. It's another thing he absorbs and withholds.
+~ F44.3 DEEPENED: She finally said the fear aloud, "if we're just sex," and got a reasonable answer instead of the name.
+~ L44.1 DEEPENED: She wanted the name again and got "listening."
+~ F36.4 DEEPENED: He again answers with an act and explains the noise, but not what they are.

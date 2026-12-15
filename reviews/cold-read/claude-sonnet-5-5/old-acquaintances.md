@@ -1,35 +1,36 @@
 # Cold read (grounded) — Old Acquaintances
 
-*scene: scenes/old-acquaintances.md · model: claude-sonnet-5-5 · memory: consensus ck-ch040@616b9e22d61c + raw ch041..ch042 · reader-protocol: v3-grounded-checkpoint*
+*scene: scenes/old-acquaintances.md · model: claude-sonnet-5-5 · memory: consensus ck-ch040@d6dc12de7d29 + raw ch041..ch048 · reader-protocol: v3-grounded-checkpoint*
 
 ## Reader reaction
 
-**The felt read**
+I'm sitting with a lot of ache here. Vee is the one I feel most tenderly toward, and I also know too much for comfort. This chapter ends up as the other side of "Fairytale", and the gap between the two hurt in a good way. Vee lies in her childhood bed envying "a devastatingly handsome billionaire, a weekend so wild Vee wouldn't recognize half of what they did". I had just watched that weekend end with Randi putting her face back on in a hotel mirror, "warm only where she touched him." Vee even names the text as proof Randi is "fine. Better than fine." So I wanted to reach through the page and tell her. It also stings that Randi's "love you, gorgeous girl" is the only warm thing Vee gets all night.
 
-I ached for Vee here, and the ache was specific. The cold room that "did not know her," the gold swimmers, the fabric softener and lavender: all of it is exact. The line that got me was "the cold room kept watch over the girl who was gone." The chapter is quiet and nearly plotless. It still worked on me because I had just watched Randi's side of the same midnight. I know what Randi was lying on when that text came: a sleeping stranger, a cold she carried in with her, and a deliberately curated fairytale. Vee reads "i'm never coming home" and envies it. She builds a "devastatingly handsome billionaire" and a "weekend so wild" out of the text. The real night was a good sandwich eaten fast. That gap is cruel in a tender way. Each woman is lonely and envies the other's imaginary life. Neither will say the true thing, and Vee's "not the thing… never once let on she'd seen" mirrors Randi's "keep the word under cover."
+I feel for Vee most when she builds the blonde. "She handed Pace the exact opposite of herself and named it the thing he would want." That is wounded and unfair, and it's true to how jealousy works at midnight. The turn in the fra diavolo memory is the best part. She goes into her best night "to be warm", and the girl in the falling sheet goes gold-haired and tan. "She could not keep her own night." It's a small, cruel mechanism and it landed hard. The line about the room that "kept all of it dusted and had no idea who was in the bed" did the same. The old swimming trophies, the bed her legs outgrew, and the lavender plug-ins make a real, specific ache.
 
-Vee has moved for me. In "Believe Me" she was hard and brave. Here she is small, and it shows how thoroughly she has put her trust in two people who are each withholding something. I have no suspicion of Vee. The page earns my worry for her. I do feel a prickle about Randi's text, since Vee takes it at face value so completely. That's dramatic irony working, not a new doubt.
+Trust and suspicion: Pace barely exists here, so there's nothing to suspect him of. I do notice that Vee's whole fear rests on his silence after she walked out. "No answer and no coming-after." She's reading an absence. I can't tell what he's actually thinking. I'm leaving that open, though I did catch myself wanting him to text. About Randi I hold the dread I already had. Vee tells herself Randi is "the only girl she could talk to about real things", and I know what Randi is hiding. That makes every warm word between them double. One new detail adds weight. Vee knows whose money paid for Gstaad and has "never once let on she'd seen." That's a secret she holds about Randi, held out of kindness.
 
-Pace is absent, and the absence is the chapter's real subject. Her jealous fantasy is the part that stung and also turned me on a little, in a rueful way. She watches him "at the stove… the garlic going into the oil… the plate set down only once she was aching for it — the same building, then giving, that his hands worked on her in the dark." That connection of food to sex is the book's best trick, and here it turns on her. The turn is when she replays the sheet-and-fra-diavolo night and the blonde slides into her own seat. "She could not keep her own night." That's the sharpest moment in the chapter. It's jealousy as erasure, and it landed in my gut. Heat is low, but the wanting is vivid: "arms around her, his arms… whose he had them around instead."
+Erotic charge is low. The only sensual note is the stove and the "building, then giving", the cooking tied to what his hands did in the dark. That does work, quietly. Mostly this is longing and jealousy, and I wanted a bit more air. There's some friction. The middle repeats itself a little: the phone with the empty field has already been done in "Bare", and "Wheel of Fortune" is mentioned twice. A few phrases explain the emotion more than it needs, like "wanting and the fear in the one image." And "poisoned Gstaad" is a slightly arch way to pass the money along.
 
-Friction: the "stripper's body" self-description comes out harsh, though it plausibly fits her shame. The recap of the bartender's and Randi's reassurances ("leaves you the room") is slightly list-like. Her spiral is a little repetitive, though midnight loops are like that. Calling Gstaad "poisoned" money is knowing, and it stays tied to what she saw in the glass room.
+Titles: "Old Acquaintances" plays on "Auld Lang Syne" and New Year's Eve. The question it asks is whether old acquaintance should be forgot. Here it's the old Vivienne, the old friends who haven't texted, and the old room, all left behind. It also points slyly at Randi and Pace, whom Vee keeps calling by other names. It doesn't give anything away. I read "With a Long Spoon" as a warning about dining with something dangerous, and "A Warm Reception" now reads bitterly, because the warmth Vee wants is the thing she's been shut out of. There's no tagline in my packet.
 
-Titles: "Old Acquaintances" is the Auld Lang Syne line, "should old acquaintance be forgot," and it fits midnight exactly. It colors the chapter wryly. The old acquaintances are the room, the girls who stopped texting, and the self she's outgrown. Maybe it also points at Randi and Pace, who are no longer new. I read "Book Two — A Warm Reception" as promising welcome and warmth. Here the reception is the cold room, and I suspect irony is coming. "With a Long Spoon" suggests supping with the devil, and it makes me watch Randi and Pace with more caution than Vee does. The packet gave no tagline.
+Next I want Vee back at school and on that stats seat beside Randi. I dread what Randi's face will do when it lights up. My guess from here is that Vee will go to Pace first, again, or that he will text, and the two stories will collide.
 
-What I want next: the term starting, Vee and Randi face to face, and whether Vee says anything. I dread Randi's cheerful performance meeting Vee's open hand. A guess from here: Pace is the one who has to break the silence, or he doesn't, and that tells her everything.
+**Cast present (in person):** Vee, alone. Her parents are asleep in the house.
+Mentioned or remembered: Pace, Randi (by text), Sheri, Cassie, the bartender, a blonde invented rival, John (not named; implied as Randi's "man").
 
-**Cast present (in person):** Vee (alone). Mentioned or on-screen only: Pace, Randi (by text), Cassie, Sheri, Vee's mother and father, the bartender.
+**Heat:** 1 — only a faint charge in the stove memory and the sheet scene, and the rest is longing.
 
-**Heat:** 1 — Longing and jealous imagining of his hands and kitchen, with no scene.
+**Romance:** 2 — aching, unspoken devotion and jealousy over Pace, with Randi's pull in the background.
 
-**Romance:** 2 — The ache of unnamed devotion and the wish for his arms, with nothing resolved.
+**Motifs & images:**
+- Repeat: the fra diavolo and the top sheet (ch17). Her cold room and the shirt (ch "Bare"). Randi's "love you, gorgeous girl" text and Vee's "thinking about you 💛" (mirrored from "Fairytale"). The "leaves you the room" line. The cropped photo (ch "Cropped"). The 'what am I to you?' scene.
+- First sighting: the lavender plug-ins and fabric softener, the little gold swimmers, and Wheel of Fortune.
 
-**Motifs & images:** The cold room (repeat of "Believe Me" and the bare-in-the-cold ending of ch40). Pace at the stove and garlic in oil (repeat). The fra diavolo/sheet night (repeat from ch16). The flannel sheets and the lavender (first). The cropped photo (repeat, ch38). "He leaves you the room" (repeat). The mirrored text exchange (matches the Randi chapter). The gold swimmers (repeat from ch7).
+**Symbolism:** The room as an outgrown self. The cropped photo means one picture divided between two lives. The usurping blonde in her own memory shows insecurity overwriting what she has.
 
-**Symbolism:** The room that "did not know her": the outgrown self. The split photo: Vee divides herself to suit each house. The blonde stranger in her own memory: fear overwriting her best evidence.
+**Characterization:** Vee deepens and stays consistent. She is warm, jealous, and self-lacerating, and she is generous to Randi while hiding what she saw. Randi is only seen through Vee's lens, so she goes oddly thin and idealized, which works as irony. Pace is absent.
 
-**Characterization:** Vee deepens, with her envy, her self-image, and the spite fantasy. Randi appears only through the text and stays consistent. Pace stays offstage and is defined by absence.
+**Pace — within the chapter:** The pacing is slow and interior and mostly earns it, though the beige-days and phone passages repeat beats we've had.
 
-**Pace — within the chapter:** Slow and ruminative, which suits the sleepless hour. The middle loops a bit.
-
-**Pace — chapter to chapter:** It's a hush after the fight and the Gstaad chapter. It works as an echo but is a lull, and the story needs to move soon.
+**Pace — chapter to chapter:** It holds after "Fairytale", and the contrast is the point. But it's the third quiet, Vee-doubting chapter in a row, so the plot needs to move soon.

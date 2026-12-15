@@ -1,32 +1,35 @@
 # Cold read (grounded) — Not in Your Bed
 
-*scene: scenes/not-in-your-bed.md · model: claude-sonnet-5-5 · memory: consensus ck-ch030@8bba688dbb25 + raw ch031..ch031 · reader-protocol: v3-grounded-checkpoint*
+*scene: scenes/not-in-your-bed.md · model: claude-sonnet-5-5 · memory: consensus ck-ch030@efec51883720 + raw ch031..ch035 · reader-protocol: v3-grounded-checkpoint*
 
 ## Reader reaction
 
-I'm reading this as a warm, slightly aching chapter. It's the first in a while where Vee is simply happy, and I know things she doesn't.
+**Felt read**
 
-**Felt read.** The opening got me. The week apart, the door flung open, her feet leaving the ground, "a bright stupid sound she'd have died of anywhere else." The line that stayed with me is "She hadn't known a man could do that. She hadn't known a man would want to." Vee is at her most lovable here, with the salmon, the warm tomatoes, the shirt, the wine. And then she says "Peter" into his sleeping ear, and I felt a small hot tenderness. She doesn't know that he never answers her.
+This is a soft, domestic chapter after the heat of the last few. I felt tender toward Vee, and under that I felt a steady dread. She is happy, and the page lets her be. The cooling sheet, the door swinging wide, being lifted off the ground, the salmon, the warm tomatoes, a man who "never went straight at his own finish": all of it worked on me. The line that got me was "he had never once said it to her, and she lay there and counted all the ways he'd said it without saying it." She lives "clear inside the everything-he-did and not go hungry for the saying." I believe her, and that is exactly what frightens me. I know what he isn't saying.
 
-The kitchen scene made my stomach drop in a good way. Vee chatters happily about Randi: "She's a new friend. I walked right into her." I know that collision was staged. She mentions the accent, "she must have lived in Europe", and the kiss that's "French, I guess". Pace mimes the cheek kisses and then his grin "left, and under it was the look she knew from his bed." He says almost nothing. He hears his two women described to each other by one of them, and she kisses him and gets him hard on it. That is the hottest beat for me, and it carries a small chill. I'm unsure what he feels. The page keeps it ajar, and I'm leaving it ajar. His silence is consistent, though. He also says nothing about the bathroom counter, and she reads that as "he never said."
+The kitchen scene is the sharpest thing here. Vee tells Pace about Randi: the accent, the "funny goodbye kiss." She mimes it, says "It's French, I guess," and then turns it into foreplay: "Not *that* kind of French." Pace's grin "spread, and then it left, and under it was the look she knew from his bed, and that look was no joke." She reads it as desire for her, and the page doesn't contradict her. But I know he's hearing about his lover kissing the girl they chose together, and he stays silent. Nothing about his warmth here feels fake. That is what makes the silence worse. I also notice "Peter," whispered to a sleeping man. She is giving him a tenderness he can't receive, and he never hears it. He is out cold, "gone the moment it was over."
 
-I feel for her. She decides "She loved him" and counts the ways he's said it without saying it. I want it to be true, and I distrust that a little. Her version of him is built from what he does, with no words to check it against. The swim sharpens this: "whether the man she was turning over was Pace or was somebody she had built out of wanting him." It lasts four strokes, and then the wall comes. That's the best moment in the chapter. She brushes up against the doubt and swims away from it. The pool is quieter and more honest than the brunch before it. It gives her a body that wants nothing from her.
+Cassie's "Do you love him?" is quietly the best beat. Vee answers "maybe" when the real answer is "easy to reach, easy to say," and she doesn't know why. The pool chapter takes that up: whether she built him "out of wanting," and "Did he mind?" about the cluttered counter. Both questions are circling something. The counter question might be only a guest's worry, or she might sense that she takes up room he doesn't give her. His silence ("He never said") is the book's thesis in miniature. The swim scene is lovely and quiet, with the lane and the "third one in from the wall." It's the only place her head goes empty. It also recalls the underwater refuge from the pool chapter earlier.
 
-Cassie is the steady note again: "You're a public utility," "You don't come home school nights," and "Do you love him." Vee answers "maybe" when the answer is plainly yes, and she can't say why. I'd guess she doesn't want to say it aloud to someone who might say nothing back. I trust Cassie completely.
+Friction: there's a small continuity wobble. She says she "walked right into" Randi, and Pace already knows this, since he sent Randi. Her recital to him is oddly full of Randi, and the scene doesn't mark how strange it is that he lets her tell it. Also, what stands out to me is what's missing: no Randi on the page, and nothing about Sunday's brunch beyond that clean-sweet pastry glaze. Vee's unease at the end ("did not go looking for it") reads as avoidance. The sizing paragraph about bras and underwear dropped in mid-scene felt like a detour, though a nice body-honest one.
 
-Cassie says Randi "isn't a fan", and that's the only place the chapter shows any suspicion. I also notice that Vee puts her time with Randi into the "girl stuff" bucket here. She leaves out the brunch confessions, and she mentions "your name might come up." The chapter says nothing about her shame or the bathroom stall.
+Titles: "Not in Your Bed" didn't land on the page for me. Nothing here says it. Maybe it points at Randi, or at the lines Vee won't let into his bed. I'd guess it's a line someone says later. "A Warm Reception" fits ironically: the warm house, the welcome, and what's behind it. "With a Long Spoon" still promises that something here needs distance to handle safely. No tagline appeared.
 
-**Friction.** The chapter is quiet and domestic, with little plot. The food paragraph, the eating-more-and-bras-tighter note, and the "after" aside are a touch tell-y. "There could be an *after*" is slightly muddy. The sex is told in retrospect and summary, so the erotic charge is real but lower than in the previous chapter. The Cassie scene retells material we've mostly had.
+Next, my guesses from here: the "French" kiss comes back, and someone eventually says it plainly. Vee says "I love you" first, and he answers late or sideways. I dread the day the lie surfaces, because Vee keeps handing us proof that she's all in.
 
-**Titles.** "Not in Your Bed" puzzles me. It might point to Pace's bed and the counter that isn't hers, or to how Randi is kept out of the bed Vee sleeps in. It might also be Pace's unspoken rule. I can't tell yet. Given Randi's absence, it probably recolors: someone is "not in" this bed, though everything about her is in the room. "With a Long Spoon" suggests supping with the devil and keeping one's distance, and "A Warm Reception" is welcoming on its face. The warmth here feels earned and possibly dangerous.
+**Cast present (in person):** Vee, Pace (Friday scenes), Cassie (Monday scene). **Mentioned only:** Randi, Peter/Pace's name used aloud, Garth (music), Cassie's views on sororities.
 
-**Next.** I dread the moment Vee finds out she was chosen. I want to see Pace and Randi in a room after this. I'm guessing Randi will hear about the "I love him" and react badly.
+**Heat:** 1 — warm recollected sex, the kitchen kiss and groping; charge is mostly afterglow, with no sustained build.
 
-**Cast present (in person):** Vee, Pace, Cassie. Mentioned only: Randi, and the pool regulars (butterfly man, flip-turn woman).
-**Heat:** 1 — warm retrospective sex and the French-kiss tease at the stove, but the chapter is mostly tender and contemplative.
-**Romance:** 3 — Vee admits to herself that she loves him and says "Peter" to him in the dark.
-**Motifs & images:** Repeats: the green scrunchies (ch29), Randi's accent and goodbye kiss, the slow "after" cooking (ch16), Cassie's cracked window, the pool and swimming as freedom (ch7), Vee's "Do you love him" doubt. First sightings: the bathroom counter, "streetlight," the lane line.
-**Symbolism:** The cluttered counter is Vee's whole self set down in his order. The lane line works like the counting that keeps her from thinking. The two-word "maybe" is her unsaid yes.
-**Characterization:** Vee deepens, and her happiness and her self-doubt feel genuine. Cassie is consistent. Pace stays a silent presence here and goes opaque, which fits his character, though it keeps him thin on the page.
-**Pace — within the chapter:** The kitchen scene and the swim are the strongest. The middle Cassie scene is the slackest.
-**Pace — chapter to chapter:** After the high-heat brunch this is a deliberate cool-down, a good change of register, though the run of Vee-POV chapters has little new plot.
+**Romance:** 3 — Vee's private declaration, "She loved him," and her counting of his unspoken proofs.
+
+**Motifs & images:** Repeat: Pace's warm house, "the house stayed warm now"; Pace's cooking as care, with the earlier froyo and curry; green-dotted scrunchies (ch. 30); birthmark on his side (ch. 17); Cassie's cracked window; Vee's feelings for Randi; "He never said." First: whispered "Peter"; the lane line; "streetlight" nickname.
+
+**Symbolism:** The cluttered counter against his squared razor stands for her in his ordered life, and maybe for the unspoken limit of his invitation. The pool shows cleaning words off things. The scrunchies show devotion by quantity.
+
+**Characterization:** Vee is deepening, ashamed and hungry. Pace is thin on the page here, a pleasing surface seen only through her, but his look at the French line is a good flicker. Cassie is dry and kind, a fine foil.
+
+**Pace — within the chapter:** The bed-to-bed first section is long and somewhat slack, and the pool section is a gentle, earned breath.
+
+**Pace — chapter to chapter:** After the heat-rich Halloween and brunch chapters, this is a deliberate cooldown that builds dread by quiet; momentum is holding, not sagging.

@@ -1,55 +1,37 @@
-*capture-dag-v3-grounded · gate ch051 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 819e1bd10401 · dated · memory grounded: facts ck-ch040@consensus (audited, 13 non-fact sentence(s) dropped, 5 trimmed) (stale) + raw ch041..ch044 · history ch001..ch044 · ledger no seed 640919fb60eb · 2026-11-06*
+*capture-dag-v3-grounded · gate ch051 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha bb4cd7863344 · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch049 · history ch001..ch049 · ledger no seed 2c662f5ab4e4 · 2026-12-14*
 
-REACTION:
+REACTION
 
-I am screaming. I am literally clutching my own throat at 1:00 in the morning. My hands are shaking so hard I can barely type this.
+Oh, this completely broke me open. Seeing the immovable rock finally crack from the inside out was everything I didn’t know I desperately needed, and it hurt every bit as much as it healed.
 
-WHAT A CHAPTER. Helen Rivers just pulled every single tripwire on this board simultaneously!
+Starting at that battered, grease-scented double-wide diner with Sheri was such a stroke of genius. Sheri is the ultimate truth-teller in this universe—she doesn’t care about his stoic philosophy, she doesn’t buy his intellectualized bullshit, and she will literally steal his fries while telling him flat out that withholding the words makes him the coward in the room. When she laid it down that choosing not to speak means his fear matters more to him than holding onto the girl, she voiced the exact grievance that has been rotting between him and Vee. And watching him try to romanticize his culinary care only to have Sheri immediately puncture it with an order to get over himself was peak grounding. He needed that reality check desperately.
 
-First of all, Vee’s arrival—the red-eye from Ohio, the gray morning at Roanoke airport, dragging herself into that dark dorm room with Cassie gone, completely crushed by a month of silence from Pace. And where does she run when her heart is hemorrhaging? Straight across campus to Randi’s. That bedroom scene was pure, suffocating psychological genius. Randi pushing her luggage, her expensive Gstaad dresses, onto the floor because *the wrecked girl in her doorway came first*! And then methodically, brilliantly dismantling Vee’s panic: dismantling the phantom blonde ("Sheri"), reminding Vee that Pace hoards her like gold and never checks his phone, and diagnosing Pace’s silence not as indifference, but as a terrified boy backed into a corner holding himself still. Randi knows him so well it's chilling—and she uses that intimate knowledge to comfort the woman they are both obsessed with.
+And then we come back to that empty house.
 
-AND THEN RANDI’S PLAN.
+The descent into the dark with the whiskey—this disciplined, hyper-regulated athlete who never drinks alone, systematically poisoning his own control just to silence the silence—was excruciating to witness. The way his phone became a gallery of ghosts, scrolling past the joyful, unscripted domestic photos of Vee with sugar in her coffee, and then running headlong into the six-week absence of Randi. He finally had to acknowledge that Randi didn't just walk away with hormones; she fled because of that green satin, because of the drawer, because the threesome fantasy was always a fragile paper shield over a terrifying amount of genuine feeling.
 
-*“You just show up already being the answer... that good long coat... and nothing under it.”*
+But the morning after. *God.*
 
-SWEET MOTHER OF GOD.
+The absolute indignity of the hangover, the smell of bleach in the hall from where he lost his dinner, the mechanical preparation of cold, joyless meal-prep chicken and broccoli—it stripped away every ounce of his domestic godhood. He wasn't the master craftsman orchestrating everyone's pleasure from the center of a warm kitchen anymore; he was a wrecked, sick, lonely man shivering at a laminate table.
 
-Randi literally hands Vee the nuclear option! Walking her down from her mother’s church-basement "slut" shame, turning it into the ultimate, breathtaking gesture of female bravery. And then going to the closet and handing over those lethal, multi-strapped gladiator stilettos that put the leg on display clear to mid-calf! Vee standing there holding the straps, her nipples instantly aching and hard against her shirt, thinking it’s anticipation for Pace—when Randi is the one who curated the outfit, Randi is the one who touched her knee, and Randi is the one holding the other end of the shoes.
+And then the core wound finally opened: Daphne. We have wondered about her since chapter one. Hearing him lay bare the logic that has governed his entire adult life—that giving your words to someone makes their departure an extinction-level catastrophe, and that silence was the only armor he had left—made his cowardice on the sun porch make profound, agonizing sense. He didn't withhold the declaration because she was just a casual body in his woods; he withheld it because she had become so massive that naming it terrified him down to his bones. He knew exactly what she was giving him with the meal metaphor, and he chose the smaller truth because he was weak when she needed him to be brave.
 
-AND THEN THE FOYER. THE KISS.
+The false alarm of the truck on the highway was the final knife. Watching his body physically lurch toward the gravel drive, straining for the hum of her beat-up car, only to listen to the engine fade into the distance—and then the complete, shuddering, weeping breakdown over cold poultry. The control is dead. The stoicism is pulverized. He is sitting alone in the ruins of the neat little world he tried to keep safe from feeling, knowing he broke the best thing in his life with his own hands. What a staggering, phenomenal chapter.
 
-I STOPPED BREATHING. I PHYSICALLY GASPED.
-
-Vee didn't just lean in. Vee didn't just accept the French double-press. *Vee turned back from the latch, took Randi’s face in BOTH HANDS, and kissed her mouth until the thing in her chest had somewhere to go.*
-
-FOUR MONTHS OF RANDI LEANING IN, AND VEE FINALLY CAME BACK AND TOOK HER MOUTH.
-
-The shift in perspective to Randi standing in that hall after the door shut—her hand against her own lips, laughing that short, stunned, idiotic laugh of pure, disbelieving joy, her Kentucky accent slipping all the way to the surface—was so achingly real and triumphant.
-
-AND THEN BROOKE.
-
-CHILLS. Absolute, ice-water-down-the-spine terror.
-
-Brooke was waiting like a sleek viper in the kitchen. Brooke saw the kiss under the composites. And Brooke laid out the brutal, velvet-wrapped sorority reality: *"Play all you want, privately, or for the boys... The day he thinks it's true... You remember Lauren Pike... You've got a position in this house, and you've got her. You need to choose."*
-
-The threat is out in the open. The surveillance is complete. Randi has to choose between Standards/her untouchable sorority life and Vee. And meanwhile, Vee is currently at the dorm resting up, getting ready to drive out to the woods tonight in four-inch strapped stilettos and nothing under her coat to throw herself at Peter’s feet!
-
-Tonight is the night. Pace has been weeping at his kitchen table over his cold chicken, and Vee is about to open her coat on his porch. I am vibrating with adrenaline. Turn the page right this second!
-
-GATE 45 — My Friend Randi
+GATE 50 — The Usual
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
-HEAT: 3
+HEAT: 0
 ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: The jaw-dropping escalation of Vee taking Randi's face in both hands for a passionate goodbye kiss, followed instantly by Brooke's chilling ultimatum under the composites, was an absolute masterclass in erotic tension and dramatic stakes.
+WHY: Stripping away Pace’s legendary physical and emotional control to reveal the raw, sobbing cowardice behind his silence was an absolute triumph of character interiority. Sheri’s brutal honesty combined with the gut-punch reveal of the trauma behind his missing words made his reckoning with loving Vee completely unforgettable.
 
 LEDGER
-+ FEAR: Brooke is going to use Lauren Pike's fate to force Randi off Standards or expose Vee if Randi doesn't drop her.
-+ LOVE: Vee turning back from the front door to take Randi's face in both hands and kiss her out of pure, overwhelming gratitude and desire.
-+ WAITING: Tonight—Vee arriving at Pace's house in Randi's strappy heels and nothing under her long coat.
-~ [F2.2] CONFIRMED: Brooke officially confronted Randi in the kitchen, warning her that her visible romance with Vee threatens her position on Standards.
-~ [F17.2] SHIFTED: Vee is no longer just normalizing Randi's kiss—Vee actively initiated and prolonged a deep mouth-to-mouth kiss, taking Randi's face in both hands.
-~ [F43.1] CONFIRMED: Vee ran straight to Randi's room the moment she landed on campus, putting herself entirely in Randi's hands to fix her heartbreak.
-~ [W43.2] SHIFTED: The reunion didn't wait for Tuesday's Anthro class; Vee ran straight to Randi's house on Friday morning, setting up tonight's confrontation with Pace.
++ LOVE: Sheri’s no-bullshit clarity, forcing Pace to confront that his silence is cowardice rather than noble restraint
++ LOVE: Pace finally having his stoic defenses utterly shattered, sobbing alone over cold chicken after mistaking a passing truck for Vee
+~ [L1.1] SHIFTED: Pace's patient, observant domestic dominance is no longer an untouchable fortress; it has completely unraveled into lonely, broken domestic devastation
+~ [G44.2] ANSWERED: Pace's deflection of the meal metaphor wasn't cold indifference or treating her as just sex; he actively knew what she offered, wanted to give it back, and chose cowardice out of absolute terror of loving someone after Daphne
+~ [G47.2] FORGIVEN: Pace's philosophical evasion is forgiven now that we see the agonizing, raw grief of him realizing he destroyed his own happiness out of fear
+~ [F1.3] SHIFTED: Pace is no longer blindly confident in his patient silence; he is fully aware that his refusal to speak has driven Vee away and broken his own heart
++ WAITING: Pace crossing the distance to campus in January to actually spend the words he withheld

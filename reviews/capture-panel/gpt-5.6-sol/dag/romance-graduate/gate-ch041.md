@@ -1,77 +1,60 @@
-*capture-dag-v3-grounded · gate ch041 · gpt-5.6-sol · romance-graduate · prompt-sha f302bdd10d12 · prose-sha b29cb00cede3 · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) (stale) + raw ch031..ch034 · history ch001..ch034 · ledger no seed 6d90dbfd1615 · 2026-11-06*
+*capture-dag-v3-grounded · gate ch041 · gpt-5.6-sol · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 54c493772d6c · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) · history ch001..ch040 · ledger no seed f8e33a8b034f · 2026-12-14*
 
-REACTION — Oh, Randi found the panties.
+REACTION — Oh, he pushed the drawer shut.
 
-That final inch of open drawer changed the whole morning. The house did not shift it open. She went looking after Pace told her Vee waits all week for brunch, after she admitted Vee pursued the kiss, after Pace gently removed the excuse that she was kissing Vee for him, after she came around him while insisting desire was work. She woke, went into the bathroom, saw Vee’s drawer—her top drawer, the easy one, the place Pace made by compressing himself—and then searched the bedroom until she found the green satin hidden under his shirts.
+That is where the whole chapter landed for me. Randi leaves Vee’s drawer standing open by an inch after finding the green panties hidden under Pace’s shirts, carries them into sex, cries into his neck, abandons the coffee he made for her, and leaves with the polished smile back in place. Pace encounters every piece of evidence separately and supplies an innocent explanation for each one. Hormones. A fair grief about not having given him a keepsake. An old house shifting in the cold. He is so practiced at reading women’s bodies and so catastrophically willing to stop reading when the answer threatens the world he wants.
 
-And what she did with it scared me.
+And earlier he told Randi, “It isn’t you I’m checking on.” Good. Finally. That may be the first time he has clearly distinguished Randi’s confidence from Vee’s consent instead of treating Randi’s management as sufficient proof that the plan remains beautiful. He asks whether Vee is all right, catches the dodge from happy to radiant, insists that Vee must consent every time, and later refuses to accept “She’d be sad if we stopped” as an answer to whether she wants the kisses. He knows expectation, affection, dependence, and bodily response are not identical to consent.
 
-She did not confront Pace. She did not ask what Vee had given him or when. She carried the panties into the kitchen like a wound, kissed him silent, put his hand between her legs, and took the whole thing into sex. Again. That is Randi’s method when something becomes emotionally unbearable: turn it into something erotic before anyone can ask what it means. Except this time she physically pressed Vee’s private gift between herself and Pace while refusing every form of care he ordinarily gives her. No mouth, no hands, no turning her over, no pacing he chose. She held Vee against his chest and used him hard enough to get past whatever she had found in that drawer.
+Which makes it maddening that he still will not apply that knowledge to the concealed arrangement itself.
 
-It was scorching, but it was not joyful. The four-times sex on the couch was hot because Randi’s truth kept escaping through her body faster than she could revise it. The morning sex was desperate. She would not look at Pace. She left his shirt on because opening her hand would have required releasing the panties. Then she came with a sound he had never heard and cried into his neck. I did not experience those tears as meaningless bodily overflow for one second.
+Randi says Vee chooses every Saturday, and yes, she chooses brunch. She chooses the booth, the disclosures, the goodbye, and now that final half-inch of Randi’s mouth. But she does not know what she is choosing inside. She does not know the woman kissing her is Pace’s lover, that her stories come home to this couch, or that Pace is inside Randi while asking whether Vee wants the kiss. Pace can interrogate one small act with exquisite care while leaving the enormous counterfeit context untouched.
 
-Pace’s interpretation hurt because it was tender, plausible, and wrong. He thinks the grief is that Vee gave him something intimate to keep and Randi never has. But Randi’s wound is larger than keepsakes. Vee has a drawer in his bathroom. Vee’s belongings are integrated into the house. Vee left behind a piece of herself voluntarily, and Pace preserved it exactly as she gave it to him. Meanwhile Randi has been in this house longer, locks its door, knows its rooms, leaves her bag on the chair—and still seems to understand herself as someone who must arrive composed and leave no claim that cannot be packed away.
+The sex was ferociously hot, and I hated how completely the interrogation worked on me. Randi describing the hug while Pace enters her, the involuntary clench on “I kiss her mouth,” Pace slowing because he wants the rest—this is Vee becoming their erotic language again in the most literal possible way. But this time Pace keeps stripping away Randi’s excuses. Not whether Vee would miss it. Not whether the kiss serves the threesome. Not whether someone has to acclimate her. Do *you* like it?
 
-And she has just spent the night hearing how completely Vee belongs in both halves of Randi’s hidden life. Pace tells her Vee gives up the house for those Saturdays. Vee pursues Randi’s mouth. Pace has made Vee a place. The panties turn that entire emotional structure into an object Randi can hold, and she cannot bear it except by putting it between them and making herself the one who controls what happens next.
+“I’m doing it for you” is Randi’s oldest shelter. She used it when she first asked for another woman; she has used Pace as the grammatical route around her own desire ever since. Then his kind “You don’t have to do it for me” removes the shelter so completely that she comes. Her body answers before the face can. And afterward, wrecked beyond arranging it, she finally says the clean sentence: “God, I want her.”
 
-The untouched coffee devastated me. The first chapter’s apple slices were Pace knowing exactly how Randi could receive food. Here he prepares her coffee before she wakes, and she leaves it standing. She has come through nothing. She has put the face back on.
+There it is. No *us*, no gift, no preparation, no future threesome. Her.
 
-But before that morning, God, the couch.
+Then she hears herself and immediately repairs it. “For us.” The correction is almost heartbreaking now because the truth has already been spoken into the wood. Pace heard it. I heard it. Randi finally heard it too.
 
-Randi finally told Pace the truth that mattered: Vee came after her. Not merely that kisses happen, not merely that Randi initiates and Vee tolerates some charming custom. Vee took the last half inch because she wanted more. Randi had carried that fact for two days, and the telling was almost unbearably erotic because it was also the first time Pace had enough information to ask the right question.
+What frightened me was Pace’s answer. He says he wants Vee too, which is true, but that was not quite the question Randi was asking. She had exposed a desire that belongs to her alone and then anxiously rebuilt the couple around it. “Aren’t you?” asks him to make her wanting safe by making it shared again. He does. He never tells her that she can want Vee even where he is not present. He never asks what happens if Saturdays are hers in a way that is not preparation for him.
 
-“Does she want it?”
+And God, the tenderness after. Randi admitting that being seen makes her feel real and frightens her was perhaps the most naked thing she has ever said to Pace without disguising it as sex. “Then I’ll be careful with you” should have comforted me completely. He means it. He gets the blanket before she asks, gives her weight when she pulls, thinks before offering praise because he knows she can detect an automatic answer. “You are extraordinary” lands because he chose it for the actual woman holding on to his arm.
 
-I loved him for that. He does not accept radiance as proof. He does not accept that Vee returns every Saturday as sufficient consent to whatever Randi is building there. He separates happiness from understanding and insists that Vee’s wanting matters independently of Randi’s certainty. “It isn’t you I’m checking on” landed like a blade. Pace trusts Randi’s appetite and competence. He does not automatically trust that Vee knows what she is consenting to.
+But being careful with Randi cannot mean accepting every face she gives him.
 
-Randi’s answer frightened me because it was the exact defense of someone who knows the facts are incomplete: Vee chooses every Saturday. Yes, she does. Vee chooses Randi with increasing clarity. She chooses the brunches, the class, the touch, the second kiss. But she is choosing inside a false account of who Randi is, who Pace is to her, and what happens to everything Vee says afterward. Repetition does not repair missing information.
+The green panties were devastating. Vee handed those to Pace as a deliberate gift on the first night she stopped treating her appetite as evidence against herself. Randi finds them preserved under his shirts, folded around the visible proof of Vee’s desire, and something in her breaks open. She presses Vee’s token between their bodies and refuses Pace every familiar form of participation. No mouth, no hands, no turn beneath him, no dirty talk. She decides the speed, uses him, watches the wall, and holds the satin against his chest like a wound.
 
-Then Pace gives Randi the one reassurance she actually needs: Vee talks about her with the same extraordinary hunger she brings to him. I felt Randi receive that. Saturdays are hers. Two hours when Vee’s attention does not go anywhere else. That is not preparation for a threesome; that is a relationship Randi treasures as its own place.
+That did not feel like a simple threesome fantasy. It felt like jealousy, grief, violation, identification, and desire all becoming physically indistinguishable. Vee gave Pace something Randi has never been able to give him: appetite without a face over it. Randi uses the gift to get herself off, then cries because she cannot tell whether she wants to possess Vee, become Vee, be wanted by Vee, or be kept by Pace with the same unmistakable evidence of having chosen him.
 
-And still she nearly leaves out the goodbye.
+And Pace’s interpretation is so close and still wrong. He understands that there is grief in the panties. He thinks it may be because he keeps something of Vee’s and Randi has never offered him anything. That is part of it, surely. But he does not ask why Randi was in the drawer, whether she opened Vee’s drawer first, what she was looking for, or why the grief required Vee’s intimate gift physically between them. He lets “hormones” stand because asking would require Randi to say what she cannot yet survive saying—and because not asking protects him from what the answer might reveal about the arrangement.
 
-Watching Pace patiently pull the truth through pleasure was intensely hot and ethically complicated in a way I loved. He is not extracting information Randi has asked to keep private; she came intending to tell him and repeatedly stops where the meaning becomes dangerous. He keeps asking the question beneath her choreography: not what happens, not how Vee looks, but whether Randi likes it.
+The untouched coffee hurt almost as much as the tears. Pace has spent this entire series feeding women according to what he knows: thin apple slices, the saved bowl, coffee ready before light. Randi leaves this one exactly where he placed it. He notices but turns the observation into proof that she recovered before leaving. She did not recover. She put herself back together.
 
-Her evasions became almost painful. It is work. It is for the threesome. Somebody has to get Vee accustomed to her mouth. Then Pace says the kindest and most threatening possible thing: “You don’t have to do it for me.”
+And then Vee’s drawer. Randi has been through it. I do not believe for a second that the old house pulled that drawer open after Randi spent an unnaturally long time alone in the bathroom. She went looking through the place Pace made for Vee, then went to his bedroom and found the panties he kept. Pace looks directly at the open evidence and explains it away with weather.
 
-There goes the entire shelter.
+I am dying to know what she saw in that drawer. The face cream, the makeup, the green scrunchies he bought in plenty, every small proof that Vee is not merely visiting but being expected. Randi already knew about the sex and the sleeping and the coffee. Now she has touched the architecture of Vee’s permanence.
 
-Her orgasm on “doing the work” was funny for half a second and then sad, because her body answers before the girlfriend costume can repair the story. Pace removes himself as the reason, and Randi comes. Later “God, I want her” escapes completely clean—no invented man, no playful hypothetical, no “us”—and she hears it only after it is already in the room. She immediately adds *for us*, but the original sentence remains true.
+This chapter finally gave me Randi’s undisguised “I want her,” and then showed exactly how violently she still has to bury it. Pace sees more of her than anyone ever has. He also just watched her cry with Vee’s panties between their bodies and decided the house had shifted in the cold.
 
-Pace’s “I am” matters too. He wants Vee, wants the three of them, and is plainly aroused by Randi’s account. But he does not require Randi to make her own desire a service to him. He keeps handing her ownership of it, and ownership is exactly what scares her.
-
-Then she says the thing underneath the whole book: being seen makes her feel real, and some nights it frightens her.
-
-That broke my heart. This is the first time Randi has directly described what happened on the bench without mentioning the bench. Pace saw her so fully that she became real to herself, and the reality was frightening enough that she put the polished woman back between them. Vee receives that same total attention as liberation. Randi receives it as existence and threat at once.
-
-“Then I’ll be careful with you” was beautiful, and not enough. Pace means it completely, but he still does not understand that Randi’s greatest danger is not something he might do too roughly. It is the fact that he keeps seeing the truth she cannot survive naming. When she asks him to say something nice, he thinks and gives her “extraordinary,” and she accepts it—but by morning she is searching for physical proof of where she stands beside Vee.
-
-I am also furious that Randi told Pace almost the entire brunch and concealed the photograph. She tells him about food, sleep, Vee’s happiness, the kiss, even the wet hair in class. She does not tell him she saw the full nude he composed. That image remains a private intimacy between Randi and Vee, protected from Pace even though his gaze made it. Randi is no longer only withholding Vee’s reciprocal kisses to keep Pace central. Now that Pace knows Vee wants her, she is withholding the parts that belong to Randi alone.
-
-And the drawer is no longer only romantic. Vee’s drawer was the wordless answer she trusted. Now Randi has opened it without permission, read the claim it represents, and left it visibly ajar. Vee’s safest evidence of belonging has been entered by the person whose existence Pace removed from its meaning.
-
-I need Tuesday morning immediately. I need to know whether Vee notices the drawer, whether anything is missing or moved, and what Randi looks like when she sits beside her after holding those panties and crying in Pace’s bed.
-
-GATE 35 — Four
+GATE 41 — Four
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
 HEAT: 3
 ROMANCE: 3
-ALMOST-STOPPED: none
-WHY: Pace strips away Randi’s claim that kissing Vee is work done for him until her body and finally her mouth admit “God, I want her.” Then Randi finds Vee’s panties and drawer, turns the wound into sex, cries, and leaves with her face restored; I need to see her sit beside Vee after crossing that boundary.
+ALMOST-STOPPED: “It isn’t you I’m checking on.”
+WHY: Pace finally insisted that Vee’s consent matters independently of Randi’s confidence, then stripped away every excuse until Randi admitted, “God, I want her.” But when she searched Vee’s space, used Vee’s intimate gift between them, cried, and left her coffee untouched, he accepted “hormones” and explained the open drawer away.
 
 LEDGER
-+ FEAR: Randi’s discovery of Vee’s drawer and hidden panties has made Vee’s growing place in Pace’s house feel like a threat, and she may act on that jealousy without ever admitting what she found.
-+ LOVE: Pace asking whether Vee actually wants the kisses, refusing to treat happiness, repetition, or arousal as substitutes for informed desire.
-+ GRUDGE: Randi searches Pace’s private drawer, takes Vee’s intimate gift into sex, and leaves Vee’s bathroom drawer open after entering a space neither of them gave her.
-+ WAITING: I need Vee’s next morning in the bathroom—whether she notices the drawer was opened, and whether Randi disturbed or took anything.
-~ F1.1 DEEPENED: Randi finally admits that Pace seeing her makes her feel real and frightened, then converts the threat of Vee’s place in his life into sex before restoring the polished face.
-~ F3.1 DEEPENED: Pace sees Randi crying with Vee’s panties between them but accepts “hormones” and supplies a keepsake grievance that misses the much larger wound.
-~ F8.4 DEEPENED: Vee’s private gift and the drawer that signifies her place in Pace’s house have now been discovered and erotically used by Randi, while Vee still does not know the other relationship exists.
-~ F18.1 SHIFTED: Randi finally tells Pace that Vee pursued her kiss, but still insists the intimacy is preparation “for us” until Pace explicitly removes himself as its excuse.
-~ S21.2 SHIFTED: Pace is no longer safely central to Vee’s desire—Randi admits “God, I want her” after learning Vee chose the second kiss, then immediately retreats to the threesome explanation.
-~ F25.2 DEEPENED: Pace checks Vee’s consent more carefully than Randi does, but still cannot imagine that Randi has searched Vee’s place in his house and used her private gift as material between them.
-~ F32.1 DEEPENED: The drawer Vee accepts as a loving answer has now become legible to Randi as a claim on Pace, without ever having been named or protected as Vee’s space.
-~ F33.1 DEEPENED: Vee’s belief that she is not being shared is now even more dangerously false: Randi physically brings Vee’s intimate gift into sex with Pace after privately viewing the photograph Vee believed belonged to his sealed world.
-~ W34.2 DEEPENED: Randi recounts nearly every intimate detail of brunch to Pace but conspicuously withholds the nude photograph, keeping that act of Vee’s exposure as something belonging only to the two women.
++ GRUDGE: Randi searched Pace’s private drawer, handled the panties Vee deliberately gave him, used them during sex, and appears to have gone through Vee’s bathroom drawer too—another secret entry into Vee’s intimacy without an informed yes.
++ WAITING: I need to know what Randi saw in Vee’s drawer and what she was looking for before she found the green panties under Pace’s shirts.
+~ F1.1 DEEPENED: Pace sees Randi’s tears, the untouched coffee, the recovered smile, and Vee’s drawer left open after Randi’s long silence in the bathroom, then accepts “hormones” and an old house shifting rather than recognizing the face she has put back on.
+~ F3.2 DEEPENED: Pace now explicitly checks whether Vee consents to Randi’s kisses, but Vee still does not know those kisses are being described and eroticized during sex between the concealed lovers.
+~ W4.5 DEEPENED: Randi finally says the undisguised truth—“God, I want her”—but immediately retreats into “for us,” while Vee’s own desire remains bodily chosen and still unnamed.
+~ G11.1 DEEPENED: Vee’s green panties, given to Pace as a private token of her freed appetite, become a literal object in Randi and Pace’s sex without Vee knowing either lover has used her gift this way.
+~ W11.2 DEEPENED: Randi cries against Pace with Vee’s panties between them and leaves her coffee untouched; Pace asks briefly, accepts “hormones,” and once again lets the arranged face close the question.
+~ F26.2 DEEPENED: Randi’s secret access has moved from Pace’s phone into his drawers and Vee’s designated space, letting her handle intimate evidence of Vee’s place in the house without either person knowingly allowing it.
+~ S26.3 DEEPENED: Finding Vee’s carefully preserved panties beneath Pace’s shirts—and seeing the drawer he emptied for Vee—confronts Randi with physical proof that Pace keeps Vee’s desire and is making her permanent.
+~ W36.3 DEEPENED: Pace now insists that Vee must consent to every kiss and refuses Randi’s evasions, proving he understands the distinction he still will not apply to Vee’s uninformed place inside the larger relationship.

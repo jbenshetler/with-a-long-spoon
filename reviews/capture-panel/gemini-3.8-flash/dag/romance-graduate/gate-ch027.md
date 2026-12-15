@@ -1,31 +1,32 @@
-*capture-dag-v3-grounded · gate ch027 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha b3b510094f17 · dated · memory grounded: facts ck-ch020@consensus (audited, 5 non-fact sentence(s) dropped, 1 trimmed) (stale) + raw ch021..ch026 · history ch001..ch026 · ledger no seed 133e25f732fe · 2026-12-10*
+*capture-dag-v3-grounded · gate ch027 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha b3b510094f17 · dated · memory grounded: facts ck-ch020@consensus (audited, 6 non-fact sentence(s) dropped, 1 trimmed) + raw ch021..ch026 · history ch001..ch026 · ledger no seed 4fe665c94b87 · 2026-12-14*
 
 REACTION:
 
-Oh, god. My stomach is in actual knots. This chapter felt like watching someone step off a curb into oncoming traffic, entirely of their own making, and I couldn't look away for a single second.
+Oh, *Vee*. Oh honey, no. My stomach completely dropped the second she walked out of that bar.
 
-The lesson on the concrete pad with the taped-up boom box was *so* good—it had that exact, unhurried, grounded intimacy that makes Pace so completely intoxicating. When he told her, *"Give me something to push back against... being jelly doesn't work,"* and then had her close the distance so his feet wouldn't land on hers, it was just pure, electric instruction. It’s the same way he seduces her, the same way he fitted the dress: clear boundaries, absolute competence, giving her the physical framework so she can stop living in her head and just surrender to the movement. When she finally stopped guessing and just let his body inform hers, it was breathtaking.
+I was flying high in the first half of this chapter. The boom box with electrical tape on the handle? Pace teaching her to dance on the cold concrete pad under the gym floodlights, telling her that being "jelly" doesn't work, making her press into his shoulder, demanding she close the space between them so he wouldn't step on her feet? God, the tactile eroticism of his specific brand of instruction is intoxicating. It’s the exact same patient, immovable dominance he brings to the kitchen, the sewing table, and the bed. It’s literally: *stop anticipating, stop overthinking, surrender to the frame and let me carry you.* Watching her finally click into the three-step and realize the information was transferring directly through his palm into her body before her head could mess it up was pure magic.
 
-And then they get to The Rusty Nail, and you can practically smell the beer and hairspray and cold linoleum. That blonde slithering up to Vee with that faux-sweet, poisoned-dagger sorority smile—*"All us girls love him. He's so good about getting a girl home safe at the end of the night"*—was so brutally well-observed. It struck right at the deepest, most agonizing fault line Vee has: her terror that she isn’t special, that she’s just an easy, oversized, gullible mark who spread her legs because a nice man gave her a little attention. Her mother’s ugly little voice (*"floozies," "a man like that has girls"*) piped right up, and Vee just completely detonated.
+And then they walked into the Rusty Nail.
 
-Watching her spit that venom at Pace—*"Does your service include getting the girls home safe from here, too?"*—made me wince so hard I think my shoulders touched my ears. And Pace’s reaction was devastatingly in character: no shouting, no defensive arguing, just the light going completely out of his eyes, setting down his full beer, and walking out into the cold. Then he still sends someone over with cab money for her! The older bartender setting Vee straight was the splash of ice water she earned (*"Wasn't him they were jealous of, honey"*), and watching Vee sit there in the harsh closing lights realizing she’d just savaged the one man who actually treats her like gold was agonizing.
+The psychological setup here was lethal. You take a girl who has spent her entire life marinated in her mother’s toxic evangelical purity-culture bullshit—a girl who has to fight off the internal slur *floozie* every time she puts on nice clothes or has good sex—and you drop her into a room full of pretty Southern women who all know and adore her man. The blonde at the bar didn’t even have to work hard; she just dropped a couple of catty, territorial little barbs about him getting girls home safe, and Vee’s lifelong insecurity detonated like a landmine.
 
-And then that final beat. That absolute *chilling* final beat.
+What makes it so agonizing is that Vee’s reaction is so deeply, horribly human. The instant she felt like she wasn't special, the shame roared back: *a few dates and she'd spread her legs like a slut.* She lashed out with pure venom, accused him of running a "service," and stormed off to nurse a beer and self-flagellate. And Pace! Pace didn't fight back, didn't make a scene; he just went completely still, put his beer down, and walked out. Leaving fifty bucks with a regular to make sure she got a cab anyway. He is so profoundly decent, and she knows it, which made her post-mortem with the bartender so excruciating. Finding out from an exhausted older woman that Pace *never* brings dates, is basically the bar's designated protector, and that the women were jealous of *her*? The absolute humiliation.
 
-She doesn't wake Cassie, because Cassie would ask the hard, protective questions. Instead, she decides she’s going to go to Randi to "fix it." My jaw literally dropped. Vee is running straight to the architect of her destruction to cry about her fight with Pace—right after Randi intercepted Vee’s photo, hacked Pace’s phone with Vee’s birthday, and sent that dirty text in Pace’s name! Randi is going to feast on this. She is going to comfort Vee, stroke her hair, validate every single insecurity, and maneuver herself right into the driver’s seat of Vee’s reconciliation. The dramatic irony is practically choking me. I need the next chapter immediately.
+And then the ending. She goes home, puts on his washed flannel shirt, lies three feet away from Cassie—the one person who would actually tell her the cold, hard, loving truth without an agenda—and decides her solution is to go run to *Randi*.
+
+I literally put my hand over my mouth. *Do not go to Randi.* Randi is currently sitting on the stolen photo, the impersonated text, the hidden silk remnant, and the unhinged obsession with getting Vee into bed. If Vee walks into Randi’s sorority room vulnerable, crying, and confessing a fight with Pace, Randi is going to feast on that opening like a shark in bloody water. The dramatic tension is unbearable.
 
 GATE 27 — Lesson
 DECISION: CONTINUE
-CAPTURE: 10
+CAPTURE: 9
 NEXT: 10
 HEAT: 1
 ROMANCE: 2
 ALMOST-STOPPED: none
-WHY: The dance lesson on the concrete pad was pure grounded magic, and Vee’s agonizing, insecurity-driven self-sabotage felt painfully authentic. Ending on her deciding to take her heartbreak straight to Randi is absolute masterclass suspense.
+WHY: The dance lesson on the concrete pad was breathtakingly intimate, making Vee's sudden, shame-fueled spiral at the bar feel raw and painfully real. Watching her alienate Pace only to decide that *Randi* is the person to help her fix it has the tension cranked to an absolute breaking point.
 
 LEDGER
-+ FEAR: Vee going to Randi for relationship advice about Pace is handing the fox the keys to the henhouse right when Randi is at her most unhinged.
-+ LOVE: Pace's complete lack of performance—dancing on a cold concrete pad with an old taped boom box and treating the women at the bar with quiet, decent respect.
-+ FEAR: Pace will interpret Vee's outburst as a fundamental lack of trust in his character and retreat behind his polite emotional walls.
-~ F4.2 DEEPENED: Vee actively bypassed Cassie because Cassie would make her face the truth, choosing instead to bring her rawest emotional vulnerability straight to Randi.
-~ S26.1 SHIFTED: Now that they've had a massive blowout fight, Vee won't be casually quoting that late-night dirty text back to Pace, giving Randi's forgery cover to fester.
++ LOVE: Pace teaching Vee the three-step on the concrete pad with an old boom box
++ FEAR: Randi will weaponize Vee's fight with Pace to drive a wedge between them and engineer her own move on Vee
+~ [F3.2] DEEPENED: Randi will have the ultimate opening to manipulate Vee now that Vee is bringing her relationship heartbreak straight to her door
+~ [F14.2] DEEPENED: Vee feeling like "just next" to Pace proves how fragile her newfound confidence is, making the eventual reveal of the setup even more lethal

@@ -1,44 +1,43 @@
-*capture-dag-v3-grounded · gate ch040 · gemini-4-argon · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 7836f8087b8a · dated · memory grounded: facts ck-ch030@consensus (audited, 3 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch037 · history ch001..ch037 · ledger no seed 50478741ee7e · 2026-12-09*
+*capture-dag-v3-grounded · gate ch040 · gemini-4-argon · romance-graduate · prompt-sha f302bdd10d12 · prose-sha a7767854789e · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch039 · history ch001..ch039 · ledger no seed 113aebaa8dd2 · 2026-12-14*
 
 REACTION
 
-Oh, this little chapter just went straight into my chest like a splinter—a "kernel" at the bottom of the bowl that won't break down.
+Oh, this chapter is small and quiet and it just landed three direct hits right in the center of my chest.
 
-After the intense, velvet-booth high of Chapter 34, stepping out into the overheated dorm hallway with a warm plastic basket of laundry and smelling burnt-butter microwave popcorn under Meg's door felt like waking up in the real world. Look at the first sentence: *"Monday was the first of the nights she'd asked him for."* After Cassie told her flatly last Monday (*"You don't come home school nights"*), Vee asked Pace for some nights back in her own life so she could do her laundry and her stats reading—and the second she comes back up from the basement, she realizes how long it's been since she sat on Meg's bed watching *Titanic* with her actual peers! Look at how generous Meg and Kayla are when they open the door: *"Cast out from Shangri-La?"* and immediately shifting apart on the bed to make room for her without an ounce of resentment that she's been MIA for a month.
+Look at the chapter title first: **Kernel**!
+On the surface, it's the unpopped hard kernels at the bottom of the microwave popcorn bowl while Vee, Meg, and Kayla watch *Titanic*—the hard little things left at the bottom when the warm, buttery fluff is gone. And in math/signal processing (Pace's world!) AND psychology, the *kernel* is the irreducible core—the hard little truth sitting at the bottom of everything that won't pop or dissolve away:
+1) *"Monday was the first of the nights she'd asked him for."* After Cassie's comment in Chapter 36 (*"You don't come home school nights"*), Vee asked Pace for some school nights back in her own dorm so she wouldn't lose her classes and her friends. And look at how poignant it is when she smells popcorn under Meg's door and remembers early October—sitting on Meg's bed watching *Titanic* with her phone face-up on her knee waiting for Pace to text her (Chapter 12!), before her whole life got swallowed up by the house in the woods and Saturday brunches with Randi.
+2) And inside that warm, hilarious dorm room with Meg and Kayla (I laughed out loud at Kayla burying her nose solemnly in Pace's freshly washed flannel shirt—"He smells kinda generic. I mean, clean, but nothing special. To me" / Meg: "She just washed it"—and then the *"I lay my head in his lap—"* / *"Face up! Pervs. He reads to me"* exchange!), TWO huge things get clocked by Vee's real-world friends!
 
-And Kayla solemnly climbing off the bed to smell Pace's legendary flannel shirt on the hanger, shutting her eyes, and saying:
-*"He smells kinda generic. I mean, clean, but nothing special... To me."*
-*"She just washed it,"* Meg says without even looking away from the screen! I laughed out loud—and then Kayla smoothing it flat with both palms and giving it a respectful little pat!
+First, Kayla—sweet, bubbly, round-faced Kayla, who isn't even trying to be a detective—looks at Vee's face when Meg asks *"What about your new friend? The sorority girl?"* and says:
+> *"That's your Pace face," Kayla said, and pointed a piece of popcorn at her.*
 
-AND THEN THE TWO SNAGS IN THE CONVERSATION. Both of them made my breath catch:
-First, Kayla asks:
-*"So what do you do? Watch movies? All those weekends with your boyfriend?"*
-*"Vee's hand stopped with the popcorn halfway up, something snagging under her ribs, and she was talking before it let go."*
-WHY DID SOMETHING SNAG UNDER HER RIBS?! Because of the word **boyfriend**! The exact word from the jacket blurb (*"He gives her everything but a word for what they are"*). Kayla calls Pace her boyfriend as the most natural, obvious thing in the world after "all those weekends," and it snags right under Vee's ribs because Pace has *never* called himself her boyfriend or given her a word for what they are! And notice how Vee talks right past the snag by making a sex joke ("Movies? We'd have to get out of bed") and then telling them about how Pace reads *Alice in Wonderland* to her with her head in his lap and does the voices! (Which, by the way—Pace reading *Alice in Wonderland* aloud to Vee with voices while her head is in his lap?! My heart!)
+MY JAW DROPPED.
+Out of the mouths of babes! Kayla has never even met Randi or Pace, she doesn't know a single thing about the triangle, and the second Vee says *"Randi,"* Kayla points a piece of popcorn at her and says: **"That's your Pace face"!** Because Vee's face lights up with the exact same infatuated, dopey, in-love glow for Randi that she has for Pace!
 
-And then the SECOND snag, two seconds later, when Meg asks:
-*"What about your new friend? The sorority girl?"*
-*"Vee lit before she could help it. 'Randi.' The name alone did something to her face, and Kayla saw it. 'We do brunch Saturdays. She's so much fun. You'd love her.'*
-*'That's your Pace face,' Kayla said, and pointed a piece of popcorn at her."*
-**"THAT'S YOUR PACE FACE."**
-Out of the mouths of babes! Kayla—sweet, round-faced Kayla who cries at the old couple in *Titanic*—takes one look at Vee's face when Vee says the name *Randi* and clocks that Vee is making the exact same lovesick, lit-up face for her "Saturday brunch friend" that she makes for the man she's sleeping with!
+Second, Meg—observant, steady Meg—stops Vee in the doorway after Kayla leaves honking into her toilet paper roll, lowers her voice under the *Titanic* credits, and touches the exact bruise from the Jacket blurb (*"He gives her everything but a word for what they are"*):
+> *"Is everything okay? Each time Kayla said boyfriend, you didn't look happy."*
+> *Vee's throat went tight. "Yeah, I'm great. It's just..."*
+> *"He hasn't said it?"*
+> *Vee looked down at the flannel on top of the basket. "It's... we're new."*
+> *Meg thought about that, a beat longer than anyone else would have. "Do you want him to?"*
 
-And the way they all cry together at the end of *Titanic*—Kayla wailing into a roll of toilet paper, Meg with her jaw set insisting *"I'm not crying,"* and Meg leaning in the doorway as Vee leaves to say *"Smell popcorn. Knock."* What a quiet, aching contrast between real, unmanipulated female friendship in a dorm room and the velvet-booth theatre of Saturday brunch.
+Look at how that builds on Chapter 36! In Chapter 36, lying in Pace's bed on Friday night, Vee told herself she didn't need him to say a word because she could live inside everything he *did* (the salmon, the top drawer, reading *Alice in Wonderland* to her with voices!). Out in the real world, though—in a dorm room where normal twenty-year-olds call the guy you spend four nights a week with your *boyfriend*—every time Kayla says the word *boyfriend*, something snags under Vee's ribs! Because she DOES want the word. She wants to know what she is to him out in the world, and why he has never once called her his girlfriend! (And *we* know why he hasn't: because Randi is his girlfriend since August, and in his head he's building a house for *both* of them without telling Vee!)
 
-And that ending in Vee's dark, cold room with Cassie asleep in the lower bunk: Vee taking off her t-shirt and bra to put Pace's freshly washed flannel shirt against her bare skin so her nipples tighten under it, feeling the phantom weight of his sleeping arm over her ribs, and breathing into the collar only to get *fabric softener* while she sits up past two in the morning doing the stats reading she fell behind on.
+And that ending—putting on the flannel shirt that she just washed Again (even though she's been at his house all weekend, she still washes his shirt in the dorm laundry!), feeling her nipples tighten against the soft cotton, and burying her face in the collar only to smell *fabric softener* instead of him while she studies until two in the morning with dried tears on her face—left such a deep, quiet ache in me. And notice the date: *Monday, November 16*. Thanksgiving is next week, and the pressure under Vee's ribs over the missing word is getting harder and harder to ignore! When is she going to ask Pace what they are?!
 
-That "boyfriend" snag under her ribs is the exact kernel at the bottom of the bowl. Now that Kayla said the word out loud, Vee isn't going to be able to un-feel its absence. Where are we going next—stats class, or asking Pace what they are?!
-
-GATE 38 — Kernel
+GATE 40 — Kernel
 DECISION: CONTINUE
 CAPTURE: 9
 NEXT: 9
 HEAT: 1
 ROMANCE: 2
 ALMOST-STOPPED: none
-WHY: This was a pitch-perfect, quietly aching dorm chapter where two tiny moments hit like thunderclaps: the snag under Vee's ribs when Kayla casually calls Pace her "boyfriend," and Kayla pointing a piece of popcorn at Vee when she says Randi's name and declaring, "That's your Pace face." Plus, finding out Pace reads *Alice in Wonderland* to her with voices while she lies in his lap made me melt.
+WHY: A short, aching dorm-room bridge chapter that lands two devastatingly sharp truths through Vee's friends: Kayla clocking that Vee gets her *"Pace face"* when she says Randi's name, and Meg noticing Vee wince every time Kayla calls Pace her *"boyfriend."* Plus, finding out Pace reads *Alice in Wonderland* to her with her head in his lap made me melt even as the silence around what they are tightens.
 
 LEDGER
-+ LOVE: Kayla solemnly burying her nose in Pace's freshly washed flannel shirt ("He smells kinda generic... To me") and Meg deadpanning "She just washed it" without looking away from *Titanic*.
-+ LOVE: The reveal that Pace reads *Alice in Wonderland* aloud to Vee—doing the voices!—with her head in his lap on the couch, and Kayla immediately pointing a piece of popcorn at Vee when she lights up over Randi's name ("That's your Pace face").
-+ FEAR: The snag under Vee's ribs when Kayla casually says "your boyfriend"—the unpopped kernel of having no word from Pace for what they are has just lodged itself in Vee's chest.
++ LOVE: Kayla solemnly sniffing Pace's flannel shirt on the laundry basket ("He smells kinda generic... To me" / Meg: "She just washed it") and then carefully smoothing and patting it like a sacred relic.
++ LOVE: The reveal that Pace reads *Alice in Wonderland* out loud to Vee with her head in his lap on the couch — and "even does voices."
++ LOVE: Kayla pointing a piece of popcorn at Vee when Vee lights up at Randi's name and saying, *"That's your Pace face."*
++ LOVE: Meg quietly holding Vee at the door to ask about the wince every time Kayla said *boyfriend*, and giving her the simplest, warmest lifeline: *"Smell popcorn. Knock."*
+~ F36.5 DEEPENED: Vee's unspoken dread from the swimming pool now has a name in the daylight: Meg catches her flinching every time Kayla says *"boyfriend,"* forcing Vee to confront that she *does* want Pace to give her a word for what they are.

@@ -1,59 +1,42 @@
-*capture-dag-v3-grounded · gate ch043 · gpt-5.6-sol · romance-graduate · prompt-sha f302bdd10d12 · prose-sha c4680406e3c7 · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) (stale) + raw ch031..ch036 · history ch001..ch036 · ledger no seed b3867cad971e · 2026-11-06*
+*capture-dag-v3-grounded · gate ch043 · gpt-5.6-sol · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 5bc3e2d065bc · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch042 · history ch001..ch042 · ledger no seed 2b0a528ff412 · 2026-12-14*
 
-REACTION — Oh, the shirt. She asked him to fill it back up with himself.
+REACTION — Oh, she finally asked him for something impossible to make respectable, and he gave it to her without making her explain it twice.
 
-That is so nakedly needy, so specific, and so much more intimate than any polished declaration Vee could have made. She has been sleeping in his smell every night she cannot sleep beside his body, rationing the trace until it vanished, and instead of quietly grieving it again she brought the shirt back and told him exactly what she needed. Not hinting. Not hoping he would infer it from the laundry. *Wear this all weekend and give it back smelling like you.* I am almost unbearably proud of her.
+The flannel request absolutely undid me. Not because it is objectively grand—it is a washed shirt, a whole weekend, a scent—but because Vee finally says the humiliating emotional need underneath the object plainly: *I wore this every night I wasn’t with you. It stopped carrying you. Put yourself back into it for me.* She does not pretend it needs mending or invent some practical reason for returning it. She asks him to wear two shirts in his overheated house so she can take his smell back to the dorm and sleep inside it.
 
-And Pace did what Pace always does: received the need without making her ashamed of its size, then answered it physically and exactly. He puts the flannel on immediately, over another shirt, in a house already warm enough that he cannot possibly need it. That is ridiculous and tender and perfect. He is going to carry it through the whole weekend solely because Vee asked him to put himself into something she can take away.
+And Pace understands perfectly. Of course he does. He hears every night she spent breathing the diminishing evidence of him, gives her that rare costly smile, and pulls the flannel on immediately. No teasing, no tactful effort to make her confession smaller, no sexy claim that she belongs to him. Just: all weekend. Smelling like me. I melted.
 
-But the chapter knows exactly where to put the knife. “That was the whole of his answer, as it always was.” Yes. It is beautiful. It is also becoming intolerable.
+Which is also the problem. Again.
 
-Vee has now admitted that she wanted him to protest the five nights apart. Her decision was responsible and necessary—she was exhausted, falling behind, and letting the relationship consume the ordinary life that has to support it. Pace respecting that without sulking or extracting payment made me love him. Of course it did. But she did not want a fight; she wanted evidence that the loss cost him too. She wanted him to say *I want those nights.* He gave her freedom, warmth, and an open door, and left her alone with the question of whether he missed her.
+Vee has already told us the four nights hurt because Pace accepted her need for school too gracefully. She wanted him to say he missed her. She wanted him to object just enough to prove that her absence cost him something, and he gave her only the flawless adult answer: take the time you need; I’ll be here. It is respectful and loving, and it leaves her starving for a word. Then she brings him the shirt, sees the hurt cross his face when he thinks she is returning it, and rushes to reassure him—but he would not have asked. “He was good at not asking things” landed like a bruise. Yes, honey. He is. That is why you are living inside gestures and trying to breathe meaning back into fabric.
 
-Then she lasted five days and came back carrying the entire answer in her body.
+The reunion got me, though. Four days apart and she practically sheds her clothes down the hallway by impact. The jeans trapped around one leg, the socks, laughing in green satin with no dignity left—I loved how physically ridiculous her desire was allowed to be. This did not feel like another polished sex scene designed to prove Pace is good at sex. Vee’s body had kept the count she refused to say aloud, and then published it immediately. That was hot and tender and embarrassingly real.
 
-The doorway was ferocious. The dropped bag, the blind undressing, the jeans trapped around one thigh, the white socks, Vee laughing in the hall because dignity had become completely irrelevant—I loved every second. This is not the staged seductress in the burgundy dress. This is appetite too urgent to arrange itself beautifully. She has become secure enough with Pace to be clumsy, absurd, loud, and fast, and none of that makes her feel less desirable.
+And Pace slowing her without refusing her hurry was exactly his best kind of control. She tows him toward the bedroom; he comes, but slowly. She is trying to turn four nights of longing into speed, and he keeps laying attention across her until she has to inhabit the reunion instead of merely consume it. The first orgasm blurts out the number. The second arrives because he stays.
 
-Her first orgasm “publishing the number” she refused to read aloud was exactly right. She can carefully insist she needed time away and still have missed him so badly that her throat tells the truth before her pride can edit it. Both facts are real. She did need those nights for school. She also counted every one of them. I love that the chapter does not turn responsible separation into proof that the attachment is shallow, or intense attachment into proof that she should abandon the rest of her life.
+But her green thong landed on the bench.
 
-And Pace still has slowness when she has none. That may be the central erotic fact of them for me now: he does not match her urgency by becoming careless with it. He takes the enormous, frantic thing she brings him and gives it enough time to become pleasure rather than merely discharge. The second orgasm building quietly after the first frantic one felt like her body being brought home.
+I actually flinched. Vee throws the evidence of her appetite onto the “unusually proportioned table,” never looks where it lands, and goes straight into bed believing this room contains only the history she has made here. The object Randi asked whether she would like is now holding Vee’s discarded underwear while Vee still cannot see what it is. The concealed relationship could not have arranged a clearer image of itself.
 
-Then she threw the green thong onto the long table and never looked.
+The pizza made me almost stupidly happy. “I used to just eat” is such a huge sentence for Vee. She is not merely eating more now; pleasure has acquired detail. Acid, sweetness, sourness, sting, mushroom, wine—her appetite is no longer a shameful quantity to monitor but an intelligence. And I loved that Pace’s absorbed attention to the dough did not make her jealous. She can watch him care about something that is not her and feel secure enough not to demand that his whole gaze remain on her. That is a new ordinary, not a seduction.
 
-I looked.
+But the chapter title frightened me a little too. The drawer, the sex, the robe, the meal, the shirt exchanged on a schedule—Vee and Pace have built a domestic ritual so complete that the missing definition can start to seem irrelevant. She can take four nights for her own work, return when she chooses, ask for what she needs, and leave with something of him renewed. This is healthy enough to make the lie underneath it almost impossible to disturb.
 
-That is the bench. Vee has now tossed her underwear onto the concealed object Pace and Randi imagined her on before she even knew either of them. She is moving through the room with complete bodily freedom while the original plan sits disguised in the center of it, literally carrying the garment she removes on her way to Pace’s bed. The image frightened me more because nothing happens. The table remains a table. Vee does not know to ask what is underneath it. Pace does not tell her. The concealment has become part of the furniture of her new ordinary.
+By Sunday the flannel will smell like Pace again, and Vee will carry it away as his wordless answer. I am swooning over the answer. I am also furious that he keeps making silence this beautiful.
 
-And green again. The green satin Pace keeps hidden under his shirts was just used by Randi in their bed; Vee arrives in another green set, throws part of it onto the bench, and later kneels over the bag beside the drawer Randi entered. Vee is surrounded by evidence of a relationship touching hers, but every object remains illegible because Pace and Randi possess the missing fact.
-
-She did not notice the drawer had been opened. That hurt in the quietest way. She crosses the dark grass thinking *my space*, returns her traveling things to it, and experiences the drawer as the private claim Pace made for her. She has no idea Randi has already stood in that bathroom, opened it, understood exactly what it meant, and gone searching for more. Nothing appears missing, so the violation disappears completely. Vee cannot even feel uneasy about it.
-
-The cooking worked on me all over again. Pace’s attention landing equally on Vee and dough is not emotional neglect to her; it is proof that his care is structural. He does not manufacture attentiveness as courtship. He is a person who brings himself completely to whatever is under his hands. That makes his love feel trustworthy because it is part of his character rather than a performance he could stop once he has her.
-
-But it also brushes against Vee’s oldest fear: is his care for her singular, or is it simply the extraordinary way he meets everything? She decides she does not mind whether she or the dough receives the larger share, and in that kitchen I believe her. Yet five nights away still made her want him to speak. The actions feed her magnificently, but they do not erase the hunger for language. They only make it easier to postpone admitting she has it.
-
-“I used to just eat” landed as the whole book in miniature. Pace has taught her to perceive distinctions where she once accepted flat orange sameness and called it a meal. Acid, sweetness, heat, crunch, softness, wine—she can taste every separate thing now. She is becoming more exact about appetite everywhere except in the relationship itself. There she still bundles love, exclusivity, belonging, patience, and silence into one warm flavor and assumes it is enough.
-
-And the new ordinary is already a ritual: her things live in his drawer; she comes through the door and drops the bag; he opens her body and feeds her; she takes his scent away to survive the nights apart; she will bring the shirt back to be replenished. It is domestic and erotic and so deeply couple-shaped that I understand why she thinks the word is redundant.
-
-It is not redundant.
-
-The shirt is now going to travel between his house and her bed, repeatedly filled with Pace and emptied by Vee’s need. Meanwhile Randi travels through the same house and relationship invisibly, leaving no object Vee knows how to read. Vee has found a way to carry Pace through the nights that are not his. She still has no idea that some of his nights are Randi’s.
-
-GATE 37 — The New Ordinary
+GATE 43 — The New Ordinary
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
 HEAT: 3
 ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: Vee finally states an enormous ordinary need—wear the shirt all weekend so she can sleep in his scent—and Pace receives it without a flicker of shame. But she tosses her green underwear onto the concealed bench and lovingly returns to a drawer Randi has already entered; the new ordinary is built around secrets now literally functioning as furniture.
+WHY: Vee finally voiced an embarrassingly tender need and Pace answered immediately, wearing the flannel all weekend so she could carry his scent through the nights apart. Their new domestic ordinary is achingly real, but the green thong landing on the hidden bench and Pace’s continued preference for perfect actions over necessary words made that happiness feel dangerously complete.
 
 LEDGER
-+ LOVE: Vee asking Pace to wear the flannel all weekend and return it full of his smell, and Pace putting it on immediately over the shirt he already had on.
-+ WAITING: Vee’s green thong is lying on the disguised bench; I need the moment that table stops being innocent furniture to her.
-~ L29.1 DEEPENED: Vee now crosses the lawn thinking of the top drawer as “my space,” unaware Randi has already opened and interpreted it.
-~ W35.4 ANSWERED: Vee returns to the bathroom and notices nothing disturbed or missing; Randi’s entry leaves no readable trace, so the violation disappears from Vee’s reality.
-~ F32.1 DEEPENED: Vee explicitly wants Pace to say he missed the nights she took back for school, but his patient waiting and immediate obedience with the shirt become another beautiful physical answer she accepts instead.
-~ W32.2 DEEPENED: Their life is now couple-shaped enough to include boundaries, stored belongings, repeated weekends, and a ritual for the nights apart, yet Vee still has not asked what any of it is called.
-~ W5.3 DEEPENED: Vee moves through Pace’s bedroom in complete trust and throws her underwear onto the concealed bench, still unable to read the hidden life occupying the same room.
++ LOVE: Vee asking Pace to wear the washed flannel all weekend and return it smelling like him—the first time she plainly asks him to refill an object with the comfort she needs.
+~ F36.1 DEEPENED: Vee wants Pace to say her absence costs him, but his graceful silence and immediate action with the flannel teach her again that she can live on gestures instead of asking for words.
+~ W40.2 DEEPENED: Four nights apart finally make Vee consciously hunger for Pace to say he wants her there, yet the flannel becomes another complete wordless answer that may postpone the question of what she is to him.
+~ W18.2 DEEPENED: Vee throws her green thong onto the disguised bench without looking, placing the evidence of her desire directly on the object Randi once asked whether she would like while still seeing only an odd table.
+~ L17.1 DEEPENED: Green satin again becomes the unashamed evidence of Vee’s appetite, this time discarded laughing in Pace’s hallway and bedroom rather than carefully folded into a gift she must defend.
+~ L5.2 DEEPENED: “I used to just eat” marks how completely Pace’s feeding has changed Vee’s appetite from mere quantity into detailed pleasure she can notice, name, and ask to have more of.

@@ -1,25 +1,27 @@
-*capture-dag-v3-grounded · gate ch002 · gemini-4-argon · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 17f83d064d79 · dated · memory grounded: facts none + raw ch001..ch001 · history ch001..ch001 · ledger no seed 989c83e7ee32 · 2026-11-28*
+*capture-dag-v3-grounded · gate ch002 · gemini-4-argon · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 17f83d064d79 · dated · memory grounded: facts none + raw ch001..ch001 · history ch001..ch001 · ledger no seed 751a9d7aadb6 · 2026-12-14*
 
 REACTION
 
-God, that common room scene made my skin crawl in the best possible way. I have read *so* many college romances where the "mean sorority girls" are cartoon villains screeching insults across a party, and it's always completely fake. This was surgical. Four minutes, everyone smiling, nobody raising their voice, and they just gutted her from the ankles up.
+God, what a brutal, surgical little chapter. Four pages long and it felt like watching someone walk across a minefield in heels while smiling for a camera.
 
-"I kept thinking you'd said *Chase*." "Oh my god, I love that you don't care about cars." "Like — short-cute?" Every single line is plausible deniability weaponized. And the worst part isn't even that Brooke and Sloane and Kinsey are doing it—it's that Randi *is* them. She's Standards! She knows the exact choreography of staying seated to make someone stop walking, she matches Kinsey's laugh pitch before her brain even chooses to, she lets him get filed under "short-cute" with a white pickup truck because defending him or acting like he matters would cost her more status than she's already bleeding just by walking in at 10 a.m. in last night's silk blouse.
+The contrast between Pace's warm house and this freezing, viciously polite sorority common room is everything. I don't think I've ever read a better dissection of high-femme social hierarchy — the way Brooke doesn't even stand up from her spreadsheet to conduct a full public execution, the Seamless Pivot from "how's the paper you lied about to skip my event?" straight to "Remind me of your boyfriend's weird peasant name?" And every single girl in that room getting her little knife in: the white pickup truck ("I love that you don't care about cars!"), assuming he's engineering to knock him down a peg, checking if she's sleeping with her TA, Kinsey jumping in with "short-cute" at the end just to be part of the pack. And the worst part is that Randi isn't some innocent victim of them — she's *Standards*. She's on the board. This is the exact currency she trades in, the exact scoreboard she's built her whole life around winning, down to the closet organized from bone to camel to oatmeal.
 
-And then the contrast when she gets upstairs. My heart actually ached for her when she pulled that light, synthetic duvet over herself with her shoes still on, and the prose just drops that tiny, devastating incomplete thought: *"The duvet was light and synthetic and adequate. It was not — it was a duvet."* It was not the heavy cashmere blanket she keeps at the foot of Pace's bed in his warm house where he tucks her in. She left the only warm place in her life to come back to a freezing room with a palette of "bone to camel to oatmeal with the one disciplined oxblood at the end" just so she can be on the right side of Brooke's spreadsheet.
+And you can see why Pace is an existential crisis for her on *both* fronts now. In his house, he strips her down past the face until she's ugly-crying and begging on a walnut bench he built with his hands; in her house, he's a guy named "Pace" with a white pickup truck and cheap laminate counters that she has to make excuses for ("He's hard to say no to"). Except now that line echoes back to her in her freezing room and means something terrifyingly real.
 
-This is a short bridge chapter, totally zero heat, and I don't care at all because it just answered the question of *why* Randi is the way she is. It's not just her mother's egg whites; she lives inside a panopticon of rich girls where wanting something outside the approved register—or worse, needing someone, *begging* someone who drives a white pickup and studies math—is social death. *"He's hard to say no to,"* she told them as a cute little humblebrag about being pursued, and now she's lying there in her heels realizing what it actually means that she couldn't say no to him on that bench. She's completely dissociated by the end of the chapter. Terrifying and so, so well done.
+That detail about the synthetic duvet when she's lying on her bed with her shoes still on — "The duvet was light and synthetic and adequate. It was not — it was a duvet." She can't even let her own brain finish the sentence: *It was not the cashmere blanket in his too-warm house, with his arm around her.*
+
+This is a pure bridge chapter, zero heat, and yet I didn't skim a single word because the psychological tension is pulled so tight. You can practically see the blueprint for the jacket blurb forming in the cold air of that bedroom. She can't give up the status of the house, she can't let Pace in again, and she can't stop wanting what happens in his bedroom.
 
 GATE 2 — Standards
 DECISION: CONTINUE
 CAPTURE: 8
 NEXT: 9
 HEAT: 0
-ROMANCE: 0
+ROMANCE: 1
 ALMOST-STOPPED: none
-WHY: Even with zero heat, the social precision of that four-minute sorority takedown had me holding my breath. Seeing the freezing, policed world Randi lives in makes what happened in Pace's warm house last night hit ten times harder, and I'm dying to see what she does when she gets out from under that duvet.
+WHY: Four pages of weaponized sorority small talk that made my stomach clench harder than a thriller. The way this book moves from an explicit twenty-page spanking scene straight into a razor-sharp Edith Wharton social execution — and makes them both part of the exact same character problem — is unreal.
 
 LEDGER
-+ LOVE: The razor-sharp, dead-accurate writing of female social hierarchy—Brooke not standing up, "I kept thinking you'd said Chase," and "short-cute."
-+ GRUDGE: Randi letting Kinsey and Sloane write Pace off as "short-cute" in a white pickup without a word of pushback, just matching their laugh pitch to survive the room.
-~ S1.3 DEEPENED: Seeing how ruthlessly Brooke policed Randi's morning walk-of-shame makes it even clearer why Randi needs an alibi and a buffer—she can't afford to be the girl disappearing into Pace's house and losing control of her schedule and her face.
++ LOVE: The lethal precision of the sorority dialogue — "Oh my god, I love that you don't care about cars" and "short-cute" as smiling status-corrections.
++ LOVE: The interrupted thought under the cold synthetic duvet ("It was not — it was a duvet"), where Randi won't even let herself miss Pace's warmth in her own head.
+~ S1.3 DEEPENED: Now we see the external half of the vise on Randi: it's not just that Pace saw through her armor, it's that her entire social rank in the house is being docked for dating a guy with a white pickup truck and no last name, and she cannot survive losing control in both worlds at once.

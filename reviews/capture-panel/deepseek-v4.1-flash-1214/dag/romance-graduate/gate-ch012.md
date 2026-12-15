@@ -1,0 +1,44 @@
+*capture-dag-v3-grounded · gate ch012 · deepseek-v4.1-flash-1214 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha a689ab7686f9 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 1 trimmed) + raw ch011..ch011 · history ch001..ch011 · ledger no seed 048cefbb113d · 2026-12-14*
+
+REACTION
+
+Okay, so this is the friend chapter, and I'll be honest with myself about what I did with it: for the first stretch my thumb hovered. Because *the shirt.* Again. "It started raining on the way down," and then the rain in sheets, the flannel from behind the seat, the man standing out in it with his back to the truck, the one bark of the siren. I have read every one of those beats. I read them four days ago, and two chapters ago the book opened by re-walking the last chapter from inside another head and I put a grudge in the ledger about it. Here it is a third time. Only this time there's a table with a plate of too much cheese on it and I'm being made to listen to a story I paid to see happen.
+
+And yet. Here's what saves it, and it's not nothing: it isn't a recap, it's a *retelling*, and the retelling is character. "She could hear the story getting better in the telling and did not care." That's the whole chapter and I sat up for it. Vee is turning into a person who narrates her own life, and the version she tells is rounder and funnier than the one I read — the cop is comic, the man is "about to go hypothermic on me," the mountain is *a whole mountain climbing up behind him.* I was in that cab with her in chapter ten, cold, her mother's voice going *floozie* in her own mouth, her thighs pressed shut. She's told two friends in a golden dining hall and it's come out as an adventure. That is a girl filing the edge off the hour she was most scared in. That's not laziness, that's a woman I've been watching for twelve chapters and she's *doing it right in front of me.*
+
+And the "twelve" — she didn't even have to count. Caught out, eleven days and a night, "twelve," and the table laughing. She's keeping track of days and won't say so. There is also, and I noted it, an off-page life now: "I asked him once what a person like that even does with a whole day." She's asked him things I wasn't shown. There are weeks between the moments I've been given, and the book just let me feel the width of them for the first time.
+
+Now the new thing, and it's a good one: **the house.** Finally. Saturday at two. "That's it. That's the whole message." Something I've been carrying since chapter nine has a date on it. What I want to say, though, is what happens when Kayla reads the message out loud: *two in the afternoon is not dinner. There's no meal at two. He wants you for the afternoon. Bring a change of clothes.* And I know something nobody at that table knows — that's the address. That's the house the bench is in. A table with a top that comes off. And she's going to walk through the door of it, in something Meg picks to say *his house* without saying *trying too hard*, and she has never once been told there's a bench in that house. I sat at that dining hall table being the only reader who knows what's behind the door, and it was not a comfortable place to sit.
+
+The thing that actually hurt: Meg. Meg, who "let a sentence finish before she picked it up," who "followed the Pace situation in installments like her shows," says the truest generous thing anyone has said to Vee in this whole book — *"Sometimes they even are."* And Vee *"let it go by. It didn't catch on anything."* A friend hands her the most honest sentence in the chapter and she doesn't need it. I don't know what that's doing there, and I don't think it's a stray.
+
+Here's the load-bearing omission though, and it's the one the book has built for three chapters. Cassie isn't at that table. Cassie, who has been almost-saying it since chapter four, who said *that's not a boy, that's a man,* who asked flat out *how much did he give you to drink.* This chapter has given Vee two friends in an athletic dorm she doesn't belong to, both of them completely on the reservation — "when, is it a Saturday thing, is it a whole day" — Meg with her chin in her hand, the whole table coming apart. And I *like* it. It's the first time in twelve chapters I've seen Vee laugh with her whole body and make the next table want in. But the one witness with a clear eye isn't in the room for the one conversation, and the girl about to walk into a house with a bench in it has a whole approval committee and no arithmetic. I put that ledger item in at chapter nine and this chapter didn't move it an inch, it made it worse.
+
+And then her explaining him to them. "He asks me first. The small things. What I want to order, and he waits for the real answer, and then that's exactly what happens, the way I said it." And then her own aggravated addendum, self-aware, cringing: *it sounds like nothing. I can hear it sounding like nothing.* And *he's different, I know how that sounds.* I have been nervous about that man's patience for eleven chapters and here's the girl in the gold window naming the mechanism out loud to friends and calling it different. Which is either the most confident thing a romance has ever done — hand the heroine a full clear-eyed description of what's being done to her and let her bless it — or it's a man doing exactly what she says he does, which is handing her everything the way she said it, and I want to be wrong about the shape of it and I don't think I am.
+
+And Randi is nowhere. Not a text, not a name. After *I want us* went unanswered on Sunday night, after she locked his door on the way out — nothing, Thursday, a whole chapter, not a word. That's the loudest silence in this book. She's been on the page in every chapter since chapter three except one dinner where her absence was a relief and I didn't like that it was a relief. Now it's two chapters running. She's out there with a question and this chapter sent me to a dining hall instead.
+
+Heat: modest. Kayla's *bring a change of clothes*, Meg's *what do you even own*, and Vee pressing her palms down the tops of her thighs with her heart going quick and light and stupid, and letting it. That's the warmest a page has been for her with no man in it. Nothing to measure beyond a hum.
+
+---
+
+GATE 12 — What to Wear
+DECISION: CONTINUE
+CAPTURE: 6
+NEXT: 8
+HEAT: 1
+ROMANCE: 1
+ALMOST-STOPPED: "It started raining on the way down" — and then all of it again, the shirt, the rain, the truck, the siren. Third chapter in a row that opens on something I've already read. The dining hall and the retelling being *hers* bought it back, but I felt the cost.
+WHY: It's a friend chapter with a date on it — the friends are genuinely fun and "the story getting better in the telling" is a real character beat — but a page and a half of it was a tax on scenes I paid for already. The want is almost entirely NEXT: two o'clock Saturday, the door, the house, and the bench inside it that she doesn't know about.
+
+LEDGER
++ WAITING: Saturday, two o'clock, the first time through his door — and no note saying what for. *Bring a change of clothes.*
++ FEAR: The house is the address the bench lives at. She's going to walk into it with her friends' blessing and no idea what's under the tabletop.
++ LOVE: Meg and Kayla, the golden dining hall, "from Meg, that was an event." Vee laughing with her whole body and the next table wanting in — the first time in twelve chapters I've seen her easy.
++ SUSPICION: Vee is building a support system that only approves. Two friends, one story, one hair appointment, and the one person who has ever asked a hard question is not in the room for any of it.
+~ W9.4 SHIFTED: the house is finally on the calendar — Saturday, two o'clock, first time, and still not one word of what it's for.
+~ S1.4 DEEPENED: Vee described the mechanism out loud to a table of friends and called it *he's different* — "he asks me first... and then that's exactly what happens, the way I said it." She heard herself say it and didn't flinch.
+~ S10.4 SHIFTED: the cop has become a comic anecdote in Vee's telling — "one bark of the siren, just to move us along." Nothing on a clipboard, so far as she knows. What I know is she's telling it in a dining hall and not in a police report.
+~ L10.1 DEEPENED: the flannel, kept, folded on her pillow at this exact hour, told and retold now, and it gets funnier and better every time she tells it.
+~ S9.3 DEEPENED: the whole shirt story goes to Meg and Kayla, and Cassie is not at the table, and the drift I flagged at chapter nine is no longer a drift, it's a seating plan.
+~ L8.2 DEEPENED: "he waits for the real answer, and then that's exactly what happens" — the rest, described to friends, and the only thing in her speech she can't make sound like anything.

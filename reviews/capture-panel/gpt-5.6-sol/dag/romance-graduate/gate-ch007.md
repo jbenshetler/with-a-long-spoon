@@ -1,38 +1,31 @@
-*capture-dag-v3-grounded · gate ch007 · gpt-5.6-sol · romance-graduate · prompt-sha f302bdd10d12 · prose-sha f7b31153e329 · dated · memory grounded: facts none + raw ch001..ch006 · history ch001..ch006 · ledger no seed f06ca2fc2536 · 2026-11-28*
+*capture-dag-v3-grounded · gate ch007 · gpt-5.6-sol · romance-graduate · prompt-sha f302bdd10d12 · prose-sha f7b31153e329 · dated · memory grounded: facts none + raw ch001..ch006 · history ch001..ch006 · ledger no seed 277b27822194 · 2026-12-14*
 
-REACTION — Cassie. Oh, I love her. I love her so much.
+REACTION — Oh, Cassie. This is what actual intimacy looks like when nobody is trying to make herself indispensable. She sees Vee come up with her face wrong, does not demand the sad version, does not turn seeing into access, does not make Vee explain herself so she can feel like the person who understands. She throws exactly enough water to give Vee somewhere else to go. After six chapters of Pace and Randi studying appetites and arranging themselves as the answer, Cassie offering play without asking to be needed felt almost unbearably clean.
 
-The men in the bleachers turn Vee’s body into public property before she has even reached the water, and Cassie does the exact opposite: she keeps the joke low, gives it only to Vee, and makes the moment belong to them instead. Then she watches Vee surface with her face wrong and does not demand an explanation, does not make concern into another form of attention Vee has to manage. She shoots a deliberately inadequate sheet of water at her from ten feet away. That may be the most loving thing anyone has done in this book. Pace listens exquisitely; Randi makes Vee feel chosen; Cassie knows when not to ask and still refuses to leave her alone inside the feeling.
+And the fact that she keeps the joke for Vee—doesn’t pitch it toward the bleachers, doesn’t make a performance out of defending her—made me love her even more. She gives Vee a private exit from the humiliating public moment. Then the water fight brings out the ugly shriek-laugh, the sound Vee has not made in a while, and nobody says *there you are*. Nobody claims the real Vee because she surfaced. Cassie just gets splashed back. I wanted to hug her.
 
-The water hurt me. “Before she had a body to be a problem” is the whole wound, isn’t it? Vee was good at something that let her inhabit her body without seeing it from outside, and then the body changed and became something men announced, her mother policed, and Vee learned to cover. Underwater she gets the old body back—not smaller, not corrected, just hers. Nobody can see it or want anything from it. The grief landed because the belonging is still physically available to her, but only while she can hold her breath.
+The underwater section hurt me. Vee loved the water before she had “a body to be a problem,” and that is such a devastating way of locating what has been taken from her. Above the surface her body is spectacle, rank, temptation, evidence; below it she is skilled and weightless and belongs to herself. She is not liberated by being told she is beautiful. She is liberated by becoming temporarily unavailable to the gaze. I felt the grief in that beat past the lungs asking, and I was relieved the chapter did not make her explain it.
 
-And then Cassie splashes it out of her. The shriek-laugh, “the ugly one,” got me. Randi and Pace are each enchanted by Vee’s uncurated aliveness, but Cassie is the person who can actually call it out without staring at it. She doesn’t stand back admiring Vee laughing with her whole body. She starts the fight that makes Vee forget to watch herself. That distinction feels enormous now.
+And then Pace is back inside her head, and I am furious because of course “Don’t answer tonight” works. It is the romantic version of the bench: he elicits the yes, interrupts it before she can give it, and leaves her alone with the wanting until it grows around the obstruction. He can tell himself he is giving her time and protecting the freedom of her answer. Maybe he sincerely is. But the request itself becomes another thing she has to circle. A simple dinner invitation now feels strange and charged because he has controlled not only the question, but when she is permitted to answer it.
 
-Then Pace: “Don’t answer tonight.” Sir, what are you doing to me?
+That is hot. Annoyingly, unmistakably hot. Vee sitting in a towel cataloguing his ordinary face, his measured movement, the thick knuckles, wondering what else he does with his hands—and then pulling on her sweats quickly—had more charge than a lot of explicit scenes because the desire is actually specific to him. She does not want an interchangeable handsome man. She wants this odd, attentive one whose body seems quietly competent and whose mind made room for hers. I believe every inch of that attraction.
 
-On one level, this is exactly the kind of pause I want from him. He knows Vee’s yes is already halfway out. He has watched how quickly she responds to being attentively chosen, and he refuses to collect the answer while she is still inside the warmth of the walk. He gives her a night in which he is absent and cannot reward the yes. That is genuinely thoughtful, and it rhymes with asking Randi the threesome question again after the heat had left the room.
+But the last image made the trap visible again: his single text waiting while her thumb waits above the keys through an entire WALK signal. Pace has already made himself the person who tells her when not to speak. Vee experiences that as delicious oddness because she does not know he and Randi have spent days engineering her approach. Alone, “Don’t answer tonight” might be thoughtful. Inside this plan, it feels like one more controlled delay from a man who knows how powerful waiting can become.
 
-But he also decides when Vee is allowed to answer, supplies no explanation, and walks away knowing perfectly well that the unanswered question will occupy her. It is another Pace move that creates real space while controlling the shape of that space. Vee spends the next day taking him apart in her mind—the chair, the pencil, the door, his hands—because he has made waiting part of the courtship. He may mean to protect her choice. He is also very, very good at intensifying desire by withholding the moment of release. We have already seen what that talent looks like on a bench.
-
-And God, Vee trying to decide whether he is gorgeous was adorable because she has already lost the argument. She does not want a face she would notice in a bookstore. She wants the exact way he occupies a chair. She wants his questions, his restraint, his oddness, the thick knuckles, the hands she absolutely should not be thinking about while naked under a towel on a wet bench. That was a perfect simmer: nothing happened, and suddenly getting dressed became urgent.
-
-I also noticed that she hasn’t admitted how much she likes his oddness to anybody. Randi has been standing at every fork telling Vee which appetite is honest, but this one is private. Vee is sitting alone, revisiting him without Randi’s interpretation beside her, and she still wants him. That matters. It does not repair the hidden setup, but it proves there is something real growing inside it.
-
-And now her thumb is hanging over the keys. Yes, I’m turning the page. I need to see whether she obeys him until the next day, whether she tells Randi first, and what Pace thinks he accomplished by making her keep the yes overnight.
+I also notice that after Randi’s overwhelming hour and Pace’s exquisitely tailored attention, the person who restores Vee to herself is Cassie. That may be the relationship capable of saving her when the plan comes apart—if Vee does not abandon it first for the brighter, stranger thing.
 
 GATE 7 — Water Wings
 DECISION: CONTINUE
 CAPTURE: 9
 NEXT: 10
-HEAT: 1
-ROMANCE: 3
+HEAT: 2
+ROMANCE: 2
 ALMOST-STOPPED: none
-WHY: Cassie’s wordless care gave Vee the safest intimacy in the book so far, and Vee’s private desire for Pace survived without Randi there to steer it. “Don’t answer tonight” may be Pace protecting a considered yes or making anticipation do erotic work for him—and I need to know which he believes it is.
+WHY: Cassie gave Vee the first intimacy in this book that did not turn seeing her into a claim, while Pace made a dinner invitation erotically controlling by postponing her answer. I want the date badly, and I am increasingly afraid that every considerate thing Pace does also teaches Vee to experience his control as freedom.
 
 LEDGER
-~ L4.1 DEEPENED: Cassie saw Vee return from underwater carrying grief and neither ignored it nor demanded it perform for her; she crossed the distance with one ridiculous splash and gave Vee her unselfconscious body back through play.
-~ F4.2 SHIFTED: Away from Randi’s influence, Vee still genuinely wants Pace—but his unexplained command to delay her answer keeps her suspended inside the attention he created, showing how easily even offered space can become another form of guidance.
-~ L5.3 DEEPENED: Pace refused to take Vee’s immediate yes at the end of the walk and left her alone overnight to find out whether she still wanted the date without his presence rewarding the answer.
-+ GRUDGE: Pace’s “Don’t answer tonight” gives Vee room to choose while also deciding when she may speak and making withheld resolution intensify her desire; his care keeps arriving braided with control.
-+ LOVE: Vee underwater, sculling in the old shape her hands remembered, briefly inhabiting her body as something wholly hers rather than a public problem.
-+ WAITING: Vee’s thumb is over the keys; I need to see when and how she gives Pace the yes she has now reached privately—and whether Randi gets to shape it before he hears it.
+~ L4.1 DEEPENED: Cassie sees Vee surface with her face wrong and helps without asking for the wound; the private joke and perfectly inadequate splash give Vee herself back without claiming to have found her.
+~ G1.3 DEEPENED: “Don’t answer tonight” repeats Pace’s favorite structure outside sex—he interrupts a true yes and controls the delay, making Vee’s wanting grow around the fact that she is not yet allowed to give it.
+~ F3.2 DEEPENED: Vee is already interpreting Pace’s managed timing as irresistible oddness, unaware that he knows exactly what prolonged anticipation can do.
++ LOVE: Vee underwater, skilled and weightless and briefly unavailable to anyone’s gaze—the self she had before her body became a public problem.
++ WAITING: I need Vee to send the answer, and I need to see what Pace has arranged for a first date with a woman who thinks he encountered her by chance.

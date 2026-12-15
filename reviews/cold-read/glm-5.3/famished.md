@@ -1,36 +1,42 @@
 # Cold read (grounded) — Famished
 
-*scene: scenes/famished.md · model: glm-5.3 · memory: consensus ck-ch010@df70213441fd + raw ch011..ch016 · reader-protocol: v3-grounded-checkpoint*
+*scene: scenes/famished.md · model: glm-5.3 · memory: consensus ck-ch010@776c1ae3b877 + raw ch011..ch016 · reader-protocol: v3-grounded-checkpoint*
 
 ## Reader reaction
 
-warning: embedded content — full erotica chapter below
+Hmm — before I write my reaction, I should check my packet. Let me read the inputs in order. Reader reaction first, then the tabulation. The user has pasted everything inline, so no packet id and no `write_output` call — my reaction goes in the message.
 
-Reader reaction:
+---
 
-The first time. After four chapters of buildup — a kiss under a tree, a fitting that nearly tipped him over, weeks of flannel smelling — it finally happens, and what strikes me hardest is that Vee asked for it. "Will you show me your bedroom?" She spent this whole book being the one who sets rules ("I don't kiss men I've known two days"), and she's the one who pulls the apron strap, who initiates, who ends up handing him her folded panties like a token. That last image — "Trade," she says, the spot "exactly where she'd put it" — is the most Vee gesture in the book: turning shame into a gift, deciding to own the evidence her body produces. And Pace just takes them, and "something in his shoulders was private, and she let it be private." That restraint is what I keep falling for in him.
+**Felt read.**
 
-The shame-heat loop is the chapter's engine. Her mother's voice arrives — *floozie, quick and flat* — and I noticed it arrives at each escalation, but this time "the shame ran the whole length of it and never closed her." That's the arc: she's always braced for the shame-crest to shut her down, and it doesn't. "It was the first time that had been true" is the chapter's thesis line. Her pleasure and the shame can't be separated — "they ran on the same wire" — and the book doesn't pretend otherwise. It doesn't ask her to be healed; it asks her to keep going while the voice runs.
+I have been waiting for this chapter, and it delivered. "Famished" is the first full sex scene between Pace and Vee, and what strikes me is how much the book has made me *want* it — chapters of measuring and shirt-keeping and unsent texts, and now the tension actually breaks. The chapter title is Vee's line — "Famished," she said, "and heard it a beat after he did" — and it names the whole book's engine: hunger. Her hunger, which has never been about food. This chapter lets her be hungry in every direction at once and eat.
 
-I'm uneasy in one spot, and I think I'm meant to be. "Would you be bothered if I was too hard?" — that's the *real* question under the smut-question, and Vee sees both layers. And the consent beats are explicit and real: he waits to be told by her hips; she pulls him in. That's Pace's whole character working — the wanting is enormous but the asking is constant.
+What lands hardest is the shame-heat braid. The mother's voice — *floozie*, "quick and flat, her mother's word exactly" — running on the same wire as the arousal, and Vee's line: "she could not find the seam between the heat and the shame because there was no seam." That's the interiority I read this book for. The scene where he goes down on her and "she waited for the shame to crest and close her, the way it always had, and it didn't" — that's the emotional climax more than the orgasm. "The shame ran the whole length of it and never closed her. … It was the first time that had been true." I actually exhaled.
 
-What I know that Vee doesn't: everything. The entire encounter Pace had with Randi two nights earlier, in this same house, likely this same bed — the same sheets, the same "Tell me." He decided not to tell her about "us," and he had this scene with Randi in mind. Vee sleeping in his smell, tasting Chianti in this kitchen, and knowing none of it — that's the tragedy running under the heat. The heat is real, the sex is fully consensual and wanted and hot — and I don't trust the frame around it.
+The "too hard" question — "Would you be bothered if I was too hard?" — is quintessential Pace: real question and something else layered under it, and Vee correctly reading "that her body producing proof that she wanted him … being the good thing." Echoes the fitting's *may I* cadence perfectly. And the folded panties at the end — "Trade," she says — floored me. She is claiming this. The green set she bought "for tonight," the evidence she'd been "already ashamed of what he hadn't seen yet" — and then she hands him the proof, folded, deliberate. It's the opposite of hiding. It's the most confident, most complicated gesture Vee has made.
 
-Randi's absence here is loud. He decided not to tell Vee — over Randi's "I plan everything" objections — and I'm bracing for the fallout.
+What I notice with unease: Randi is entirely absent from the page but owns the chapter's shadow. I know (and Vee doesn't) that Pace and Randi have planned this — that her "famished" arrival is the fruit of a design. The sex is gorgeous and the consent on the page is genuine, but I can't unknow the plan, and that colors everything. Pace asking permission, waiting to be told, watching her face — all real, all tender, all happening inside a structure she can't see. That's the book's meaning, not a flaw.
 
-**Cast present (in person):** Vee, Pace.
-**Mentioned only:** Vee's mother (via the voice), no others named.
+The scar "large, high on the inside of his thigh" — first sighting, and I'll be watching it. As will the oyster yardage he hid under the sheet in the last chapter — the part of the dress she doesn't know about.
 
-**Heat:** 3 — the oral scene and the intercourse are sustained, explicit, and charged by the shame-heat fusion; the panties-folding coda keeps it burning past the act itself.
+**Structured block.**
 
-**Romance:** 3 — first sex framed as arrival and trust; the "Trade" moment is a declaration in gesture.
+**Cast present (in person):** Pace, Vee. Mentioned only: Vee's mother (via the voice); Randi (implicitly, nowhere).
 
-**Motifs & images:** flannel smell returning as "the source" behind the "proxy" (repeat, ch10/11); *floozie* voice (repeat, ch10); the green set bought deliberately (first); frosted plum nail polish echoing the burgundy silk held to her face (repeat motif of color-matching); "Famished" as her opening for desire; the folded panties (first, but rhymes with the shirt she kept — tokens of Pace).
+**Heat:** 3 — the wanting dominates the chapter; first consummation, shame-as-fuel, sustained and explicit.
 
-**Symbolism:** the source/proxy distinction — his sheets versus his flannel — the real thing replacing the stand-in; the folded panties with the spot "centered" — Vee reclaiming her own arousal as an offering rather than an indictment.
+**Romance:** 2 — real tenderness in the "too hard" question and the quiet dinner after; not a declaration, but intimacy.
 
-**Characterization:** Vee deepens most — active initiation, post-shame agency. Pace consistent: the careful-governing-man who "stopped governing it" exactly when she wanted. No one thinned.
+**Motifs & images:** *Floozie* in the mother's voice — repeat (ch4, ch10), now running *with* the heat instead of stopping it. Clothing-as-intention — first sighting of the green set, echoing the "satin chosen with hope" at the fitting. The shirt proxy vs. the source — first: "the actual thing behind the proxy she'd been studying in her own bed." Eating after sex — repeat of Pace-feeds-Vee pattern (ch5, ch8, ch10). The birthmark pair — repeat and extension of the mark by his ear, now on his ribs/hip. Left unsaid/"the sheet on the floor" — new.
 
-**Pace — within the chapter:** the pre-dressing sequence lingers slightly, but earns its place as character interiority; the sex and the cooking aftermath are perfectly proportioned. No drag.
+**Symbolism:** The folded panties as shame transformed into offering — the chapter's whole arc in one gesture.
 
-**Pace — chapter to chapter:** the slowest burn in the book pays off; momentum is building hard now. The triangle is tightening and I dread and want the next chapter equally.
+**Characterization:** Vee deepens most — she initiates, chooses, and stops hiding. Pace is consistent: asking, watching, careful until told otherwise. Randi absent-but-structural.
+
+**Pace — within the chapter:** The week-montage opening drags slightly; the sex earns its full length; the dinner afterward is a lovely slow exhale.
+
+**Pace — chapter to chapter:** Building beautifully — the fitting chapter set this up, and this pays it off; I'm eager for wherever the Randi collision goes next, with dread and want both.
+
+**Heat:** 3 — consummation chapter, wanting saturates every page.
+**Romance:** 2 — quiet shared dinner, no declaration.

@@ -1,48 +1,42 @@
 # Cold read (grounded) — One Bite
 
-*scene: scenes/one-bite.md · model: claude-sonnet-5-5 · memory: consensus ck-ch030@8bba688dbb25 (no window) · reader-protocol: v3-grounded-checkpoint*
+*scene: scenes/one-bite.md · model: claude-sonnet-5-5 · memory: consensus ck-ch030@efec51883720 + raw ch031..ch034 · reader-protocol: v3-grounded-checkpoint*
 
 ## Reader reaction
 
-Honestly, this one worked on me. I started warm and ended unsettled, and the page earned the unsettled part.
+Vee's fire is real, and I felt it with her. Nearly all of it is heat in her body, with Randi sitting calmly across the table, and that made it hotter. The brunch porch is bright and public, and Vee is slowly turned inside out in it. The line that got me was "the shame of it and the heat of it were not two things, they were one thing." Her confession lands the way it should, and "He checked" is the moment it tips over. Randi's "Inside? The cheeky devil" is pure delight. I loved the mimosa detail, the cheapest yes on the card. Randi answering "Two" without opening the list is small and tender, and I believe it was kind.
 
-**Felt read**
+My feeling about Randi has shifted, and I'm unsure how. She runs the whole scene with prompts like "Walk me," "What was the bet," and "Was he interested." Then she tells her own story of getting aroused, then abandoned, then "perfectly willing to take care of myself" in a stranger's bedroom, "Dress up, panties to the side, knees wide." That is the move that sends Vee to the stall. After that comes "Sticky fingers?" I honestly can't tell whether it's a tease, a slip, or a hand held out. The text says that too: "a door, or... there had never been one." I'll leave it ajar. What I can say is that Randi gets visible pleasure from every shift in Vee's face. She "watched it do the thing with frank, open pleasure," and that is the second time she has done this. I also noticed Randi take one bite of a pastry and call it "Delicious" to close the subject. That echoes the apple slices and the untouched bowl from before. The glaze on Vee's lip at the end is the sharpest detail. It's the taste of a pastry Vee never touched, passed on by Randi's mouth. I felt that in my own mouth.
 
-Vee is the center, and I'm with her the whole way. Her body is far ahead of her permission, and the chapter plays on that. The mimosa is "the cheapest yes on the card." The bathroom stall "slammed" in her head though it only clicked. Her shame and heat are "not two things, they were one thing." That's the interior life I came for. The stall scene is the best of it. She stops at "the peak one unfair inch off" because Randi's face arrives behind her eyes, "clear, and fond, and near." Her wanting curdles into "frustrated and cowed." That ache is real, and so is the tenderness I feel for her.
+Vee is aching to read. She stops herself in the stall: "She could not be looked at like that and keep her hand where it was." That's the book's best kind of interior shame, and it's complicated. She is obedient to a gaze that isn't even present. Then she swoons at "best friend in the whole world," in the same breath as the ache. The hunger to be chosen and the hunger to be touched are fused, and Randi is playing both. I feel tender toward Vee and protective of her. I also feel a prickle that Randi might be taking her down, one confession at a time, to someone Vee doesn't yet know. Pace and Randi's arrangement is a thing I know and Vee doesn't. Randi may well be passing everything on, but I won't claim that as fact. My unease comes from the page: the sweetness of the "best friend" speech lands right next to everything Randi knows and hasn't said. The scene didn't need a shadow added, and I'm not adding one.
 
-Randi is where my feelings moved. Until now I read her as warm and in love with Vee, and she still reads that way. But this time I watched her work the table. She asks "Walk me." Then "What was the bet." Then "And how was it settled?" Each question is soft and each draws the next confession out. Her own story is a tidy hand-off at exactly the right moment: "panties to the side, knees wide, doing a private dance." She says it "warm, amused, her clear eyes right on Vee's," and Vee is gone. Then "Sticky fingers?" Vee can't tell "whether her friend had just handed her a door or shown her there had never been one." I can't tell either, and I'm leaving it open. Randi may be teasing, or hungry, or steering. The text doesn't settle it.
+Friction: a few spots stretched. "Like a confession to a priest" is a bit on the nose. "The floor left the room" and the floor going out again twice more is repetitive. Randi's mixer story felt a little too neatly tailored, though that may be the point. Her story is also a near twin of the disappointing-ex hookup she told in the earlier brunch. That makes me wonder how much of it is true. I'm holding that loosely.
 
-The pastry detail is what unsettled me. Randi takes "one neat bite," says "Delicious," and never touches it again. That matches the food-policing I've seen in her. Her mouth keeps the corner up, "in no hurry to come back down." At the end there's glaze on Vee's lip "from a pastry she had never once touched." So the sweetness came from Randi's mouth, from the kiss that "took a little more." That's a lovely, charged last image. It also says Randi ate her only bite through Vee. It's one of the better closing beats in the book.
+Titles: "One Bite" didn't give itself away until the end. Then it recolored the chapter. It is Randi's single bite, Vee's single glaze taste, and perhaps the one bite of a story Vee has given away. The book title, *With a Long Spoon*, with the cover line "A Warm Reception," now feels sharper. It carries the old proverb about supping with the devil, and the warmth here is real but not safe. I take that as a promise of closeness with a hidden hazard, and I don't know yet who holds the spoon.
 
-I also notice Vee still thinks Randi is a friend, a "best friend in the whole world." She is being chosen and fed on at once. I read Randi as sincere and as using Vee, both together. I'm not suspicious of Randi's feelings. I'm uneasy about what she's doing with them.
+Next, I want to see whether Vee ever turns the "Sticky fingers" line over. I also dread Vee finding out how much was passed along. That is a guess from here.
 
-The erotic charge is high. It builds through talk alone, in daylight, among the clatter of brunch. The peak is "He checked," then the bathroom. It's very good because it's all anticipation and shame, with nothing clinical. The one small slack spot is the "yada-yada" and "cheeky devil" patter, which is a little cute. Even there, Vee's body keeps escalating underneath it.
+**Cast present (in person):** Vee, Randi, a hostess, a waiter (mostly unnamed).
+**Mentioned only:** Pace, Cassie (not named here), the Radford blond boy, Randi's friend with the emergency.
 
-Pace is offstage, and I'm aware that Vee is handing his intimacies to Randi, who, as far as I know, already gets them from him too. Vee still doesn't know about the two of them. It was dramatic irony before. Now it's close to a trap.
+**Heat:** 3 — a full chapter of sustained arousal built from talk alone, ending in Vee's aborted self-touch and a one-line shaming that cannot be unheard.
 
-On titles: "One Bite" gave me nothing before I read, and now it pays off sharply. It's Randi's single bite of pastry, and it's the glaze on Vee's lip. It's also the one taste of Vee that Randi allows herself. The book's line, *With a Long Spoon*, now reads to me as a warning about supping with someone dangerous, and the cover's *A Warm Reception* sits against the warmth here, which has teeth ("The morning had teeth in it"). I don't have a tagline to cite.
-
-Next, I expect the glaze to stay with Vee. I guess from here that Randi will push toward touching her, and that Vee won't be able to tell it from friendship. I want her to have what she's reaching for, and I dread how she'll find out about the setup.
-
-**Cast present (in person):** Vee, Randi, a hostess and a waiter (unnamed).
-**Mentioned only:** Pace, Cassie, a blond Radford boy, the sorority sisters.
-
-**Heat:** 3 — Sustained arousal from talk alone, ending in the stall and the interrupted peak. Shame arrives as heat.
-
-**Romance:** 2 — Tenderness runs through Vee's wanting and the "best friend" exchange. Vee reads it as friendship.
+**Romance:** 2 — Randi's "best friend" and her lingering kiss land as real intimacy for Vee, though the page leaves Randi's motive open.
 
 **Motifs & images:**
-- Repeat: Randi's goodbye kiss with the second press (ch15, 17, 24, 27), with a hint of escalation.
-- Repeat: the mother's shame-voice, absent in words here. It shows up as the stall "slamming" and Vee's cowed retreat.
-- Repeat: Randi's near-fasting. She takes one bite and drinks black coffee.
-- Repeat: Randi's green scent, and her mimosa order mirrored by Vee (ch17).
-- Repeat: Vee kept her heels on while stripped (ch29). It's retold here.
-- First: the glaze on Vee's lip. A taste she didn't take.
+- Randi leaving food uneaten after one bite: repeat of the apple slices and the bowl.
+- Randi's lingering goodbye kiss, longer on the second pass: repeat from ch15 and ch18.
+- Randi's green-citrus scent: repeat.
+- Vee's shame as heat: repeat of "floozie."
+- Vee being watched in the glassed-in room: echoes the dress and the mirror.
+- A bathroom stall as a place to escape: repeat of the practice-room bathroom, the bolt.
+- The glaze on Vee's lip: first sighting.
+- The mimosa as the cheapest yes: first sighting.
 
-**Symbolism:** The pastry glaze reads as Randi's appetite passing through Vee. The glass and light stand for Vee being looked at. The stall door is the only place Vee isn't watched.
+**Symbolism:** The pastry glaze reads as Randi's presence transferred, taste without ownership. The bright glass porch reads as exposure Vee cannot leave. The bathroom's blue light reads as the shame that finds everything.
 
-**Characterization:** Vee deepens, with a believable pull between shame and want. Randi is more ambiguous and more skilled. Pace is absent.
+**Characterization:** Vee deepens: her desire runs ahead of her permission, and the stall scene is the best of it. Randi is a conductor who also gets undone. Her enjoyment is visible, but her motive stays ajar. She's less flat and more slippery here.
 
-**Pace — within the chapter:** The pacing is controlled and earns its length. The climb through the confession is steady, and the bathroom and aftermath land.
+**Pace — within the chapter:** The slow tease builds well. The bathroom runs a touch long but earns it, and the ending is neat.
 
-**Pace — chapter to chapter:** It's a shift down from the Pace-heavy chapters, back to a Vee and Randi two-hander. It pushes the Randi thread forward after a run of Pace scenes.
+**Pace — chapter to chapter:** Momentum holds. Another confession scene follows the practice room, so the beat is repeating, but the escalation is real, with the stall and the sticky-fingers line.

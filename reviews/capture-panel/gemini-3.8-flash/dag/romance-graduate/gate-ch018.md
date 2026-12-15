@@ -1,41 +1,39 @@
-*capture-dag-v3-grounded · gate ch018 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 6cb1633e3832 · dated · memory grounded: facts ck-ch010@consensus (audited, 1 non-fact sentence(s) dropped, 1 trimmed) + raw ch011..ch017 · history ch001..ch017 · ledger no seed 9602b8f2a339 · 2026-11-28*
+*capture-dag-v3-grounded · gate ch018 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 6cb1633e3832 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 1 trimmed) + raw ch011..ch017 · history ch001..ch017 · ledger no seed 49693612af1e · 2026-12-14*
 
 REACTION
 
-*OH MY GOD.*
+*Oh my god.* My stomach dropped straight into my shoes and stayed there.
 
-I am screaming. I am literally clutching my hair and staring at my screen because the sheer, sickening, breathtaking audacity of that final line made my soul leave my body.
+That table. *The table in his bedroom.*
 
-*"Your man Pace doesn't know how lucky he is, gorgeous."*
+The moment Vee innocently brought up the "ungainly, awkward" black walnut table in his bedroom that looked like "the first thing he ever designed before he knew what he was doing"—I felt physically sick. Rivers, you absolute sadist! Vee is sitting there in the sunlight, giggling over mimosas, thinking it’s just some charmingly clunky novice carpentry, while *we* know it’s the spanking bench. We know it has a removable tabletop specifically designed to hide the leather underneath. And Randi—Randi, who wept into that very leather in Chapter 1, who asked in Chapter 3 if Vee would like the bench, who has been using Vee as a shield so she’d never have to go back on it—Randi’s hand going flat on the table, pushing her chair back, and sprinting for the bathroom without looking back?
 
-SHE SAID HIS NAME.
+She didn't go to powder her nose. Randi had to go throw up or hyperventilate into a sink. It’s the ultimate collision of their two worlds. For Vee, that bedroom was a sanctuary of soft white sheets, garlic, Chianti, and being worshipped without shame. For Randi, it’s the torture chamber where her entire armored life was shattered. And hearing Vee describe the instrument of her undoing as an "awkward" little design flaw broke Randi’s composure so violently she couldn't even maintain her polished sorority mask for ten seconds.
 
-She dropped the bomb right onto the pavement and walked away, and Vee—sweet, dazed, glowing, utterly blind Vee—didn't even flinch because she is so deeply intoxicated that her brain didn't register the fatal slip! Remember Chapter 9? Randi pretended she couldn't even remember the guy's name—snapped her fingers, played dumb, called him *"Paul?"* Vee had only ever referred to him as "this man" or "my boyfriend" in this entire brunch! And Randi just casually handed his actual name back to her on the sidewalk with a lingering, parted-lips kiss.
+And then Randi comes back, smooths it over, and slips in the Kentucky accent again—the Kentucky that only slips when she is feral, terrified, or deeply aroused.
 
-And what about that bathroom break?!
-*"Except there's this one table in his bedroom... awkward. Ungainly... It doesn't look like him. It must have been the first thing he ever designed himself. Before he knew what he was doing."*
-*"Oh, I bet he knew."*
+And then the ending! The goodbye at the curb! The first kiss in the fire lane could be excused away by Vee as "French," but this one? Lingering, taking *more*, holding Vee's jaw, and then dropping the bomb: *"Your man Pace doesn't know how lucky he is, gorgeous."*
 
-The absolute, bone-chilling thrill of that moment. Randi took one hit of the fact that Vee had seen the spanking bench—the exact walnut slab where Randi was pinned, stripped, edged, and broken in Chapter 1—and she literally had to excuse herself from the table to run to the restroom! Did she go touch herself in the stall? Did she go throw cold water on her face because the voyeuristic, territorial rush was so overwhelming it threatened to blow her cover? That Kentucky drawl bleeding out over the table (*"Gawd,"* the lengthened vowels)—Randi only loses her accent when she is completely undone, and hearing about Vee sleeping in Pace's bed right next to that bench sent her straight into the stratosphere.
+*Pace.*
 
-And the Leo reading: *"Leos never do anything in twos if they can do it in threes."* Randi is practically spelling the threesome out in neon letters on the brunch menu, conditioning Vee, inch by inch, to see three as natural, generous, and fun.
+She said his name.
 
-Meanwhile, poor Vee coming home to Cassie on Saturday morning broke my heart with its tender, aching comedy. Not having panties under her skirt because she traded them away like a trophy, standing there three feet from Cassie with the zipper halfway down and realizing she couldn't take her skirt off without exposing the sheer, unedited reality of her night—it was so wonderfully human.
+My heart stopped. She hasn't called him Pace to Vee's face! Back in Chapter 9, she pretended she thought his name was "Paul." Vee never corrected her, never made a point of hammering his name home. And Randi just casually slipped and let "Pace" roll right off her tongue because she was so rattled by the table, so intoxicated by Vee’s mouth, and so spiraling out of control that her immaculate discipline finally, fatally slipped.
 
-The trap is completely shut. Randi is circling so close now that she’s saying his name out loud, kissing Vee on the mouth without shame, and Vee is driving home with the windows down thinking she’s just the luckiest girl in the world. I feel like I'm watching someone dance on a landmine. Turn the page immediately.
+Vee drove home lighter than she came, completely oblivious, singing to the radio, while I am sitting here screaming at my Kindle. Vee doesn't notice yet, but the seam has split wide open. The dramatic irony is so agonizingly thick I could barely breathe through this entire chapter. What happens when Vee realizes Randi knew his name all along? What happens when Randi confronts Pace about the bench still being in that room? I am losing my mind.
 
 GATE 18 — Fed
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
-HEAT: 2
-ROMANCE: 1
+HEAT: 1
+ROMANCE: 2
 ALMOST-STOPPED: none
-WHY: The tension is at an absolute fever pitch—Randi slipping Pace's actual name into the goodbye kiss after practically vibrating over Vee's description of the bench is agonizingly brilliant psychological drama.
+WHY: The psychological horror of Vee casually mocking the "ungainly" table in the bedroom while Randi flees to the bathroom in sheer panic was genius. Randi slipping up and using Pace's real name at the curb sets the fuse burning down to the final explosion.
 
 LEDGER
-+ SUSPICION: Randi had to excuse herself to the restroom because the image of Vee in Pace's bed next to the walnut bench overwhelmed her physically and threatened to blow her composure.
-+ FEAR: Vee is so completely disarmed and infatuated that she didn't even notice Randi let Pace's real name slip, blinding her to the massive red flag right in front of her face.
-~ S13.2 CONFIRMED: The "ungainly, awkward" black walnut table in the bedroom that Vee described to Randi is indeed the spanking bench with the top on.
-~ F15.3 DEEPENED: Vee met Randi's mouth at the curb without hesitation and didn't even care who saw, proving Randi's physical seduction is working perfectly.
-~ S15.2 DEEPENED: Randi explicitly conditioned Vee toward a threesome during brunch by framing her zodiac sign as "never doing anything in twos if they can do it in threes."
++ SUSPICION: Randi fled to the bathroom because Vee mentioning the bench triggered a full-blown panic attack or sensory flashback to Chapter 1
++ FEAR: Vee is going to realize in retrospect that Randi called him "Pace" instead of "Paul," unraveling the lie that they are strangers
+~ F3.2 DEEPENED: Randi's intense, predatory kiss at the curb combined with her visceral reaction to the bench proves she is teetering on the edge of breaking her own rules to possess Vee
+~ F11.1 DEEPENED: Randi's mask slipped twice in one brunch—running from the table and dropping Pace's name—showing her control is completely disintegrating
++ LOVE: Vee editing out the sex for Cassie to protect it as something tender and sacred for herself

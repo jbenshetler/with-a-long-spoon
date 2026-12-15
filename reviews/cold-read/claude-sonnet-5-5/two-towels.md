@@ -1,43 +1,55 @@
 # Cold read (grounded) — Two Towels
 
-*scene: scenes/two-towels.md · model: claude-sonnet-5-5 · memory: consensus ck-ch010@df70213441fd + raw ch011..ch012 · reader-protocol: v3-grounded-checkpoint*
+*scene: scenes/two-towels.md · model: claude-sonnet-5-5 · memory: consensus ck-ch010@776c1ae3b877 + raw ch011..ch012 · reader-protocol: v3-grounded-checkpoint*
 
 ## Reader reaction
 
-I'm swept up, and I'm also uneasy, which seems to be where the book wants me. This is Vee's chapter, and it's the first time I've seen Pace's house through her. It's warm, orderly and handmade: one right pair of shoes for each thing he does, a chipped KitchenAid, a workstation with no lights on it, a patent that finds the picture in the noise. I like him a lot on this page. His pride in the joinery is plain, and he doesn't explain the math down to her size. Vee's "I missed you" is the most open thing she's done so far. Then the dress. The burgundy "looked like it had been mixed for exactly her", and the line about no one having ever done this for her, with her eyes going hot, got me properly. I felt that melt.
+The chapter felt like being handed a gift, and then I noticed how carefully the gift was wrapped. I'm swept up by Vee and I don't trust the room she's standing in.
 
-I can't trust the melt completely, because of what I know and she doesn't. I know about Randi, the bench, and the pointing game. The chapter before this one ends with Pace telling Randi that Vee smells of gardenia and chlorine and that her stomach is soft, a detail Vee gave him in the truck. Now he's measuring her "down to what you'd wear under it, in good light." That line is either the most tender offer or the most efficient one. The page keeps both open, and I'll keep both open too. The hot house, the one closed door, the bathroom with "two towels on the rod" all felt like wrapped boxes on the counter. Vee noticed them and walked past them, and so did I, uneasily.
+**Felt read**
 
-Small things pulled at me. Pace was the one to stop the kiss, and Vee registers that "no boy she'd ever been with had once been the one to stop." That reads as him building need, though it could be restraint. Her satin goes unseen when he leaves the bedroom door shut. And "Something crossed him at *parents*... a door easing shut" adds to the Daphne shadow. His shelf of fantasy paperbacks, the knight and the girl in the gown, is lovely and a little pointed.
+The dress scene got me. She named the silk once, offhand, at the summit, "said it the way you say things you've already let go of." He heard it, found the cloth, and matched it to her coloring instead of to her description. The line "He'd matched *her*" melted me, and so did her eyes going hot at "No one had ever—". I'm rooting for Vee here. Her yes is warm, immediate and unhedged, and I believe it.
 
-Erotic charge is low-to-medium here, and it's all anticipation. The kiss at the door lands, and the deflected bedroom door is a good ache. The measuring is where the heat is aimed. "Her own willingness to be looked at" is the line that charges the ending. After the very explicit scene earlier, this one goes unhurried and domestic, and I'm fine with that because it's building.
+The unease came from the last line, which turns the gift into a condition: "He couldn't make it without seeing her. That was the only thing standing between her and it — her own willingness to be looked at." Everything in the chapter reads as a true gift, but the gift can only be received by being measured. He also asked for it open-handedly ("If you want it"). The page lets both be true, and I'm holding both.
 
-Friction: the tour runs long, with a lot of inventory (shoes, knives, books). The error-correcting-codes speech, "Say it more than once so the noise can't kill it", is neat but a bit obviously thematic. The ending breaks off right on her "yes", which is effective.
+I distrust the house more than I distrust him. It's too warm, "a close, even heat with no draft in it." There's a piano playing at the back, and nobody is introduced as playing it. The bedroom is the only closed door. He says "my bedroom" with "nothing withheld and nothing offered." The satin she wore on purpose goes unseen, and something in her drops. He broke off the kiss himself, which no boy has ever done to her. That detail charmed me, and it also made me wonder what he's saving the want for. I don't know that the piano means anything. It's just a small tilt in a house where everything else is orderly.
 
-The title, "Two Towels", is oblique. It refers to one tiny detail in the bathroom, and it reads as a hint that someone else might be expected there, or that a guest is planned for. I think it recolors the house as prepared. The volume title, "A Polite Invitation", fits the whole chapter: the text asks, waits, and she says yes. "With a Long Spoon" suggests dining with the devil, so I keep hearing the warning under the courtesy. No tagline is shown in my packet.
+I also know what Vee doesn't. He sent her up that mountain and into this house as part of a plan with Randi. Last chapter he told Randi about her smell and her soft stomach. Now he's measuring her "down to what you'd wear under it." The craftsmanship is real, and so is the tenderness. But "he asks me first" is exactly the kind of care that also makes someone easy to steer. I want to hold the shirt gift, the patent, and the cookbooks as real. I also want to remember that he kept her private words from Randi and then gave Randi her scent. I can't settle it, and I don't want to.
 
-Next I want the measuring scene, and I dread it going bad. A guess from here: a second person will be in that house, and Vee will find out. I expect the sweetness to be real and also used.
+Vee is deepening. She reads his shoe closet and his shelves like a person, and she's proud of the friction of her own intelligence ("Sanskrit"). The "no tag in it" shirt clicking into place is a lovely slow reveal. Pace comes off as warm, nerdy and unpreening. He lights up "like a six-year-old" over the MRI patent, and the small closing at "parents" suggests a hurt there. The error-correcting-codes speech, "say it more than once so the noise can't kill it," sounded like it was about something else, but I can't say what.
 
-**Cast present (in person):** Vee, Pace. Mentioned only: Randi (not named this chapter), Cassie (no), Daphne (no), Kayla and Meg (no, referred to earlier).
+Erotic charge is a low simmer. The doorstep kiss is good, and the want with "nowhere to put it" is real. The charge peaks in the measuring tape and the unspoken undressing to come. It's anticipatory, not hot. The dress-reveal prose runs a little long on gratitude, and "She didn't have the end of that sentence" is a slightly familiar beat.
 
-**Heat:** 1 — One deep kiss and a charged measuring offer; the wanting is steady, but nothing is consummated.
+The title, "Two Towels," only paid off in a single glance: "two towels on the rod." That's a house set for two, or for a guest. It felt like a small, planted domestic detail, and I wonder who the second towel is for. The volume title, "With a Long Spoon · A Polite Invitation," fits this chapter closely. The invitation is polite, and every good manner is a spoon's length of distance. I know the old proverb about supping with the devil, so the series title reads as a warning I can't yet assign to anyone. No tagline was supplied.
 
-**Romance:** 3 — Vee's "I missed you" and the dress as a gift, with her eyes filling, make a real turn in the bond.
+I want the measuring scene next. I dread it being tender and also a handoff. My guess from here is that the piano and the second towel come back. I also expect Randi to hover, unseen, over Vee's body in his hands.
+
+**Structured block**
+
+**Cast present (in person):** Vee, Pace. **Mentioned only:** the boys she's dated, Vee's uncle and an ex-boyfriend's father (garage comparisons), the girl in the magazine spread. Randi is not named.
+
+**Heat:** 1 — anticipatory charge: the doorstep kiss, the satin worn for a door that stays shut, the coming measurement.
+
+**Romance:** 3 — the dress as devotion, and her teary, unhedged yes.
 
 **Motifs & images:**
-- Repeat: Pace asks and waits ("If you want it"), echoing "May I".
-- Repeat: the russet/burgundy dress from the summit.
-- Repeat: the unlabeled shirt, a callback to the flannel.
-- Repeat: piano or music low in the house, in the same place as Steely Dan.
-- Repeat: the closed bedroom door and the disguised table; a table is again in a plain room (the sunroom).
-- First: the two towels, the closed garage, the overheated house.
-- First: error-correcting codes and redundancy.
-- First: the paperbacks of a knight and a girl.
+- Repeat: Pace's order and rules, and his attention to details she once said aloud (the silk from ch10).
+- Repeat: the flannel shirt, now revealed as made by him.
+- Repeat: the closed or locked-door motif, now as his shut bedroom.
+- Repeat: the warm house.
+- Repeat: Vee asking about the cost of things.
+- First: the two towels, the piano, the diamond of glass in the door.
+- First: the error-correcting-codes "say it more than once."
+- First: the burgundy cloth held to her face like a paint chip.
 
-**Symbolism:** Redundancy so the message survives noise, possibly Vee's confidences being kept and repeated. The shut bedroom door stands for withholding and control. The cloth held to her face acts as a mirror for how she's seen.
+**Symbolism:**
+- The burgundy silk is a want returned to her, and also a way of being measured and known.
+- The closed bedroom door is withholding.
+- The error-correcting codes may stand for redundancy against noise, and so for the plan and the information he sends.
+- The warm house may be a controlled environment.
 
-**Characterization:** Pace deepens as warm, proud and modest, with a flinch at "parents". Vee is consistent: eager, self-conscious, and moved by being attended to. Randi is absent, and I notice that.
+**Characterization:** Vee deepens in her perceptiveness and self-awareness (her read of the shoes, the shelves and the shirt). Pace is consistent: considerate, proud without preening, deflecting on "parents." He's slightly too perfect, which is the source of the suspicion.
 
-**Pace — within the chapter:** The tour is leisurely and slightly long, but it pays off at the dress and ends crisply.
+**Pace — within the chapter:** The tour is a leisurely, rewarding accumulation. The dress reveal earns its length. The shoe closet and kitchen are slightly lingering but characterful.
 
-**Pace — chapter to chapter:** It comes after a hot scene and a girls' dinner, so it's a steady, quieter build toward the next scene.
+**Pace — chapter to chapter:** Building. After the quiet Randi-side Sunday and the dorm chatter, this is a payoff chapter, and the shift to Pace's turf raises stakes without moving the plot much.

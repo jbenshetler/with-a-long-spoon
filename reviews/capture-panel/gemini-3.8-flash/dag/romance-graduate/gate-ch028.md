@@ -1,38 +1,30 @@
-*capture-dag-v3-grounded · gate ch028 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 4329ff87099d · dated · memory grounded: facts ck-ch020@consensus (audited, 2 non-fact sentence(s) dropped, 1 trimmed) (stale) + raw ch021..ch023 · history ch001..ch023 · ledger no seed 04e010553fc7 · 2026-11-06*
+*capture-dag-v3-grounded · gate ch028 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 60e2e95b415a · dated · memory grounded: facts ck-ch020@consensus (audited, 6 non-fact sentence(s) dropped, 1 trimmed) + raw ch021..ch027 · history ch001..ch027 · ledger no seed d69a78c10ea0 · 2026-12-14*
 
 REACTION:
 
-I need a cold shower and a lie-down. My jaw was on the floor for three-quarters of this chapter.
+I am screaming into a pillow. The dramatic irony here is operating at such a sickening, breathtaking altitude that I could barely breathe through this entire chapter.
 
-First of all, Brooke answering the door with her coffee and immediately pegging Vee as "the stats friend" sent a shiver straight down my spine. The Panopticon of that sorority house! Brooke knowing exactly who Vee is, the composite photos staring down like judging portraits in a haunted mansion—it sets the stage so brilliantly for how completely out of her depth Vee is in this world of polished, wealthy predators.
+First of all, the predatory grooming wrapped in the sweet, sparkling drag of a "girls' dressing montage" was an absolute masterclass. On the surface, it’s every woman’s favorite comfort-trope: you had a catastrophic fight with a man, you show up at your glamorous best friend's door looking like a disaster, and she takes your heartbreak, turns it into a victory, feeds your ego, and dresses you up like a goddess to go win him back. It feels so cozy, so healing, so profoundly sisterly.
 
-And then we get into Randi’s bedroom, and the psychological and sensual manipulation goes into absolute overdrive.
+And underneath? Randi is practically spinning a web out of pure silk and wrapping Vee up like a fly.
 
-Vee spilling her guts about the bar fight—admitting she weaponized the word "services," confessing her jealousy, crumbling with shame—was so raw and human. And Randi’s handling of it is pure, terrifying, Machiavellian genius. She doesn’t scold her; she *validates* her. She tells Vee that her jealousy is just proof of how deep she is, frames her shame as a victory, and then completely takes the wheel. *“Not today. Tomorrow night. You don’t go in there sorry... you go in there sure.”* Randi is literally choreographing Vee’s reconciliation with the man Randi is secretly fucking! It is diabolical, brilliant, and mesmerizing.
+The physical intimacy between them in that bedroom was off the charts. Randi getting on her knees under Vee’s skirt, sliding her hands up to the hollow behind her knee and the meat of her thigh, bracing her, slipping those shoes on—and Vee standing half-naked in her bra just letting herself be tended to, completely blind to the fact that Randi is erotically consuming her right there on the rug. The line about being an Evil Queen? The banter about being a "shoe whore" and having to wear a scarf for room inspection? It’s not a joke! Randi literally has a box of restraints under Pace's bed and has been fantasizing about tying Vee up for weeks. And Vee just laughs because she thinks it’s all witty European banter.
 
-And then—GOOD LORD—the "styling" scene.
+And then there's the psychological manipulation of telling Vee *not* to go today. Randi knows Pace. She knows Pace's house, she knows his schedule, she knows he doesn't sulk, and she wants Vee marinated in anticipation, dressed specifically in *her* shoes, *her* scarf, and *her* curated armor. She is literally styling the apology to suit her own fantasy.
 
-Randi telling her to strip to her bra, the Edna Mode laugh, and then the atmosphere shifting into something so thick and heavy you could slice it with a knife. Randi crouching at Vee’s feet, reaching *up under the long skirt* to brace her bare thigh, sliding those cognac leather shoes on, pressing her thumb into the soft hollow behind Vee’s knee... I stopped breathing. The sheer, intoxicating eroticism of Vee being touched and dressed by another woman, completely blinded by her own skirt, feeling the hands high on her thighs, and her breath catching in her throat—it’s out-of-this-world hot.
+And that kiss in the foyer under the sorority composites! Vee noticing that she didn't even hesitate, didn't brace, that kissing Randi on the mouth is "just what they do" now? My God. Vee is already halfway in bed with her and has convinced herself it's just continental manners and Swiss boarding school eccentricities. When the reality of Kentucky, the bench, the impersonated texts, and the secret setup finally crashes down on her, it is going to pulverize her. I am on the absolute edge of my seat.
 
-And the psychological traps! Randi dressing Vee up in *her* expensive shoes, *her* Hermès silk scarf (the same scarf from her bondage story, for god's sake!), wrapping her up like a bespoke package to deliver to Pace. "You'd be my very own shoe whore." The banter is so flirtatious, so dark, and so completely normalized to Vee now.
-
-And that ending kiss in the foyer! Under the surveillance of all those framed composite faces, Randi kisses Vee square on the mouth, and Vee realizes *she didn't even brace for it anymore.* It’s just "what they do." The slow-boil conditioning is complete. Vee is carrying a bag with Randi’s shoes and scarf, kissed on the mouth by Randi, marched out the door like a soldier deployed on a mission to win back Pace.
-
-Randi isn't just facilitating this; she is curating Vee as a shared object of worship for herself and Pace. Saturday night at Pace’s house is going to be an emotional powder keg. I am vibrating with anticipation.
-
-GATE 24 — broken-in
+GATE 28 — broken-in
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
-HEAT: 3
-ROMANCE: 3
+HEAT: 2
+ROMANCE: 2
 ALMOST-STOPPED: none
-WHY: The sheer psychological and sensual brilliance of Randi dressing a half-naked Vee in her bedroom—hands running up under the skirt, gripping her thighs, tying silk at her throat—capped by that completely normalized open-mouthed kiss in the foyer, was breathtaking.
+WHY: The tension between the sweet, empowering girlfriend-makeover surface and the suffocating, predatory grooming underneath is pure psychological genius. Randi putting her hands under Vee's skirt to buckle those shoes while orchestrating the exact terms of Vee's apology to Pace had my pulse racing.
 
 LEDGER
-+ LOVE: Randi kneeling to dress Vee—the hands bracing high under the skirt on Vee's bare thigh and thumb pressing behind her knee.
-+ FEAR: Brooke already having an active mental file on Vee ("the stats friend") while Vee walks blindly into the sorority house.
-+ SUSPICION: Randi lending Vee that specific silk scarf is a direct echo of her Hermès bondage story, priming Vee as an erotic offering for Pace.
-~ F1.1 DEEPENED: Randi has fully stepped into the role of puppet master, dressing Vee in her own clothes and orchestrating the exact terms of Vee's surrender to Pace.
-~ F17.2 DEEPENED: Vee kissing Randi on the mouth in the foyer without a single second of hesitation or bracing proves the physical intimacy between them is now entirely normalized.
-~ F23.1 CONFIRMED: Randi took Vee's raw confession about the fight and immediately seized control of the narrative, directing Vee on when and how to return to Pace.
++ LOVE: The agonizing brilliance of Randi reframing Vee's shame-fueled fight as proof of love to keep her hooked in the game
++ FEAR: That Vee arriving at Pace's house wearing Randi's shoes and silk scarf will trigger an immediate, unspoken collision between Pace's secret and Randi's territory
+~ [F27.2] CONFIRMED: Randi completely took control of Vee's reconciliation plan, weaponizing the fight to dress Vee in her own clothes and dictate the timing
+~ [F15.3] FADED: Brooke didn't catch them in the foyer, but she officially logged Vee as the "stats friend," tightening the sorority's awareness around them

@@ -1,64 +1,40 @@
-*capture-dag-v3-grounded · gate ch044 · gpt-5.6-sol · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 6b5caaa161cd · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) (stale) + raw ch031..ch037 · history ch001..ch037 · ledger no seed 320137878431 · 2026-11-06*
+*capture-dag-v3-grounded · gate ch044 · gpt-5.6-sol · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 1253ac8cc2aa · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch043 · history ch001..ch043 · ledger no seed e535ca2e7086 · 2026-12-14*
 
-REACTION — Oh, that hurt. She gave him the most beautiful sentence she had, and he cropped it.
+REACTION — Oh, he heard her offer love and answered with compatibility.
 
-The whole chapter is people making versions that fit inside the frame. Vee crops the induction photograph at the waist so her parents can receive the dress without receiving the body that inhabited it. She gives her mother dancing instead of sex, gives her father the respectable pieces of Pace—the PhD, the hike, the careful courtship—and leaves out the house, the cooking, the sewing, the actual intimacy. Then she calls Pace her boyfriend with a question mark in her voice because even the safest available word does not quite belong to her. Everyone gets the version their world can hold.
+“I love how good we are together.” I felt the crop happen in real time. Vee gives him the whole image—the life before him, the starvation she did not know was starvation, the fact that he permanently changed what she understands nourishment to be—and Pace cuts the response down to the part he can safely hold: what they do together, what her body does, the unprecedented pleasure. He does not say nothing. That would almost be easier. He says something warm, true, exquisitely tailored to resemble the answer from a distance.
 
-Cassie is the only person who asks about the thing outside the crop.
+And Vee’s body knows before her mind does. That small *wait* behind her breastbone devastated me because it is the same intelligent body that has recognized hunger, desire, shame, Randi’s mouth, and the wrongness inside a room before Vee could name any of them. Pace holds her more deliberately, kisses her hair longer, wraps the quilt and his body around the gap—and warmth does what warmth does. It carries the unanswered thing somewhere she can postpone feeling it.
 
-“So what is he. Not to your dad. To you.” I could have kissed her. She does not offer Vee a word, tell her what the relationship must be, or use all that obvious couple-shaped evidence to answer on Pace’s behalf. She asks whether Vee cannot say or does not want to, and when Vee says both, Cassie accepts the answer. But Vee being “a little, not” grateful that she stops absolutely gutted me. She wanted Cassie to push because she cannot push Pace. She wanted someone to make the missing word unavoidable without requiring her to risk asking for it herself.
+That is Pace’s whole danger now. He does not dismiss her. He receives her so tenderly that she can persuade herself reception was the same thing as recognition. *She had been received warmly.* There is the title, and it is brutal. A warm reception is not an answer. She walked into the fire and thanked him for the heat.
 
-And then she risks as much as she can.
+I cannot decide whether he understood her and chose not to meet her or genuinely translated the sentence into the language he trusts: appetite, bodies, shared experience, acts. Vee cannot decide either, and the uncertainty is its own wound. If he misunderstood, then the man who sees her so precisely missed the largest thing she has ever tried to tell him. If he understood, then he deliberately stepped around it. Both possibilities damage the story she has been telling herself about his silence.
 
-That cracker-and-meal sentence was absolutely “I love you.” It was not a clever substitute or a cautious little gratitude. It was Vee describing a before and after so complete that Pace has become the dividing line in her life. She has spent this whole book learning the difference between merely eating and being fed, between fine and wanted, between inhabiting her body as a problem and living inside it as herself. She gathered the entire transformation into one sentence and placed it in his hands.
+The cafeteria scene prepared the blade perfectly. Vee crops the induction picture for her parents, crops the relationship into the respectable pieces her father can understand, crops Pace into the math PhD who hikes and dances, and finally calls him her boyfriend with a question mark audible in the word. She knows exactly how much does not fit: the sex, the handmade dress, the cooking, the house, the strange beautiful masculinity of a man who sews silk and powerlifts and reads her *Alice in Wonderland*. She is not ashamed of Pace. She is ashamed of having no stable frame in which to place what he is to her.
 
-He understood that it was large. His body tells me he understood that much. The stopped hand, the two breaths, the two abandoned responses—something reached him that he did not know how or did not want to answer cleanly. Then he said, “I love how good we are together.”
+And Cassie asks the clean question again: not what story fits for Dad, but what is he *to you?* Then the even cleaner one—can’t say, or don’t want to? Vee answers both. I loved Cassie for leaving it there, and I understood Vee being a little disappointed that she did. Some part of her wanted someone to force the issue because she cannot force it herself.
 
-No. I actually said no out loud.
+The family material hurt too. Her mother sees Vee eating more, sleeping elsewhere, living differently, and assumes illness because the changed body does not fit the old explanation. Vee tells her the truest available lie: she is happier than she has ever been. That is the terrible thing. None of this pain makes the happiness counterfeit. Pace really has fed her a meal. He really has changed her relationship to pleasure and her own body. She is not wrong about what he has given her. She is only learning that being transformed by someone does not tell you what name they give the bond.
 
-He took a declaration about what he has meant to her whole life and answered with their compatibility. Worse, he narrowed even that compatibility almost immediately to what her body does with him. “I’m glad you feel it too” makes her enormous emotional offering into mutual sexual discovery, as though she had said the sex was unprecedented and he was pleased to agree. She told him he taught her what nourishment was. He told her they are exceptionally good in bed.
+By the laundry room, I was furious. Vee does the entire emotional analysis accurately. Their sentences were not the same shape. She identifies both possible readings. She knows she could resolve it only by asking. Then the relationship’s unwritten hierarchy closes around her: “the words went through him first.” She believes he owns first use of *I love you*, just as he has so often owned the timing, the invitation, the structure, the next step. She made one brave route around the rule, and his answer taught her not to try again.
 
-And I know that is not all he meant. That is what makes it hurt instead of making me simply hate him. “I never had this either” is real. Pulling her close is real. The long kiss to her hair is real. He was moved; he wanted to hold her through being moved. But he gave her warmth exactly where she needed language, and the warmth worked on her body long enough to bury the question before her mind could finish asking it.
+That last sentence is the heartbreak: the cracker-and-meal sentence retires into her body. Pace does not merely fail to answer one bid. He causes Vee to withdraw a whole language she built specifically to reach him. She will still come to the house, eat, sleep, have extraordinary sex, use her drawer, refill the flannel with his scent. The new ordinary can continue perfectly while a crucial part of her has gone silent inside it.
 
-“She had been received warmly.” There it is. The title, the jacket, the whole trap. A warm reception is not an answer. She has been teaching herself for weeks that Pace’s actions are a language more trustworthy than words, and now that belief becomes the mechanism by which she talks herself past a deliberate mismatch. The quilt is warm. His hand is warm. His mouth is warm. The sunrise turns the floor gold. Every physical fact says she has been cherished, while the sentence she offered remains unanswered inside all that beauty.
+And now there is a pile. Small flickers all autumn, moments when what she knows about Pace has had to perform “repair work” so the belief can keep functioning. That frightened me more than a dramatic fight would have. Vee is not oblivious. She has been registering contradictions and quietly editing them out to preserve the man she loves. This chapter is called “Cropped,” but the most dangerous crop is not the photograph or the story for her parents. It is Vee cutting her unanswered need out of the relationship so the beautiful part can remain in frame.
 
-I am angry with him. Not because he failed to say “I love you” on command—she did not say it either, and he is allowed to be frightened, uncertain, or not there yet. I am angry because he did not tell her which of those things was true. He did what he always does when the emotional door is one he does not want to open: assembled a precise, sincere sentence that sounds close enough to an answer for tenderness to carry them past the difference.
-
-And Vee noticed. Thank God, she noticed.
-
-Not immediately, because her body still trusts him before her mind can challenge him. But the small *wait* survived the quilt. It came back in the laundry room, away from his touch and his house and the choreography of being cared for, and she finally let herself compare the shapes. Hers was about love. His was about being good together. She does not let the drawer, the meals, the shirt, or the long kiss erase that difference completely.
-
-But then she makes the most painful decision in the chapter: she will never try again.
-
-That frightened me more than the original non-answer. One failed bid has already taught her to retire the whole language of it into her body. She is not going to ask what he meant. She is not going to say the direct words. She is going to keep loving him inside the warm house while adding this to a hidden pile of moments that required “small repair work” to preserve what she believes about him. That pile is the beginning of a fracture, even if nothing visible has broken yet.
-
-And Pace does not know it exists.
-
-That is the brutal inversion of his celebrated attention. He can read her breath across a campus lawn. He can recognize desire in the set of her body before she has words for it. He can cook from one expression crossing her face. But she has now made one immense emotional attempt, received a response that hurt, silently withdrawn the attempt forever, and he has no idea. Either he missed the declaration altogether—which I find increasingly hard to believe—or he understood it, answered at the limit he was willing to offer, and trusted physical tenderness to close the gap.
-
-I am suspicious that he understood. The two breaths and the hand beginning two answers feel too marked. Maybe “I love how good we are together” is honestly the closest he can come because Daphne or his family made direct love into a dangerous word. Maybe he is withholding it because naming Vee would force him to name Randi and the actual structure of his life. Maybe he loves what they are in his house but has no answer for what she is outside it. I do not know which possibility is worse, and neither does Vee.
-
-The family section sharpened that dread beautifully. Vee’s father would search for the catch if he knew the whole Pace: the house, the cooking, the handmade dress, the impossible attentiveness. Vee protects Pace by leaving out precisely the details that make him extraordinary. But there is a catch. It is not that the sewing makes him weird or that the generosity hides some ordinary predatory motive. It is Randi. It is the plan. It is the concealed lover. It is the fact that Vee calls this man her boyfriend to her parents while he has never given her even that word and continues sleeping with the woman Vee calls her best friend.
-
-And I cannot get past the terrible irony that Vee says weird can be worse than wrong because wrong can at least be understood and rejected. The truth of Pace and Randi will not fit anywhere in the world she thinks she inhabits. It will require her to decide whether what they did was wrong, while they will almost certainly want her to understand it as an unconventional shape of love. But she cannot choose the weird shape because they have hidden it inside a conventional-looking one.
-
-Cassie asks what Pace is, and Vee has no word. Vee tells Pace what he means, and Pace gives her no word. By the end, she is folding her own clothes alone while the unanswered declaration joins the pile.
-
-I need the next chapter badly. This is not tidy romantic angst over who says “I love you” first. Vee has finally detected the limit of wordless care, and instead of testing it she has decided to make herself live within it. I need something to force that hidden pile into the light before she learns to call this hunger fine too.
-
-GATE 38 — Cropped
+GATE 44 — Cropped
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
 HEAT: 0
 ROMANCE: 3
-ALMOST-STOPPED: none
-WHY: Vee gives Pace the fullest declaration she can risk, and he crops it into how good they are together—then narrows even that to what her body does with him. His warmth cannot erase that she noticed the mismatch, and her decision never to try again has turned the missing word from an ache into a fracture.
+ALMOST-STOPPED: “I love how good we are together.”
+WHY: Vee built her bravest possible sentence around “I love you,” and Pace answered the pleasure and compatibility while leaving her love untouched. His warmth made the evasion survivable, but Vee’s body recognized the mismatch, and by the laundry room she had retired the sentence rather than risk asking him to answer it.
 
 LEDGER
-+ FEAR: Vee will keep adding painful mismatches to a hidden pile and quietly repair her belief in Pace until the truth makes the whole structure collapse at once.
-+ SUSPICION: Pace understood that Vee’s cracker-and-meal sentence was love and deliberately answered at the safer level of compatibility and sex.
-+ GRUDGE: Pace received Vee’s most vulnerable emotional declaration with physical tenderness but redirected its meaning toward how good her body is with his.
-~ F32.1 CONFIRMED: Vee finally offers love in everything but the literal words, and Pace’s loving actions give her enough warmth to remain while leaving the question unanswered.
-~ W32.2 DEEPENED: Cassie asks what Pace is to Vee, and Vee makes one indirect attempt to ask him through the cracker-and-meal sentence; after his non-answer, she decides she will never ask again.
-~ F36.2 DEEPENED: Vee treats the silence after Pace’s mismatched answer as something she must kindly interpret and privately repair rather than a gap she is entitled to question.
++ FEAR: Vee will keep the beautiful relationship functioning by cropping out every need Pace does not answer, until the pile of “small repair work” becomes the part of herself she can no longer show him.
++ GRUDGE: Pace answered Vee’s declaration of transformation with what her body does and how good they are together, reducing the largest emotional gift she has offered him to shared pleasure and compatibility.
+~ L4.1 DEEPENED: Cassie asks exactly what Pace is to Vee and whether the silence is inability or refusal, then leaves the answer wholly hers even when Vee half-wishes she would push.
+~ F36.1 DEEPENED: Pace’s deliberate holding and hair kiss give Vee enough warm action to survive the missing words, but this time her body registers that the gesture and the answer are not the same shape.
+~ W40.2 DEEPENED: Vee finally offers Pace a declaration built as close to “I love you” as she can bear, and he responds without naming what she is to him; the failed answer now makes her less likely to ask again.
+~ L43.1 SHIFTED: The flannel request proved Vee could voice a tender need and be met completely, but her larger emotional need receives warmth without an answer, exposing the limit of Pace’s wordless language.

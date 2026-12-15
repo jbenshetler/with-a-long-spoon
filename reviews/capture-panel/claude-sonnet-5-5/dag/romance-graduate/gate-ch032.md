@@ -1,29 +1,29 @@
-*capture-dag-v3-grounded · gate ch032 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 52bfaf14d38d · dated · memory grounded: facts ck-ch030@consensus (audited, 3 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch031 · history ch001..ch031 · ledger no seed c098cd5d3ac4 · 2026-12-10*
+*capture-dag-v3-grounded · gate ch032 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 52bfaf14d38d · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch031 · history ch001..ch031 · ledger no seed e9d458c046f7 · 2026-12-14*
 
 REACTION
 
-Oh, this one hurt, and it's not the kind of hurt I came for, but I respect it. Cassie finally gets to talk, and she's right. "Then why you?" is the question I've been screaming since chapter 4, and Vee can't hear it. Cassie's whole speech, the group chats, the girls who owned her high school, "You didn't rush," is the first time anyone in this book has said the true thing out loud, and Vee answers with "You're just jealous." Ouch. And then the best part: she lies on the bunk and finds out it was true in a way she didn't mean. Jealous of the turning-away. The table she never looked at, the girl with the B name. That's real interiority, and it earned its place.
+Oh, this is the Cassie chapter, and it hurt in the right place. She's right about Randi. "She'll use you. I've known girls like her." And Vee throws the cheapest line she has: "You're just jealous." I was shouting at the page. Cassie asks the one question nobody has asked, "What does she want from *you*?", and Vee can't answer it. She turns it over "like a rock" and finds nothing underneath. I know what's underneath. That's the dread, and it works.
 
-But notice what she does with it. She runs the list of reasons Randi could want her and finds nothing under the rock. She can't see it. I can. The dramatic irony is cruel and exact.
+The open window is the best image here. Vee complains about the cold, and the room is cold because Cassie is cold, not because of the weather. Then at the end Vee closes it to two inches and Cassie pulls up the blanket. It's wordless and it's the nearest thing to an apology either of them gets. "I saved you a seat" is a knife.
 
-The window is the chapter's best trick. Cassie leaves it open, cold, a silent protest, and Vee complains about the cold, and then at night Vee shuts it, hot room, and Cassie turns over and pulls up the blanket. No apology, no words. Wonderful. I almost cried at a blanket.
+The chem-lab girl with the purple hoodie, whose name starts with B, is the real moment. Vee finally sees herself as the one at the good table who never looked over. It's a little on the nose when it spells out "Four years at the edges of everything," and I didn't need the narration to take me all the way across. But the forgotten name does the job by itself.
 
-Heat is nearly nil, which I notice, and it's the quiet chapter after a hot one, so I'm fine. Her still-wet body walking across campus is a nice residue. The note in her pocket, "All better?", now reads as Randi's hook. I'm uneasy that Cassie said "Then why you?" and the book hasn't let Randi's head answer. Eleven chapters. I'm getting feral.
+I should say what this chapter lacks. It has no heat, only the leftover buzz from the closet, and it's the quiet one after a hot one. I'm not minding, because it's tense, but I notice it's a shorter run of Cassie and Vee and nothing from Randi's side. I want Randi and Pace. I want to know what she tells him.
 
 GATE 32 — Forward and Backward
 DECISION: CONTINUE
-CAPTURE: 8
-NEXT: 9
+CAPTURE: 7
+NEXT: 8
 HEAT: 1
 ROMANCE: 1
-ALMOST-STOPPED: none
-WHY: Cassie finally says the true thing and Vee can't hear it, and the window and blanket ending says more than any speech. It's a quiet chapter after the closet, but it's the right ache. I still want Randi's head.
+ALMOST-STOPPED: none. The nearest was the cafeteria flashback: "Senior year. The cafeteria, and the good table, good because of who sat at it..."
+WHY: Cassie finally says the true thing, Vee answers with the cruelest cheap line, and the open window and the two-inch close are a quiet, painful pair. It's a low-heat comedown after the closet, and I'm owed Randi's side.
 
 LEDGER
-+ LOVE: Cassie's "Then why you?" and the blanket pulled up in the dark after the window is shut
-+ LOVE: Vee finding the cafeteria table she never looked at, and the girl whose name starts with B
-+ FEAR: Vee chose Randi over Cassie out loud and Cassie is being pushed out for good
-+ SUSPICION: Cassie's "I've known girls like her" is right, and her question will come back when the truth surfaces
-~ G9.3 DEEPENED: Cassie finally gets a real scene and a real warning, and Vee throws it back at her
-~ F9.1 SHIFTED: Brooke is quiet this chapter; the nearer worry is Cassie being lost
-~ W31.5 SHIFTED: Randi left the closet before "Have you ever—" was finished, and her head is still missing
++ LOVE: Cassie at the open window, "What does she want from you?", and the blanket pulled up in the dark. She's the only one telling Vee the truth.
++ GRUDGE: Vee's "You're just jealous" and her turning away from Cassie in stats. She's repeating the Randi-first pattern even as she half-sees it.
++ FEAR: Vee can't answer "what does she want from you?", so when the plan surfaces she will have driven off the one person who warned her.
++ SUSPICION: The chem-lab girl with the B name is Vee seeing herself as the one who never looked over. It sets up a reckoning with Cassie.
+~ G31.5 SHIFTED: The lecture-explaining is gone this chapter, but Cassie finally gets a real scene instead of being brushed off.
+~ F12.1 DEEPENED: Vee and Cassie fought outright, and Vee chose Randi to her face.
+~ W31.6 SHIFTED: Still waiting on what Randi tells Pace, since this chapter stayed in the dorm.

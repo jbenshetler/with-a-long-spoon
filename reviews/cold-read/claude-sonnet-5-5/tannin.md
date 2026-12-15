@@ -4,36 +4,26 @@
 
 ## Reader reaction
 
-Pace is easy to like and Randi is easy to ache for. My unease is all about Vee, who isn't in the room.
+Randi's body gets there before the page says what's happening. The cold windshield air hits her face, then the bench, then Vee's breasts, and I felt the splice. The grips become the steering wheel. "The seat was warm under her thighs and the heat in it was his." The memory of begging is wired straight into the want for Vee. The ending of that opening section, "By the time the gravel came up under her tires she was wet," lands as plain, unembarrassed arousal. This is the hottest part of the chapter. The braid of fear, shame and want is exactly what I came for. The line about wanting to hold Vee's weight "in Randi's two hands and turned to him. *Here.*" is a real wince and a real jolt. The offering is made to him, but the picture is entirely hers.
 
-**The felt read**
+I like Randi more here and trust her less, which I think is the point. At the bench she swore the one he found would go back behind the face, and now she's using the want as a way to feel it without being looked at. Whether she is pimping Vee out for him, or using him as cover to get at Vee, the page won't say. "For him. And for what he would do to her" is about as much as she'll admit, and I'll leave the rest ajar. The wine scene tightens it. She goes quiet at "She's easy to listen to," and her thighs "set." I read that as jealousy or hunger, and I don't know which. Pace reads it generously, as "a want too big for her face," and that is sweet and also a bit blind. He misses that she also wants him not to give Vee away to anyone else.
 
-The opening got me. It's a drive with the top down and the heat on her legs, and the bench memory comes up through her body while she steers. "The grips. Her hands closed on them, and she was facedown in the cradle again, before she had agreed to be." The seat warmth turns into his palm, the cold on her face turns into the strike, and "She took the curve too fast… and she was in the car. Then she was not." I felt that. The scene works because the memory has hold of her and she isn't choosing it. It's the hottest the book has been since the bench, and it never needs explicit sex to do it.
+Pace moved a little for me. He withholds Vee's "nicest a person has been to me" confession ("It was hers"), which is tender. But he is also quietly managing both women, and he's delighted she is "wanting to hear about a girl." Vee is on the far side of all this, unknowing, and her warmth at the froyo shop now sits under this couch scene. That's the ache. I feel a faint chill for her, and the page earned it.
 
-What moved me most is where she takes the want. In the last chapter she decided he'd never get "the one he found" again. Here she's already giving him something else. The fantasy of Vee, with the cardigan opening and the freckles thinning down to nothing, is all staged for him: "Held up in Randi's two hands and turned to him. *Here.* And his face, when she did. For him." She wants a woman, and she's found a way to want her where it's safe. A threesome keeps it his idea and her gift. She told herself "only in a threesome. With you" and meant it as cover. It has quietly become the way in. I didn't see her say anything that exposes herself, and I found that sad and also arousing. "By the time the gravel came up under her tires she was wet."
+Heat peaks twice. The tannin kiss is the best moment: "the taste of it drawn across his tongue by hers, her mouth already darker for it." So is his line "He had not poured himself one. Everything he was going to have of it he was going to have like this," and the last line, "He had not had a drop of it. He could taste nothing else." The "Tell me / *Tell.*" demand is hot because she's directing him. Setting Vee's freckles beside Randi's own cheeks ("a base that hid them from the room and not from her") is a lovely, slightly queasy detail. It's slack only in the middle, where Vee's body is itemized a little like a catalog.
 
-The couch scene is slick and warm. The wine kiss is the best image in it. She drinks, then feeds him the dark dry taste off her tongue: "Everything he was going to have of it he was going to have like this." The ending is exact: "He had not had a drop of it. He could taste nothing else." Pace is as pleasant as ever, attentive and unhurried, and his pleasure in her wanting reads as real. But it's also the first time his certainty bothers me. "He had known she would come; he had known since about the second block of the walk home." He reads her body so fluently that he reads past her. He sees "a want too big for her face" at her silence and is moved by it, but he's missing what it is. He thinks the want is for a girl. I think it's partly for him to stop looking. He also keeps Vee's confession, "the nicest a person has been to me," to himself. That's a kind gesture. It's also the first thing he's chosen not to hand over.
+Friction is small. The opening shifts to Vee's visual features from inside Randi's head as if reciting. I could also feel the thumb on the scale in "a want too big for her face, and keeping the face over it anyway," which tells me what to see instead of letting me.
 
-**Suspicion.** None of it is directed at Randi or Pace in the sense of malice. What the page earned is a tilt. Vee got a high table, a "total fox," "see you later," then a man who walked across the room to her at the exact moment Randi was texting. Reading the froyo chapter again through this one, it looks arranged. Vee thinks she's being chosen. She's being chosen, but not the way she believes. I don't know whether Randi knows what she's doing. Pace's version of consent seems careful with Randi, but nobody has asked Vee anything yet. That's the unease, and the page earned it.
+The title *Tannin* works well. It's astringency and mouth-puckering dryness, a bitter taste that clings, and the chapter is built around one kiss that carries it. It also fits the way wanting Vee leaves a dryness in Randi's mouth. It didn't give anything away. The series line, *With a Long Spoon*, and "A Polite Invitation" now read as sinister to me. The long spoon is the one for supping with the devil, and the polite invitation looks like Randi and Pace, each in their own way, setting a table for Vee. I take that as a guess, but this chapter nudged it. No tagline appeared in my packet.
 
-**Friction.** The opening transition is a little overworked. The memory fragments interleave so tightly with the car that the Vee fantasy took me a beat to place. One line also ran slightly off in tone: "the nipples drawing up hard in the heat of his house" is fine, but the page is already flushed enough that it hardly needed it.
+Next I want Vee to meet the bench, or to refuse it. I dread that she'll be fed through it the way the apple was. I also want Randi to crack, and I suspect it happens around Vee.
 
-**Titles.** "Tannin" didn't tell me anything until the wine kiss. Then it clicked as dryness and grip, a bitterness she carries into his mouth along with the story of another girl. It's what a taste leaves behind after the sweet part is gone, and it fits Randi passing along Vee's flavor secondhand. The series line, "With a Long Spoon · A Polite Invitation," now reads darker to me. A long spoon is for supping with the devil. The invitation is "may I call you," and the "may" Vee heard. I take it that everyone is being invited politely into something. There's no tagline in my packet.
-
-**Next.** I want Vee at the bench, and I dread it the same amount. I'd guess (from here) Vee gets there eagerly and mistakes Randi's warmth for friendship.
-
-**Cast present (in person):** Randi (alone in car; then couch), Pace (couch). Mentioned/remembered: Vee (a fantasy and the froyo date), Cassie? No, not named.
-
-**Heat:** 3 — memory-driven arousal in the car, the wine kiss, and the couch scene all charge. Wanting is the whole chapter.
-
-**Romance:** 2 — easy shared intimacy on the couch, with the hidden gap beneath it.
-
-**Motifs & images:** The deadbolt (repeat, from "The Bench"). Steely Dan low (repeat). The bench and "There you are" (repeat). The cashmere cardigan (repeat). The wine and its tannin (first). Randi on his lap, straddling (repeat, from the kitchen chair). Vee's froyo cup built without stopping (repeat). "Hard to say no to" is not here.
-
-**Symbolism:** Wine as borrowed taste. Pace's untouched glass suggests he consumes through her.
-
-**Characterization:** Randi deepens, her desire displaced rather than named. Pace is consistent, but his certainty now has a hairline crack. Vee is absent and flat in this chapter, seen only through others' want.
-
-**Pace — within the chapter:** The opening half-chapter earns its length. The couch scene is tight and doesn't overstay.
-
-**Pace — chapter to chapter:** Momentum is building. The Vee thread is tightening, and it's a good change of pace after the long Vee-POV run.
+**Cast present (in person):** Randi, Pace. In Randi's memory and fantasy only: Vee.
+**Mentioned only:** none new.
+**Heat:** 2 — Randi's fused memory and fantasy, then the wine-kiss and "Tell me," which sustain real charge.
+**Romance:** 1 — Pace's tenderness is faint here; the pull that matters is Randi's toward Vee.
+**Motifs & images:** The deadbolt, which repeats from The Bench, and her kissing him first, which also repeats. The lap straddle on a seat repeats from the kitchen chair. Steely Dan and the warm house repeat. The first-person "Tell me" reverses his "Tell me what you want." "There you are" repeats from the bench. The wine and tannin are new. The open convertible and cold wind are new.
+**Symbolism:** The wine she drinks and he doesn't works as a way of tasting what he can't hold directly, perhaps hers by proxy.
+**Characterization:** Randi deepens. She is hungry, slippery and self-fooling. Pace is consistent but slightly obtuse about her. Vee is only seen through Randi's eyes and goes thin, which fits.
+**Pace — within the chapter:** The opening is propulsive. The couch scene is short and tight and ends well.
+**Pace — chapter to chapter:** After a warm romantic froyo ending, this sharply recolors it. It's building, and the cross-cutting of seduction and setup keeps it moving.

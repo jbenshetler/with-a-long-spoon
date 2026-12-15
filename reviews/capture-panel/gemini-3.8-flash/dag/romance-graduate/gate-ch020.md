@@ -1,40 +1,34 @@
-*capture-dag-v3-grounded · gate ch020 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 12cc1af83545 · dated · memory grounded: facts ck-ch010@consensus (audited, 1 non-fact sentence(s) dropped, 1 trimmed) + raw ch011..ch019 · history ch001..ch019 · ledger no seed 61548fd3d4ac · 2026-11-28*
+*capture-dag-v3-grounded · gate ch020 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 4fb04b1b31a6 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 1 trimmed) + raw ch011..ch019 · history ch001..ch019 · ledger no seed cf029cd445af · 2026-12-14*
 
 REACTION
 
-I am sitting in the dark with my hands over my mouth, utterly floored. What did I just read?! That was so filthy, so unhinged, and so psychologically terrifying that I feel like my heart is beating in my teeth.
+I am genuinely breathless. What an absolute tour de force of psychological depravity, erotic escalation, and suffocating tension.
 
-First of all: the office scene. The sheer, breathtaking *audacity* of Randi marching into his math department in full sorority-exec armor—the ice-checked houndstooth slit to the thigh, the merino, the sheer stockings, the beret—to stage an absolute live-wire exhibitionist play right in front of poor Stephen! Rivers writes that double-talk with so much razor-sharp comedic and erotic precision. Randi asking how to get her heroine "tied up," Pace deadpanning about "restraint," Randi talking about the heroine’s ass being on the line while Stephen sits ten feet away furiously typing on a screen that went dark ten minutes ago... it was sizzling, funny, and utterly dominant. She walked onto his turf to prove that she sets the terms, and Pace was so turned on he could barely stand up from behind his desk.
+First of all, that academic office scene was filthy, hilarious, and brilliant. The sheer audacity of Randi walking straight into his workplace in houndstooth and that deep blue beret, putting on an absolute clinic in public-private double entendre right in front of poor Stephen! Stephen typing aggressively on a completely dead screen had me laughing out loud, but underneath the comedy, the dynamic was lethal. Randi wasn’t just flirting; she was serving notice. She took the cold withdrawal and Sunday's silent, bitter impasse and weaponized it into pure theatrical control, laying down the exact blueprint for what she needed him to do to her later.
 
-And then the wax. Good sweet lord in heaven, the bedroom scene was *searing*. Pace taking the tapers from the toy box, bringing in the wax play and the microsuede cuffs, testing the temperature on his own wrist first—the sheer tactile reality of the writing pinned me to the wall. The beads falling on her breasts, turning from clear to milky white coins, the white puckering over cocoa nipples... it was scorching kink written with high-literary reverence. But what made it brilliant was how the kink was used as an interrogation tool. Pace demanding the story, and Randi confessing her ravenous, consuming lust for Vee drop by drop: *"Her tits... Her ass... A narrow strip."* She is so hungry for Vee it’s eating her alive, and Pace using the hot wax to force those admissions out of her while she arches off the bed begging for it? Absolute peak heat.
+And then the bedroom. *Jesus.* The wax scene delivered on every single level. What makes Rivers’s kink scenes so vastly superior to typical romance is that the physical acts are never just generic sensory toys—they are precise psychological diagnostic tools. Watching Pace systematically map out her arousal and her pain with that candle, extracting every single scrap of her obsession with Vee, was breathtaking. He wasn't just dominating her; he was actively testing the boundaries of her fantasy, finding the exact pressure points where her performative "gift for him" collides with her raw, feral, terrifying queer hunger. When she slipped—when she said *"I'd kiss her"* instead of *"she'd kiss her"*—the hair on my arms stood up. She is so completely consumed by Vee that she can’t even maintain the third-person distance anymore. And having her safeword be *Brooke*? Utterly inspired. Brooke stops everything.
 
-AND THEN THE PORCH.
+Then came the aftermath on the sun porch. My god, my stomach dropped straight out of my body.
 
-Oh, my god. My stomach dropped straight into hell. That ending made my skin crawl in the most breathtaking, gothic, deeply twisted way.
+That midnight sequence in the freezing dark was one of the most haunting, deeply twisted things I have ever read in erotica. Randi standing over the unfinished gown, taking an offcut of Vee’s silk, sitting down on the very pedestal where Vee stood bare in the daylight, and getting herself off to the tactile fantasy of undressing Vee while rubbing that silk over her wax-burned nipples... it was pure psychological gothic madness.
 
-Randi slipping out of bed in the pitch black, wrapping the towel over her shoulders, and walking into the freezing sun porch where the dress is laid out. Watching her sit on that riser—the very pedestal Vee stood on, the exact spot where Vee was measured and undone—and masturbate to the fantasy of stripping Vee out of that burgundy gown? Drawing the rough silk offcut over her own wax-sore nipple, pinching it until the pain and the heat collide, biting down on the towel so Pace won't wake up? That is pure, unadulterated madness. It’s so voyeuristic, so predatory, and so deeply broken.
+And then the talisman. The desecration.
 
-And then—what she did to the dress.
-*She slipped her wet silk offcut inside the bodice.*
+Her taking that silk offcut—marking it with her own wetness from the fantasy—and sliding it inside the lining of Vee’s bodice right over the breast? I felt sick and electrified all at once. That is so deeply possessive, so predatory, and so wildly boundary-shattering. Vee is going to wear that gown to her induction dinner, glowing with pride, completely unaware that she is wearing Randi’s climax pressed directly against her skin. Randi didn't just accept the dress; she branded it from the inside out.
 
-I gasped so hard I choked. She coated that strip of silk in her own arousal—wet with Pace’s come and her own orgasm over Vee—and tucked it between the burgundy silk and the oyster lining, smoothing it flat right under the neckline. Right over Vee’s heart.
-
-The psychological symbolism of that is horrifyingly brilliant. Randi is literally sewing her own sex, her own secret hunger, inside the garment Vee is going to wear to her proudest public moment. Vee is going to stand at that podium, being inducted into the honor society with her mother watching, wearing a dress that Pace tailored to her naked ribs, with Randi’s dried arousal pressed invisibly against her sternum. It’s a talisman. It’s a curse. It’s Randi marking her territory on Vee's body without Vee ever knowing.
-
-And the cold hand on Pace’s face at the end—washing her hands in freezing tap water, bending over him in the dark, and leaving into the black yard. Randi isn't just an architect anymore. She is completely possessed. This is going to detonate with the force of a nuclear bomb.
+The three of them are hurtling toward a massive, inescapable emotional crash, and I cannot look away for a single second.
 
 GATE 20 — Colors
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
 HEAT: 3
-ROMANCE: 1
+ROMANCE: 2
 ALMOST-STOPPED: none
-WHY: The audacity of the office roleplay followed by the scorching wax scene was incredible, but the chilling ending on the sun porch—Randi masturbating on the riser and hiding her wet silk strip inside Vee's dress—is absolute psychological genius.
+WHY: The transition from the razor-sharp intellectual voyeurism in the math office to the searing intensity of the wax play was phenomenal. Randi slipping that stained silk remnant into the lining of Vee's dress is an astonishing, chilling move that ratchets the dramatic stakes into the stratosphere.
 
 LEDGER
-+ SUSPICION: Randi slipped the silk offcut with her own wetness inside the bodice of the dress to mark Vee and carry her secret presence onto Vee's body at the induction.
-+ LOVE: The sheer psychological audacity of Randi's desk-side double-talk in front of Stephen, turning math help into explicit erotic negotiation.
-+ FEAR: Vee is going to wear that dress to her induction completely unaware that it contains the literal dried sex of both Pace and Randi pressed against her chest.
-~ S16.3 CONFIRMED: The oyster yardage is the pale lining for the burgundy dress, seen now by Randi beneath the sewn bodice.
-~ S19.1 SHIFTED: Randi isn't cutting Pace out of the loop; she's using him to amplify the erotic charge of hunting Vee together, while privately staking her own clandestine claim on Vee through the dress.
++ LOVE: Randi using "Brooke" as her safeword because Brooke stops everything
++ FEAR: Vee is going to find out about the silk strip hidden inside her bodice, or feel Randi's phantom presence when she puts the dress on
+~ [F6.2] DEEPENED: Randi slipping into first-person desire during the wax scene confirms her voyeuristic framing has completely collapsed into an all-consuming personal hunger for Vee
+~ [F11.1] DEEPENED: Randi hiding a scrap of silk soaked with her own arousal inside Vee's induction dress shows her reckless territorial impulse is spiraling completely out of control

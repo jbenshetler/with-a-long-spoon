@@ -1,25 +1,15 @@
-#key 153bd8b1696524a5
-F: A1 B1 D1
-F: A2 B2 C1 D3
-F: A2 B4 C1 D3
-F: A5 B2
-F: A3 B6 D4
-F: B6 C2
-F: A6 B3
-F: A6 B5
-F: A7 C3
-F: A9 B8 C5
-F: A11 B7
-F: A16 B10
-F: A12 D5
-F: A12 D6
-F: A13 B9
-F: A14 D9
-S: AS1 BS1 CS1 DS2
-S: AS2 BS5 DS6
-S: AS3 BS6
-S: AS4 CS6
-S: AS5 BS2
-S: AS6 DS5
-S: CS2 DS4
-S: BS4 CS5
+#key 98030d90c0021b58
+F: A1 C2 D1 | The climax sidesteps the volume's central question of what Vee and Pace are to each other instead of resolving it through a choice the characters fully own.
+F: A2 B2 D2 | The middle chapters keep re-establishing the same settled contentment between Vee and Pace while the central question and stakes stand still.
+F: A3 D3 | One confession scene shape keeps recurring, in which Vee recounts sex, gets aroused and then pulls back.
+F: A4 C5 D10 | The PPP statistics project is set up in Chapter 42 and then left with little or no effect on the rest of the volume.
+F: A5 B5 | The specific grievance Cassie raises in Chapter 32 is never properly resolved, and the friendship simply carries on.
+F: B3 C6 D7 | Daphne's backstory, which explains why Pace won't say "I love you," arrives late in Chapter 50 with too little earlier setup.
+F: A8 B6 | The three New Year's Eve chapters after the rupture hold back the turn toward reunion for too long.
+F: C1 D4 | Chapters 34 and 37 contradict each other about whether Pace sent the "wish I was a dress" text, and the book doesn't signal whether that's deliberate.
+S: AS1 BS1 | The Chapter 27 dance lesson works as the structural metaphor for the relationship without announcing itself.
+S: AS2 BS4 DS6 | Objects such as the shirt, the drawer, the shoes and the clothing carry the relationship's meaning and the characterization.
+S: AS5 CS3 DS3 | The build-up to the confrontation over the word in Chapters 44–47 is carefully paced, so the stakes feel earned.
+S: BS2 CS1 DS1 | Rotating points of view with withheld knowledge create lasting dramatic irony that keeps the reader ahead of the characters.
+S: BS3 CS2 | The explicit scenes drive character and relationship development instead of standing apart as spectacle.
+S: BS7 DS4 | The New Year's Eve chapters work as a thematic counterpoint, with each night set against the others.

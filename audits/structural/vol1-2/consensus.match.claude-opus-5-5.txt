@@ -1,21 +1,12 @@
-#key 3405c06f46249d8b
-F: A1 B1 C1 D1
-F: A3 B4 C2 D2
-F: A4 B5 C3 D3
-F: A5 B2 C5
-F: A6 B3 D5
-F: A7 C10
-F: A8 B14 C8 D9
-F: A10 B11
-F: A12 B12 C9 D10
-F: B7 C4
-S: AS1 BS1
-S: AS3 BS5 CS8
-S: AS5 BS4 CS6
-S: AS6 BS6 CS3 DS6
-S: AS4 CS4
-S: BS3 DS4
-S: BS2 CS2 DS2
-S: CS1 DS1
-S: CS5 DS5
-S: CS7 DS7
+#key 2940fd5aefc0fb8c
+F: A1 C1 | The climax brings Vee and Pace back together sexually without showing why Vee can now accept the unnamed arrangement that drove her away.
+F: B1 D1 | The climax avoids the naming question with an interruption, so Pace's Chapter 50 change never becomes a choice he makes on the page.
+F: A2 B4 C2 | The repeated Randi–Vee confession scenes in the middle chapters follow the same pattern without real escalation.
+F: A4 B7 | The Chapter 42 statistics/PPP revelation about Randi's family is set up as important and then has no effect on the rest of the volume.
+F: B5 D2 | Randi's six-week withdrawal from Pace happens off the page and is only reported afterward.
+F: B9 C6 D9 | Chapter 42 opens on an earlier date than the chapter before it, with no flashback framing, which disrupts the timeline.
+S: AS2 BS4 | Vee's sexual discovery moves forward step by step, each stage built on the one before.
+S: BS2 DS2 | Randi becomes a full principal with an earned, affecting inner life.
+S: AS4 BS7 DS5 | Domestic objects and routines show emotional shifts without needing dialogue or declarations.
+S: AS5 DS6 | Attention to money, class and the wider social world grounds the story beyond the erotic triangle.
+S: CS2 DS1 | The emotional build toward the breakup over Vee's need for a word is gradual and exact.

@@ -4,34 +4,33 @@
 
 ## Reader reaction
 
-**Felt read**
+The chapter put me in the room with a trap closing, and I was charmed by it anyway. I feel protective of Vee. Her wanting is so unguarded: "She did not want to do anything that would make the looking stop." The mother's voice shows up even in the froyo ("that's plenty, that's enough now"), and then it doesn't. I wanted that for her. Pace is the hard one. I know what he and Randi did on that bench, and I know he pointed at Vee on a quad and called it a game. Here he's a stranger in a coffee shop with "a pleasant, ordinary face" and a hand that takes the page "at the corner, fingers placed so the page would not bend." He's genuinely good at this. The Euler's-formula moment is lovely: he gives her "back the pencil at the exact line where she could solve it herself," and "She hadn't known she was allowed." It is real teaching, and it is also exactly how he reads and handles Randi. I felt both at once, the tenderness and the skill. I don't trust him, but nothing he does here is crude, which is what unsettles me.
 
-This chapter reframed the last three for me. I'd been inside Pace's warm, attentive head and Randi's locked bathroom. Now I watch Pace from outside, through Vee, who has no idea what she's looking at. I knew, and she didn't. The "cute guy in line" is the redhead from the pointing game, delivered. Randi sits at the next seat with her hand on her coffee cup, "twice the cup came up to her mouth and went back down, and no sip happened," and I felt that in my stomach. She fetched Vee, she steered the study session to Wilson, and she was almost certainly the one texting him. She's the one saying "You should go," "He wants to see you naked," "You're not unsure." Her warmth reads differently now. It's still real warmth, but it's working as a delivery mechanism.
+Randi is the ache of the chapter. She sits two feet away and plays a stranger to her own boyfriend. Her hand goes to the cup and "held it with both hands a second longer than the sip required." The cup comes up twice "and no sip happened." She gives him her name as "one word," with no adjective bit. Vee reads all of this as boredom. Then Randi says "You should go out with him" and "He wants to see you naked," grinning. I can't tell what she's doing. She may be performing the game-sport girlfriend, or covering something, or steering. Last week she admitted her want on a quad and then ran it through a costume, so I'm holding the ambiguity open. Her face while she watches him charm her friend is something I'd love to see and can't. The text she was typing before he walked in sits oddly in my mind. I won't pin it down.
 
-Pace is the biggest shift. The Pace of the bench, who asked "You okay?" and respected the locked door, now crosses a room with his eyes on Vee for four steps and a smile "that seemed to have picked her out of the whole day." He lowers his voice, asks "What's drawing you to it?", and hands her the pencil "at the exact line where she could solve it herself." Vee's near-realization, "*what he had done*… The thought did not finish," is the chapter's best moment. It's also the hook: I could see the technique, and she felt only chosen. The chosen-ness echoes her hour at Chi Latte ("see you later"), so I'm now watching a pattern she can't. The fact that he asks her permission ("May I call you?") sits uneasily against him not telling her anything true. His kindness and his deceit are in the same scene. I don't have a clean verdict on him. I'm uneasy, and the page earned it.
+Cassie is the sharpest on the page. She notices that the man looked at Vee "the way you'd look at somebody's great-aunt" when he looked at Randi, and she says it flat. Her "Goodbye, Vee" last time and this quiet watchfulness make me trust her. Vee, borrowing Randi's name bit ("Yes, like the university") and then reclaiming "Vee," is a small, sad, lovely beat.
 
-I ache for Vee. The right pen, the cup that she builds too tall without hearing her mother, "This is the nicest a person has been to me in a really long time. And it's froyo." That line did something to me. The tart holding up is a lovely, small, ambiguous image. Cassie remains my favorite: "the way you'd look at somebody's great-aunt," said flat, and her pencil stopped while Randi texted. She notices things, and I think she'll matter.
+Erotic charge is low-simmer here, and it works through forearms, the lashes "long enough to be unfair," and "what he did with his hands besides math." It's mostly the tension of knowing more than Vee does. The dramatic irony is the heat. It goes slightly slack in the froyo coda, which is sweet but a little long and low-stakes after the coffee-shop scene.
 
-Erotic charge is low here. There's a simmer in Vee's eyes on his forearms and her wondering "what he did with his hands besides math," and the dramatic irony is a different kind of charge. It's the chill of knowing what's under the sweetness. The froyo scene is gentle and a bit slack. The math lesson ran slightly long for me, though the Euler's-formula "put them together at right angles and they're one thing" has a pleasant double edge.
+Friction: a few places narrate too tidily ("the thought did not finish," "she would think about this later"). The nudges about the empty coffee cup and Randi's phone play slightly like planted clues.
 
-Small friction: Randi's "He wants to see you naked" and the coffee-left-behind reasoning are a little on the nose. They read as Randi performing for a Vee she's handing over. And Vee's "Vivienne Thorne. V.T. Yes, like the university" borrows Randi's bit. That's a nice touch, and it shows she's already trying to be Randi. Whether that's the "substitution" is open.
+The title is "Substitution." It works as the calculus move, turning the hard thing into one you already know. It also makes me think of Vee being slotted in where Randi was, or Randi being swapped out. It feels like it half gives the game away, but I like the doubling. The series title, "With a Long Spoon," pairs with the froyo spoons and the sweetness at the bottom of cups, and with the old line about supping with the devil. Book One, "A Polite Invitation," lands as "may I call you?" The cover board gave no tagline.
 
-**Titles.** "Substitution" first read as the calculus technique, and it is literal here. Then it recolored: Vee is being substituted into a role, maybe for Randi, who's stepping aside at the table. It could also mean Randi substituting a decoy face for herself, or one of them standing in for something unsaid. It didn't give anything away, and it works better after the chapter than before. *With a Long Spoon · Book One — A Polite Invitation* feels more pointed now. A polite invitation ("May I call you?") is exactly the surface. The spoon is the "sup with the devil" proverb, and I don't know yet who holds it. No tagline in my packet.
+I want to know whether Randi told him to do this or he's improvising. I dread the first time Vee learns who he is. Guess from here: the bench is next for Vee.
 
-**Next.** I dread and want the first real date. I want to see whether Randi can watch it. I expect, as a guess, that Vee gets drawn toward both of them and that someone's hidden want gets harder to hold. I'm hooked.
+**Cast present (in person):** Vee, Randi, Cassie, Pace.
+**Mentioned only:** Vee's mother, grandfather, econ TA/instructor, a business major from a past game.
 
-**Cast present (in person):** Vee, Randi, Cassie, Pace. Mentioned only: Vee's mother, her econ instructor/TA, her grandfather, a past healer-game business major.
+**Heat:** 1 — charge is the forearms, the gaze, and my knowing what he's courting her for.
 
-**Heat:** 1 — Vee's flickering attraction and the dramatic irony of Pace's staging. No sex, and little bodily charge.
+**Romance:** 2 — a real courtship beat: "may I call you," the froyo, "the nicest a person has been to me."
 
-**Romance:** 2 — A first-date glow with real tenderness ("nicest a person has been to me"), but it rests on a deception I can see and Vee can't.
+**Motifs & images:** Repeat: "Hi" and "See you later" style warmth; Randi's coffee-cup hands (earlier, the cap pressed under her thumbnail); Vee's mother's voice; the question "what's drawing you to it" (like his earlier bedroom asking); the game of pointing and choosing. First: the crossed mark (Euler), the tart holding up, the abandoned coffee.
 
-**Motifs & images:** Repeats: "see you later"/being chosen (Chi Latte); Randi's bit with her name and the "adjective" line, now borrowed by Vee and withheld by Randi; hand on cup, echoing the bottle cap under her thumbnail; Randi's "hard to say no to." New: the crossed mark and Euler's substitution, the tart holding up, the forgotten coffee.
+**Symbolism:** Euler's two pieces "put together, at right angles, are one thing." Substitution as swapping one woman for another. The coffee left behind.
 
-**Symbolism:** The right-angle mark ("on their own a struggle, together one thing") may stand for two people or two selves. "Circle back" mirrors Vee's loops of thought. The cup that tips and doesn't drip suggests a restraint she's losing.
+**Characterization:** Vee deepened (her hunger, her mother's voice thinning). Cassie sharper. Pace is skilled and opaque, with a gentleness that reads double. Randi is tense and unreadable, and her interiority is withheld here, which works.
 
-**Characterization:** Vee deepens through her self-regard and her mother's voice. Cassie sharpens. Pace, seen from outside, turns more calculated while staying gentle. Randi is mostly silent but loaded. None of them flattened.
+**Pace — within the chapter:** The tutoring scene earns its length. The froyo coda is a pleasant but slight tail.
 
-**Pace — within the chapter:** The tutoring runs a bit long. The froyo coda is brief and well placed.
-
-**Pace — chapter to chapter:** Momentum holds. The POV shift and the dramatic irony add tension, though the heat has dropped compared to the bench chapter.
+**Pace — chapter to chapter:** Building. A deliberate, quieter move after the quad, and the dramatic irony gives it tension.

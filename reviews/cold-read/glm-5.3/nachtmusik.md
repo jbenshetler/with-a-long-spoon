@@ -1,41 +1,35 @@
 # Cold read (grounded) — Nachtmusik
 
-*scene: scenes/nachtmusik.md · model: glm-5.3 · memory: consensus ck-ch020@2fb0c9d2e5e4 + raw ch021..ch025 · reader-protocol: v3-grounded-checkpoint*
+*scene: scenes/nachtmusik.md · model: glm-5.3 · memory: consensus ck-ch020@910fedd0f283 + raw ch021..ch025 · reader-protocol: v3-grounded-checkpoint*
 
 ## Reader reaction
 
-**Felt read.** God, this chapter. It opens with a homecoming so warm I relaxed into it completely — Randi at the airport, the running kiss, the stroller woman, "Welcome home, Professor." I was glad with her. And the whole drive is her being funny and fast and lit, and I rode along the way Pace did.
+**Felt read.**
 
-But the chapter's real body is the second half, and it's the most intimate and the most unsettling thing this book has done to me yet — and it'sunsettling while *also* being the moment I've fallen hardest for Randi. Both at once, and I don't think that's an accident in myself.
+The airport greeting got me — she *ran* at him, and the kiss with the stroller lady huffing past, and "Welcome home, Professor." That's the Randi I've been softening toward all book: the one who drove hours in the dark to meet a plane. And then, in the car, she asks about the induction, and I felt the floor tilt. "It's hers," Pace says, refusing to show her the picture — "She sent it to me" — and that small refusal is the most like *him* the chapter gets. He holds Vee's privacy even from the woman he tells everything to. It doesn't last.
 
-The sequence: she waits for his breathing to change. She takes his phone off the charger. She knows his code — *her birthday*. And then she puts in **Vee's**, and it opens, and that little turn of the screw landed in my stomach before I even knew why. His passcode is Vee's name. Randi standing alone in the dark with that fact — the way she puts it in second, "carefully this time," like she's handling something hot. Whatever that does to her, the page doesn't say, and I'm not fixing it.
+I was braced and still shocked by the nightstand scene. What undid me wasn't the snooping itself; it was the passcode. "Her thumb put it in before she had thought about it" — *her birthday*. His lock screen opens to her birthday, and she didn't know that until her thumb already knew. That's the most intimate fact in the chapter, and neither of them has said it out loud. Then she tries her own birthday deliberately — it fails — and Vee's works. She is not his code. Vee is.
 
-What she does with the picture undid me. "He had looked at it on a bed in Berkeley and seen a dress." That's Randi's whole jealousy in one line — everyone keeps getting Vee and *not seeing her*. Randi sees her: the strip under the lining ("had gone across that stage with her, in front of all of them" — the secret claim riding hidden, and only Randi knows it's there, and the knowing made my skin prickle), the frosted plum nails, the face she recognizes because it's the face Vee makes before telling her "one of her hot little secrets." That's real desire, rendered tenderly, and I bought every beat of it.
+And then the theft. The picture sent to her own phone, and then the impersonation: the dirty message as Pace, "makes me wish I was a dress" — I laughed at her typing *tits* over *breasts*, alone in the dark, grinning, and then the laugh died in me. Because Vee answers. *PACE. who are you and what did you do with him?? I'm keeping this forever.* Vee is awake past midnight, delighted, and she's talking to someone who isn't there — and Randi gets to watch her be happy, and cries, "Kentucky all the way up in it." The accent coming out is the tell; that's her real voice. She's more in love in that moment than anywhere in the book so far. And then she *deletes it all* — every trace, restoring the thread to what she found, like Pace clears his workbench. She learned that from him, or he from her; either way it's chilling and tender at once. What she keeps now is stolen. "Her phone had gone dark again over what it was keeping."
 
-And then the catfish. Typing as Pace, *The way that dress hugs your tits makes me wish I was a dress* — grinning alone in the dark — and Vee answers, delighted, *PACE. who are you and what did you do with him?? I'm keeping this forever.* My heart broke three ways in one screen. Vee is being seduced by Randi and thinks it's Pace, and it's working, and Vee's joy in the reply is so open. And Randi's silent laugh, the hand over the mouth, "Oh, honey," **Kentucky all the way up in it** — that's the real Randi, the one she showed Pace on the bench, surfacing alone in a dark room where nobody can see it. I ached for her right in the middle of being afraid for Vee.
+Pace earns my trust in small ways here and loses my certainty in others. He wouldn't show the picture — good — but he leaves his phone with its code lying there, and I can't tell if that's innocence or carelessness. Randi I trust less and ache for more. Every conversation since the airport "had gone just where she wanted it" — the chapter even says it: she runs the whole evening, and he means to say he's glad to see her and never gets it out.
 
-Then the deletion — careful, exact, "It was exactly as she had found it" — and the last line, her own phone "gone dark again over what it was keeping," stopped me cold. She kept Vee's reply. She's building a private archive of a girl who doesn't know she's in it. My suspicion is now earned by the page: this is a person who takes what she isn't given — the strip in the bodice, the code, the reply, the shoes Vee never got to thank her for. And Pace's phone opening to Vee's name sits there as a thing *he* hasn't confessed either. Everyone in this triangle is holding a secret about the other two, and the music keeps playing low down the hall.
+The sex is hot but it's Randi's *script* — "the brunette's here," Vee narrated through it, and Pace's threesome daydreams are fully mutual now. The heat works, but the charge peaks at the phone, not the bed.
 
-Heat-wise the sex is hot — the ear-bite whisper, "fresh wax, take me hard and quick," the narrated fantasy of Vee while she has him in her mouth — but it's the phone scene that actually burns. That's a 2 with one moment at 3.
+"Nacht" music indeed — the title's a guess, but the dark house, the music low in the empty den while she commits a small perfect crime alone. I don't know the word yet, honestly; it might be the Pet Shop Boys in the dark, or the music of what she almost let herself have and cut away. Next I dread Vee and Randi together — because Randi knows what Vee's face looks like when she wants her, and Vee doesn't know anyone's watching.
 
-**Nachtmusik** — night music. I took it as the music going low through all of it (Robert Palmer, Pet Shop Boys), but really it's the whole second half: a serenade played in the dark while everyone else sleeps, a love song sent under someone else's name. It only means that on second thought, and it's apt.
+**Cast present (in person):** Pace, Randi. Mentioned: Vee, Brooke, David, Vee's supervisor's baby, the valet.
 
-Friction: almost none. The only beat I half-questioned was Pace not noticing *anything* all evening — but the book has already taught me that's his blind spot with her, so it read as consistent rather than convenient. The volume title, *A Polite Invitation* — after this chapter it reads as almost ironic: nothing in this book is being politely invited; it's being arranged, entered by pin code.
+**Heat:** 2 — hard, quick sex and Randi's talking-dirty-with-Vee's-picture, but the wanting is aimed at a person who isn't in the room.
 
-**What I want next:** Vee's side of that text exchange — does she reread it? Does she ever say something back that only "Pace" wouldn't know? And when does Randi stop being able to hold the two names apart? I dread and want the same thing: the moment the debt and the secret come due, probably Tuesday or at the next fitting. Guess, from here only.
+**Romance:** 2 — the airport kiss and the birthday passcode carry real tenderness, immediately poisoned by what she does with it.
 
-**Cast present (in person):** Randi, Pace. Mentioned only: Vee, Brooke, David (supervisor), David's baby, the valet, the stroller woman (unnamed).
+**Motifs & images:** the deadbolt (repeat, ch1 etc. — she locks it before he's set his bag down); the cashmere blanket (repeat — he tucks it around her; she wears it to commit the theft); thumbnail/self-harm replaced by the phone; "clearing the workbench" — Pace clears his messages "as he cleared his workbench," and Randi deletes to that same clean standard (repeat of the shop imagery); the blue toenails (repeat); Pet Shop Boys instead of the usual vinyl. First sighting: the passcode as birthday.
 
-**Heat:** 2 — hot reunion sex doing real work, but the true burn is the phone: desire, theft, and tenderness all charged into one dark-room scene.
+**Symbolism:** the passcode — the way into Pace is Randi's birthday, but the way into Vee is Vee. The deleted thread as "leave no trace" — the ethic Pace taught on the mountain, turned into cover-up.
 
-**Romance:** 2 — his pulling her close and tucking the cashmere; her "welcome home" run; and her own silent "oh, honey" — tenderness on both sides, though each keeps a locked room.
+**Characterization:** Pace deepens slightly — his refusal of the picture is real loyalty. Randi deepens most: her want for Vee is now fully in the open to the reader, and her competence at concealment is total. Nobody rings false.
 
-**Motifs & images:** The phone code (first: Randi's birthday, then Vee's name — a second key, kept silently). The burgundy silk / slit to the hip (repeat: fitting, Peekaboo, Induction). Randi's frosted-plum nails on Vee, noticed again (repeat: ch17/20). The strip hidden in the bodice, riding across the stage (repeat ch20, seen only by Randi). The deadbolt turned behind them (repeat, ch1). Music low through the house — Steely Dan and Big Chair before, Robert Palmer and Pet Shop Boys now (first). The deletion restoring "exactly as she had found it" (rhymes with leave-no-trace, ch10). Her own phone in the bag "over what it was keeping" (first).
+**Pace — within the chapter:** the drive and the sex are brisk and well-earned; the phone scene gets all the time it needs. No fat.
 
-**Symbolism:** The passcode — the person a man keeps as his key, unknown to him that it opens to her rival too. Nachtmusik itself: a serenade performed at night, for an audience that doesn't know it's being sung to.
-
-**Characterization:** Randi deepens most — the catfish shows her hunger and her craft in one gesture, but "Oh, honey" shows the real woman under both. Pace holds steady and stays believably blind. Vee, offstage, comes through vivid and delighted; nothing thin anywhere.
-
-**Pace — within the chapter:** The drive runs a touch long; the bedroom scene is efficient; the phone sequence earns every slow beat and could have gone longer.
-
-**Pace — chapter to chapter:** Building. After the dress's triumph and the porch confidences, this turns the screw from romance into secrecy — the first chapter where someone acts *on* the triangle rather than around it. I'm leaning forward.
+**Pace — chapter to chapter:** building; the book keeps tightening the screw between what Vee knows and what we know, and this chapter moved the Randi–Vee line closer than anything since the kiss at the curb.

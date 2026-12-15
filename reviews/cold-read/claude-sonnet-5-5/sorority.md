@@ -1,36 +1,38 @@
 # Cold read (grounded) — Sorority
 
-*scene: scenes/sorority.md · model: claude-sonnet-5-5 · memory: consensus ck-ch020@2fb0c9d2e5e4 + raw ch021..ch021 · reader-protocol: v3-grounded-checkpoint*
+*scene: scenes/sorority.md · model: claude-sonnet-5-5 · memory: consensus ck-ch020@910fedd0f283 + raw ch021..ch021 · reader-protocol: v3-grounded-checkpoint*
 
 ## Reader reaction
 
-The chapter left me warm and uneasy at once. I think the unease comes from what I know and Vee doesn't.
+**Felt read**
 
-I'm very fond of Vee here. She's late to everything and doesn't care. Her body keeps "the night's account" in her thighs and nipples. She tries on a two-foot-too-big shoe to make Randi laugh. The line that landed hardest is "Cassie did not care about the dress." Cassie watches Vee's face and not the board, and I loved her for it. She gets one "Was it a good night?" and one "Oh, yes," and that's enough. Randi is harder to read. Two things pulled at me. One was the unguarded laugh, "the real one, the one that costs her something to give." The other was Vee's guess that Randi's long silence is jealousy "of him, of a man who sat up nights." I know Randi is sleeping with Pace and has hidden a silk strip in this dress. So that tender misreading made my chest tighten. Vee wants someone to sit up nights for Randi, and Pace already does.
+This one worked on me, and it worked in a way I can't fully trust. Vee is so happy that I wanted to stay inside it. She's late to everything and "it didn't bother her a whit." Both friends turn toward her in stats while the professor talks about Simpson's paradox. Her body is keeping "the night's account," soreness in her thighs and nipples. I felt that.
 
-The swoon was the shoe shop. Randi kneels in her good clothes, holds Vee's foot in both hands and says "Mm." Then a thumb crosses the frosted plum nail and "the floor of her tip." That charge is small and specific, and it worked on me more than the long sex scene in the chapter before. Randi noticing the polish Vee chose for Pace is a quiet, loaded detail. The shoe that "held her… being stood up by one" also did something to me. So did "He made it *to* you."
+The scene in the dorm room is the best of it. Randi in the doorway makes the cinderblock room "reorganize itself." She reads the dress with her fingers, "Charmeuse," and then says "He didn't make this *for* you. He made it *to* you." That line is the true one, and it names what Vee cried over. Vee puts the dress on in front of her, wanting to be seen, and Randi's hand settles on the shoulder seam. Then comes the moment where Randi goes somewhere behind her own face, and Vee reads it as jealousy of Pace. I know she's half right and entirely wrong. Her generous reading, "she found she wanted that for Randi so much it hurt," is the ache of the chapter.
 
-My suspicion is real, and the text earned it. Randi spends several times what Vee could. She waves off the total and has quietly arranged it at the counter before Vee can object. Vee's relief is immediately followed by "She owed Randi now." Randi's talk is all "baby," "love you, girl," "practically a marriage," and "Don't you dare tell me no." It's lovely, and it also works as a leash. I can't say she's cold. The warmth reads as real to me. But I'm watching the debt. The Simpson's paradox lecture fits too: each year on its own looks fine, and the totals say the opposite. I'm not claiming that's deliberate, only that it rang.
+Randi I now feel two ways at once. She is funny. The shoe-store bit, with the yeti shoe, the rhinestone platforms, and the "one brisk walk from becoming a sandal," shows real friendship, and Randi's real laugh "costs her something to give." But I also watched her take apart the sensible tan heel with Vee's own words: "A dress a man sat up nights making doesn't want to go with everything." Then she took Vee to a shop with no prices and knelt on the floor. Holding Vee's foot, she looked at the plum polish and said "Mm." I felt the room tip right along with Vee. That was the hottest moment, and nothing explicit happened. She whispered to the clerk, paid, waved off the total, and made sure Vee couldn't pay. I didn't see warmth there so much as a closing. Vee thinks "She owed Randi now," and Randi never says that, but the line sits there. The hug has Randi's hands on Vee's hips, "keeping her there." Randi also said "lover," and Vee felt that word land.
 
-Friction: the shoe-store comedy runs long, though the yeti and the sandal-in-waiting are charming. "Your *lover* made you" is a bit pointed. Vee also keeps the credit card moment going a little too long. I felt Vee's money shame sharply, though.
+Cassie moved me too. She never looked at the professor once. She had read the made bed hours earlier and let Randi announce it anyway. She asks "Was it a good night?" and relaxes at Vee's "Oh, yes." Vee notices she doesn't care about shoes, and she doesn't, but something is gathering around her that I don't like. Vee told nothing of the middle here either, and Cassie wasn't in the shoe store.
 
-Titles: "Sorority" gave me little at first. After reading, it reads as the world Randi belongs to and Vee is being walked into, and also as the sisterhood Randi is performing, since there are "two girls being silly" and a flush at the older couple watching. The book title, "With a Long Spoon," points toward supping with something dangerous, and this chapter is that supper. Randi picks up the tab and Vee takes it gladly. "A Polite Invitation" is exactly this: every gift is gracious and hard to refuse. I have no tagline.
+Suspicion: the text earned it only in small places. Randi is the one who steered the whole afternoon, and she was "already deep into Saturday" before class ended. She also said "slut," twice in effect. Vee's reaction to that word is a bruise that lands "lower than Randi meant it to." I have no idea whether she meant it. I leave that ajar. The money is the real worry. Vee used her emergency credit card, "There was nothing under it," and then Randi's card made that moot. The relief was real, and so is the debt it created in Vee's head.
 
-I want the induction and the dress. I dread the day Vee's debt, her friend and her lover all meet. Guess from here: the strip in the bodice comes into play.
+Friction: the chapter runs long on the shoe-store comedy, and there are one or two over-neat lines. "The shoes were not a want she had to own as a want. They were what the dress was owed" is Vee talking herself into it, and that's good, but it's explained a little too much. The chapter's title meant nothing to me going in. Now "Sorority" seems to mean the friendship itself: women who dress each other, kneel for each other, and pay. It also carries the pull of Randi's world, the house, Brooke, and the code of keeping up appearances. The cover line, *With a Long Spoon · Book One: A Polite Invitation*, fits all of it. A long spoon is what you use to sup with the devil, and this was a very polite invitation. I think I'm being fed, and I'm not sure by whom.
 
-**Cast present (in person):** Vee, Randi, Cassie (stats class only), the shoe-store clerk, an older couple, the professor.
-**Mentioned only:** Pace, Brooke/sorority girls, Meg (not this chapter), the coat-ruining woman in Randi's story.
+I want to read on, and I dread the Tuesday induction. My guess from here: the dress will be worn, and something hidden in it, or the debt, will come due.
 
-**Heat:** 2 — the foot-in-hand moment and Vee's body still carrying the night; sustained, quiet wanting.
+**Cast present (in person):** Vee, Cassie, Randi; the professor (lecturing); the boutique clerk; an older couple glimpsed.
+**Mentioned only:** Pace, Brooke (not named here), the induction crowd.
 
-**Romance:** 2 — Vee and Randi's intimacy deepens (the hug, hands on her hips, "practically a marriage"), and Vee's glow about Pace carries through.
+**Heat:** 1 — Charge sits at the edges: the foot held in Randi's hands, the thumb across the toenail, Randi's hands on Vee's hips.
 
-**Motifs & images:** Repeat: the burgundy dress; Vee's "floozie"/slut shame (now "Slut" from Randi); money-reading prices (ch15 lunch, ch18 brunch); frosted plum toenails (ch17); Randi's hands settling on Vee's body. Repeat: the "to you" idea echoes the ch13 "matched her." First: Simpson's paradox; the yeti shoe; the credit card for emergencies; Stevie Nicks poster.
+**Romance:** 2 — Strong tenderness between Vee and Randi, with Randi "love you, girl"; Vee's thoughts of Pace linger underneath.
 
-**Symbolism:** Simpson's paradox as parts versus whole. Shoes as what the dress "is owed," a justification for being bought. The debt as a lead.
+**Motifs & images:** Plum toenail polish (repeat, ch17). The burgundy dress (repeat). "Floozie"/slut as a shaming word (echo of her mother's voice). Randi's hand at the shoulder seam. Randi's quiet "somewhere behind her face" (repeat of the pained withdrawal). The made bed as a tattletale (first). The Mercedes (repeat). The sensible shoe versus the shoe that holds her (first). Simpson's paradox: same numbers, reversed conclusion (first).
 
-**Characterization:** Vee deepens, with her pride and vulnerability. Cassie is steady and loyal. Randi is glamorous, but a crack of her own want shows. Pace is offstage.
+**Symbolism:** Simpson's paradox invites a reading of Vee's story: put the pieces together and the verdict flips. The shoes stand for what the dress "is owed," and for the debt Vee takes on.
 
-**Pace — within the chapter:** The class scene is tight. The shoe store earns its length through the debt turn, though the comedy middle sags a little.
+**Characterization:** Vee is consistent and deepening, and her self-deceiving generosity is sharp here. Cassie is quiet and observant. Randi is more complex, both genuine and engineering. Pace is absent.
 
-**Pace — chapter to chapter:** After the explicit Peekaboo, this is a cooldown that builds tension quietly. Momentum holds.
+**Pace — within the chapter:** The classroom section is brisk and the dorm section is strong. The shoe store drags a touch in its jokes, but the boutique earns its length.
+
+**Pace — chapter to chapter:** This is a lighter, brighter beat after the heavy erotic chapter before it. It builds Vee's obligation to Randi steadily and is well placed.

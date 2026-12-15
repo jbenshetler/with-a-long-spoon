@@ -1,31 +1,31 @@
-*capture-dag-v3-grounded · gate ch049 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 8a57074b7fe9 · dated · memory grounded: facts ck-ch040@consensus (audited, 13 non-fact sentence(s) dropped, 5 trimmed) (stale) + raw ch041..ch042 · history ch001..ch042 · ledger no seed 970788d689b4 · 2026-11-06*
+*capture-dag-v3-grounded · gate ch049 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 6ea3716f5f15 · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch047 · history ch001..ch047 · ledger no seed 027ebf438419 · 2026-12-14*
 
 REACTION
 
-Okay, so this is the same night as Randi's Gstaad chapter, told from Vee's twin bed, and I get why it's built like a mirror. Same New Year's Eve and the same text exchange, now seen from the receiving end. Last chapter I watched Randi write "you ANGEL" with a man asleep behind her and a face on over nothing. This chapter I watch Vee read it and envy a billionaire and a "wild weekend" that was a sandwich eaten fast. That's the best thing in it. The reader knows every word was true and none of it was the thing. Vee builds an entire fantasy out of it, and she builds it in the wrong direction.
+Whoa, a Randi-only chapter and a time jump back. Dec 31, same night as Vee's "thinking about you" text, and the book has finally given me what I wanted: Randi alone, unmasked, with no Pace and no Vee in the room. I'm glad. It's also another chapter that doesn't move the triangle at all, so I'm clocking that.
 
-The room that "did not know her" is lovely and specific. The trophies, the little gold swimmers, the clarinet, lavender plugins. "The cold room kept watch over the girl who was gone" is a good last line.
+The opening breakfast is the best part, and brisk. "Eating her revulsion." Invented boyfriends being "safer than the real ones". The bracelet kept out of the light. That's the family, the face, and the lie in a paragraph. It sits right next to MIRA, and I wanted more of Daddy's steak and a hint of the money, but the book only lets me look at it.
 
-What I loved is that she sat on the MIRANDA record and still didn't say. She's holding the kindness, and she envies the mountains anyway. That's real. It's not cleaned up.
+The skiing is a fun meet-cute, and I read it as a deliberate mirror of the staged collision with Vee. John is "the whole safe life". Then the sleigh, the white-tie ball, "What kind of girl do you think I am?" and she likes not being asked. That one stings, because Pace made her say it out loud every time, and that was the thing she needed. The sandwich simile and the lipstick ring on him are cold and good. "Nothing had happened to her eyes" echoes chapter 1 perfectly.
 
-The part that hurt, and in a good way, is the blonde. She builds a rival out of spite, then the night with the fra diavolo goes blonde while she's still inside it, and she can't keep her own memory. That's a precise and cruel invention. And she doesn't know the truth is worse: he's been with Randi the entire time. She's jealous of the wrong woman, again. Same as ch23.
+Then the payoff: "Pace went straight to her. That was the whole terror of him." And the Vee paragraph. She can't run the scene to the end, and "the word kept its cover" is a sentence I'll keep. She's decided to keep it as is. That's the jacket in her head, and it hurts. The reply to Vee's text, "every word of it true, none of it the thing," is terrific.
 
-But it's a long chapter of lying in bed. I know she's lonely and I know he hasn't named it, and I've now been told that five or six times. The "no name" ache is looping. The plot didn't move: no Pace, no Randi in person, nothing new. The recap of the pictures and the dress was a retread. I only stayed because the mirror structure paid off with the text. And the flashback block of two chapters telling me one night twice makes me want to get back to January and see what she does with it.
+Gripes: the book now flat-out explains her interior in whole paragraphs, the "Vee was the best friend she had ever had" run, where I'd gotten it already. The heat is nearly nil, with the sex skipped past in a clause, and this is the second chapter in a row away from the main heat. Also the dating puzzles me, since Vee's chapter 47 was Dec 17 and now we go back, but fine.
 
-GATE 43 — Old Acquaintances
+GATE 48 — Fairytale
 DECISION: CONTINUE
 CAPTURE: 7
-NEXT: 7
-HEAT: 0
+NEXT: 8
+HEAT: 1
 ROMANCE: 2
-ALMOST-STOPPED: "She had no answer that would fit in this house. She was no longer sure she had one that fit anywhere." (the home-for-the-holidays inventory and the loop of the same ache)
-WHY: Watching Vee read Randi's every-word-true text and envy the wrong life is the dramatic irony I read for, and the blonde she invents is a cruel, exact touch. But it's another static night in bed with the same unnamed ache, and I want January to move.
+ALMOST-STOPPED: none. The nearest was the ball's catalogue of illusions: "the first thing set before her was a clear bubble that broke at the touch of her spoon"
+WHY: Randi unmasked in the cold hotel room, "Pace went straight to her. That was the whole terror of him", is the best interior she's had. It's low heat, and I'm waiting for January and all three together.
 
 LEDGER
-+ LOVE: Vee reading Randi's "fairytale" text and envying a night I know was a sandwich eaten fast, the mirror of ch42.
-+ LOVE: The blonde rival she builds from spite, and the fra diavolo memory turning blonde while she's inside it.
-+ GRUDGE: Third static, heat-free chapter in a row, with the "no name" ache restated yet again.
-+ SUSPICION: Pace's silent Christmas week may hold something real (Sheri, or his family wound), not just the blonde Vee invents.
-+ WAITING: The first day of term, Vee and Randi face to face, and whether Vee tells her about the fight with Pace.
-~ W41.5 DEEPENED: Vee went home to Ohio and Pace sent nothing, so the fight just sits unresolved.
-~ F41.1 SHIFTED: She didn't drive to Randi. She texted her kindly and Randi answered with a lie, so the pull is still coming.
++ LOVE: "Nothing had happened to her eyes." Randi at the mirror, face going back on, the same wound as chapter 1.
++ LOVE: Her text to Vee, every word true and none of it the thing, then "love you, gorgeous girl."
++ FEAR: Randi has decided never to tell Vee in a way that makes her choose, so the word stays in cover and the truth will have to break out some other way.
++ SUSPICION: Randi's parents sending her to Gstaad to find a suitable man means the MIRA money and the sorority formal are tied to a marriage she's being steered into.
++ GRUDGE: The narration spells out her feelings for Vee in whole paragraphs again, when the text and the mirror already showed it.
+~ W46.3 SHIFTED: I saw Randi's break, but only the ski trip and a cold hotel room. MIRA and the green panties aren't touched, and Pace and Vee are still offstage.
+~ S39.5 DEEPENED: Randi's night with John shows she needs Pace's way of being seen and can't find it anywhere else.

@@ -1,40 +1,38 @@
 # Cold read (grounded) — Fed
 
-*scene: scenes/fed.md · model: claude-sonnet-5-5 · memory: consensus ck-ch010@df70213441fd + raw ch011..ch017 · reader-protocol: v3-grounded-checkpoint*
+*scene: scenes/fed.md · model: claude-sonnet-5-5 · memory: consensus ck-ch010@776c1ae3b877 + raw ch011..ch017 · reader-protocol: v3-grounded-checkpoint*
 
 ## Reader reaction
 
-Vee comes home glowing, and this chapter lands on a fresh bruise I'm carrying from the last one. I'm happy for her. That feels dangerous, because I know what the happiness is sitting on.
+Vee's grin on the walk home lands hard. The earlier chapters kept her braced against herself, so seeing her "never in her life been so happy" is a real pleasure, and I'm glad for her. The pleasure is spoiled by what I know. She is giving her happiness to two people. One of them is Randi, who is sleeping with the man Vee is falling for. I know that, and Vee doesn't. Her pride in "I wanted it. And I took it. For once" stung because Randi's "Good" is the reply the plan wants.
 
-The dorm scene charmed me. She lifts "the middle" out of the story "the way a ladle takes soup from the pot and the surface closes without a hole". Then comes the small, lovely beat of her stopping with the zipper half down, because she's bare under the skirt and can't undress in front of Cassie without a story. Cassie's "You need to get your brain back from your boyfriend" is kind and wrong. The flicker crossing her face at the door is the thing I keep noticing. I still love Cassie in her quiet, and she's still being left out of the part that matters.
+The first scene is the quietest and I liked it most. Vee lifts the middle of the night out "clean as she went, the way a ladle takes soup from the pot and the surface closes without a hole." I loved that image. The skirt stopping at the zipper, with nothing under it, is funny and tender, and Cassie's "You need to get your brain back from your boyfriend" is wrong in a way that hurts. Something crosses Cassie's face before she says it. Cassie didn't push, and I ached for her without knowing exactly why.
 
-The brunch is where it got under my skin. Randi pulls the night out of Vee one gentle question at a time: the toes, the "campaign" of new underwear, "why are you telling me like it's a confession?" The hand on hers, the "Good" after "I wanted it. And I took it. For once." All of it is warm and almost erotic, and I know a lot Vee doesn't. Randi's voice slips: "the esses running long, the a's lifting". I know from Kentucky that this is her moved, not drunk. Vee reads it as tipsy and lets it go. That ache is the best thing in the chapter. I also don't buy the "old boyfriend" story for a second. It reads as cover, and I can't tell from the page whether Randi is lying to protect something or just performing again.
+Randi's brunch is where I felt most uneasy, and it earned it. She asks questions that walk Vee toward confession: the toes, the underwear, "why'd you pick it?" Each one lands as warm and gives Vee something. The ID bit, "you love to be looked at, and you'd sooner die than say so," sounded like flattery and also like a trap. But the page keeps Randi's warmth ambiguous. Her "You're not caught, sweetheart. You're lucky" read as real to me, and I couldn't tell what it cost her. Her voice goes liquid, with the esses running long and "more of whatever it was than there had been when they sat down." Vee decides that's not drink and lets it go. I couldn't let it go. Kentucky seems to rise in her whenever she's near something true.
 
-The worst, best moment is the table. Vee describes the "ungainly" black walnut table in his bedroom, "it doesn't look like him", and Randi's eyes go bright. Then she's up and gone, "Hold that thought, babe." I felt my stomach drop. She leaves to go somewhere private, and I'd bet she's crying or furious or aroused. Vee just finishes her mimosa. I also felt the sting when Randi begs off the induction for a Brooke meeting. Vee's "It's okay" is so small, and Randi's cookie story rescues it so smoothly that you see exactly how she manages people. I can't tell if the excuse is true. I'd bet it isn't, but the page doesn't say.
+The best moment is Vee describing "one table in his bedroom... ungainly... heavy, full in a way it doesn't need to be." Randi's "Ungainly how?" and then her sudden exit "fast between the tables, not looking back" made my stomach drop. That's the bench. Vee has described Randi's own secret back to her and called it badly made. I felt dread and some sympathy for Randi. I can't say what she did in the bathroom, and I won't fix it more than the page does. The induction refusal ("Brooke has the officers in a meeting") may be true. I distrust it only because the kinder reading costs me nothing. The cookie story is charming and I enjoyed it, but it comes right after Vee's hurt, so it works as a salve, and I noticed that.
 
-My trust is shakier than the chapter's mood. I don't suspect Vee of anything. Randi charms me, and I don't believe her mouth. The kiss at the curb is longer, and Vee doesn't scan the windows this time. Then "Your man Pace doesn't know how lucky he is, gorgeous" lands with a double edge. It's tender and probably true, and I can't tell whether it's also a knife. I'm swooning a little and being steered, and so is Vee.
+The heat runs as a slow burn, not a blaze. The brunch charge is in the leading questions, in Vee's hand pressing flat on her thigh, and especially in the kiss at the curb. It lingers, and Vee doesn't scan the street this time. That's the most erotic beat of the chapter for me, partly because it's the beat where she's being walked into something. The first scene and the recollected night are mostly warmth, not heat. "Your man Pace doesn't know how lucky he is, gorgeous" is a deliciously knowing last line.
 
-Heat is a steady simmer. Randi's questioning is sexier than the recounting, and the slow kiss is the peak. After the last chapter's explicit sex this is deliberately a morning-after, all aftershock. A few lines were a touch over-tidy ("Randi was the friend she'd wanted at fifteen").
+One small friction: "Randi was the friend she'd wanted at fifteen" is a bit tidy. The old boyfriend story is vivid, but I don't believe it. I suspect it's cover, though that's a guess.
 
-The title "Fed" answers "Famished" cleanly, and the hunger motif rhymes. The volume title and series line, "With a Long Spoon · Book One — A Polite Invitation", feel more ominous now. A long spoon is for supping with something you shouldn't get close to, and the "polite" invitations (May I, ask first) keep stacking up. There's no tagline in my packet.
+**The titles:** "Fed" sits well. Vee is fed here by Pace's dinner, by the mimosas she doesn't price, and by Randi's attention, and she's being fed to something too. "With a Long Spoon" and "A Polite Invitation" now read to me as supping with a devil, with the spoon kept long, and Randi's courtesy fits that. The packet shows no cover tagline. Each warm moment pulls me further in.
 
-Next I want the collision between Randi and Pace, and what Randi does after she walks away from that table. I dread Vee finding the bench. I'm also curious whether the dress's undisclosed "oyster" part matters. Those are guesses from here.
+**What I want next:** I want Vee's friendship with Cassie not to cool further. I dread Friday's honest conversation, and the dress, and the induction without Randi. Guess from here: Pace and Randi are steering her toward a trio, and Vee will find out wrong.
 
-**Cast present (in person):** Vee, Cassie (opening scene), Randi (brunch), a waiter.
-**Mentioned only:** Pace, Brooke, Kinsey, the Rho Kap boys, the "old boyfriend."
+**Cast present (in person):** Vee, Cassie (scene 1); Vee, Randi, an unnamed waiter (brunch).
+**Mentioned only:** Pace, Brooke, Kinsey, the Rho Kap boys, Randi's "old boyfriend."
 
-**Heat:** 2 — Randi's slow, probing questions and the longer kiss carry real charge. The night itself is only recalled.
+**Heat:** 2 — the brunch questioning and the lingering curbside kiss carry sustained charge. The recollected night is held at a distance.
 
-**Romance:** 2 — Vee glows over Pace, and Randi's tenderness, hand-holding and kiss deepen that thread.
+**Romance:** 2 — Vee's glow over Pace, Randi's tender hand-holding and "You're lucky," and the deepened kiss.
 
-**Motifs & images:**
-- Repeats: the zipper and underwear ("Trade"), the cardigan/collarbone hand, "floozie" shame, the ungainly table (bench), the Kentucky accent surfacing, the ravish/ask theme, the high-window dining set-up, the kiss at the curb (longer this time).
-- First sightings: the ladle closing over soup, the frosted plum polish.
+**Motifs & images:** Repeats: the collarbone touch, Vee's mother's "floozie" (it fades this time: "she found she didn't much mind it"), Randi's kiss at the jaw hinge, the bench seen as a table, frosted plum echoing the burgundy silk, and the cold flat's bright air. New: the ladle that lifts out the middle, the sheet, the traded green panties, mimosas.
 
-**Symbolism:** The frosted plum, a color tied to the burgundy silk, stands for Vee's hidden wanting. The ladle lifting out "the middle" is how she edits her own story. The bench-as-table is a secret planted in the wrong ear.
+**Symbolism:** The ladle is secrecy that leaves no mark. The "ungainly table" is the hidden bench, the book's best dramatic irony so far. The panties trade is a gift taken.
 
-**Characterization:** Vee is deepening, happy and still editing. Randi is the most layered here, with her slipping voice, her sudden exit and her slow kiss, and she feels both predatory and wounded. Cassie is thin but quietly sharp. Pace is offstage.
+**Characterization:** Vee is deepening and loosening. Randi is the richest note: performer and wounded at once. Cassie is quietly hurt. Pace is offstage.
 
-**Pace — within the chapter:** The dorm scene is brisk and the brunch is long but earns it. The exit at the table is the standout beat.
+**Pace — within the chapter:** The brunch runs long, but the questioning is tense enough to hold. The Brooke cookie tangent sags a little.
 
-**Pace — chapter to chapter:** After a long explicit run, this is a quieter, dramatic-irony chapter. It holds momentum through tension rather than events.
+**Pace — chapter to chapter:** Steady after a run of heated scenes. This is a pivot chapter, mostly talk, and the dramatic irony builds momentum.

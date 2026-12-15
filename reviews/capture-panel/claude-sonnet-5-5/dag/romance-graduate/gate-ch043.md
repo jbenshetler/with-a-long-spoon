@@ -1,31 +1,27 @@
-*capture-dag-v3-grounded · gate ch043 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha c4680406e3c7 · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) (stale) + raw ch031..ch036 · history ch001..ch036 · ledger no seed 22ad4b05a0dc · 2026-11-06*
+*capture-dag-v3-grounded · gate ch043 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 5bc3e2d065bc · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch042 · history ch001..ch042 · ledger no seed 3868a15f28b5 · 2026-12-14*
 
 REACTION
 
-Okay, this is a pure-glow chapter, and I enjoyed it more than I expected. But it's the second one in a row without a turn, so I'm watching.
+Well, there's the heat I was starving for, and it's also a chapter that spends it on something I mostly knew was coming. Vee has come back after four nights of her own choosing, and the hallway undressing is funny and hot together. The one-legged hopping, the jeans on the office door, the bra he catches and won't pull, the thong thrown onto the bench without a look. She lands on that table and doesn't see it. I saw it. Her whole body "published the number" she'd tried to keep private, which is a great line, and the coming-fast-then-slow is very good sex writing.
 
-The opening is good. Vee called the five nights off herself, and the line that hurt was that she wanted him to fight for them, and he never does. That's the "he never said" disease again. He opens the door and waits, and she reads that as grace. It may be grace. It's also the same silence the blurb warned about.
+What got me is the shirt. She washed it, it smelled like nothing, and she's embarrassed enough to nearly cry. "I need you to wear it for me. The whole weekend." It's the sweetest thing in the book, and it's the exact opposite of what Randi does with the green panties. Vee asks for what she wants out loud, over a flannel. Pace just says "Smelling like me." He answers everything with an act, and she takes that as the whole language. That's the jacket premise again, and it's still working on me.
 
-The undressing is the hottest part. She's towing him by his shirt, the jeans stuck at her hips, the sock hopping, him not helping and enjoying every second. It's funny and charged at once. "She'd have burned the house down for him." Her body publishing the five-night number in one embarrassing rush is good too. The green satin she's wearing made me think of the panties in his drawer, which she doesn't know about. Then the thong lands on the long table in his bedroom, "she never looked to see where it went." The bench is under that table, and that's the dramatic irony doing its job. Nobody will remember the bench but me.
+The opening about the four nights is the most interesting part. She wanted him to fight for her and he never will. She notes it herself, and I wanted her to take one step further. Boston "done to them" versus these four done by her is a nice distinction. Pace never says it, and she's the one counting.
 
-The pizza is long. I skimmed some of the cooking, again, though "cotton candy and a bowl of cut strawberries" is a nice line.
+Gripes: I've now had quite a few chapters of Vee glowing in his kitchen. The pizza tasting-note paragraph is the same catalogue I keep seeing, and "I used to just eat" is a bit pat. And Randi, MIRA, the photograph, the green panties Randi just cried over: all out of frame, while the book lets us bask. The panties are in his second drawer. Vee's green thong is on the bench, and I felt the echo. I want the two storylines to meet. This is good, but it's the third soft-ish one since the couch scene, and my thumb is itching.
 
-The shirt is the real beat. She washed it and it stopped smelling like him, so she asks him to wear it all weekend and give it back full of him. It's tender, a bit pathetic, and a little frightening, because her whole sense of him is now smell and shirts and a drawer, and none of it is a word. His open face in return is lovely. He still doesn't say it.
-
-Randi isn't here, and neither is any fallout from MIRANDA or the photo. Nothing moves. I want the plot to start pushing.
-
-GATE 37 — The New Ordinary
+GATE 43 — The New Ordinary
 DECISION: CONTINUE
 CAPTURE: 7
-NEXT: 7
+NEXT: 8
 HEAT: 3
 ROMANCE: 3
-ALMOST-STOPPED: "He turned a round of dough out of the bread machine onto the floured white laminate and worked it under the heels of his hands" (the long pizza walkthrough)
-WHY: The stuck-jeans undressing is funny and hot, and the washed shirt is a tender, aching ask. But it's another glow chapter with no turn, and the cooking passage is a skim.
+ALMOST-STOPPED: none. The nearest was the pizza tasting paragraph: "a bright acid with a sweetness the long cooking had pulled up, and under that something faintly sour and alive."
+WHY: The undressing in the hall is properly hot, and "I need you to wear it for me" is the sweetest thing she's asked for. I'm waiting for the other storylines, though, because this is a lot of glow with the dread offstage.
 
 LEDGER
-+ LOVE: The washed flannel, "I need you to wear it for me," and him wearing two shirts in his kitchen because she asked.
-+ LOVE: The jeans stuck at her hips and her towing him by the shirt, funny and hot with him not helping.
-+ FEAR: Vee called the five nights off herself and wanted him to fight for them, but he never asks, and she's reading that as grace until it breaks.
-+ SUSPICION: The thong landing on the long table in the bedroom is a setup, and the bench under it will matter soon.
-~ W30.3 DEEPENED: Another glow chapter with no turn, so the stall is real and I need a plot move.
++ LOVE: Vee asking Pace to wear the washed flannel all weekend so it smells like him again, and his "Smelling like me."
++ LOVE: The hallway undressing, hopping out of the jeans while he enjoys every second of it.
++ SUSPICION: Vee's four nights of "school" were really a test of whether he'd fight for her, and his easy "of course" will keep reading as not wanting enough.
++ FEAR: Vee tossed her thong onto the bench without looking, and the bench is where all the secrets in this house sit.
+~ F36.4 DEEPENED: He again says nothing about wanting her nights, and she is the one counting, wishing he'd fight.

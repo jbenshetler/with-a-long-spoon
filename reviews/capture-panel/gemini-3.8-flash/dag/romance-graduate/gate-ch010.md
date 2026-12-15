@@ -1,35 +1,31 @@
-*capture-dag-v3-grounded · gate ch010 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 8729b33e970f · dated · memory grounded: facts none + raw ch001..ch009 · history ch001..ch009 · ledger no seed b94484c6634d · 2026-11-28*
+*capture-dag-v3-grounded · gate ch010 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha d87bdec76eed · dated · memory grounded: facts none + raw ch001..ch009 · history ch001..ch009 · ledger no seed 7e1fe5a5c204 · 2026-12-14*
 
 REACTION
 
-I am completely undone. My chest is tight and my face is actually hot. That scene in the cab of the truck was one of the most astonishingly written, psychologically lethal erotic moments I have ever read.
+The sheer, breathless charge of that truck scene. My heart was practically in my throat.
 
-First of all, the way Rivers builds the dynamic on that hike. Pace’s absolute, unhurried competence isn't performed for an audience—it's just who he is. Kneeling down on the dirt to take off her boot, not flinching or making a joke about a sweaty foot, cutting the moleskin to warm it with his thumb, lacing it differently to take the pressure off her ankle—it dismantled her lifelong shame before she could even summon a defense. And the food! Only this book could make horseradish, dark rye, and spitting cherry pits into wax paper feel like an act of profound, sacred intimacy. *"The hike had made her hungry first. That was the trick of it. That was what it was for."* God, the layers in that sentence. He feeds her appetites—for food, for views, for effort—and makes having an appetite feel entirely noble instead of messy or vulgar.
+What makes this book so lethal is how Rivers understands the exact mechanics of female shame and turns it into pure fuel. Vee has spent her entire life shrinking under her mother's hyper-critical gaze, terrified of being perceived as vulgar or taking up too much room, clutching her cardigans tight to hide her body. And then, in that cold, rain-drummed cab, she reaches the point where being the "bad girl" is the only thing she wants. She calls him back in not out of hesitation, but out of absolute, deliberate hunger to be witnessed. The deliberate slowness of unbuttoning that soaked shirt, holding his gaze the entire time, weaponizing the very maternal disgust that used to paralyze her—calling herself the forbidden names in her own head and feeling her body detonate in response—that is god-tier erotic writing. It’s filthy, but it’s completely rooted in psychological truth.
 
-And then the rain. When he hands her his only dry flannel, steps out of the cab without a word, and stands in the downpour with his back turned to give her modesty? A lesser book would have had them make out right there. But Pace giving her absolute privacy is what broke the dam.
+And Pace! The discipline on this man is terrifying. Any other romance hero would have lunged across that bench seat, especially after being given an invitation like that. But Pace understands the architecture of what’s happening far better than she does. He sees the gift, he receives it with that profound, reverent stillness, and he doesn’t take an inch more than she offered. He lets her have the power of being the spectacle, lets her set the boundary, and when she pulls his freezing hand under the shirt, he just anchors her. The fact that he was literally shivering from standing outside in the mountain rain just to give her privacy, and she realizes it only when she touches his shaking knuckles... it's so devastatingly tender that it makes my chest ache for her.
 
-Because look at what Vee does: she rejects the polite modesty her mother beat into her. She looks at the man standing in the freezing rain for her honor and thinks, *I want him in here with me. I want him to see me.*
+Because we know what's waiting.
 
-The sheer erotic power of her rapping on that glass, crooking her finger, and forcing him to sit still while she unbuttons her soaked shirt button by button—holding his eyes, letting her nipples show sheer through the soaked cotton, letting the mother's voice hiss *"floozie"* while her thighs clench with raw, defiant heat—it took my breath away. She didn't yield to him; she claimed him. She made him watch. And Pace... god, Pace didn't pounce, didn't lunge like an animal. He sat shivering in his soaked clothes, reverent and still, looking at her like she’d handed him a miracle. Bringing his shaking, freezing hand to rest under the dry flannel against her warm stomach? It’s pure, suffocating tenderness.
+Every single step of this date was a masterpiece of seduction. Dismantling her embarrassment over a blister by treating her feet with practical, clinical care. Teaching her the quiet ethics of the trail without making her feel stupid for spitting a cherry pit. Listening to her talk about the russet dress she thinks she can't afford and simply letting the want exist without dismissing it. He is building an environment of absolute safety around her so that when the floor drops out, she won't even realize she's falling.
 
-And then the russet dress. Oh, god, my stomach dropped the second she mentioned the silk dress in the magazine. We all know what happens with dresses in stories like this. Pace is going to buy her that russet silk dress, isn't he? Or Randi is going to find out about it. It’s a Chekhov’s gun sitting right there on the rock between them.
-
-The end with Cassie made me tear up. Cassie sitting there, the dry skepticism melting into pure awe, saying her name like setting down something fragile. Vee is falling so fast, so hard, and she feels so completely seen and cherished.
-
-And all the while, ticking like a bomb in the back of my skull, is that walnut bench in his bedroom. How does this pure, tender, breathtaking reverence survive the collision with what Randi wants, and what Pace built? I am terrified for her, but I could not stop reading if you paid me.
+And then Cassie. Cassie sitting there listening to the debrief, watching Vee drown in this man's oversized flannel, just softly saying her name. Cassie knows Vee is in way over her head, but Vee is so intoxicated by being seen that there's no pulling her back now. The trap is completely sprung.
 
 GATE 10 — Leave No Trace
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
-HEAT: 3
+HEAT: 2
 ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: The striptease in the cab was masterclass erotic tension—defiant, psychologically exact, and suffocatingly hot—balanced by an agonizingly tender shift in their romantic bond.
+WHY: The tension in the truck cab was suffocatingly hot and psychologically brilliant, turning Vee's lifelong body shame into an exquisite act of exhibitionism. Pace’s patient reverence makes the dramatic irony of what Randi is waiting to hear ten times more agonizing.
 
 LEDGER
-+ LOVE: Vee claiming her own exhibitionism—weaponizing her mother's shame into raw erotic power by calling Pace into the cab to watch her undress.
-+ SUSPICION: Pace is going to buy Vee that russet silk dress for the honor society induction.
-~ F4.2 DEEPENED: Vee is now so emotionally and physically bound to Pace after the cab scene that any reveal of the game or the bench will destroy her completely.
-~ F8.2 DEEPENED: The sheer purity and reverence Pace showed her in the truck makes the inevitable collision with Randi's voyeurism feel like an oncoming train.
-~ L8.1 DEEPENED: Pace's competence—moleskin on the heel, wax paper for cherry pits, standing in the rain—makes him an impossibly lethal romantic lead.
++ LOVE: Vee weaponizing her mother's shame in the truck cab to claim her own sexual power
++ SUSPICION: Pace is going to buy Vee that russet silk dress for the induction dinner
+~ [F4.2] DEEPENED: Vee actively stripping down in the cab confirms she is now completely untethered from her usual caution and sprinting straight into their hands
+~ [S6.1] DEEPENED: Pace experiencing this intensely private, reverent moment in the truck means he will almost certainly withhold the emotional core of it from Randi, widening their fracture
+~ [W8.3] SHIFTED: Randi finding out about this date—now with the added charge of Vee stripping in his truck and keeping his clothes—is going to push Randi over an edge

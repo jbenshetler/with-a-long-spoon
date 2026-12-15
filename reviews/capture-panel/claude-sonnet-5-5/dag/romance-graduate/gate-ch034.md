@@ -1,27 +1,27 @@
-*capture-dag-v3-grounded · gate ch034 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha e921d1a09641 · dated · memory grounded: facts ck-ch020@consensus (audited, 2 non-fact sentence(s) dropped, 1 trimmed) (stale) + raw ch021..ch029 · history ch001..ch029 · ledger no seed cf2afdfe3363 · 2026-11-06*
+*capture-dag-v3-grounded · gate ch034 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha f36f1d62f78c · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch033 · history ch001..ch033 · ledger no seed fc9c0c14553d · 2026-12-14*
 
 REACTION
 
-This is a short, pretty, mostly static chapter. It's a costume reveal, and the dread I carry stays almost entirely off the page.
+This is a short, sweet, hot-ish interlude, and it works on me more than I expected. The Halloween frame is cute without being cutesy: no one at the door, the whole town being someone else, and Vee deciding to be herself in two outfits. That's a real turn. She's the one running the scene, and Pace is in the chair told to stay. I loved that he obeys and that she can see what the obeying costs him.
 
-What works: the dress she carried out to the car, "the finished thing had crossed a stage for everyone but its maker," and the second costume being nothing but the heels. Her blush going "down and down" with nothing covered is exactly the charge I came for, and nobody touches anyone. "The other is for the world. This is just for me" is a good line. It's also the book's old thesis: he is the private one, and Randi's version of her is the public one. His hand coming up and being put away again is the best beat.
+The "wish I was a dress" line is the one that got me. I've been carrying that forged text since chapter 26. Randi wrote it, and Vee just said it back to Pace in the lamplight like it was his. His face "went still in a way she had never seen on it." Of course it did. He never wrote it, and he's been handed a line he has no memory of. Vee reads it as shyness. I read it as a man who's about to realize something is very wrong, and I'm not sure he does yet. This is the collision I've waited for since 26, and the book let it pass by with her laughing and walking off. I'm both furious and delighted. He didn't answer her three replies, she thinks, because he's shy. She is going to keep that text forever. It's going to blow up.
 
-I'm uneasy in the way I should be. Vee now performs the induction walk for Pace as a gift, so the exhibitionist wire I flagged in ch28 has become something she brings home to him. Randi isn't in the chapter at all, and neither is her head. That's twelve chapters. Even the Halloween date, with the town out being somebody else, is a quiet joke at the book's expense, since everyone here is already in costume.
+The second costume is the point, and it's genuinely charged: ten steps down the hall, heels and nothing, "the other is for the world, this is just for me." That's a good line and it's earned. It's tender and erotic together. I'd have liked it to go further, and the chapter stops at the looking. I know that's the design, but it's a tease and I notice it.
 
-Small grudges: the dress logistics run long. The bit about the heels sitting by the wall since Friday explains itself to me. And it's a second quiet-ish chapter after the curry coda. The ending lands, but nothing turns. I'm still hooked, but I'd like the plot to move now. The scar, Randi, anything.
+Gripes: the narration explains a little much ("she understood that she had gotten this exactly right"), and the packing-the-dress logistics paragraph is fussy. Also still no Cassie, no Randi. It's the second soft chapter after the spanking one, so I'm watching.
 
-GATE 30 — Made-Up
+GATE 34 — Made-Up
 DECISION: CONTINUE
-CAPTURE: 7
-NEXT: 8
+CAPTURE: 8
+NEXT: 9
 HEAT: 2
 ROMANCE: 3
-ALMOST-STOPPED: "Half a plan, and it got ahead of her — the glass set down, her body on its feet while the rest of it was still arriving." (the dress-logistics throat-clearing before the reveal)
-WHY: The heels-only walk and "this is just for me" are charged and tender, with nobody touching anyone. It's a pure heat chapter with no turn, and I need Randi or the scar story to move soon.
+ALMOST-STOPPED: none. The nearest was the dress-logistics paragraph: "Half a plan, and it got ahead of her — the glass set down, her body on its feet while the rest of it was still arriving."
+WHY: Vee quoting the forged "wish I was a dress" text to Pace's stilled face is the dramatic irony I've been waiting on, and the heels-and-nothing walk is charged and tender. It ends on the looking, so I want the follow-through and the fallout.
 
 LEDGER
-+ LOVE: "The other is for the world. This is just for me." Vee in nothing but the heels, and his hand put away.
-+ FEAR: Vee is now bringing the exhibition wire home to Pace, so Randi's feeding of it is being replaced. When Randi notices she's been cut out, she'll escalate.
-+ WAITING: A plot turn, either the scar story or a Randi-and-Vee collision, because this is the second glow chapter in a row.
-~ W18.4 DEEPENED: Twelve chapters now without Randi's own head.
-~ S29.3 DEEPENED: Vee brings the private performance to Pace, not Randi, so the "only mine and his" space keeps growing.
+~ F26.1 DEEPENED: Vee finally said the "dress" text aloud to Pace, and his face went still. He's now holding a line he never wrote, and she thinks it's shyness.
+~ W26.5 ANSWERED: Vee mentioned the dress text to Pace, though not to Randi, and he didn't react in words.
++ SUSPICION: Pace will go find the thread or ask Randi, and the forged text is how he learns she's been in his phone.
++ LOVE: "The other is for the world. This is just for me." His answer to the two costumes.
++ WAITING: Pace's reaction once he's alone with that line, and whether he asks Vee for the thread.

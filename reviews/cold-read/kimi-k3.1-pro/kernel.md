@@ -1,0 +1,33 @@
+# Cold read (grounded) — Kernel
+
+*scene: scenes/kernel.md · model: kimi-k3.1-pro · memory: consensus ck-ch030@efec51883720 + raw ch031..ch039 · reader-protocol: v3-grounded-checkpoint*
+
+## Reader reaction
+
+I felt an immediate, almost physical relief when Vee knocked. After so many weekends saturated with Pace and Randi, the cool popcorn, Kayla’s moisturizer-shiny face, Meg’s dry “Cast out from Shangri-La?”, and three women crying at *Titanic* gave Vee somewhere ordinary and uncomplicated to be. Nobody needed her to be dazzling or sexually adventurous. Kayla asked before smelling the flannel, then carefully smoothed it “collar to hem”; Meg made room, passed tissues, and finally offered the lovely open-ended “Smell popcorn. Knock.” I trust both of them completely. The scene also left a little ache underneath the pleasure: Vee has been so absorbed elsewhere that this easy welcome feels like something she has nearly mislaid.
+
+Vee was especially endearing here—bold and funny one moment (“Movies? We’d have to get out of bed”), then flustered and earnest the next (“Face *up*! Pervs”). Pace reading her *Alice in Wonderland* and doing the voices genuinely melted me. It is exactly the sort of unglamorous tenderness that makes her attachment understandable. But Meg saw what the jokes were covering: each “boyfriend” did not make Vee look happy. Her quiet “He hasn’t said it?” went straight to the thing Vee admitted to herself while lying beside sleeping Pace and then could only call “maybe” with Cassie. When Meg asked, “Do you want him to?”, Vee’s sliding hangers answered more honestly than she did. I felt enormous sympathy for her, and some dread: she is waiting for words from a man whose actions feel like devotion to her, while I know how much those actions still conceal.
+
+The sharpest little charge came from Randi not even being present. “Vee lit before she could help it,” and Kayla immediately recognized it: “That’s your Pace face.” Vee sticking out her tongue cannot quite undo how legible she has become to somebody else. That landed as tender, funny, and faintly dangerous—not because Kayla was suspicious, but because Vee’s feeling for Randi keeps becoming visible before Vee can name it. The closing flannel scene was more wistful than arousing for me: her body responding to the soft cloth, the memory of his heavy sleeping arm, and then the deflating “Fabric softener.” The shirt still comforts her, but the man’s scent has been washed out of it. Cassie asleep with her face to the wall, in the cold room behind its two-inch window, gave that loneliness a physical shape.
+
+I have no new suspicion of anyone actually in the room. Meg’s perceptiveness is care, not interrogation, and Kayla’s teasing is affectionate. My unease remains entirely the accumulated one around Pace and Randi; this chapter does not add a fresh scheme or a sinister gesture. If anything, Pace’s reading aloud briefly made me like him more, which itself makes the deception harder to sit with. My only small friction was the opening line about “the nights she’d asked him for”: I had to pause and infer from the dorm setting that these are nights she has reclaimed for herself. The *Titanic* crying runs long in a pleasant way, but Meg’s final observation justifies the slow approach.
+
+“Kernel” became clear retrospectively: there are the literal “hard kernels in the bottom” of the popcorn bowl, and then the small hard thing left after the laughter and movie are gone—the unspoken declaration, the boyfriend-shaped uncertainty Vee cannot quite swallow or spit out. Kayla’s observation about Randi may be another kernel of recognition, though I would leave that as a possibility rather than settle it. The title did not give anything away beforehand. On the cover, **WITH A LONG SPOON · BOOK TWO — A WARM RECEPTION** continues to suggest intimacy offered through feeding, warmth, and welcome, with some need for caution inside that welcome. “A Warm Reception” fits both Meg’s room and Pace’s overheated house, though warmth no longer feels synonymous with safety. No cover tagline was supplied.
+
+Next, I want Vee to keep knocking on Meg’s door and, eventually, to repair things with Cassie rather than letting her own room remain only a cold place she sleeps. I also want her to ask Pace directly what they are and what saying love would mean to him; I dread her accepting more drawers, meals, and shirts in place of an answer. As a guess from here, Kayla’s “Pace face” comment about Randi may stay with Vee longer than she lets it. Mostly, this chapter made me want one ordinary thing for her before the next emotional avalanche: a whole evening with friends that she does not have to earn.
+
+**Cast present (in person):** Vee, Meg, Kayla; Cassie is physically present but asleep at the end. Mentioned only: Pace, Randi, Danny.
+
+**Heat:** 1 — Brief sensual charge around Randi’s effect on Vee and the flannel against bare skin; the chapter’s center is companionship and ache.
+
+**Romance:** 1 — Tender remembered intimacy and Vee’s longing for Pace, but no shared romantic advance or declaration.
+
+**Motifs & images:** The flannel returns from the hike, the fight, and recent dorm scenes, now washed clean of Pace’s scent. Heat versus cold repeats: the stifling hall and warm memories against Cassie’s cold room and two-inch window. Popcorn and its hard kernels are new. The unanswered question of love recurs from Vee’s bedside “Peter” and Cassie’s “Do you love him?” Vee lighting up at Randi repeats her increasingly visible, unnamed pull.
+
+**Symbolism:** The washed shirt read as comfort with something essential temporarily absent; the remaining kernels aptly hold the hard emotional residue after an otherwise sweet evening. The temperature contrast suggests belonging versus isolation without needing to be forced further.
+
+**Characterization:** Vee deepens through comedy, appetite, avoidance, and her desire for ordinary friendship. Meg deepens most impressively—playful, observant, and careful not to extract an answer. Kayla remains exuberant but considerate. Pace gains a tender domestic detail without escaping the larger contradiction; Randi’s emotional presence grows even offstage.
+
+**Pace — within the chapter:** Quiet and unhurried, with the movie sequence earning its length by establishing belonging before Meg’s final question. Only the opening phrasing briefly snagged me.
+
+**Pace — chapter to chapter:** A welcome decompression after the erotic and emotional saturation of the recent weekends and brunches; momentum holds through small revelations rather than plot events, and the ordinary dorm setting keeps the run from repeating the same beat.

@@ -1,50 +1,46 @@
-*capture-dag-v3-grounded · gate ch042 · gemini-4-argon · romance-graduate · prompt-sha f302bdd10d12 · prose-sha a03ea01d3f8f · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) (stale) + raw ch031..ch035 · history ch001..ch035 · ledger no seed 55025ddd753b · 2026-11-06*
+*capture-dag-v3-grounded · gate ch042 · gemini-4-argon · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 5b79a5e7f92a · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch041 · history ch001..ch041 · ledger no seed 710615d81125 · 2026-12-14*
 
 REACTION
 
-WAIT A SECOND. WHAT DID I JUST READ?!
+Oh, my god. Look at the timing of this chapter—*Wednesday, November 18*, the very next day after Tuesday morning (*Four*), when Randi walked out of Pace's house with her heart shattered in her hands after finding Vee's top bathroom drawer and Vee's green satin panties!
 
-Hold on, let me catch my breath, because this four-page statistics project chapter just dropped a massive character and plot bomb out of nowhere AND flipped the entire dynamic between Vee and Randi on its head!
+Wait—first, let's talk about what just got detonated inside that fourth-floor glass study room!
+We just learned Randi's full name (**Miranda**—and her father named his shell companies / holding companies after her: *MIRA* / *MIRANDA*!), and we just watched one of the foundational pillars of Randi's entire identity collapse right in front of her eyes on a government spreadsheet!
+Look at the setup on November 2:
+Cassie says her dad got laid off in 2020 and that the PPP loans went into bosses' pockets instead of keeping workers on payroll. And Randi—not being a cartoon villain, genuinely believing the story she grew up inside ("the ease of a girl who'd grown up inside the thing they were about to graph")—pushes back because her father told her he took the PPP loans to save his employees' jobs! She's so proud and certain of her father that she aims the entire final part of their project at her home county to prove Cassie wrong with a real counterexample!
+And then on Wednesday, November 18, she clicks the biggest, worst outlier in her entire county—the one sitting way off up and to the right—and the four-letter tag drops down: **MIRA**. And she clicks it open, and it's **MIRANDA**—her own name, her father's companies, several loans stacked one under another, and every single worker cut anyway!
+Look at where all of Randi's money comes from—the dark green Mercedes, the luxury boutique loafers and Vee's four-inch heels, the Hermès silk scarves, the single room in the top sorority house, the whole glittering armor she moved out of Kentucky at age nine to inhabit! Her father named his companies after her, took millions in forgiven pandemic payroll loans under *her name*, laid off the workers anyway, and lied to her face about it!
+And when the color drains out of Randi's face and she whispers *"Cheating bastards"*—ragged, unpracticed, aimed too near to be meant for strangers—Cassie can't see the company name on the canted screen and thinks Randi is just agreeing with her thesis:
+> *"That's the whole thing, right there," Cassie said... "One company, that size, everybody cut anyway. That's not the exception. That's just the one that's easy to see."*
 
-First: **Randi's real name is MIRANDA** ("the long formal version on the chapter paperwork of the name her parents had given her and then, with a sense of humor, shortened to something a person could stand to answer to" — Miranda / Randi / "horny" joke from Chapter 4!). And her father named his holding company—or his string of shell companies—**MIRANDA** after his daughter!
-Look at how this was set up:
-In Chapter 1, we learned Randi lived in Kentucky until she was nine and her mother lives on egg whites and tofu. Why did they leave Kentucky when she was nine, or where did all that dark-green Mercedes, Hermès scarf, boutique-loafer, white-columned sorority money come from? Her father owns "several businesses." And when Cassie—whose own dad got laid off in 2020!—proposes doing their exploratory data analysis project on PPP loan fraud, Randi steps right up to defend her father with total confidence:
-*"Her father had taken the loans — several businesses, several loans — and kept people on with them; that was the whole point of the money, that was what it had been for. She'd show it."*
-Randi genuinely believed her father! She pulled up her home county specifically to prove Cassie wrong and show that her father was the bright, honorable counterexample!
+I held my breath watching Randi take that direct hit from Cassie without blinking and close the record with a single keystroke.
+AND THEN LOOK AT WHAT VEE DOES.
+For forty-one chapters, Pace and Randi have been the ones watching Vee without Vee knowing she's being watched, managing the room for her, keeping secrets about her "for her own good."
+And here, in the glass room on the fourth floor, **Vee sees Randi naked in a way Randi has no idea she's been seen!**
+> *Randi didn't look at her. Randi had no idea she'd been looked at.*
+> *Vee looked a moment longer. Then she did the one useful thing there was, which was to give Randi somewhere to put her hands.*
 
-And instead, sitting way up and to the right, all alone in the white space as **the single worst PPP fraud outlier in the entire county**—tagged `MIRA` by Randi's own four-letter shorthand code—is **MIRANDA**. Her father's businesses took massive government payroll loans under *her name* and laid the workers off anyway.
-Look at Randi's reaction:
-*"Randi read it. Vee watched her do it — watched her eyes go down the short column once, fast, like a person reading a thing she already disbelieved, and then again from the top, slower, as if the second pass might turn up the line that took it back. It didn't."*
-*"'Cheating bastards,' Randi said. Low, to the screen. Two words, and nothing let out after them — no these, no those, no clause to fold the plural down into something a person could hold — just the two words set loose in the glass room."*
-She just found out in real time, on a government database in a fourth-floor library room, that the money she's living on—the Mercedes, the tuition, the boutique credit card, all of it—is dirty, and that her father lied to her face and used her own name (`MIRANDA`) on the companies that stole the money and cut the workers!
+My throat closed up reading that paragraph. Look at how Vee protects Randi: she doesn't gasp, she doesn't expose her to Cassie (who would have every right to be furious, given her own laid-off dad, and who already distrusts Randi from Chapter 32!), and she doesn't even force Randi to know that *Vee* saw it! She just quietly slides the laptop a few inches toward herself, takes over the logistics, hands Randi small, manageable decisions so Randi can get her color and her jokes back, and decides:
+> *that Randi had been dealt a rotten thing by a man she'd had the luck to be the daughter of — no hand in it, none of it earned — and that the kindest thing a friend could do was not make her carry it in front of anyone.*
 
-AND LOOK AT WHAT VEE DOES.
-For thirty-five chapters, we have watched Randi be the one a step ahead of Vee—Randi reading Vee's face, Randi steering Vee, Randi extracting Vee's secrets, Randi knowing everything while Vee knows nothing.
-And now, on Wednesday, November 18 ( literally the day after Tuesday morning when Randi wept over Vee's bathroom drawer and green panties!), **Vee sees Randi's deepest, rawest humiliation while Randi has no idea Vee saw it.**
-Look at how Vee protects her:
-1. Cassie is on the other side of Vee and can't see the `MIRANDA` record on Randi's canted screen—Cassie thinks *"Cheating bastards"* is Randi agreeing with her about a random company! And when Cassie says, *"One company, that size, everybody cut anyway. That's not the exception. That's just the one that's easy to see,"* Cassie has no idea she's twisting a knife straight into Randi's chest about Randi's own father!
-2. And Vee—who loves them both, sitting in the middle seat between the laid-off father on her right and the fraudulent loans on her left—doesn't gasp, doesn't ask, doesn't expose Randi to Cassie, and doesn't even let Randi know that she saw the name `MIRANDA` on the screen!
-*"Vee looked a moment longer. Then she did the one useful thing there was, which was to give Randi somewhere to put her hands. 'Okay,' she said, and slid the laptop a few inches toward herself, and started in on the write-up... She kept Randi in it. She asked Randi the things Randi could answer. She didn't look back at the point, and she didn't say the name, and she didn't tell Randi, then or after, what she'd seen."*
+Think about the unbearable dramatic irony of that!
+Yesterday morning (Tuesday, Nov 17), Randi stood in Pace's bathroom and bedroom discovering that Vee has replaced her in the top drawer and in Pace's secret keepsakes, and rode Pace in tears with Vee's panties crushed against his chest.
+And today (Wednesday, Nov 18), while Randi is already raw from Tuesday morning, Randi finds out her own father is a fraud who used her name (*Miranda*) to steal pandemic money and fire workers—and **Vee silently shields Randi's pride and keeps Randi's secret without ever asking for credit!**
+Wait: also, look at the title (**The Outlier**, calling back to the Chapter 31 lecture about the two kinds of outliers!) and that final sentence:
+> *Behind them, on the closed laptop, the point went back to being one among a hundred thousand — the biggest one, off on its own in the white, easy to see if you knew to look for it, invisible if you didn't.*
 
-My heart actually swelled reading that. Remember in Chapter 10 when Pace picked up Vee's cherry pit on the mountain and put his own pit beside it without looking at her so she wouldn't have to carry the shame in front of him? Vee just did the exact same thing for Randi! Without any calculation, without keeping it as leverage, purely out of love and grace: *"that the kindest thing a friend could do was not make her carry it in front of anyone."*
+Just like Randi and Pace's relationship! Easy to see if you know to look for it, invisible if you don't! And now Vee is carrying a secret about Randi (*Miranda*) that neither Randi nor Pace knows Vee has seen!
 
-And think about what this does to the whole triangle right before Thanksgiving break!
-1. Yesterday morning (Tuesday, Nov 17), Randi had her heart broken in Pace's bathroom and bedroom drawers.
-2. Today (Wednesday, Nov 18), Randi just found out her father is a "cheating bastard" who committed massive PPP fraud under her name (`MIRANDA`), and in a few days she has to go *home* to her parents for Thanksgiving!
-3. And for the very first time in the book, **Vee is keeping a secret for Randi that Randi doesn't know Vee knows.**
-
-Where is Randi going to go tonight after finding out her father is a fraud?! Straight to Pace's house?! Or is she going to spiral even harder now that both Pace's house (where Vee has the top drawer) and her own family home/money have just collapsed under her feet in the same forty-eight hours?! I have to read the next chapter immediately!
-
-GATE 36 — The Outlier
+GATE 42 — The Outlier
 DECISION: CONTINUE
-CAPTURE: 10
-NEXT: 10
+CAPTURE: 9
+NEXT: 9
 HEAT: 0
 ROMANCE: 1
 ALMOST-STOPPED: none
-WHY: Even with zero heat, watching Randi pull up her home county to defend her father only to discover in real time that his company (`MIRANDA`) is the single biggest PPP-fraud outlier on the graph—and watching Vee quietly shield her from Cassie and never let on that she saw Randi's name on the screen—was a breathtaking reversal of who sees whom.
+WHY: Watching Randi click the worst PPP outlier in her home county and discover her father's companies—named *MIRANDA* after her—took the money and cut the workers anyway was a brutal gut-punch. And watching Vee catch the whole thing on the canted screen and silently shield Randi from both Cassie and the shame of being seen ("Randi had no idea she'd been looked at") flips the series' gaze in the most moving way.
 
 LEDGER
-+ LOVE: Vee seeing `MIRANDA` on the worst PPP-fraud outlier in the county, hearing Randi's ragged "Cheating bastards," and immediately sliding the laptop over to give Randi busywork so Cassie never finds out and Randi never knows she was seen.
-+ LOVE: The structural perfection of the three of them in the cold lecture hall—Vee in the middle seat loving them both, flanked by Cassie's laid-off father on her right and Randi's fraudulent PPP loans on her left.
-+ FEAR: Randi just lost her footing in both halves of her life inside forty-eight hours—finding Vee's bathroom drawer and kept panties at Pace's on Tuesday morning, and discovering on Wednesday afternoon that her father committed massive payroll fraud under her own name (`MIRANDA`) right before she has to go home for Thanksgiving.
++ LOVE: The reversal of the book's gaze in the glass study room — Vee seeing Randi's most humiliating family secret (*MIRANDA*) while "Randi had no idea she'd been looked at," and quietly sliding the laptop over to give Randi busywork and shield her from Cassie without ever letting on that she saw.
++ LOVE: Cassie's flat, no-handle delivery of *"My dad got laid off in 2020"* and *"You do the smart part"* — zero self-pity, zero academic insecurity, just pure grounded character.
++ SUSPICION: Now that Vee knows Randi's full name (*Miranda*) is attached to the biggest PPP fraud outlier in Randi's home county—and that Randi's family wealth comes from her father's shell companies—that data point ("easy to see if you knew to look for it") is sitting on the closed laptop waiting to resurface if Cassie ever looks closer at the county samples.

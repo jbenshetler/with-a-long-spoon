@@ -1,37 +1,46 @@
 # Cold read (grounded) — Made-Up
 
-*scene: scenes/made-up.md · model: claude-sonnet-5-5 · memory: consensus ck-ch020@25e475b3f436 + raw ch021..ch029 · reader-protocol: v3-grounded-checkpoint*
+*scene: scenes/made-up.md · model: claude-sonnet-5-5 · memory: consensus ck-ch030@efec51883720 + raw ch031..ch033 · reader-protocol: v3-grounded-checkpoint*
 
 ## Reader reaction
 
-The chapter felt like a held breath. It's the warmest I've felt toward Vee in a while. She's doing something for herself, and she isn't bracing against anyone.
+Honestly, I loved the first two-thirds of this. Then the middle of the chapter made my stomach drop in a way I didn't expect.
 
-**Vee** is the whole chapter, and I'm with her. Halloween is her excuse, "Tonight they're costumes", but the real thing is that she stages her own reveal. The dress was built for a stage and a murmur and then nobody who made it saw it. So she gives him the walk the room got. "You missed the debut. This is the walk the room got." That line made me melt. She isn't being fed, dressed or coached this time. She chooses the order, the heels, the pause, and she puts her hand out flat to stop him standing. That's her first real authorship in the book. The blush "went down and down, and she did not cover one inch of it" is the opposite of the induction scene, where she hid the slit with her hand at her hip.
+**Vee** is at her most delightful here. She's brave and playful, and she's the one steering. "Get your wine and go to the den. Wait for me in the recliner." She's wearing his boots, too big, like a kid playing dress-up. She carries the dress in "like something sleeping." The detail I liked best is that she hangs the dress up "properly, seams squared on the hanger, a thing somebody's hands were in." She respects his work even in the middle of a striptease. **Pace** is ideal in this scene. He's told to stay put and he does. "His hand came partway up and he put it away again, and the putting-away cost him something she could see." The restraint is what works on me. I also believe "let the looking be the touch." The consent is easy to trust because she's directing and he's choosing to be directed.
 
-**Pace** is quiet and good on the page. "His hand came partway up and he put it away again, and the putting-away cost him something she could see." His answer, "The other is for the world. This is just for me", is lovely and also slightly possessive. It lands warm, and I let it. He still asks nothing. I trust him here, more than I did when he was running a bet in the previous chapter.
+The swoon is real. The second costume landed hardest: the pink going "down to where the mirror gave out," "knowing that, and going anyway, was the entire costume." That's shame turned into offering, and it's what this book does best. His answer, "The other is for the world. This is just for me," is a little too well-turned, but it still got me.
 
-**Erotic charge** is real but slow and mostly seen. It peaks in the second hallway, where she walks ten steps in heels and nothing else with "the house's warmth moving over every part of her at once." The heat comes from looking and restraint, and I felt it. It stays clean and consenting, and she's the engine. The first costume is nearly as charged as the second. It slackens a little in the setup, with a lot of dress logistics: when the bag was zipped, where the heels sat, "after, and only after, her bet was paid."
+Now the unease, which the page has earned. Vee quotes "the way this dress hugs my tits... makes me wish I was a dress" back at Pace, and she believes he wrote it. I know he didn't. Randi did, from his phone. She reads his face going still as a man "who'd written that alone in the dark with her picture in one hand." But I only know that's her reading. Is he flustered, or lost? He says nothing and she's gone before he can. The narration decides for her ("she'd made him shy"), and it made me wince. I think the bill for this arrives later, though I can't say when. It's also painful that she's decided never to make him look at the thread, to keep the exchange "forever" and not press him. She's being tender about something that isn't his. Randi's theft is now living inside the sweetest scene they've had. I can't tell whether he'll catch it, cover it, or confess. I'm holding that open.
 
-**Friction.** The stage-managing sentence "He didn't ask, and she loved that he didn't pry" feels like the narration reassuring me. "A man being handed something and taking his time about the taking" is a bit pat. I also noticed what's absent. Randi is nowhere in this night, and the heels "Randi had knelt to buckle" are the only trace of her. They're the pivot of the costume, Randi's choice completing the thing for Pace. Vee doesn't notice the irony and the page doesn't underline it. I felt a small chill. I'm not calling it suspicion, just that she's performing for Pace in objects Randi chose. The "made-up" of it, a costume built to be looked at, has an edge I can't name yet.
+**Randi** is offstage but everywhere: the heels she knelt to buckle, the shoes she paid for, the text in her voice. Vee is performing for Pace in a dress Randi paid for, and in words Randi wrote. The scene's erotic loop runs through three people and only two are in the room. I find that very hot and a little sick, in a good way.
 
-**Trust and suspicion.** I don't suspect Pace or Vee in this chapter. The unease is only structural. I know things Vee doesn't about Randi and Pace, and this tenderness sits on top of that. The page hasn't added anything new to it tonight.
+**Friction:** a few sentences are overbuilt. "Half a plan, and it got ahead of her" and "the dear black straps" are fussy. The line about the dress having "settled that question a long time ago" is clunky. The opening paragraph on Halloween is pleasant but slow.
 
-**Titles.** "Made-Up" fits the chapter and doubles. She puts on makeup, makes up costumes, and the dress was made for her. It also means invented, pretend, and that gets quietly sharper. Is the night's honesty also a costume? "Which do you like better?" in a chapter called Made-Up makes her a little unsure which one is the real her. *With a Long Spoon* and *A Warm Reception* both read differently now. The reception is warm indeed, but the spoon implies you shouldn't sup with something. I'm following that thread, and the warmth makes me more wary of it, not less. The tagline isn't in my packet, so I can't weigh it.
+**Titles:** "Made-Up" works two ways. It's the makeup she puts on, and it's the made-up author of that text. The second meaning recolored the chapter for me, since it's an invented voice she's taking at face value. The volume, "A Warm Reception," and the series, "With a Long Spoon," ring ironically: a warm welcome, and the old warning about supping with the devil. I read that now as a hint that something sits at this table that Vee hasn't spotted. There's no tagline in my packet.
 
-**Expect and want.** I want him to finally touch her, and I expect the chapter to go there. A guess: Randi surfaces soon, and Vee's confidence will be tested by learning who has been shaping it.
+**Next:** I dread the moment Pace says "I didn't write that." I want to keep reading to see it. Guess from here: that's coming soon.
 
-**Cast present (in person):** Vee, Pace. **Mentioned only:** Randi (the heels), Cassie (not on page), the induction crowd.
+**Cast present (in person):** Vee, Pace
+**Mentioned only:** Randi, Cassie (implicitly), the induction crowd
 
-**Heat:** 2 — sustained display and held-back wanting, doing real work, though no touch yet.
+**Heat:** 2 — a slow, consent-led reveal. Sustained charge from his restraint and her choosing, and the nude walk peaks it.
 
-**Romance:** 2 — clear tenderness and trust, "this is just for me".
+**Romance:** 2 — real tenderness and play, and "just for me." It's undercut by the false-authorship irony.
 
-**Motifs & images:** The burgundy dress and the slit (repeat, ch19 and Induction). The cognac and black strappy heels (repeat, Randi's choice). The blush "down and down" (repeat). Pace staying seated at her command (new). The hall walk as a stage (new). The scarf is absent. The dish-soaking kitchen returns as the setting (repeat from the Sunday). The "Take your time" and music (Bonnie Raitt) are new. The unnamed bag, brought for the dress rather than the night, echoes her earlier resolve to "start bringing a bag."
+**Motifs & images:**
+- Repeat: the dress and its slit (ch21, ch25).
+- Repeat: Randi's heels, the black straps (ch22).
+- Repeat: heels left on (ch30).
+- Repeat: the "wish I was a dress" text (ch26), now surfacing in person.
+- Repeat: the warm house.
+- Repeat: Pace's hands as maker.
+- First: Halloween, costume as permitted self-presentation.
+- First: Bonnie Raitt, "Thing Called Love."
 
-**Symbolism:** The two costumes, "world" and "me", are invited by the page. The dress is the public self and the bare heels are the private one. The hall as a runway also reads that way.
+**Symbolism:** Costume and "made-up" as a license to be seen. The unanswered text thread reads as a buried charge.
 
-**Characterization:** Vee deepens and gains agency. Pace stays consistent and restrained, if a little too perfect. Randi is thin by absence.
+**Characterization:** Vee deepens into a confident, playful, directing woman. Pace stays steady and thin, and his interior is withheld. Randi is present only as residue.
 
-**Pace — within the chapter:** A slow, deliberate build that earns its length. The setup is a little over-logistical.
+**Pace — within the chapter:** The opening is a bit slow. The second half builds nicely and earns its length.
 
-**Pace — chapter to chapter:** A soft landing after the Induction and the spanking chapter's intensity. It's a calm, warm plateau after a run of escalations, and I'm happy to rest here, but I'd feel a lull if the next chapter did the same.
+**Pace — chapter to chapter:** Momentum is up after the unsettled Cassie and Randi chapters. A warm release, with a delayed fuse underneath.

@@ -1,49 +1,40 @@
 # Cold read (grounded) — Four
 
-*scene: scenes/four.md · model: claude-sonnet-5-5 · memory: consensus ck-ch030@8bba688dbb25 + raw ch031..ch034 · reader-protocol: v3-grounded-checkpoint*
+*scene: scenes/four.md · model: claude-sonnet-5-5 · memory: consensus ck-ch040@d6dc12de7d29 (no window) · reader-protocol: v3-grounded-checkpoint*
 
 ## Reader reaction
 
-Pace has felt like the book's careful man. This chapter showed me what he doesn't see, or won't, and I was swept up and uneasy together.
+Randi is the one I feel most for, and that has moved. The morning scene hit me hardest. She comes out of the bedroom with Vee's green satin balled in her fist, with "her eyes very bright, gone liquid." She doesn't speak. She puts his hand between her legs and refuses to give him anything to do. She rides him with her eyes on the wall and keeps the shirt on, because "to get it off she would have had to open her hand." Then she makes a sound he's never heard from her, "high and thin," and cries. "It's hormones." That ached. She's holding Vee's underwear in a body that wants Vee, and she tells him it's hormones. I believed the grief completely. I don't think it's the grief Pace guesses, which is that he keeps something of Vee's and she keeps nothing of his. I only half buy that reading, and he accepts it too easily. "He let it be hormones" is a tender line and a blind one.
 
-**Felt read**
+Pace is still generous and still not seeing her. His consent check is sincere: "She consents — every time — or I'm done." But he says "You don't have to do it for me" so kindly that it undoes her. His kindness keeps cornering her, and he calls it care. He keeps the panties in the second drawer and squares them under the undershirts. He also keeps leading her toward saying the thing, "Do you like it?", while treating "I'm doing it for you" as an answer. And then "God, I want her" slips out, and "For us. When she's ready." I felt the slip land. He heard it too and let it ride. I don't trust his composure at the end, with the little house-settling excuse for Vee's drawer: "doors that had shut true in August stood off their latches now." He's explaining things away as gently as she is.
 
-This is Pace's POV, and the chapter belongs to Randi. I was with her the whole way. She narrates Vee into the room: the wet hair, the steel cup, "still full of your come." She makes Pace hard with it. Then she puts herself on her knees at the couch rail, face turned from him, and tells him about the goodbye kiss while he takes her from behind. The mirror gives him her face the whole time, and that detail does real work. The slowing-down questions ("Do you like it?" / "I didn't ask who it was for") are the hottest thing I've read in a while. The wanting is plainly on the page and she keeps swearing it's work. "I'm doing the work," she says, and comes on that line. I'd call it a swoon, and a little heartbreaking. "God, I want her" slipped out into the wood, and her scramble after it ("For us. When she's ready") is the book's central crack made audible.
+The heat is real and it peaks on the couch. Randi kneeling at the rail, telling him about hugging Vee, "her hair in my face, she runs so warm," while he moves in her and asks "Does she want it?" It works because her voice breaks on the confession: "And then I kiss her mouth," and the clench comes on the word. "It looks good wet" made me grin. It goes a bit slack for me in the middle, with the pinch-and-pinch rhythm and the tally of three, then four. The morning scene burns hotter for me because nothing is said in it.
 
-Randi hurt me more than anyone. The morning scene is the quiet peak. She comes back with Vee's green panties in her fist, kisses him hard, and puts his hand where he's never been allowed. She won't let him do anything and won't take off the shirt ("she would have had to open her hand"). Then she cries. "It's hormones." That is the first time she has let her wanting for Vee run through her own body with the lights on, and she still can't name it. I believe Pace sees only part of it. His reading, that the grief is hers over not having something of Vee's to keep, is tender and probably wrong, or at least not the whole truth. I'd leave that open, and the page does too.
+Friction. "He did not add that he had taken his own time over every one of them" and the long lawn fantasy explain Pace's wanting a little more than I needed. The mirror that gives him her face "the entire time" is a bit convenient, though it's a lovely idea. I'm unsure about the shift from the checkpoint. I'd thought Randi had kept the kisses from Pace, and here she tells him about them in full detail. That makes me wonder how much she's performing for him, and it makes the Saturday detail ("The last half inch. She *took* it.") feel both true and delivered.
 
-Pace is more complicated for me now. "She consents — every time — or I'm done" is exactly the kind of thing a decent man says. Yet he is sitting on a plan Vee doesn't know about, and he keeps her "Saturdays" and her confidences as raw material. His one honest question, "Is she all right?", got brushed off. "Then I'll be careful with you" is sincere, and sincerity is what makes this hard to watch. He folds the panties into his drawer under the undershirts, squared, as Vee folded them. The last beat is the drawer: he pushes Vee's drawer shut with two fingers and blames the house settling. It's a tidy small image of Pace smoothing over a door that won't latch. I read it as a man not looking, and I'm not sure he's hiding anything.
+The title "Four" is oblique but it paid off quietly. It's the fourth climax he has "to work for," the fourth round in a day, and the day count of "more than three." It also sits under the breakdown, since three rounds were the plan and the morning one wasn't. It doesn't give anything away. The volume title "A Warm Reception" and the series title "With a Long Spoon" fit this house kept warm and these two people feeding on each other. The warmth now has something sour in it. There's no tagline in my packet. I take the long spoon as the distance Randi keeps and can't hold.
 
-Vee isn't here, only narrated, and she comes through vivid and loved. Randi telling Pace about Vee's pride, "she put her hands down in her lap like she was hiding something," made me tender toward her and uneasy for her. Vee thinks she's the one chosen. In the room that decides things, she's the subject of the conversation.
+Next I'm braced for Randi's tears to come out, or for Vee to find out something. I guess Randi will keep deflecting until a night she can't. I want her to say it plainly to someone, and I dread it going wrong for Vee.
 
-Friction: the opening reaches a little for plot recap ("September. Second week of term"). Pace's interior sentence about the lawn, "he had never once pointed at a woman he did not want," edges toward telling me what to think. One small thing: "the white oak under their weight" and "the white gold on her wrist… against the wood," the repeated wood-on-body motif, is nicely handled. I did stumble on "still full of your come" as Randi's line. It lands hot, but it's the rare line where she sounds written rather than spoken.
+**Cast present (in person):** Randi, Pace. Mentioned only: Vee, and at the edges Daphne's absence (none), plus the professor.
 
-Titles. "Four" reads as a count: the fourth time he comes, and "That's more than three." It reads too as four people and four weeks, and maybe the fourth thing, the panties. It's oblique, and I like it more for that. The book's title, *With a Long Spoon*, keeps pointing at supping with the devil, and this chapter makes Pace and Randi the ones holding the spoons. "A Warm Reception" has turned ironic: the warmth is real, and it is also the welcome. I have no tagline in the packet.
+**Heat:** 3 — The couch scene sustains it, with the confession breaking through her body and the kiss-tale as foreplay. The wordless morning ride adds charge through grief.
 
-Next: I want Randi to break and say it to someone, and I dread her saying it to Vee, in a booth, with Vee believing it's friendship. Guess from here: the threesome gets close, and it's Pace's morning drawer, not a fight, that matters.
-
-**Structured block**
-
-**Cast present (in person):** Pace, Randi. Mentioned only: Vee, Sheri (no), Daphne (no).
-
-**Heat:** 3 — The couch scene runs the wanting through Randi's recitation of the kiss and her denial. The morning ride, silent and wet, burns just as hard.
-
-**Romance:** 2 — Tenderness in the blanket, "Say something nice," and "I'll be careful with you." It's lopsided, since neither can say what they mean.
+**Romance:** 2 — "Say something nice to me," her holding his arm, and "Then I'll be careful with you." These are real intimacy with an unnamed ache under them.
 
 **Motifs & images:**
-- Repeat: the deadbolt at arrival and its draw-back at departure.
-- Repeat: the white-gold band at her wrist, against the wood.
-- Repeat: the blanket against her post-sex chill.
-- Repeat: Randi pulls his arm tighter and then tighter again.
-- Repeat: Vee's green panties, folded in thirds.
-- Repeat: Vee's drawer in the bathroom.
-- Repeat: Randi's untouched coffee.
-- First sighting: the mirror that gives Pace her face; the drawer standing off its latch.
+- Repeat: the deadbolt; the white-gold band on her wrist, here sounding against the wood.
+- Repeat: Vee's green satin, from ch17, folded in thirds and kept in the second drawer.
+- Repeat: "She took it" and the last half-inch kiss, from ch39. The tug of Vee's bathroom drawer, from ch38.
+- Repeat: she pulls his arm tighter, "then tighter again."
+- Repeat: the blanket against the chill.
+- Repeat: Pace's eggs ruined while he's led off.
+- First: the framed mirror giving him her face. The tea-coloured silk of Randi's dark red slip.
 
-**Symbolism:** The mirror shows what she hides from him, and he sees it and misreads it. The doors "off their latches" as autumn cold comes in could stand for the arrangement coming loose, and the page invites it. The panties in the bottom drawer are Vee kept like a trophy.
+**Symbolism:** The green panties become the thing Randi can't put down or say. The door standing off its latch hints that something won't close. The drawer pushed shut with two fingers reads as Pace smoothing over.
 
-**Characterization:** Randi deepened most, since her want for Vee nearly shows. Pace is consistent: caring, partial in his sight. Vee is seen only through others and reads as vivid.
+**Characterization:** Randi deepens most, since the performer's cracks show in her body and not her voice. Pace is consistent: caring, a little complicit. Vee is only reported and so stays vivid but secondhand.
 
-**Pace — within the chapter:** The couch scene earns its length. The morning half is shorter and sharper. The opening recap sags a bit.
+**Pace — within the chapter:** The couch scene is long, but the pace earns it. The morning section is tighter and better.
 
-**Pace — chapter to chapter:** After three Vee chapters, this one is a pivot that shows the other side of the arrangement. It's a relief in structure and it raises the stakes.
+**Pace — chapter to chapter:** Building. It's a quieter inward turn after the swimming and the friend-talk of ch40.

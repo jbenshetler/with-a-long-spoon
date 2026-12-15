@@ -1,31 +1,50 @@
 # Cold read (grounded) — Colors
 
-*scene: scenes/colors.md · model: claude-sonnet-5-5 · memory: consensus ck-ch010@df70213441fd + raw ch011..ch019 · reader-protocol: v3-grounded-checkpoint*
+*scene: scenes/colors.md · model: claude-sonnet-5-5 · memory: consensus ck-ch010@776c1ae3b877 + raw ch011..ch019 · reader-protocol: v3-grounded-checkpoint*
 
 ## Reader reaction
 
 **Felt read**
 
-This is the hottest chapter in a while, and the first one where Randi sets the terms. Her walk into Pace's office in heels, matched down to the beret, is a woman choosing to be seen after Sunday's silence. The "story about a sorority girl" routine made me grin. Stephen's chair creaking and then stopping, and his fast typing on a dead screen, were funny and charged. I loved Pace answering in the same code ("a sword of Damocles… cause her some pain. Before the climax"). Her little finger lying along his, and her hand crossing her own nipple "the way a woman's goes to a necklace", is real public-private heat.
+This chapter is a game, and it worked on me. Randi walks into Pace's office in a beret, houndstooth and stockings, and plays a stranger "stuck on a story" in front of Stephen. Every line is double. "The heroine's ass is on the line." "Most scenes just want a little restraint." "Bear down on it tonight." Stephen's chair creaking and then stopping, and his typing on a dead screen, made it funny and hot at once. Her little finger lying along Pace's for the whole length is the best touch. I enjoyed her here more than I have in a while. She's playful, performing for an audience, and it almost reads as joy.
 
-The bedroom scene works because it's a game with rules, and both of them are in it. Pace asks, "Only if you want to," and she says "Please." He explains the buckle. He builds her safeword system. "Brooke stops everything" is a good line, because the name carries the sorority house she's afraid of. The wax trail is the best sensory writing here: the drop going from clear to milky to a "white coin", the pink ring, the nipple that "seemed to tremble". Peeling each coin off afterward in the order it went on is aftercare that turned me on and moved me.
+After Sunday's cold, hard, eyes-shut sex, this reads as repair, or as Randi choosing to be bright. It's also controlled. She planned the outfit down to the beret matching her eyes. I can't tell whether this is her coming back to him or her steering again.
 
-What unsettled me is that all of it runs through Vee. Randi narrates "the redhead" while he drips wax. "She just puts them on her." "In mine, she'd ask for it." "Since when?" He has no answer, and I felt that silence. The best line is when she slips and says "I… *She.*" And when he says "he knew exactly what color the redhead's were," I felt the triangle tighten. He's keeping what he saw and touched, and she's feeding on what she's given.
+The bedroom scene is the hottest thing in a while. The cuffs are made by hand, and the safeword shifts to "Yellow. Brooke" because "your story's too full of" red. The wax drops land one by one while she narrates the seduction of Vee, and Pace asks "Does she ask?" The slips are what burn. "I'd kiss her until she couldn't—" "*I?*" "*She.*" And "Not just tonight." Pace turns Vee's body into an inventory he knows ("He knew exactly what color the redhead's were"). That landed as erotic and as a violation at once, and I felt both. Her "The sorority girl isn't acting" is the most naked line she's given him. He answers "So she means it," and he still doesn't push toward what it means for her. He told Randi in the last chapters that Vee chooses every step. Yet here he is, lit up by Vee's body in pieces, with the dress waiting on the porch.
 
-The porch scene is the one that got under my skin. Randi, cold and naked in a towel, uncovers the unfinished dress and fantasizes about Vee. She masturbates on the pedestal, drags a silk offcut across her sore nipple, and bites the towel. Then she wipes her wet fingers along the strip and hides it inside the bodice. That's the strangest, most possessive thing she's done. It's a mark left where Vee will wear it, and Vee doesn't know. It's erotic and invasive in the same breath, and I couldn't look away. It made the "leave no trace" idea from the hike curdle. I don't read it as simple malice. It's longing with nowhere to go, but it is a violation, and the book doesn't flinch. I feel more for her than for Pace right now. He keeps misreading her: "he found he was very pleased… with himself." His belief that Sunday was just Friday-sting feels naive.
+The final section is the one that got under my skin. Randi, alone and cold on the porch, uses the silk offcut, and she gets herself off imagining Vee in the dress. Then she hides the strip inside the bodice, between the silk and the lining, wet with her. That is eerie and a little sad. It's a secret placed against Vee's body, in a dress Vee will wear to an honor-society induction. Randi isn't there for that induction, and Vee asked her to be. The act feels like a claim she can only make in secret. I'm unsettled, and I think the page earned it. It's intimate and trespassing at once. Pace doesn't know, and neither does Vee.
 
-Friction: Pace's POV lingers a little too proudly on his own restraint. The "Colors" motif (blue beret, blue toenails, burgundy, "wine-dark") is slightly insistent, and the dialogue puns ("bear down", "whipped into shape") run long. The 2.5-page sex scene stays hot, though.
+I feel real tenderness toward Randi's loneliness, since she's the one in the cold. I'm warier of her too. Pace is warm and attentive in the aftercare ("he told her about her nerve"), but he's still withholding things from both women. I don't hate him. I'm just watching the gap between what he knows and what he says.
 
-**Titles:** "Colors" first reads as the outfit matching, then widens to Vee's burgundy and plum, the blue toenails like "something under water", and the white-and-pink wax. It's a bit literal, but it works. The book's title, *With a Long Spoon*, suggests supping with the devil at a safe distance, and the series line *A Polite Invitation* suggests courtesy as the trap. I can't say who the devil is. This chapter lets either of them be. There's no tagline in my packet.
+Friction: the "writing a story" conceit is carried a little long, and Stephen is a bit cartoonish. The pun density ("whipped into shape") skates close to winking. Still, it's charming, and the sudden dropped "I" does real work.
 
-**Next:** I want to see the dress on Vee, and whether the strip is ever found. I dread that Randi's pain gets used up. I'd guess the oyster lining is part of a plan.
+**Titles.** "Colors" sits obliquely over this chapter. It points to the houndstooth and beret matched to her eyes, the blue toenails under the stocking, burgundy running into plum, and the oyster lining. Maybe it also points to what she hides inside the dress. The volume title, "A Polite Invitation," and the series title "With a Long Spoon" keep promising manners over appetite. "Polite" suits the office scene. The long-spoon idea, supping with something you shouldn't get close to, feels more apt than comfortable. There is no tagline in my packet.
 
-**Cast present (in person):** Pace, Randi, Stephen (office scene only)
-**Mentioned only:** Vee, Brooke (as safeword), Kinsey? no. Only Vee and Brooke.
-**Heat:** 3 — public office tease, wax play, and the solitary porch scene all burn on sustained wanting.
-**Romance:** 2 — the aftercare tenderness is real, but the closeness is triangulated through Vee.
-**Motifs & images:** Repeats include Randi's shivering chill after sex and the blanket, the cashmere blanket, the white-gold wrist band, the unfinished burgundy dress and its hidden oyster lining, and the toy-box and bench-as-furniture-that-hides (a walnut box). Also a repeat is "Tell me", which she says here only through the story. First sightings are the wax coins, the blue beret and toenails, and the silk strip hidden in the bodice. Also Pace's own wax on his wrist, the candelabra "romantic candlelight", and "Brooke" as the safeword.
-**Symbolism:** The hidden silk strip stands for Randi's wanting made secret and worn on Vee's body. The wax marks stand for impressions left without consent.
-**Characterization:** Randi deepens and wins the chapter. Her slips ("*I.*" "*She.*") reveal her. Pace is consistent, kind, and blind. Stephen is a funny minor figure.
-**Pace — within the chapter:** Briskly paced and earned in the office. The wax scene is slightly long but sustained. The porch scene is short and strong.
-**Pace — chapter to chapter:** Momentum returns after the sag of the Sunday dinner, and the shift to Randi's initiative feels like a turn.
+**Next.** I dread Friday and the dress being worn with her mark inside it. I want to see whether Randi can say "I" aloud. Guess from here: the strip comes out badly.
+
+**Cast present (in person):** Pace, Randi, Stephen (office scene). Mentioned only: Vee, Brooke, Daphne no. Vee appears only in Randi's fantasy.
+
+**Heat:** 3 — sustained charge from the double-talk in the office through the wax scene to Randi's solitary porch climax.
+
+**Romance:** 1 — warm aftercare and flirtation, but the bond reads as strained and the wanting is aimed at Vee.
+
+**Motifs & images:**
+- Repeat: "He's hard to say no to" (ch2, ch3).
+- Repeat: the deadbolt and the chill and blanket after sex.
+- Repeat: Randi's cold hands.
+- Repeat: the bench (her panties land on top of it).
+- Repeat: the toy box.
+- Repeat: Randi's "Tell me" and the white-gold band at her wrist.
+- Repeat: Vee's burgundy silk.
+- Repeat: tip of tongue showing when Vee concentrates.
+- Repeat: Kentucky in Randi's "me."
+- First: the safeword "Yellow. Brooke," the beret, wax coins, the Euler-style "friction."
+- First: Randi's hidden strip of silk.
+
+**Symbolism:** The silk strip hidden in the bodice reads as Randi's secret self lodged inside the thing Vee will wear. Wax coins on skin read as marks of ownership that peel away whole. "Brooke stops everything" reads as the social mask as a brake.
+
+**Characterization:** Randi deepened a lot, playful, then slipping on "I," then alone. Pace stayed steady but is increasingly opaque. Stephen is thin comic relief. Vee is absent but vivid through others' eyes.
+
+**Pace — within the chapter:** The office scene is tight and funny. The bedroom scene is long but earns it. The porch scene is the strongest and quietest. The ending, with the cold bed, lands.
+
+**Pace — chapter to chapter:** After the sagging chill of "Portion," this rebounds strongly. It's a deliberate reversal and it builds momentum toward Friday and the induction.

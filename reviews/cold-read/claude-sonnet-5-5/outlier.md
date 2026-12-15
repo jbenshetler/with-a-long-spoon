@@ -1,46 +1,37 @@
 # Cold read (grounded) — The Outlier
 
-*scene: scenes/outlier.md · model: claude-sonnet-5-5 · memory: consensus ck-ch030@8bba688dbb25 + raw ch031..ch035 · reader-protocol: v3-grounded-checkpoint*
+*scene: scenes/outlier.md · model: claude-sonnet-5-5 · memory: consensus ck-ch040@d6dc12de7d29 + raw ch041..ch041 · reader-protocol: v3-grounded-checkpoint*
 
 ## Reader reaction
 
-The chapter sets up a classroom group project, and then the floor drops out. The first half is nearly domestic: Cassie flat and certain, Randi with her ease, Vee in the middle "loving them both." Then the point on the graph goes up and to the right, alone in the white, and the tag reads MIRA. I felt the room change before Vee did. The best moment is the withdrawal of motion: "Not a motion — the withdrawal of motion, the sudden absence of all the small unconscious movements a person makes just by sitting in a chair." It reads as hurt that has nowhere to go. "Cheating bastards," ragged and said for the first time, is the first time Randi has come off as a daughter rather than a performer. I felt for her sharply.
+Felt read
 
-Vee is the one I trust most here, and she moved me. She looks at the person, not the page. Her tact is a small act of love: she slides the laptop over and gives Randi "somewhere to put her hands." She decides not to say the name, "then or after." That decision is the chapter's hinge. Vee protects Randi by keeping a secret, and secrecy is what this whole book runs on. Her kind lie sits on top of the others. She also builds a kind story for Randi, "dealt a rotten thing by a man she'd had the luck to be the daughter of." That is the same move as her invented Swiss school. I can see her filling the gaps in Randi with mercy again, and I'm not sure that's safe.
+This is a cold, quiet chapter after the heat of Pace's couch, and it worked on me through dread. The library room scene is the best thing in it. Randi goes still: "the withdrawal of motion, the sudden absence of all the small unconscious movements a person makes just by sitting in a chair." I believed that completely. Then her "Cheating bastards" comes out "ragged, a thing being said for the first time." I felt for her, and I also felt the floor shift under what I thought I knew about her.
 
-Cassie is the quiet pivot. She can't see the screen, so she takes Randi's two words as agreement and pronounces proof. Her father was laid off, and she says it flat, "no handle left out." The irony is cruel and clean. Randi's family sits on the wrong side of Cassie's whole thesis, and neither of them knows. I feel more for Cassie too, and more worry about what happens when she finds out.
+Randi, to me, is a girl with a Kentucky past and a Swiss-school story, and she is ashamed of Pace's class. Now her father's company is the big outlier, named for her, and her whole bright "she'd show it" confidence collapses on the screen. Her own graph outed her. I can't tell yet whether the shame is about the money, the fraud, or being the daughter. It stays ajar, and I'm leaving it ajar. I also can't square "grown up inside the thing" with Kentucky. That gap is mine, and Vee doesn't see it.
 
-Randi's own fear lands hardest. The money behind her sorority life, the Mercedes, and the Rombauer without a glance at the menu is suddenly visible as something other people paid for. I read her as ashamed, not guilty. I still hold open how much she knew. Her "Her father had taken the loans… kept people on with them" was said with certainty. Her ragged reaction suggests she didn't know the numbers, or hadn't let herself.
+Vee moves me most here. She notices everything and gives Randi "somewhere to put her hands" by starting the write-up and never saying the name. It's tender and generous. It's also another secret she keeps for Randi, which is the shape of her whole autumn. I do wince at her conclusion: "a man she'd had the luck to be the daughter of — no hand in it, none of it earned." That is Vee excusing Randi, and it's too fast and too kind. She hasn't yet considered that Randi may have known what her father was. Cassie, with her laid-off father and "She said it like a fact she'd looked up," is wonderful and doesn't know she's sitting beside the proof. The irony is cruel and I liked it. Her certainty gets handed "the proof," misread. Their friendship is also showing again: the three of them in the middle seat, "the room had stepped somewhere she couldn't follow."
 
-Erotic charge: almost none, and that's right. After the heat of the last chapters (the brunch bathroom, the kitchen counter, the green panties), the cold lecture hall and clean data are a cold rinse. Nothing slack, just a different register. The only warmth is Vee's tenderness toward Randi, and it ached.
+Erotic charge: none, and I didn't miss it much. The chapter is tight and cold. The only warmth is Randi's head on Vee's shoulder, the "boy two rows down" murmur. After the last chapter's couch scene it reads as a hard cut into a different register.
 
-Friction: the exposition is a little heavy before the turn, and the project setup runs on a bit. "Randi had no idea she'd been looked at" and the closing image of the point "invisible if you didn't" know to look are slightly on the nose, though I liked the last line anyway. I also had a small snag at "Her father had taken the loans… Several businesses" against the earlier "Kentucky until she was nine." Kentucky and a wealthy father with several companies sit oddly together, and I'm holding that open.
+Friction: the lecture opening runs a little long on the professor's tire-pressure voice. The date jump is mildly disorienting. Nov 2 and Nov 18 sit after Nov 16–17, and I felt the backstep. "Outlier" was seeded earlier when the professor lectured on two kinds of outliers, so the payoff lands, but the chapter stays a half-step obvious. The last paragraph, "invisible if you didn't," underlines the point twice.
 
-The title lands. It was previewed in the lecture, where the professor said some outliers you can set aside "if you can account for them." Here the outlier is a person and a name, and Vee quietly sets her aside, accounting for her with kindness. It recolors the lecture. "The Outlier" is Randi, the point off alone in the white, and also the secret that carries forward. I'm not sure Vee's choice not to chase it counts as setting it aside. The series and volume titles, WITH A LONG SPOON and A WARM RECEPTION, feel apt. Who supped with the devil? Everyone is feeding someone, and a long spoon keeps distance. This chapter is the first time the distance is Vee's choice, and she uses it on Randi. No cover tagline was given.
+Titles: "The Outlier" is Randi's father's point, sitting alone "in the white." It also seems to point at Randi herself, the one off the line, and perhaps at Vee, set apart in her own way. It recolors the chapter and doesn't give much away. "With a Long Spoon" and "A Warm Reception" lean toward the idea of dining with something dangerous, and the warmth of Pace's house has felt like that. The long spoon now seems to apply to Randi's money too. No tagline is shown.
 
-What I want next: Vee's silence will matter. I expect (a guess from here) the name will come back at a worse moment, maybe through Cassie. I also want Randi to bring this to Pace, and want to see whether he sees it or only sees her body. I keep wanting someone to say a true thing aloud. I'm strongly pulled to keep reading.
+Next: I want to know whether Vee ever raises it, whether Randi's shame turns into control over Vee, and whether this changes how Randi hides herself with Pace. Guess from here: Randi will use the secret as leverage in her own head, and Vee will protect it too long.
 
-**Cast present (in person):** Vee, Randi, Cassie, and the professor, who is only lecturing. Mentioned only: Randi's father, Cassie's father, and the boy two rows down.
+**Cast present (in person):** Vee, Randi, Cassie, the professor. Mentioned only: Randi's father, Cassie's father, a boy two rows down.
 
-**Heat:** 0 — a cold, cerebral chapter; the only charge is Vee's protective tenderness.
+**Heat:** 0 — no wanting on the page. The only charge is a head on a shoulder.
 
-**Romance:** 1 — faint warmth: Vee shields Randi, and the three of them are close.
+**Romance:** 1 — Vee's protective tenderness toward Randi.
 
-**Motifs & images:**
-- The cold lecture hall and Vee in the middle seat with Randi on her left and Cassie on her right (repeat of the stats setup).
-- The outlier (repeat from the ch27 lecture; here it becomes a person).
-- The graph tag "MIRA" and the full name Miranda, first sighting of the full name.
-- Cassie holding nothing, and her father's layoff, first sighting.
-- Randi's stillness and breath "with work in it," echoing her earlier retreats.
-- Vee as a "ladle"/concealer: she withholds what she saw (repeat of her pattern of concealment).
+**Motifs & images:** Cold rooms and the cracked window (repeat, ch9 and ch32). The middle seat (repeat). Randi's hands needing a place (new). The "outlier" point (repeat from the ch31 lecture). The graph tag MIRA (first sighting).
 
-**Symbolism:**
-- The outlier point stands for Randi's hidden origin.
-- The data stands for what clean-looking prosperity hides.
-- The glass room with a latching door suggests a closed space where secrets are kept.
+**Symbolism:** The outlier alone in the white stands for what is visible only if you know to look.
 
-**Characterization:** Vee deepens most, with kindness and discretion at a cost. Cassie is consistent, flat and certain. Randi gets a first real crack in the polish, with a father and a source of money. Pace is absent.
+**Characterization:** Randi deepened sharply and her composure cracked. Vee is consistent: perceptive, loyal, self-erasing. Cassie is consistent and gets a good ironic beat. The professor is thin but functional.
 
-**Pace — within the chapter:** The setup is a touch long, but the turn is well-timed and short, and it earns its stillness.
+**Pace — within the chapter:** The setup is slightly long. The library reveal is well timed and earned its length.
 
-**Pace — chapter to chapter:** A deliberate change of register after a long run of erotic and domestic chapters. It's a sharp pivot into plot and class stakes, and it brings fresh tension.
+**Pace — chapter to chapter:** A sharp tonal shift from a heavy erotic chapter. It gives plot momentum, but the backward dates cost a little flow.

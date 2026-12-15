@@ -1,19 +1,17 @@
-#key 607d1a60d07d4fb5
-F: A2 B8 C4
-F: A3 B1 C1 D1
-F: A4 B1 C2
-F: A5 B6 D5
-F: A7 B2 D4
-F: A8 B9 D3
-F: A8 B7
-F: A10 B14
-F: A11 B4
-F: B5 C6 D7
-S: AS2 DS6
-S: AS3 CS4
-S: AS4 BS2 CS2 DS1
-S: AS5 CS3 DS3
-S: AS7 CS6
-S: AS8 CS7 DS5
-S: AS8 CS1
-S: CS5 DS4
+#key 8a7d056990509e2d
+F: A6 B4 C5 | Cassie is set up early as the one person who sees through Randi, but that insight is dropped and does not develop later.
+F: A7 B5 | Brooke and the sorority are set up as a threat to Randi but never act beyond scheduling meetings, so the threat never escalates.
+F: A3 B9 C2 | The Randi–Vee meals where Randi draws confessions out of Vee follow the same pattern each time, so the later ones become predictable.
+F: A11 D3 | Chapter 12 retells material the reader already has and holds up the story's forward movement.
+F: A2 C4 D6 | Pace decides to hide his relationship with Randi from Vee too easily, with too little inner struggle or later reflection.
+F: B10 D8 | Randi's visits to Pace's house repeat the same ritual details so often that they feel mechanical.
+F: A8 D2 | Randi's point of view is missing for most of the middle chapters, so the inner changes behind her actions are reported instead of shown.
+F: A5 B7 | The chapters just before the climax are slow and lose momentum.
+F: B8 C7 | Randi's absence from the climax is arranged by convenient plot devices instead of following naturally from the story.
+F: B2 C6 | The opening presents the book as Randi's story, while the question the volume finally resolves belongs to Vee.
+S: AS3 BS3 CS3 DS3 | Vee's change from shame about her body to choosing to be seen is built in steps and earns the climax.
+S: AS5 CS2 | Hunger and appetite work as a unifying metaphor across food, emotion and sex without being stated outright.
+S: BS2 CS5 | Dramatic irony runs through the book: the reader knows about the plan, so Vee's innocent scenes carry a second meaning.
+S: CS4 DS1 | The erotic scenes do structural work because each one shifts character, power or knowledge.
+S: CS1 DS6 | The ending resolves the volume's own question and also sets up a strong hook for the next book.
+S: BS4 DS4 | Randi's hidden inner life is shown through objects and physical details instead of being stated.

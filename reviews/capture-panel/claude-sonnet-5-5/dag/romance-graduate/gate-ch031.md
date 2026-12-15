@@ -1,35 +1,36 @@
-*capture-dag-v3-grounded · gate ch031 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 0f7a8e76dd34 · dated · memory grounded: facts ck-ch020@consensus (audited, 2 non-fact sentence(s) dropped, 1 trimmed) (stale) + raw ch021..ch026 · history ch001..ch026 · ledger no seed 1f1c147acee2 · 2026-11-06*
+*capture-dag-v3-grounded · gate ch031 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 7ff71c113ef0 · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) · history ch001..ch030 · ledger no seed 26f2a6637f58 · 2026-12-14*
 
-REACTION
+This chapter is the best of the last few, and it's the one I've been waiting for since chapter 15. Randi and Vee are alone in a closet-sized room with the door shut and a thing Vee can't name. The lecture opening is a bit much. "Two kinds of outlier, the one that carries forward" is the book leaning over to tell me what the weekend is. I got it, thanks. But the room earns its keep.
 
-Oh, this is a shorter, quieter chapter, but it's the best kind of quiet. It's heat with no clothes coming off.
+What got me is that Vee leads. Two fingers on Randi's wrist, "Walk me out?", and Cassie gets "see you in the room" to the side of her head. Cassie loses again, and it stings. Vee is towing Randi, and Randi plays along.
 
-The story-in-a-closet setup is great. Vee drags Randi to the practice room. She does it, not the other way round, and that reversal tells me everything. Then she tells the swat story, and halfway through she realizes she isn't telling it, she's doing it, with Randi's eyes on her. I held my breath at "a hot slow drop." Her nipples through the jersey and the arms crossed like she's cold: that's the charge, with nobody touching anyone.
+Then Randi gets her swat story. She doesn't ask what happened. She asks "Did you deserve it?" and Vee says yes, probably. Randi's whole face brightens, and I felt it go through her like a swallow of something warm. That's the cruelest question she's asked. Vee handed Randi's frame to herself without noticing. And "His hand was wet. You said he was doing dishes." That's Randi's hunger for the exact detail, and Vee's voice dropping lower as she gives it. She says "I'm sure he saw it," and that's the line I'm carrying. Pace saw her face, and now Randi knows he did.
 
-Randi is the one who reads as dangerous here. "So. Did you deserve it?" is a terrific, awful question, and Vee says yes before she hears herself. Then comes the "mouse that roars" story, over the knee, counting out loud, "it made me buck." It's an invented ex with the accent slipping again. I'm certain it's built to hand Vee a word for what happened, and it's also Randi aching for it. And I'm not sure Randi isn't also telling her own truth, since Pace is the one who found it in her. The "Kentucky vowels" slip is the "school abroad" lie cracking at the exact moment she's most naked.
+The "mouse that roars" story made me laugh and wince. Slight, soft-spoken, apologized to the furniture, over his knee, counting out loud. That's Pace, in front of Vee, as an ex. Randi is feeding Vee her own man's spanking as a bedtime story and calling it a past boyfriend. It's brazen and hot. It's also a real confession dressed as a lie, which is how Randi confesses everything. She's telling Vee "this is normal, this is welcome, you're allowed," and she's also telling the truth about herself. The vowel in "roars" with the little hill in it is the accent doing its thing, and Vee files it abroad again. I'm still delighted by that.
 
-Vee in the bathroom, hand on her knee, "not over a story," made me ache for her. She's refusing to say yes to it. The goodbye kiss and the arms that won't come down were the chapter's last turn. "She put it down to that." The book is telling me what she can't, and I'm for once fine with it.
+The heat is high. The nipples, the crossed arms, the "welcome," and Vee bolting to the bathroom. I loved that she put her hand flat on her knee and wouldn't. "To do that would be to say yes to it." She's holding the line against the thing Randi is plainly steering her toward.
 
-Sheer dread, too. Randi now knows what Pace did and what Vee's body did, and she's the one who handed Vee the permission. This triangle just tightened into a knot.
+Then Randi vanishes, the shoes with her, and leaves a note with a Lifesaver and a heart. "All better?" Vee puts it down to no sleep. I put it down to Randi not being able to sit in that room one more second. She's the one who ran, because she'd have crossed the line herself. The turned chair facing nobody is the best image in the chapter. I'm fearful for Vee, and I'm eager for Randi's side of that bolt.
 
-The outliers lecture is a bit pointed ("comes in through the part that carries forward"), but I'll allow it. Still no Randi head, and I'm past furious, I'm feral.
+Small gripe: the piano-closet "everybody used to…" bit is cute but a little wink-wink. It's minor.
 
-GATE 27 — The Practice Room
+GATE 31 — The Practice Room
 DECISION: CONTINUE
 CAPTURE: 9
 NEXT: 10
 HEAT: 3
 ROMANCE: 2
-ALMOST-STOPPED: "Outliers," he said. "Two kinds. You'll want the difference." (the lecture metaphor is a touch on the nose)
-WHY: Vee realizing she's re-enacting the swat for Randi, with her body answering and nobody touching anyone, is the both-and I read for. Randi's invented ex, her slipping accent and the unfinished "Have you ever—" have me desperate for what she does with all this.
+ALMOST-STOPPED: none. The nearest was the lecture slide speech: "The second kind comes in through the part that carries forward."
+WHY: Vee told Randi the kitchen scene and her body answered. Randi's "Did you deserve it?" and the mouse-that-roars story, which is plainly Pace as an "ex", are the sneakiest, hottest things she's done. Her vanishing with the shoes and a Lifesaver note has me racing to see how Randi tells Pace.
 
 LEDGER
-+ FEAR: Randi now holds Vee's secret hunger and is feeding it with her own stories, so the line between friend and hunter is gone
-+ LOVE: Vee refusing to touch herself "over a story," holding her own hand on her knee
-+ SUSPICION: The "mouse that roars" ex is invented, or it's Pace in disguise, and it is aimed at giving Vee a word for it
-+ SUSPICION: Randi's "Did you deserve it?" is steering Vee toward framing the swat as punishment, which sets up the bench
-+ WAITING: Vee finishing "Have you ever—", and Randi's head after this closet
-~ F6.3 DEEPENED: Randi's want leaks again in the practice room, in her stillness and the story she tells
-~ W18.4 DEEPENED: Nine chapters now without Randi's own head
-~ F26.3 DEEPENED: Randi now knows about the swat and what Vee's body did, and the hidden want is out with the wrong woman
-~ S26.5 SHIFTED: Randi's closet story is setting up the bench from her side, not just by accident
++ LOVE: "His hand was wet. You said he was doing dishes." Randi pulling the detail out of Vee, and Vee's voice dropping lower to give it.
++ FEAR: Vee said yes, "probably I deserved it," to Randi's frame. Randi is now shaping what the spanking means to her.
++ SUSPICION: The "mouse that roars" ex is Pace, told to Vee as a stranger. Randi is confessing through a lie, and she'll slip.
++ LOVE: The chair turned to face nobody, the Lifesaver and the "All better?" note. Randi ran because she couldn't stay.
++ GRUDGE: The outlier lecture explains the book's theme to me ("the part that carries forward"), and Cassie is brushed off again.
++ WAITING: What Randi tells Pace about the closet, and what she does with "I'm sure he saw it."
+~ S30.3 CONFIRMED: Vee left out the middle of it again and gave Randi only the swat.
+~ F30.4 DEEPENED: Vee said "I'm sure he saw it," so Randi now knows Pace saw her face, and she'll carry that to him.
+~ W30.5 ANSWERED: The brunch turned into a closet debrief on Monday, and the cognac shoes were handed back.
+~ S18.6 DEEPENED: The vowel in "roars" slipped again, and Vee still files it as abroad.

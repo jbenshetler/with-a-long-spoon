@@ -1,32 +1,36 @@
-*capture-dag-v3-grounded · gate ch052 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 341e22a2d5c4 · dated · memory grounded: facts ck-ch040@consensus (audited, 13 non-fact sentence(s) dropped, 5 trimmed) (stale) + raw ch041..ch045 · history ch001..ch045 · ledger no seed 0dc05ebeec12 · 2026-11-06*
+*capture-dag-v3-grounded · gate ch052 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha a500cae5480a · dated · memory grounded: facts ck-ch050@consensus (audited, 4 non-fact sentence(s) dropped, 0 trimmed) · history ch001..ch050 · ledger no seed 6b60b44d9897 · 2026-12-14*
 
 REACTION
 
-Well. She did it, and the book gave me the full explicit payoff. I've been waiting for heat since the Chili's chapters, and this is a lot of it.
+Oh, that's a brutal chapter, and I'm angry in the best way. Vee lands in Roanoke wrecked, walks to Randi's, and Randi (who knows exactly why Pace hasn't texted, who has Sheri's name and the whole shape of it) sits there and manages her. "That's a boy holding himself still so it won't show how much you got him." It's true, and she says it to send Vee back into his arms, and it also costs her. She's handing the girl she wants back to the man she shares her with, and she does it while Vee's knee presses her knee. The "I don't bite" made me grin and wince.
 
-The mirror scene is the best part. She picks the wrong bra by habit, then catches herself ("Pace is getting neither"). "Last thing, only thing" about the shoes is funny. Stopping herself on purpose and calling it powerful is exactly the interiority-plus-heat I came for. The coat soaked through the lining, and her deciding it means she's sure instead of ashamed, is a real change from the floozie voice.
+The coat-and-nothing-under-it plan is the thing. Randi leaves the sentence hanging so Vee finishes it herself, which is Randi's whole method, and Vee's mother's voice burns up her neck and then the other thing turns over. Hot, and I know whose script it is. The stilettos with the straps that hold nothing on: "Randi always knew the shoes." Yes, she does. Then Randi lying about the ball, "and we went up," and stopping. Vee reading it as discretion is perfect dramatic irony.
 
-The car scene is hot and dumb in the right way. The siren and the missing purse are a bit sitcom, though. I'd have trusted the drive without the cruiser.
+The kiss. Vee turns around at the door and kisses Randi, both hands on her face, and doesn't stop. Finally. After all those goodbye inches, Vee starts it. Then we get Randi's side: back of her hand to her mouth like she's fifteen, the stupid laugh. That's the best beat in a long time, and it's the first time Randi's been simply happy on the page.
 
-The doorstep is the payoff. "Vee, I l—" and she cuts him off. Oh, that stung. He was about to say it, I think, and she doesn't let him, because she's carrying the gesture instead of the word. The very thing she's been fighting for, and she steamrolls it. I'm furious and I love it. Nobody hears the sentence, and the chapter ends with pancakes, "I'm sorry," and "no room in her for wanting anything he hadn't given." That's the dread. The wall comes down for a minute and she lets the body answer in place of the word, and Randi scripted all of it. The door-open, jeans-around-the-knees sex is graceless, which is right.
+And Brooke. "You need to choose." The Lauren Pike mention. The warmth being the blade is exactly right, and the "composites" line shows she's been watching. Randi putting the cold empty mug back is a great ending. The jacket's cost is showing up.
 
-Grudges: the narration explains her feelings a lot again. And Randi's whole inner storm from last chapter is nowhere here. Brooke's ultimatum just sits. I'm also uneasy that he said sorry and nothing was settled. Cassie's "Hmm" is perfect.
+Gripes: the flight opening is long and repeats the break-misery I've had for three chapters, and the narration over-explains Vee's feelings again. But once Randi's room opens up, it moves. Heat is a simmer plus a real kiss. I'm racing to tonight's door, Pace opening it to a coat.
 
-GATE 46 — Nothing Underneath
+GATE 51 — My Friend Randi
 DECISION: CONTINUE
 CAPTURE: 9
-NEXT: 9
-HEAT: 3
+NEXT: 10
+HEAT: 2
 ROMANCE: 3
-ALMOST-STOPPED: "The cruiser swung out and went past her, fast, its lights shrinking up the road" (the siren gag felt like a sitcom beat)
-WHY: The mirror, the coat opening, and "Vee, I l—" cut off by her own gesture are the explicit heat and the ache together. But the word still went unsaid, and I want to see whether it comes back.
+ALMOST-STOPPED: "The cabin had been dark for hours and the drone had gotten down into her bones" — the long flight-and-drive opening, which rehashes the break misery.
+WHY: Vee finally kissing Randi first, then Randi's stunned, happy side of it, then Brooke's "You need to choose," is the turn I've waited on. Randi steering Vee back to Pace in a coat and stilettos is cruel and hot. I need the door.
 
 LEDGER
-+ FEAR: "Vee, I l—" was cut off, and the gesture buried the word again, so nothing is actually settled
-+ LOVE: The mirror scene, stopping herself on purpose and finding it powerful, and the "last thing, only thing" shoes joke
-+ LOVE: Pace on his knees with the pancakes, "I missed you so much," his voice cracking
-+ WAITING: Whether Pace gets to finish "I love you," and what Randi does with Brooke's ultimatum
-~ F45.1 DEEPENED: He opened the door and the coat did the talking; his silence swallowed nothing this time, because she never let him speak
-~ W45.5 ANSWERED: He took her in at once and cried, but the word is still unsaid
-~ F32.3 DEEPENED: She is again letting an act stand in for the word
-~ F11.1 FADED: that crack is long past, absorbed into the bigger triangle
++ LOVE: Vee turning back at the foyer door and kissing Randi with both hands on her face, and Randi's hand to her own mouth afterward.
++ LOVE: Randi's "I don't bite," and her sending Vee back to Pace with the stilettos and the coat while it costs her.
++ FEAR: Randi scripted another Vee-to-Pace arrival (coat, nothing under it, her shoes), and Pace has had no word from either of them in weeks; he'll be blindsided.
++ FEAR: Brooke's "You need to choose" and the Lauren Pike warning; the house is now openly watching, and Randi can't keep both.
++ SUSPICION: Randi's lie about the night in Gstaad ("and we went up") will surface, and Vee reading it as discretion won't last.
+~ F2.2 DEEPENED: Brooke has now said it to Randi's face, naming the kisses under the composites.
+~ F39.4 DEEPENED: The house has closed in; Brooke warns her directly.
+~ W49.5 ANSWERED: January arrived, and Vee went to Randi, not Pace, first.
+~ S49.3 SHIFTED: Vee again built Sheri as a blonde rival; Randi let her keep the picture.
+~ W50.4 SHIFTED: Randi reached Vee first, and she's sending her to Pace; Pace has still said nothing.
+~ F47.2 DEEPENED: Silence through the break, and Vee still believes there may be another woman.
+~ G48.5 FADED: Randi's feelings are now shown in action, not narrated.

@@ -1,34 +1,32 @@
-*capture-dag-v3-grounded · gate ch040 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 7836f8087b8a · dated · memory grounded: facts ck-ch030@consensus (audited, 3 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch037 · history ch001..ch037 · ledger no seed df2a5ae635e4 · 2026-12-09*
+*capture-dag-v3-grounded · gate ch040 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha a7767854789e · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch039 · history ch001..ch039 · ledger no seed 032e261517c7 · 2026-12-14*
 
-REACTION:
+REACTION
 
-Oh, my heart. This chapter was like a deep, aching breath of fresh air in the middle of a smoke-filled room.
+God, my heart just broke a little. After all the scorching, suffocating erotic tension and the toxic glamour of the last few chapters, falling back into the absolute mundanity of a college dorm on a Monday night felt like getting splashed with ice water.
 
-After the claustrophobic, five-alarm psychological pressure cooker of chapters 34 through 37—where Vee was practically vibrating between Randi's predatory velvet booth and Pace's masterfully curated bed—this sudden drop back into normal, scuffed-up college dorm life was devastatingly effective. The hot hallway smelling of scorchy microwave popcorn, the blue plastic laundry basket on the hip, Kayla crying her eyes out over the old couple in *Titanic*, Meg's dry teasing... it grounded Vee so powerfully in who she was before this whirlwind swallowed her whole.
+First of all, the popcorn smell in the hall. That whole scene in Meg’s room was so painfully, beautifully normal. Sweats, clogs, burnt microwave popcorn, watching *Titanic* for the third time, laughing until you can't breathe over lazy banter—it was the exact, uncurated girlhood that Vee has been completely starved of while playing grown-up inside Pace’s woods and Randi’s velvet booths. And seeing how fast she tried to perform for them—bragging about having to stay in bed, the *Alice in Wonderland* voices, trying to sound like the cosmopolitan girl with the older man—was so endearing, but also so telling.
 
-And that one line from Kayla. God. Kayla pointing a kernel of popcorn right at her:
-*“That’s your Pace face.”*
+And then Kayla, bless her whole chaotic heart, pointing that kernel right at her: *"That's your Pace face."*
 
-I stopped dead. Because Kayla doesn't know *anything*. Kayla has no idea about the pointing game, or the spanking bench, or the Hermès scarf, or the naked pinups. Kayla is just looking at her friend's open, glowing face and casually diagnosing the absolute truth: Vee looks at the thought of Randi with the exact same radiant, lovesick, hopelessly besotted light she reserves for Pace. That hit like a physical punch. Vee thinks she's just a girl with a really glamorous bestie, but everyone around her can see the reflection of the fire.
+I went completely cold. Kayla has no agenda, no manipulative game, no malice; she’s just an observant, crying college girl eating popcorn, and she clocked it instantly. Vee makes the exact same face when she talks about Randi as when she talks about her lover. Vee thinks she's just glowing over female friendship, but from the outside, she is wearing her infatuation for both of them plain as day.
 
-And the heartbreaking, sweet domesticity of what Vee chose to share with the girls! *“He reads to me... Last book was Alice in Wonderland. He even does voices.”* Peter doing voices for the Red Queen while Vee rests her head on his lap! It breaks me because it’s not manufactured; that tenderness is *real*. Pace genuinely cherishes her. But then Kayla going to sniff the flannel and saying, *"He smells kinda generic... clean, but nothing special,"* and Meg pointing out she just washed it... it felt like a tiny, symbolic warning shot. The real world doesn't smell the perfume of Pace's woods or Randi's citrus; to the outside world, she’s just an undergrad drifting away from her dorm, leaving her laundry and her friends behind.
+And then Meg pulling her aside in the doorway. Meg isn't Cassie—she’s not abrasive or fiercely interrogating—she’s just gentle, steady, and sharp. Asking the questions that strip away all the romantic haze: *Is everything okay? He hasn't said it? Do you want him to?*
 
-Meg telling her at the doorway—*"Smell popcorn. Knock"*—was so quiet and so generous. Her floor hasn't abandoned her, even though she's been a ghost on school nights.
+That quiet snag in Vee’s chest was devastating. The jacket copy literally warned us: *He gives her everything but a word for what they are.* Pace clears his top drawer, cooks her gourmet meals, buys scrunchies in bulk, and worships her body until she can't walk straight, but he has never once said the word *boyfriend*. He has never once defined what they are out in the daylight. And standing there in the doorway, clutching a laundry basket while the credits roll, Vee has to face the quiet, terrifying emptiness where his words should be.
 
-And that final beat in the dark, cold dorm room. Cassie asleep facing the wall. Vee stripping off her clothes to put his freshly washed flannel directly against her bare skin, feeling her nipples tighten against the soft cloth, breathing in the fabric softener, and realizing: *“his sleeping arm too heavy over her ribs, and she would never give it up.”*
+And slipping into that freshly washed flannel in the dark, cold room next to a sleeping Cassie—breathing in generic fabric softener instead of him, feeling the fabric brush her nipples, realizing she’s trying to summon a man out of washed cotton—was so lonely it hurt. She’s falling deeper and deeper into a life that has no label, no promise, and a foundation built entirely on secrets.
 
-She's all the way in. There is no shore left for her to swim back to. She is anchored to him, and she's wearing Randi's face, and she's trying to study stats at two in the morning while her world tilts on its axis. God, I love this book so much.
-
-GATE 35 — Kernel
+GATE 40 — Kernel
 DECISION: CONTINUE
 CAPTURE: 9
 NEXT: 10
 HEAT: 1
 ROMANCE: 2
 ALMOST-STOPPED: none
-WHY: The return to the messy, grounded warmth of dorm life and popcorn with Meg and Kayla provided the ultimate heartbreaking contrast to the trap closing around Vee—capped by Kayla casually clocking Vee's "Pace face" when she talks about Randi.
+WHY: The contrast between the warm, grounded dorm-room normalcy of watching *Titanic* and the quiet, aching realization that Pace has never once claimed Vee as his girlfriend hit like a ton of bricks. Kayla clocking that Vee makes the exact same face for Randi as she does for Pace ratchets the dramatic tension right back up.
 
 LEDGER
-+ LOVE: Kayla clocking Vee's lovesick expression and naming it her "Pace face" when Vee was actually talking about Randi.
-+ LOVE: The quiet, unconditional dorm camaraderie of Meg telling Vee, "Smell popcorn. Knock."
-~ [F17.2] DEEPENED: Vee realizing in the dark that she will "never give it up" proves her heart is completely staked on Pace, guaranteeing total destruction when the truth breaks.
++ LOVE: Meg's quiet, perceptive kindness in the doorway, asking the hard questions without an agenda
++ FEAR: That Vee's inability to get a real commitment or label from Pace will make her even more vulnerable to Randi's predatory orbit
+~ [F1.3] DEEPENED: Meg pointing out that Pace hasn't used the word boyfriend highlights how Pace's deliberate silence and lack of labels leaves Vee completely unprotected
+~ [F14.2] DEEPENED: Vee feeling the void where Pace's words should be, while still totally physically addicted to his care, makes the impending reveal of the setup even more precarious

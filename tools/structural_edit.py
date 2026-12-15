@@ -18,8 +18,16 @@ evidence are checked against the bundle and marked; absence and pacing claims
 carry no quote by nature and are checked later against
 `tools/structure_metrics.py`, never trusted on one model's word.
 
-A finding counts when two or more models report it (`consensus`, next stage);
-the meta-aware reconciliation that proposes changes comes after that.
+A finding counts when two or more models report it (`consensus`, next stage):
+two matchers (claude-opus-5-5, gpt-5.6-sol) judge every cross-editor pair of full
+findings (prompts/match-pairs.md) and vote; groups are maximal cliques of agreed
+pairs; a sign-off pass (prompts/match-signoff.md) writes each group's shared
+statement and keeps only members that sign it with a verbatim quote. Scored against
+audits/structural/gold/match-gold.toml by tools/structural_match_eval.py. The
+meta-aware reconciliation that proposes changes comes after that.
+
+  tools/structural_edit.py consensus --volume 1 [--rematch]
+  tools/structural_edit.py consensus --volume 2 --letters-bundle <sha>   # older letters
 
 Targets:
   --volume N             volume N alone, with its own jacket
@@ -185,7 +193,7 @@ def diagnose(args) -> None:
             return f"skip {m} (exists)"
         last_err = None
         # A paid lane gets one attempt: a retry re-bills the whole volume.
-        for attempt in range(2 if (m.startswith(CLAUDE_PREFIX) or m.startswith("gpt-")) else 1):
+        for _ in range(2 if (m.startswith(CLAUDE_PREFIX) or m.startswith("gpt-")) else 1):
             t0 = time.time()
             try:
                 raw = validate(run_model(m, system, user, f"structural-{d.name}-{m}",
@@ -220,7 +228,7 @@ def parse_letter(path: Path) -> dict:
     raw = path.read_text(encoding="utf-8").split("\n\n## Unverified quotes")[0]
     items = {"F": [], "S": []}
     for kind, n, blob in BLOCK.findall(raw):
-        f = {k: " ".join(v.split()) for k, v in FIELD.findall(blob)}
+        f: dict = {k: " ".join(v.split()) for k, v in FIELD.findall(blob)}
         f["n"] = int(n)
         items["F" if kind == "FINDING" else "S"].append(f)
     drag = {int(n): d.lower() for n, _, d in MAPLINE.findall(raw)}
@@ -236,108 +244,593 @@ def chapters_of(spec: str) -> set[int]:
     return out
 
 
-def consensus(args) -> None:
-    d = target_dir(args.volume, args.through)
-    # Editor letters only (never the consensus or reconcile outputs), and only those
-    # diagnosed from the current bundle: a letter on an older text is stale and is
-    # left out rather than mixed in.
-    current = sha(bundle(args.volume, args.through)[0])[:12]
-    letters = []
+# Matching (prompts/match-pairs.md, prompts/match-signoff.md). The matcher sees each
+# finding in full (category, chapters, severity, CLAIM, EVIDENCE, QUESTION), never the
+# claim alone, and judges PAIRS from different editors: same / part-of / related /
+# different. Two matchers vote; a pair counts as the same complaint when both say
+# `same`, or one says `same` and the other `part-of`. Groups are maximal cliques, never
+# chains: every member of a group was judged the same complaint as every other member.
+# A pair only one matcher called `same` is not dropped: it joins the cliques as a
+# candidate edge and goes to the sign-off, where one model writes the shared statement
+# and each member signs only with a verbatim quote from its own claim or evidence,
+# checked here by code. Members that do not sign are listed as related, not counted.
+LABEL = r"[A-Z]S?\d+"
+PAIR_LINE = re.compile(rf"^[\s`*\-]*({LABEL})\s*[,–—-]?\s*({LABEL})\s+(same|part-of|related|different)"
+                       rf"(?:\s*\(?\s*({LABEL})\s*([<>])\s*({LABEL})\s*\)?)?\s*(?:\|\s*(.*?))?[`\s]*$",
+                       re.M | re.I)
+SIGN_LINE = re.compile(rf"^[\s`*\-]*({LABEL})\s*:?\s+SIGNS\s*:?\s+(yes|no)\b\s*\|?\s*(.*?)\s*$",
+                       re.M | re.I)
+SHARED_LINE = re.compile(r"^[\s`*]*SHARED:\s*\**\s*(.+?)\s*\**\s*$", re.M)
+DEFAULT_MATCHERS = ["claude-opus-5-5", "gpt-5.6-sol"]
+SIGNOFF_MODEL = "claude-opus-5-5"
+CHUNK_ITEMS = 70          # above this many items of one kind, match editor pair by editor pair
+LABELS = ("same", "part-of", "related", "different")
+SEV_RANK = {"major": 0, "moderate": 1, "minor": 2}
+
+
+def sev_of(f: dict) -> str:
+    return (f.get("SEVERITY", "?").split() or ["?"])[0].strip(".,;—-").lower()
+
+
+def is_letter(p: Path) -> bool:
+    # Skips consensus/reconcile outputs, non-letter notes, and macOS "._" sidecar files.
+    if p.name.startswith("."):
+        return False
+    return p.read_bytes()[:40].startswith(b"*structural-diagnose")
+
+
+def load_letters(d: Path, bundle_sha: str) -> dict:
+    """Editor letters in `d` diagnosed from `bundle_sha`, shuffled into letters A, B, …
+    deterministically (sha of model name + bundle), so no model is always Editor A."""
+    paths, skipped = [], []
     for p in sorted(d.glob("*.md")):
-        if p.name.startswith(("consensus", "reconcile")):
+        if not is_letter(p):          # consensus, reconcile, and any non-letter notes
             continue
         m = re.search(r"bundle ([0-9a-f]{12})", p.read_text(encoding="utf-8").split("\n", 1)[0])
-        if m and m.group(1) != current:
-            print(f"skip {p.name}: diagnosed from bundle {m.group(1)}, current {current} "
-                  "(re-run diagnose --fresh to include it)", file=sys.stderr)
+        if m and m.group(1) != bundle_sha:
+            skipped.append((p.name, m.group(1)))
             continue
-        letters.append(p)
-    if len(letters) < 2:
-        raise SystemExit(f"need two or more letters in {d.relative_to(REPO)}")
-    models = [p.stem for p in letters]
-    parsed = {m: parse_letter(p) for m, p in zip(models, letters)}
-    letter = {m: chr(ord("A") + i) for i, m in enumerate(models)}
-    lines = []
-    for m in models:
-        L = letter[m]
-        for f in parsed[m]["items"]["F"]:
-            lines.append(f"{L}{f['n']} [{f.get('CATEGORY','')}; ch {f.get('CHAPTERS','')}] {f.get('CLAIM','')}")
-        for f in parsed[m]["items"]["S"]:
-            lines.append(f"{L}S{f['n']} [strength; ch {f.get('CHAPTERS','')}] {f.get('CLAIM','')}")
-    system = (ROOT / "prompts" / "match.md").read_text(encoding="utf-8")
-    user = "Editors: " + ", ".join(f"{letter[m]}" for m in models) + "\n\n" + "\n".join(lines)
-    cache = d / f"consensus.match.{args.matcher}.txt"
-    key = sha(system + user)[:16]
-    if cache.exists() and not args.rematch and cache.read_text().startswith(f"#key {key}\n"):
-        raw = cache.read_text().split("\n", 1)[1]
-    else:
-        raw = run_model(args.matcher, system, user, f"structural-match-{d.name}", "medium")
-        cache.write_text(f"#key {key}\n{raw}", encoding="utf-8")
-
+        paths.append(p)
+    parsed = {p.stem: parse_letter(p) for p in paths}
+    order = sorted(parsed, key=lambda m: sha(m + bundle_sha))
+    letter = {m: chr(ord("A") + i) for i, m in enumerate(order)}
     by_label = {}
-    for m in models:
+    for m in order:
         for f in parsed[m]["items"]["F"]:
-            by_label[f"{letter[m]}{f['n']}"] = (m, f)
+            by_label[f"{letter[m]}{f['n']}"] = (m, f, "F")
         for f in parsed[m]["items"]["S"]:
-            by_label[f"{letter[m]}S{f['n']}"] = (m, f)
-    groups = {"F": [], "S": []}
-    for kind, ids in re.findall(r"^\s*([FS]):\s*(.+)$", raw, re.M):
-        labs = [x for x in re.findall(r"[A-Z]S?\d+", ids) if x in by_label]
-        if len({by_label[x][0] for x in labs}) >= 2:
-            groups[kind].append(labs)
+            by_label[f"{letter[m]}S{f['n']}"] = (m, f, "S")
+    return {"models": order, "parsed": parsed, "letter": letter, "by_label": by_label,
+            "bundle": bundle_sha, "skipped": skipped}
 
-    # A broad finding the matcher placed in several groups merges them: the author
-    # rules on one problem once, not on each pairing of it.
+
+def label_key(x: str) -> tuple:
+    return (x[0], "S" in x[1:], int(re.sub(r"\D", "", x)))
+
+
+def item_block(label: str, f: dict, kind: str) -> str:
+    head = (f"{label} · strength" if kind == "S" else f"{label} · {f.get('CATEGORY', '')}")
+    head += f" · ch {f.get('CHAPTERS', '')}"
+    if kind == "F":
+        head += f" · severity {sev_of(f)}"
+    out = [head, f"CLAIM: {f.get('CLAIM', '')}", f"EVIDENCE: {f.get('EVIDENCE', '')}"]
+    if f.get("QUESTION"):
+        out.append(f"QUESTION: {f['QUESTION']}")
+    return "\n".join(out)
+
+
+class MatchCache:
+    """Raw model outputs keyed by sha(model + prompt + input), one JSON file per scope."""
+
+    def __init__(self, path: Path):
+        import json
+        import threading
+        self.path, self._json, self._lock = path, json, threading.Lock()
+        self.data = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+
+    def call(self, model: str, system: str, user: str, label: str, effort: str,
+             rematch: bool, tag: str) -> str:
+        key = sha(model + "\n" + system + "\n" + user)[:16]
+        if not rematch and key in self.data:
+            return self.data[key]["raw"]
+        last = None
+        for _ in range(2):
+            try:
+                raw = run_model(model, system, user, label, effort)
+                if raw.strip():
+                    break
+                last = RuntimeError("empty output")
+            except Exception as e:  # noqa: BLE001
+                last = e
+                print(f"  retry {tag} {model}: {e}", file=sys.stderr, flush=True)
+        else:
+            raise RuntimeError(f"{tag} {model} failed: {last}")
+        with self._lock:
+            self.data[key] = {"model": model, "tag": tag, "date": date.today().isoformat(),
+                              "raw": raw}
+            self.path.write_text(self._json.dumps(self.data, indent=1, ensure_ascii=False),
+                                 encoding="utf-8")
+        return raw
+
+
+def parse_pairs(raw: str, L: dict, allowed: set[str]) -> dict:
+    """{frozenset(pair): (label, narrower-or-None, reason)}; first line for a pair wins."""
+    out = {}
+    bl = L["by_label"]
+    for x, y, lab, n1, op, n2, reason in PAIR_LINE.findall(raw):
+        lab = lab.lower()
+        if x not in allowed or y not in allowed or x == y:
+            continue
+        if bl[x][0] == bl[y][0] or bl[x][2] != bl[y][2]:
+            continue
+        key = frozenset((x, y))
+        if key in out:
+            continue
+        narrower = None
+        if lab == "part-of" and n1 and n2:
+            narrower = n1 if op == "<" else n2
+            if narrower not in key:
+                narrower = None
+        out[key] = (lab, narrower, (reason or "").strip())
+    return out
+
+
+def pairwise(L: dict, matchers: list[str], cache: MatchCache, rematch: bool, effort: str,
+             jobs: int, scope: str) -> tuple[dict, dict]:
+    """Run every matcher over every kind (findings, strengths). Returns
+    ({matcher: {pair: judgment}}, {matcher: raw text})."""
+    from itertools import combinations
+    system = (ROOT / "prompts" / "match-pairs.md").read_text(encoding="utf-8")
+    bl = L["by_label"]
+    tasks = []
     for kind in ("F", "S"):
-        merged = []
-        for g in groups[kind]:
-            hit = [m for m in merged if set(m) & set(g)]
-            for m in hit:
-                merged.remove(m)
-            merged.append(sorted(set(g).union(*map(set, hit)), key=lambda x: (x[0], int(re.sub(r"\D", "", x)))))
-        groups[kind] = merged
+        labs = sorted((x for x, v in bl.items() if v[2] == kind), key=label_key)
+        eds = sorted({x[0] for x in labs})
+        if len(eds) < 2:
+            continue
+        chunks = [eds] if len(labs) <= CHUNK_ITEMS else [list(c) for c in combinations(eds, 2)]
+        for ch in chunks:
+            mine = [x for x in labs if x[0] in ch]
+            user = (f"Editors: {', '.join(ch)}. Items: "
+                    f"{'findings' if kind == 'F' else 'strengths'}.\n\n" +
+                    "\n\n".join(item_block(x, bl[x][1], kind) for x in mine))
+            for m in matchers:
+                tasks.append((m, kind, tuple(ch), set(mine), user))
 
-    sev_rank = {"major": 0, "moderate": 1, "minor": 2}
-    def g_rank(g):
-        sv = min(sev_rank.get(by_label[x][1].get("SEVERITY", "minor").lower(), 2) for x in g)
-        return (-len({by_label[x][0] for x in g}), sv)
-    groups["F"].sort(key=g_rank)
+    def one(t):
+        m, kind, ch, _, user = t
+        tag = f"pairs-{kind}-{''.join(ch)}"
+        raw = cache.call(m, system, user, f"structural-pairs-{scope}-{kind}", effort, rematch, tag)
+        return t, raw
 
-    first_last = None
+    judg = {m: {} for m in matchers}
+    raws = {m: [] for m in matchers}
+    with ThreadPoolExecutor(max_workers=max(1, jobs)) as pool:
+        for (m, kind, ch, mine, _), raw in pool.map(one, tasks):
+            for k, v in parse_pairs(raw, L, mine).items():
+                judg[m].setdefault(k, v)
+            raws[m].append(f"#chunk {kind} {''.join(ch)}\n{raw.strip()}\n")
+    return judg, raws
+
+
+def vote(judg: dict, matchers: list[str]) -> tuple[set, set, dict]:
+    """counted: every matcher says same or part-of and at least one says same (with
+    two matchers: same+same or same+part-of; with one: same). candidate: at least one
+    matcher says same but the pair is not counted, or every matcher says part-of with
+    the same finding narrower. Candidates go to the sign-off, never straight into the
+    count. detail: {pair: {matcher: judgment}}."""
+    detail: dict = {}
+    for m in matchers:
+        for k, v in judg[m].items():
+            detail.setdefault(k, {})[m] = v
+    counted, candidate = set(), set()
+    for k, per in detail.items():
+        js = [per.get(m, ("different", None, "")) for m in matchers]
+        labs = [j[0] for j in js]
+        if "same" in labs and all(x in ("same", "part-of") for x in labs):
+            counted.add(k)
+        elif "same" in labs:
+            candidate.add(k)
+        elif (len(matchers) > 1 and all(x == "part-of" for x in labs)
+              and len({j[1] for j in js}) == 1 and js[0][1]):
+            # Every matcher agrees one finding is a narrower case of the other (a broad
+            # finding that makes several complaints, one of which is the narrow one's).
+            # Not counted, but put to the sign-off: the broader editor is counted only
+            # if the narrow complaint is the central point of its own claim.
+            candidate.add(k)
+    return counted, candidate, detail
+
+
+def maximal_cliques(adj: dict) -> list[frozenset]:
+    out = []
+
+    def bk(r, p, x):
+        if not p and not x:
+            out.append(frozenset(r))
+            return
+        pivot = max(p | x, key=lambda u: len(adj[u] & p))
+        for v in list(p - adj[pivot]):
+            bk(r | {v}, p & adj[v], x & adj[v])
+            p = p - {v}
+            x = x | {v}
+    bk(set(), set(adj), set())
+    return out
+
+
+def candidate_groups(counted: set, candidate: set, log: list) -> list[frozenset]:
+    """Maximal cliques on counted + candidate edges. Edges join findings of different
+    editors only, so a clique holds at most one finding per editor by construction.
+    When two cliques differ only in which finding ONE editor contributes (that editor
+    wrote two findings that each match the same others), only the more central one is
+    kept: more counted edges inside the clique, then more counted edges overall, then
+    the editor's earlier finding (letters list findings most important first). The
+    other finding is still listed under the group as related."""
+    adj: dict = {}
+    for k in counted | candidate:
+        a, b = tuple(k)
+        adj.setdefault(a, set()).add(b)
+        adj.setdefault(b, set()).add(a)
+    deg = {}
+    for k in counted:
+        for x in k:
+            deg[x] = deg.get(x, 0) + 1
+    cl = [c for c in maximal_cliques(adj) if len(c) >= 2]
+
+    def inside(c):
+        return sum(1 for a in c for b in c if a < b and frozenset((a, b)) in counted)
+    cl.sort(key=lambda c: (-len(c), -inside(c), -sum(deg.get(x, 0) for x in c),
+                           sorted(label_key(x) for x in c)))
+    kept = []
+    for c in cl:
+        twin = next((k for k in kept if len(k) == len(c) and len(k & c) == len(c) - 1
+                     and {x[0] for x in k} == {x[0] for x in c}), None)
+        if twin:
+            log.append(f"alternate clique {' '.join(sorted(c, key=label_key))} not kept: "
+                       f"{' '.join(sorted(c - twin))} is the same editor's less central "
+                       f"finding than {' '.join(sorted(twin - c))} in "
+                       f"{' '.join(sorted(twin, key=label_key))}")
+            continue
+        kept.append(c)
+    return kept
+
+
+def _norm(t: str) -> str:
+    t = t.translate(str.maketrans({"“": '"', "”": '"', "‘": "'", "’": "'", "–": "-", "—": "-"}))
+    return " ".join(t.split())
+
+
+def verify_quote(q: str, f: dict) -> bool:
+    """Exact substring of the member's CLAIM or EVIDENCE after whitespace (and curly
+    quote / dash) normalization; at least four words; outer quote marks and one
+    trailing punctuation mark are ignored."""
+    q = q.strip().strip("\"“”'‘’").strip()
+    if len(q.split()) < 4 or "..." in q or "…" in q:
+        return False
+    for cand in (q, q.rstrip(".,;:")):
+        n = _norm(cand)
+        if any(n in _norm(f.get(fld, "")) for fld in ("CLAIM", "EVIDENCE")):
+            return True
+    return False
+
+
+def sign_off(groups: list, L: dict, model: str, cache: MatchCache, rematch: bool,
+             jobs: int, scope: str) -> list[dict]:
+    """One sign-off call per proposed group (an iterable of labels). Returns, per group,
+    the shared statement, the members that signed it with a code-verified verbatim
+    quote, and the members that did not."""
+    system = (ROOT / "prompts" / "match-signoff.md").read_text(encoding="utf-8")
+    bl = L["by_label"]
+
+    def one(g):
+        mem = sorted(g, key=label_key)
+        kind = bl[mem[0]][2]
+        user = ("Proposed members (" + ("strengths" if kind == "S" else "findings") + "):\n\n"
+                + "\n\n".join(item_block(x, bl[x][1], kind) for x in mem))
+        raw, sh = "", None
+        for attempt in range(2):
+            raw = cache.call(model, system, user, f"structural-signoff-{scope}", "medium",
+                             rematch or attempt > 0, "signoff-" + "-".join(mem))
+            sh = SHARED_LINE.search(raw)
+            if sh:
+                break
+        r: dict = {"members": mem, "kind": kind, "shared": "", "signers": [],
+                   "nonsigners": [], "raw": raw}
+        if sh is None:
+            r["error"] = "sign-off output had no SHARED line"
+            r["nonsigners"] = [(x, "sign-off unparseable") for x in mem]
+            return r
+        r["shared"] = sh.group(1).strip().strip("`")
+        said = {}
+        for x, yn, rest in SIGN_LINE.findall(raw):
+            if x in mem and x not in said:
+                said[x] = (yn.lower(), rest.strip())
+        for x in mem:
+            yn, rest = said.get(x, ("no", "no SIGNS line"))
+            if yn == "yes" and verify_quote(rest, bl[x][1]):
+                r["signers"].append((x, rest.strip().strip("\"“”").strip()))
+            elif yn == "yes":
+                r["nonsigners"].append((x, f"quote not found verbatim in its claim/evidence: {rest[:160]}"))
+            else:
+                r["nonsigners"].append((x, rest or "did not sign"))
+        return r
+
+    with ThreadPoolExecutor(max_workers=max(1, jobs)) as pool:
+        return list(pool.map(one, groups))
+
+
+def signers_of(r: dict) -> frozenset:
+    return frozenset(x for x, _ in r["signers"])
+
+
+def group_key(r: dict) -> list:
+    return sorted((label_key(x) for x in signers_of(r)))
+
+
+def merge_overlaps(final: list[dict], L: dict, model: str, cache: MatchCache, rematch: bool,
+                   jobs: int, scope: str, log: list) -> list[dict]:
+    """Merge sign-off (author ruling 2026-12-14). When two or more signed groups share a
+    member, one sign-off runs on the union of their signers. If every member of the union
+    signs a single shared statement (same rules: main complaint, verbatim quote verified
+    by code), the merged group replaces them; otherwise they stay separate and are marked
+    as overlapping in consensus.md. Never merged by chaining: a union is proposed only
+    from the groups that share one member, and only an all-sign result merges. Repeats
+    until no untried union is left; proposals are made and applied in label order."""
+    tried: set = set()
+    rnd = 0
+    while True:
+        rnd += 1
+        by_member: dict = {}
+        for r in final:
+            for x in signers_of(r):
+                by_member.setdefault(x, []).append(r)
+        props: dict = {}
+        for x in sorted(by_member, key=label_key):
+            gs = by_member[x]
+            if len(gs) < 2:
+                continue
+            union = frozenset().union(*(signers_of(r) for r in gs))
+            if union in tried or union in props:
+                continue
+            props[union] = (x, gs)
+        if not props:
+            return final
+        order = sorted(props, key=lambda u: sorted(label_key(x) for x in u))
+        tried |= set(order)
+        results = sign_off(order, L, model, cache, rematch, jobs, scope)
+        for u, res in zip(order, results):
+            x, gs = props[u]
+            names = "; ".join(" ".join(sorted(signers_of(r), key=label_key)) for r in gs)
+            mem = " ".join(sorted(u, key=label_key))
+            if res.get("error") or len(res["signers"]) != len(u):
+                why = res.get("error") or "; ".join(f"{y}: {w}" for y, w in res["nonsigners"])
+                log.append(f"merge sign-off round {rnd} (groups {names}, sharing {x}): "
+                           f"union {mem} not merged — “{res['shared']}” — {why}")
+                continue
+            if any(r not in final for r in gs):
+                log.append(f"merge sign-off round {rnd} (groups {names}, sharing {x}): "
+                           f"union {mem} signed but a source group was already merged this "
+                           f"round; deferred")
+                tried.discard(u)
+                continue
+            for r in gs:
+                final.remove(r)
+            final.append(res)
+            log.append(f"merge sign-off round {rnd}: groups {names} (sharing {x}) merged — "
+                       f"every member of {mem} signs “{res['shared']}”")
+        final.sort(key=group_key)
+
+
+def match_pipeline(L: dict, d: Path, matchers: list[str], signoff_model: str,
+                   rematch: bool = False, effort: str = "medium", jobs: int = 6,
+                   signoff: bool = True) -> dict:
+    cache = MatchCache(d / "consensus.cache.json")
+    judg, raws = pairwise(L, matchers, cache, rematch, effort, jobs, d.name)
+    for m in matchers:
+        (d / f"consensus.pairs.{m}.txt").write_text("\n".join(raws[m]), encoding="utf-8")
+    counted, candidate, detail = vote(judg, matchers)
+    log: list[str] = []
+    groups = candidate_groups(counted, candidate, log)
+    res = {"judg": judg, "counted": counted, "candidate": candidate, "detail": detail,
+           "cliques": groups, "log": log, "final": [], "dropped": []}
+    if not signoff:
+        return res
+    signed = sign_off(groups, L, signoff_model, cache, rematch, jobs, d.name)
+    bl = L["by_label"]
+    alive = []
+    for r in signed:
+        eds = {bl[x][0] for x, _ in r["signers"]}
+        (alive if len(eds) >= 2 else res["dropped"]).append(r)
+    # A group whose signers are a subset of another surviving group's is the same
+    # finding seen through a smaller clique: keep the larger, log the smaller.
+    alive.sort(key=lambda r: (-len(r["signers"]), group_key(r)))
+    for r in alive:
+        s = signers_of(r)
+        big = next((k for k in res["final"] if s <= signers_of(k)), None)
+        if big:
+            log.append(f"group {' '.join(r['members'])} dropped after sign-off: its signers "
+                       f"{' '.join(sorted(s, key=label_key))} all sign the larger group "
+                       f"“{big['shared']}”")
+        else:
+            res["final"].append(r)
+    res["final"] = merge_overlaps(sorted(res["final"], key=group_key), L, signoff_model,
+                                  cache, rematch, jobs, d.name, log)
+    return res
+
+
+def consensus(args) -> None:
+    d = target_dir(args.volume, args.through)
+    # Editor letters only (never consensus, reconcile or other notes), and only those
+    # diagnosed from the current bundle: a letter on an older text is stale and is left
+    # out rather than mixed in. --letters-bundle names an older bundle explicitly.
+    current = sha(bundle(args.volume, args.through)[0])[:12]
+    use = current
+    if args.letters_bundle:
+        use = args.letters_bundle[:12]
+        print(f"using letters from bundle {use} (current {current})", file=sys.stderr)
+    L = load_letters(d, use)
+    for name, b in L["skipped"]:
+        print(f"skip {name}: diagnosed from bundle {b}, using {use} "
+              "(re-run diagnose --fresh to include it)", file=sys.stderr)
+    if len(L["models"]) < 2:
+        raise SystemExit(f"need two or more letters in {d.relative_to(REPO)}")
+    matchers = [args.matcher] if args.matcher else args.matchers
+    for m in matchers + [args.signoff_model]:
+        if not (m.startswith(CLAUDE_PREFIX) or m.startswith("gpt-")):
+            raise SystemExit(f"{m} is not a subscription lane; matchers run claude-* or gpt-* only")
+    t0 = time.time()
+    res = match_pipeline(L, d, matchers, args.signoff_model, args.rematch, args.effort,
+                         args.jobs)
+    write_consensus(d, L, res, matchers, args.signoff_model, use, current)
+    print(f"wrote {(d / 'consensus.md').relative_to(REPO)}: "
+          f"{sum(1 for r in res['final'] if r['kind'] == 'F')} shared findings, "
+          f"{sum(1 for r in res['final'] if r['kind'] == 'S')} shared strengths · "
+          f"{len(res['counted'])} counted pairs, {len(res['candidate'])} candidate pairs, "
+          f"{len(res['cliques'])} groups to sign-off, {len(res['dropped'])} dropped · "
+          f"{time.time() - t0:.0f}s")
+
+
+def write_consensus(d: Path, L: dict, res: dict, matchers: list[str], signoff_model: str,
+                    use: str, current: str) -> None:
+    bl, letter, models = L["by_label"], L["letter"], L["models"]
+    short = {m: m.split("-")[1] if m.startswith("claude-") else m.split("-")[-1]
+             for m in matchers}
+
+    def votes(a, b):
+        per = res["detail"].get(frozenset((a, b)), {})
+        out = []
+        for m in matchers:
+            lab, nar, _ = per.get(m, ("different", None, ""))
+            out.append(lab + (f" ({nar} narrower)" if nar else ""))
+        return "/".join(out)
+
+    def g_rank(r):
+        sv = min((SEV_RANK.get(sev_of(bl[x][1]), 2) for x, _ in r["signers"]), default=2)
+        return (-len(r["signers"]), sv)
+    final = sorted(res["final"], key=g_rank)
+    groups_of: dict = {}
+    for i, r in enumerate([r for r in final if r["kind"] == "F"], 1):
+        r["id"] = f"C{i}"
+        for x, _ in r["signers"]:
+            groups_of.setdefault(x, []).append(r["id"])
+    for i, r in enumerate([r for r in final if r["kind"] == "S"], 1):
+        r["id"] = f"CS{i}"
+
+    def overlaps(r) -> str:
+        # Groups that share a signer but did not merge at the merge sign-off.
+        out = []
+        for o in final:
+            if o is r or o["kind"] != r["kind"]:
+                continue
+            sh = sorted(signers_of(r) & signers_of(o), key=label_key)
+            if sh:
+                out.append(f"overlaps {o['id']} (shares {', '.join(sh)})")
+        return "; ".join(out)
+
+    def related(r) -> list[str]:
+        sig = {x for x, _ in r["signers"]}
+        lines = []
+        for x, why in r["nonsigners"]:
+            m, f, _ = bl[x]
+            lines.append(f"  - **{x}** ({m}; ch {f.get('CHAPTERS', '')}): {f.get('CLAIM', '')} "
+                         f"*Proposed, did not sign: {why}*")
+        seen = sig | {x for x, _ in r["nonsigners"]}
+        extra = {}
+        for k, per in res["detail"].items():
+            if not (k & sig):
+                continue
+            (z,) = tuple(k - sig) if len(k - sig) == 1 else (None,)
+            if z is None or z in seen:
+                continue
+            (s,) = tuple(k & sig)
+            if all(v[0] == "different" for v in per.values()):
+                continue
+            extra.setdefault(z, []).append(f"{s}: {votes(s, z)}")
+        for z in sorted(extra, key=label_key):
+            m, f, _ = bl[z]
+            also = f" (in {', '.join(groups_of[z])})" if z in groups_of else ""
+            lines.append(f"  - **{z}** ({m}; ch {f.get('CHAPTERS', '')}){also}: {f.get('CLAIM', '')} "
+                         f"*Matchers vs {'; '.join(extra[z])}*")
+        return lines
+
+    vote_rule = ("a pair counts when both matchers call it the same complaint, or one says "
+                 "same and the other part-of" if len(matchers) > 1 else
+                 "a pair counts when the matcher calls it the same complaint")
+    bundle_note = (f"letters diagnosed from bundle {use} (current text bundle {current})"
+                   if use != current else f"letters diagnosed from the current bundle {use}")
     out = [f"# Structural consensus — {d.name}", "",
-           f"*Letters: {', '.join(f'{letter[m]} = {m}' for m in models)}. Matcher: {args.matcher}. "
-           f"A finding is listed when two or more editors raise it. Single-editor findings are "
-           f"in the letters, not here. {date.today().isoformat()}.*", ""]
+           f"*Letters: {', '.join(f'{letter[m]} = {m}' for m in models)} (order shuffled per "
+           f"bundle; no model is fixed as A); {bundle_note}. Matchers: "
+           f"{', '.join(matchers)}, judging pairs of findings from different editors on the "
+           f"full finding (claim, evidence, question); {vote_rule}. Groups are maximal "
+           f"cliques (every member judged the same complaint as every other), never chains; "
+           f"a pair only one matcher called the same, or both called part-of in the same "
+           f"direction, is put to the sign-off rather than dropped. Sign-off ({signoff_model}): the heading is a neutral statement of the "
+           f"shared complaint, and an editor is counted only if its finding signs it with a "
+           f"verbatim quote from its own claim or evidence, checked by code. Signed groups "
+           f"that share a member get one more sign-off on their union: they merge only if "
+           f"every member signs one shared statement, else they stay separate, marked "
+           f"\"overlaps\". Votes are shown "
+           f"as {'/'.join(short[m] for m in matchers)}. Single-editor findings are in the "
+           f"letters, not here. {date.today().isoformat()}.*", ""]
     out += ["## Findings raised by two or more editors", ""]
-    for i, g in enumerate(groups["F"], 1):
-        eds = sorted({by_label[x][0] for x in g})
-        chs = sorted(set().union(*(chapters_of(by_label[x][1].get("CHAPTERS", "")) for x in g)))
-        sev = "/".join(sorted({by_label[x][1].get("SEVERITY", "?").lower() for x in g}))
-        out.append(f"### C{i}. {by_label[g[0]][1].get('CLAIM','')}")
-        out.append(f"*{len(eds)} editors ({', '.join(letter[e] for e in eds)}) · severity {sev} · "
-                   f"chapters {', '.join(map(str, chs)) if len(chs) < 25 else f'{chs[0]}–{chs[-1]}'}*")
+    for r in [r for r in final if r["kind"] == "F"]:
+        sig = [x for x, _ in r["signers"]]
+        eds = sorted({bl[x][0] for x in sig}, key=lambda e: letter[e])
+        chs = sorted(set().union(*(chapters_of(bl[x][1].get("CHAPTERS", "")) for x in sig)))
+        sev = "/".join(sorted({sev_of(bl[x][1]) for x in sig}, key=lambda v: SEV_RANK.get(v, 3)))
+        pairs = [f"{a}–{b} {votes(a, b)}" for i, a in enumerate(sig) for b in sig[i + 1:]]
+        out.append(f"### {r['id']}. {r['shared']}")
+        out.append(f"*{len(eds)} editors name this ({', '.join(letter[e] + ' ' + e for e in eds)}) · "
+                   f"severity {sev} · chapters "
+                   f"{', '.join(map(str, chs)) if len(chs) < 25 else f'{chs[0]}–{chs[-1]}'} · "
+                   f"votes: {'; '.join(pairs)}"
+                   f"{' · ' + overlaps(r) if overlaps(r) else ''}*")
         out.append("")
-        for x in g:
-            m, f = by_label[x]
-            out.append(f"- **{x}** ({m}, {f.get('CATEGORY','')}): {f.get('CLAIM','')}  ")
-            out.append(f"  Evidence: {f.get('EVIDENCE','')}  ")
-            out.append(f"  Question: {f.get('QUESTION','')}")
+        for x, q in r["signers"]:
+            m, f, _ = bl[x]
+            also = [g for g in groups_of.get(x, []) if g != r["id"]]
+            out.append(f"- **{x}** ({m}, {f.get('CATEGORY', '')}; ch {f.get('CHAPTERS', '')})"
+                       f"{' (also in ' + ', '.join(also) + ')' if also else ''}: {f.get('CLAIM', '')}  ")
+            out.append(f"  Evidence: {f.get('EVIDENCE', '')}  ")
+            out.append(f"  Question: {f.get('QUESTION', '')}  ")
+            out.append(f"  Signs with: “{q}”")
+        rel = related(r)
+        if rel:
+            out += ["", "  Related, not counted:"] + rel
         out.append("")
     out += ["## Strengths named by two or more editors", ""]
-    for g in groups["S"]:
-        out.append("- " + " · ".join(f"**{x}** ({by_label[x][0]}): {by_label[x][1].get('CLAIM','')}" for x in g))
+    for r in [r for r in final if r["kind"] == "S"]:
+        sig = [x for x, _ in r["signers"]]
+        ov = overlaps(r)
+        out.append(f"- **{r['id']}. {r['shared']}** *({len({bl[x][0] for x in sig})} editors name "
+                   f"this{' · ' + ov if ov else ''})*  ")
+        for x, _ in r["signers"]:
+            out.append(f"  - **{x}** ({bl[x][0]}): {bl[x][1].get('CLAIM', '')}")
+        nons = [x for x, _ in r["nonsigners"]]
+        if nons:
+            out.append(f"  - *Proposed, did not sign: {', '.join(nons)}*")
     out += ["", "## Drag votes (chapter map)", "",
             "| ch | " + " | ".join(letter[m] for m in models) + " | votes |",
             "|---|" + "---|" * (len(models) + 1)]
+    parsed = L["parsed"]
     chs = sorted(set().union(*(parsed[m]["drag"].keys() for m in models)))
     for n in chs:
         v = [parsed[m]["drag"].get(n, "—") for m in models]
         k = sum(1 for x in v if x in ("some", "heavy"))
         cell = f"**{k}**" if k >= 2 else str(k)
         out.append(f"| {n} | " + " | ".join(v) + f" | {cell} |")
+    out += ["", "## Matching log", "",
+            f"*{len(res['counted'])} pairs counted, {len(res['candidate'])} candidate pairs "
+            f"(one matcher said same, or both said part-of the same way), "
+            f"{len(res['cliques'])} groups put to sign-off.*", ""]
+    for r in res["dropped"]:
+        why = r.get("error") or "; ".join(f"{x}: {w}" for x, w in r["nonsigners"])
+        out.append(f"- Dropped at sign-off (fewer than two editors signed): "
+                   f"{' '.join(r['members'])} — “{r['shared']}” — {why}")
+    for line in res["log"]:
+        out.append(f"- {line}")
     (d / "consensus.md").write_text("\n".join(out) + "\n", encoding="utf-8")
-    print(f"wrote {(d / 'consensus.md').relative_to(REPO)}: {len(groups['F'])} shared findings, "
-          f"{len(groups['S'])} shared strengths")
+
 
 
 # --------------------------------------------------------------------- reconcile
@@ -370,7 +863,7 @@ def reconcile(args) -> None:
 
 
 def main() -> None:
-    ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    ap = argparse.ArgumentParser(description=(__doc__ or "").split("\n\n")[0])
     sub = ap.add_subparsers(dest="cmd", required=True)
     d = sub.add_parser("diagnose")
     d.add_argument("--volume", type=int, required=True)
@@ -384,8 +877,16 @@ def main() -> None:
     c = sub.add_parser("consensus")
     c.add_argument("--volume", type=int, required=True)
     c.add_argument("--through", action="store_true")
-    c.add_argument("--matcher", default="claude-opus-5-5")
-    c.add_argument("--rematch", action="store_true", help="ignore the cached match")
+    c.add_argument("--matchers", nargs="+", default=DEFAULT_MATCHERS,
+                   help="pairwise matchers that vote (subscription lanes only)")
+    c.add_argument("--matcher", default=None,
+                   help="single matcher (old flag): no vote, a pair counts when it says same")
+    c.add_argument("--signoff-model", default=SIGNOFF_MODEL)
+    c.add_argument("--effort", default="medium", help="codex reasoning effort for matchers")
+    c.add_argument("--jobs", type=int, default=6, help="parallel matcher/sign-off calls")
+    c.add_argument("--rematch", action="store_true", help="ignore cached matcher outputs")
+    c.add_argument("--letters-bundle", metavar="SHA",
+                   help="use letters diagnosed from this (older) bundle instead of the current one")
     r = sub.add_parser("reconcile")
     r.add_argument("--volume", type=int, required=True)
     r.add_argument("--through", action="store_true")

@@ -1,50 +1,40 @@
-*capture-dag-v3-grounded · gate ch026 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 668c8376b587 · dated · memory grounded: facts ck-ch020@consensus (audited, 5 non-fact sentence(s) dropped, 1 trimmed) + raw ch021..ch025 · history ch001..ch025 · ledger no seed 9b4fa50cf229 · 2026-11-28*
+*capture-dag-v3-grounded · gate ch026 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 668c8376b587 · dated · memory grounded: facts ck-ch020@consensus (audited, 6 non-fact sentence(s) dropped, 1 trimmed) + raw ch021..ch025 · history ch001..ch025 · ledger no seed 8dfbb5a7518f · 2026-12-14*
 
 REACTION
 
-*WHAT DID SHE JUST DO.*
+*HOLY. SHIT.*
 
-I have my hands clamped over my mouth and I am staring at my screen in absolute, horrified disbelief. My jaw is on the floor. My heart is beating in my ears. Randi has officially lost her goddamn mind, and this entire powder keg is about to detonate.
+My hands are literally shaking. I am staring at my screen with my jaw on the floor. Randi has crossed the Rubicon. She didn't just cross the line—she napalmed the bridge behind her.
 
-First of all: *THE PASSCODE.*
-Did that just happen?! That was the most sickening, quiet slaughter in the entire book. Randi sits down in the recliner with his phone. She puts in her own birthday—because of course she assumes, after months together, after the bench, after everything, that she is his person. The dots shake and clear. She tries it again, carefully. Nothing. Then she puts in *Vee’s* birthday.
+First of all, the sheer visceral dread that started the second she asked him for the passcode. The absolute gut punch of her trying her own birthday, watching the dots shake and clear—and then trying *Vee’s birthday* and having the phone slide open? Oh my god. The psychological violence of that moment! Pace changed his passcode to Vee’s birthday. Randi sat there in the dark, wrapped in his blanket, and realized that the girl she brought into their lives to be a disposable toy and a human shield has completely supplanted her in the architecture of his private life. That had to feel like an ice pick straight through the ribs.
 
-And the phone unlocks.
+And instead of backing off, instead of confronting him, instead of breaking down—Randi goes completely, magnificently, terrifyingly feral.
 
-I felt the ice water hit my own veins. That is a fatal wound. To find out that the man you've been sleeping with, the man who built a custom bench for you, has already reprogrammed the literal digital gate to his life with the birthday of a girl he met *six weeks ago*? Randi didn't even flinch on the outside, but you know that hollowed her out to the absolute bone. She knows she is completely, irrevocably erased.
+The picture. Seeing her zoom in on Vee’s breasts, staring at the exact place where her own climax-stained silk was pressed against Vee’s skin during the ceremony, clocking that Vee wasn't just proud, Vee was *aroused* on that stage... Randi’s obsession has metastasized into something utterly monstrous and breathtaking.
 
-And Pace—thick, infuriating, compartmentalizing Pace! He gets off the plane, and when Randi playfully asks to see the photo of Vee in the dress, what does he say? *"It's hers. She sent it to me."*
-He shut the door in Randi's face again! Just like the truck cab (*"It was hers"*), he continues to hoard Vee’s vulnerability and intimacy for himself, refusing to share it. He wants all the perks of Randi picking up his car, giving him head, riding him on the bed to filthy fantasies of Vee, but the second it comes to actual emotional connection, he fences Vee off like sacred ground.
+And then she *types*.
 
-Which brings us to the sex. God, the psychological sickness of that bedroom scene. Randi using Vee’s nakedness under the silk to get him hard—narrating her own touch on Vee's hip into his ear while he's still wet with her—and Pace instantly getting rock hard because he's picturing both of them in his bed. Randi is feeding the monster that is devouring her. She is literally using the woman who is replacing her to keep his hands on her body.
+I think I literally stopped breathing. Impersonating Pace to dirty-talk Vee at midnight?! *“The way that dress hugs your tits makes me wish I was a dress.”* It’s so brazen, so wildly boundary-violating, so unhinged! And Vee’s ecstatic, giddy response—*“PACE. who are you and what did you do with him?? I’m keeping this forever”*—it felt like watching a car crash in slow motion. Vee thinks her respectful, patient, hyper-controlled lover just finally snapped and gave her the filthy, possessive praise she’s been secretly craving.
 
-AND THEN THE TEXT.
+And then Randi *deleting the evidence*.
 
-I feel physically ill and exhilarated. Seducing Vee through his phone! She couldn't stand being locked out of that thread, so she broke in. And that text: *"The way that dress hugs your tits makes me wish I was a dress."*
+Randi deleting the texts off his phone, scrubbing the thread clean, leaving Pace completely oblivious to what was just set in motion... Jesus Christ. This is an absolute weapon of mass destruction. Vee is going to bring this text up to him. She's going to tease him about it, or say *“I’m keeping this forever,”* or wear something scandalous and quote it back to him—and Pace is going to have *no idea what she is talking about*. Or worse: Vee is going to think Pace is playing a game, Pace is going to think Vee is crazy, and the whole fragile, magnificent house of cards is going to detonate.
 
-It’s not Pace at all. It’s Randi! It’s Randi speaking with Pace’s hands. And Vee’s immediate, giddy, all-caps reaction—*"PACE. who are you and what did you do with him?? I'm keeping this forever"*—broke my heart in two. Vee clocks that it’s completely uncharacteristic of him, but she loves it. She's thrilled by the sudden, brazen vulgarity.
-
-And Randi—sitting alone in the dark with the comforter slipping off her shoulder, crying silent tears while drawling *"Oh, honey"* into her hand... Randi is in love with Vee. She is desperately, hopelessly in love with Vee, and the only way she can touch her, the only way she can make Vee blush past midnight, is by putting on Pace's skin like a costume. It is so tragic, so sick, and so gothic.
-
-AND SHE DELETED IT OFF HIS PHONE, BUT NOT VEE'S.
-
-Do you realize what she just set in motion?!
-Vee has that text saved. *"I'm keeping this forever."* The very next time Vee sees Pace in person, she is going to tease him about it. She’s going to bring up him wishing he was the dress, or wanting to hug her tits, and Pace—precise, literal, gentlemanly Pace, who only ever wrote *Exquisite. I wish I'd been there*—is going to have zero clue what she is talking about. He is going to look at his phone, see no record of it, and realize someone touched his device while he was asleep.
-
-The tripwire is live. Randi just handed Vee the exact evidence that will expose the whole rotten house of cards. I need Chapter 27 this second.
+And Randi's tearful whisper in the dark—*"Oh, honey"*—with Kentucky bleeding all the way through it. She isn't just manipulating them anymore; she is drowning in her own depraved, impossible love for both of them. This was sickeningly tense, completely brilliant, and I need the next chapter this exact second.
 
 GATE 26 — Nachtmusik
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
-HEAT: 3
+HEAT: 2
 ROMANCE: 1
 ALMOST-STOPPED: none
-WHY: The gut-punch of Pace's passcode being Vee's birthday collided with the absolute psychological madness of Randi impersonating Pace to text Vee is top-tier, breathtaking drama.
+WHY: The sheer psychological audacity of Randi unlocking Pace's phone with Vee's birthday and texting Vee filthy dirty-talk in his name had my heart hammering against my ribs. This is an explosive, irreversible violation that sets the entire dynamic on a countdown to absolute annihilation.
 
 LEDGER
-+ SUSPICION: Vee is going to quote that text back to Pace in person, and Pace's utter confusion will instantly blow Randi's cover.
-+ FEAR: Randi's heartbreak over the passcode will push her from controlled manipulation into reckless, scorched-earth sabotage.
-~ S19.1 CONFIRMED: Randi's resentment of Pace hoarding Vee drove her to make a direct, clandestine move on Vee, bypassing Pace entirely.
-~ F11.2 DEEPENED: Pace leaving his phone unlocked around Randi after fencing her out of Vee's photo shows how lethally blind he remains to her volatility.
-~ F8.2 DEEPENED: The web of deception around Vee has reached a lethal tipping point now that forged words are actively being fed to her under Pace's name.
++ FEAR: Vee will bring up the "wish I was a dress" text to Pace in person, exposing the fact that someone else had his phone or triggering a massive breach of trust
++ FEAR: Randi seeing that Pace's phone code was Vee's birthday has completely broken whatever restraint she had left regarding Pace's emotional loyalty
+~ [F11.1] DEEPENED: Randi unlocking Pace's phone with Vee's birthday and texting Vee dirty talk in his name proves her reckless impulse to claim both of them is completely off the rails
+~ [F6.2] DEEPENED: Pace setting his phone passcode to Vee's birthday confirms Randi's worst nightmare that he has emotionally replaced her with Vee
+~ [F3.2] DEEPENED: Randi violating Vee's trust by impersonating Pace to send sexually charged texts proves she will cross any moral boundary to possess Vee
+~ [F14.2] DEEPENED: Vee receiving what she thinks is spontaneous dirty talk from Pace makes her emotional investment even deeper, ensuring the eventual fallout will be catastrophic

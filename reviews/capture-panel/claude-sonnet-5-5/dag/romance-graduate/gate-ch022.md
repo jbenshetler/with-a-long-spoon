@@ -1,27 +1,32 @@
-*capture-dag-v3-grounded · gate ch022 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 77acb2ac6880 · dated · memory grounded: facts ck-ch020@consensus (audited, 5 non-fact sentence(s) dropped, 1 trimmed) + raw ch021..ch021 · history ch001..ch021 · ledger no seed 219a933d2665 · 2026-11-28*
+*capture-dag-v3-grounded · gate ch022 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 01093d56d5f7 · dated · memory grounded: facts ck-ch020@consensus (audited, 6 non-fact sentence(s) dropped, 1 trimmed) + raw ch021..ch021 · history ch001..ch021 · ledger no seed 63ea5cb6b0ff · 2026-12-14*
 
-Two things in this chapter got to me, and one of them is Cassie. Vee finally clocks that Cassie never looked at the board. She spent the whole lecture watching her friend's face and didn't care about the dress at all. "Was it a good night?" with that small ease in her face when Vee says "Oh, yes." I think I've been right about Cassie since ch7, and the book has now more or less said it. Vee still doesn't hear it. She takes both of them turned toward her as proof she's loved, and that is Simpson's paradox. The chapter says so itself with the professor and his baseball numbers. Each friend's look reads one way. Put them together and it reads the opposite. I enjoyed that, though the professor's last speech nearly underlines it for me, which I'm tired of.
+Quiet one, but it's a quiet with a hook in it, and the hook is the credit card.
 
-Then the dress scene. Randi stands there with her fingers on the bare shoulder, over a piece of her own silk she hid in the bodice, and doesn't say a word. I held my breath. "He didn't make this *for* you. He made it *to* you." She's talking about Pace, and she's standing on her own secret. Vee watches Randi go somewhere behind her face and reads it as jealousy of Pace's attention. She wishes someone would sit up nights for Randi. She's half right about the longing and wrong about who it's aimed at. I like that this is the chapter where Vee comes closest to seeing and gets it sideways. Another round of that and I'll need the book to cash it.
+Cassie in the lecture hall got me first. Vee is rattling on about the dress, and Cassie isn't looking at the board or the dress. She's looking at Vee. "The friend was the only part of any of it Cassie had ever been able to see." That's the book telling me what I'd already felt, but I'll forgive it, because "Oh, yes" and the small ease in Cassie's face hurt. Then Randi says "Saturday, you and me," and the eyebrow goes up and comes down. Cassie is being scheduled around, politely, one more time. I keep hoping someone notices.
 
-The shoe boutique is the real scene. The thumb on the big toenail and the room tipping were hot in a clothed, shameless way. Then the card slides back across the glass and Vee thinks "she owed Randi now." That is how this goes. Randi buys herself into Vee, and the thank-you hug with Randi's hands low on her hips is both tender and a bit of a trap. "Love you, girl" at the end nearly made me wince. The dress was Pace's gift, and now the shoes are Randi's, and Vee has nothing in her account.
+Simpson's paradox as the lecture is a little on the nose. Same numbers, and the answer flips depending on how you group them. Fine, I smiled, and it's cute that the professor says "Nobody touched one of them." I'd have liked the book not to underline it.
 
-Complaints: the discount-store comedy ran long. The yeti shoe and the rhinestone platform are funny, but I got the point by the second one. The Cassie realization over-explains in a couple of places. It's also a no-sex chapter after a big one, so it reads as a bridge. It's a charged bridge, so I'll allow it.
+The dress scene in the dorm is the best part. Randi goes still and just looks. "He didn't make this *for* you. He made it *to* you." Her hand rests on the shoulder seam, and I knew exactly what was a few inches under her fingers. She put it there herself, and she's touching the cloth over it. Vee reads her silence as jealousy of Pace, of a man who sits up nights. She's half right, and she's wrong about whose jealousy. I clenched.
+
+The shopping starts as friendship, with the yeti shoe, the rhinestone platforms and the real laugh. I liked Vee being funny, and I liked Randi laughing at her. Then it turns. The boutique, the price on the sole, Randi on one knee holding Vee's foot and saying "Mm" over the plum polish. The thumb on the toenail is the only heat in the chapter, and it was a good, mean simmer. Then the card. Vee almost pays with the emergency card, Randi has already paid, and Vee's first thought is *she owed Randi now*. That's what I'll take away. Every kind thing Randi does is also a rope. The hug where Randi's hands settle on her hips and rock her is tender and proprietary at once. "Love you, girl" while Vee holds the box like it might leave her was sweet and awful.
+
+Friction: it's the second soft chapter in a row. Pace is nowhere and the heat is low. The big-box store sequence ran long. I also want to know whether Randi told Pace anything about Saturday, and nobody has said one word about the bench.
+
+1 a.m. text: "She bought her the shoes and the debt came free."
 
 GATE 22 — Sorority
 DECISION: CONTINUE
 CAPTURE: 7
-NEXT: 9
-HEAT: 2
+NEXT: 8
+HEAT: 1
 ROMANCE: 2
-ALMOST-STOPPED: "Do yetis shop here?" The discount-store shoe comedy ran a bit past funny.
-WHY: Randi's hand on the seam over her own hidden silk, then the shoes and Vee's "she owed Randi now," are quiet, layered, and a little sick-making in the right way. Cassie finally being seen by the page is a bonus. It's another bridge before the induction, but a charged one.
+ALMOST-STOPPED: none. The closest was the long big-box shoe-store comedy.
+WHY: Randi touching the seam over her own hidden strip, then paying for the shoes and leaving Vee feeling she owes her, is quiet menace and works. It's a low-heat bridge with Pace absent, so I want the induction next.
 
 LEDGER
-+ LOVE: Cassie watching Vee's face through the whole lecture. She never cared about the dress, only what it did to her friend.
-+ FEAR: Vee now owes Randi, with the credit card ready and the account empty, and the gifts are stacking up as a debt she'll pay in kind.
-+ SUSPICION: Randi's long pause with her hand on the shoulder seam means she's thinking about the silk strip inside, and she may take it out or leave it.
-+ WAITING: The induction on Thursday, with Vee walking in wearing the dress, the shoes, and Randi's silk.
-~ F21.3 DEEPENED: Randi stood with her hand on the bodice seam, and Vee still doesn't know.
-~ W20.3 DEEPENED: The strip is still in the dress, and Randi touched it without a word.
-~ G9.3 SHIFTED: Cassie is on the page, and the book says outright that she's the only one watching Vee herself.
++ FEAR: Randi paying for the shoes puts Vee in her debt, and generosity is turning into a leash.
++ SUSPICION: Vee reads Randi's silence at the dress as jealousy of Pace, so she's close to the truth and misreading the target.
++ LOVE: Cassie watching only Vee, and "Oh, yes" easing her face.
++ WAITING: The induction on Tuesday, with Vee in the dress and the new shoes, and whether Randi shows.
+~ F21.3 DEEPENED: Randi's hand rested on the shoulder seam, inches from her own hidden strip.
+~ F12.1 DEEPENED: Randi books Vee's Saturday while Cassie gets a lab and a raised eyebrow.

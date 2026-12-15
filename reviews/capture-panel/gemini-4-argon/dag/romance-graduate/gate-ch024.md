@@ -1,42 +1,50 @@
-*capture-dag-v3-grounded · gate ch024 · gemini-4-argon · romance-graduate · prompt-sha f302bdd10d12 · prose-sha b70ca89dda6a · dated · memory grounded: facts ck-ch020@consensus (audited, 5 non-fact sentence(s) dropped, 1 trimmed) + raw ch021..ch023 · history ch001..ch023 · ledger no seed 9c1c53e61e70 · 2026-11-28*
+*capture-dag-v3-grounded · gate ch024 · gemini-4-argon · romance-graduate · prompt-sha f302bdd10d12 · prose-sha b70ca89dda6a · dated · memory grounded: facts ck-ch020@consensus (audited, 6 non-fact sentence(s) dropped, 1 trimmed) + raw ch021..ch023 · history ch001..ch023 · ledger no seed d772e7aeedfd · 2026-12-14*
 
 REACTION
 
+Oh, no. Oh, *no*. Look at the very last paragraph of this chapter:
+
 *"One piece, he'd said, about the leaf and the stars. It felt like that. It had come to her all of a piece, the one and then the other, in six weeks, for no reason she had done anything to deserve. She had never been so fortunate, or so happy."*
 
-NO. NO, DO NOT DO THIS TO ME.
-Look at that ending! She is lying in his bed wrapped around him, thinking about Newton's three laws—how the thrown ball and the falling October leaf and the stars over the ridge are all governed by the same invisible equations, "all one piece"—and she realizes that bumping into Randi outside the dining hall and then having Pace walk across the coffee shop ten days later felt like "all of a piece, the one and then the other," except she thinks it was pure luck and miracle instead of *literal choreography*! It *is* all one piece, Vee! Because the same invisible hand moved both of them into your path! I actually have chills down my spine and tears in my eyes at the same time.
+IT DID COME TO YOU ALL OF A PIECE, VEE!! Because the two of them *are* one piece! You didn't stumble into Randi outside the dining hall by accident, and Pace didn't cross the coffee shop ten days later because you complained about an integral to your own table — they pointed at you on the quad, staged the collision, and texted him in line! Watching Vee take Pace's gorgeous, heartbreaking explanation of Newton's three laws ("the ball and the leaf and the stars are all doing the one thing, and once you can read it you can't unsee that they're the same, that it's all one piece") and apply it to the miracle of meeting Randi and Pace separately in the same six weeks made my stomach drop through the floor. Once she learns to read the equation, she's never going to be able to unsee that they were the same one piece all along!
 
-And let's talk about everything we just learned in this chapter, because every single mystery I have been carrying in my ledger since Chapter 1 just cracked open in the quietest, most devastating way possible.
+Wait. Let me back up and breathe, because this chapter just answered half the mysteries on my ledger while breaking my heart into a thousand pieces for *Peter*.
 
-First: **DAPHNE.**
-Since the very first page of this book (*"Daphne had built a door, once, and he had not respected it"*), I have been waiting to find out who Daphne was. I assumed she was an ex-girlfriend or a former submissive he pushed too far.
-NO.
-Pace—whose real name is *Peter*! (which means "rock," hence the chapter title *Rock*, along with the ridge, the gravity of the stars, and what he is to Vee!)—is only TWENTY-TWO YEARS OLD. He went to college at *fifteen* to escape a house he was more scared of staying in than leaving, and a school that stuck his desk in the hallway for an entire year doing long-division worksheets as punishment for teaching himself trigonometry! And when he got to college at fifteen—a child in a dorm full of grown men—the university assigned him a nineteen-year-old student tutor named Daphne. And she slept with him for two years, from fifteen to seventeen, until she turned twenty-one and could walk into bars he couldn't enter for four more years, and she shut the door on him and moved on!
-And remember in Chapter 1: *"Daphne had built a door, once, and he had not respected it."* When he was a heart-broken *seventeen-year-old boy*, he tried to push past the door when the twenty-one-year-old woman who had groomed/kept him for two years walked away to live her adult life—and he blamed *himself* for not respecting her boundary! Look at how Vee clocks it with her whole adult heart:
-*"The word for it started to form in her, the clean ugly grown-up word, and she held it down under her tongue. It was not hers to say... He believed every part of what he'd told her. That was what stayed with her. Not the arithmetic. That he had handed her the thing that had hurt him and named it luck."*
+His name is PETER!!
+Wait a second — remember in Chapter 2 when Brooke and the sorority girls were mocking the name "Pace" (*"Just Pace. Like the salsa?"*) and asking for his last name?! Is "Pace" his last name, or a nickname he took at college so he wouldn't have to hear "Peter" anymore?! Because look at how he answers Vee when she asks *"What does she call you? Your mother."*:
+*"My real name is Peter," he said... He had taken his mother out of the answer. Vee let him.*
+And earlier, when he asked about Vivienne vs. Vee, look at what he said:
+*"So the name that means love in one mouth means trouble in the other."*
+Why did he see that so clearly?! Because in his house — where leaving at age fifteen was *less scary than staying* ("I was not a good fit where I was") — the name *Peter* in his parents' mouths meant something he wanted to leave behind forever! And until tonight, we've never heard Randi call him Peter (she doesn't even know?! Or he never told her?!), and here he hands his real name to Vee in front of the fire, and she whispers *"Peter"* into the dark just to keep it!
 
-My heart broke into a thousand pieces for fifteen-year-old Peter. It explains *everything* about who Pace is now:
-- Why he started powerlifting at fifteen ("I was fifteen in a dormitory full of men... I never had to find out. Which was the point").
-- Why he is so obsessive, almost religious, about asking permission, waiting for a woman to choose, and *never* pushing past a closed door—because when he was seventeen, an older woman walked out on him and made him feel like his desperation was a violation!
-- Why he is only twenty-two, just one year older than Vee and Randi, even though he carries himself like a man ten years older!
+And he's TWENTY-TWO!!
+Hold everything! In Chapter 8, Cassie said *"That's not a boy. That's a man,"* and everyone (including me!) assumed a PhD candidate who owns a patent and a house and builds white-oak furniture had to be at least twenty-six or twenty-seven! No! He's *twenty-two*! Only one year older than Vee and Randi!
+And suddenly every single thing about who Pace is clicks into place with the most devastating clarity:
+1. He taught himself trig in seventh grade to write a fractal graphics program ("the coastline problem"), asked questions his teacher couldn't answer, and she put his desk *out in the hallway doing long division for an entire school year*. ("They took the thing you loved, and made it the punishment" — the way Vee instinctively presses her shoulder once against his arm instead of saying *I'm sorry* because she knows he didn't open the door for pity? God, they are soulmates. I don't even care, they are actual soulmates.)
+2. He went to college at *fifteen*. A fifteen-year-old boy in a dorm full of grown men! *That's* why he started powerlifting ("I was fifteen in a dormitory full of men... It was a useful incentive. / Did it work? / I never had to find out. Which was the point")! That explains the build, the discipline, the quiet watchful stillness!
+3. AND DAPHNE!!
+My Waiting item from Chapter 1 (*Who Daphne was, and what happened when Pace forced her door open in the past*) just got answered, and I was NOT ready for what the answer actually is!
+When he was a lonely fifteen-year-old child prodigy in a dorm of grown men, the university assigned him a nineteen-year-old female tutor ("to help the child find his feet"). And she slept with him for two years, from fifteen to seventeen, and then dumped him when she turned twenty-one and wanted to go to bars where a seventeen-year-old couldn't legally stand!
+Wait: look at how Chapter 1 introduced Daphne inside Pace's head outside the locked bathroom door:
+*"Daphne had built a door, once, and he had not respected it. He had gone in where he had not been asked, and it had cost him, and he had learned."*
+Oh, my god. At seventeen, when twenty-one-year-old Daphne was pulling away and shutting the door on him to go live her adult twenty-one-year-old life, seventeen-year-old Peter tried to push through her door to keep her, and she left him! And he walked away from being groomed at fifteen blaming *himself* for not respecting her boundaries when it ended, and built his entire adult sexual ethic around *never* pushing a door a woman hasn't opened!
+And look at Vee's reaction: she does the math (nineteen and fifteen), feels the ugly grown-up word form under her tongue, and *holds it down* because she sees that he's defending the only tenderness he had in those two years ("that he had handed her the thing that had hurt him and named it luck"). The emotional intelligence of this scene had me in tears.
 
-Second: **What does she call you? Your mother.** / **"My real name is Peter."**
-Look at the contrast between Vee's Ohio childhood—church basement foil pans, washed Cool Whip containers, a wedding-present spice rack with unopened saffron, her nurse mother calling her *Vivienne* as a rule and her jet-engine-mechanic father calling her *Vee* as love—and Pace's answer:
-*"My mother stays home. My father works in a chemical plant."* And when she asks what his mother calls him, he takes his mother completely out of the sentence and gives her his real name instead: *Peter*. Wait—does *Randi* even know his real name is Peter, or that he's twenty-two, or about the seventh-grade hallway, or Daphne?! Remember in Chapter 1, Randi's sorority sisters didn't even know his last name, and Randi decided in the bathroom mirror that he must never know more of her! Meanwhile Vee just gave him her whole Ohio life and he gave her *Peter*, the seventh-grade hallway, Gabriel's Horn (the shape you can fill with a cup of paint that has an infinite surface area you can never paint the outside of!), fractals, Newton's three sentences, and Daphne!
+And what about the ragged scar high on the inside of his thigh ("wider than her finger and longer than her hand")?!
+When Vee touches it and asks *"This?"*, he doesn't pull her hand away — he lays his hand right on top of hers, presses her palm gently *down* onto the ragged scar, and says, *"Not tonight."* And she turns her palm up under his so their hands are clasped right over the scar! Compare that to every cold, locked door with Randi. With Vee, even a "not tonight" is an open promise.
 
-And third: **THE SCAR ON HIS THIGH.**
-When her hand finds that ragged scar high up the inside of his thigh—"wider than her finger and longer than her hand"—and he doesn't pull her hand away, just lays his own hand gently over hers and presses her palm right down onto the scar and says *"Not tonight"*! And she turns her hand over under his so their palms are together over the scar, and says *"Peter"* into the dark just to keep it!
-Wait: what is that ragged scar on his inner thigh, and is it connected to why he was less scared of leaving home at fifteen than staying?! Because a door with a time on it (*"Not tonight"*) is the exact opposite of the doors Randi locks in his face—he is going to tell Vee about that scar when he's ready, and he kept her hand right on it!
+WAIT A SECOND. We need to talk about the plot bomb at the start of the chapter:
+*PACE IS FLYING TO BERKELEY ON MONDAY MORNING FOR THREE DAYS!!*
+His supervisor's baby came early today (Sunday afternoon), so Pace has to fly to California tomorrow morning to give his supervisor's talk — which means **Pace is going to be out of state on Tuesday for Vee's honor society induction!!**
+Hold on. Stop and do the math on what this means:
+1. In Chapter 18, Vee invited Randi to the Tuesday induction, and Randi lied that she had an unmissable officer meeting with Brooke (my Suspicion S18.7 was that Randi couldn't go because *Pace* might be there, or she couldn't bear to watch Vee in Pace's dress!).
+2. Now Pace is *gone* for three days — Monday, Tuesday, Wednesday!
+3. Tomorrow is Monday (stats class!). Vee is going to tell Randi that Pace had to fly to Berkeley and won't be there on Tuesday!
+4. Which means on Tuesday, when Vee puts on Pace's burgundy silk dress (with Randi's secret cum-stained silk strip sewn inside the bodice!) and Randi's four-inch boutique heels, and walks into that ceremony with no underwear on... *Pace will be three thousand miles away in California, and Randi will be right here in town!*
+Wait — why is the chapter called *Rock*?!
+Wait: is it because Pace is Vee's rock? Or the stars and the ridge? Or because *Peter* literally means *Rock* (from the Greek *Petros* / "Thou art Peter, and upon this rock...")?! YES! His real name is Peter — *Rock*!
 
-AND HOLD ON: **HE CAN'T COME TO TUESDAY'S INDUCTION.**
-Wait a minute! His supervisor's baby came early and Pace has to fly to Berkeley on Monday morning for three days—meaning Pace is going to be across the country in California on Tuesday when Vee wears the burgundy dress and Randi's four-inch heels to her honor society induction!
-Stop and do the math on Tuesday afternoon right now:
-1) Vee's critical nurse mother ("Vivienne") is coming to the induction!
-2) Pace is going to be in Berkeley for three days!
-3) Randi told Vee in Chapter 18 that she *couldn't* come to Tuesday's induction because Brooke had a mandatory officers' meeting—WAIT A SECOND. Last night in Chapter 23, Randi whispered *"Fuck Brooke"*! And now Pace won't be in town on Tuesday! Is Randi going to skip Brooke's meeting and show up at Tuesday's induction in Pace's place while Pace is in Berkeley?!
-
-Zero explicit sex in this chapter, and it is still an effortless 10/10 for me because the emotional intimacy of that couch scene under the quilt was deeper and more thrilling than anything I've read in years.
+I am terrified and exhilarated for Tuesday. Pace is getting on a plane tomorrow morning, leaving Vee and Randi alone in Blacksburg for three days with the dress and the shoes!
 
 GATE 24 — Rock
 DECISION: CONTINUE
@@ -45,14 +53,15 @@ NEXT: 10
 HEAT: 1
 ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: Finding out that Pace is twenty-two, went to college at fifteen, and learned his strict boundary rule from a nineteen-year-old tutor named Daphne ("he had handed her the thing that had hurt him and named it luck") completely floored me. The intimacy of him giving Vee his real name ("Peter") and holding her palm over his thigh scar with "Not tonight," combined with the bomb that he'll be in Berkeley during Tuesday's induction, makes the next chapter unmissable.
+WHY: This is one of the most moving, intimate chapters in the book — Pace giving Vee his real name (*Peter*, literally "Rock"), the devastating reveals of why he went to college at fifteen and who nineteen-year-old Daphne actually was, and that final gut-punch of dramatic irony where Vee marvels that Randi and Pace came to her "all of a piece." And now Pace is flying to Berkeley for three days, leaving Vee and Randi alone in town for Tuesday's induction!
 
 LEDGER
-+ LOVE: Vee's Ohio childhood details—the church-basement foil pans and Cool Whip containers, the unopened saffron jar "old enough to vote," and Pace's observation that "the name that means love in one mouth means trouble in the other."
-+ LOVE: Pace explaining why math is beautiful—Gabriel's Horn (a shape you can fill with a cup of paint whose outside surface is infinite), the coastline paradox, and Newton's three sentences connecting a thrown ball, a falling leaf, and the stars.
-+ LOVE: The heart-stopping intimacy of Pace laying his hand over Vee's on his ragged inner-thigh scar and saying "Not tonight" without moving her hand away—giving her a door with a future time on it instead of a wall—and Vee whispering his real name, "Peter," into the dark.
-+ SUSPICION: With Pace flying to Berkeley for three days and missing Tuesday's induction—and after Randi's "Fuck Brooke" in Chapter 23—Randi is going to show up at Tuesday's induction (or after it!) while Pace is across the country.
-~ W1.4 ANSWERED: We finally know who Daphne is—not a submissive he pushed too far, but the nineteen-year-old college tutor assigned to him when he arrived at university at fifteen, who kept him for two years and then shut the door when she turned twenty-one, leaving seventeen-year-old Peter blaming himself for not respecting her exit.
-~ W13.3 SHIFTED: Pace gave Vee a flat, two-sentence fact about his parents ("My mother stays home. My father works in a chemical plant"), removed his mother from the question of what she calls him ("My real name is Peter"), and admitted he was less scared of leaving for college at fifteen than of staying home—pointing directly to whatever happened in that house before he left.
-~ W17.4 SHIFTED: We learned the inner-thigh scar is ragged, wider than Vee's finger and longer than her hand, and when she touched it Pace held her hand against it and said "Not tonight"—promising the story will come later.
-~ W18.3 SHIFTED: Tuesday's induction is now just two days away, and Pace just found out he has to fly to Berkeley for three days to cover his supervisor's talk—meaning Vee will be walking into that room in the dress he made without him in the audience.
++ LOVE: Pace's explanation of why math is beautiful (Gabriel's Horn holding a cup of paint inside while needing infinite paint outside, the fractal coastline problem, Newton's three sentences uniting the thrown ball, the falling October leaf, and the stars).
++ LOVE: The way Vee handles the Daphne reveal — doing the 19-and-15 arithmetic in her stomach, holding the ugly word down under her tongue because she sees he's defending the only warmth he had at fifteen, and just fitting herself along his side with her hand over his heart.
++ LOVE: "Not tonight" over the ragged inner-thigh scar — Pace pressing Vee's hand *down* onto the scar and holding it there instead of pushing her away, turning a boundary into intimacy.
++ LOVE: The devastating dramatic irony of the final paragraph — Vee taking Pace's line about the universe being "all one piece" and marveling that stumbling into Randi and then Pace happened "all of a piece, the one and then the other, in six weeks, for no reason."
++ FEAR: Pace is flying to Berkeley for three days (Monday through Wednesday), leaving Vee without him on Tuesday night in the burgundy dress — and leaving Randi in town with the field completely clear while Pace is three thousand miles away.
+~ W1.5 ANSWERED: Daphne was Pace's nineteen-year-old assigned college tutor when he was a lonely fifteen-year-old freshman prodigy; they were together for two years until she turned twenty-one and left him behind because he was seventeen, which means his "I didn't respect her door" guilt from Ch 1 is actually a seventeen-year-old boy blaming himself for how an older girl's statutory relationship with him ended.
+~ S10.5 DEEPENED: We now know the inner-thigh scar is "ragged, wider than her finger and longer than her hand" and connected to a story he says is for "Not tonight" — and given that leaving home at fifteen was "less scary than staying" where his father worked at a chemical plant, the scars and the closed door around his parents are definitely linked.
+~ W13.4 DEEPENED: Pace reveals his real name is Peter (taking his mother out of the answer), his father works at a chemical plant, and leaving home at fifteen was less frightening than staying because "I was not a good fit where I was" — and he holds Vee's hand over his ragged thigh scar saying "Not tonight."
+~ S18.7 SHIFTED: We found out Pace WAS planning to be at Tuesday's induction until his supervisor's baby came early on Sunday afternoon — so when Randi begged off in Ch 18, she was avoiding either Pace or the dress, and now Pace is suddenly going to be in Berkeley on Tuesday instead!

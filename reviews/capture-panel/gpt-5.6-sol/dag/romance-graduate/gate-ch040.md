@@ -1,42 +1,36 @@
-*capture-dag-v3-grounded · gate ch040 · gpt-5.6-sol · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 7836f8087b8a · dated · memory grounded: facts ck-ch030@consensus (audited, 3 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch037 · history ch001..ch037 · ledger no seed d7055fa3d861 · 2026-12-09*
+*capture-dag-v3-grounded · gate ch040 · gpt-5.6-sol · romance-graduate · prompt-sha f302bdd10d12 · prose-sha a7767854789e · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch039 · history ch001..ch039 · ledger no seed ddd838a23d0c · 2026-12-14*
 
-REACTION — Oh, this hurt in the quietest, kindest place. Vee stopped at the door.
+REACTION — Oh, *boyfriend*. One ordinary word finally found the hollow place.
 
-That is the whole chapter for me. She smelled popcorn, remembered the version of her life that existed before every weekend became Pace and Randi, and knocked. Nobody drew her in, interpreted the pause, or made being wanted irresistible. She chose to return to the ordinary friendship she has been allowing herself to drift away from.
+Vee has been able to say sex, spanking, naked photographs, three times in one night—everything that once felt unspeakable—and this is the word that catches under her ribs. Kayla uses it casually because from the outside that is obviously what Pace is. Meg uses it because there is no other sensible name. Every time, Vee’s face gives away that the relationship she can live inside so happily still has no word Pace has actually offered her.
 
-And Meg’s “Cast out from Shangri-La?” got me because everyone can see the shape her life has taken now. Pace’s house is paradise, but it is also elsewhere. Vee has been vanishing into it so completely that finding her doing laundry in her own dorm is surprising. She still draws the line at carrying her dirty underwear to his house, but the joke barely conceals how close she is to crossing into something domestic neither of them has named. Her things already have a drawer there. Now his shirt is going through her laundry here. Their lives are migrating toward each other by objects while the relationship itself remains wordless.
+And Meg sees. Of course Meg sees. Not with Randi’s uncanny fluency, because Meg has no stolen map and no erotic investment in opening Vee further. She notices one repeated flinch, waits until Kayla has gone, asks the exact question, and then does not make Vee answer it. “Do you want him to?” is so simple and so devastating because Vee has been protecting herself with a different question: *Does he feel it?* She can answer that one with salmon and scrunchies and the drawer and the way he reads to her with her head in his lap. Wanting him to *say* it would mean admitting that the actions are not entirely enough.
 
-Kayla smelling the flannel was both hilarious and strangely sad. Of course it smells generic now. Vee washed away the finite supply of Pace she had been rationing since the hike. Earlier, that loss would have felt enormous; now she can wash the shirt because she no longer needs it to preserve the only trace she has of him. She can get more of his smell next weekend. That is security, and I loved it. But Kayla’s “To me” matters too. The shirt does not carry some objectively intoxicating man-smell. Vee’s body has made Pace’s scent meaningful because it is his.
+I felt almost embarrassingly relieved to see her on Meg’s bed again. The movie is already halfway over; nobody makes her account for the weeks she has missed or earn her place back. They shift over. The bowl comes to her. Kayla treats the washed flannel like a holy relic and then gently smooths it down when the magic smell is gone. It was silly and ordinary and affectionate, and I needed Vee to remember that there are rooms she can enter without being chosen as the most fascinating person in them.
 
-I loved seeing her be filthy and silly with women who want absolutely nothing from the story. “We’d have to get out of bed” was such an easy little boast, and the face-up correction made me laugh. This is Vee bringing her changed sexual self back into an old room without either hiding it or turning it into a detailed performance for someone’s appetite. Meg and Kayla tease, delight, ask about the reading, and move on. Nobody extracts the position, the wetness, what Pace could see, or whether he “took care” of her. After all those brunches, the simplicity felt almost shockingly safe.
+Her joke about never getting out of bed made me happy because the old shame is genuinely loosening. She can make the sexual joke herself, enjoy the girls’ delight, and then let the weekend widen into Pace reading *Alice in Wonderland* in voices. That domestic sweetness hit harder than another description of how well he touches her. Of course he does voices. Of course she lies with her head in his lap while he reads. The life they have together is almost offensively boyfriend-shaped.
 
-And Pace reads *Alice in Wonderland* to her in voices. Of course he does. That image is almost offensively tender: her head in his lap, face up, while this exact, reserved man performs characters for her. It adds another whole dimension to the weekends Randi keeps reducing to collectible erotic detail. Vee and Pace are not only having extraordinary sex and elaborate meals. They are being ridiculous and quiet and childlike together. They have made rituals.
+Then Randi’s name lights Vee exactly the same way Pace does, and Kayla catches it instantly: “That’s your Pace face.” Honey. There it is from someone with no hidden information at all. Vee has one face for the two people she cannot yet understand as parts of the same love story. She sticks out her tongue because she thinks Kayla is teasing her for enthusiasm, but Kayla has just identified an equivalence Vee still cannot name.
 
-Then Kayla saw it: “That’s your Pace face.”
+The flannel at the end hurt. She washes it, and Pace’s actual smell is gone. Kayla cannot find him in it; Vee cannot either. She puts it against her bare skin anyway and supplies his bed from memory, his heavy sleeping arm, the permanence she feels inside the relationship—and then the collar gives her only fabric softener. That is Pace’s silence in object form now: the beloved thing is real, the memory is real, but she is having to breathe meaning back into an absence.
 
-That landed hard. Vee lights at Randi’s name exactly the way she lights at Pace’s. Somebody outside the entire concealed structure has now recognized the equivalence in her face, and Vee still cannot. She sticks out her tongue because it is easier to make the observation into teasing than examine what Kayla actually noticed. But the body has stopped distinguishing the relationships as sharply as Vee’s language does. Boyfriend and “new friend” are producing the same involuntary radiance.
+And the chapter does not let her flee that absence by driving out to him. She opens the stats reading in the cold room and stays. I am glad for that. Her world has narrowed into saturated weekends with Pace and Randi, and here she is again with popcorn, Meg’s careful question, Kayla’s whole-face crying, Cassie asleep below her, ordinary work waiting on the desk. But it also means she lies awake until after two with the word still unanswered.
 
-The *Titanic* crying was exactly the ordinary intimacy I have been missing for her. Kayla crying with her whole body, Meg denying the evidence in her own face, Vee watching Kayla instead of the movie—this is love that does not need to be exceptional, selected, sexually charged, or earned through disclosure. Meg even gives Vee a clean standing invitation: smell popcorn, knock. No performance required. Just come in.
+I want Pace to call her his girlfriend so badly, and I am frightened of how little that word can repair now. If he gives it to her, she will hear the security she is starving for. She still will not know that the woman who gives her the same face is already his girlfriend too.
 
-And Vee does leave. She goes back to the cold room, where Cassie is asleep facing the wall, and that image pricked me. The warm room with Meg and Kayla was available because Vee stopped; the room she actually shares has become a place she enters after everyone is asleep. Cassie has been watching Vee disappear school night by school night, and now even when Vee stays home, Cassie gets only the darkened aftermath. I am relieved Vee reconnected with Meg and Kayla, but I am not ready to believe the drift from Cassie has repaired itself.
-
-The flannel after the wash was beautiful. It no longer smelled like Pace, so Vee put it against her bare skin and made the intimacy anew from memory. Her nipples tightening under it gave the chapter a low, private charge, but the ache was in the sleeping arm: too heavy over her ribs, inconvenient and beloved. She does not miss only what he does to her. She misses the weight of him unconscious, the unperformed fact of sharing a bed.
-
-And still she opened the stats reading. That may be the healthiest final beat she has had in a while. She wore Pace, carried the movie’s grief in her face, sat in the room where Cassie slept, and returned to the life she is supposed to be building. She did not drive out to the woods. She did not call Randi to interpret the longing. She stayed in her own cold room and did her work.
-
-This was absolutely a bridge chapter, but it did not feel empty. It reminded me that Vee has a whole life beyond the two people saturating her weekends—and that those quieter friendships may be the only place left where no one knows more about her story than she does.
-
-GATE 35 — Kernel
+GATE 40 — Kernel
 DECISION: CONTINUE
-CAPTURE: 8
-NEXT: 9
+CAPTURE: 9
+NEXT: 10
 HEAT: 1
-ROMANCE: 2
+ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: Vee’s ordinary return to Meg and Kayla gave her a safe place to be sexual, silly, and loved without anyone extracting more than she offered. But Kayla recognized that Randi’s name gives Vee the same face Pace does, and I urgently want to know when Vee will understand what everyone else can already see.
+WHY: Meg noticed the tiny wound every casual “boyfriend” opened and asked whether Vee wanted the word without demanding an answer. Vee’s ordinary friendships widened her world again, but the washed flannel and its missing scent made clear how much meaning she is supplying to Pace’s silence herself.
 
 LEDGER
-+ LOVE: Meg’s “Smell popcorn. Knock.”—a standing invitation back into ordinary friendship that asks Vee for no performance at all.
-~ F9.2 SHIFTED: Vee has not lost her wider friendships completely; she chose Meg and Kayla’s room and was welcomed instantly, but Cassie still receives only the late-night version of a life increasingly lived elsewhere.
-~ W4.4 DEEPENED: Kayla sees that Randi’s name puts the same radiant expression on Vee’s face as Pace’s, while Vee still treats the resemblance as a joke instead of evidence.
-~ F35.1 DEEPENED: Pace’s shirt no longer needs to preserve his scent because Vee assumes she can return to his body and bed, making the unnamed relationship feel secure enough to stop asking what it is.
++ LOVE: Meg seeing Vee flinch at “boyfriend,” waiting until they were alone, and letting “Do you want him to?” remain unanswered.
++ WAITING: I need Pace to say what Vee is to him—and to see whether the word comforts her enough that she stops noticing everything it still does not tell her.
+~ F9.2 SHIFTED: Vee has not lost Meg and Kayla to the saturated weekends; she can still knock halfway through a movie, receive the popcorn bowl, and be folded back into ordinary friendship without paying for her absence.
+~ F36.1 DEEPENED: Everyone else can casually call Pace her boyfriend, but because he has never said it, the word catches visibly every time; Vee can live inside his actions until somebody names the missing language aloud.
+~ W36.3 DEEPENED: Vee now knows she wants some verbal recognition from Pace, even if she cannot answer Meg directly, while the far more consequential truth about Randi remains inside the same silence.
+~ W39.3 DEEPENED: Kayla recognizes that Randi’s name gives Vee the same radiant “Pace face,” an outside witness seeing the equivalence before Vee can name what her recurring private time with Randi is becoming.

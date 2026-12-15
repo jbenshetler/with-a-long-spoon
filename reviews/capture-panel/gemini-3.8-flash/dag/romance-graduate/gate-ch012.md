@@ -1,34 +1,32 @@
-*capture-dag-v3-grounded · gate ch012 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 52572063c1f1 · dated · memory grounded: facts ck-ch010@consensus (audited, 1 non-fact sentence(s) dropped, 1 trimmed) + raw ch011..ch011 · history ch001..ch011 · ledger no seed 3d56acb43631 · 2026-11-28*
+*capture-dag-v3-grounded · gate ch012 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha a689ab7686f9 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 1 trimmed) + raw ch011..ch011 · history ch001..ch011 · ledger no seed 1e2e47b2c368 · 2026-12-14*
 
 REACTION
 
-Oh, god. The sheer dramatic irony of this chapter is giving me heart palpitations.
+The sheer, dizzying vertigo of being in that dining hall with Vee and her friends while carrying the absolute wreckage of Chapter 11. My stomach dropped through the floor.
 
-Here is Vee, glowing in the warm gold light of the athletic dining hall, surrounded by friends doing that breathless, giddy girl-talk interrogation we’ve all lived through—analyzing text messages like sacred scripture, counting the exact days since a kiss, obsessing over *what to wear*—while my stomach is in a cold knot because *I know what is inside that house.*
+On the surface, this is the most charming, relatable collegiate scene imaginable. The athletic dorm with the good food and the golden west light, Meg’s dry, measured cynicism, Kayla’s chaotic, curling energy interrogating every text like it’s national security—it feels so bright, so safe, so sweetly young. Vee giggling over french fries, holding the phone away like a prize, counting the exact twelve days since their only kiss, laughing about him being an “obnoxious” math genius who powerlifts. It is pure, bubbly, early-stage dating euphoria.
 
-I know about the heavy walnut table in the bedroom with the top lifted off. I know about the deadbolt Randi turns over the second she steps in. I know Steely Dan is probably queued up, and I know that four days ago, Randi was in that exact house riding Pace to the smell of Vee’s gardenia-and-chlorine skin before storming out in the dark.
+And it is completely terrifying because of what we know.
 
-The contrast between Vee’s pure, sweet, agonizing anticipation and the trap waiting on the other side of that front door is almost unbearable. Look at how she describes him to Meg and Kayla: *"He's not pushing. It's the opposite. He asks me first... climbing the walls over a man asking me what I want for dinner."* She is experiencing his restraint as the ultimate romantic respect. She thinks he is this unicorn of a man who is so gentle and patient he’s practically an endangered species. She has completely edited the cab scene—notice how she skipped the part where she stripped naked and let him stare at her wet breasts while she warmed his freezing hand against her bare stomach! She kept that private, hoarded it like gold, because it belongs to the fantasy she is building.
+Vee thinks she’s heading into the classic, nerve-wracking rite of passage: the boy’s apartment. *“Would you come to my house Saturday. Two o’clock.”* She’s blushing about what to wear, letting her girlfriends map out her hair and tell her to bring an overnight bag, totally bewildered and intoxicated by his restraint. She literally says out loud: *“He’s not pushing. It’s the opposite. He asks me first… And I’m the one who can’t think straight, climbing the walls over a man asking me what I want for dinner.”* That gave me full-body chills. She thinks his gentleness is innocence. She thinks his withholding is old-fashioned respect. She has no idea that the house she’s walking into contains a custom-built leather spanking bench, Steely Dan on the stereo, and the lingering scent of Randi’s citrus perfume from the panic-fueled ride four days ago.
 
-And Kayla’s deadpan reality check: *"There's no meal at two, Vee. He's not asking you over to eat... He wants you for the afternoon."*
+And Kayla’s accidental bullseye: *“Two in the afternoon is not dinner. It’s not lunch either. He wants you for the afternoon.”*
 
-Kayla has no idea how terrifyingly right she is. It’s *not* for a meal. Pace doesn't host casual afternoon hangouts. Pace builds furniture for sexual exposure, turns on vintage rock, and peels women out of their armor until they weep.
+Oh god. She’s walking right into the center of the web. What is Pace’s move here? Randi walked out on him Sunday night, shattered and frozen, and now Pace is inviting Vee into his sanctum—into the very rooms where Randi rides him and unravels. Is he doing this because he’s falling for Vee and genuinely wants her there? Or is he setting the stage for the next phase of the pointing game, escalating the dare? And where the hell is Randi right now? Does Randi know Saturday is happening? If Randi shows up at that house—or if she finds out after—it’s going to detonate.
 
-And what is Randi doing right now? Randi left his house freezing and pissed off on Sunday night after realizing Pace was keeping Vee's softness to himself. Does Randi know Vee is coming over on Saturday at two? Did Pace invite Vee on his own to fix the secret he kept, or is this the next phase of the plan?
-
-Saturday at two o'clock. The freight train is officially pulling into the station. I need Saturday right now.
+This was a short bridge chapter, but the tonal whiplash between Vee’s innocent dorm-room giddy anticipation and the pitch-black psychological reality waiting across town made the hair on my arms stand up. Saturday at two. I am holding my breath.
 
 GATE 12 — What to Wear
 DECISION: CONTINUE
-CAPTURE: 9
+CAPTURE: 8
 NEXT: 10
 HEAT: 0
 ROMANCE: 2
 ALMOST-STOPPED: none
-WHY: The giddy, realistic girl-talk in the dining hall provides the ultimate agonizing contrast to the trap waiting for Vee behind Pace's front door.
+WHY: The contrast between the bright, funny, completely normal girl-talk over fries and the suffocating secret reality of Pace's house is unbearable dramatic irony. Seeing Vee climb the walls with giddy excitement while walking straight toward the bench has me completely hooked.
 
 LEDGER
-+ SUSPICION: Pace invited Vee to his house without telling Randi, trying to claim Vee entirely for himself.
-+ WAITING: Vee walking through Pace's front door on Saturday at two o'clock.
-~ [F4.2] DEEPENED: Vee is climbing the walls over his polite restraint and is walking completely defenseless into his house on Saturday.
-~ [F8.2] DEEPENED: Vee is building Pace into the ultimate respectful dream man, which means the reality of his bedroom and the bench will devastate her even harder.
++ WAITING: Vee crossing the threshold into Pace's house on Saturday at two o'clock.
++ FEAR: Pace is going to let Vee see the house without realizing how much of Randi's phantom presence is carved into the woodwork.
++ SUSPICION: Pace invited Vee over for Saturday afternoon without telling Randi, reacting to Randi walking out on him on Sunday.
+~ F4.2 DEEPENED: Vee admitting to her friends that his patience makes her climb the walls proves she is completely conditioned and ready to surrender to whatever he asks for.

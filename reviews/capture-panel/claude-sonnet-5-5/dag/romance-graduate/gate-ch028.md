@@ -1,33 +1,32 @@
-*capture-dag-v3-grounded · gate ch028 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 4329ff87099d · dated · memory grounded: facts ck-ch020@consensus (audited, 2 non-fact sentence(s) dropped, 1 trimmed) (stale) + raw ch021..ch023 · history ch001..ch023 · ledger no seed 5b38a2045486 · 2026-11-06*
+*capture-dag-v3-grounded · gate ch028 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 60e2e95b415a · dated · memory grounded: facts ck-ch020@consensus (audited, 6 non-fact sentence(s) dropped, 1 trimmed) + raw ch021..ch027 · history ch001..ch027 · ledger no seed 12b9a5b16bec · 2026-12-14*
 
 REACTION
 
-Oh, this is the chapter I've been dreading since ch23, and it's worse than I thought, because it's lovely. Randi gets Vee's confession and does exactly what I feared. She tells Vee the fight is a gift, calls it "the only thing that matters," and sends her back to Pace in a costume she designed. "Not today." "He won't text you." "He waits to see what you walk in wearing." Randi isn't comforting Vee. She's choreographing the apology, and she's doing it with total warmth. I watched Vee's clenched thing let go "because Randi had said so," and it made my skin crawl.
+Oh, this one is a slow, ominous aftermath chapter, and I felt every inch of it. Vee walks into the sorority house, the place Randi has been keeping from her, and Brooke answers the door with a folder on her. "You're the stats friend." I got chills. Vee thinks the beautiful shampoo-model girl is just a sister from the smoothie shop. She has no idea.
 
-The one place Randi nearly slips is the line about the blonde, the one who "could land a thing on you at all". I wonder how much she knows. Is the blonde hers? The book keeps that open, and I'm glad. The bartender's account makes a plant unlikely, but I notice Randi never asks one question about her.
+The real event is Randi's advice. Vee arrives wounded and ready to fix it today. Randi stops her: "Not today." Then she tells her to wait a day, go in sure and not sorry, and "he won't text you." Randi knows that last part, because she sat in his den with his phone. She's steering the fight's timing and sending Vee off in a dress, shoes and scarf of Randi's choosing. It's the lap scene turned into a dress-up game. I like that she doesn't wreck the fight, though. She tells Vee the truth about the jealousy and the chair. It's real comfort and it's also management, and that's the ugliest, most interesting thing she's done.
 
-The dress-up scene is the heat I was starving for. It's all in the touch: the kneeling, the hand under the skirt on her thigh, the thumb in the hollow behind her knee, Vee unable to see any of it. "Being given no say in where her foot went made her surer of it." That's the book's thesis again, and it's a little too tidy, but the charge is real. Randi's eyes on her bare feet, and that unnamed look "there and gone," are exactly the Randi leak I've been waiting for. And "Move in. I mean it" made me ache.
+The heat is a slow simmer, and I liked it. Randi on her knees, her hand under the long skirt, her thumb in the hollow behind the knee, and Vee thinking it's nothing, just dress-up. The ending kiss, with Vee noticing she didn't brace, is the turn. And Randi's Kentucky vowel in "bath" slipping through while Vee puts it across an ocean. I'm still pleased with that.
 
-The Edna Mode laugh is a great breather, and it makes the manipulation worse, because their friendship is real. The kiss Vee doesn't brace for, and the Swiss lake and the grandmother with trams, told with a straight face. Dramatic irony at full heat. I also notice Randi sending Vee off in her own shoes, scarf and instructions. She's putting herself on Vee's body to walk into Pace's house. That is either brilliant or cruel, and probably both.
+The grudges: the opening alarm and sink stretch ran long, and the narration says "like a woman signing off on a commission" a bit much. I'm also noticing Vee got a lot of comic relief with Edna Mode. It's fun, but it's a quieter chapter.
 
-Still no Randi POV, seven chapters now. I'm getting greedy for it. Mild drag in the long morning prep and the apple walk, but it's short compared to what it pays.
+The dread: Randi dressing Vee for the apology, with cognac shoes that cost more than a semester of books, means Vee is wearing Randi into Pace's door. And Pace is going to be blindsided.
 
-GATE 24 — broken-in
+GATE 28 — broken-in
 DECISION: CONTINUE
 CAPTURE: 8
 NEXT: 9
 HEAT: 2
 ROMANCE: 2
-ALMOST-STOPPED: "The day was a show-off. Bright, cold, so clear it looked rinsed, the last gold leaves down and crunching, the sky doing nothing but be blue." (the weather and walk padding)
-WHY: The shoe-fitting scene is the charge, and Randi managing the apology is the dread I read for. Vee walking into Pace's house in Randi's shoes, scarf and instructions has me desperate for Saturday night.
+ALMOST-STOPPED: none. The nearest was the long morning-routine stretch: "She did the rest of her face, and it brought her up from *crime scene* to *long night*..."
+WHY: Randi managing the apology's timing, the fitting under the skirt, and the vowel slipping in "bath" are quiet menace and real charge. Brooke's folder on Vee is a great chill. I want the apology scene, and Randi's side of it.
 
 LEDGER
-+ FEAR: Randi scripted Vee's apology to Pace down to the shoes and scarf, so the reconciliation is Randi's staging, and Pace will read it as Vee's.
-+ LOVE: The shoe-fitting, with Vee unable to see Randi's hands under the skirt and the thumb behind her knee.
-+ LOVE: The Edna Mode laugh, a real friendship hiding inside the manipulation.
-+ SUSPICION: Randi's look at Vee's bare feet, and the blonde never being questioned, mean she knows more about Thursday than she shows.
-+ WAITING: Saturday night, Vee at Pace's door in Randi's shoes and scarf, and what Pace does.
-~ F23.3 DEEPENED: Vee did run to Randi, and Randi gave comfort that steers rather than tells the truth.
-~ F9.1 DEEPENED: Vee skipped class and chose Randi's room over waking Cassie.
-~ W20.4 DEEPENED: Seven chapters now without Randi's head.
-~ W23.6 DEEPENED: Pace's side of the fight is still unseen and Randi says he won't text.
++ FEAR: Randi is now steering Vee's apology (wait a day, wear my shoes and scarf), so Vee will walk into Pace's door as Randi's creation.
++ SUSPICION: "He won't text you" means Randi knows what's on Pace's phone, and she's using it.
++ LOVE: Vee noticing she didn't brace for the kiss, and Randi's hand under the skirt while she was "just tended to."
++ SUSPICION: Brooke already has a folder on Vee, so the house knows more than Vee has told it.
+~ F27.1 DEEPENED: Vee did go straight to Randi, and Randi took the wound and began managing it.
+~ S27.2 SHIFTED: Randi's reaction to the blonde is pure outrage, so she may not have been involved. I'm still unsure.
+~ W27.5 ANSWERED: Randi comforted her and told her to wait a day. Pace's response is still open.
+~ S18.6 DEEPENED: Randi's "bath" and "sleep" vowels slipped again, and Vee still files them across an ocean.

@@ -1,29 +1,32 @@
-*capture-dag-v3-grounded · gate ch001 · gemini-4-argon · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 93e816807722 · dated · memory grounded: facts none · history none · ledger no seed f9519cff5c66 · 2026-11-28*
+*capture-dag-v3-grounded · gate ch001 · gemini-4-argon · romance-graduate · prompt-sha f302bdd10d12 · prose-sha b441d6f23332 · dated · memory grounded: facts none · history none · ledger no seed f9519cff5c66 · 2026-12-14*
 
 REACTION
 
-Holy shit. *"There you are, Randi."*
+Hold on. Hold *on*. That's *Randi*.
 
-I literally stopped breathing for a second when he said her name. I was *completely* convinced this was Vee—or actually, partway through, I was slightly confused about the timeline because the blurb made it sound like Randi steers Vee to Pace, and here they were already an established thing, and I was just rolling with it thinking we started *in media res* with Vee. And then he says *Randi*. What a move. Because now the entire jacket blurb just clicked into a completely different, terrifying shape in my head: Randi isn't just some bored glamorous puppet-master looking for a threesome or a thrill. Randi got cracked wide open on that bench, terrified herself because Pace actually *saw* her underneath the sorority armor, decided "never again" in the bathroom mirror, and—what?—is she going to bring Vee in as a human shield?! As a proxy so she can still get the heat and the intimacy through somebody else's body without ever having to be the one begging on the bench again?!
+I spent the entire first two-thirds of this chapter assuming I was watching Pace and Vee — the sorority bag, the twenty-one-year-old, the apple slices, the bench, him asking and taking his time — and then he bends down to her face while she's crying on the leather and says *"There you are, Randi,"* and my stomach actually dropped. In the best possible way. I had to stop and reread the jacket just to orient myself. We aren't even at Vee yet. This is the prequel beat to the whole setup on the back cover.
 
-Let me back up because my God, this chapter. This is *exactly* what I have been starving for and failing to find on KU for two years. The prose is so clean and unhurried and confident, and the heat is *unreal*. The kitchen scene with the honeycrisp apple—slicing it thin and putting the cut sides up because he noticed she eats them faster that way, watching her food-policing brain calculate if an apple is safe, and then the way the eating turns into teasing when she's straddling him and his hands keep stopping just short of her breasts. That had more actual erotic charge before anyone took a stitch of clothes off than whole chapters of standard BookTok dirty talk.
+And then the bathroom scene happened, and suddenly the entire premise of this book clicked into place with this awful, thrilling, mechanical precision. *That's* why there's a plan. *That's* why Randi steers another girl into his bed and sits in his lap at night making him tell her about it. Because Pace broke through her armor once, saw her — actually saw *her*, not the blue-eyed sorority face — and wanted to be tender with the real girl underneath, and it terrified her so badly she locked the door inside herself and swore she'd never come out again. She's going to find him a proxy! She's going to feed him Vee so *she* never has to be the one stripped open on that bench again, while still getting to stay near the heat of it. Oh my god. That is so much darker and smarter and more psychologically messed up than "hot couple hunts a unicorn."
 
-And Pace. I am already so deep in for a man who builds his own furniture, leaves the lights up, notices the fine pale hairs the razor missed on the back of her calves, and takes off her heels with that kind of reverence. The pacing of the bench scene did to me what it was doing to her—just patient, observant, somatic, completely un-rushed. When he said "No. Not yet" because her *please* was still in her polite waiter-voice? My stomach dropped right through the floor.
+Can we also talk about the writing? Because this is the exact thing I've been starving for and complaining doesn't exist. No five-chapter throat-clearing, no cutesy meet-cute banter — the first sentence of the book is him taking the false top off a custom spanking bench he built out of walnut, and within three pages she's straddling him in the kitchen eating thin-sliced honeycrisp off his lap while he teases the sides of her breasts. The details are *so* specific: cutting the apple thin and laying it cut-side up because he noticed she eats more of it that way; the mascara running *upward* into her eyebrows because her head was hanging upside-down in the face cradle; her pressing the sharp plastic inner ring of the water bottle cap into her thumbnail bed during aftercare just to feel a controlled hurt; him taking her heels off halfway through the spanking and holding her bare foot in his palms.
 
-And then the turn at the end. That's what elevates this from a really, really hot BDSM scene into something I cannot put down. The detail of her pressing the sharp plastic edge of the water bottle cap under her thumbnail to ground herself with a pain *she* controls. The way she flinches when he calls her beautiful because she knows he's talking to the real her and not "the face." And Pace sitting on the bed thinking he's learned his lesson from "Daphne" (who is Daphne?!) about respecting a closed door, sitting there feeling so warm and tender and proud that he "found her hunger" and she'll bring it back to him—while on the other side of that door she's putting the mask back on with superglue and locking him out forever. The tragedy and the irony of him respecting her privacy at the exact moment she's using that privacy to disappear from him. I am floored. I'm texting my best friend about this book right now.
+Pace is fascinating, too, because he's so genuinely patient and attentive and steady — zero cliché "growling alpha hole" nonsense, he doesn't even get himself off because *that's not what this night was for* — and yet he is completely, catastrophically misreading what just happened on that bed. He thinks he just helped her break through and that she's resting in his arms, "quietly happy," and that she'll bring her hunger back to him again and again. And meanwhile she's lying against his neck with her eyes squeezed shut, having just decided *never again*, figuring out what she's going to do about him. The tragedy of him consciously *not* knocking on the bathroom door because of whoever "Daphne" was — thinking he's respecting her space when in reality he's giving her the twenty minutes she needs to brick herself back up forever — made me ache.
+
+I am completely hooked. If the whole book operates at this level of erotic patience and psychological x-ray vision, I'm not sleeping tonight.
 
 GATE 1 — The Bench
 DECISION: CONTINUE
-CAPTURE: 10
-NEXT: 10
+CAPTURE: 9
+NEXT: 9
 HEAT: 3
 ROMANCE: 2
 ALMOST-STOPPED: none
-WHY: This is the exact unicorn combination of genuinely perceptive, grown-up psychological interiority and scorching, patient explicitness I've been hunting for. The reveal that this is Randi, combined with the devastating disconnect between what Pace thinks just happened between them and what she just decided in the bathroom, has me completely hooked.
+WHY: An opening chapter that goes straight to a twenty-page, exquisitely paced, deeply explicit scene on a custom-built bench and then uses the aftercare to detonate a psychological twist that explains the entire premise of the book? This was written in a lab for me.
 
 LEDGER
-+ LOVE: Pace's patience and physical attentiveness—slicing the apple cut-side up, waiting out the "sorority voice" until she was actually present, and not making the night about his own orgasm.
-+ FEAR: Pace's lesson from "Daphne" about never pushing past a closed door is going to blind him to the fact that Randi just permanently locked him out emotionally.
-+ SUSPICION: The whole plot with Vee from the blurb is going to be Randi's way of keeping Pace fed and satisfied—and getting off on it vicariously—so she never has to be the one raw and seen on that bench again.
-+ WAITING: To find out who Daphne is and what it cost Pace when he didn't respect her boundaries.
-+ WAITING: To meet Vee and see how Randi sets this plan in motion after tonight.
++ LOVE: The sheer observational precision of the prose — the apple slices cut-side up, the mascara running toward her brows because she was inverted, the bottle cap pressed under her thumbnail.
++ LOVE: Pace's unhurried, attentive dominance and the fact that he actually notices things (and builds furniture with silent mechanisms).
++ SUSPICION: The whole "plan" with Vee from the jacket is actually Randi's defense mechanism — she's going to recruit Vee as a human shield/surrogate so Pace has someone else to strip down and be tender with, because Randi can't bear being seen like that again.
++ FEAR: Pace and Randi are now operating on completely opposite understandings of what just happened between them, and he has no idea she just shut the door on him forever.
++ WAITING: Who Daphne was, and what happened when Pace forced her door open in the past.
++ WAITING: Meeting Vee, and seeing how Randi goes from this bathroom mirror to orchestrating the setup.

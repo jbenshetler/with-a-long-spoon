@@ -1,38 +1,37 @@
-*capture-dag-v3-grounded · gate ch029 · glm-5.3 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha a946e4963085 · dated · memory grounded: facts ck-ch020@consensus (audited, 2 non-fact sentence(s) dropped, 1 trimmed) (stale) + raw ch021..ch024 · history ch001..ch024 · ledger no seed e26f338dc132 · 2026-11-06*
+*capture-dag-v3-grounded · gate ch029 · glm-5.3 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha b1f671200c5d · dated · memory grounded: facts ck-ch020@consensus (audited, 6 non-fact sentence(s) dropped, 1 trimmed) + raw ch021..ch028 · history ch001..ch028 · ledger no seed df905a63b0f6 · 2026-12-14*
 
-REACTION:
+**REACTION:**
 
-I had to put my coffee down during the bed scene, because I realized what I was watching: the confession Vee made in tears at nine in the morning — the most private apology of her life — came back around to Pace tonight as *foreplay*. Randi walked into his house and gave him the wreckage and the wardrobe and the barefoot standing-on-her-rug, and she gave it to him in the bed-voice, in her body, and Pace got off on it. And the terrible thing, the thing this book keeps doing to me, is that it was *also* tender — "the heart on her, Pace. She doesn't do anything halfway. Not even being sorry." That's real love in that sentence, for both of them, and it's sitting in the same scene as the extraction channel running at full volume. Randi didn't tell him she coached the reconciliation. She said "Give her a day" like prophecy when she *wrote* the day — she's not reporting the plan anymore, she's narrating her own choreography to its other architect as if it were weather, and the gap between what she knows and what she says is where this whole book lives now.
+The narrated sex scene. I knew it was coming — I've known since chapter 28 that Randi's hands went up that skirt — and it still got me, because the book did the thing only it does: the exact scene I read two chapters ago through Vee's skin came back through Randi's mouth as pornography, and I sat there holding both versions at once. Vee felt "tended to, never watching it happen." Randi experienced *stalking her blindfolded through her own skirt* and has been thinking about it for a day straight. The thumb behind the knee — Vee's breath doing something she hoped wasn't out loud — "she made a sound, Pace. I heard it." Chills. Actual chills. And Randi pulling him OFF her before coming because she needed the telling more than the tongue — that's the most Randi thing in the book, refusing her own orgasm to keep narrating.
 
-And Randi's own confession underneath it — the bra, the hands under the skirt, "she made a sound and hoped I didn't hear it. I heard it." She's not extracting anymore. She's *telling him what she did to Vee* in the one register she can't lie in, using his arousal as the safe room for her own. She pulled his mouth *off her* — stopped her own orgasm to say it. That's the most want this book has shown in Randi since "please," and it's aimed at a girl who was buttoning her coat to the throat twelve hours ago. I'm terrified and completely riveted, because Randi is now in love out loud in every bed in this book except the one Vee is walking into tomorrow.
+But the horror's doing its quiet work underneath, and this chapter deepened two of my oldest fears. First: everything Vee confessed in that little room — the crying, the parts that made her look bad first — got processed through the co-conspirator and handed back as "she'll come, give her a day." Randi said it twice, like a promise, and Pace took it "as if the day were his to give." He doesn't know Vee already has a schedule. Randi set it. Tomorrow night, two authors independently aiming the same girl at the same door, and neither Vee nor Pace has the full picture. The plan has become a relay and nobody's holding the whole baton.
 
-Pace's half killed me softly. "Was she all right?" — first question, before anything else. And the detail he kept: he didn't tell Randi what Vee said at the bar or how his face felt when it went — "those were his, and that was Vee's." The drawer holds. And "I'm glad it was you" — he's *grateful* his lover comforted his other lover. This house is getting warmer the closer it gets to the fire the jacket promised.
+Second: Randi looking at the table — "not the look you give a table" — the bench is under that top, and she jiggled her bracelet remembering it. She's circling her own beginning. And "I wanted to keep her," said fondly, sitting next to "she's going to be so beautiful when she walks in. You wait." Randi has crossed fully from operator to someone with a wardrobe plan and a waiting list. The dread and the tenderness are the same object now and she doesn't seem to know it.
 
-And then Sheri. A whole new witness, dropped in on a Saturday bike ride — and she ran the arithmetic out loud for the first time in twenty-five chapters. "Two of them at once. How do you sleep?" And Pace said "She knows. She likes her." / "Not yet." *Not yet.* That's the plan, sitting in daylight, told to a stranger over handlebars, and the only lie in it is the one about Vee — and even that was a scheduling statement, not a denial. The book just told me the confession is coming, from his mouth, on his clock. And Sheri watching Vee nurse one drink and glare at the floor all night was the mercy I didn't know I needed — the room's true report on the fight, and it was loyal to her.
+And Pace. "It was only what he was" — the man who doesn't text, giving Vee room without deciding to. Then the Sheri ride, and I *lit up*. Two years of Thursdays, watches him, teases him, faster on the climbs — and "After you left Thursday, I kept an eye on her." She was THERE. Sheri was in that bar. So when my genre-spine itched about the blonde being too well-aimed to be casual — was that her? A friend who rides Saturday mornings with him and runs surveillance on his dates when they implode? I can't prove it and it's going to eat me. Either way, a third witness now exists who knows about both women and thinks it's "better than your dreams," and Pace told her about the thumb on the chair grain — he doesn't talk like that to ANYONE, and he heard himself going and didn't stop. That's the most unguarded I've ever seen him outside the bedroom.
 
-Tomorrow night is now the most loaded evening in the series and I have no idea which door it comes through — Vee's, Randi's, or his.
+He's falling. She's falling. Everyone's falling and the disclosure clock is still running. Saturday night.
 
-GATE 25 — Space
+**GATE 29 — Space**
 DECISION: CONTINUE
-CAPTURE: 9
+CAPTURE: 8
 NEXT: 10
 HEAT: 3
 ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: Randi converted Vee's tearful confession into the hottest scene in the book and the tenderest — extraction and love in the same breath, in the one voice she can't lie in — and Pace's "Not yet" to Sheri put a clock on the truth while "Was she all right?" put a heart under it. Tomorrow night is loaded on every axis and I'd start it at 3 a.m.
+WHY: The narrated sex scene took the chapter 28 fitting and ran it back as Randi's porn — hottest thing in the book — while "give her a day" revealed both authors aiming Vee at the same door without knowing it, and the Sheri ride gave Pace a witness and possibly unmasked my blonde. Tomorrow night is the convergence and I will not sleep first.
 
 LEDGER
-+ FEAR: That Randi's stop-and-tell in bed is the new shape of the plan — she'll build the triangle in words first, in the one bed Vee doesn't know about, and call it honesty
-+ LOVE: Pace asking "Was she all right?" before anything else — and Sheri, the first outside witness who likes everyone and sees the whole shape
-+ GRUDGE: Randi reported the morning's tears and wardrobe to Pace and left out only the part where she built tomorrow night — "Give her a day," said by the woman who scheduled it
-+ SUSPICION: Sheri's "that must be better than your dreams" — even the woman on the next handlebar can see the fire; the town has been watching longer than the sorority has
-+ WAITING: Pace's "Not yet" — the clock he just set on telling Vee, and whether tomorrow night is the night the triangle gets said out loud
-~ F23.1 SHIFTED: The confession went Randi → Pace in the bed-voice, complete with the shoe ritual — the whole wound is now in the plan's bloodstream and Vee doesn't know her apology has been slept with
-~ F18.1 DEEPENED: Randi's escalation of the schedule now has a bed-confession format — she's building Vee in words inside the one room Vee's never been in, faster than any "how long" demand ever could
-~ S18.4 CONFIRMED: She stopped her own orgasm to say it — the want that "went somewhere without her" was Vee, out loud, undeniable
-~ F24.1 DEEPENED: The choreography is now fully laundered through Pace's gratitude — "I'm glad it was you" means the mark's walk back in has been co-signed by both architects and Vee designed none of it
-~ S6.4 DEEPENED: The drawer held again — he kept the bar and his face, gave only the shape of the night; the private Vee is now specifically *a thing they hold together*, his and hers
-~ W24.5 DEEPENED: Tomorrow night now has a prophecy attached — "She's going to be so beautiful when she walks in. You wait." — said by the woman who dressed her, to the man she's walking toward
-~ L24.2 DEEPENED: "I wanted to keep her" — Randi's sincerity survived its own use as foreplay; I still can't split the warmth from the weapon and the book won't let me
-~ F20.1 DEEPENED: Vee spent nothing tonight but the whole weekend is closing on a card with nothing under it — the shoes walked into this chapter's story as the plan's own couture
-~ L4.2 DEEPENED: Cassie was the one Vee *didn't* call again — the book keeps making me feel the rationing by absence, and Sheri's loyalty report was almost Cassie's kind of mercy
++ FEAR: that Randi's "I haven't stopped thinking about her" has graduated from plan-cover to obsession with no off-ramp — she narrated Vee to orgasm and pulled him off her to keep talking, and the wanting is now driving the machinery
++ LOVE: Sheri — the ponytailed engine who watches him, rides faster on the climbs, and says "worth it" about his whole mess; two years of Saturdays and she got the chair-grain monologue
++ GRUDGE: the book gave me a Saturday-morning Sheri who WAS at the bar Thursday and still won't tell me if she's my blonde
++ SUSPICION: that Sheri is the blonde from the Rusty Nail — "kept an eye on her," runs commentary on women like weather, and was present Thursday; either that or the blonde remains a plant I can't place
++ SUSPICION: Randi's long look at the covered table, jiggling the bangle — she's remembering the bench, and something about her own beginning is circling back on her
++ WAITING: tomorrow night — Vee at Pace's door, black dress, neckline down, Randi's shoes, Randi's scarf, the "sure" walk, and both conspirators unknowingly converging on the same evening
+~ F14.1 DEEPENED: Vee's rawest morning — the crying, the self-accusation, standing in her bra — is now Randi's material in Pace's bed, converted to sex in real time; the extraction economy has never run so literally
+~ F1.1 DEEPENED: "I wanted to keep her" — the keeping is no longer hypothetical; the operator is attached
+~ F28.1 DEEPENED: the convergence is doubled — Pace independently arrived at the same no-text, give-her-room strategy Randi imposed, so tomorrow night will read as synchronized to Vee and she'll never know it was authored from both ends
+~ G27.2 DEEPENED: Sheri exists, was at the bar, and fits the profile — the blonde question is now a live wire
+~ S24.3 FADED: Berkeley timing was the book's cruelty, no more — it landed, the talk went fine, and the cost was the induction, already paid
+~ L1.2 DEEPENED: Pace's own verdict on himself — "I would not text her. It was not a thing I had decided. It was only what he was" — and the shame-keeping again: he gave Randi the shape, kept the face and the words, and warmed that Vee had Randi to go to
+~ F2.1 SHIFTED: Brooke let Vee in at nine and texted Randi upstairs — the house is watching, but this time the watching worked in Vee's favor; the file has "stats friend" in it and the door opened anyway

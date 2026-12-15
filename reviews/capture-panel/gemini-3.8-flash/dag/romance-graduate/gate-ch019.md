@@ -1,39 +1,32 @@
-*capture-dag-v3-grounded · gate ch019 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha bcc74f83552e · dated · memory grounded: facts ck-ch010@consensus (audited, 1 non-fact sentence(s) dropped, 1 trimmed) + raw ch011..ch018 · history ch001..ch018 · ledger no seed 1cb8c6488908 · 2026-11-28*
+*capture-dag-v3-grounded · gate ch019 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha e079d283ee55 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 1 trimmed) + raw ch011..ch018 · history ch001..ch018 · ledger no seed 0bf20157ad6e · 2026-12-14*
 
 REACTION
 
-*Oh, god.* The sound of the ice cracking under their feet. It was deafening.
+The absolute chill that just went down my spine. The psychological geometry of this chapter was devastating, quiet, and completely suffocating.
 
-This entire chapter felt like watching someone bleed out internally while sitting upright at a dining room table. Rivers writes the slow, sickening rot of an arrangement better than anyone on the shelf. In Chapter 18, we got Randi at brunch—dazzling, loose, drawling, dropping Pace’s name on the pavement like a live grenade. And now we get Sunday night in the kitchen, and every single millimeter of Randi’s armor is up, locked, and freezing cold.
+Everything in this house has always been ritualized around his hyper-attentive domestic care and her guarded reception of it. The small bowl he always portions her food into because he knows she starves herself. Him pouring every glass of wine. The rhythm of her straddling him and demanding *tell me* like an addict needing her fix. And in one single evening, Randi systematically dismantle-strikes every single pillar of that ritual to show him the absolute wreckage of what they’ve built.
 
-Look at the domestic violence of this dinner. Pace spending five hours simmering chicken and potatoes in cream, slicing bread, washing greens, pulling out the special small bowl he keeps for her apples... and she skims the spoon across the top of the sauce *once* and says, *"It's wonderful."* That line turned my stomach over. Because he’s right: she uses that voice for waiters, for sorority sisters, for the people she manages. She has never used it on him. It’s the death knell of intimacy. When a woman who used to cry on your chest starts treating you like a polite acquaintance at a charity gala, you are completely, irrevocably cooked.
+Pouring her own wine straight from the bottle neck—a tiny gesture that hit like a physical slap across his face. Refusing to eat the stew he spent hours making, retreating to a cold wedge of cheese, and hitting him with that polite, surface-level praise: *"It's wonderful."* When he realized she uses that voice for waiters and sorority sisters, but has *never* used it on him? Chills. She stripped him of his intimacy and put him right back in the customer-service tier of her life.
 
-And then she pours her own wine. That tiny physical beat—reaching across the table, taking the bottle by the neck, filling her own glass—cut deeper than a slap. He had poured every glass she’d ever drunk in that house. She severed the cord of his care right in front of his face.
+And then the confrontation over Vee. *"How long are you going to take?"*
 
-And the argument!
-*"How long are you going to take?"*
-*"As long as she needs. She's not ready."*
-*"Or you're not."*
+Pace genuinely believes his own narrative. He has convinced himself that his glacial, reverent pacing with Vee is pure moral nobility—that he’s protecting her agency, letting her arrive on her own terms, making sure she chooses every step freely. And Randi looks him dead in the eye and calls it out for what it actually is: *"It's selfish, Pace."* And she's *right*! He gets to have this tender, unhurried, blooming romance with a gorgeous, responsive woman all weekend long, keeping the sacred details locked away in his own chest, while Randi is left on the outside, chewing on glass, watching him glow over Friday night while she sits with an empty bowl.
 
-She gutted him! She saw right through his high-minded, gentlemanly rhetoric about pacing and consent and named the ugly, selfish truth: he is in heaven having Vee all to himself. He’s got her Friday to Sunday, cooking her fra diavolo, taking her virginity in the afternoon light, and he has zero incentive to bring Randi into that bed. Randi realizes she orchestrated her own replacement. She brought him a lavish, warm, uncurated woman to act as a buffer, and Pace fell for the buffer.
+Then that bedroom scene. God, it was practically an assault on their usual intimacy. No slow inching down, no eye contact, no *tell me*. She didn't want the voyeuristic fuel anymore. Hearing about Vee’s joy at brunch didn't feed her kink; it completely poisoned it. She used his body to scratch a purely physical, desperate itch, eyes squeezed shut so she didn't have to look at him, and the second it was done, she rolled away into that cashmere blanket and showed him her back.
 
-And that sex scene on the bed was an absolute nightmare. Not a single drop of heat—just pure, punishing friction. No inch-by-inch teasing, no eyes open, no *"Tell me."* She didn't want the story anymore because the story is killing her. She fucked him like an appliance, used his body to get off, rolled over into her cashmere blanket, and turned her back to him.
-
-She didn't leave this time. She stayed, and somehow that was a thousand times worse. She stayed just to show him that her back is a wall he can't breach.
-
-And Pace—thick, arrogant, mathematical Pace—standing in the dark kitchen covering her untouched cold stew with a plate, wondering *"what he had done."* He has no idea that Randi already dropped his name to Vee at the curb. He has no idea the tripwire is already snapping. The tension is unbearable.
+The image of that uneaten bowl of chicken stew—the skin forming over the surface, with that one single spoon-line drawn through it—is going to haunt me. Pace putting a plate over it and sliding it into the fridge, utterly blind to how deeply he has already broken this entire dynamic, proved that his hyper-competence has completely failed him. The threesome fantasy is dead. What's left is a territorial war, and Vee doesn't even know she's the battlefield.
 
 GATE 19 — Portion
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
-HEAT: 1
-ROMANCE: 0
+HEAT: 2
+ROMANCE: 1
 ALMOST-STOPPED: none
-WHY: The psychological disintegration of Pace and Randi's arrangement was agonizingly sharp; watching her use polite manners and silent, mechanical sex to shut him out completely was breathtaking.
+WHY: The psychological breakdown of their ritual dynamic was breathtakingly tense. Watching Randi weaponize detachment, pour her own wine, refuse his food, and withhold the "tell me" while calling out his slow pace as pure selfishness took this story straight to the edge of the cliff.
 
 LEDGER
-+ SUSPICION: Randi's growing resentment of Pace having Vee to himself is going to push her to make a move on Vee directly, cutting Pace out of the loop.
-~ F6.1 CONFIRMED: Pace is falling genuinely for Vee and prioritizing her pace over the threesome plan, leaving Randi freezing on the outside.
-~ S11.1 RESOLVED: Randi's realization that Pace is hoarding Vee has fully boiled over into open accusation ("It's selfish, Pace").
-~ F11.2 DEEPENED: Pace still has no idea how deeply Randi is spiraling or what she said to Vee at brunch, proving his emotional blindness is going to blow this wide open.
++ GRUDGE: Randi projecting her own panic onto Pace and calling his care for Vee "selfish" when she was the architect who pushed him into Vee's path
+~ [F1.3] DEEPENED: Pace's conviction that he is doing right by Vee by taking his time is blinding him to how rapidly Randi is unraveling under the exclusion
+~ [F6.2] DEEPENED: Randi's complete refusal of the "tell me" ritual proves her voyeuristic threesome framing has entirely collapsed into bitter, territorial jealousy
+~ [F11.1] DEEPENED: Randi's cold detachment, silent sex, and blunt confrontation show she has reached the end of her endurance and is ready to force a break or a collision

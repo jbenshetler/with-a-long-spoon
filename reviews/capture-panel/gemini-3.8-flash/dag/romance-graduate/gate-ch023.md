@@ -1,44 +1,28 @@
-*capture-dag-v3-grounded · gate ch023 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 906a4897fb74 · dated · memory grounded: facts ck-ch020@consensus (audited, 5 non-fact sentence(s) dropped, 1 trimmed) + raw ch021..ch022 · history ch001..ch022 · ledger no seed 9f558e285080 · 2026-11-28*
+*capture-dag-v3-grounded · gate ch023 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 906a4897fb74 · dated · memory grounded: facts ck-ch020@consensus (audited, 6 non-fact sentence(s) dropped, 1 trimmed) + raw ch021..ch022 · history ch001..ch022 · ledger no seed 2e01caf2448e · 2026-12-14*
 
 REACTION
 
-*Oh, my god.* The air in my chest just turned completely cold.
+The quiet in this chapter was deafening. After the chaotic, high-energy euphoria of Vee’s fittings and the shopping trip, dropping back into Pace’s bedroom with Randi felt like slipping underwater. But instead of the sharp, defensive maneuvering we usually get from her, Randi was stripped raw in a way that actually made my heart ache.
 
-This chapter is the absolute quiet before the execution, and it terrified me down to the marrow of my bones. Helen Rivers just pulled off the most chilling, agonizing psychological turnaround in the entire book.
+Seeing her talk about Vee with that tender, disarmed wonder—confessing that she keeps waiting to get bored the way she does with everyone else, only to find Vee completely beneath her ribs—shows just how deeply the dynamic has slipped out of her control. She started this game to use Vee as a human shield against Pace, and now she’s completely infatuated with the woman herself. Hearing her recount their shoe store banter, laughing into his skin, it’s obvious Vee is giving Randi something she has never experienced in her manicured, hyper-policed sorority life: genuine, uncalculated joy.
 
-Look at what Randi does here. Look at the absolute, desperate *labor* of it. In chapter 19, Randi shut Pace out—refused his stew, poured her own wine, fucked him like an appliance, and turned her back to him. But here, fresh off Saturday afternoon with Vee, Randi arrives on a mission to win back her territory, and she does it by systematically, flawlessly adopting *every single thing Pace loves about Vee*.
+And then Pace drops his honest appraisal of Vee. When he talks about how Vee lights up a space without ever realizing her own presence, you can feel the exact second the air leaves the room. Randi freezes. That tiny, terrifying beat where she realizes Pace doesn't just desire Vee's body—he is genuinely in love with her spirit, in a way he has never articulated about Randi. Randi’s immediate pivot into riding him slow and hard was pure defense mechanism, using physical friction and the shared threesome fantasy to bury that sudden, icy ache of being outshone.
 
-She takes his white undershirt out of the drawer—just like Vee sleeping in his flannel, Vee walking around in his top sheet. She curls her bare legs up into the chair in the kitchen. She asks him to pour her wine. She asks him to *feed her*. She eats every single scrap off her plate—couscous, chicken, asparagus, cleaning the rim with her fork—Randi, who lives on egg whites and disciplined celery, who wouldn't touch a spoonful of cream stew four nights ago! She literally forces down an entire meal in front of him to prove she can be soft, domestic, hungry, and fed, just like the girl from the dining hall.
+But the aftermath in the kitchen was what completely floored me. Randi asking to be fed! Randi pulling his oversized undershirt over her knees, sitting in the warmth while he cooks, and eating every single bite off her plate without pushing it away or calculating portions. For a woman whose entire existence is defined by restriction and performance, letting him cook for her and clearing the plate felt more intimate and vulnerable than anything they've done on that bench. Even her asking about his presentation in Chicago—caring about his actual intellectual life instead of just the physical dominance—felt like a profound shift toward real domestic partnership.
 
-And the heartbreaking, horrifying thing is that Randi *genuinely* loves Vee now. That wasn't an act. When she pushed her face into his chest and admitted, *"She got past me before I could help it... I keep waiting to get bored of her—I get bored of everybody—and it doesn't come"*? That was the truest, rawest thing Randi has ever confessed. She went hunting for a pet, a toy, a shield to throw between herself and Pace's bench, and she accidentally fell head-over-heels in love with her mark. She wants Vee so badly it hurts.
-
-Which is precisely why Pace's little speech was an absolute slaughter.
-
-*"You know what she does to a room... She comes in and the whole thing goes brighter. Like somebody found the lamp. And she has no idea she does it. She spends the entire time sure she's too much, and she's the most alive person standing there..."*
-
-The silence that followed that line was deafening. I felt the knife slide into Randi's ribs right through the screen. Randi has spent twenty-one years of her life in an iron cage of performance—dance, cheer, Standards board, caloric restriction, pastel armor—exhausting herself to be flawless. And Pace just sat there and told her that Vee is incandescent simply by *existing*. Vee doesn't have to perform. Vee doesn't have to starve. Vee walks in and turns the lights on.
-
-And Randi went still. *"Not the loose stillness of after. A different one, the kind that takes holding."*
-
-She felt the ground drop out from under her. She realized, in that split second, that in Pace's heart, she is already the silver medal. And what does she do? She doesn't scream. She mounts him. She shifts down on him while he is literally daydreaming about Vee, uses her own body to override his thoughts, and rides him until she breaks. It wasn't tender passion; it was a woman clawing to keep from being erased.
-
-And then that final line in the dark: *"Fuck Brooke."*
-
-That sent an absolute shiver down my spine. The cage is rattling on both sides. Brooke is watching the door back at the sorority, Pace is hopelessly, genuinely in love with Vee, and Randi is suspended in the middle of a trap she built with her own two hands. The induction is in four days. The bomb is officially armed.
+And yet, sitting right at the edge of the bed at the end of the night is the outside world. That closing line about Brooke asking what time she’d be back, followed by Randi’s quiet rebellion, sent an absolute chill through me. Brooke is not going to just let Randi disappear into this house without consequences. Randi thinks she’s finding freedom in Pace’s kitchen and in Vee’s laughter, but the trap is closing in from every angle.
 
 GATE 23 — Gone
 DECISION: CONTINUE
-CAPTURE: 10
+CAPTURE: 9
 NEXT: 10
 HEAT: 2
-ROMANCE: 1
+ROMANCE: 2
 ALMOST-STOPPED: none
-WHY: The psychological friction was suffocatingly brilliant—watching Randi force herself to eat his food and perform domestic warmth to compete with Vee, right after Pace unconsciously confessed how much brighter Vee is than anyone else.
+WHY: The sudden drop into unguarded emotional domesticity between Pace and Randi was breathtaking, especially watching her finish an entire meal for the first time. The subtle sting of jealousy when Pace praised Vee's radiance proves the emotional fault lines are ready to crack wide open.
 
 LEDGER
-+ LOVE: Randi's genuine, undefended confession that Vee "got past" her—watching the manipulator accidentally fall in love with her mark.
-+ FEAR: Pace's unthinking praise of Vee's effortless light has mortally wounded Randi's pride, guaranteeing that whatever happens at the induction will be explosive.
-+ SUSPICION: Randi eating all of Pace's food was a deliberate, calculated mimicry of Vee's lavish appetite to prove she can be the woman he wants.
-~ [F1.1] DEEPENED: Randi isn't just using Vee as a shield anymore; she is now trapped between her genuine love for Vee and her desperate terror of Pace loving Vee more.
-~ [F11.2] DEEPENED: Pace rambling to Randi about how Vee "turns the lamp on" in every room proves how catastrophically blind he is to the emotional grenade he just pulled the pin on.
-~ [S2.2] DEEPENED: Brooke explicitly clocking Randi's exit time confirms the sorority surveillance is closing in while Randi's composure is splintering.
++ LOVE: Randi finally dropping her dietary policing and finishing an entire home-cooked meal in Pace's kitchen
+~ [F2.1] DEEPENED: Brooke actively clocking Randi's hours and asking when she'll be back proves the sorority enforcer is closing in on the secret
+~ [F6.2] DEEPENED: Randi freezing when Pace praised Vee's ability to light up a room shows her jealousy is acute whenever his emotional reverence for Vee shows through
+~ [F11.1] SHIFTED: Randi isn't just acting out from territorial panic anymore; she is genuinely falling for Vee herself and letting her emotional armor dissolve around both of them

@@ -1,50 +1,46 @@
 # Cold read (grounded) — All the Time
 
-*scene: scenes/all-the-time.md · model: claude-sonnet-5-5 · memory: consensus ck-ch030@8bba688dbb25 + raw ch031..ch033 · reader-protocol: v3-grounded-checkpoint*
+*scene: scenes/all-the-time.md · model: claude-sonnet-5-5 · memory: consensus ck-ch030@efec51883720 + raw ch031..ch038 · reader-protocol: v3-grounded-checkpoint*
 
 ## Reader reaction
 
-Vee is happy, and I'm unsettled. This chapter works by making her happiness seem complete while I know what sits under it.
+The chapter opens on Vee at brunch, glowing. Randi gets the second half, and by the end I'm aching for her.
 
 **Felt read**
 
-Vee is as warm and open as she's been, and I feel protective of her. Randi is the one I'm watching. Vee describes the sex, the cooking, the sleeping, the feeling of being "looked at… like he wants *me*. With the body attached," and Randi's "eyes had gone bright and a little unfixed… a catch in her breath she didn't quite smooth over." Vee reads that as pride, "a Saturday of hers could do that to a woman like Randi." I read it as Randi hearing, secondhand, what she can't have. "It doesn't," Randi says, low and uneven. I'm not sure what she means by it. The page leaves it open, so I'm leaving it open. It's the most human moment Randi has had in a while, and then the beam comes back on.
+Vee is so happy she's nearly a different person: "I used to be a person with thoughts." Her ordering the Benedict instead of the soup struck me as a small, real piece of growth. I loved Randi's absolution, "You're just finally hungry out loud," and I believed Randi meant it. Then Vee says "Like he wants *me*. With the body attached. Not — the other way around," and Randi's eyes go "bright and a little unfixed" and she shakes her head. That was the chapter's hinge for me. Vee reads it as a story landing on a worldly friend. I read it as something hurting. I trust that reading because the second half backs it up.
 
-The swoon is real. The Benedict yolk running, "like I'd been eating with the sound off," and "You're just finally hungry out loud" all landed warm. I did melt at Randi's absolution, even knowing the machinery behind it. The photo scene is the charge peak: Vee working up to the uncropped picture, thumb hovering, "the thrill and the shame running together," and Randi's long look. Randi's bare toes brushing her leg under the table are small and deliberate. The kiss then makes the shift from Randi's habit to Vee's want: "Vee was the one who wouldn't let it, leaning up the last half-inch." She "noticed it, and decided it was what she wanted, and didn't bother about it again." That sentence is the self-deception I read for. She's choosing not to look.
+The cropped photo and then the full one are charged without being graphic. The charge is Randi looking "past what a verdict needed" while Vee's foot jiggles. The bare toes under the table work the same way. Vee holding the kiss that extra half-inch is the sweetest and most dangerous beat here. She chose it and "didn't bother about it again." My dread is that she's one step from naming it, and she still doesn't know what Randi and Pace are to each other.
 
-Suspicion is specific. Vee gives me the lines that earn it: "the friend wanting her piece," "the one Randi picked," and "one hug to carry her the whole week." The dramatic irony is heavy. Randi asks about the playlists and the TV, quizzing for detail. Vee also half-catches that the music is "going when I walk in. Every time." She finds that charming and doesn't question it. Randi's "Not what I imagined from the man you described" slipped past me. She was nearly caught there.
+Randi's half is a very different register. The litter jacket, Brooke's "sweetie," the nails, and the cold "Are you still hanging out with the ginger?" all show a woman managing a house that would never accept her actual life. Her kindness to Mallory is real and also strategic. "Nobody talks about a girl who doesn't matter" is good advice from someone who knows. The Maltese in the coat, which she watches and says nothing about, is a lovely quiet beat.
 
-I'm uneasy about Pace too, though only a little. He's on the page only in Vee's account, and she's left out the one thing that would matter, that her best friend is the one who chose her. Her telling Randi everything while Randi stays opaque feels lopsided.
+In bed she masturbates to Vee's picture, and the heat sours the moment the thumb meets the memory of the heartbeat against her ear. The tuxedo fantasy, the beater in the line of Porsches, "She could have screamed," and then "He would not care. That was the whole trouble with him" all read to me as snobbery fighting love, and the love is winning. "She had been nude with a great many men. He was the only one she had ever been naked with." That line landed hard. "But he never asked, after. He had that much grace. Damn him." I want to stay in that. It fits what I already know, that she hides the self he found. Her eyes stinging before she had her hands up, and waiting for it to stop, wrecked me a little.
 
-The erotic charge is moderate and builds on conversation. The sex talk is explicit in a confessional way and not clinical. It peaks at the photos and the kiss, then holds a low hum. The goodbye kiss is the hottest moment because Vee chooses it.
+Trust: I don't distrust Randi's warmth to Vee. If anything, the chapter says it's real. What troubles me is the structure. Randi sends Vee up that road with her mouth still warm, and she's the one who pictures it. I don't know whether she's in a trap she built or one she walked into.
 
-Friction: Vee's long monologues run on a little, and "sex brain" and the absolution are a touch neat. The ordering ritual and the mimosa-rim touch repeat the previous brunch chapter, so there's sameness in the beat.
+Friction: Vee's long monologue has a slightly too-articulate quality, as if she's summarizing for the reader. "Sex pervert" is a bit cute. The rest of Vee's narration is bright and a little blind, and the page knows more than she does. That gap is deliberate, so it mostly works.
 
-The title, "All the Time," points to Vee's wanting, "all the time," and to the weekend rhythm. It also turns a little ironic, since Randi is also there all the time, behind the scenes. The volume title, "A Warm Reception," and the series, "With a Long Spoon," fit better now. A long spoon is what you'd use to sup with the devil, and the warmth here is real and also something I can't trust. The packet shows no tagline.
+Title: "All the Time" first reads as Vee's "the amount," the sex, the wanting. Then it recolors. It's also how Randi wants him and Vee, and how she can't stop thinking of the road. It gives away nothing and fits both women. The volume title, A Warm Reception, and the series title, With a Long Spoon, keep suggesting a warm welcome that costs something, a long spoon for supping with something dangerous. The tagline isn't in my packet. This chapter's warmth, the dark green velvet room and the house with the heat kept up, is exactly that.
 
-Next, I want Randi to crack. I dread Vee finding out, and I'm curious how she'll take it. A guess from here: Vee's kiss-pull toward Randi will come out before the deception does.
+Next: I want Randi to break, in front of Pace or Vee. I guess from here that the Anthro class is going to put them in the same room twice a week, and that it escalates things. I'm hooked.
 
-**Cast present (in person):** Vee, Randi, a hostess and a waiter (brief)
-**Mentioned only:** Pace, Cassie, Wardy, Dr. Marsh
+**Cast present (in person):** Vee, Randi, hostess, waiter, Mallory, Brooke, Sloane. **Mentioned only:** Pace, Cassie, Caroline, Kinsey, Dr. Marsh, Wardy.
 
-**Heat:** 2 — sustained confessional charge, the photo reveal, toes under the table, and Vee extending the kiss.
+**Heat:** 2 — sustained: the brunch confession and photo, then Randi's solitary scene curdling into longing.
 
-**Romance:** 2 — Vee's tenderness toward Pace and her deepening pull toward Randi, with Randi's unguarded flicker.
+**Romance:** 2 — Vee's extended kiss, Randi's "Damn him," and Vee's declared contentment with Pace.
 
 **Motifs & images:**
-- Repeat: the brunch with mimosas (previous chapter).
-- Repeat: Randi's goodbye kiss and "See you soon, gorgeous."
-- Repeat: Randi's sky-blue toenails, now used deliberately.
-- Repeat: Vee choosing the pricier dish, and the price-first reading of the menu.
-- Repeat: the kiss that lasts longer, now extended by Vee.
-- Repeat: the music playing when she arrives, the "going when I walk in" detail.
-- First: the yolk running ("the middle, when it goes everywhere").
-- First: "Miss November."
+- Repeat: the goodbye kiss and "See you soon, gorgeous"; the bitter-orange and gardenia scents; the mimosa brunch.
+- Repeat: Randi's blue toenails (new) alongside Vee's frosted plum; the scrunchie; the heat kept up in Pace's house.
+- Repeat: Vee's yolk-and-hollandaise greed (first time as a metaphor, "the middle, when it goes everywhere").
+- Repeat: Randi unable to keep her story composed; her stinging eyes.
+- New: the Maltese in the coat; "the ginger"; "Miss November."
 
-**Symbolism:** The dark green velvet room versus the bright glare reads as Vee being drawn from daylight into a managed space. The uncropped photo is Vee's choice to be fully seen, and not to be the girl who flinched.
+**Symbolism:** The dog tucked inside the man's coat looks like the shelter Randi wants. The tuxedo and the beater stand for the class gap she can't reconcile with love.
 
-**Characterization:** Vee is consistent and deepening, more bold, still price-conscious and still unaware. Randi is thinner on the page, but her lapse ("It doesn't") is a good crack. Pace is not in the room.
+**Characterization:** Randi deepened a great deal. Vee is consistent and growing bolder. Mallory, Brooke, and Sloane are crisp but small. Pace is entirely offstage.
 
-**Pace — within the chapter:** Smooth. The long monologues drag slightly in the middle, and the photo and kiss scenes earn their length.
+**Pace — within the chapter:** The brunch is long but earns it, and the Randi half is tighter and stronger.
 
-**Pace — chapter to chapter:** Holding, a brunch after a brunch, though the dread has built.
+**Pace — chapter to chapter:** Building. It's a rare quiet chapter that moves Randi's interior forward.

@@ -1,31 +1,34 @@
-*capture-dag-v3-grounded · gate ch019 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha bcc74f83552e · dated · memory grounded: facts ck-ch010@consensus (audited, 1 non-fact sentence(s) dropped, 1 trimmed) + raw ch011..ch018 · history ch001..ch018 · ledger no seed 4b6a4712697a · 2026-11-28*
+*capture-dag-v3-grounded · gate ch019 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha e079d283ee55 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 1 trimmed) + raw ch011..ch018 · history ch001..ch018 · ledger no seed 9560256c062b · 2026-12-14*
 
-REACTION
+Oh, that hurt. It's the best chapter in a while, and it has no heat in it.
 
-Oh, that's a gut-punch of a quiet chapter, and I loved it. Randi at Pace's table is the thing I've been dreading since chapter 1, and it arrives as a stew. He cooks her the small bowl, the one he slices her apples into. She draws her spoon along the top of the sauce and says "It's wonderful," and he hears it and doesn't know where to put it. She's never praised his food, and it's the first sign she's gone somewhere else entirely. The bowl never moves. Her line through the sauce is still there at the end, under a plate in the fridge. That image is going to stay with me.
+The whole thing is Pace cooking a meal for a woman who won't eat it. It's the apple, the cheeseburger and the tabbouleh again, and this time the food is love and she turns it down. The small bowl is the one he slices her apples into. She draws the spoon across the top of the sauce and puts it down. "It's wonderful," and then nothing. Pace can't place a compliment she's never once given him. He's right that something is wrong, and he's wrong about what.
 
-The fight is the real thing. "How long are you going to take?" and "It's selfish, Pace." She's furious that he has Vee all weekend while she gets brunch and a goodbye kiss. She can't say that, so she says it as an accusation about *his* pace. And he answers so reasonably, "She chooses it, Randi. Every step of it," and he's being right and has no idea what he's doing to her. He thinks she's stung that Friday happened without her. He's reading the jealousy as shared appetite again. The whole book runs on his misreading her, and every time it costs more. The one new thing is that she isn't hiding it as well. The full glass she pours herself, the bare nails, the level blue stare he's never seen.
+Her "How long, Pace?" is the first time she's said anything real to him since the bathroom door. She's pushing him to hurry Vee toward the three of them, and she's doing it from inside the lie. I'd guessed Pace was the one holding the plan back, but she's the one who talked him out of telling Vee. Now she's calling him selfish for going slowly. She wants the thing and can't stand how it's arriving. Friday happened without her. Vee told her about the sheet and the cooking, Pace got the whole night, and she got a painting. Then Pace says "She chooses it, Randi. Every step of it," and I wanted to throw the book. He means it. He has also just been steered out of telling Vee the truth, the one choice that mattered, and he calls the steering his own idea. He's hurt her without knowing it and defended it with his own virtue.
 
-The sex is wrong in the way I wanted. No inch and stop, no "tell me." He notices, and I felt for him, because the thing she's stopped asking for is Vee, and he thinks it's about him. Then she goes off him and rolls up in the cashmere blanket with her back turned, and he doesn't touch her hair. I'm furious at both of them, and it's the good kind of furious.
+I'm sure she left the brunch table to text him about the bench, and he never mentions it. She sits at his table knowing Vee has been in that bedroom, and she says nothing. Her thumbnail goes under the rim of the glass again.
 
-One thing I noticed is that she's now the one who wants it faster, and he's the one with the rule about consent. It flips what I'd assumed. Her "That's how it works for you" is true, and also the thing she herself engineered in ch16 when she told him not to tell Vee. She's mad at the machine she built. I'm watching to see if she knows that.
+The sex is the saddest in the book. No inch and a stop, no "tell me," eyes shut, nails in his chest, and then the cashmere blanket and her back to him. He lies there noticing every missing piece, and he still doesn't ask. He's too respectful, and that's the Daphne door again. His restraint stops being a virtue and turns into something that fails her. I've wanted him to have a flaw for ten chapters, and this one counts. Covering her bowl with a plate is a heartbreaking last image.
 
-A few over-explained beats: "He was glad all the way down," and a bit too much of him narrating her face. The shower opener is a fast, hot little tease. It's short and the chapter earns it, because the ending is a man putting her bowl in the fridge with no idea what he did. That's what the jacket meant.
+Friction is small. It's a quiet chapter with no Vee, though it earns it. The pot-on-the-stove opening is a bit long. I didn't need "it went in somewhere and stayed" about the wine. Cassie and Brooke are nowhere on the page, but I don't mind.
+
+1 a.m. text: "He cooked her dinner and she drew one line through it with a spoon."
 
 GATE 19 — Portion
 DECISION: CONTINUE
 CAPTURE: 8
 NEXT: 9
-HEAT: 2
+HEAT: 1
 ROMANCE: 2
 ALMOST-STOPPED: none
-WHY: Randi's jealousy finally breaks the surface as "It's selfish, Pace," and he answers with perfect reasonableness and misses everything. The sex without "tell me" and the untouched bowl in the fridge hurt exactly right. Slight over-explaining, but I want the next one badly.
+WHY: Randi turns on Pace for the first time, and the untouched bowl, the missing "tell me" and the blanket with her back to him make real hurt. His good intentions fail her again, and he doesn't ask what's wrong. I need her side of this.
 
 LEDGER
-+ LOVE: Randi's one line drawn through the top of the sauce, the bowl that never moved, and Pace putting it in the fridge under a plate for her.
-+ FEAR: Randi is cracking, jealous of the weekends Pace has Vee, and she may blow up her own plan or take Vee early.
-+ SUSPICION: Randi is angry at the lie she asked Pace to keep, and will push to bring Vee in sooner, or tell Vee herself.
-~ F11.2 DEEPENED: Randi skipped "tell me," left no staying-down, and rolled away in the blanket, so the pulling away is real now.
-~ S6.3 SHIFTED: Randi no longer asks for the debrief, so his rationing no longer matters to her the way it did.
-~ W18.5 ANSWERED: The Sunday-brunch debrief happened, and it came out as a quarrel over the stew rather than "tell me."
-+ WAITING: What Randi does next, whether she pushes Pace, goes to Vee on her own, or breaks, and the induction day with the dress.
++ FEAR: Randi is pushing Pace to speed up the three-way while still keeping Vee in the dark, and the pressure will make one of them move too fast.
++ SUSPICION: Randi left the brunch table to text Pace about the walnut bench, and she is carrying that knowledge in silence.
++ LOVE: The bowl with the single line drawn through the sauce, and Pace covering it and putting it in the refrigerator for her.
++ GRUDGE: Pace calls Vee's choosing "every step of it" while he agreed to hide the plan from her, and he hasn't seen the contradiction.
++ WAITING: Randi's side of this night, and what she says when she finally tells him what's wrong.
+~ S11.3 DEEPENED: Randi pulled away again in bed, no staying, back turned, so it's pulling back from Pace and from herself.
+~ S6.2 DEEPENED: He took her want for Vee as the whole of her tension, and missed that Friday hurt her.
+~ W11.4 SHIFTED: I saw Randi in Pace's house after Vee's night, but still only from outside, so I don't have her side yet.

@@ -1,0 +1,350 @@
+{
+ "18192cd3f2b3cebc": {
+  "model": "claude-opus-5-5",
+  "tag": "pairs-S-ABCD",
+  "date": "2026-12-14",
+  "raw": "AS3 BS3 same | Both praise Vee's step-by-step move from hiding her body to choosing to be seen.\nAS3 CS3 same | Both praise Vee's transformation through graded set-pieces that lead to the climax.\nAS3 DS3 same | Both praise Vee's progression from bodily shame to self-ownership, tracked through the same scenes.\nBS3 CS3 same | Both praise Vee's earned, choice-driven arc ending in \"made the second step long.\"\nBS3 DS3 same | Both praise Vee's shame-to-display arc, built in graded choices, ending in a climax she chooses.\nCS3 DS3 same | Both praise Vee's progressively deliberate choices that earn the public climax.\nAS5 CS2 same | Both praise appetite/hunger as a disciplined metaphor that unifies food, sex and character.\nAS5 BS4 related | Both cite Randi's untouched bowl in ch 19, but BS4 praises objects carrying Randi's interior, not the hunger metaphor.\nAS5 DS4 related | Both use Randi's food habits, but DS4 praises her physical tells as character portrait, not hunger as a book-wide metaphor.\nCS2 BS4 related | Both cite Randi's food in ch 19/23, but BS4 praises object-based interiority rather than appetite as unifying structure.\nCS2 DS4 related | Overlapping food evidence, but DS4 praises Randi's recurring tells rather than appetite as a structural metaphor.\nBS4 DS4 same | Both praise Randi's interior shown through recurring physical tells (thumbnail on a rim, food) instead of speech.\nAS6 CS7 same | Both praise Cassie as a reliable, grounding presence outside the central triangle (AS6 also adds Brooke).\nAS7 BS5 related | Both praise payoffs involving the dress, but BS5 is about setups paying off in general, not the dress as a structural object.\nBS2 CS5 same | Both praise dramatic irony from the reader knowing the plan Vee doesn't.\nBS6 CS5 related | Both praise sources of suspense, but BS6 is about Pace's blind spot about Randi, not the reader knowing the plan Vee doesn't.\nBS6 BS2 related | Same editor, so this pair should not have been listed.\nBS7 CS1 same | Both praise the final chapter's hook: Randi writing as Pace and deleting it.\nBS7 DS6 same | Both praise the ch 26 hook of Randi sending the dress text from Pace's phone and erasing it.\nCS1 DS6 same | Both praise closing Vee's arc while escalating the series question through Randi's impersonation.\nAS1 CS1 related | Both involve the ch 25 climax, but AS1 praises the ch 1/ch 25 bookend rhyme, not resolving the volume while setting up the series.\nAS1 DS6 related | Both involve the ending, but AS1 praises the bookend structure, not the hook for the next volume.\nAS1 BS1 related | Both praise ch 1's mirror scene, but AS1's point is the rhyme with ch 25, while BS1's is ch 1 as a complete event that hides a reversal.\nCS4 DS1 same | Both praise each erotic set piece for shifting character, power or plot.\nBS1 CS4 related | Both credit the ch 1 bench scene, but CS4 is about erotic scenes across the book carrying structural weight.\nBS1 DS1 related | Both credit the ch 1 bench scene, but DS1 is about every erotic scene earning its place.\nCS6 DS5 related | Both praise setting, but CS6 is about settings creating scene pressure, while DS5 is about concrete place, class and calendar.\n"
+ },
+ "89a690392163b48c": {
+  "model": "claude-opus-5-5",
+  "tag": "pairs-F-ABCD",
+  "date": "2026-12-14",
+  "raw": "A1 C3 related | Both object to how Ch 26 follows Ch 25: A1 says it pushes Vee's climax out of the closing impression, C3 says the long reunion delays the hook.\nA1 B2 related | Both concern the ending's focus, but A1 objects that Ch 26 displaces Vee, while B2 objects that the plan has no part in her climax.\nA2 C4 same | Both say Pace drops his consent ethic in Ch 16 with no inner struggle or cost.\nA2 D6 same | Both say Pace's decision not to tell Vee is reached too quickly and never weighed against his consent ethic.\nC4 D6 same | Both say Pace moves to concealment in Ch 16 too easily and without confronting the contradiction.\nA2 B6 related | Both concern Pace's choices having no cost: A2 means the silence, B6 means his flawlessness and misreadings.\nC4 B6 related | Both are about Pace's flaws not costing him, but they point at different failings.\nA3 C2 part-of C2<A3 | C2's repeated meal shape in Ch 15 and 18 falls inside A3's three-meal repetition (Ch 9, 15, 18).\nA3 B9 part-of B9<A3 | B9's repeated self-deprecating opener is the opening movement A3 includes in its meal pattern.\nA3 D4 related | D4 repeats A3's meal-opener template but mainly faults the back-to-back debriefs, while A3's main complaint is the repeated interrogation shape.\nB9 D4 part-of B9<D4 | D4 includes the same fabricated guy-story opener in Ch 9, 15 and 18 as one part of a broader repetition.\nB9 C2 related | Both are about the repeated Randi meals, but B9 faults the opener and C2 the interrogation shape.\nC2 D4 related | Both are about the repeated Randi meals: C2 faults the extraction shape, D4 the debriefs and the opener.\nB1 D4 part-of B1<D4 | B1's repeated retellings to friends are D4's debrief complaint; D4 also covers the meal openers and the drink shop.\nB1 A3 related | Both are about repetition in the middle, but B1 faults retelling events to friends and A3 faults the interrogation shape.\nB1 C2 related | Both cover the retellings in Ch 15 and 18, but C2's complaint is the shape of the interrogation.\nB1 C1 related | C1's sag from Ch 12 to 15 includes retelling, but its complaint is the fitting sequence spread across four chapters.\nA11 B1 part-of A11<B1 | A11's complaint that Ch 12 repeats what the reader already knows is one case of B1's retelling problem.\nA11 D3 same | Both say Ch 12 recaps material already covered and only delays Ch 13.\nB1 D3 related | D3's recap complaint overlaps B1, but D3 adds that Kayla's plan is dropped.\nB13 D3 part-of B13<D3 | B13's complaint that Kayla, Meg and Theo vanish and the hair plan goes unshown is part of D3.\nA11 B13 related | Both concern Ch 12's friends: A11 faults the repeated exposition, B13 the cast who vanish.\nA11 C1 related | Ch 12 falls inside C1's sag, but A11 targets the redundant exposition specifically.\nC1 D3 related | Ch 12 falls inside C1's sag; D3 targets recap and the dropped setup.\nD4 A11 related | Both cover the Ch 12 debrief, but D4's complaint is the broad debrief pattern.\nB10 D8 same | Both say Randi's visit ritual (deadbolt, music, the chill, the blanket) repeats until it feels mechanical.\nA4 B10 related | Both are about repeated Randi–Pace scenes, but A4 faults the \"Tell me\" dynamic and B10 the arrival and afterglow ritual.\nA4 D8 related | Both are about repeated Randi–Pace scenes, but A4 faults the \"Tell me\" dynamic and D8 the recurring details.\nA4 B14 related | Both concern the \"Tell me\" scenes, but B14's point is that the jacket copy misdescribes them.\nA5 D7 part-of D7<A5 | D7's complaint about Ch 24's backstory dump is one half of A5's late-chapter stall.\nA5 B7 related | Both are about the chapters before the climax, but A5 faults the bloat and B7 the lack of tension.\nB7 D7 related | Both cover Ch 24 before the climax, but B7 wants tension while D7 wants the backstory compressed.\nA9 D7 related | Both cover Ch 24's revelations, but A9 wants threads deferred while D7 wants Daphne and the scar kept.\nA9 B12 related | Both involve Daphne, but A9 faults unopened threads and B12 the two conflicting accounts.\nA6 B4 same | Both say Cassie's early clear sight of Randi is set up and then reduced to nothing.\nA6 C5 same | Both say Cassie's recognition of danger fades into a framing and witness role.\nB4 C5 same | Both say Cassie's suspicion of Randi is set up and then dropped.\nA6 D12 related | Both say Cassie's Ch 4 setup goes undeveloped, but D12 means the friendship fracture and partly blames Ch 4 for overplaying it.\nB4 D12 related | Both say Cassie's Ch 4 \"Goodbye, Vee\" goes unfulfilled, but D12 means the friendship rather than her suspicion of Randi.\nC5 D12 related | Both say Cassie's Ch 4 setup goes undeveloped, but they disagree on what the thread is and how to fix it.\nA7 B5 same | Both say Brooke and the sorority are set up as a threat and never act beyond scheduling.\nA7 C7 related | Both involve Brooke's meeting keeping Randi from the induction, but C7 faults the late planting of the consequence.\nB5 C7 related | Both concern the sorority's hold on Randi, but C7 faults when the Standards consequence is planted.\nA7 B8 related | Both involve Brooke's meeting as the induction obstacle, but B8 faults the convenience of the absences.\nB8 C7 part-of C7<B8 | C7's convenient Randi absence is one of the two chance absences B8 objects to.\nB2 B8 related | Both say both principals are missing from the climax, but B8 faults coincidence and B2 framing.\nA8 D2 same | Both say Randi's point of view disappears through the middle, leaving her turn unearned.\nB3 D2 related | Both are about Randi's shift between Ch 19 and Ch 23, but B3 faults the dropped conflict and D2 the missing point of view.\nB6 D5 related | Both say Pace is idealized: B6 means he never fails, D5 means his skills are implausible.\nC6 B2 part-of C6<B2 | C6's complaint that the opening centres the Randi plan over Vee is the opening half of B2's framing mismatch.\n"
+ },
+ "51391b52a8a19eea": {
+  "model": "gpt-5.6-sol",
+  "tag": "pairs-S-ABCD",
+  "date": "2026-12-14",
+  "raw": "AS1 BS1 related | Both praise the irreversible Chapter 1 exposure, but AS1 values its rhyme with Vee’s climax while BS1 values the opening’s self-contained reversal.\nAS1 BS3 related | AS1 praises the structural echo between Randi’s exposure and Vee’s choice, while BS3 praises the graded development that earns Vee’s choice.\nAS1 CS1 related | Both praise the volume architecture culminating in Vee’s public choice, but CS1 also emphasizes the separate series escalation in Chapter 26.\nAS1 CS3 related | Both depend on Vee’s deliberate long step as a visibility climax, but AS1 praises bookending and CS3 praises her progressive agency.\nAS1 DS3 related | Both celebrate Vee’s choice-driven visibility climax, but AS1 stresses its rhyme with Chapter 1 while DS3 stresses the transformation earning it.\nAS1 DS6 related | Both praise the volume’s resolved visibility arc, but AS1 focuses on the Chapter 1/25 structural rhyme and DS6 on resolution paired with a sequel hook.\nAS3 BS3 same | Both praise Vee’s bodily-shame-to-chosen-display arc as an earned progression through increasingly deliberate acts.\nAS3 CS3 same | Both trace Vee’s transformation through progressively chosen exposure and being seen.\nAS3 CS4 related | AS3 praises Vee’s visibility progression across set pieces, while CS4 praises how major erotic set pieces change character, power, or knowledge.\nAS3 DS1 related | AS3 tracks Vee’s relation to being seen, while DS1 more broadly praises erotic scenes for producing structural change.\nAS3 DS3 same | Both praise Vee’s stepwise movement from bodily shame to self-owned display.\nAS4 BS4 related | Both praise the dramatization of Randi’s concealed interior, but AS4 uses her outgrown scheme while BS4 emphasizes revealing objects.\nAS4 BS6 related | AS4 praises the emergence of Randi’s desire, while BS6 praises Pace’s persistent inability to read that desire correctly.\nAS4 CS5 related | Both concern Randi’s design around Vee, but AS4 praises desire exceeding the plan while CS5 praises the irony and violations the plan creates.\nAS4 DS2 related | Both build the Randi–Vee attraction thread, but AS4 tracks Randi’s desire and DS2 tracks Vee’s reciprocal pull.\nAS4 DS4 related | Both praise indirect characterization of Randi’s suppressed desire, but through different recurring mechanisms.\nAS5 BS4 related | Both use Randi’s eating and refusal to eat as characterization, but AS5 praises the larger hunger metaphor while BS4 praises objects revealing her interior.\nAS5 BS6 related | Both make appetite a way of reading Randi, but AS5 praises the governing metaphor while BS6 praises Pace’s misreading of it.\nAS5 CS2 same | Both praise appetite as a sustained structural metaphor unifying erotic, emotional, and character movement.\nAS5 DS4 related | DS4’s food behavior is one strand of Randi’s recurring tells, while AS5 praises hunger’s broader operation across characters and scenes.\nAS6 CS7 related | Both praise Cassie’s supporting function, but AS6 treats her as a social barometer while CS7 values the credible outside life she gives Vee.\nAS7 BS3 related | The dress helps carry Vee’s progress toward chosen display, but AS7 praises the prop’s construction while BS3 praises the character arc.\nAS7 BS5 related | Both praise planted material involving the dress, but AS7 follows the dress’s full structural life while BS5 emphasizes discrete setups and payoffs.\nAS7 CS3 related | The dress embodies several stages of Vee’s deliberate exposure, but AS7 praises the object and CS3 praises her transformation.\nAS7 CS4 related | Both value the fitting and dress-related scenes, but AS7 praises a structural prop while CS4 praises character-changing erotic set pieces.\nAS7 CS5 related | Both use the dress and hidden strip structurally, but AS7 praises the dress’s full arc while CS5 praises the dramatic irony and violation surrounding it.\nAS7 DS1 related | The fitting and dress removal are part of both strengths, but AS7 praises the prop’s architecture while DS1 praises structurally consequential erotic scenes.\nAS7 DS3 related | The dress is a principal vehicle for Vee’s self-ownership, but AS7 praises its prop arc while DS3 praises her earned transformation.\nBS1 CS4 related | Both praise the bench scene as a consequential opening event, but BS1 stresses its reversal and completeness while CS4 stresses its character-changing erotic function.\nBS1 DS1 related | Both see the bench scene as structurally productive, but BS1 focuses on the opening’s irreversible reversal and DS1 on erotic scenes advancing narrative.\nBS2 CS5 part-of BS2<CS5 | BS2’s plan-based dramatic irony is contained within CS5’s broader escalation from planned encounter through concealed violations.\nBS3 CS3 same | Both praise Vee’s transformation as a graded series of deliberate choices culminating in public display.\nBS3 CS4 related | BS3 praises Vee’s earned arc, while CS4 praises the structural work performed by the erotic scenes that advance it.\nBS3 DS1 related | Vee’s graded choices occur within structurally consequential erotic scenes, but the two strengths praise different craft achievements.\nBS3 DS3 same | Both praise the step-by-step, choice-driven movement from shame to self-owned public display.\nBS4 CS2 related | Both use Randi’s food behavior to reveal character, but BS4 focuses on objects expressing her hidden interior and CS2 on appetite’s book-wide structure.\nBS4 DS4 part-of BS4<DS4 | BS4’s object-based revelation of Randi is contained within DS4’s broader portrait through physical tells, food, speech, and recurring motifs.\nBS5 CS1 related | Both praise volume-scale setup and resolution, but BS5 stresses planted payoffs while CS1 stresses the answered Vee arc and newly escalated series question.\nBS5 CS5 related | Both involve the concealed strip and later revelations, but BS5 praises setup/payoff mechanics while CS5 praises accumulating dramatic irony and violation.\nBS5 DS6 related | Both value Chapter 26’s use of earlier material, but BS5 praises paid-off setups while DS6 praises resolution and the forward-driving hook.\nBS6 CS2 related | Appetite helps Pace misread Randi, but BS6 praises restricted viewpoint as suspense while CS2 praises appetite as a unifying structure.\nBS6 DS4 related | Both rely on Randi’s indirect physical signals, but BS6 praises Pace’s failure to interpret them and DS4 praises the portrait those signals create.\nBS7 CS1 part-of BS7<CS1 | BS7’s impersonation-and-deletion hook is the series-escalation half of CS1’s broader resolution-and-escalation praise.\nBS7 CS5 related | Both praise Randi’s impersonation and deletion in Chapter 26, but BS7 values the sequel hook while CS5 values the culminating dramatic irony and violation.\nBS7 DS6 part-of BS7<DS6 | BS7’s irreversible Chapter 26 breach is contained within DS6’s broader praise of Vee’s resolution plus the Book Two hook.\nCS1 DS6 same | Both praise the closing pair as resolving Vee’s volume arc while Randi’s impersonation and deletion create the urgent series hook.\nCS2 DS4 related | DS4’s food motif contributes to Randi’s portrait, while CS2 praises appetite’s wider unification of emotional, erotic, and character structures.\nCS3 DS1 related | CS3 praises Vee’s progressive choices, while DS1 praises the structural function of the erotic scenes through which many of those choices occur.\nCS3 DS3 same | Both praise Vee’s carefully graded transformation from shame to deliberate, public self-display.\nCS4 DS1 part-of CS4<DS1 | CS4’s principal erotic set pieces are a narrower selection within DS1’s broader claim that every explicit scene shifts character, power, or plot.\nCS5 DS6 related | Both culminate in Randi’s Chapter 26 impersonation and deletion, but CS5 praises escalating irony and violation while DS6 praises the sequel-driving hook.\nCS6 DS5 related | Both praise the novel’s use of setting, but CS6 emphasizes scene-specific pressure while DS5 emphasizes concrete place, class, and calendar grounding."
+ },
+ "8fa1c59055010169": {
+  "model": "gpt-5.6-sol",
+  "tag": "pairs-F-ABCD",
+  "date": "2026-12-14",
+  "raw": "A1 B2 related | Both flag the split between Vee’s climax and the schemers’ framing, but object to different consequences of that split.\nA1 C3 related | Both object to Chapter 26 following Vee’s climax, but A1 says it displaces Vee while C3 says the reunion delays Randi’s hook.\nA2 B3 related | Both concern the unresolved moral conflict around Pace and Randi’s treatment of Vee, but focus on Pace’s decision versus the couple’s dropped rupture.\nA2 C4 same | Both say Pace adopts concealment too abruptly and without enough visible resistance or ethical cost.\nA2 D6 same | Both say Pace’s decision to deceive Vee is underexamined despite its contradiction with his consent ethic.\nA3 B1 related | Both find Randi’s debrief meals repetitive, but A3 targets their recurring extraction shape while B1 targets redundant retelling.\nA3 B9 part-of B9<A3 | B9 isolates the repeated fabricated-date opening within A3’s broader three-meal extraction pattern.\nA3 C2 part-of C2<A3 | C2 covers the same extraction pattern in Chapters 15 and 18, while A3 also includes Chapter 9.\nA3 D4 part-of A3<D4 | D4 includes the same three Randi-meal templates within a broader complaint about procedural debrief repetition.\nA4 B10 related | Both find Pace–Randi bedroom visits mechanically repetitive, but target the interrogation dynamic versus the surrounding ritual.\nA4 D8 related | Both concern predictable Pace–Randi bed scenes, but A4 targets “Tell me” exchanges and D8 targets arrival and afterglow motifs.\nA5 B7 part-of A5<B7 | A5 identifies the Chapter 22 and 24 stalls within B7’s broader low-tension run across Chapters 21–24.\nA5 D7 part-of D7<A5 | D7 isolates and expands the Chapter 24 biography dump that forms one half of A5’s late-pacing complaint.\nA6 B4 part-of B4<A6 | B4 focuses on Cassie’s dropped suspicion, while A6 more broadly objects to reducing her agency and independent purpose.\nA6 C5 part-of C5<A6 | C5’s undeveloped danger perception is one aspect of A6’s broader complaint that Cassie becomes only a framing witness.\nA6 D12 related | Both hinge on Cassie’s weighted Chapter 4 farewell, but A6 wants her warning role developed while D12 questions how strongly it was forecast.\nA7 B5 same | Both say Brooke is established as a threat to Randi’s secret life but never advances beyond looks and scheduling interference.\nA7 B8 related | Both involve Brooke’s meeting removing Randi from the induction, but A7 objects to Brooke’s general inaction and B8 to the convenient absence.\nA7 C7 related | Both concern Brooke functioning as a scheduling obstacle, but C7 specifically objects to the late explanation of its consequence.\nA8 D2 same | Both say the long exclusion of Randi’s POV hides the jealousy and affection driving her middle-book transformation.\nA9 B12 related | Both concern Daphne’s late Chapter 24 setup, but A9 calls it an unopened thread while B12 identifies conflicting accounts.\nA9 D7 related | Both question the mass of late Chapter 24 revelations, but A9 targets their lack of payoff and D7 their effect on pacing.\nA11 B1 part-of A11<B1 | Chapter 12’s redundant dinner report is one specific instance of B1’s broader dramatize-then-retell pattern.\nA11 B13 related | Both question Chapter 12’s function, but A11 targets repeated exposition while B13 targets the disposable cast and abandoned plan.\nA11 C1 part-of A11<C1 | Chapter 12’s recap and delayed house visit form one portion of C1’s broader four-chapter fitting-sequence sag.\nA11 D3 part-of A11<D3 | D3 repeats A11’s Chapter 12 recap complaint and additionally covers the immediately dropped secondary-cast setup.\nA11 D4 part-of A11<D4 | Chapter 12’s redundant reporting is one case within D4’s broader complaint about patterned debriefs.\nB1 C1 related | Both identify retelling as a source of middle-book drag, but C1 concerns the whole fitting sequence while B1 spans nearly every date.\nB1 C2 related | Both concern Randi receiving repeated accounts of Vee’s encounters, but B1 targets redundant information and C2 the duplicated interrogation shape.\nB1 D3 related | Both object to Chapter 12 repeating already dramatized events, but D3 also objects to its abandoned secondary-cast setup.\nB1 D4 part-of B1<D4 | D4 contains B1’s repeated post-date debrief complaint and adds the recurring Randi-outing template.\nB2 C3 related | Both concern the Randi–Pace plan’s relationship to the ending, but B2 says Vee never participates in its climax while C3 targets delay before Randi’s choice.\nB2 C6 related | Both say the opening overweights Randi and Pace relative to Vee’s volume arc, but C6 focuses specifically on delayed viewpoint entry.\nB3 C4 related | Both concern the concealment conflict, but B3 objects to its dropped interpersonal aftermath while C4 objects to Pace’s insufficient internal resistance.\nB3 D6 related | Both expose tension between the secret plan and Pace’s consent ethic, but B3 targets the unresolved rupture and D6 Pace’s shallow rationalization.\nB4 C5 same | Both say Cassie’s early recognition of Randi’s danger is established strongly and then fails to develop.\nB4 D12 related | Both examine the promise made by Cassie’s early warning, but B4 says her suspicion is dropped while D12 says the farewell overpromises a friendship fracture.\nB5 C7 related | Both concern Brooke’s institutional leverage over Randi, but B5 says it never escalates and C7 says its concrete consequence is disclosed too late.\nB6 D5 part-of D5<B6 | D5’s implausible stack of elite skills is one aspect of B6’s broader complaint that Pace is excessively idealized and unchanging.\nB7 D7 part-of D7<B7 | D7 isolates Chapter 24’s backstory-heavy loss of tension within B7’s broader four-chapter pre-climax lull.\nB8 C7 part-of C7<B8 | C7 isolates the underplanted reason for Randi’s absence, one of the two convenient absences criticized by B8.\nB9 C2 related | Both concern the repeated Randi–Vee meal structure, but B9 targets its fabricated-date opening and C2 the ensuing sexual extraction.\nB9 D4 part-of B9<D4 | D4 includes the same three fabricated-date openings within a broader account of the middle’s procedural repetition.\nB10 D8 same | Both identify the repeated deadbolt, music, overnight-bag, chill, and blanket ritual across Pace–Randi visits.\nB10 D10 related | Both involve Randi’s blanket as a recurring domestic marker, but B10 calls its use repetitive while D10 questions its unexplained absence around Vee.\nB12 D7 related | Both concern the late Daphne material, but B12 targets its apparent contradiction and D7 its placement in an overloaded chapter.\nB13 D3 part-of B13<D3 | D3 includes B13’s complaint that Chapter 12 introduces Kayla, Meg, and the hair plan only to drop them.\nC1 D3 related | Both find Chapter 12 a source of sag, but C1 treats it as part of the fitting sequence while D3 targets recap and abandoned cast setup.\nC1 D4 related | Both identify Chapter 15’s recounting as middle-book drag, but C1 concerns the expanded fitting arc and D4 the larger debrief template.\nC2 D4 part-of C2<D4 | D4 includes the repeated Chapter 15 and 18 confession-extraction scenes within its broader procedural-pattern complaint.\nC4 D6 same | Both say Pace crosses from consent-minded restraint into concealment without adequately confronting the contradiction.\nC5 D12 related | Both concern Cassie’s Chapter 4 warning failing to yield the expected later development, but diagnose missing suspicion versus overstrong foreshadowing.\nD8 D10 related | Both use Randi’s cashmere blanket as evidence, but D8 objects to ritual repetition and D10 to concealment logistics when Vee visits."
+ },
+ "5322592eb8f93fc1": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-A7-B5",
+  "date": "2026-12-14",
+  "raw": "SHARED: Brooke and the sorority are set up as a threat to Randi, but the threat never grows past scheduling meetings and never turns into an event with consequences.\nA7 SIGNS yes | \"operates only as an offstage scheduling obstacle, so the sorority threat never becomes an event\"\nB5 SIGNS yes | \"never escalate beyond scheduling meetings\"\n"
+ },
+ "6cad72f373309cd7": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-A2-C4-D6",
+  "date": "2026-12-14",
+  "raw": "SHARED: Pace decides to hide his relationship with Randi from Vee too quickly and with too little inner struggle, so this major ethical choice carries less weight than it should.\nA2 SIGNS yes | \"is made once, in bed, and is never re-examined on the page\"\nC4 SIGNS yes | \"happens with too little internal resistance\"\nD6 SIGNS yes | \"skirts the real deception too easily, softening the moral tension of his consent ethic\"\n"
+ },
+ "8073bc468e98bdad": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-BS7-CS1-DS6",
+  "date": "2026-12-14",
+  "raw": "SHARED: The final chapter, where Randi messages Vee as Pace and then deletes the evidence, sets up a strong hook into the next volume.\nBS7 SIGNS yes | \"gives a strong reason to buy the next volume\"\nCS1 SIGNS yes | \"Randi then impersonates Pace and deletes the evidence in chapter 26\"\nDS6 SIGNS yes | \"planting an urgent, character-driven hook for Book Two\"\n"
+ },
+ "05ccd82a5f0ca9e6": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-A11-D3",
+  "date": "2026-12-14",
+  "raw": "SHARED: Chapter 12 slows the story by having Vee retell events the reader has already seen.\nA11 SIGNS yes | \"repeats exposition the reader already has\"\nD3 SIGNS yes | \"stalls forward momentum by recapping events already dramatized\"\n"
+ },
+ "8b9f11b4f4548a32": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-AS3-BS3-CS3-DS3",
+  "date": "2026-12-14",
+  "raw": "SHARED: Vee's change from hiding her body in shame to choosing to be seen is built step by step through a series of distinct scenes, which makes the arc legible and earned.\nAS3 SIGNS yes | \"form a legible progression from hiding, to being tended, to being measured\"\nBS3 SIGNS yes | \"Vee's move from shame to display is earned in graded choices\"\nCS3 SIGNS yes | \"Vee’s transformation is built through progressively more deliberate choices\"\nDS3 SIGNS yes | \"Vee's transformation from bodily shame to self-ownership is earned step by step\"\n"
+ },
+ "6319d927036c15c6": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-A8-D2",
+  "date": "2026-12-14",
+  "raw": "SHARED: Randi's point of view drops out for most of the middle chapters, so her key emotional shifts happen only from outside instead of being experienced from inside her head.\nA8 SIGNS yes | \"Randi's interiority, dominant in Chapters 1–3, largely vanishes for the long middle\"\nD2 SIGNS yes | \"Excluding Randi's point of view for thirteen consecutive chapters obscures the psychological turns driving her escalation\"\n"
+ },
+ "1c2bd0125f14cb16": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-A6-B4-C5",
+  "date": "2026-12-14",
+  "raw": "SHARED: Cassie is set up early as the one character who sees the danger clearly, but the book never develops that insight, and later chapters use her mostly as a passive onlooker.\nA6 SIGNS yes | \"Cassie is established as the one person who sees clearly and is then reduced to a framing device\"\nB4 SIGNS yes | \"Cassie is introduced as the one person who sees through Randi, and that perception is dropped.\"\nC5 SIGNS yes | \"Cassie’s early recognition of danger is strongly set up but does not materially develop across the rest of the volume.\"\n"
+ },
+ "c9b86ac8eb9f2b59": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-B10-D8",
+  "date": "2026-12-14",
+  "raw": "SHARED: The Pace/Randi visits keep repeating the same ritual details (the deadbolt, the music, sex, the chill, the blanket), so the scenes are starting to read as mechanical and predictable.\nB10 SIGNS yes | \"the ritual is starting to feel mechanical\"\nD8 SIGNS yes | \"wears evocative motifs down into a predictable checklist\"\n"
+ },
+ "324b3d9c0c1e7bb1": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-AS5-CS2",
+  "date": "2026-12-14",
+  "raw": "SHARED: The appetite/hunger motif is used with discipline across the book, tracking who eats and who is fed, and it works as real characterisation rather than decorative imagery.\nAS5 SIGNS yes | \"who eats, who is fed and who only tastes is consistent characterisation throughout\"\nCS2 SIGNS yes | \"Appetite unifies the erotic, emotional, and character structures rather than functioning as decorative imagery\"\n"
+ },
+ "d6dc1306f70c5ce0": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-BS2-CS5",
+  "date": "2026-12-14",
+  "raw": "SHARED: The book makes strong use of dramatic irony: the reader knows about the plan behind events, so scenes the characters take as innocent or caring carry a hidden second meaning.\nBS2 SIGNS yes | \"the reader knows the plan, so innocent scenes carry a second charge\"\nCS5 SIGNS yes | \"Vee experiences care while the reader sees the design\"\n"
+ },
+ "f3a89805f120ee59": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-CS4-DS1",
+  "date": "2026-12-14",
+  "raw": "SHARED: The book's erotic scenes do structural work because each one changes character, power, or knowledge instead of pausing the story.\nCS4 SIGNS yes | \"The principal erotic set pieces alter character, power, or knowledge and therefore carry structural weight.\"\nDS1 SIGNS yes | \"earns its place structurally by shifting character, power, or plot rather than pausing the narrative\"\n"
+ },
+ "aeb8ceea478f0ccc": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-BS4-DS4",
+  "date": "2026-12-14",
+  "raw": "SHARED: Randi's inner life comes through recurring physical habits with objects, like pressing a rim under her thumbnail and how she handles food, rather than being stated outright.\nBS4 SIGNS yes | \"Randi's hidden interior is told through objects\"\nDS4 SIGNS yes | \"her habit of pressing a hard rim under her thumbnail when threatened\"\n"
+ },
+ "1b244b3a14cbb2a0": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-AS6-CS7",
+  "date": "2026-12-14",
+  "raw": "SHARED: Cassie, with Brooke, works as a reliable gauge whose plain reactions reset the social temperature of the scenes Randi and Vee walk into.\nAS6 SIGNS yes | \"reliable instruments for measuring every room Randi and Vee enter\"\nCS7 SIGNS no | It praises Cassie for giving the book a believable, affectionate world outside the central triangle, not for working as a gauge of each room (and it never mentions Brooke).\n"
+ },
+ "a0eb6972879edc25": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-A7-B5",
+  "date": "2026-12-14",
+  "raw": "SHARED: Brooke and the sorority are set up as a threat to Randi, but in practice they only ever show up as scheduling conflicts and meetings, and the threat never turns into anything that happens.\nA7 SIGNS yes | \"operates only as an offstage scheduling obstacle, so the sorority threat never becomes an event\"\nB5 SIGNS yes | \"never escalate beyond scheduling meetings\"\n"
+ },
+ "d9cc405a3f60701b": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-A8-D2",
+  "date": "2026-12-14",
+  "raw": "SHARED: Randi's point of view is missing through the long middle of the book, so the inner shifts that drive her change toward Vee happen only from outside and are never lived from inside her.\nA8 SIGNS yes | \"Randi's interiority, dominant in Chapters 1–3, largely vanishes for the long middle\"\nD2 SIGNS yes | \"Excluding Randi's point of view for thirteen consecutive chapters obscures the psychological turns driving her escalation\"\n"
+ },
+ "a68c4199c800bce2": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-A2-C4-D6",
+  "date": "2026-12-14",
+  "raw": "SHARED: Pace's decision in Chapter 16 to hide his relationship with Randi from Vee comes too quickly and without enough inner struggle, so a choice that goes against his own consent ethic is not given enough weight.\nA2 SIGNS yes | \"is made once, in bed, and is never re-examined on the page, leaving his central ethical choice structurally underweighted\"\nC4 SIGNS yes | \"happens with too little internal resistance\"\nD6 SIGNS yes | \"skirts the real deception too easily, softening the moral tension of his consent ethic\"\n"
+ },
+ "50d4532a8f1aa250": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-A11-D3",
+  "date": "2026-12-14",
+  "raw": "SHARED: Chapter 12 stalls the story because it mostly retells to friends events the reader has already seen.\nA11 SIGNS yes | \"repeats exposition the reader already has\"\nD3 SIGNS yes | \"Chapter 12 stalls forward momentum by recapping events already dramatized and debriefed\"\n"
+ },
+ "1bdb4ed3bb9d730b": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-BS7-CS1-DS6",
+  "date": "2026-12-14",
+  "raw": "SHARED: The ending sets up a strong hook for the next volume: Randi messages Vee while pretending to be Pace, then deletes the evidence.\nBS7 SIGNS yes | \"gives a strong reason to buy the next volume\"\nCS1 SIGNS yes | \"while escalating the separate series question\"\nDS6 SIGNS yes | \"planting an urgent, character-driven hook for Book Two\"\n"
+ },
+ "fe3d36a04318f35d": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-AS3-BS3-CS3-DS3",
+  "date": "2026-12-14",
+  "raw": "SHARED: Vee's movement from bodily shame and hiding to choosing to be seen is built as a clear, step-by-step progression across a series of scenes.\nAS3 SIGNS yes | \"form a legible progression from hiding, to being tended, to being measured, to striding to show him\"\nBS3 SIGNS yes | \"Vee's move from shame to display is earned in graded choices\"\nCS3 SIGNS yes | \"Vee’s transformation is built through progressively more deliberate choices\"\nDS3 SIGNS yes | \"Vee's transformation from bodily shame to self-ownership is earned step by step\"\n"
+ },
+ "5229e1bdf2a12cb3": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-A6-B4-C5",
+  "date": "2026-12-14",
+  "raw": "SHARED: Cassie is set up early as the one character who sees the danger clearly, but the volume never develops that insight, and she ends up in a passive, peripheral role.\nA6 SIGNS yes | \"Cassie is established as the one person who sees clearly and is then reduced to a framing device\"\nB4 SIGNS yes | \"Cassie is introduced as the one person who sees through Randi, and that perception is dropped.\"\nC5 SIGNS yes | \"Cassie’s early recognition of danger is strongly set up but does not materially develop across the rest of the volume.\"\n"
+ },
+ "0cc6b89848c130af": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-AS5-CS2",
+  "date": "2026-12-14",
+  "raw": "SHARED: Hunger and appetite work as a consistent organizing motif that unifies the book's food, erotic and character material and builds characterization, rather than serving as surface decoration.\nAS5 SIGNS yes | \"Hunger is a disciplined governing metaphor, carried in food, cloth and sex without being announced.\"\nCS2 SIGNS yes | \"Appetite unifies the erotic, emotional, and character structures rather than functioning as decorative imagery.\"\n"
+ },
+ "a06b0d3098185f15": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-B10-D8",
+  "date": "2026-12-14",
+  "raw": "SHARED: The Pace/Randi visit scenes repeat the same set of ritual details (the deadbolt, the music, the chill after sex, the blanket) so often that the ritual has started to feel mechanical and predictable.\nB10 SIGNS yes | \"the ritual is starting to feel mechanical\"\nD8 SIGNS yes | \"wears evocative motifs down into a predictable checklist\"\n"
+ },
+ "0afa12bea4058ce7": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-BS2-CS5",
+  "date": "2026-12-14",
+  "raw": "SHARED: The book makes strong use of dramatic irony: readers know about the plan behind events, so scenes the characters take as innocent carry a second meaning.\nBS2 SIGNS yes | \"the reader knows the plan, so innocent scenes carry a second charge\"\nCS5 SIGNS yes | \"Vee experiences care while the reader sees the design and violations around it\"\n"
+ },
+ "6974bc174a5ce8b6": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-CS4-DS1",
+  "date": "2026-12-14",
+  "raw": "SHARED: The book's erotic scenes do structural work, because each one shifts character, power, or plot instead of pausing the story.\nCS4 SIGNS yes | \"alter character, power, or knowledge and therefore carry structural weight\"\nDS1 SIGNS yes | \"earns its place structurally by shifting character, power, or plot\"\n"
+ },
+ "72bf3e43dedab7ba": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-BS4-DS4",
+  "date": "2026-12-14",
+  "raw": "SHARED: Randi's inner life is shown through recurring physical gestures and her handling of objects, such as pressing a rim under her thumbnail and how she treats food, rather than being stated outright.\nBS4 SIGNS yes | \"Randi's hidden interior is told through objects\"\nDS4 SIGNS yes | \"Randi's physical tells and recurring behavioral motifs create a sharp, haunting character portrait\"\n"
+ },
+ "9e0b205900300a92": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-A11-B1",
+  "date": "2026-12-14",
+  "raw": "SHARED: Scenes in which Vee retells to her friends events the reader has already seen dramatized are redundant, and the middle of the book goes over the same ground more than once.\nA11 SIGNS yes | \"repeats exposition the reader already has\"\nB1 SIGNS yes | \"dramatized and then retold once or twice to friends\"\n"
+ },
+ "e560867017212905": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-A3-C2",
+  "date": "2026-12-14",
+  "raw": "SHARED: Randi's scenes of drawing a sexual confession out of Vee over intimate encounters repeat the same structure, so the later one loses force or surprise instead of escalating.\nA3 SIGNS yes | \"Chapter 18 largely replays the Chapter 15 movement from dress to underwear at greater length\"\nC2 SIGNS yes | \"repeat nearly the same shape closely enough that the second loses unpredictability\"\n"
+ },
+ "59d31b9f4c747f1d": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-B13-D3",
+  "date": "2026-12-14",
+  "raw": "SHARED: Chapter 12 introduces Kayla, Meg and Theo and sets up Kayla's Saturday hair plan, but none of them appear after that chapter and the plan never happens on the page.\nB13 SIGNS yes | \"Kayla, Meg and Theo get a full chapter and then disappear, and Kayla's announced plan is never shown.\"\nD3 SIGNS yes | \"introduces a secondary-cast setup that is immediately dropped\"\n"
+ },
+ "29d1a7dec09140d5": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-A3-B9",
+  "date": "2026-12-14",
+  "raw": "SHARED: The Randi–Vee meals in chapters 9, 15 and 18 all follow the same pattern: Randi opens with a story about her own bad romance, then turns to questioning Vee.\nA3 SIGNS yes | \"Chapters 9, 15 and 18 are each filled with Randi opening on her own disastrous date, turning the full attention on Vee\"\nB9 SIGNS yes | \"Each Randi–Vee meal opens the same way, with Randi telling a self-deprecating story about a man before she interrogates Vee.\"\n"
+ },
+ "3991c627414bd636": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-A5-D7",
+  "date": "2026-12-14",
+  "raw": "SHARED: Chapter 24, right before the induction, slows the run-up to the climax by packing a long stretch of character backstory into one fireside conversation.\nA5 SIGNS yes | \"one with a fireside biography dump\"\nD7 SIGNS yes | \"Chapter 24 packs nearly all of Vee's and Pace's backstories into a single late fireside conversation, slowing pre-climax momentum\"\n"
+ },
+ "d404e47e65eaa236": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-AS6-CS7",
+  "date": "2026-12-14",
+  "raw": "SHARED: Cassie (with Brooke) works as a reliable gauge whose blunt reactions quickly show the reader the social temperature of each scene Randi and Vee enter.\nAS6 SIGNS yes | \"each recalibrate the social temperature in a page, and the reader learns to trust them as barometers\"\nCS7 SIGNS no | It praises Cassie for giving the book a believable, loving world outside the erotic triangle, not for working as a gauge of each scene.\n"
+ },
+ "74bace00d1fdd681": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-B1-D4",
+  "date": "2026-12-14",
+  "raw": "SHARED: In the middle of the book, Vee's dates with Pace are routinely followed by one or more scenes where she retells them to friends, so the same events get covered again and again.\nB1 SIGNS yes | \"Nearly every Vee–Pace event is dramatized and then retold once or twice to friends\"\nD4 SIGNS yes | \"Following almost every date with back-to-back debriefs\"\n"
+ },
+ "5ea51aa050d6ada5": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-B8-C7",
+  "date": "2026-12-14",
+  "raw": "SHARED: A key character's absence from the climactic scene feels like a plot convenience rather than something the story has properly grounded.\nB8 SIGNS yes | \"The climax is cleared of both principals by one coincidence and one convenience on the same afternoon.\"\nC7 SIGNS yes | \"arrives after her absence has already served the plot\"\n"
+ },
+ "f222abecc58d9085": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-A7-B5",
+  "date": "2026-12-14",
+  "raw": "A7 MAIN: Brooke's sorority threat never turns into an onstage event\nB5 MAIN: The sorority threat never goes past scheduling meetings\nSHARED: Brooke and the sorority are set up as a threat to Randi, but she ends up as nothing more than a scheduling obstacle and the threat never escalates into anything that happens on the page.\nA7 SIGNS yes | \"operates only as an offstage scheduling obstacle, so the sorority threat never becomes an event\"\nB5 SIGNS yes | \"never escalate beyond scheduling meetings\"\n"
+ },
+ "205425fd5edaaaab": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-A8-D2",
+  "date": "2026-12-14",
+  "raw": "A8 MAIN: Randi's interior perspective drops out of the middle chapters\nD2 MAIN: Randi's POV missing through the middle, hiding her turns\nSHARED: Randi's point of view is absent for most of the middle chapters, so her inner changes toward Vee happen off the page and her later shift isn't earned.\nA8 SIGNS yes | \"Randi's interiority, dominant in Chapters 1–3, largely vanishes for the long middle\"\nD2 SIGNS yes | \"Excluding Randi's point of view for thirteen consecutive chapters obscures the psychological turns driving her escalation\"\n"
+ },
+ "ed0a39e3390f7cc2": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-A6-B4-C5",
+  "date": "2026-12-14",
+  "raw": "A6 MAIN: Cassie the clear-seer shrinks to a framing device\nB4 MAIN: Cassie's perception of Randi is dropped\nC5 MAIN: Cassie's early danger-sense never develops\nSHARED: Cassie is set up early as the one character who sees the danger clearly, but the volume never develops that role after the setup.\nA6 SIGNS yes | \"Cassie is established as the one person who sees clearly and is then reduced to a framing device\"\nB4 SIGNS yes | \"Cassie is introduced as the one person who sees through Randi, and that perception is dropped\"\nC5 SIGNS yes | \"Cassie’s early recognition of danger is strongly set up but does not materially develop\"\n"
+ },
+ "bb5134245918184c": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-A2-C4-D6",
+  "date": "2026-12-14",
+  "raw": "A2 MAIN: Pace's decision to hide things from Vee happens once and is never weighed again\nC4 MAIN: Pace drops consent for concealment with too little inner struggle\nD6 MAIN: Pace's glib rationalization lets him avoid facing his deception\nSHARED: Pace decides to hide his relationship with Randi from Vee too quickly and easily, without enough inner struggle or self-examination against his own consent ethic.\nA2 SIGNS yes | \"is never re-examined on the page, leaving his central ethical choice structurally underweighted\"\nC4 SIGNS yes | \"happens with too little internal resistance\"\nD6 SIGNS yes | \"skirts the real deception too easily, softening the moral tension of his consent ethic\"\n"
+ },
+ "24862d97d1af50cd": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-AS5-CS2",
+  "date": "2026-12-14",
+  "raw": "AS5 MAIN: hunger/appetite is a consistent, unannounced governing metaphor\nCS2 MAIN: appetite ties together the erotic, emotional and character structures\nSHARED: Appetite and eating work as a consistent organizing motif that shapes the book's characterization and themes, not just decorative imagery.\nAS5 SIGNS yes | \"Hunger is a disciplined governing metaphor\"\nCS2 SIGNS yes | \"Appetite unifies the erotic, emotional, and character structures\"\n"
+ },
+ "f39a0b19de2c9bf2": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-AS3-BS3-CS3-DS3",
+  "date": "2026-12-14",
+  "raw": "AS3 MAIN: Vee's arc moves through body set-pieces, from hiding to showing\nBS3 MAIN: shame to display earned through graded choices\nCS3 MAIN: transformation built through more and more deliberate choices, so it feels earned\nDS3 MAIN: shame to self-ownership earned step by step to a chosen climax\nSHARED: Vee's change from hiding her body in shame to choosing to show it is built through a clear, step-by-step series of scenes.\nAS3 SIGNS yes | \"form a legible progression from hiding, to being tended, to being measured, to striding to show him\"\nBS3 SIGNS yes | \"Vee's move from shame to display is earned in graded choices\"\nCS3 SIGNS yes | \"Vee’s transformation is built through progressively more deliberate choices\"\nDS3 SIGNS yes | \"Vee's transformation from bodily shame to self-ownership is earned step by step\"\n"
+ },
+ "599a70a764e4cf27": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-B10-D8",
+  "date": "2026-12-14",
+  "raw": "B10 MAIN: Pace-visit ritual repeats until it feels mechanical\nD8 MAIN: repeated Pace/Randi scene details become a predictable checklist\nSHARED: Randi's visits to Pace repeat the same set of ritual details (deadbolt, music, sex, the chill, the blanket) so often that they now feel mechanical rather than meaningful.\nB10 SIGNS yes | \"the ritual is starting to feel mechanical\"\nD8 SIGNS yes | \"wears evocative motifs down into a predictable checklist\"\n"
+ },
+ "5320c2b7e02041f8": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-A11-D3",
+  "date": "2026-12-14",
+  "raw": "A11 MAIN: Ch 12 dinner re-tells known exposition, delays the plot\nD3 MAIN: Ch 12 recaps earlier events and stalls momentum\nSHARED: Chapter 12 mostly re-tells events the reader has already seen, so the story stalls.\nA11 SIGNS yes | \"repeats exposition the reader already has\"\nD3 SIGNS yes | \"stalls forward momentum by recapping events already dramatized\"\n"
+ },
+ "b0373b1c4a787eed": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-BS7-CS1-DS6",
+  "date": "2026-12-14",
+  "raw": "BS7 MAIN: the final chapter's irreversible impersonation creates a strong pull into the next volume\nCS1 MAIN: the ending resolves Vee's question while raising the series question\nDS6 MAIN: the ending gives a satisfying resolution plus an urgent hook for Book Two\nSHARED: The ending sets up a strong pull into the next book when Randi poses as Pace in a message to Vee and then deletes it.\nBS7 SIGNS yes | \"gives a strong reason to buy the next volume\"\nCS1 SIGNS yes | \"while escalating the separate series question\"\nDS6 SIGNS yes | \"planting an urgent, character-driven hook for Book Two\"\n"
+ },
+ "a8f283204488c646": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-BS2-CS5",
+  "date": "2026-12-14",
+  "raw": "BS2 MAIN: dramatic irony, since the reader knows the plan\nCS5 MAIN: dramatic irony that builds as Vee feels cared for while the reader sees the design\nSHARED: Because the reader knows the plan that the characters inside a scene don't see, seemingly innocent scenes carry dramatic irony.\nBS2 SIGNS yes | \"the reader knows the plan, so innocent scenes carry a second charge\"\nCS5 SIGNS yes | \"Vee experiences care while the reader sees the design and violations around it\"\n"
+ },
+ "33926d7db776184b": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-CS4-DS1",
+  "date": "2026-12-14",
+  "raw": "CS4 MAIN: main erotic scenes do structural work\nDS1 MAIN: every erotic scene shifts character, power or plot\nSHARED: The book's erotic scenes do structural work because they change character, power, or what characters know, rather than standing apart from the story.\nCS4 SIGNS yes | \"alter character, power, or knowledge and therefore carry structural weight\"\nDS1 SIGNS yes | \"earns its place structurally by shifting character, power, or plot\"\n"
+ },
+ "9d5c0666ae9066ce": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-BS4-DS4",
+  "date": "2026-12-14",
+  "raw": "BS4 MAIN: Randi's hidden inner life is shown through objects\nDS4 MAIN: Randi's recurring physical tells build a vivid portrait\nSHARED: Randi's character is shown through recurring physical habits and handling of objects rather than stated outright.\nBS4 SIGNS yes | \"Randi's hidden interior is told through objects\"\nDS4 SIGNS yes | \"Randi's physical tells and recurring behavioral motifs create a sharp, haunting character portrait\"\n"
+ },
+ "770346fb6bda3e30": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-A3-C2",
+  "date": "2026-12-14",
+  "raw": "A3 MAIN: Randi–Vee extraction meals repeat one scene shape without escalating\nC2 MAIN: Randi's confession-extraction scenes repeat one shape and become predictable\nSHARED: Randi's scenes of drawing a confession out of Vee keep following the same pattern, so the later ones lose force instead of escalating.\nA3 SIGNS yes | \"Three Randi–Vee meals run the same extraction pattern\"\nC2 SIGNS yes | \"Randi’s confession-extraction scenes repeat nearly the same shape\"\n"
+ },
+ "c7e29572feaf52a7": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-B13-D3",
+  "date": "2026-12-14",
+  "raw": "B13 MAIN: Kayla, Meg and Theo get a chapter and then vanish; Kayla's plan is never shown\nD3 MAIN: Chapter 12 stalls momentum by recapping events already shown\nSHARED: The secondary cast set up in chapter 12 (Kayla, Meg, Theo) is dropped right away, and Kayla's announced plan never happens on the page.\nB13 SIGNS yes | \"Kayla, Meg and Theo get a full chapter and then disappear\"\nD3 SIGNS no | Its main complaint is that chapter 12 recaps earlier chapters; the dropped secondary cast is only its second clause.\n"
+ },
+ "e5a16ee365fe9d26": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-A3-B9",
+  "date": "2026-12-14",
+  "raw": "A3 MAIN: three meals repeat one scene-shape without escalating\nB9 MAIN: every meal opens with the same self-deprecating date story\nSHARED: The three Randi–Vee meals in chapters 9, 15 and 18 follow the same formula: Randi tells a story about her own bad luck with a man, then questions Vee.\nA3 SIGNS yes | \"Three Randi–Vee meals run the same extraction pattern\"\nB9 SIGNS yes | \"Each Randi–Vee meal opens the same way, with Randi telling a self-deprecating story about a man before she interrogates Vee.\"\n"
+ },
+ "3da3850f1880c292": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-A11-B1",
+  "date": "2026-12-14",
+  "raw": "A11 MAIN: Chapter 12's dinner with Kayla and Meg repeats known exposition and stalls the plot\nB1 MAIN: Events are routinely shown, then retold to friends across the middle chapters\nSHARED: Scenes in which Vee retells events to her friends go back over material the reader has already seen.\nA11 SIGNS no | Its point is limited to the Chapter 12 dinner, which is only one case of the book-wide retelling pattern in the shared statement.\nB1 SIGNS yes | \"Nearly every Vee–Pace event is dramatized and then retold once or twice to friends\"\n"
+ },
+ "aa0620f186308f77": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-A5-D7",
+  "date": "2026-12-14",
+  "raw": "A5 MAIN: late chapters stall before the induction, especially Chapter 24's backstory dump\nD7 MAIN: Chapter 24 crams backstories into one conversation and slows the run-up to the climax\nSHARED: Chapter 24 stops for a long fireside exchange of backstory that slows the story's momentum just before the induction climax.\nA5 SIGNS yes | \"one with a fireside biography dump\"\nD7 SIGNS yes | \"slowing pre-climax momentum and moving\"\n"
+ },
+ "16f7332cada0ba09": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-B1-D4",
+  "date": "2026-12-14",
+  "raw": "B1 MAIN: Pace events are dramatized, then retold to friends again\nD4 MAIN: repeated debriefs and templated outings make the middle feel formulaic\nSHARED: Most of Vee's dates with Pace are shown on the page and then retold to one or more friends, so the middle of the book keeps going over events the reader has already seen.\nB1 SIGNS yes | \"Nearly every Vee–Pace event is dramatized and then retold once or twice to friends\"\nD4 SIGNS yes | \"Following almost every date with back-to-back debriefs\"\n"
+ },
+ "59a0a91abfddbfa5": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-AS6-CS7",
+  "date": "2026-12-14",
+  "raw": "AS6 MAIN: Cassie and Brooke work as social barometers\nCS7 MAIN: Cassie gives a believable, loving world outside the triangle\nSHARED: Cassie is a grounded, believable outside presence who helps steady Randi and Vee's story.\nAS6 SIGNS no | Its point is that Cassie and Brooke are tools for gauging the social temperature of each scene, not that Cassie supplies an affectionate world outside the triangle.\nCS7 SIGNS yes | \"Cassie provides a credible, affectionate world outside the central erotic triangle\"\n"
+ },
+ "7c4b6c3ad0594dbd": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-B8-C7",
+  "date": "2026-12-14",
+  "raw": "B8 MAIN: both principals' absences from the climax come from coincidence\nC7 MAIN: Randi's reason for missing the induction is explained too late\nSHARED: A character's absence from the climactic event feels convenient to the plot.\nB8 SIGNS yes | \"The climax is cleared of both principals by one coincidence and one convenience\"\nC7 SIGNS no | Its point is that one absence's reason is revealed too late, which is a single case and a different fix from B8's two chance absences.\n"
+ },
+ "5a37e188842591b3": {
+  "model": "claude-opus-5-5",
+  "tag": "signoff-A3-B9-C2",
+  "date": "2026-12-14",
+  "raw": "A3 MAIN: Randi–Vee meals repeat the same extraction pattern instead of escalating\nB9 MAIN: each meal opens with Randi's self-deprecating man story\nC2 MAIN: confession-extraction scenes repeat the same shape, losing unpredictability\nSHARED: Randi's meals where she draws Vee's confession out follow the same scene shape each time, so the repeats don't escalate or surprise.\nA3 SIGNS yes | \"Three Randi–Vee meals run the same extraction pattern\"\nB9 SIGNS no | Its main point is only the repeated opening move, which is one part of the full scene pattern.\nC2 SIGNS yes | \"Randi’s confession-extraction scenes repeat nearly the same shape\"\n"
+ }
+}

@@ -1,46 +1,40 @@
 # Cold read (grounded) — Above Him
 
-*scene: scenes/above-him.md · model: claude-sonnet-5-5 · memory: consensus ck-ch030@8bba688dbb25 + raw ch031..ch032 · reader-protocol: v3-grounded-checkpoint*
+*scene: scenes/above-him.md · model: claude-sonnet-5-5 · memory: consensus ck-ch030@efec51883720 + raw ch031..ch037 · reader-protocol: v3-grounded-checkpoint*
 
 ## Reader reaction
 
-Vee is still the easiest person in the book to love. She is giddy, sated and sure of herself, and she thinks "*He's all mine*" with no guard up. The opening works on me as warmth first. I like the red hair as a curtain around their faces, and I like her noticing that he takes comfort at her breast and that it isn't only sex. When he's hard again and she says "Again" as a statement, not a question, I feel her delight in being wanted. "A girl who had a body, not a body that happened to have a girl attached to it" is the line that moved me most. It's the cure for her mother's *floozie*, and it makes me want her to keep it.
+The chapter felt like a warm exhale after the last Pace chapter, and the warmth is a little poisoned by what I know. Vee on top, spent and certain, thinking *He's all mine*, lands tender and a bit ominous. That's because I've just watched Pace take himself in hand over a fantasy of her and Randi. "Thinking of you," he says, and it's true, but it's a clean slice of a messier truth. I like him here, and the care isn't fake: blowing on every spoonful, moving her wine an inch closer. But my feeling about him has tilted. He's generous and he's curating, and in this chapter the two look identical from where Vee lies.
 
-The heat is real but kind. It peaks in the first scene, in the hands that arrange her limb by limb, with a kiss at every place he sets her. I like how he grins "like a boy who'd gotten away with something." That's hot because it's tender and lets her pose herself inside his looking. The photo works for me as erotic and consensual. She brings it up herself, she asks for a promise, and she sends it "before the nerve could leave her," which reads as bravery, not pressure.
+The pull is strongest in the small domestic beats. The kisses "barely kisses" along her breast, and her theory that "they're not about sex for him," which he cheerfully spoils. His hands posing her, each placement sealed with a kiss, until she's "laid out like a woman in an old calendar." The line "a girl who had a body, not a body that happened to have a girl attached to it" got me. It's the exact thing she's hungry for, and I wanted it for her. Then the drawer. No note, no speech, just his whole ordered self "folded down into a single drawer" so she gets the easy top one. That's the swoon of the chapter, and I felt it in the chest. It answers the worry about the counter from last week without a word, which is the way he talks.
 
-The unease comes from the page, not from me being on guard. His promise is "Never. I'd never share your photograph." That is exactly worded. I know he passes Vee along to Randi in other ways, by talk, and I know about the earlier chapters where he "kept" some things back. So the sentence reads as true and also not quite the sentence she asked for. She asked "never share me with anyone," and he answered about the photograph only. I'm not saying he'll send it. I'm saying I noticed the gap, and the page gave me it. I hold it open. It may just be a man being precise.
+The photo scene is the chapter's hinge, and it's where my unease is earned. She sends the picture only on the promise "you'll never share me with anyone," and he says, "Never. I'd never share your photograph." Her phone, her camera, the "Delivered" bar. Earlier I watched Randi open his phone with Vee's birthday and send herself Vee's picture. So this lands as a trap I can see and Vee can't. It's a guess from here, but I dread that this photo ends up somewhere. Trust and suspicion split cleanly: Vee's trust is total and the page makes it lovely, while I distrust the structure around her, not Pace's feeling in the moment. His promise is technically narrow too, "your photograph," and I noticed that.
 
-I like him here. The cooking is lovely and sensory: the lemon rain, the garlic smashed three times, the butter turning the sauce "from bright to silk." Then "I don't go back" lands hard. His face goes "level and exact," and she takes her hand off it and lets "the quiet be kind." That's the Peter-with-no-door again, and I'm intrigued, not suspicious. The Sheri flicker of jealousy is small and human, and her relief at "She's alone" is a bit sad. I'd guess Sheri isn't the threat she fears.
+The other flicker is the parents. "I don't go back" is level and exact, and Vee takes her hand off it and lets the quiet be kind. That fits the closed door I already know about. Then Sheri, "She'll bring a pie and pretend she made it," and Vee's small jealousy dissolves at "She's alone." I liked that she's jealous of a woman at his table and not of the woman she'd actually need to worry about. I do think the page leans on that irony slightly.
 
-The drawer scene is the chapter's best move. Vee reads the bare counter as "he minded," and it turns out he's given her the top drawer and crushed his own things into the bottom one. It is a quiet, almost wordless "yes, stay." It echoes the green scrunchies he left earlier, and the promise of duration is stronger now. "There was never a note" is a good line, because his love lives in objects and not in saying it. I felt a real ache for her, since she's content to live "inside the everything-he-did" while the word he hasn't said stays unsaid. And I know she whispered "Peter" to a sleeping man. That is tender and a little sad.
+Erotic charge: warm and sustained in the opening, the aftermath and the posing, with the second erection arriving easily. It stays low-boil rather than peaking. The photo session is the hottest part, because the looking is the sex. The dinner is slack on heat but works as intimacy. One friction point: "Again?" three times in one evening is a bit of a catalogue, and "a woman in an old calendar" is the only visual that sticks. I didn't mind.
 
-Friction is minor. The chapter has no Randi in it at all, and that absence is loud after the brunch chapter. Vee is happily telling Pace about Randi, and I know what Randi and Pace are doing with her. The dramatic irony does the work. The wine and cooking run a touch long as procedure, though the sensory detail mostly earns it.
+Titles: "Above Him" first reads as the opening position, her hair a "red curtain" over them. It also recolors as the false sense of height. She thinks she's holding him and the evening, but he is the one arranging the room, the drawer and the photo. It echoes her earlier line about standing above him kneeling, and the heels making her taller. I don't think it gave anything away. The book title *With a Long Spoon*, with the series line *A Warm Reception*, is doing a lot now. "Warm" is literally the house and the drawer, and the long spoon is the proverb about supping with the devil. I'm not saying anyone is the devil, only that the warmth keeps being paired with distance. No tagline in my packet.
 
-The title "Above Him" first reads as the literal opening, her over his chest, her hair a curtain. On second thought it recolors. She is above him in the picture, and the drawer is arranged as top and bottom, with her given the top one. It also hints at a power reversal, since she is the one he is kneeling to. I like it, and it gives nothing away. The series title *With a Long Spoon* and the book's "A Warm Reception" now feel pointed. The reception is warm, and the spoon is for supping with someone you shouldn't trust. The long spoon is the line I'd keep half an eye on. This chapter feeds her by hand and by spoon, tasting first.
+I want to keep reading, mostly to see whether the photo travels. I also want Randi back on the page, since she's unseen this chapter and I felt her absence. I expect, as a guess, that the "never" gets tested.
 
-I want to keep reading. I dread the day she learns about the planning, and I expect the photo to matter somewhere (a guess from here). I also want to know what "I don't go back" costs him.
+**Cast present (in person):** Vee, Pace.
+**Mentioned only:** Randi (absent), Sheri, Vee's parents, Pace's parents (implied), cat/Cassie not present.
 
-**Cast present (in person):** Vee, Pace. Mentioned only: Sheri, Randi (not in this chapter), her parents, his parents.
+**Heat:** 2 — sustained, intimate wanting. Aftercare, posing and the photo run warm, but it never peaks.
 
-**Heat:** 2 — sustained after-sex charge and the posing and photograph scene, played warm and wanting.
-
-**Romance:** 3 — the drawer gesture, "He's all mine," and her private love, which reads as a turn in the bond.
+**Romance:** 2 — the drawer is a wordless declaration. Vee silently counts his love in acts, and the tenderness is clear but unspoken.
 
 **Motifs & images:**
-- Green scrunchies (repeat from ch29 and the morning scene).
-- The warm tomatoes, the cooking-as-love (repeat).
-- A wine cooked into the pan, tasted together (repeat of feeding).
-- Pace feeding her by spoon, blowing on it first (repeat).
-- The white t-shirt/shirt as her garment (repeat).
-- Drawers and counter order, with the razor squared at the edge (repeat, now resolved).
-- The photograph (first).
-- "Peter" (callback to the previous chapter).
-- Pace's father and "I don't go back" (repeat of closed door).
+- Repeat: green scrunchies (since ch30-era weekend and the counter in last chapter); the cleared counter and "never a note."
+- Repeat: Pace's kitchen cooking and tasting off the spoon; the warm house; lotion and drawers.
+- Repeat: Vee's red hair as a curtain; the closed face when his parents come up (ch13 "small closing").
+- First: Vee photographed on her own phone by Pace; the "Delivered" bar; the promise "never share."
 
-**Symbolism:** The two drawers read as who gives up space. His whole self is folded into one drawer while hers gets the easy one. The photograph reads as trust handed over, or as a possession she can't unsend.
+**Symbolism:** The drawer (his order folded to make room for hers) reads as him accommodating her without words. The photo is trust placed into a device the reader knows is not private. The title reads as her illusion of control.
 
-**Characterization:** Vee deepens, with pride in her body now sitting above the old shame. Pace stays consistent as devoted and precise, with a new shadow in "I don't go back." Randi is absent, so the story pauses on the other side of the triangle.
+**Characterization:** Vee deepens: joy, an easy confidence, and a low self-sabotage reflex ("he'd minded after all"). Pace is warm, deft, unreadable on his family, and a little too smooth. Sheri and Randi are thin or absent.
 
-**Pace — within the chapter:** Smooth, with a long cooking sequence that earns its length through sensory detail. The drawer ending is tight.
+**Pace — within the chapter:** Smooth. The first section lingers well, the dinner is pleasantly slow, and the drawer coda is the best-earned beat. The parents moment is brief and effective.
 
-**Pace — chapter to chapter:** After brunch and swim chapters of yearning, this is a warm, resolved beat. It feels like a lull before something. Momentum is holding, not building.
+**Pace — chapter to chapter:** After the heavy, internal Presence chapter this is a deliberate release. The momentum is gentle building rather than escalating. The dramatic irony carries it, but it risks too much of the same domestic beat if nothing disturbs it soon.

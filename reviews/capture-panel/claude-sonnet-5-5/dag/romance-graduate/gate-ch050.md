@@ -1,36 +1,32 @@
-*capture-dag-v3-grounded · gate ch050 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 9a7b91c690c6 · dated · memory grounded: facts ck-ch040@consensus (audited, 13 non-fact sentence(s) dropped, 5 trimmed) (stale) + raw ch041..ch043 · history ch001..ch043 · ledger no seed 71861699de3b · 2026-11-06*
+*capture-dag-v3-grounded · gate ch050 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 48b89f6849ba · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch048 · history ch001..ch048 · ledger no seed d9e941377589 · 2026-12-14*
 
 REACTION
 
-Pace's head, finally. And it's the chapter where the book stops letting him hide behind "I'm just not a words man." He says it flat out: he knows he loves her. He's choosing the silence. He made the decision because Daphne wrecked him, and he believes the words are the difference. That's the confession I've been waiting on for fifteen chapters, and it comes as pure interior, to nobody. Of course it does. He can tell Sheri "I can't," and the reader gets the reason, and Vee gets nothing. The dramatic irony is cruel and I love it.
+A whole chapter of Vee alone in a childhood bed, and I felt it. This is the Dec 31 night from the other side, the same night as Randi's hotel mirror. I read the two texts crossing, and that's what makes it work. Vee sends "i'm here if you want to talk. or not." from a twin bed under the little gold swimmers. Randi sends back "fairytale" from the room with the man asleep behind her. Both are true and neither is the thing. I'd have been angry if the book hadn't lined them up so cruelly.
 
-The diner is warm and funny. Sheri is the best secondary character in the book. "The philosophy of your food. Lord almighty. Get over yourself" made me laugh out loud. And "from this seat, that feels pretty shitty" is the line he needed. Her grief speech about Paige and the family she doesn't call also tells me who she is without a flashback.
+The best stretch is the bedroom itself: a room that "loved a girl who no longer lived inside her." The cropped photo is the other good one. Same picture, one house, she scissored the leg off herself. That's the cracker-and-meal problem again in a single image. The Wheel of Fortune and lavender plug-ins are lovely specific misery.
 
-Then the whiskey. A man who never drinks alone, going through photos, sliding down to a girl with brown hair and glasses. Daphne, and the book finally gives her a face. I want that story. The three-at-a-table fantasy, Vee in his sheet, Randi with her feet on the chair, laughing, nobody hurrying: that's the plan turning into something he actually wants, and he doesn't know Vee is the only one who doesn't know. He misses Randi too. "He would not take it from her." Ugh. He's tender to both, blind to both.
+Then the blonde. She builds a rival out of spite and swaps her into her own best night, the sheet and the fra diavolo. That's the sharpest thing here, because she's wrong about who the other person in his life is and wrong about the sex of it. Randi is the answer sitting in her own phone. The irony is thick, and I like that she can't see it.
 
-The morning after is the best part. The frozen chicken and broccoli, the hands shaking, the engine on the highway and his whole body leaning toward it. Then the sob, and eating anyway. That ending hurt, and I did not expect to be moved by him this much.
+What sags is that I've now had the no-name beat and the "what am I to him" loop for six chapters. She goes back through the fight again here, line by line, and I've read it. Zero heat, and the only motion is a text I already read two chapters ago. The book also says it outright: the line about wanting Randi's life "out where everyone could see" is explained to me, not shown. And Vee knowing about MIRA and sitting on it is nice, but she only mentions it as a thought.
 
-Grudges: the narration spells out his reasons a bit hard ("He had hurt her because he was afraid of how much she could hurt him"). I could have gotten that from the engine sound. And the date stamp says December 31, same night as both flashbacks, and I'm happy to be in a pattern now: three chapters, one night, three heads. Heat is zero, but the ache is real. The thing I'm furious about is that he knows, and still hasn't moved. I need him to say it to her.
+I'm still here because the break must end. The term starts, Randi walks in, Pace has an empty house, and something has to give. My patience for Vee alone is spent.
 
-GATE 44 — The Usual
+GATE 49 — Old Acquaintances
 DECISION: CONTINUE
-CAPTURE: 8
-NEXT: 9
+CAPTURE: 6
+NEXT: 7
 HEAT: 0
-ROMANCE: 3
-ALMOST-STOPPED: "He had hurt her because he was afraid of how much she could hurt him." (the narration stating the subtext outright)
-WHY: Pace admitting to himself that he loves her, and the engine passing on the highway, finally give the silence a cause and a cost. It's the same night from a third head and no heat, but Sheri and the frozen chicken earned it.
+ROMANCE: 2
+ALMOST-STOPPED: "She went back through the last night — the fight, if it was a fight, her mother's question in her own mouth by then, *what am I to you?*"
+WHY: The crossed texts and the scissored photo are sharp, and the blonde she builds out of spite is a good wrong guess. It's the same name-loop I've had for six chapters, with no heat. January had better collide everyone.
 
 LEDGER
-+ LOVE: Sheri's "The philosophy of your food. Lord almighty. Get over yourself," and her bluntness, "from this seat, that feels pretty shitty."
-+ LOVE: The engine passing on the highway, his body leaning toward it, then the sobbing and eating anyway.
-+ SUSPICION: Daphne, the brown-haired girl with glasses, left him in a way that wrecked him, and that wound is the real reason for his silence.
-+ FEAR: He knows he loves her and still chooses silence, so he may keep not saying it until she's gone.
-+ WAITING: Pace saying the word to Vee, and the first day of term when all three are in the same orbit again.
-+ GRUDGE: The narration spells out Pace's reason for silence directly instead of trusting the scene.
-~ S33.3 DEEPENED: "I don't go back" now has a face behind it, Daphne, and he says his family and past are why he keeps words to himself.
-~ S41.4 CONFIRMED: His silence is a deliberate vow, born of Daphne, and not temperament.
-~ S43.4 ANSWERED: His Christmas week was Sheri and a lonely whiskey night, not another woman.
-~ S1.4 DEEPENED: Daphne is now the only woman he told he loved, and her leaving took over his life.
-~ W41.5 SHIFTED: Pace sat home drinking and didn't go after Vee, but he is thinking about her constantly.
-~ S42.4 ANSWERED: The date stamps confirm these are the same New Year's Eve and the flashbacks were that night; present-tense is now clear.
++ LOVE: Vee swapping a blonde into her own best night at the stove, so she can't keep her own memory.
++ LOVE: The cropped photo, "same picture, one house," and the room that loves a girl who's gone.
++ SUSPICION: The imagined blonde is really Randi's place in Pace's life, which Vee cannot see.
++ GRUDGE: Sixth chapter on "what am I to him," and the recap of the fight adds nothing.
++ WAITING: January and term starting: Randi back in the stats seat, and whether Pace reaches out or says "I'll be here" again.
+~ F47.2 DEEPENED: Silence ran through the whole break, with no word from either side, and Vee is convinced it may be over.
+~ W46.3 SHIFTED: Randi's break showed a night with John and a hollow text, but MIRA and the green panties are still untouched.
+~ S42.1 DEEPENED: Vee is confirmed to know it was Randi's money, and she's still keeping it from her.

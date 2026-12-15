@@ -1,45 +1,33 @@
 # Cold read (grounded) — Old Acquaintances
 
-*scene: scenes/old-acquaintances.md · model: glm-5.3 · memory: consensus ck-ch040@616b9e22d61c + raw ch041..ch042 · reader-protocol: v3-grounded-checkpoint*
+*scene: scenes/old-acquaintances.md · model: glm-5.3 · memory: consensus ck-ch040@d6dc12de7d29 + raw ch041..ch048 · reader-protocol: v3-grounded-checkpoint*
 
 ## Reader reaction
 
-# Reader reaction — "Old Acquaintances"
+The two New Year's chapters sit side by side like a diptych, and this one broke my heart a little. Everything I watched Randi do in Gstaad from the inside, I now watch Vee do from the outside — and it's so much worse. Randi's "you ANGEL 😇" text lands here stripped of its context: Vee reads it as pure joy, invents a "devastatingly handsome billionaire," and is *glad* for her. She has no idea the message was composed by a woman lying next to a man she felt nothing for, thinking about Vee. The dramatic irony is excruciating — each of the three of them spent that midnight holding someone they couldn't quite have: Vee holding a phantom, Randi holding a stranger, Pace, presumably, holding nobody.
 
-This chapter landed on me harder than almost anything in the book so far, and it did it with nothing happening — a girl alone in a cold bedroom while the year runs out. Vee lying awake in Ohio is the loneliest page this book has given me.
+The room itself is the best character this chapter. "The room did not know her" — the ribbons, the little gold swimmers frozen mid-lift, the clarinet. It's Vivienne's room and Vee is a guest in her own childhood, in a bed her legs outgrew. That's the ache the whole book has been building: the girl this house loves doesn't exist anymore, and the woman who replaced her has no name — not for Pace, not for her parents, not for anyone. She literally divided her own photograph in two: the waist-down cut, the slit and the leg amputated for her mother's phone. She "scissored away the exact thing that had made her feel like herself." That's the chapter's title, I think — old acquaintances, the New Year's song, should old acquaintance be forgot — and nobody forgets, nobody is forgotten, and yet everything she was is being quietly mislaid.
 
-The room did it first. "The room kept all of it dusted and had no idea who was in the bed" — that's the whole chapter in one line. The corkboard ribbons, the frozen little gold swimmers, the clarinet she hasn't touched since senior year: a museum of Vivienne, and Vee doesn't live there anymore. "She'd been breathing bigger air for months, and come home to a place that no longer fit her." That's exactly the shape of coming home from college, and it ached. The bent knees — the bed her legs outgrew in middle school, and she's grown again since — is my favorite physical detail the book has done; she's too big for this life twice over.
+The invented blonde undid me. She reaches for the best night she owns — the fra diavolo, the top sheet, the kitchen smelling right — and can't keep it. "The hair went gold and the leg went tan." She builds the rival out of spite and then *believes* it. And the detail that she and Randi are "old acquaintances" in the cruelest sense: Randi knows what Vee doesn't about Pace; Vee knows what Randi doesn't about the money — "she knew whose money it was" — and each of them is keeping the knowledge folded away, unspent. The secrets are stacking up symmetrically and nobody can spend one without spending the others.
 
-And the way the chapters rhyme: I read "Fairytale" last, where Randi lies awake in a luxury hotel with a beautiful stranger, fixing her face, deciding *not* to tell Vee — and now the mirror, Vee lying awake in a twin bed under lavender plugins, sending that open-hand text, and Randi's reply arriving from exactly the scene I just watched her fake her way through. "Every word of it true. None of it the thing" — and Vee receives it and *fills it in herself*: "a devastatingly handsome billionaire, a weekend so wild Vee wouldn't recognize half of what they did." The dramatic irony is brutal. Vee even supplies Randi a lover she'd just taken from a man she experienced as a sandwich eaten fast. Neither of them can say the thing, and they're texting warm nothings across six time zones at each other. Vee's line — "Randi, the only girl she could talk to about real things. The real things they talked about were mostly Pace" — while I know Randi's real thing is Vee herself. The gap between what that text means to each of them is the saddest thing in the chapter.
+No erotic heat to speak of, and that's right — the chapter *is* about heat's absence. The closest thing is her memory of Pace cooking, the garlic and the oil, the plate set down "only once she was aching for it — the same building, then giving, that his hands worked on her in the dark." The book has taught me to feel that language, so even the cooking memory carries a low erotic charge. But the chapter is cold by design; the cold is the content.
 
-The Pace material: her half-typed *are you* — and deleting it letter by letter, "glad he wasn't a man who lived on his phone." "He left you the room. He always left you the room — a thing she'd appreciated once, and hated now." That's the fight recast: what she loved about him (the restraint, the room) is exactly what starves her now. The split photograph cut me — the induction photo she sent him whole, and the one she scissored at the waist for her mother. "Same picture, one house, and she was the one who had divided it." She's learned his habit of withholding without noticing.
-
-Then the spiral at midnight. The jealousy fantasy — building the blonde "from spite," a "stripper's body" where the blonde's is a "fashion model's" (that's Vee's shame vocabulary creeping into her self-image, and it stung) — and worse, the corruption of the fra diavolo memory, the best night she has, until the girl at the table turns blonde. "She could not keep her own night" is a terrible sentence in the good way. And the detail she claws at the wound with: Sheri at Thanksgiving — *she's alone* — and "about Christmas he'd said nothing at all. A whole week she couldn't see into." It's not jealousy of a fact; it's jealousy of his opacity, that she has no name for herself and therefore no claim, no standing even to ask.
-
-Two things felt slightly less than fully earned. The spiral to jealousy comes fast — the pivot from the fra diavolo comfort memory to the blonde in it is genuinely chilling, but I'd have liked one more beat of the bartender's and Randi's reassurances failing her ("the floor was gone" — that worked, actually, maybe I take it back). And "a stripper's" self-description is harsh enough that I want to be sure the book knows it's her mother's voice — I think it does.
-
-The title, "Old Acquaintances" — the song, obviously, the midnight song, old acquaintance not forgot. Everyone in this chapter is holding onto someone at the stroke of midnight and lying about it: Randi to her safe life, Vee to both of them, Pace to his silence. The book title, *A Warm Reception*, keeps turning ironic — Vee back in the warm house that no longer fits, wanting the one warmth she can't ask for.
-
-I dread and want the next chapter: term starts, and Randi's "face that would light up and call her gorgeous" is the one sure thing she has. Pace has "no room he'd surely be in." I dread the first day of stats class.
+What I want next is January. I want the classroom. I want the face that lights up and calls her gorgeous — and I dread it, because I don't know what any of them say to each other. Guess from here: the term starts, Vee sees Randi, and decides to see Pace — and whatever she finds at that house will be the book's hinge.
 
 ---
 
-**Cast present (in person):** Vee (alone). Mentioned: Pace, Randi, Cassie, Sheri, Vee's mother and father, the bartender and the older lady, the invented blonde.
+**Cast present (in person):** Vee alone. Mentioned only: Pace, Randi (via feed and text), Vee's mother and father (in the house, asleep), Cassie (photo credit), Sheri, the bartender and the older lady at the Rusty Nail, the invented blonde.
 
-**Heat:** 0 — no charge; the chapter is about the absence of contact, a cold bed and a memory that curdles.
+**Heat:** 1 — only the remembered kitchen/fra diavolo scene carries a low charge; the chapter is about cold and absence, and it earns that.
 
-**Romance:** 1 — no one in the room, but the ache of two relationships (Pace unnamed, Randi unspoken) is the entire subject.
+**Romance:** 2 — no one present, but the ache of the bond dominates: her wanting his arms, "the wanting and the fear in the one image."
 
-**Motifs & images:** The bed that no longer fits (first, though it rhymes with ch40's bare sleepless night); the split photograph (recurs: ch28 induction photo, ch38 cropping — cropping is becoming her habit); the fra diavolo night (ch16); "leaves you the room" (Randi's phrasing from ch23, now Vee's complaint); the flannel-adjacent cold-room insomnia (repeat of ch40); food-as-intimacy at the stove (repeat throughout); the unanswered text field (first, echoes Pace's texts in ch5).
+**Motifs & images:** Food as seduction — Pace at the stove, the garlic blooming (first established ch17); the divided induction photo (first: ch25); his leaving room / not-sulking (repeats from "Under the Rug" and the Rusty Nail bartender); the empty text field (repeat of "Bare"); the room of trophies and ribbons (first); "gorgeous" as Randi's word reaching Vee and meaning it.
 
-**Symbolism:** The room that "loved a girl who no longer lived inside her" — Vivienne vs. Vee, the divided self, mirroring the divided photo. The split induction photograph as the split life: what she sends Pace whole, what she gives her parents cut.
+**Symbolism:** The cropped photo — the self divided to be presentable; the outgrown bed — a life she can no longer fit inside; the turning of her own memory blonde — jealousy rewriting her best night.
 
-**Characterization:** Vee deepens enormously — her interiority here is the richest it's been. Her self-description as "stripper's body" against the blonde's "fashion model's" is her mother's voice colonizing her. Pace is present only as absence. Randi is present as a mask.
+**Characterization:** Vee deepens further — her envy, her self-awareness of the beige days, her inability to believe the good reports ("the floor was gone") now that she has no standing. Consistent with everything; nobody contradicts themselves.
 
-**Pace — within the chapter:** Never dragged; the stillness is the point. Earned every page.
+**Pace — within the chapter:** Short and single-room; the interior spiral earns its length, though the invented-blonde passage is the one place I felt the spiral repeat itself.
 
-**Pace — chapter to chapter:** Building beautifully — the Randi/Vee midnight symmetry with "Fairytale" makes the two-chapter pair the strongest turn in the book.
-
-**Pace — chapter to chapter:** Momentum is building toward term start; I expect a Randi chapter or a reunion first, and I'm braced for the Pace encounter.
-
-**Pace — chapter to chapter:** building.
+**Pace — chapter to chapter:** Holding strong; this is the necessary still point after the fight chapters — the year ending in three dark rooms at once.

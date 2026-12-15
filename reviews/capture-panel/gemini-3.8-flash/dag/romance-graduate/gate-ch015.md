@@ -1,48 +1,33 @@
-*capture-dag-v3-grounded · gate ch015 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 91507acb7b24 · dated · memory grounded: facts ck-ch010@consensus (audited, 1 non-fact sentence(s) dropped, 1 trimmed) + raw ch011..ch014 · history ch001..ch014 · ledger no seed f21a59bdb167 · 2026-11-28*
+*capture-dag-v3-grounded · gate ch015 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha bd6eb90ee929 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 1 trimmed) + raw ch011..ch014 · history ch001..ch014 · ledger no seed fec281650d82 · 2026-12-14*
 
 REACTION
 
-I feel sick. I feel genuinely, physically sick to my stomach, and I mean that as the highest possible compliment to this book.
+That lunch booth was an absolute psychological pressure cooker, and watching the fuse burn down was nothing short of thrilling.
 
-The absolute emotional whiplash of this chapter is staggering. The first half with Cassie was so pure, so funny, so deeply grounding. Watching Cassie tease her about the shirt, calling out the ridiculous math of a "bodybuilder who makes dresses," the pillow fights, and Vee admitting with that wicked, giggling pride that *she* was the one grinding on *him*—it was the sweetest, most authentic depiction of female best-friendship I’ve ever read. It breathed so much light into Vee’s world. Cassie asking *"Did he ask?"* and Vee realizing that yes, his patience and his eyes were a question—it made the whole afternoon feel sacred.
+First, the opening with Cassie was the perfect palate cleanser. Cassie is such a necessary, grounded presence in this story because she says out loud what every single romance reader is yelling at the page: he’s an enormous powerlifter who sews bespoke gowns, has her half-naked on a box in full daylight, and picks up a tape measure instead of jumping her bones? Cassie asking if he’s gay, and Vee’s hilarious, completely unhinged defense about feeling his package while actively rubbing against him, was so joyful and young. It balances the darker undercurrents with genuine collegiate girl-talk, making Vee’s vulnerability feel earned rather than naive.
 
-And then Sunday happens. And the serpent enters the garden.
+Then we get into the green Mercedes with Randi, and the tone immediately shifts into predatory, velvet-lined territory.
 
-The psychological violence of that lunch booth. My god. Rivers is operating on a plane of emotional manipulation that should require a warning label.
+Randi is playing such a dangerous game. That story she tells over lunch about being tied to the headboard and tickled until she lost control? On the surface, she plays it off as disposable sorority-girl mischief, but it’s actually a brilliant piece of psychological grooming. She’s actively selling Vee on the erotic high of total surrender—telling her that having someone take the reins is the only way to truly let go. She’s setting Vee up to crave submission, preparing her mind for whatever Pace and the bench have in store.
 
-First of all, Randi’s story about being tied to the headboard. We know from Chapter 1 that was *Pace* and the walnut bench. But look at how she repackages it for Vee: she turns a devastating, traumatic unraveling into a breezy, sexy, French-scarf rom-com anecdote about "letting go." She plants the seed of BDSM as glamorous, liberating female surrender right into Vee’s starved head.
+And then comes the debrief. The blurb warned us about this exact dynamic: Randi leaning in over lunch, chin in her hands, demanding every single scrap of what happened. But watching it play out in real time was breathtaking because Randi’s composure completely fractures. When Vee innocently mentions taking her bra off, standing on that riser, and having Pace on his knees in front of her, you can see the exact moment Randi’s voyeuristic high crashes into pure, territorial panic. That detail with her fingernail bearing down against the rim of the water glass—she is practically bleeding jealousy while trying to keep that polished sorority smile plastered on her face.
 
-And then she begins the interrogation.
+And the ending of that scene! Vee is so caught up in the safe, dreamy haze of Randi’s attention that she’s right on the verge of confessing the most humiliating, intimate part—the soaked satin and how wet she was. And right before Vee can say it, Randi snaps the door shut: *“You don't have to tell me.”* Randi reached her absolute threshold. She thought she wanted all the dirty details, but realizing that Pace was reverently kneeling before this girl’s bare body and honoring her in a way he never honored Randi broke her completely.
 
-Watching Randi extract the details was like watching someone slowly, lovingly file the teeth off a key so they can slip into your house. The moment Vee says the house was warm, and Randi presses the glass rim into her nail bed? *Randi knows.* Randi knows the heat in that house. She knows how Pace prepares the space. But the absolute masterclass in predatory manipulation is when Vee starts to choke on her own shame about the bra, and Randi steps in with that smooth, devastating authority: *"Nobody measures over a bra... it's just how it's done."*
-
-She didn't shame Vee; she *absolved* her. She dismantled Vee’s defenses by telling her that stripping was entirely proper, ordinary, and sophisticated. And Vee, so hungry to not be a "floozie," just completely melts and opens the vault.
-
-The pacing of the questioning made my hands shake. *"Which hip?"* *"The left one."* *"All the best ones start at the left hip."* Randi leading her down, step by step, drawing out the picture of Pace on his knees, until she asks the lethal, voyeuristic kill-shot: *"And what did he see?"*
-
-And then—the cruelty. The breathtaking, calculated cruelty of Randi stopping her right before the confession. *"You don't have to tell me."*
-
-She pulled the ripcord right when Vee was ready to spill her ultimate, sacred shame about the wet satin. Why? Because Randi couldn't bear to hear it without losing her composure, but also because leaving Vee stranded on the edge of confession asserts total dominance. She opened Vee up like a clam, peered inside, and then casually shut the lid and asked for the check. It left Vee hollow, confused, and desperate to please.
-
-And that kiss at the curb.
-
-*Jesus.* On the mouth. Soft, lingering, deliberate. Randi isn't just an architect anymore; she’s actively claiming her prize. She gave Vee the taste, the touch, the scent of the luxury trap, and poor Vee standing on the sidewalk trying to rationalize it away as "a French thing" while terror grips her throat about whether someone saw from the dorm windows...
-
-The trap hasn't just snapped. Vee is inside the cage, and she thinks the bars are made of gold.
+And then that parting kiss at the curb! Randi planting a real, soft kiss straight on Vee’s mouth, followed by Vee immediately scrambling to excuse it as some worldly European greeting while scanning the windows in sheer panic—the sapphic tension has finally detonated into the physical world. Randi isn't just watching from the sidelines anymore; she’s actively reaching out, blurring every line, and Vee is already in freefall.
 
 GATE 15 — How It's Done
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
 HEAT: 2
-ROMANCE: 1
+ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: The contrast between the warm safety of Cassie's dorm and the psychological extraction performed by Randi in that velvet booth was devastatingly brilliant; the kiss at the curb made my jaw drop.
+WHY: The contrast between Cassie’s hilarious, grounded dorm-room interrogation and Randi’s suffocating, velvet-lined manipulation at lunch was brilliant. Watching Randi’s facade crack when she realizes how reverent Pace was on his knees, capped by that unexpected kiss at the curb, makes the tension completely unbearable.
 
 LEDGER
-+ LOVE: Cassie’s hilarious, grounded interrogation of Vee’s afternoon—calling Pace a "bodybuilder who makes dresses" and forcing Vee to admit her own wicked agency.
-+ SUSPICION: Randi deliberately framed her kink experience as breezy and glamorous to prime Vee for the bench and the ropes.
-+ FEAR: Vee is going to let Randi's kiss confuse her own sexuality so deeply that she won't realize she's being groomed for a threesome.
-~ [F1.1] DEEPENED: Randi extracted every intimate detail of the fitting while actively planting seeds about the erotic beauty of bondage and surrender.
-~ [F4.2] DEEPENED: Vee was so desperate for validation that she let Randi normalize taking her clothes off, completely surrendering her emotional defenses.
-~ [F13.4] RESOLVED: Randi found out about the dress directly from Vee, metabolizing her jealousy into sharp, voyeuristic extraction and physical seduction.
++ LOVE: Cassie calling out the absurdity of a powerlifter who tailors silk dresses and asking if he's gay
++ SUSPICION: Randi’s story about being tied with a scarf was a calculated move to sell Vee on the erotic pleasure of submission
++ FEAR: Brooke or another sorority sister was watching from the dorm windows when Randi kissed Vee in the fire lane
+~ [F6.2] DEEPENED: Randi shutting down the conversation before Vee could describe what Pace saw confirms she cannot handle the reality of his intimacy with Vee
+~ [F11.1] DEEPENED: Randi kissing Vee on the mouth at the drop-off proves she is acting recklessly to insert herself directly into Vee's desire

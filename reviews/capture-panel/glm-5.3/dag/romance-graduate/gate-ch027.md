@@ -1,33 +1,38 @@
-*capture-dag-v3-grounded · gate ch027 · glm-5.3 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha b3b510094f17 · dated · memory grounded: facts ck-ch020@consensus (audited, 5 non-fact sentence(s) dropped, 1 trimmed) (stale) + raw ch021..ch026 · history ch001..ch026 · ledger no seed 6ea9be91315f · 2026-12-10*
+*capture-dag-v3-grounded · gate ch027 · glm-5.3 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha b3b510094f17 · dated · memory grounded: facts ck-ch020@consensus (audited, 6 non-fact sentence(s) dropped, 1 trimmed) + raw ch021..ch026 · history ch001..ch026 · ledger no seed c498683b4e85 · 2026-12-14*
 
-REACTION
+**REACTION:**
 
-Oh, this one hurt in the best way. The dance lesson on the concrete pad is the most charged non-sex scene the book has given me — "Don't think. Just feel the lead" is the whole Pace thesis in one line, the same thing she said about the lift, about the measuring, about all of it. And I loved that it landed in her body: "the decision pulled from her somehow." That's this book's whole engine of surrender, and it's genuinely hot with two people fully clothed and a boom box with electrical tape on the handle. The boom box. The pressed crease in the jeans. I'm so far past resisting this man's details.
+Okay. This one winded me.
 
-And then the book did the thing I've been half-braced for since the keyhole shirt: it let Vee break. I've been watching this girl's yeses arrive "fully formed" for twenty-six chapters, watching everyone around her manage her, and this is the first time she *spent* something and it cost her. The blonde's little drive-by is the meanest piece of work this side of Brooke — "Knows how to get a girl to do just what he wants her to" is a knife made of exactly the truest thing in the book, which is what made it land. And the venom in Vee's mouth — "Does your *service* include getting the girls home safe" — I put the book down for a second because I know that feeling, wanting to stay angry because being angry is easier than being played. Though god, the mother showing up on cue — "spread her legs like a slut" is the floozie voice firing at full throttle, and I noticed it's the *woman*-shame register again, aimed at herself this time. That engine isn't cured; it just changed targets.
+The dance lesson itself — I could feel the whole book in that pad. "Give me something to push back against. Being jelly doesn't work" is this series' entire thesis said out loud on a basketball court, and it didn't explain itself, it just *was* the lesson. And then the moment it gives — "the decision pulled from her somehow" — I actually put the book down for a second. That's the best description of following a lead I've ever read, and it's also the best description of what he does to her in bed, and the book never once leaned over and told me so. God, when this writer trusts me, nobody trusts me like she does.
 
-But the barmaid. "Wasn't him they were jealous of, honey." I actually said oh out loud. And Vee assembling the truth in the dark — he didn't take any of them home, he chose her, and she punished him for being exactly the man she wanted — that's the most adult emotional work this book has done, and she did it alone, in his washed shirt that smells of no one, which is the saddest single image since the covered bowl.
+And then the Rusty Nail, and my whole body changed temperature. "There's not a girl in here he hasn't danced with" — that woman said it like a gift and it landed like a knife, on Vee AND on me, because I've been carrying the plan for twenty-six chapters and this is the first chapter where Vee's been allowed to hurt over something that isn't her mother. The count she starts keeping, the blonde's little "gets a girl to do just what he wants her to" — honey, I'm sorry, I did NOT trust that blonde for one second. A stranger crossing a bar to deliver a perfectly poisoned sentence about the male lead to the new girl? Either that's a genuinely territorial regular, or I've read too much of this book, because my first thought was *who sent you.* I don't have evidence. I just have a genre spine that itches.
 
-And then the last line. She's going to Randi's. Randi. The one person who knows exactly what Thursdays are, who knows what the Rusty Nail is, whose co-author she's about to hand the whole fight to over brunch-shaped concern — and the two women whose channel runs through a stolen phone. I genuinely don't know if this goes to confession or catastrophe, and I'm not sleeping until I find out.
+The "spread my legs like a slut" line was hard to sit with — her mother finally found a slur that stuck, and it was aimed at Vee's own yeses. But that's the archaeology of this girl, it's earned, and the shame spiral at the bar ("I was just next") was so precisely the work of that voice.
 
-GATE 27 — Lesson
+And the bartender. "Wasn't him they were jealous of, honey." I actually said oh out loud. Not because I didn't know Pace was good — I know him better than Vee does, I've been in his head — but because the bar did what a bar does, one tired woman with a dish rack handing out the truth like it costs her something. Him leaving his beer untouched and going out alone, the cab money refused, sleeping in his washed shirt that "came back smelling of fabric softener and no one" — that last one hurt more than the fight did.
+
+But the ending is where my stomach dropped, and it's not the fight at all. She's going to Randi's. She's taking her worst shame and her plan to fix it straight to the woman who helped build her, and I know what's on the other side of that door. Cool embarrassment is just information, Vee. The information you don't have is who your friend sleeps with.
+
+One quiet-ish chapter and I don't care — that fight WAS the heat for me, the frame in the hands was the heat. Two in a row though, and I'm watching. Next one had better land in Randi's living room with the door closing behind me.
+
+**GATE 27 — Lesson**
 DECISION: CONTINUE
 CAPTURE: 8
-NEXT: 10
+NEXT: 9
 HEAT: 1
 ROMANCE: 2
-ALMOST-STOPPED: "How many of them he's taught" — the wall-spiral had a whiff of a jealousy trope I've read a hundred times, the misunderstanding-at-the-bar; but the book knew Vee was doing it on purpose ("She knew what she was doing, and she did it anyway") and the barmaid scene turned the whole thing over.
-WHY: The dance lesson is the best clothed-chapter charge of the volume and the bar fight is the first real cost the book has made Vee pay — and the ending sends her to Randi's with a confession that's aimed straight at the one person who can't receive it honestly. I would read the next chapter standing in the driveway.
+ALMOST-STOPPED: none
+WHY: The dance lesson is the whole book's thesis in miniature and the Rusti Nail fight is the first real wound between them — Vee hurting over the girls, Pace walking out with his beer untouched, and the bartender's "wasn't him they were jealous of" landing like a bell. The ending aims Vee at Randi's door and I cannot look away from that.
 
-LEDGER
-+ FEAR: Vee is walking the fight straight to Randi — the plan's own author is about to be handed Vee's jealousy, the shame, the "punished a good man" confession, and every warm thing Randi says back will be aimed, not received; the dishonesty is about to be load-bearing under Vee's most naked moment
-+ FEAR: The blonde at the bar saw Vee and went for her on purpose — the Rusty Nail has a social world, and Pace's Thursdays come with an audience; the room was talking about her before she walked in
-+ GRUDGE: The book cut away from Pace's exit — he set the beer down untouched and left and I got none of his night, none of what he did with the fight; I'm being denied his head again at exactly the wrong moment
-+ SUSPICION: Randi knows this bar and these Thursdays intimately — how she handles Vee's confession will tell me whether she's still steering or whether hearing Vee hurt over Pace finally costs her something she can't smile through
-+ WAITING: Vee's apology to Pace — she's decided to fix it, but the "how is a separate problem," and I don't believe the fix survives contact with Randi's advice unaltered
-~ F10.1 STATUS: DEEPENED: The shame engine fired at full mother-voice tonight — "spread her legs like a slut" — and it aimed at Vee's own body, not at the woman-wanting; the cure is not holding, it's redirecting
-~ F3.1 STATUS: SHIFTED: The hunt's warmest chapter just produced the first crack — Vee felt "next" instead of chosen, and the wound came from the real world, not the plan; the prey's happiness has a floor now
-~ W3.3 STATUS: DEEPENED: Tonight didn't produce Vee's costly yes, but it produced her costly *no* — she refused his cab money, refused his care, and spent the night alone with what it cost her; the first thing she's taken back from him
-~ S9.2 STATUS: SHIFTED: Vee's "how many has he taught" is the exact jealousy lever, and I still can't tell whether the blonde was a real girl from his Thursdays or a wound wearing lipstick — the book left her motive shut, same as it leaves Randi's Fridays
-~ L1.2 STATUS: DEEPENED: He answered the venom straight — "Yes. Sometimes. When it's required" — no defense, no temper, and then he paid for her cab anyway through a messenger; the man keeps being the man she punished him for being
-~ F26.1 STATUS: DEEPENED: Vee is about to spend the morning with Randi on the very night the impersonation text sits in her "keep forever" — the phone and the confession are heading for the same brunch table
+**LEDGER**
++ FEAR: that Vee walks into Randi's with her shame and her apology plan and hands the co-conspirator the exact emotional opening the plan has been waiting for
++ GRUDGE: the blonde — I hold it against this book that I can't tell whether she was a jealous regular or a plant, and it's going to eat me until I know
++ SUSPICION: the blonde's speech was too well-aimed to be casual — a stranger crossing a bar to tell the new girl "he gets all the girls home safe" is either luck or choreography, and this book doesn't waste luck
++ WAITING: Vee at Randi's door — what she confesses, what Randi does with it, and whether Randi's face does the thing it did at the news of the dress
+~ F1.1 DEEPENED: the plan's perfect safety just cracked — Vee is voluntarily walking her rawest hour to the operator's apartment
+~ F10.1 SHIFTED: the interrupted big thing has a new shape — she's now the one who owes the apology, and whatever she meant to say in the fire lane got buried under "slut" tonight
+~ F14.1 SHIFTED: Vee's own mouth is now the extractor — she's about to give Randi the fight, the blonde, the shame, all of it, unasked
+~ S4.2 SHIFTED: Randi's performance has a new venue coming — she'll receive Vee's confession about the man Randi sleeps with, and I'll get to watch her hold two faces at once
+~ W26.4 DEEPENED: still waiting on the "tits" message — and now Vee is headed toward the one person who knows exactly what was sent and deleted
++ LOVE: the bartender — "wasn't him they were jealous of, honey," the whole truth from a woman too tired to varnish it

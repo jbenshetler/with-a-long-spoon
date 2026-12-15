@@ -1,36 +1,30 @@
-*capture-dag-v3-grounded · gate ch033 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha c0fe737f7acd · dated · memory grounded: facts ck-ch020@consensus (audited, 2 non-fact sentence(s) dropped, 1 trimmed) (stale) + raw ch021..ch028 · history ch001..ch028 · ledger no seed 8e12543e2fbe · 2026-11-06*
+*capture-dag-v3-grounded · gate ch033 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 3ab79a1d9c35 · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch032 · history ch001..ch032 · ledger no seed 080fdc14559f · 2026-12-14*
 
-REACTION:
+REACTION
 
-I am sweating. My pulse is racing, and I am grinning so hard my face actually hurts.
+I feel like I’m watching someone fall in love inside a glass house while a wrecking ball swings silently just outside the window. This was so overwhelmingly tender, so incredibly hot, and so thoroughly agonizing.
 
-First of all, Pace playing terrible, shameless air guitar to AC/DC’s “Thunderstruck” in an empty kitchen with a protein shake in his hand is the single most endearing thing that has ever happened in this series. It completely cracked open the stoic, courtly, hyper-controlled mathematician facade and gave us *Peter*, the twenty-two-year-old kid who lifts heavy iron and rocks out when nobody is watching. And Vee peeking through the window like a delighted thief, clapping her hand over her mouth—god, the sheer, playful joy between them before the clothes even started coming off!
+The opening with the air guitar and the loud music was pure gold. We have seen this man be stoic, immovable, infinitely patient, and hyper-competent for over thirty chapters, so catching him off-guard doing clumsy air guitar in his gym shorts gave him this sudden, endearing flash of dorky boyhood that completely melted me. And Vee's playful cruelty—sliding off the couch, playing innocent, and then yanking his shorts off like a victory flag—showed a level of bodily confidence and mischief she has never had before.
 
-And then the chase! Vee stripping his gym shorts off, waving them over her head like a conquered flag, flashing him her bare breasts just to provoke him into running, and discovering she’s faster than him on her feet in heels—it was hilarious, electric, and so gorgeously *alive*. Their banter has this effortless, golden glow to it.
+Then the chase into the bedroom turned on a dime, and holy hell. The way he read her nervous system when he swatted her... Pace doesn't do "theatre." He didn't turn it into a high-drama performance or make her count out loud like the lurid, scripted story Randi spun in that practice room. He just made it quiet, private, and intensely real. Checking her underwear, bringing up that undeniable physical proof of her own arousal, and looking at it not with judgment, but with the exact same reverence he had under the tree when they first kissed? That is Vee's ultimate antidote to a lifetime of shame. To be seen in the absolute fullness of her physical hunger and met with tenderness instead of disgust is why she is giving him every single piece of herself.
 
-AND THEN THE BEDROOM. SWEET JESUS.
+And the aftercare. The juice, lifting her head into his lap, repeating how wonderful she is until she falls asleep. The green scrunchies bought in bulk just waiting for her on the bathroom counter. The curry with the toasted spices and Chinese beer. He is actively building a home around her. She’s deciding to bring a bag. She is all in.
 
-The shift from rowdy, laughing roughhousing to suffocating, knee-weakening heat was so fast and so expertly calibrated I literally gasped. The bet: *“Either you admit you lost, or we find out.”* Pace’s absolute, lethal precision—stopping his hand halfway up her thigh the exact second she said "don't," showing her his empty palms, and making her actively revoke her own denial and beg for him to keep going... that is world-class erotic writing. He doesn't take; he makes her claim her own appetite.
+And that is what makes it feel like my ribs are being crushed. Because she thinks she’s doing this with *him*, but Randi's shadow is all over this house. The bench is still under that wooden cover. Randi is still holding the impersonated texts, the stolen photos, the hidden silk remnant, and the confession from Monday. Vee feels so completely safe that she has stopped guarding any part of herself, right when she is most vulnerable to being completely shattered.
 
-And the finger test. Good lord. Sliding past the soaked satin, bringing his finger out dripping wet in the lamplight, and looking at it not with smugness or disgust, but like it was *true and fine and hers*. The way Helen Rivers writes Vee’s lifelong shame—the horror of her own lush, weeping arousal meeting a man who reveres it like gold—makes me want to weep and take my clothes off at the same time.
-
-And the spanking! It wasn't the voyeuristic, performance-art cruelty of Randi’s story in the piano closet. There was no counting, no theater, no audience. It was just his rough, warm carpenter’s palm gentling her, striking her, soothing her, and pressing his mouth to the pink sting of her skin while she buried her face in the sheets and finally let go of the denial. The sheer psychological brilliance of contrasting Randi's staged kink with Pace’s quiet, tender worship: *“Shame wants a witness, and in the small lit country of his bed there was no such thing as a witness, anywhere.”* That line took my breath away.
-
-And then waking up on Saturday to the bowl of green polka-dot scrunchies on the bathroom counter! No note, just an entire pack because he knows her hair has its own weather and he plans on untangling it for a long, long time. Her calling out her own "Victorian LARPing" to the mirror, admitting she needs to bring an overnight bag, and then eating his fragrant vegetable curry while the heat sneaks up on her...
-
-It’s heaven. It is absolute, domestic, erotic heaven. Which means the hammer that’s about to fall when the pointing game comes to light is going to smash my heart into ten million pieces. I am so hopelessly in love with them it terrifies me.
-
-GATE 29 — We Find Out
+GATE 33 — We Find Out
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
 HEAT: 3
 ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: The flawless transition from unhinged, laughing roughhousing and AC/DC air guitar to scorching, psychologically tender kink—capped by the green scrunchies on the counter—was an absolute tour de force.
+WHY: The contrast between the unscripted, deeply tender domestic reality of Pace's care and the dark, performative story Randi fed her in the music room was breathtaking. Watching Vee completely shed her lifelong shame and surrender to her desire makes the dramatic irony of their hidden arrangement almost physically painful to bear.
 
 LEDGER
-+ LOVE: Pace rocking out to "Thunderstruck" with terrible air guitar in his gym shorts when he thinks he's alone.
-+ LOVE: The green polka-dot scrunchies left on the bathroom counter—a quiet, permanent claim on her messy hair.
-~ [S3.2] SHIFTED: Randi's bench didn't even factor into this—Pace brought Vee into his own bed for the spanking, stripping away Randi's theatrical performance and making it purely about tenderness and Vee's own awake skin.
-~ [F5.1] DEEPENED: Vee deciding to officially bring an overnight bag and admitting she belongs in his bed cements her total emotional surrender, making the pointing-game revelation an absolute catastrophe waiting to happen.
++ LOVE: Pace getting caught completely off-guard doing bad air guitar in the kitchen
++ LOVE: The bulk pack of green scrunchies left on the bathroom counter as silent proof of a future
+~ [S30.2] CONFIRMED: Pace recognized Vee's arousal from impact and used the playful bet to bring her bare bottom under his hand
+~ [L1.1] DEEPENED: Pace's aftercare—the juice, the head in his lap, the curry, the scrunchies—is at its absolute peak of domestic tenderness
+~ [F14.2] DEEPENED: Vee deciding to bring an overnight bag and completely surrendering her shame ensures the reveal of Randi's involvement will be an extinction-level catastrophe
++ WAITING: Vee discovering the bench beneath the ungainly bedroom table now that impact play is officially between them

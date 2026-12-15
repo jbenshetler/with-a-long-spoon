@@ -1,16 +1,16 @@
-*capture-dag-v3-grounded · gate ch002 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 17f83d064d79 · dated · memory grounded: facts none + raw ch001..ch001 · history ch001..ch001 · ledger no seed d99f560f41ca · 2026-11-28*
+*capture-dag-v3-grounded · gate ch002 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 17f83d064d79 · dated · memory grounded: facts none + raw ch001..ch001 · history ch001..ch001 · ledger no seed 94a09d20977a · 2026-12-14*
 
 REACTION
 
-The absolute whiplash of walking out of that warm, heavy, leather-and-sweat bedroom straight into the pastel panopticon of a sorority house on a Saturday morning. My god. That four-minute exchange downstairs was an execution disguised as brunch prep.
+The absolute whiplash between Pace’s house and that sorority common room gave me pure adrenaline.
 
-The social violence in Brooke’s dialogue was just staggering. Every single beat was calibrated down to the millimeter: Brooke not standing up because she doesn't *need* to; the faux-casual *"Pace... I kept thinking you'd said Chase"*; Sloane pitching in with that devastatingly fake *"I love that you don't care about cars"* (which we all know is sorority-speak for *your man drives a piece of shit*); and Kinsey filing him away as "short-cute." They systematically stripped Pace of any status or glamour in their world, and Randi—who sits on the Standards board, who knows the blood sport of this house intimately—just had to stand there and take the hits because her armor has a hairline fracture in it now.
+Walking in with the wrinkled cardigan, carrying the overnight bag, trying to slip up the stairs before anyone notices—and then having Brooke sitting there like an immaculate spider in the center of her web. God, that dialogue was razor-sharp. It wasn't an interrogation; it was an execution disguised as cheerful, manicured brunch chatter. Brooke casually dropping Pace's name, picking at the lie about the paper, reducing him to a white pickup and asking if he’s “short-cute” with that devastating little notch-down—every single line was a tiny scalpel taking off a layer of Randi’s social skin. You could practically hear the gears grinding in Randi’s head as she realized her timing was off, her laugh was half a second late, and her armor had cracked just enough for Brooke to scent blood.
 
-And she *couldn't* defend him. How could she? She can’t tell them he's a grown man who built a custom spanking bench out of solid walnut and laid her open to the marrow of her bones eight hours ago. In their language, he’s just a grad student with a white pickup who isn't even teaching her section. The sheer alienation of that—coming down from a psychological unraveling on a kink bench to being patronized over dry cereal by twenty-year-olds—made my chest tight.
+And the title: *Standards*. The horrifying realization that Randi isn't just an ornamental sister; she’s the enforcer. She sits on the board that polices these girls, and now she’s the one returning from an all-night scene with her composure in tatters.
 
-Then she gets up to her room, and the prose goes completely quiet and terrifying. The closet detail—*bone to camel to oatmeal with the one disciplined oxblood*—tells you everything about the rigid, manicured cage she lives in. Lying on the bed with her shoes still on, under that thin synthetic duvet in a cold room, holding her breath without even realizing she’s holding it... that hit so hard. *"He's hard to say no to"* echoed back at her in an empty room. She is completely untethered, and she’s freezing.
+Then we get her alone in that cold, bone-and-camel single room, and it broke my heart. Laying on the bed in last night's wrinkled clothes, shoes still on, pulling a synthetic duvet over herself, just... frozen. "The breath was held." She isn't crying because she literally doesn't have the architecture to let herself fall apart in that house. She has lived her entire life performing absolute perfection to survive, and now she's stuck between Pace—who broke right through that defense and made her beg—and Brooke, who is actively looking for the seam where she can unravel her.
 
-I understand now, completely, why she needs Vee. She cannot survive Pace seeing her like this, but she can't just let him go either. She needs a counterweight, or a sacrificial lamb, or someone who can carry the heat she’s too terrified to hold herself.
+Randi is completely isolated. She has nowhere to put what happened on that bench. That line she used to dismiss him to the sisters—*“He’s hard to say no to”*—echoing back in her head in an entirely different register? Chilling. This chapter was short, but it did massive psychological heavy-lifting. The pressure cooker is ticking.
 
 GATE 2 — Standards
 DECISION: CONTINUE
@@ -19,9 +19,9 @@ NEXT: 9
 HEAT: 0
 ROMANCE: 0
 ALMOST-STOPPED: none
-WHY: The transition from the brutal intimacy of chapter 1 to the icy, smiling cruelty of the sorority common room was brilliant; watching Randi's armor fail her in daylight hurts in the best way.
+WHY: The transition from the suffocating erotic intimacy of chapter one to the sterile, lethal social politics of the sorority house was brilliant. Seeing Randi completely disoriented and paralyzed under her own duvet makes her so much more compelling than a typical romance ice queen.
 
 LEDGER
-+ LOVE: The dialogue in the sorority house—how perfectly it captures the passive-aggressive surveillance of elite female social circles.
-+ SUSPICION: Brooke already senses Randi is off-balance and is circling like a shark with a smile.
-~ [F1.1] DEEPENED: Randi is drowning in the gap between who she has to be in the house and what Pace unlocked in her; she’s going to deflect onto Vee just to survive.
++ FEAR: Brooke already knows or suspects far more than she's letting on and will use Pace to destroy Randi's standing
++ LOVE: The devastatingly accurate depiction of sorority power dynamics and performative female polish
+~ S1.2 DEEPENED: Randi's need for a shield/distraction is becoming urgent; she's drowning between Pace's emotional demands and Brooke's scrutiny

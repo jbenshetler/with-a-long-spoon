@@ -1,40 +1,40 @@
 # Cold read (grounded) — Cropped
 
-*scene: scenes/cropped.md · model: claude-sonnet-5-5 · memory: consensus ck-ch030@8bba688dbb25 + raw ch031..ch037 · reader-protocol: v3-grounded-checkpoint*
+*scene: scenes/cropped.md · model: claude-sonnet-5-5 · memory: consensus ck-ch040@d6dc12de7d29 + raw ch041..ch043 · reader-protocol: v3-grounded-checkpoint*
 
 ## Reader reaction
 
-Mostly I ached for Vee, and I was a little frustrated with the prose.
+**Felt read**
 
-**Felt read.** The Sunday dinner with Cassie is the part that worked best. Vee is exact about her parents: her mother touching her collarbone, her father pricing the dress, "Sex he understands. The sewing he never would." I laughed at the line about weird being worse than wrong, and it felt true. Cassie is her steadiest self here: flat, kind, and not pushing. Her question, "Is it that you can't say, or that you don't want to?" is the sharpest in the chapter. Vee's "Both. Probably both." made me trust her more. I felt close to Cassie again, and Vee drifting from her hurt a little.
+This chapter hurt in a quiet way, and I think it was meant to. Vee is the one I feel most for. She has built "her best sentence" around three words she's forbidden herself from saying. The rule is that he says it first, and she only "bumped against it from the inside." I ached through the quilt scene. The details are warm and exact: the cooling coffee he set out for her, his hand pausing on her shin, "two different responses… put both down before either had finished." Then comes "I love how good we are together." My stomach dropped with hers. The line is warm and sincere, and it's also a dodge. He even says "I never had this either," which is tender and also somehow beside the point. The "small *wait* behind her breastbone" is beautifully handled. The laundry-room aftermath, where she puts it on the pile "of small repair work," made me want to shake someone.
 
-The porch scene hurt in the way I think it was meant to. Vee builds a sentence to carry "I love you" without breaking her own rule, and the sentence is lovely: "I had been eating crackers my whole life… you fed me a meal." Pace answers "I love how good we are together," and it is about their bodies. I know things Vee doesn't. I know he has a drawer of her photos and a lie running under all of this. So I read his two held breaths and his stopped hand as a man who couldn't say it, and I won't call it more than that. I didn't see coldness. I saw him handling something he can't hold. I don't read him as cruel, but I feel the cost landing on her. She keeps saying "received warmly" to herself like evidence she doesn't trust, and that is the sorrow in it.
+Pace is harder to read here. He took two breaths, which she had never heard from him, so something landed. I don't know whether he understood and swerved or truly misheard. The page leaves that open and I'll leave it open too. His kiss on her hair, held a beat too long, reads as feeling that has nowhere to go. Still, I'm less charitable than I was. He gives her a drawer, a shirt, a flannel ritual, and never the word, and I now see what that costs her.
 
-The chapter's weak patch is the laundry room. The porch scene's time and place are loose. It sits oddly with dinner at Sunday's end, and I was briefly unsure when it happened. The prose also turns abstract and repetitive: "She did not know what it was. She did not know yet." "Her body did a small thing it did not have a name for." It tells me the hurt after I had already felt it. The last paragraph says "retired into her body" and "the cracker-and-meal would not return," which is neater than the scene needed. I'd have stopped at the dryer buzzing.
+The cafeteria scene with Cassie is the other pull. It's lovely to see them sitting together again. Cassie asks "So what is he? Not to your dad. To you," and Vee answers "Both. Probably both." That's the real wound of the chapter, and Cassie handles it gently. Vee lying to her mother about the dancing is funny and sad. "Honestly, my dad would take it better if I told him Pace takes that dress off me than that he made it" is a great line. The mother's collarbone-touching, and her "making myself sick" worry, adds a thread I'd noticed before: Vee's hunger and the shame she inherited. The cropped photo is the title, I take it. The parents see her only to the waist, and she's also showing Pace and Randi only the parts that fit. The title doesn't give anything away. It recolors the scene after the fact, and it nudges at the uncropped nude Randi saw.
 
-Randi is only present as an absence. Vee told her about the photos and the uncropped picture in an earlier chapter, and now the parents get the cropped one. The title lands on that: the photo cropped at the waist, and the sentence cropped when he answers only the half he can take. I think it works. It doesn't give anything away. It recolors the dress photo and the exchange on the porch together.
+Suspicion: I have none new of Vee. Pace's evasion feels earned by the page, but I'm not sure it's cruel. What nags me is that I know things Vee doesn't, such as who really texted "the secret message." That makes her trusting hope for a word from Pace more painful to read.
 
-The cover board reads "WITH A LONG SPOON · BOOK TWO — A WARM RECEPTION." I take "long spoon" as a warning about eating with something dangerous, and "warm reception" as ironic, since Vee is received warmly and still unanswered. No tagline was supplied.
+Erotic charge is nearly absent. That's deliberate, and the chapter works as an ache, not as heat. It's a cold-water chapter after the long Randi/Pace scene and the hungry doorway scene before it.
 
-I want the next chapter to cut back to Pace or Randi, because Vee's silence is now loaded. My guess is the gap between what Vee says and what he can say will break open. I dread the moment she finds out about the choosing.
+Friction: the prose over-explains at times. "She did not know what it was. She did not know yet. She would have to think about it" circles three times. "The saying had been her one attempt" and "The cracker-and-meal would not return to her speech" state the point after the scene has already made it. The laundry-room reflection also leans on italics ("*She had said her best sentence. He had not said the sentence back.*") to hammer what we already feel. Vee's long monologue to Cassie about her dad is a bit speechy. "Weird is worse than wrong" is good, but it runs on.
 
-**Cast present (in person):** Vee, Cassie, Pace (porch scene). Mentioned only: Vee's mother, father and brother; Cassie's sister and her husband; Randi, by implication through the cropped photo.
+Titles: "Cropped" works in two ways, the photo her parents saw and the sentence she trimmed to fit the rules. "With a Long Spoon" and "A Warm Reception" now feel ironic. The reception is warm in temperature and not in reply. The tagline wasn't in my packet, so I have nothing to say about it. I expect the book to keep sliding toward a reckoning, with the truth about Randi and the unsaid word both pressing on her.
 
-**Heat:** 0. There is a faint warmth in the quilt and held-body scene, but this chapter is about not being answered.
+What I want next is for Vee to be told something true, even if it breaks her. I dread that she'll say it anyway, to the wrong person. Guess from here: Randi hears about the unreturned sentence and uses it.
 
-**Romance:** 2. Vee's love is clear and tender, and the half-answer is the turn.
+**Cast present (in person):** Vee, Cassie (cafeteria); Pace (porch morning)
+**Mentioned only:** Vee's mother, father, sister (Cassie's), Cassie's brother-in-law; Randi (implied, not named)
 
-**Motifs & images:**
-- Repeat: food and eating, "making myself sick" echoing Randi's relation to food. Her mother's watchful nurse face is new.
-- Repeat: the cropped versus uncropped photo, from the induction.
-- Repeat: the quilt by the fire, from the earlier porch chapter.
-- Repeat: her mother's body-policing, as in "floozie."
-- First sighting: the dryer and the pile of small things she doesn't look at.
+**Heat:** 0 — warm bodies on a quilt, but the charge is hope and hurt, not wanting.
 
-**Symbolism:** Cropping stands for what Vee shows and withholds. The "pile" of unlooked-at doubts reads as invited by the page.
+**Romance:** 2 — Strong tenderness and the central unsaid declaration; the bond turns toward ache.
 
-**Characterization:** Cassie and Vee deepened. Pace is thinner here, seen only from outside. Her mother and father come through well in small gestures.
+**Motifs & images:** Repeat: Pace's warm, even-heated house and the porch (sun porch from ch21); the cooling coffee set out for her. Repeat: the dress and the induction photo (ch25), now cropped at the waist. Repeat: Vee's mother's nurse face and her fear of the thinness (ch24). Repeat: the "pile" of small repairs (earlier she put things in a place). Repeat: the "boyfriend" question mark (ch40). First: crackers and a meal. First: the moon over the mountains.
 
-**Pace — within the chapter:** The dinner and porch scenes are well paced. The laundry-room coda over-explains and drags.
+**Symbolism:** The crop is the half-shown self. The unsaid word is the real structure of the book here. The "crackers/meal" sentence is her love compressed to fit his rules.
 
-**Pace — chapter to chapter:** After the sex-heavy Pace and Randi chapters, this is a deliberate quiet. It is a slower beat but a good one for a book that has been heating for a long time.
+**Characterization:** Vee deepens a lot, with real interiority and a gentle self-deception about the "rule." Cassie is steady and tender. Pace is deliberately opaque, and I'm not sure the chapter earns it or just withholds. He feels slightly thin because we never see inside him.
+
+**Pace — within the chapter:** The cafeteria scene runs a little long, and the porch scene repeats its beats. The laundry-room coda is the strongest part, though it over-explains.
+
+**Pace — chapter to chapter:** After two heated Pace chapters it's a deliberate slow-down. It builds dread rather than momentum. It works, but another quiet interior chapter would start to sag.

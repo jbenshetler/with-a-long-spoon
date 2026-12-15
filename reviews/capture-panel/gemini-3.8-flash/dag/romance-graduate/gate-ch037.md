@@ -1,33 +1,32 @@
-*capture-dag-v3-grounded · gate ch037 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 5d1763c76303 · dated · memory grounded: facts ck-ch030@consensus (audited, 3 non-fact sentence(s) dropped, 1 trimmed) (stale) + raw ch031..ch036 · history ch001..ch036 · ledger no seed 713b66d08447 · 2026-12-13*
+*capture-dag-v3-grounded · gate ch037 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 34db52c8c677 · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch036 · history ch001..ch036 · ledger no seed cfe85d424a97 · 2026-12-14*
 
-REACTION:
+REACTION
 
-Getting back into Pace’s head after so many chapters swimming in Vee’s perspective felt like getting hit with a bucket of freezing well water. It is chilling, grounding, and completely intoxicating.
+My chest feels completely caved in. Reading this chapter made me feel physically sick in the most compelling, horrifying, suffocating way imaginable.
 
-The sheer physical discipline of his routine—the cold truck smelling of dust, the ritual of the chalk and the wraps, the absolute brutality of squatting four plates just to blast his mind clean—is such an incredible display of who Peter is. He uses physical load as an emotional silencer. But what killed me was that even with hundreds of pounds bearing down on his spine, the women still leaked through. He couldn't keep them out. Standing at the rack watching him assemble the fragments—Vee laughing about French kisses, Randi saying *I haven't stopped thinking about her*, Vee’s plum toes, Randi’s dark hair—was breathtaking.
+For thirty-six chapters, I’ve given Pace so much grace. I loved his quiet competence, his domestic patience, his reverent worship of Vee’s body, his careful aftercare. I thought—or maybe I just desperately wanted to believe—that he was the steady anchor caught between two women, trying to be honorable in an impossible situation. But watching him strip Vee’s lingering scent off the bed specifically so Randi wouldn’t find it, and then tracking the terrifying, clinical machinery of his mind during that morning workout... the illusion is completely shattered.
 
-And then the calculations started. Pace clocking that Randi deliberately kept those curb kisses secret from him! He sees the game board with terrifying mathematical clarity: he knows Randi is maneuvering to be Vee’s first woman, he knows Randi kept that physical intimacy private, and his reaction isn’t fury or betrayal—it’s the absolute masculine urge to oversee and participate. The way he justifies it to himself is masterclass psychological delusion: telling himself he needs to be there to "protect" Vee, to make sure nobody rushes her, to guide her surrender... while underneath it all, he just desperately wants to watch. He wants both of them in that house, with nobody leaving. He is constructing an erotic paradise in his mind, completely blinded by his own control.
+Pace isn't an innocent party being swept along by Randi’s obsession. He is actively curating this entire nightmare.
 
-And the dramatic irony nearly made me scream out loud! When he remembers Vee quoting that text—*does it still make you wish you were a dress?*—and thinks to himself that he never wrote any such thing, but just shrugs it off as Vee playing a sassy Halloween character! He is an absolute genius in mathematics and woodworking, and he is so blind to Randi’s clandestine sabotage that he didn't even suspect his phone was compromised.
+The sheer psychological rationalization in his head when he thinks about Vee and Randi made my jaw drop. The arrogance of telling himself that he *has* to be there when Vee experiences another woman’s mouth for the first time—framing it as protection, as benevolent care, as making sure "nobody rushed her"—when beneath all that noble, paternalistic posturing, he just wants a front-row seat to the show. He is literally fetishizing her awakening. He calls it a "gift." *You do not tell someone what a gift was.* My god, the moral blindness! To genuinely believe that orchestrating a woman’s seduction without her consent is handing her a present because she might ultimately enjoy it. It is so chillingly calculated.
 
-Then that ending in the bedroom. Good sweet god.
+And then we get the truth about the impersonated text. He knows he never sent it. He knows Vee doesn't talk like that. But instead of confronting the terrifying reality that his phone was breached and his lover is manipulating Vee’s reality, he just... folds the dirty line into his own masturbation fantasy. He completely bypasses the massive ethical violation because the image of Vee in that dress, talking filthy and standing naked in his hall, gets him hard.
 
-Lying on the bare mattress on a towel, opening Vee’s induction photo, and masturbating with lotion while mentally choreographing Randi undressing Vee... it was suffocatingly hot and deeply dark. Watching him imagine Randi taking off those black heels, unhooking the straps, sliding hands up Vee’s soft thighs, cupping those lavish breasts, kissing until Vee’s knees fall open—and then imagining both women turning to look at him at the foot of the bed, inviting him in. The sheer voyeuristic greed of it!
+The fantasy on the towel in that bare bedroom was blistering, gorgeous, and utterly obscene. Seeing him choreograph Vee and Randi in his head—the black hair and dark red tangled on the pillows, the small dark nipples against the pale ones, the two mouths meeting, and both of them turning to look at him with pure gratitude and desire—is everything he wants. It’s his dream world: a house where nobody leaves, where both women worship him and each other, where he never has to choose and never has to face consequences.
 
-And then he just wipes himself off, puts on the clean warm sheets from the dryer, and tightens the corners. Randi is arriving tonight. The bed is remade, the musk of Vee was washed out, and he is waiting. My nerves are frayed to absolute ribbons.
+And the tragedy is that down the hall, the warm sheets are being folded and smoothed with clinical precision, making the bed ready for Randi tonight, while Vee is back on campus swimming laps, wondering if she's falling in love with a good man or a phantom. She has no idea she's living in a house of mirrors. The reckoning is coming, and it’s going to be absolute carnage.
 
-GATE 33 — Presence
+GATE 37 — Presence
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
 HEAT: 3
-ROMANCE: 2
+ROMANCE: 1
 ALMOST-STOPPED: none
-WHY: Pace’s internal perspective brings the entire architecture of the story into razor-sharp focus; watching his protective instincts warp into voyeuristic fantasy while completely missing Randi’s phone tampering was an absolute tour de force.
+WHY: Getting inside Pace's head as he methodically washes Vee's scent from the bed to prepare for Randi, while rationalizing their entrapment of Vee as a benevolent "gift," was breathtakingly chilling. The erotic intensity of his fantasy paired with his utter moral delusion ratchets the psychological stakes to an unbearable peak.
 
 LEDGER
-+ SUSPICION: Pace is going to confront Randi tonight about the hidden mouth kisses, and Randi will use his arousal over it to demand they finally bring Vee to the bed.
-+ FEAR: Pace’s fantasy of a peaceful domestic triad where nobody leaves is going to blow up the second Vee realizes she was selected like an assignment.
-~ S26.1 SHIFTED: Pace officially remembered Vee quoting the forged text, but completely rationalized it as her Halloween persona instead of realizing Randi sent it.
-~ F11.2 DEEPENED: Pace truly believes he can choreograph this entire seduction to protect Vee from hurt, proving his intellectual arrogance is going to lead them straight into catastrophe.
-+ WAITING: Tuesday night—Randi arriving at the house with the freshly washed sheets and finding out what Pace knows.
++ GRUDGE: Pace convincing himself that orchestrating Vee's seduction is a benevolent "gift" he has a right to witness
+~ [F1.3] DEEPENED: Pace's complete blindness to the moral violation of entrapping Vee proves his patient competence will cause total devastation
+~ [F16.1] DEEPENED: Pace actively planning to be present for Vee's awakening without warning her confirms the ultimate betrayal will be catastrophic
+~ [F34.1] SHIFTED: Pace didn't confront Randi over the text; he rationalized it away and absorbed it into his own fantasy, letting the breach fester

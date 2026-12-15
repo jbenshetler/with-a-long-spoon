@@ -1,31 +1,35 @@
 # Cold read (grounded) — A Recognized Method
 
-*scene: scenes/recognized-method.md · model: glm-5.3 · memory: consensus ck-ch020@25e475b3f436 + raw ch021..ch025 · reader-protocol: v3-grounded-checkpoint*
+*scene: scenes/recognized-method.md · model: glm-5.3 · memory: consensus ck-ch020@910fedd0f283 + raw ch021..ch029 · reader-protocol: v3-grounded-checkpoint*
 
 ## Reader reaction
 
-Randi's handprints are all over this chapter — the heels, the scarf, the "go in sure" — and it's fascinating to watch Vee wear that armor into Pace's doorway and then watch it all get dismantled, piece by piece. The heels were the first thing to go: the moment she's suddenly taller than him, "a fraction above," and the missed-stair wrongness of it — that's Randi's gift backfiring on arrival. I loved that. I loved that her whole "clean machine" of a speech gets its one bright moment of working, and then Pace — of course Pace — asks "But what happened?" and the machine has no part for the why. "Thank you for saying it out loud" is such a Pace line: he takes the apology and asks for the person instead. That undid me more than the sex did, honestly.
+What a chapter. I came in braced for the apology and got something much better: the apology going to plan, and then the plan dying beautifully.
 
-And then the sex. The tickle-fight that turns — his hand landing "once," and her body answering before her mind can get in front of it. The text is scrupulous about the consent here: she initiates the kiss, she gets on top, she rides, and when he asks "This?" she answers with "Please" — and his hand gives her the warmth, not a new strike. "His hand exactly where his hand had been." That's the hottest thing in the chapter, and it's heat made entirely of shame-that-isn't-quite-shame, the wire this book keeps running current down. The detail that she comes "with a cause" and can't file it — "a sound she would have paid money to take back" — is exactly the Vee I've been following for twenty chapters. What she doesn't say out loud afterward, and he doesn't ask: that silence is the most honest thing between them yet.
+The front-hall scene worked on me completely. I loved Vee's "clean machine" of a speech — that's exactly the psychology she'd build, a contrition that's really armor. And Pace, being Pace, can't leave the door shut: "But what happened?" Of course he asks for the *why*. The moment she confesses the blonde's words in the blonde's own lilt — "All us girls love him" — and then lands on the truest line in the chapter: "some part of me was just standing there waiting for one." That's her mother's voice inside her, the shame machinery, named at last. And his answer — "Thank you for saying it out loud" — undid me the way it undid her. He doesn't forgive; he *receives*. That's the most Pace thing in the book.
 
-The title now makes sense — "a recognized method," her argument about soaking, but also her whole approach to apology and sex: find the accepted procedure, hide inside it. The chapter's meaning is that her methods keep failing into truth. The pie was a method; the speech was a method; the chatter during sex was a method; and the chapter keeps taking them away.
+Then the kitchen, and I have to be honest about my body reading this: the tickle fight was pure warmth, real laughter, and then the swat lands and the whole chapter turns on a dime. "The sound of it was small. The sting of it was not." I felt that line physically. What follows is the hottest thing in the book for me so far, and it's hot *because* the page doesn't name it: her body answering before her mind can intervene, and Pace going still, watching, and neither of them saying what happened. The sex scene is her talking nonstop about soaking dishes as cover — "a quiet room was a room with a question standing in it" is a perfect sentence — while her own body keeps waking the sting. "She could have gone slower. She did not go slower." The "Please" attached to nothing, and his hand just *settling* over the place, no strike, nothing new — that's the peak. He gives her pressure, not pain, and lets her keep the thing unnamed and hers. That's the consent tenderness I trust this book with.
 
-Friction, small: the line about "Beauty like yours made for the gods and loaned out" is a touch florid for Pace's plain voice — though I notice it's the one place the prose goes purple, and I'll allow that it's him deliberately giving her extravagance. The "HUMBLE PIE" label delighted me; the pie becoming a metaphor he "lifted out of her hands, like the pie" is tidy but earned.
+The afterward is quiet and right: she stays, she disappears into his clothes and his smell, "smelled of him head to foot, nothing of her own left anywhere on her skin, and she had not minded it." There's a surrender happening here that's bigger than sex — she's being absorbed into his orderliness and liking it. And the closing beat, "You're always beautiful" — the *always* — is the same move he makes all book: precision that disarms her defenses.
 
-The open dread stands: Randi still hasn't told her about Pace. The Monday-morning ending — his shampoo, his undershirt, "You're always beautiful" — is warm, but I keep hearing Randi telling Pace "give her a day." She's deeper in now, and the day of discovery is coming.
+Characters: Pace deepens again — the line about the gods and the loan is extravagant in exactly his register, and his restraint at the peak ("No strike. Nothing new.") is the most erotic patience in the chapter. Vee is on a real arc: the girl who apologizes to her own body is now discovering a want she can't file, and the page lets her keep it unexamined. I want that for her. Randi is offstage but all over it — the shoes, the scarf, "go in sure, not sorry." Vee is literally wearing Randi's instructions to win Pace back, which sits oddly with everything I know and can't tell Vee. That's the unease the text has earned: I keep liking Randi and dreading the reveal in equal measure. Nothing here makes me suspect anything new — my suspicion is all carried memory — but her fingerprints are on every strap Vee buckled in the car.
 
-**Cast present (in person):** Vee, Pace. Mentioned only: Randi (her shoes, scarf, advice), Brooke, the blonde.
+The title: I assumed it meant the soaking joke, and it does — "Soaking is a recognized method" — but it rereads darker. The *recognized method* is Pace's whole way of loving: patient, structured, asking. And it's also, faintly, the book's method — the orchestrated seduction — which the title holds ajar rather than closes. The volume title, *A Warm Reception* (With a Long Spoon, Book Two), reads truer with every chapter: warmth as both temperature and strategy.
 
-**Heat:** 3 — the spank, the "Please," the hand settling on the print: sustained, dominant charge.
+Friction: almost none. The pie is exactly right as an object. My one wobble is the very end — the hair-crying moment — which flirts with sentimental, but the "always" earned it. Next: I dread and want the Randi reveal; I suspect (a guess from here) that the unnamed thing from the kitchen is going to find its way back to Randi's ears, and I don't know which of them I'm more worried for.
 
-**Romance:** 3 — "Thank you for saying it out loud," "You're always beautiful," the folded undershirt: the bond visibly deepening.
+**Cast present (in person):** Vee, Pace. Mentioned only: Randi, Brooke (via Randi's advice; also the blonde at the bar, Vee's mother).
 
-**Motifs & images:** Repeat: borrowed heels and scarf (ch20/shoe scenes), undershirt/shirt of his (flannel, ch10/15), keeping the face down/hiding face in his neck (Randi's bathroom retreat, ch1), his plain extravagant statements (ch5 "may"), food/feeding. First sighting: the soaking pan, HUMBLE PIE label, "clean machine."
+**Heat:** 3 — the accidental swat, the unnamed "Please," his hand covering the sting — the wanting is the whole engine.
 
-**Symbolism:** The soaking pan — the thing left to sit while they go and do other work; her shame as the thing she can't scrub on command. The pie labeled and lifted from her hands: contrition passed off.
+**Romance:** 3 — apology, "Thank you for saying it out loud," the folded undershirt, "always beautiful."
 
-**Characterization:** Vee deepens beautifully — her bookkeeping brain mid-orgasm is pure her. Pace stays consistent: watching, asking, not taking what isn't handed. Nothing thin.
+**Motifs & images:** the pan soaking (first, and the title's joke — "the pan went on soaking"); borrowed heels and Randi's scarf tying (repeat: the shoe scene in *broken-in*); wearing his clothes/the flannel thread (repeat from ch10, ch17); food as care (recurring); his full attention as its own difficulty (repeat); "clean machine" — new, and kin to Randi's "face" from ch1.
 
-**Pace — within the chapter:** The apology scene could drag but doesn't; the kitchen-to-bedroom turn is seamless; the Monday coda earns its place.
+**Symbolism:** the pie labeled HUMBLE PIE — contrition made into an object so the hands have somewhere to be; the sting as the first crack in her shame machinery; "the loan" of beauty — she's wearing other people's clothes and finding power in it.
 
-**Pace — chapter to chapter:** Building — the Randi revelation looms larger with every chapter she's absent from the page.
+**Characterization:** Vee deepens hugely — the joke armor, the body outrunning the mind. Pace stays perfectly consistent: provision, patience, watching. Randi's offstage presence is thick and double-edged by design.
+
+**Pace — within the chapter:** front hall, kitchen, bedroom, aftermath, Monday morning — each beat earns its length; the kitchen turn is perfectly timed.
+
+**Pace — chapter to chapter:** building steadily; after *Lesson*'s rupture, this repair chapter lands as both resolution and escalation. Momentum is high.

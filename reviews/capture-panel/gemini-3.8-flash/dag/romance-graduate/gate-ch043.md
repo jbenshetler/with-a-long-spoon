@@ -1,38 +1,32 @@
-*capture-dag-v3-grounded · gate ch043 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha c4680406e3c7 · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) (stale) + raw ch031..ch036 · history ch001..ch036 · ledger no seed 180baba2c18f · 2026-11-06*
+*capture-dag-v3-grounded · gate ch043 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 5bc3e2d065bc · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch042 · history ch001..ch042 · ledger no seed 9a8f54a5de5c · 2026-12-14*
 
-REACTION:
+REACTION
 
-I am a puddle of absolute mush. An undone, sniffling, hopelessly romantic puddle.
+I am sitting here with the absolute sweetest, sharpest ache in my chest, and I can barely stand how much I love them even while the ground beneath them is actively giving way.
 
-The emotional gravity of this chapter was so quiet and yet so unbelievably loud. After all the high-wire psychological warfare with Randi—the soundproof booths, the PPP loan fraud, the green panties clutched during desperate sex—this felt like walking into a warm cabin in the middle of a blizzard and shutting the door on the entire rest of the world. Just Pace and Vee, existing in the pure, earned truth of each other.
+After the sheer, frantic, clawing velocity of Vee tearing through his front door—hopping one-legged trying to shuck cold denim, losing her bra like thread coming off an unwinding spool, tossing her green lace straight onto the disguised bench without even looking—the contrast of that quiet kitchen scene wrecked me completely. That is Helen Rivers’ greatest superpower: she can write absolute, undignified, ravenous physical heat that borders on feral, and then immediately pivot into the kind of grown-up, domestic tenderness that makes your throat tighten.
 
-The frantic, bumbling stripping sequence in the hallway was perfection because it was so *unglamorous*. That’s real sex! That’s real hunger! Hopping around on one foot trying to kick off tight denim, losing your socks against the wall, laughing because the jeans are inside out at your ankles and there’s zero dignity left in the room—it was hilarious and human and so deeply erotic. And the way she just flung her green thong and it landed squarely on "the long, unusually proportioned table that stood in the middle of his bedroom"... oh, god. The bench. The secret spanking bench disguised as furniture, with her green satin lying right on top of it. She doesn't even know what that table is, but her lingerie is literally claiming it now.
+The shirt. The washed flannel shirt. God, that killed me.
 
-And then the domesticity of the pizza! Watching him knead the dough, reduce the sauce for half an hour with heavy cream, throwing the cornmeal onto the stone with that short snap of his wrist—he brings the exact same reverent, patient craftsmanship to feeding her that he brings to loving her. And her epiphany over the slice: *"I used to just eat... like cotton candy versus cut strawberries."* He has completely rewired her palate for life, for food, for touch, for intimacy. He has made her awake.
+Watching Vee swallow her pride to hand it over, terrified he’d misunderstand, blurting out the embarrassing, deeply vulnerable truth—that she had to wash it, that it stopped smelling like him, that generic laundry soap couldn't sustain her through the cold dorm nights, and that she needs him to wear it all weekend just so she can take his scent back to campus—was the most nakedly romantic moment of the book so far. And Pace! That fleeting, unguarded flash of hurt when he thought she was returning it, followed by that rare, slow, unguarded smile when he understood what she was really asking for? He didn't mock her. He didn't tease her for being needy. He just pulled it on right over the clothes he was already wearing, standing there in two shirts in a warm house because she needed him to.
 
-BUT THE FLANNEL SHIRT.
+It is so profoundly, heart-stoppingly tender.
 
-I sobbed. I actually had a tear slide down my cheek.
+And that is precisely what makes the dramatic irony feel like a vise crushing my lungs. Because while Vee is reveling in "her drawer" and setting down roots in a clean man's house, we know what happened in this exact house four days ago. We know Randi stood in that same bedroom clutching Vee’s green silk panties against Pace’s chest, weeping until his neck was soaked. We know Randi pulled that top bathroom drawer open and clocked Vee’s entire life taking over his space. We know that while Vee is eating artisanal pizza and planning to sleep inside Pace's scent, Randi is spiraling out from finding her father's fraud and drowning in her agonizing love for both of them.
 
-When she handed it to him and that little flicker of hurt crossed his face because he thought she was returning it, and then her blurting out the raw, mortifying, beautiful truth: *"It stopped smelling like you... I need you to wear it for me. The whole weekend. And give it back to me Sunday so it smells like you again."*
+Every single milestone of domestic security Vee claims—the drawer, the traded clothes, the scent, the keys—is built directly on top of a fault line that has already fractured. When the earthquake hits, she isn't just going to lose a boyfriend; she is going to lose the very home she thought she was building.
 
-And him—putting it on *right over his own clothes immediately*, without a trace of mockery, without making her feel small or needy or crazy, just standing in his warm kitchen wearing two shirts because she asked for his scent to survive the week.
-
-*"All weekend. You'll have it back Sunday. Smelling like me."*
-
-It is so breathtakingly tender that it physically aches. She is moving into his life, breathing him in like oxygen, carrying him back to the dorm like a talisman. And every single brick of this sanctuary is built so solid, so pure, that when the foundation of the pointing game finally cracks, it isn't just going to hurt—it's going to level everything in sight. I am completely obsessed with this book. Turn the page!
-
-GATE 37 — The New Ordinary
+GATE 43 — The New Ordinary
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
-HEAT: 2
+HEAT: 3
 ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: The hallway strip-tease was hilariously grounded and hot, but Vee asking Pace to wear his flannel all weekend so she can take his scent back to the dorm—and him immediately pulling it on over his clothes—was an absolute emotional knockout.
+WHY: The contrast between the feral, hilarious, undignified rush of their physical reunion and the heartbreakingly tender confession about the flannel shirt was romance writing at its absolute finest. Knowing Vee is burying herself deeper into his domestic life just as Randi's secrets are reaching a boiling point makes the dramatic tension unbearable.
 
 LEDGER
-+ LOVE: Pace pulling the flannel on over his clothes without a second's hesitation so it will smell like him for Vee on Sunday.
-+ LOVE: The clumsy, one-legged hallway undressing—grounded, messy, realistic eroticism at its absolute best.
-~ F5.1 DEEPENED: Vee needing Pace's scent on his flannel just to survive sleeping in her own bed cements her complete emotional dependence on him, making the pointing game a fatal emotional blow.
-~ L1.2 DEEPENED: Pace's patience and care showing up in his cooking and his immediate, unhesitating acceptance of the flannel shirt request.
++ LOVE: Pace immediately pulling on the washed flannel over his clothes to recharge his scent for Vee without teasing her
+~ [L1.1] DEEPENED: Pace cooking pizza from scratch and wearing two shirts in a warm kitchen just so Vee can take his scent home cements his domestic devotion as pure, heartbreaking romance
+~ [F14.2] DEEPENED: Vee being so hopelessly, openly in love that she asks him to recharge his scent on her flannel makes the impending revelation of the setup an absolute extinction-level catastrophe
+~ [W33.3] SHIFTED: Vee literally threw her thong right onto the disguised bench without realizing it, keeping the shadow of impact play lingering directly beneath their romantic domesticity

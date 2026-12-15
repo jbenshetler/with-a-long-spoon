@@ -1,33 +1,28 @@
-*capture-dag-v3-grounded · gate ch003 · glm-5.3 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha c766948fa809 · dated · memory grounded: facts none + raw ch001..ch002 · history ch001..ch002 · ledger no seed 4da5f68d0712 · 2026-11-28*
+*capture-dag-v3-grounded · gate ch003 · glm-5.3 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha c766948fa809 · dated · memory grounded: facts none + raw ch001..ch002 · history ch001..ch002 · ledger no seed 3e933711d583 · 2026-12-14*
 
 REACTION
 
-*There she is.* Two chapters of waiting and Vee walks out of a dining hall laughing at the sky, and I actually put my hand over my mouth, because I know something Randi doesn't. She doesn't know there's a plan. And now I've watched the plan get *made*, in real time, out of a question Pace asked with his mouth still wet from her.
+Okay. So the pointing game. I've seen "couple hunts a third" a hundred times and it's always either sleazy-porny or the author's already cast the actress. This was different because the whole chapter is actually about Randi being given permission to *want a woman at all.* The bed question — "Would you like to taste another woman?" — and her body answering before she could organize a cover story, coming around the question itself, that's the most honest orgasm scene I've read in this genre. Her scramble afterward to make it a *gift for him* ("Only in a threesome. With you.") is exactly the move I'd expect from her after that bathroom mirror, and the fact that Pace narrates it as beautiful while going along with it is delicious and slightly ominous.
 
-That bed scene. The way her body answered "would you like to taste another woman" before she could get a word out — coming so fast "nothing his body was doing could account for it" — that's the whole book's engine in one beat. And then the aftercare of it: he waits for the heat to leave the room before he asks again, because he wants her answer free, not fucked out of her. That's the man from chapter 1, the ear, the ethics. But the flinch. Her whole body going tight for one instant when the question became *real*. And then the recovery — "only in a threesome, with you" — which he reads perfectly: she made herself a girlfriend offering a gift instead of a woman who wants. The narrator and Pace both saw the machinery and let it stand, and I love that the book trusts me to see it too instead of underlining it.
+But here's the thing that's sitting on my chest: I know the blurb. **This is the trap.** Vee doesn't know there's a plan. And Randi doesn't know Pace has been asking her questions in bed with her body wired to answer before her survival instincts can vote. He's not seducing her into a threesome; he's dismantling the same control panel she just rebuilt in that mirror. The bench question at the end — "Do you think she'll like the bench?" — said in the register she only uses in bed. That's the sentence that made my stomach drop. The bench dismantled *her*; now she's picking out which woman it gets to do it to. She's becoming a delivery mechanism for the thing that broke her. I suspected this in chapter one (F1.1, and it's DEEPENED hard now).
 
-The campus walk is the best thing in the volume so far. "I point. You pick" — the moment the choosing becomes hers and she stops being a good sport and starts *shopping* — and her taste teaching itself in public: too expected, no, both-or-neither, the beanie girl getting a *maybe* and a kiss that carries her own taste back to her, the blazer girl's hard real *no*. And then Vee arrives as the answer to everything Randi's been rejecting all afternoon — everything un-curated, laughing with her whole body, "nothing pinned and nothing trying to be." She's everything Randi's whole life is the opposite of. Of course it's her. The blurb told me Randi is the first woman she's ever let herself want, and now I've watched her let herself, one stranger at a time.
+Also: S2.2 — the math class thing landed, and I love that it landed by accident. Brooke asked about math sections and Randi dodged, and it turns out the connection is *stats* — Vee says it, casually, "we've got a stats class together." So the class overlap existed all along and the plan found it. The collision choreography was genuinely gorgeous — I could see it, the redhead apologizing to her own hunter. And I noticed the deliberate choice to give us the walk entirely through Pace's eyes again. Vee's intro is all *surface* — the laugh, the hair, the body — because we're seeing her the way a predator sees her. I don't know what's inside her yet. The blurb says she's "quietly starving." Give me her head soon.
 
-The collision. Oh, the collision. "A decade of dance and three years of whatever sorority actually taught under the mixers" folded into three seconds that looks like nothing — and it's the *redhead* who apologizes. I was awed and chilled at the same time, because that's the machine from chapter 2, the fluent liar, deployed on an innocent. This is the plan being executed and it's gorgeous and it's predatory and the book knows both. And Randi came back *lit up*, failing to hide the grin, feet doing happy footwork she didn't decide on — that's the girl from the bench, out in daylight, the one who went back behind the face. She came out for this. That's the crack W2.4 was waiting for and it wasn't a crack, it was a door opening onto something she wants.
-
-And the last line. "Do you think she'll like the bench?" I had a full-body shiver. She said it in the register she only uses in his bed. She's already placing Vee on the furniture where she herself was broken open and rebuilt. The blurb says every yes was freely given — that was the problem. Vee doesn't know there's a plan. I do. Pace does. Randi half does. Vee thinks she met a friendly girl by accident. This is going to hurt and I can't look away.
-
-"Let's go feed you" — and the apple from chapter 1 echoes. He feeds her. He's going to feed Vee too.
+The food thing continues to kill me quietly — "No. I can't eat that." Two words, no glance, and then "Let's go feed you" at the end. He heard it too.
 
 GATE 3 — The Pointing Game
 DECISION: CONTINUE
 CAPTURE: 9
-NEXT: 10
+NEXT: 9
 HEAT: 3
 ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: The volume's two threads — the heat and the psychology — finally braided in one chapter, and it gave me Vee's entrance with the plan forming underneath her feet. The last line did something to my stomach that I need the next chapter to resolve.
+WHY: Vee is finally on the page and the collision is played exactly like the blurb promised, from inside the plan. The bed scene and the bench question make the dread and the heat arrive together, which is what this book apparently does better than anything on my shelf.
 
 LEDGER
-+ FEAR: Vee is being hunted by two practiced people and thinks she made a friend — I know the plan and she doesn't, and the warm collision was a script
-+ LOVE: The book's nerve — it let Randi be both the girl lit up like Christmas AND the predator in the same three seconds, and asked me to hold both
-~ F1.1 SHIFTED: The face came back out in daylight — not for Pace, for the *want*; the crack I was waiting for happened, and it happened in the direction of the plan
-~ S1.3 CONFIRMED: The plan now has a name and a class schedule; Randi executed the approach flawlessly and glowed doing it
-~ W1.4 RESOLVED: Vee is here — copper-haired, laughing at the sky, built on a lavish scale, and in Randi's stats class
-~ W2.4 ANSWERED: The crack wasn't grief, it was appetite — the bench didn't close her, it opened her onto wanting
-+ WAITING: Vee's *no* — the blurb says every yes was freely given; I'm now watching for the first moment Vee's yes costs her something she didn't offer
++ FEAR: that Pace's questions-in-bed technique is doing to Randi what the bench did — and that she'll be a weapon pointed at Vee before she understands what was done to her
++ LOVE: Vee's laugh — head thrown back, the girl who forgets she can be seen
+~ S2.2 CONFIRMED: it's stats — the class connection Randi dodged Brooke about, delivered in passing by Vee herself
+~ S1.3 CONFIRMED: he picked the wall by the dining hall doors for the angle; the plan was always deliberate
+~ W1.4 DEEPENED: "figure out what to do about this" now has a name and a class schedule
+~ F1.1 DEEPENED: she asked about the bench for Vee — the dismantled is becoming the dismantler

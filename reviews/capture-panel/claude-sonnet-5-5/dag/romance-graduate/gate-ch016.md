@@ -1,16 +1,20 @@
-*capture-dag-v3-grounded · gate ch016 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha f46943fe9d94 · dated · memory grounded: facts ck-ch010@consensus (audited, 1 non-fact sentence(s) dropped, 1 trimmed) + raw ch011..ch015 · history ch001..ch015 · ledger no seed 685f545925aa · 2026-11-28*
+*capture-dag-v3-grounded · gate ch016 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha f46943fe9d94 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 1 trimmed) + raw ch011..ch015 · history ch001..ch015 · ledger no seed a50083220d4d · 2026-12-14*
 
 REACTION
 
-Oh, Pace. This is the chapter where the book stops letting me like him cleanly, and I think it's about time. He's finally decided something, and it's the worst thing he could decide, and he thinks it's generosity. "I don't tell her." He rejects the honest option because telling would shrink the gift. He gets to feel selfless while he arranges Vee's first time with a woman, with Vee as the only person not in the room. That's the jacket's "every yes freely given" with the missing piece named. Every yes she gives will be real, and none of them will be informed. I wanted to throw the book, and I mean that as praise.
+Oh, that's the turn I've been dreading and wanting, and the book finally lets Pace be wrong on the page. It's his head, so I get the thing I asked for: his wanting.
 
-Randi is the knife here. She's the one who proposes the lie, and she does it in bed, with her body, going still at "dinner" and alive at "give it to her." He sees her doing it and believes he's choosing freely, and I could feel the whole machine turn. Then the Kentucky comes up in "Me. She'll remember me." That's the most naked thing she's said in the book, and he hears appetite. He keeps misreading her, and every time it hurts more. I felt for her fiercely, and I was also furious at her, which is the right response.
+The sex is good. Packing as avoidance is a great opening, rolling shirts that are already rolled. Randi arrives with nothing on under the slip, and "Not tonight. I don't want you sweet... Like you're leaving" is hers. Her body is the one honest thing she has. Then the bed creaks on the frame he built, which "had never once done" that. Nice.
 
-The sex is hot and different. "Not tonight. I don't want you sweet... like you're leaving." The bed creaking for the first time, her wanting him unpolished. And his holding of Vee's voice in his head while she takes him. It's layered in a way the earlier debriefs weren't, because now he's picturing Vee under Randi's mouth. I'd have liked the body in the middle a bit less clipped, but the charge is real.
+The real chapter is the question. "How are you going to tell her about us?" is Randi saying it out loud, and he nearly says yes, tell her over tea. Then she goes still under him, and I watched her do it. She talks him out of honesty with her hips and a sweet voice, and he sees that she's doing it and thinks he's choosing. He decides on his own that a gift shouldn't be described in advance. He's wrong, and it's his first wrong move, which I've been asking for. And "She'll remember me" with Kentucky all the way up in the vowel killed me. She wants to be someone's first, forever, and she's engineering that while he thinks it's generosity. That's the jacket's line made literal. "Every yes was freely given."
 
-The bite, and "Don't," came out of nowhere and I loved it. The shoulder is clean in the mirror, and it echoes something old. It's the first time he's scared himself with his own voice, and she answered it with "I wasn't thinking," kissing the spot twice. Both of them are smoothing over a crack. And she stayed, lying on his chest, which answers my fear from chapter 11, and it feels like she got something back for the price she paid.
+I'm sick about Vee. The plan to never tell her is now explicit, so every sweet thing to date has a floor under it that she can't see. And Pace imagining Randi's head between Vee's thighs, wanting to be in the room, is hot and gross at once, since the first time will be a surprise to only one person. Hers.
 
-The ending is tidy: the unsent text, the oyster yardage "the part she did not know about" (a second garment? that's new and ominous). The Friday dinner is going to be the book's worst date, and I'm in. It's another bridge chapter in a way, but it's carrying the deepest moral turn so far.
+He also snapped "Don't" when she bit him. That's a first, and he thought *Friday*. The shoulder clean in the mirror is a Daphne-ish scar, or a mark, I can't tell. I'd say there's something there. And the unsent text, plus the oyster yardage "she did not know about," means a second dress is coming. Eurythmics, again the song choice, and I'll bet it's thematic.
+
+Friction: this is Pace's head again, and Randi is opaque again, though the "me" cracked her open for a line. The interior has the same "he knew what she was doing" explanation a few times. Still, it's heated and it moves.
+
+1 a.m. text: "She talked him out of telling the truth with her hips, and he thinks it was his idea."
 
 GATE 16 — Remembrance
 DECISION: CONTINUE
@@ -19,13 +23,15 @@ NEXT: 10
 HEAT: 3
 ROMANCE: 2
 ALMOST-STOPPED: none
-WHY: Pace choosing not to tell Vee, with Randi steering him from underneath him in bed, is the book's whole sin in one scene. "She'll remember me" in that Kentucky voice is the line that gutted me. I want Friday now.
+WHY: Randi steering Pace out of confessing, mid-sex, and "She'll remember me" in her own Kentucky vowel are the best, ugliest beats in the book. Pace's first real wrong move, plus the unsent "Dinner Friday?", has me racing on.
 
 LEDGER
-+ FEAR: Pace has decided not to tell Vee about him and Randi, so whatever happens Friday will be built on a lie by omission, and she'll find out later and hate herself for every yes.
-+ SUSPICION: The bite and his hard "Don't" point to something in his past, maybe the clean shoulder and Daphne, that he's afraid of repeating.
-+ SUSPICION: The oyster yardage "she did not know about" is a second garment, maybe lingerie or something for Randi, and it's planned.
-+ LOVE: Randi staying down on his chest this time, and the Kentucky in "Me. She'll remember me."
-~ F11.2 SHIFTED: Randi stayed and gave back what she'd skipped, so she isn't pulling away from Pace yet, but she's pulling Vee toward herself with his help.
-~ W15.5 ANSWERED: Pace kept the afternoon to himself and Randi already knew from lunch; what she did with the kiss was press him to stay silent and let her be the first woman.
-~ S12.2 DEEPENED: Randi is steering the whole arc through him, down to what he tells Vee and when.
++ FEAR: Pace and Randi have now agreed Vee is never to be told, so the reveal will be worse, and Pace now owns that choice.
++ LOVE: "Me. She'll remember me," with Kentucky in the vowel. Randi wants to be Vee's first, forever.
++ SUSPICION: The oyster yardage is a second dress, a secret one, probably for Randi or a three-way night.
++ SUSPICION: Pace's "Don't" and the clean shoulder in the mirror mean he has a mark or history about being bitten. Something happened before.
++ WAITING: Friday dinner, and whether Pace goes through with "Dinner Friday?" or pulls it.
+~ S6.2 DEEPENED: He again reads Randi's tightness and stillness as appetite, and doesn't see it's about Vee being told.
+~ W15.5 SHIFTED: Pace kept Saturday from Randi, but Randi's kiss on Vee isn't on his radar yet.
+~ S3.3 DEEPENED: Randi steers Pace's honest instinct into silence, and he thinks it's his own idea.
+~ G1.5 SHIFTED: Pace finally makes a real wrong move, so he's less too-good.

@@ -4,37 +4,35 @@
 
 ## Reader reaction
 
-I'm still a little dazed by how well this chapter works and how much it bothers me.
-
 **Felt read**
 
-The opening takes Randi's flat-handed "Let's do something different" and turns it into something I can't read cleanly. The oral scene is warm and well paced. Then the question lands. Pace asks "Would you like to taste another woman?" while he's inside her, and she comes hard "far too fast for anything his body was doing to account for it." I felt that jolt. He is careful to say "He knew her body's answer. He did not take it for her answer." He waits and asks again in daylight, and she flinches. Her recovery is "Only in a threesome. With you." I admired it as a piece of armor, and I ached for her. Pace sees through it and calls it beautiful, and he takes it as the best idea he's had in a month. That's where my unease starts.
+I'm uneasy about Pace, and I'm also turned on. The chapter is built so I feel both.
 
-The pointing game itself charmed me and unsettled me in about equal parts. The long walk is the best thing here. Every woman Randi rejects tells you something: the mirrors, the matched pair, and the chair-of-things blonde with her "God, no." The Kentucky vowel in "game" slips out. The coil in her body, "shopping," shows she's stopped being a good sport. Then the red-haired girl comes out laughing with her head thrown back. Randi's "Yes" arrives "alone, with nothing around it," and I felt it in my chest. That was the swoon. It's the same bare, unmanaged thing as the begging on the bench, now aimed at a woman. I wanted it for her.
+After "Standards" ended with Randi under a duvet, shoes on, not crying, and the key-in-a-lock hum from "The Bench", I expected the book to deal with her retreat. It didn't. Pace never knows she retreated. Her "Let's do something different" is a handoff, and he takes it as an invitation. He asks "Would you like to taste another woman?" at the exact moment her body can't lie, and he's proud of how well it worked. He says it himself: "He knew her body's answer. He did not take it for her answer." He then plans the second question for later, "free to weigh it and choose". But her flinch and her pivot to "Only in a threesome. With you" read as the same hiding I watched her do in the bathroom and the common room. He admires the pivot as craft ("because it was beautiful"). I trusted his tenderness in "The Bench". Here it has an agenda, and I can't tell whether he's the one reading her wrongly or I am. I'm holding that open.
 
-Pace is the complication. I like his attention, and the "I point. You pick" rule tells me he wants her to feel choice. But he's also stage-managing. He picks the wall, the angle on the doors, the timing, and "Go get her." "He had not planned the maple" reads as a protest too much. He reads her body perfectly and keeps treating the reading as permission. Last chapter she locked a bathroom door and decided "not ever" to come out from behind the face. Now he's hunting for the one thing that makes her drop it, and he calls it play. The page earns this unease. He isn't cruel, and I don't think he's lying to himself about wanting her free. But he doesn't see that she gave "with you" as a way to survive, not as a surrender. I also note that he seems unaware she's chasing a particular girl, not a type.
+The walk is the best sustained thing in the chapter. The pointing game is a seduction run through a quad: the "Too expected" ponytail, the sealed pairs, the glasses girl with "Maybe", and the blond chair-of-things with "God, no". Randi goes from good sport to shopping, and I felt the dance-lead "coil" in her. The redhead lands like a physical blow, and Randi's bare "Yes" with "nothing around it" is the real swoon for me. Her Kentucky vowels slip, and the grin, the happy footwork and the second, breathy "Yes" are all hers. Her face shows the wanting before the costume goes back on ("Yeah. I like her."). The tenderness of her being caught wanting is the hottest thing here, hotter than the sex.
 
-Randi herself is the most alive she's been. Her "half-second of happy footwork," the squeaked "Yes," and the bump in the quad are all lovely, and she's good at it. Then "Do you think she'll like the bench?" stopped me. I can't tell whether that's longing, appropriation, or her turning the bench into something safe, a thing she does to someone else. The text leaves it ajar and I'll leave it ajar too. It is a little chilling that the bench, where she was found, becomes the place she's imagining another woman. Pace's reply is to kiss her head and say "Let's go feed you," which is tender and also an evasion.
+The first scene runs warm and sticky, mouth then body then the question. The third climax triggered by a question has real charge, because she comes before she can make it mean anything. It dipped when his interior narration kept explaining her. "He understood what she had done, because it was beautiful" is over-annotated, and so is "He was watching her learn that she could." The text tells me about his admiration so often that I feel handled. The walk's erotic charge works better because it's mostly unspoken.
 
-Heat is real in the first scene, the mouth, the question, the third orgasm, and then it turns to simmer and wanting-through-looking on the walk. The bed scene's pace is a bit explainy ("He knew the difference between a woman performing release and a woman delivered to it"). Pace's narration over-interprets her a lot, and I trust it less because it's so sure. "The want had shown itself before she could dress it" is a claim the page hasn't let her confirm.
+Two things snagged. First, "Her name is Vee," plus "stats class together", plus "Do you think she'll like the bench?" The whole book so far has been Randi hiding. Now the person she's actually drawn to is a real, specific woman, and Pace is all but engineering the approach. Randi has the tools to do it, and she wants it, but she wants it in a form she can survive, as "for us". I feel dread for Vee, who doesn't know she's been picked off a quad. Second, the cheeseburger. "I can't eat that" echoes the apple and "portioning herself", and Pace's closing "Let's go feed you" lands as lovely and as quietly sad. He feeds her appetite his way.
 
-The title *The Pointing Game* gives away the mechanism, but it's good. "Game" is exactly the word she used to hide in, and "pointing" is both his gesture and the way she gets pointed at. The series line, *With a Long Spoon*, and "A Polite Invitation" make more sense now. The invitation is courteous, and I should be wary of who's supping with whom. I have no cover tagline in the packet.
+The title "The Pointing Game" is exact and a little cold. It names his gaze and her choosing, and it recolors "I point. You pick" as a script that only looks like freedom. The series line "With a Long Spoon" and the book title "A Polite Invitation" now read as the warning about dining with the devil. The invitation has been polite throughout, and so far everyone is dining with someone. I can't tell who is the devil. No tagline was supplied.
 
-What I want next is to see Randi and Vee together, and to see Vee as a person, not a copper head. I dread a version where Vee is the prize in a game neither of them knows the rules of. Guess from here: Randi will want Vee in a way that can't stay "for us."
+I want the next chapter badly. I guess, from here, that Vee is going to get hurt, and that Randi's wanting, once it has an actual person to aim at, won't stay "for us" for long.
 
-**Cast present (in person):** Pace, Randi. Passing strangers seen on the quad: the ponytail girl, the pair, the girl on the library steps, the blonde chair, the redhead and her friend. Vee speaks only offstage, through Randi's report.
-**Mentioned-only:** none beyond the above.
+**Cast present (in person):** Pace, Randi (briefly, via crowd glimpses: Vee, her friend, assorted students). Vee is seen only from a distance, and she and Randi's exchange is only read, not heard.
+**Mentioned only:** none new; the book's earlier names (Brooke, etc.) are absent.
 
-**Heat:** 2 — sustained charge in the opening scene and the pointing walk, with her "Yes" at the redhead landing hardest.
+**Heat:** 2 — the opening sex works the wanting hard, and the walk, with its kisses, its taste of herself, and the redhead's arrival, sustains charge even clothed.
 
-**Romance:** 2 — tender kisses, her glow, "Let's go feed you," though his control complicates the warmth.
+**Romance:** 1 — Pace's tenderness is real, but both are playing a game with the other, and the real pull is toward Vee.
 
-**Motifs & images:** Repeats: food and feeding (the apple slices earlier; "cheeseburger — I can't eat that"; "Let's go feed you"); the bench; the face versus the unguarded self; Randi's Kentucky vowels slipping; a ranking eye (Standards); the unlocked or locked door; the "hum." First sightings: the burning maple; dance lead and follow; the pointing gesture.
+**Motifs & images:** Repeats: "game"/"good sport", the practiced voice vs. Kentucky slipping (from the kitchen in "The Bench"), her wanting to be handed the day, food refusal (apple → cheeseburger), the face she wears, a flinch followed by recovery, a maple "burning". Firsts: the pointing, the dance lead/follow metaphor, the colonnade, Vee's copper hair.
 
-**Symbolism:** The maple that "had gone over all at once" echoes Randi's turning. The cheeseburger stands for the appetite she denies.
+**Symbolism:** The bench-as-table reappears at the start, unspoken. The sugar maple "burning orange in a field of things that had not yet decided to change" invites a reading as Randi.
 
-**Characterization:** Randi deepens; her armor and want are both visible. Pace is consistent but his certainty reads thinner and more worrying. Vee is only a surface so far. The strangers are crisp.
+**Characterization:** Randi deepens through the unguarded "Yes". Pace gets more complicated and a little less trustworthy, because he's sure of his reading. Vee is a name and a copper head, so far thin by design.
 
-**Pace — within the chapter:** The walk is long, but the escalation of rejections earns it. The bed scene's second half over-explains.
+**Pace — within the chapter:** The opening is a touch over-narrated. The walk earns its length and builds well. The ending is quick and clean.
 
-**Pace — chapter to chapter:** After the devastated, quiet Standards, this is a lift and a turn toward something new. Momentum is building.
+**Pace — chapter to chapter:** After the heavy interior of "Standards" it's a brisk, buoyant lift, and it opens a new thread (Vee) well. Momentum is building.

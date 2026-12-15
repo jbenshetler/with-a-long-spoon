@@ -1,14 +1,16 @@
-*capture-dag-v3-grounded · gate ch010 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 8729b33e970f · dated · memory grounded: facts none + raw ch001..ch009 · history ch001..ch009 · ledger no seed 3211bb67467f · 2026-11-28*
+*capture-dag-v3-grounded · gate ch010 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha d87bdec76eed · dated · memory grounded: facts none + raw ch001..ch009 · history ch001..ch009 · ledger no seed b441e4ab5210 · 2026-12-14*
 
-Okay, there it is. Vee takes her shirt off in a truck cab in the rain, and she does it on purpose. After nine chapters of being chosen, being chosen for, and being handed things, she's the one who raps on the glass and crooks a finger. I felt that in my stomach. The best part is her mother's voice. It says *floozie* and *girls in trucks*, and her thighs answer it. The voice is the heat. The book finally lets her want the exact thing she was taught to fear, and it doesn't explain that to me, which I appreciated. I'll also say that the button-by-button strip is the hottest thing I've read since the bench, because her eyes stay on his and he doesn't know what she's calling him in to do.
+The hike works, and I'm surprised how much. This is the first time Vee has been the one with the want, and the book lets her do something with it. The truck scene has real charge, and it's Vee's heat, not Randi's borrowed version. She knocks on the glass and crooks a finger. She undoes the buttons without looking, and then looks down on the fourth one, so his eyes go with hers. Her mother's voice is saying "floozie" the whole time, and her thighs press together because the voice is right and she wants to be exactly that. That's the best use of the mother's voice yet. The shame is the engine of the heat, and she goes through it anyway. I felt that one in my own body.
 
-Then she grabs his hand to kiss it and it's shaking. He's been standing in the rain on purpose so she could have the cab and the shirt and her privacy. That turned me inside out. She stops the seduction to warm him up. It's the sweetest thing in the book so far, and it's why the bond beat lands. I also can't switch off the part of me that's been suspicious since "Don't answer tonight." The man who manages every beat also stands in the cold for her, and both are true. I don't know what to do with that, and I think I'm supposed to feel that way.
+Then Pace is shaking, and she stops her own seduction to warm his hand against her stomach. He gave her his only dry shirt and stood out in the rain with his back turned so she could change. That's him doing the right thing again, and I love him for it and I'm wary of him for it, same as before. He's still never wrong. The only slip in ten chapters is that he didn't ask about the boots, and he apologizes right away. I'm starting to want one actual flaw from him. The siren cutting off "Pace—" is a convenient interruption, and I clocked it. But I also ended up sitting in the heat that never got used, so I'll let it go.
 
-Then the campus cop's siren takes the end of her sentence. Cheeky, but I'll allow it. It's the third time a chapter has withheld the payoff, and I'm still itching for it. The cherry pits are what I'll remember, though. "We take nothing and leave nothing," and he puts his own pit next to hers so she isn't alone with it. That is the kindest correction I've ever read, and it sets up how she'll be easy to give things to.
+The cherry pits bothered me. "We take nothing and leave nothing" is gentle, but Vee still hears the "common" word, and he teaches her the rule the way he taught her the integral. He's good at it. It makes me wonder what he is teaching her and why. The flannel in the gym bag, the foam square on her heel, the silver-lake summit — it's all lovely, and I keep waiting for the machinery under it to show. The russet dress is the one I'm watching. She puts it back on the shelf and he says only "That sounds like a beautiful dress." I'd bet money it turns up on her bed, and I can't tell whether it's a gift or a leash.
 
-The russet dress is the one that makes my skin crawl. She says she wants it, puts it back on the shelf, and he says only "That sounds like a beautiful dress." I'm certain it shows up later, bought, wrapped, and perfect. It's a gift she can't refuse because she never asked for it. That's the jacket's "every yes freely given" again.
+The other thing is that Randi's "ravish" is in Vee's head the whole climb, and so is Randi's picture of the top of the mountain. Vee thinks she's choosing, and she's partly acting out a script she was handed over a smoothie. That's the jacket's "every yes was freely given" turning over. I'm also holding on to the white pickup, the same truck Brooke's crowd noticed behind Hahn. It's now outside her dorm with a campus cop behind it, and that could cost someone.
 
-I missed Randi. She isn't in this chapter, and Vee tells Cassie everything, so I assume Randi's lap debrief is next. It's going to wreck her. The hike section runs long, with a lot of trail and food. The summit view is lovely, and the sandwich is nice. I started skimming the middle, but I forgave it once the truck started.
+Friction: the Cassie recap at the end retells everything I just watched. It's sweet, and "Borrow real boots next time" is warm, but it's the book re-explaining itself. Randi is totally absent from the chapter, and I miss her. The lap scene where this gets reported is the thing I want.
+
+1 a.m. text: "She took her shirt off in his truck and he was too cold to touch her, and that's the sweetest, most frustrating thing I've read in a month."
 
 GATE 10 — Leave No Trace
 DECISION: CONTINUE
@@ -16,19 +18,17 @@ CAPTURE: 8
 NEXT: 9
 HEAT: 2
 ROMANCE: 3
-ALMOST-STOPPED: "The trees ran on and the grade ran on and her legs found the rhythm of it." The climb and trail description were more scenery than I needed.
-WHY: Vee making the first move and then abandoning it to warm him up is the turn in the bond I've been waiting for, and the cherry-pit kindness is exactly right. The siren cut is a little coy and the hike runs long. I badly want Randi's side of this day.
+ALMOST-STOPPED: none. The nearest was the Cassie recap at the end, which retells the hike I'd just read.
+WHY: Vee finally acts on her own want in the truck, with the mother's voice feeding the heat, and Pace shivering turns it tender and unfinished. The siren cut is a bit convenient, but I'm hungry now, and I want to see what Randi does with this report.
 
 LEDGER
-+ LOVE: Pace standing in the rain with his back to the truck, shivering, so Vee could change in privacy, and Vee stopping everything to warm his hand against her belly.
-+ LOVE: The cherry pits. He quietly set his own beside hers so she'd learn "leave no trace" without being shamed for it.
-+ LOVE: Vee knocking on the glass and calling him in, her mother's voice and her own heat becoming the same thing.
-+ SUSPICION: The russet silk dress she put back on the shelf will show up as a gift, because he listens for what she wants and files it.
-+ FEAR: Randi is going to hear all of this in Pace's lap, including the strip, and it's going to flatten her.
-+ WAITING: Randi's debrief of the hike and how Pace reports the truck, and whether he tells her the shirt part at all.
-+ GRUDGE: The siren cut-off again withholds the payoff, and the trail description is padded.
-~ W9.5 ANSWERED: The hike happened. Randi's debrief hasn't yet.
-~ W4.6 SHIFTED: The heat came back in daylight, with Vee as the one who wants it, but still interrupted.
-~ G9.3 SHIFTED: Cassie and Vee are warm again in the last scene, though Cassie still gets only the recap.
-~ S8.4 DEEPENED: Pace's right-hand rule, the gym bag, and his precise preparations make him look more rehearsed than I'd like.
-~ G8.6 SHIFTED: Heat returns, but another chapter ends without Randi.
++ LOVE: Vee in the truck, buttoning down while her mother's voice calls her a floozie, and her body saying yes anyway.
++ LOVE: Pace's shaking hand, and Vee stopping her own seduction to warm it against her belly.
++ SUSPICION: The russet dress Vee set back on the shelf will show up as a Pace or Randi gift, and it will feel like a leash.
++ SUSPICION: Vee's whole hike is running on Randi's "ravish" script, so her "I chose this" is partly a performance Randi handed her.
++ GRUDGE: The Cassie recap retells the hike I just read, which is the book explaining itself again.
++ WAITING: The white pickup and campus cop at the dorm may turn up in the sorority gossip, and Brooke may connect it.
++ WAITING: The first time Pace and Vee actually go behind a door, and Randi's lap-scene retelling.
+~ W5.5 SHIFTED: Vee and Pace almost went behind a door in the truck, and the interruption pushed it off again.
+~ F8.3 DEEPENED: Her first real yes to his body is already being collected by a plan she can't see, and the sweeter it gets, the worse the landing.
+~ S8.2 DEEPENED: The gym bag, the kit, the cherry rule, and the moleskin all point to a Pace who is more practiced and deliberate than the "nine words" and the humble shirt suggest.

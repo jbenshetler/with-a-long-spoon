@@ -1,0 +1,93 @@
+#chunk F ABCD
+A1 B1 same | Both say the wordless reunion fails to earn Vee’s reversal from requiring a label to accepting the relationship unnamed.
+A1 C2 same | Both say Chapter 52 evades the central naming question by interrupting Pace’s confession and presenting Vee as satisfied without clarifying her choice or its cost.
+A1 D1 same | Both object that the climax treats the unsaid word as resolution despite Pace’s Chapter 50 breakthrough and Vee’s earlier boundary.
+A2 B2 part-of A2<B2 | A2’s repeated unnamed weekends and brunches are a narrower portion of B2’s broader middle repetition of sex, care, appetite, and Randi’s investment.
+A2 C4 related | Both find the middle slowed by recurring domestic and brunch templates, but C4 isolates two structural templates while A2 focuses on the stalled naming question.
+A2 D2 same | Both say Chapters 36–43 repeatedly establish happy, attentive domesticity while Vee’s need for a name remains static.
+A2 D11 related | D11 identifies repeated prompting by friends within the same stretch whose stalled naming pressure A2 criticizes.
+A3 B2 related | Both criticize repetitive middle confession scenes, but B2 also covers the much broader sex-and-care weekend cycle.
+A3 C4 related | Both identify the repeated Vee–Randi confession/arousal pattern, but C4 focuses on the duplicated bathroom flights while A3 extends the pattern through Chapter 39.
+A3 D3 related | Both flag the Chapter 31/35 bathroom-retreat repetition, while each also scopes a different additional recurrence.
+A4 C5 part-of A4<C5 | A4’s dropped effect of the MIRA discovery on Vee and Randi is one half of C5’s combined chronology-and-isolated-payoff complaint.
+A4 D10 related | Both say the PPP/MIRA thread is dropped, but A4 wants consequences for Vee and Randi while D10 emphasizes the unfinished project and Cassie’s exclusion.
+A5 B5 same | Both say Vee and Cassie resume confidences without repairing or redefining the Chapter 32 friendship rupture.
+A5 D5 related | Both concern the unresolved hostility around Cassie and Randi, but D5 identifies contradictory trio history rather than the missing repair between Vee and Cassie.
+A5 D11 related | D11’s repeated love-question prompts help reduce Cassie to the cueing device criticized by A5, but do not themselves address the friendship rupture.
+A6 B1 related | Both question Vee’s return, but A6 objects that Randi scripts it while B1 objects that Vee’s changed need for a label is unearned.
+A6 C2 related | Both challenge Vee’s agency and compromise in the doorstep return, but C2 centers the aborted confession and its unregistered cost.
+A6 C3 related | Both concern Randi sending Vee back to Pace, but A6 faults Vee’s lack of ownership while C3 faults Randi’s unexplained motive.
+A6 D1 related | Both find the return insufficiently owned or resolved, but A6 focuses on Randi engineering it and D1 on the unsaid word.
+A7 B3 related | Both concern Pace’s delayed engagement with why he cannot say the word, but A7 faults his POV priorities while B3 faults the late Daphne explanation.
+A7 C6 related | Both say Pace’s earlier POV chapters fail to develop the obstruction behind his withheld declaration, though C6 specifically identifies missing Daphne setup.
+A7 D7 related | Both find Pace’s central withholding underdeveloped before Chapter 50, but A7 blames misplaced POV focus and D7 the compressed late backstory.
+A7 D14 related | Both criticize Chapter 37 for delaying Pace’s meaningful decision, but one targets its threesome emphasis and the other its workout detail.
+A8 B6 same | Both say the three post-rupture New Year chapters repeat isolation and longing while delaying renewed action and the reunion.
+A9 B7 related | Both concern Pace’s Chili’s explanation, but A9 faults its consequence-free correction of Vee while B7 faults the lack of earlier setup for his overload.
+A10 C8 related | Both find Pace’s life outside the house too thin to support the public/private stakes, but C8 specifically targets his missing academic world.
+B1 C2 same | Both say the ending presents Vee’s wordless return as satisfying without earning her abandoned boundary or acknowledging its cost.
+B1 D1 same | Both object that Vee returns without the word and is declared satisfied even though the story has not earned that reversal.
+B2 C4 same | Both say repeated Pace-weekend domesticity and Vee–Randi erotic confession scenes overextend the middle without enough irreversible escalation.
+B2 D2 part-of D2<B2 | D2’s stalled run of happy, unnamed domestic scenes is a narrower portion of B2’s wider repetition across Pace, Vee, and Randi.
+B2 D3 related | Both criticize recurring middle scene shapes, but D3 isolates the bathroom retreats and Randi’s sexual narration to Pace.
+B3 C6 same | Both say Daphne’s history arrives in Chapter 50 as a late explanatory summary without earlier seeds in Pace’s POV.
+B3 D7 same | Both identify the unprepared, compressed Daphne backstory as the belated explanation for Pace’s central withholding.
+B4 C5 part-of B4<C5 | B4’s chronology reversal and same-chapter project setup/payoff are the chronology portion of C5’s broader chronology-plus-dropped-thread complaint.
+B4 D5 related | Both object to Chapter 42’s date reversal, but D5 additionally identifies contradictory characterization of the trio.
+B6 C3 related | Both concern Randi’s Chapter 48 material during the post-rupture gap, but B6 faults its length while C3 faults its omission of her estrangement from Pace.
+B7 C8 related | Both expose thin preparation of Pace’s life and behavior outside his house, but one concerns sensory overload and the other his academic world.
+C1 D4 same | Both identify the incompatible versions of Pace’s response to Vee’s dress photo in Chapters 34 and 37.
+C1 D6 related | Both concern continuity around the induction dress and Pace’s travel, but C1 identifies contradictory text threads while D6 identifies missing and blurred chronology.
+C2 D1 same | Both say Pace’s Chapter 50 resolve vanishes after “Vee, I l—” and the ending wrongly treats the unsaid declaration as complete satisfaction.
+C3 D8 related | Both find Randi’s motivations between Chapters 41 and 51 underdeveloped, but one concerns her silence with Pace and the other sorority pressure.
+C4 D2 related | Both find Chapters 36–43 stalled by repeated domestic contentment, but C4 also covers the separate bathroom-retreat template.
+C4 D3 related | Both identify the duplicated bathroom-confession scenes, while each pairs that recurrence with a different second template.
+C5 D5 related | Both fault Chapter 42’s abrupt chronology break, but C5 pairs it with the isolated fraud reveal and D5 with contradictory trio history.
+C5 D10 related | Both say the PPP/MIRA material remains isolated after Chapter 42, but D10 focuses on the project’s practical non-completion and Cassie never learning.
+C6 D7 same | Both say Daphne is introduced too late and too summarily to carry the explanation for Pace’s volume-long refusal.
+C7 D8 related | Both find Randi’s late choices under-dramatized, but C7 attributes this broadly to sparse POV while D8 specifically identifies missing sorority-pressure groundwork.
+
+#chunk S ABCD
+AS1 BS1 same | Both praise the Chapter 27 dance lesson for embodying the relationship’s structure through lead, frame, resistance, and trust.
+AS1 BS8 part-of AS1<BS8 | The dance metaphor is one element of BS8’s broader symbolic system of material and embodied care.
+AS1 CS6 related | Both praise the dance lesson, but AS1 emphasizes its governing metaphor while CS6 emphasizes embodied grounding and setting.
+AS2 BS4 same | Both praise objects and domestic space for silently charting character and relationship changes.
+AS2 BS8 part-of AS2<BS8 | AS2’s characterization through clothing and domestic objects is one strand of BS8’s wider symbolic system.
+AS2 DS6 same | Both praise the shirt, drawer, shoes, and intimate keepsakes for carrying story meaning without dialogue.
+AS3 BS2 related | Both concern the triangle’s development across perspectives, but AS3 praises reframing scenes while BS2 praises sustained concealment and dramatic irony.
+AS3 BS7 related | Both use the late triangle chapters, but AS3 praises character-reframing revelations while BS7 praises their thematic counterpoint.
+AS3 CS1 related | Both praise perspective shifts that alter the reader’s understanding of the triangle, but CS1 specifically values dramatic irony.
+AS3 CS5 related | Both praise Chapters 39 and 48 for deepening Randi, while AS3 frames them as part of a three-character structural balance.
+AS3 DS1 related | Both value rotating perspectives for reframing the triangle, but DS1 praises withheld knowledge rather than each principal’s defining scene.
+AS3 DS4 related | Both praise the New Year material, but AS3 values its character reframing while DS4 values the two women’s counterpoint and mutual misreading.
+AS5 CS3 part-of AS5<CS3 | AS5 covers the late cracker-to-confrontation build contained within CS3’s broader naming-crisis escalation.
+AS5 DS3 same | Both praise the tightly staged progression from the cracker speech through Chili’s and the shirt to the Chapter 47 confrontation.
+BS1 BS8 part-of BS1<BS8 | The dance’s relationship symbolism is one component of BS8’s book-wide system of dance, clothing, food, heat, and touch.
+BS1 CS6 related | Both praise the opening dance scene, but BS1 emphasizes relationship structure and stakes while CS6 emphasizes concrete physical grounding.
+BS2 CS1 part-of BS2<CS1 | The concealed triangle is a sustained instance of CS1’s broader dramatic irony across all three viewpoints.
+BS2 CS5 related | Both praise the triangle’s continuation into Book Three, but BS2 emphasizes controlled concealment while CS5 emphasizes Randi’s complexity and the hook.
+BS2 DS1 part-of BS2<DS1 | The concealed Randi–Pace–Vee thread is one major use of DS1’s broader rotating-POV and withheld-knowledge design.
+BS2 DS7 part-of DS7<BS2 | The final kiss and ultimatum are the hook produced by BS2’s broader volume-long escalation of the concealed triangle.
+BS3 CS2 part-of BS3<CS2 | BS3’s consent- and choice-driven erotic discovery is a focused portion of CS2’s broader praise for every sensual scene advancing character and stakes.
+BS3 DS2 part-of DS2<BS3 | Vee’s incremental movement from bodily shame to chosen exposure is one specific arc within BS3’s consent-based erotic discovery.
+BS4 BS8 part-of BS4<BS8 | The domestic objects and spaces are one subsystem within BS8’s broader network of material symbols.
+BS4 CS3 related | Both use domestic details such as Pace’s shirt to carry the rupture, but BS4 praises the object arc while CS3 praises confrontation pacing.
+BS4 DS6 same | Both praise the shirt, drawer, heels, and intimate objects for carrying relationship developments without exposition.
+BS5 CS5 related | Both culminate in the Chapter 51 Randi–Vee material, but BS5 praises the gradual intimacy while CS5 praises Randi’s deepening and the series hook.
+BS5 DS7 related | The final kiss appears in both, but BS5 praises its long preparation while DS7 praises its function in the ending hook.
+BS6 CS4 part-of CS4<BS6 | Cassie’s moral and structural role is one detailed example of BS6’s broader praise for the secondary cast.
+BS6 CS5 related | Both value Brooke’s institutional pressure in Chapter 51, but BS6 praises secondary-cast function while CS5 praises its effect on Randi and the series.
+BS6 DS7 related | Brooke’s ultimatum supplies both social pressure and the final hook, but the two findings praise those distinct functions.
+BS7 CS1 related | Both praise New Year misunderstandings, but BS7 emphasizes thematic comparison while CS1 emphasizes reader-ahead dramatic irony.
+BS7 CS5 related | Both use Randi’s Gstaad chapter to deepen the late-book triangle, but BS7 praises triptych counterpoint while CS5 praises Randi’s complexity.
+BS7 DS4 part-of DS4<BS7 | The two women’s mutually misread New Year chapters form the narrower counterpoint inside BS7’s three-part comparison.
+BS7 DS5 related | Pace’s physical grief belongs to BS7’s New Year triptych, but DS5 praises the grief’s embodiment rather than the triptych’s thematic comparison.
+BS8 CS3 related | Both value domestic details as dramatic machinery, but BS8 praises a book-wide symbolic system while CS3 praises their role in escalating the naming crisis.
+BS8 DS6 part-of DS6<BS8 | DS6’s recurring objects are a narrower strand of BS8’s broader material-symbolic system.
+CS1 DS1 same | Both praise rotating viewpoints and withheld knowledge for keeping readers ahead of the characters and generating suspense.
+CS1 DS4 part-of DS4<CS1 | The two New Year chapters are one concentrated instance of CS1’s broader cross-perspective dramatic irony.
+CS2 DS2 part-of DS2<CS2 | Vee’s body-shame-to-chosen-exposure arc is one character-development payoff within CS2’s broader integrated sensual storytelling.
+CS3 DS3 part-of DS3<CS3 | DS3 covers the Chapter 44–47 culmination of CS3’s longer naming-crisis escalation beginning in November.
+CS5 DS4 related | Both praise Randi’s New Year chapter, but CS5 values her increased complexity while DS4 values the paired chapters’ counterpoint.
+CS5 DS7 part-of DS7<CS5 | The final kiss and Brooke ultimatum constitute the series hook within CS5’s broader praise for Randi’s second-half development.
+CS6 DS5 related | Both praise the Chapter 50 diner material, but CS6 emphasizes concrete setting and texture while DS5 emphasizes Pace’s embodied grief.

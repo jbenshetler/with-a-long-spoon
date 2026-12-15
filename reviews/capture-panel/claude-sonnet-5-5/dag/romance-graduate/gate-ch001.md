@@ -1,30 +1,31 @@
-*capture-dag-v3-grounded · gate ch001 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 4311f1ac0542 · dated · memory grounded: facts none · history none · ledger no seed f9519cff5c66 · 2026-11-29*
+*capture-dag-v3-grounded · gate ch001 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha b441d6f23332 · dated · memory grounded: facts none · history none · ledger no seed f9519cff5c66 · 2026-12-14*
 
-Ha. The jacket sold me Vee, and the first chapter is Randi, facedown and begging. Then I got to "There you are, Randi" and understood the structure. Everything on that bench is what Pace will later get told in detail, and I'm already dreading it. The book has put the controlling woman where I expected the ingenue, and that was a good trick.
+Okay, that's the opener I've been wanting for about two years.
 
-The heat is real. The apple game is the best of it, because it's foreplay built out of appetite, and the hands that keep turning back before they arrive made me squirm. Then the bench. I liked that the explicitness never turns clinical. The check-ins, the "Tell me your word," and the wait for the *please* that isn't the waiter-voice *please* all sit inside the sex instead of interrupting it. The line about her "social vocabulary" failing her gets me. It's hot because it's about someone losing her script.
+The first thing it did was fool me. I read the whole kitchen scene and the bench with "he" and "her" and the jacket in my head, and I assumed the "she" was Vee. Then "There you are, Randi" landed and I actually said "oh" out loud. I'd been braced for the wrong girl. The book put the heroine's best friend on the bench first, the woman who's supposedly steering everyone. It also made me read her as the hunted one before I'd worked out she's the hunter, or the plan-maker at least. That's smart, and I'm suspicious of how much of the whole plan is built on her.
 
-What lands hardest is everything after. The cap pressed under her thumbnail, the flinch at "You're beautiful," and the bathroom lock turning, which she's never done before. Then the mirror scene, where she decides the real one goes back behind the face "quiet as a deadbolt going over." The hum "the size of a key turning in a lock" is the chapter's best line. Pace is a lovely man and completely wrong about what happened. He thinks he fed her hunger, and she thinks she was ambushed. Nobody lied, and that's what I think the jacket means by "every yes was freely given."
+The heat is real. The apple slices, the hands going up her ribs and turning back, the "no, not yet" that gets her to the begging, and the check-ins he does without breaking the spell. He stops and asks "tell me your word" and "hands and shoulders?", and it reads as a man paying attention. It isn't a rule he's reciting. Nobody's fading to black. The specifics are there: the blue toenails, the heels he leaves on until late, the cap edge pressed under her thumbnail afterward. That last detail killed me. She drinks the water and hurts herself quietly while he's smiling at his own thoughtfulness.
 
-Some of it grated. The mirror section explains its own subtext in a few places ("Nothing ever happened to her. That was what the face was for"). I got it already. A few tics repeat: "the small," "the sound she made." It's also long on the choreography. But the writing is better than most of what's on my Kindle.
+The bathroom scene is why I'm staying. The lock turning, the mirror, the smile going back on, "he could have the face." It's a woman getting the best night of her life and deciding to never let it happen again, and it's written like a deadbolt closing. I also love that he's sitting on the bed feeling quietly proud, thinking he "answered her hunger," while she's behind a locked door putting herself away. He means well and he's completely wrong about what just happened. That's the "every yes was freely given, that was the problem" line from the jacket, and it's already working.
 
-I want to know what Randi does with that decision. I also want Vee, who hasn't appeared yet, to walk in.
+Some friction. The chapter over-explains Randi in the mirror: "nothing ever happened to her, that was what the face was for." I got it two paragraphs earlier from the flinch at "you're beautiful," and that flinch was better. Pace is a little too good, a little too much "he let her have it." I could have used one flaw or one wrong move from him. The Daphne aside is a throat-clear, though it does set up the closed-door thing. The middle also has a lot of "he hit her, he soothed her, he hit her" that went by fast for me.
+
+Still, the ending is the real hook. The hum "the size of a key turning in a lock," and a bench waiting to be a table again. I want Vee now. I want to see what Randi does with her face and what she does with Pace. I'd text a friend: "it's a sex scene that ends as a horror story and I'm in."
 
 GATE 1 — The Bench
 DECISION: CONTINUE
 CAPTURE: 8
-NEXT: 8
+NEXT: 9
 HEAT: 3
 ROMANCE: 2
-ALMOST-STOPPED: "He had told her, when she toured the house, that he had built the furniture. She had not really heard it." That's the stretch of slow inventory in the kitchen and the bench-reading, before the apple game starts working.
-WHY: Explicit, patient and psychologically sharp. The bathroom scene turned a hot scene into a wound, and I'm hooked by the gap between what Pace believes happened and what Randi decided. A few spots over-explain the subtext, but not enough to cost it.
+ALMOST-STOPPED: none. The closest was the mirror monologue: "Nothing ever happened to her. That was what the face was for."
+WHY: It's explicit, well written, and it turns into something unsettling once the door locks. The bathroom scene and the hidden-self ending hooked me hard, and I need to see how Vee fits in.
 
 LEDGER
-+ FEAR: Randi has sealed the real self back behind the face and will use Pace and Vee to stay hidden instead of being seen
-+ FEAR: Pace is warmly, confidently wrong about what that night meant, and it will blow up on him
-+ LOVE: The apple scene, and the key-in-a-lock hum in Randi's ribs
-+ LOVE: Pace's care: the water bottle, the blanket, and not knocking on the bathroom door
-+ SUSPICION: Randi's flinch at "beautiful" and the lock point to a hurt older than the sorority (the mother, the food rules)
-+ SUSPICION: Daphne, the door Pace once forced, will matter later
-+ WAITING: Vee's entrance, and how Randi steers her toward Pace
-+ WAITING: Randi telling Pace "everything" later, and what she leaves out
++ FEAR: Randi has just sealed off the real self Pace found, and everything she does with him and Vee from here is performance over a locked door.
++ LOVE: The bathroom scene and the thumbnail pressed under the bottle cap. Randi's hurt is written so precisely.
++ SUSPICION: Pace is sincerely tender and sincerely wrong about what he did to her. His good intentions are going to cause the damage.
++ SUSPICION: Randi will use Vee as a way to stay close to Pace without being seen by him again.
++ GRUDGE: The mirror monologue explains her interior more than it needed to, and Pace is almost too gentle to feel flawed.
++ WAITING: Vee's entrance, and how the plan on the jacket starts to take shape.
++ WAITING: The next time Pace takes Randi to the bench, and whether she can keep the face on.

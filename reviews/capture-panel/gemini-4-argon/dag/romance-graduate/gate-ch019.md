@@ -1,40 +1,46 @@
-*capture-dag-v3-grounded · gate ch019 · gemini-4-argon · romance-graduate · prompt-sha f302bdd10d12 · prose-sha bcc74f83552e · dated · memory grounded: facts ck-ch010@consensus (audited, 1 non-fact sentence(s) dropped, 1 trimmed) + raw ch011..ch018 · history ch001..ch018 · ledger no seed 1451832d3c5a · 2026-11-28*
+*capture-dag-v3-grounded · gate ch019 · gemini-4-argon · romance-graduate · prompt-sha f302bdd10d12 · prose-sha e079d283ee55 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 1 trimmed) + raw ch011..ch018 · history ch001..ch018 · ledger no seed 7ee654d77182 · 2026-12-14*
 
 REACTION
 
-*"He did not know what he had done. He looked for it, back through the evening from the gravel forward, and it was not there."*
+Oh, my chest hurts. My chest actually physically hurts reading this.
 
-Oh, my God. My chest feels like there is a cinderblock sitting on it. This four-page chapter just gutted me from one end to the other, and every single object in that kitchen—the small apple bowl, the spoon drawing a single line across the top of the cream sauce, the wine bottle she grabs by the neck to pour for herself, the plate he puts over her untouched bowl at the end—felt heavier than a physical blow.
+Look at the tragic, devastating comedy of errors happening across that little kitchen table, because WE know every single thing that happened at brunch in Chapter 18, and Pace knows *none* of it!
 
-Let's start with what happened at that table, because we just watched the exact fallout of Chapter 18 (*Fed*) collide head-on with Pace's total, tragic blindness.
-Remember at brunch this morning in Chapter 18, Vee told Randi:
-*"And I sat at his table in his sheet and finally drank it, and watched him finish making our dinner. The oil going in the pan and starting to tick, the window black behind him, near midnight, neither of us saying a word and nothing missing. I don't think I've ever felt anything better in my life."*
-And now Randi shows up at Pace's house that same Sunday night—an hour late! (Though notice: she *did* put her bag on the chair by the door tonight! She came planning to stay, to reclaim her place after leaving twice in a row!). And she walks into the kitchen, the exact room where Vee sat wrapped in his bedsheet at midnight on Friday, and sees that Pace has been cooking a chicken-and-cream stew since three o'clock, with homemade bread cooling on the board!
-And look at her reaction: *"You cooked." A beat. "You shouldn't have."*
-Why? First, because it's cream and potatoes and bread—everything Randi's food-policed body will never allow her to eat! Look at how he serves it to her in "the small one, the one he sliced her apples into" (hence the chapter title, *Portion*—both the tiny portion of food she's allotted/allows herself, AND the shrinking portion of Pace she is getting now!). She draws her spoon just across the very surface of the white sauce—another devastating spoon image in *With a Long Spoon*!—sets the spoon down, and gives him her fake, polite waiter/sorority voice: *"It's wonderful."* Even Pace clocks that immediately! *"She did not say things like that to him. She said them to waiters, to girls in her house on the phone, to Vee, he would have bet, all day long."*
-Second: because Friday night Pace cooked fra diavolo for Vee after sex and Vee ate until she was full at that exact table! And when Randi tests him by saying *"She told me about Friday,"* what does Pace's face do?!
-*"It went through him and came up in his face before he could do anything about it, and he did not try... He was glad all the way down."*
+Let's trace why Randi showed up an hour late, refused to eat a single bite of his chicken and potato stew, pressed the wine glass rim under her thumbnail, and said *"How long are you going to take?"*:
+1. At brunch this morning, Vee told Randi the story of Friday night: *"And I sat at his table in his sheet and finally drank it, and watched him finish making our dinner... near midnight, neither of us saying a word and nothing missing."*
+2. And so tonight, Randi actually brings her overnight bag again (it's back on the chair by the door!) to stay the night and reclaim her place in his house... and she walks into the kitchen and finds that *Pace has already cooked a big heavy pot of chicken, potatoes, cream, and bread for them!* In Chapter 11 he asked to cook for her and she walked out; on Friday night he cooked for Vee at midnight; and tonight he spent since 3 p.m. cooking for Randi, putting out her little apple-slice bowl — except Randi doesn't eat carbs/cream stew (*"You cooked. You shouldn't have"* / *"It's wonderful"* in the fake voice she uses on waiters and sorority sisters!). And when she asks for a wedge of cheese instead, she has to sit there eating plain cheese while watching him eat the domestic dinner he made!
+3. AND THEN: Look at what detonates her!
+She says: *"She told me about Friday."*
+Wait: why did she drop that on the table and wait? Because at brunch, Vee *left out the entire middle*! Vee refused to tell Randi what they did in bed — Vee only gave Randi the midnight cooking in the sheet and the fact that the black walnut bench was still covered as an "ungainly table"!
+And how does Pace react when Randi says *"She told me about Friday"*?!
+*"It went through him and came up in his face before he could do anything about it, and he did not try... He was glad all the way down. Randi watched him be glad. She had the rim of her glass in under her thumbnail, pressing, and she held it there until she set the glass down."*
+Oh my GOD. Pace thinks Vee told Randi all about Friday, and his whole face lights up with this pure, unguarded joy just thinking about Vee being happy! And meanwhile Randi is sitting across from him pressing the glass rim into her nail bed because:
+a) She realizes Pace is completely, radiantly in love with Vee!
+b) He *didn't* ask what Vee said (*"He did not ask what Vee had said. That was Vee's"*), AND he isn't offering to tell Randi a single detail of Friday night himself!
+c) And he kept the bench covered on Friday night! Vee got gentle, unhurried, clockless tenderness and midnight pasta in a bedsheet while the bench stayed an "ungainly table"!
 
-And Randi watches him be glad—not aroused, not performative, just genuinely, radiantly *glad* all the way down that Vee is happy—and *Randi sets the rim of her wineglass under her thumbnail and presses*!
-WAIT A SECOND. In Chapter 15, Vee saw Randi press the rim of her water glass under her thumbnail at Sunday lunch and didn't know what it meant. Here, *Pace* is sitting right across the small kitchen table from her while she has the rim of her glass jammed under her thumbnail—her Chapter 1 self-harm tell!—and he notices it as a physical detail without ever knowing what she did in his bathroom mirror in Chapter 1!
-
-And then the fight. My God, the dialogue here is so spare and so lethal:
-*"'She's not ready.' The words came back at him flat, with nothing on them, and he had never heard her voice do that. 'Or you're not.' / 'I want her to get there on her own.' / 'On her own.' A small nod, as if he had confirmed something. 'With you.' / 'That's how it works.' / 'That's how it works for you.'"*
-Randi is telling him the exact truth of what she sees: that Pace has Vee to himself getting cozy domestic weekends and making her dresses and cooking her midnight pasta while taking his sweet time bringing Randi into the picture! (Wait—why did Randi say *"You've got her Friday to Sunday... You've got her all weekend, every weekend"*?! Vee left Saturday morning! Did Vee let Randi think at brunch that she was there longer, or is Randi exaggerating in her jealousy because Friday night to Saturday morning + Sunday brunch feels like Vee took up the whole weekend?!)
-AND LOOK AT PACE'S BRAIN WHEN RANDI SAYS *"It's selfish, Pace"*:
+And so Randi finally stops playing the purring bedroom game and says it flat out across the table:
+*"You've got her Friday to Sunday... You've got her all weekend, every weekend, and you're in no hurry, and I can't think why you would be... It's selfish, Pace."*
+AND PACE STILL MISREADS WHAT SHE'S ACCUSING HIM OF!
+Look at his internal monologue when she calls him selfish:
 *"She wanted Vee as much as he did. He had felt it in her, on his couch and in his bed, a want too big for her face, and I want us, torn out of her. They had picked Vee together, and Friday had happened without her. He could see why that would sting."*
-HE STILL THINKS SHE'S JUST IMPATIENT FOR HER TURN WITH VEE!
-He has built an entire fortified cathedral of misinterpretation out of Chapter 6 (*"a want too big for her face"*) and Chapter 11 (*"I want us"*), so even when Randi is staring at him with level, sharp blue eyes and accusing him of keeping Vee for himself, he thinks she's mad that he's taking too long to deliver Vee into their threesome! He has *zero* idea that Randi is watching him fall in love with the girl she brought in as a shield, or that his radiant, unguarded joy at Vee's happiness just gutted her!
+HE STILL THINKS IT'S JUST THAT RANDI IS IMPATIENT FOR HER TURN WITH VEE!!
+I want to scream! Yes, Randi wants Vee, yes, Randi wants to be the woman Vee remembers when she's eighty — *and* Randi is watching her boyfriend fall head over heels into a real, private, two-person romance with the girl they picked while keeping all the best parts ("That was Vee's") for himself! Look at her line:
+*"'I want her to get there on her own.' 'On her own.' A small nod, as if he had confirmed something. 'With you.' 'That's how it works.' 'That's how it works for you.'"*
+Randi sees it clear as day! She sees that Pace's method — "She chooses it, Randi. Every step of it. Or it isn't anything" — means Pace gets weeks of private, worshipful, one-on-one courtship with Vee while Randi is reduced to waiting on the sidelines, getting fed less and less at night!
 
-And when he snaps *"How do I get her from where she is to us, on your schedule? ... She chooses it, Randi. Every step of it. Or it isn't anything"*—look at what Randi does:
-1) She grabs the wine bottle by the neck and pours her own full glass (when he has poured every glass she ever drank in his house).
-2) She eats *the entire bowl of dressed salad*, right down to the heavy, dressing-soaked leaves at the bottom! For Randi, angrily eating all the oil-dressed leaves at the bottom of the salad bowl with a second full glass of wine is practically a binge!
-3) And then she marches into the bedroom and uses his body like a piece of gym equipment to get herself off—no teasing, no eye contact, eyes shut, hair over her face, *no "Tell me"* for the first time ever! *"After a while he understood it was not going to, and that whatever this was, it was not for him, and he gave it to her anyway."*
-And then she rolls herself up in the cashmere blanket with her back turned to him! She stayed the night, technically—her bag is on the chair—but she has never been further away from him.
+And the way she pours her own second glass of wine by the neck of the bottle (*"He had poured every glass she had drunk in this house. He watched her hand do it and it went in somewhere and stayed"*), and then goes into the bedroom and fucks him without the inch-by-inch eye contact, without opening her eyes, and *without asking "Tell me"*!
+Why didn't she say *"Tell me"* tonight?!
+Because in Chapter 16, when she said *"Tell me,"* he withheld Saturday afternoon from her and gave her a four-word brush-off (*"She said yes to the dress"*). And tonight at the table, when she baited him with *"She told me about Friday,"* he just smiled to himself and kept Friday locked in his chest! Her pride will not let her beg him for stories he's hoarding for Vee, and she doesn't want to hear his voice go tender over a night where he didn't even uncover the bench!
 
-And that ending. Pace standing in his doorway listening to her breathing, and still—*still!*—because of his Daphne rule about never pushing past a closed door (*"And she was proud. If he asked, she would have to say it or refuse to, and either one would be worse for her than the quiet. So he did not ask. He did not put his hand in her hair"*), he lets the silence stand! He goes out to the kitchen, stares at the skin formed over the cream sauce in her little apple bowl with the single line of the spoon through it, genuinely bewildered about what he did wrong, and *covers her untouched bowl with a plate and puts it in the refrigerator for her*—as if she is ever going to eat cold cream stew in the morning!
+And THEN, when she rolls herself up in the cashmere blanket with her back to him — the first time she's ever stayed the night and turned her back on him — what does Pace do?!
+He does the Daphne thing again!!
+*"If he asked, she would have to say it or refuse to, and either one would be worse for her than the quiet. So he did not ask. He did not put his hand in her hair."*
+Just like in Chapter 1 outside the locked bathroom door! Every single time Randi is actually dying inside and needs him to push past her pride or see that she's terrified of losing him, his sacred rule of "respecting her door / not forcing a person before they choose it" makes him leave her completely alone in the dark!
 
-Wait—one more thing! At brunch this morning in Chapter 18, Vee described the "ungainly" black-walnut table in Pace's bedroom, and Randi slammed her hand on the cloth and bolted to the bathroom. Tonight, Randi didn't say a single word to Pace about Vee noticing the bench! Why?! Because she's holding that card to her chest now!
+And that final image in the kitchen — Depeche Mode's *Violator* having played earlier ("Enjoy the Silence" / "Policy of Truth"?!), the skin formed over the untouched bowl of stew with the single line of her spoon through the top, him not knowing what he did wrong, and covering her small *Portion* (hello, chapter title!) with a plate to put in the fridge *for her*... I am devastated for both of them.
+
+Wait — how is Randi going to react to *"She chooses it, Randi. Every step of it"*?! If Pace refuses to hurry Vee along on Randi's schedule, is Randi about to take matters into her own hands with Vee?! She already kissed Vee longer at the curb today and dropped the *"Leos never do anything in twos if they can do it in threes"* line!
 
 GATE 19 — Portion
 DECISION: CONTINUE
@@ -43,10 +49,14 @@ NEXT: 10
 HEAT: 2
 ROMANCE: 1
 ALMOST-STOPPED: none
-WHY: Watching Pace's genuine, unguarded joy over Vee's Friday happiness collide with Randi's silent devastation—the wineglass rim under her thumbnail, the single line drawn through the cream stew she won't eat, the silent eyes-shut sex without a single "tell me"—was a masterclass in dramatic irony. And Pace covering her untouched bowl with a plate for the fridge because he still has no idea what he did wrong broke my heart.
+WHY: The dramatic irony in this kitchen is almost unbearable: watching Randi use her polite "waiter voice" on Pace's stew, press her thumbnail into her wine glass when his face lights up over Vee's Friday, pour her own wine for the first time, and ride him with her eyes shut and no *"Tell me"* while Pace genuinely cannot figure out what he did wrong.
 
 LEDGER
-~ F1.2 DEEPENED: Even when Randi accuses him to his face ("Or you're not [ready]... With you... It's selfish, Pace"), rides him in silence with her eyes shut and no "tell me," and turns her back to him in bed, Pace's "Daphne" boundary rule keeps him from asking or touching her hair, leaving him bewildered in the kitchen with no idea what he did wrong.
-+ LOVE: The devastating kitchen symbolism of *Portion*—Pace serving Randi's cream stew in the small apple bowl, Randi drawing her spoon once across the top and calling it "wonderful" in her fake waiter-voice, grabbing the wine bottle by the neck to pour her own glass, and Pace putting a plate over her congealed, untouched bowl in the fridge at the end.
-+ LOVE: The callback to Randi's self-harm tell—pressing the rim of her wineglass under her thumbnail right across the table from Pace while watching his face light up with genuine gladness that Vee was happy on Friday.
-+ SUSPICION: Randi deliberately withheld from Pace that Vee noticed the "ungainly" black-walnut table/bench in his bedroom—she is now keeping secrets from him about Vee just like he's keeping them from her.
++ LOVE: The devastating detail of Randi telling Pace his stew is "wonderful" in the polite voice she uses for waiters and sorority sisters, after drawing her spoon across the top of the sauce without eating a bite.
++ LOVE: The power shift of Randi grabbing the wine bottle by the neck and pouring her own full glass ("He had poured every glass she had drunk in this house. He watched her hand do it and it went in somewhere and stayed").
++ LOVE: The silence in the bedroom where *"Tell me"* always went — Randi riding him fast with her eyes shut and refusing to ask for the Friday story after he hoarded Saturday from her and smiled to himself at the table.
++ LOVE: That heartbreaking final image of Pace standing in the kitchen looking back through the evening for what he did wrong and not finding it, then covering her untouched small bowl with a plate and putting it in the fridge "for her."
++ SUSPICION: Now that Pace has flatly refused to rush Vee ("How do I get her from where she is to us, on your schedule? / She chooses it, Randi"), Randi is going to stop waiting on Pace's timetable and escalate things with Vee herself.
+~ F3.4 DEEPENED: Even when Randi looks him dead in the eye across her untouched bowl and says *"You've got her all weekend, every weekend, and you're in no hurry... It's selfish, Pace,"* Pace STILL thinks she's only upset because she wants her turn with Vee ("She wanted Vee as much as he did... and Friday had happened without her"), completely missing that Randi is watching him fall in love and replace her.
+~ F6.4 DEEPENED: Pace doesn't even ask Randi what Vee told her at brunch ("That was Vee's"), and when Randi says *"She told me about Friday,"* he just lights up with private joy right in front of Randi — which is what makes Randi press the glass rim into her thumbnail and refuse to say *"Tell me"* in bed.
+~ W17.4 ANSWERED: We got the Sunday night confrontation between Randi and Pace — except Pace never even mentioned the green panties or Friday night's details, and Randi refused to ask *"Tell me"* in bed!

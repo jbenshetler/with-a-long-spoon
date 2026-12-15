@@ -1,38 +1,59 @@
-*capture-dag-v3-grounded · gate ch034 · gemini-4-argon · romance-graduate · prompt-sha f302bdd10d12 · prose-sha e921d1a09641 · dated · memory grounded: facts ck-ch020@consensus (audited, 2 non-fact sentence(s) dropped, 1 trimmed) (stale) + raw ch021..ch029 · history ch001..ch029 · ledger no seed 701dedf9f685 · 2026-11-06*
+*capture-dag-v3-grounded · gate ch034 · gemini-4-argon · romance-graduate · prompt-sha f302bdd10d12 · prose-sha f36f1d62f78c · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch033 · history ch001..ch033 · ledger no seed c46fcae9bbb4 · 2026-12-14*
 
 REACTION
 
-Wait—THAT'S IT?! No, I mean it in the best possible way: what a breath-catching, incandescent jewel of a chapter! Not a single hand gets laid on either of them in these three pages, and yet the erotic charge of Vee walking down that hallway twice had my heart hammering in my ribs.
+WAIT. STOP THE CAR.
 
-Look at how far this girl has come since Chapter 4 when she sat in Chi Latte clutching her cardigan closed, or even Chapter 14 when she stood on the riser with her eyes squeezed shut while her mother's voice called her a *stripper*! Tonight, it's Halloween out in the woods, and she hasn't packed an overnight bag—wait, she told herself she wasn't planning to stay the night, and yet before she drove out on Friday she dumped all her books and pens out of her backpack to pack her makeup and laid the burgundy dress across her back seat! Because deep down she knew!
+SHE JUST QUOTED RANDI'S TEXT BACK TO HIM OUT LOUD!
+> *"The way this dress hugs my tits" — she gave her shoulders a shake and felt all of it move inside the silk — "does it still make you wish you were a dress?"*
+> *His face went still in a way she had never seen on it, a man who'd written that alone in the dark with her picture in one hand, hearing it said back to him in the lamplight, and not knowing where to put it, and she laughed, she'd made him shy, and was gone back down the hall before he could say a word.*
 
-And I love that the impulse starts from her watching Pace's back at the kitchen sink and thinking about everything his hands have made: the dinner, the table, the chair holding her, and the dress out in the cold dark car that crossed a stage for a roomful of strangers while its maker was three thousand miles away in Berkeley. Even when she steps out of the dress in the bathroom for Costume Two, look at how she treats it: *"hung it — properly, seams squared on the hanger, a thing somebody's hands were in."* Compare that to Randi in Chapter 13 looking at his white-oak furniture and moving on because there wasn't a label she knew!
+MY JAW IS ON THE FLOOR.
+Look at the double vision in that single paragraph!
+Vee looks at Pace's frozen face and thinks: *Aw, I made him shy! He wrote that dirty text alone in the dark with my picture in one hand, and now he's embarrassed hearing it said back to him in the lamplight, so I won't make him look at my phone or talk about it again!*
+And what is ACTUALLY happening behind Pace's frozen face?!
+Pace has NEVER HEARD THOSE WORDS BEFORE IN HIS LIFE!
+Wait—or even worse: remember Chapter 26 (*Nachtmusik*)?! Before Pace fell asleep on Wednesday night, he opened a text box to Vee, typed *"You look extraordinary in that dress. The way it fits your breasts—"* and then deleted it because *"It wasn't him"* and set the phone face-down on the charger! And then while he was asleep, Randi unlocked his phone with Vee's birthday, saw what he'd been looking at, and sent: *"The way that dress hugs your tits makes me wish I was a dress"*—and deleted the whole exchange from his phone!
+So when Vee stands at the mouth of the hallway, shakes her shoulders inside the burgundy silk, and says *"The way this dress hugs my tits — does it still make you wish you were a dress?"*, Pace just realized inside a single heartbeat that:
+1) Vee got a text from his phone on Wednesday night that he didn't send and that isn't in his message thread!
+2) The text started from the exact thought he deleted (*The way that dress fits your breasts* -> *The way that dress hugs your tits*), OR it sounds unmistakably like *Randi*!
+3) Randi was the only person in his house on Wednesday night while he was asleep—which means Randi knows his new passcode (Vee's birthday!), went into his phone while he slept, looked at the induction photo he explicitly refused to show her in the car (*"It's hers. She sent it to me"*), texted Vee pretending to be him, and deleted the evidence!
 
-Then there is the sheer, delicious power of Vee directing the room:
-*"Get your wine and go to the den. Wait for me in the recliner."*
-And when she comes out in the dress and Pace starts to rise out of the chair, *"she put out one hand, flat, and he sat back down."* That flat hand stopping him in his tracks! And then giving him the exact long-strided walk she gave the induction ceremony—the slit parting all the way to her bare hip—while he has to physically put his own hand away so he doesn't touch her before she's done!
+AND BECAUSE VEE MISREADS HIS SHOCK AS SHYNESS AND RUNS DOWN THE HALL LAUGHING—and decides in the bathroom *"If she made him look at it he might never write another. She would keep it, then, and not make him"*—she doesn't show him the phone, and when she walks back out naked in the four-inch heels, Pace swallows the shock and stays completely present for her!
+Look at the chapter title: **Made-Up**!
+1) Vee is "made-up" in her full induction makeup for him.
+2) Vee and Pace have "made up" from their Thursday fight.
+3) The text she just quoted to him was *made-up*—faked by Randi on his phone!
 
-AND THEN COSTUME TWO.
-Wait—do you remember Chapter 24 in Randi's bedroom, when Vee looked in Randi's closet and giggled: *"I was picturing it. Me, in here, in nothing but your shoes"*? And Randi laughed and called her *"my very own shoe whore"*!
-And then last night in Chapter 29, Pace told her: *"All of it. Leave the shoes."*
-And now, on Halloween night, Vee takes that exact image—four-inch boutique heels (the ones Randi knelt to buckle onto her feet!) and nothing else, plus her full face of makeup ("Made-Up"!)—and walks ten steps down the warm hallway into the circle of lamplight that Pace clicked one notch brighter for her!
-*"'And this is what I had on under it,' she said."*
-And her hip cocking out on its own before she even knows she's doing it! Look at the closing line of this chapter:
-*"She stood in his light and let him look, and the blush went down and down, and she did not cover one inch of it."*
-No mother's voice. No *floozie*. No *stripper*. Just a blush going all the way down her bare body in the lamplight while she lets him look and doesn't cover a single inch.
+And can we talk about how breathtaking the rest of this Halloween night scene is?!
+First of all, Vee realizing on Friday before she even drove over that Pace—the man who made the dress with his own hands—was the only person who didn't get to see her wear it with the four-inch black strappy heels! Even while she was telling herself she wasn't planning to stay the night (no overnight bag!), she secretly packed the dress in its garment bag and dumped her textbooks out of her backpack to bring her makeup so she could give him the debut he missed!
+Second, watching her take command of the room:
+> *"You have to pick which costume you like better." She was already at the front door. "Get your wine and go to the den. Wait for me in the recliner."*
+And when he starts to stand up out of the recliner at the sight of her in the gown, she puts out one flat hand and *makes him sit back down*! Look at how far Vee has come since Chapter 8 and Chapter 14! She isn't just surrendering to Pace anymore; she is directing the show, putting him in the chair, giving him the slow closed-slit walk first and then the long, hip-flashing induction stride across the den while he sits there with his hand coming partway up and having to put it away again!
 
-I am grinning like an idiot, and at the same time I am terrified because it is Saturday night—they have now been together in this house from Friday at 3 p.m. through Saturday night—and Sunday (or Monday stats!) is coming right behind it. Give me the next chapter immediately!
+Wait—and remember what is STILL inside the bodice of that burgundy silk dress while she shakes her shoulders and says Randi's line about how the dress hugs her tits?!
+Randi's cum-streaked strip of burgundy silk from Chapter 20! So Vee is standing in Pace's lamplight wearing Pace's dress, with Randi's silk pressed against her bare breasts, wearing the four-inch heels Randi bought her, quoting the text Randi sent her from Pace's phone!
 
-GATE 30 — Made-Up
+And then "Costume Two": hanging the dress carefully on the bathroom hook, leaving the four-inch black strappy heels on, and walking ten steps down the warm hallway into the circle of lamplight wearing nothing at all:
+> *"And this is what I had on under it," she said.*
+Because Pace never knew until this exact second that she walked across the induction stage in front of a hundred people *completely commando* under his silk!
+And his answer when her hip cocks out on its own and she asks which costume he likes better:
+> *"That's like asking me to choose between sunrise and sunset... But if you're making me choose — this one. The other is for the world. This is just for me."*
+
+I am swooning and panicking at the exact same time. Vee is standing in his light, blushing all the way down her bare body without covering an inch of it, totally in love—and inside Pace's head, the bomb of what Randi did with his phone on Wednesday night has just gone off! What is Pace going to do when he confronts Randi, or what is going to happen next?!
+
+GATE 34 — Made-Up
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
-HEAT: 3
+HEAT: 2
 ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: Zero physical contact and still an effortless 3 on both heat and romance—Vee putting out a flat hand to keep Pace in his chair while she gives him the induction walk he missed, then walking back out in nothing but her makeup and the four-inch heels ("And this is what I had on under it") and letting the blush go all the way down without covering an inch of herself was pure triumph.
+WHY: Vee putting Pace in the recliner for a private Halloween fashion show of the induction dress—and then walking back out in nothing but the four-inch heels ("And this is what I had on under it")—is pure romance perfection. And the moment in the middle where she playfully quotes Randi's deleted midnight text ("does it still make you wish you were a dress?") and misreads Pace's stunned realization as "shyness" had me gasping out loud.
 
 LEDGER
-+ LOVE: Vee clomping out to her car in Pace's oversized boots ("like a child playing dress-up in a parent's closet") because she dumped her textbooks out of her backpack on Friday to pack her makeup and the burgundy dress even while pretending she wasn't planning to stay the weekend.
-+ LOVE: Vee putting out one flat hand to make Pace sit back down in the recliner while she gives him the long-strided induction walk he missed in Berkeley, and then coming back down the hall in nothing but her four-inch heels ("And this is what I had on under it") with her hip cocking out on its own and not covering a single inch of her blush.
-+ LOVE: Pace clicking the den lamp one notch brighter as Vee goes down the hall, putting his own hand away when it starts to reach for her, and telling her "The other is for the world. This is just for me."
++ LOVE: The triple meaning of the chapter title *Made-Up* — Vee putting on her full induction makeup for Pace, the two of them newly made up after their fight, and the "made-up" text from Randi that Vee quotes back to him.
++ LOVE: Vee putting out one flat hand to make Pace sit back down in the recliner while she gives him the full hip-flashing induction walk, then coming back down the hall in nothing but the four-inch heels ("And this is what I had on under it").
++ LOVE: The agonizing dramatic irony of Vee misreading Pace's stunned silence over *"does it still make you wish you were a dress?"* as bashfulness, and deciding not to show him her phone so she won't embarrass him out of sending dirty texts.
++ WAITING: What Pace does now that he knows Randi broke into his phone on Wednesday night, looked at Vee's photo after he told her no, and texted Vee pretending to be him.
+~ F26.4 CONFIRMED: Vee finally quotes the midnight *tits* text back to Pace in the lamplight, and his face goes completely still as he realizes Randi went into his phone while he was asleep—though Vee misreads his shock as shyness and hides the phone to spare him!

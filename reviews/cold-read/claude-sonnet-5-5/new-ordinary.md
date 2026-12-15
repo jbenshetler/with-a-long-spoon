@@ -1,43 +1,45 @@
 # Cold read (grounded) — The New Ordinary
 
-*scene: scenes/new-ordinary.md · model: claude-sonnet-5-5 · memory: consensus ck-ch030@8bba688dbb25 + raw ch031..ch036 · reader-protocol: v3-grounded-checkpoint*
+*scene: scenes/new-ordinary.md · model: claude-sonnet-5-5 · memory: consensus ck-ch040@d6dc12de7d29 + raw ch041..ch042 · reader-protocol: v3-grounded-checkpoint*
 
 ## Reader reaction
 
-The chapter is warm, and I mostly gave in to it. Vee doesn't know what I know, and that sits under the whole thing. The title reads as a plain description of the chapter at first. Five nights apart, a drawer of her things in his house, and her saying "Her space." After the last few chapters, the Randi scene and the Daphne door, it recolors. The new ordinary is a life where Vee is happy and every comfort in it is partly staged. The book titles ("With a Long Spoon," "A Warm Reception") point the same way. Warmth is offered, and the spoon is long because the table is dangerous. I'm only following signals here, but the chapter keeps tugging at them.
+**Felt read**
 
-Vee moved me most. Her deciding to call the five nights "her own doing" while some corner of her wanted him to fight for them is a sharp, true detail. "He never said so. He only opened the door and waited." I know why he doesn't push, and she doesn't. I'm not sure his gentleness isn't also a kind of withholding. The scene in the hall is funny and hot, and I enjoyed it. She hops out of her jeans with "no dignity anywhere," he catches her bra and just holds it, and she says "I'd have burned the house down for him." Her body "published the number" she'd kept private, which I liked. That's the swoon, and the next part is where the chapter earns its keep.
+This is a quiet, warm chapter, and it worked on me. Vee comes in from four nights apart that she chose herself, and the book gets to show her wanting him without any distance left in it. The undressing was my favorite part: the jeans as "the enemy," hopping one-legged with the denim "inside out at her ankle," and Pace catching her bra and holding it without pulling, so she has to unwind out of it herself. It's funny and hot together. "She'd have burned the house down for him" is where it hit me. Her body "published the number she'd gone to such trouble to keep private" is a lovely line about shame turning into pleasure. The sex stays tender and unhurried, and her yes is total.
 
-The flannel scene is the center. She washed away his smell, and she's embarrassed to say it. He first takes it as a return and a rejection. She says "I need you to wear it for me," and he puts it on over his own shirt. It's tender, specific and slightly absurd, and I felt it. It does read as the sweetest thing in the book so far. The sweetness also has a flaw, because I know Pace reports Vee to Randi, and I can't now read his "heard exactly how many of her nights" without that knowledge.
+The flannel scene is the swoon. She washed it, it "stopped smelling like you," and she asks him to wear it all weekend and give it back Sunday "so it smells like you again." I felt Pace's face go from puzzlement to the start of hurt, thinking she was returning it, and then open into the warm slow smile. Nothing in it embarrasses her. I want them to have each other here. He's good at not asking, and she's good at taking what he doesn't say as the answer.
 
-The long table in the bedroom is the one detail that chilled me. "The long, unusually proportioned table that stood in the middle of his bedroom." She throws her thong on it and never looks where it landed. I know what's under that table's top. She doesn't, and she's tossing underwear onto it. It's the best use of what I know in the chapter, and the text didn't have to say anything to do it. I still trust Pace's tenderness here as real. I distrust the setup around it. I have no new suspicion of him in this chapter. The dread comes from the last chapters.
+The unease sits underneath, and the page earned it. The chapter calls this "the new ordinary," with her drawer, her scrunchies, "her space," and him fed and fed-by. But she still lives on Friday to Sunday, and "he never said so." She wanted him to fight for the nights and he only "opened the door and waited." She keeps reading his silence as grace. The flannel is a stand-in for the thing he doesn't say, and she's now asking him to carry the smell for her. That ache is lovely and a little sad. Also, the thong lands "green on the heavy, unusually proportioned table against his bedroom wall," and she doesn't register what it is. I know the bench. I know about Randi, and the green satin Vee gave Pace on the first night, which Randi found in the previous chapter. Vee is walking through a house whose layers she can't see, and I felt that without anyone being villainous.
 
-The food passage is lovely and slightly long. Tasting every flavor "separately" is the "eating with the sound off" thread from the brunch, and the cotton candy and strawberries line is a bit neat. Erotic charge peaks in the hall undressing and fades into the cooking. The oral and sex are brisk and summarized compared with that hall. The "he almost always did" feeding line works, and it matches earlier chapters. One friction point: "the plain grace of that had cost her more than a fight would have" restates something I already felt. I also wanted one beat of her thinking of Randi, and got none. Randi's absence made me think of her anyway.
+I didn't doubt anyone. Vee's tender, confused happiness is believable, and Pace is warm. My worry is structural: he keeps the truth from her and calls it something kind, and in the previous chapter he let Randi's "hormones" stand. Here, too, his silence is the whole answer.
 
-I want more of Vee finding out. I dread it and want it. A guess from here: the flannel and the drawers get weaponized by the truth later, and the drawer Pace gave her reads very differently once she learns who watched her arrive. I'll keep reading.
+**Friction:** a few explanatory lines over-tell what the scene had already shown. "He had heard exactly how many of her nights had been spent breathing a dying shirt" and "that was the whole of his answer, as it always was" both do that. The Boston reference is a gap, and I'm only guessing at it. The tears "out of nowhere" are fine.
 
-**Cast present (in person):** Vee, Pace. Mentioned only: no one by name (Randi absent).
+**Titles:** "The New Ordinary" reads as the settling-in the chapter shows: her drawer, his house, the routine of arriving and being fed. It also sounds a little like a warning, since ordinary can mean the extraordinary has been absorbed without being named. "With a Long Spoon" and "A Warm Reception" fit: the warm house, the door always opened, and the long spoon for supping with something you shouldn't get too close to. The tagline didn't appear in my packet, so I can't weigh it. The warm reception here is real, but it carries an edge I can't yet place.
 
-**Heat:** 2 — five nights of wanting released in the hall undressing; the sex itself is more summarized than the lead-up.
+**Next:** I want to see Sunday's handoff of the flannel. I dread the day the secrets collide. My guess from here is that Meg's "hasn't he said it?" question is still working in Vee.
 
-**Romance:** 3 — the flannel exchange ("wear it for me… give it back Sunday") feels like a real turn in the bond.
+**Cast present (in person):** Vee, Pace.
+Mentioned only: Randi (not named), Boston, the hike.
+
+**Heat:** 2 — sustained, playful, tender wanting. The undressing teases and the oral and sex are confident, but the scene is more affection than burn.
+
+**Romance:** 3 — the flannel request and his answer land as a turn in the bond. Her need is stated plainly and his acceptance is complete.
 
 **Motifs & images:**
-- Pace's flannel (repeat: ch10 given in rain, ch15 on pillow, ch23 washed). Here the washing is the plot.
-- The drawer and scrunchies (repeat: previous "Not in Your Bed"). Vee calls it "Her space."
-- The green satin set (repeat: ch16, ch19).
-- The bedroom table that hides the bench (repeat: ch1). First time Vee sees it, unaware.
-- Food tasted "separately" (repeat: the "eating with the sound off" in "All the Time").
-- Pace "always hears the car" (first sighting).
-- Nebbiolo, water-buffalo cheese (first).
+- The flannel (repeat, ch10, ch27): now washed, scentless, and returned to be filled with him.
+- Pace feeding her (repeat): pizza, with her tasting everything separately.
+- The green satin (repeat, ch17, ch38): the thong is thrown onto the table.
+- The bench disguised as a table (repeat, ch1): Vee still doesn't know it.
+- The bathroom drawer (repeat, ch36, ch38): "her space."
+- The deadbolt/door waiting (repeat).
+- The scrunchies (repeat, ch33).
 
-**Symbolism:**
-- The flannel stands for being filled with him, and for his scent as a kind of leash.
-- The table stands for hidden appetite, now with the thong thrown on it.
-- Five nights apart stands for a test she thinks she failed.
+**Symbolism:** The flannel is borrowed presence that goes stale without him and needs refilling. It's a fine image of Vee's weekday-versus-weekend life. The bench-table suggests a hidden layer in his house that she can't read.
 
-**Characterization:** Vee deepens, with her wish to be fought for and her shame at the washing. Pace stays consistent: quiet, attentive, avoids asking. He is more image than interior in her POV, which suits the chapter.
+**Characterization:** Vee deepens: her pride, her counting nights, and her wish for a fight she won't ask for. Pace is consistent, warm and quiet, and a little opaque. He's no deeper than before.
 
-**Pace — within the chapter:** The hall scene is lively and well built. The pizza is a little long. The flannel ending is perfectly timed.
+**Pace — within the chapter:** Brisk and well-weighted. The undressing is the longest stretch and earns it. The closing explanation of the shirt runs slightly long.
 
-**Pace — chapter to chapter:** After the tense, layered chapters with Randi, this one is a deliberate exhale: warm, domestic, building the very thing the dread rests on. A good breather. A little more of this and it would stall.
+**Pace — chapter to chapter:** After two Randi-heavy chapters with fraught undercurrents, this one is a soft exhale that holds momentum. It works as a counterweight, but another purely tender beat in a row would start to slacken.

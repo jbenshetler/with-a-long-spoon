@@ -1,41 +1,45 @@
 # Cold read (grounded) — Gone
 
-*scene: scenes/gone.md · model: claude-sonnet-5-5 · memory: consensus ck-ch020@2fb0c9d2e5e4 + raw ch021..ch022 · reader-protocol: v3-grounded-checkpoint*
+*scene: scenes/gone.md · model: claude-sonnet-5-5 · memory: consensus ck-ch020@910fedd0f283 + raw ch021..ch022 · reader-protocol: v3-grounded-checkpoint*
 
 ## Reader reaction
 
-I came to this chapter braced after the cold stew and the wax, and it turned me inside out in a gentler way. Randi stays down on his chest, talks softly, wears his undershirt, and asks him to feed her. Then she eats everything on the plate: "She took another mouthful of couscous, and then the last stalk of asparagus." After the untouched bowl last time, that was the warmest moment in the chapter. I felt relief for her, and a little grief too, because I can't tell what it cost her or what it's buying. Pace is simply happy and takes it as the good evening it looks like. I stayed with her more than with him.
+I'm not swept up here so much as quietly moved, and a little worried. This is the soft chapter after a run of heat, and it works on me through what Randi does around the edges of her talk.
 
-Everything she says about Vee is true, and that's why it aches. The canoe shoe, the red-faced hand over the mouth, "She got past me before I could help it," "I keep thinking of things to tell her. Stupid things. Just to hear her laugh." It's the most undefended she has been about Vee. It reads as real hunger, and as a woman who has been caught by what she was sent to fetch. The chapter's best beat is small. Pace says "She comes in and the whole thing goes brighter. Like somebody found the lamp," and Randi goes still, "the kind that takes holding," and answers "Yeah. She is." That hurt. He is describing Vee to her lovingly, and she is the one who has to hold still for it. The hunger and the jealousy seem to sit in the same body at once, and I don't know which is aimed at whom. I'd leave that open.
+**Randi** is the one I feel most for. She stays down on his chest after sex, which she hasn't done much lately. She talks about Vee in a rush of delight, with a hunger underneath it that she admits almost by accident: "She got past me before I could help it." "I keep thinking of things to tell her. Stupid things." Then comes the quiet that does the real work. When Pace says Vee brightens a room "like somebody found the lamp," Randi goes still, "not the loose stillness of after… the kind that takes holding." Then comes "Yeah. She is," a beat too late. I believe her tenderness for Vee and I believe her pain, and both are happening at once. The pull for me is that she eats everything on her plate, after last chapter's untouched bowl, and that she says "Fuck Brooke" into the dark.
 
-Pace is a bit maddening. His three-way fantasies play out in nearly every paragraph while Randi, in his arms, is quietly breaking. He says Vee is "ashamed. Somebody taught her to be ashamed of her body." That's tender and probably right, but he isn't looking at the woman on his chest, who was also taught something. I can't call him cruel. He is generous and blind, which is a different thing. The fantasy blends, "Randi over Vee... the black hair falling into the red," are the chapter's real erotic charge, and they work. The sex itself, her slow ride with the blue-painted toes "the last composed thing left of her," is warm and intimate rather than blazing. I wanted a little more of her face in it.
+**Pace** is warm and attentive, and again he reads her as softer than she is. He feeds her, he doesn't pry, and he pictures the two women laughing, then naked. His certainty is a little much. "Somebody taught her to be ashamed of her body" is said "without heat," as plain fact. It's probably true, but he says it like a man who has already decided what Vee is. He doesn't ask about the shoes or the money. I'm not sure he knows what Randi has just done to Vee's account balance or her sense of owing.
 
-I notice the chapter does something the earlier Vee chapters can't. Vee's version of this afternoon was friendship, the shoes, "Love you, girl," and her guess that Randi was jealous of Pace. Here I see the other side of the same day, and the two don't match. Randi pays for the shoes in the boutique and, a few hours later, narrates the shoe store to her lover as foreplay. The "older couple" and Vee's blush become "kind of hot." That made me uneasy for Vee, for the first time in a while. Nothing in the text says Randi is cold about it. She is just using the afternoon in two ways at once.
+**Vee** isn't here, but Randi's retelling carries her: the red face, the older couple, the hand over her mouth. Randi calls that "kind of hot," and it lands strangely after the chapter before. I know Vee is going to carry that debt and the doubt about whether she's been picked or bought. Pace and Randi know none of what Vee thinks she's fallen into.
 
-The title "Gone" works on several levels. Randi says Vee is "so gone over you." The plate is gone, empty. Randi is gone, in the sense of her falling. And her mother's ghost word, "gone," is a girl who has lost herself. I think it points at Randi more than Vee. The volume title, "A Polite Invitation," under the series "With a Long Spoon," seems to be tightening around that: a courteous request, and a spoon long enough to sup with something you shouldn't. The invitation is the thing the polite pace is turning into a trap. I'm unsure who sits at whose table. The cover gives no tagline I can use.
+**Heat: moderate and tender.** The best moment is Randi dragging her breasts down him while describing Vee, and Pace's mind layering the three of them. That image is hot. The sex itself is brief and sedate, and the real charge is in the talk. The chapter is warm rather than burning.
 
-"Fuck Brooke" is a nice last line. It's the first time she has said it flat out, and it sets her real life against the house she holds on to. I want to know what she's choosing between. Next, I'm afraid of the induction night, and afraid for Randi's body as she carries this. A guess from here: the silk strip in the bodice and the shared shoe size are going to matter.
+**Friction.** Randi's "Pace, darling" is new. The Chicago small talk ("grandsupervisor") reads as slightly mechanical, though I think that's the point: she's performing normal interest. One line did a little too much work for me: "Whatever she ran on out in the world, she set it down at his door." I already felt that.
 
-**Cast present (in person):** Randi, Pace. Mentioned only: Vee, Brooke, Pace's grandsupervisor, the older couple, chapter-meeting sisters.
+**Titles.** "Gone" reads, on second thought, like Randi's own line: "That's why she's so gone over you." It's about Vee, but it's really Randi. She is gone on Vee, and gone from herself, and I suspect she's the one in trouble. The series title, *With a Long Spoon*, comes from the proverb about supping with the devil, so it tells me somebody is feeding something dangerous. *A Polite Invitation* sounds almost too gentle for what I'm watching. There's no tagline.
 
-**Heat:** 2 — Sustained, intimate charge. The three-way fantasy flashes and Randi describing Vee's body with her own do the real work, and the sex is warm and slow rather than urgent.
+**Next.** I dread the induction dress and the silk offcut hidden in the bodice. I expect Randi to break before Pace's slow plan does. That's a guess from here.
 
-**Romance:** 2 — Pace and Randi share unusual tenderness: feeding, blanket, her undefended face. The Vee longing runs beneath it.
+**Cast present (in person):** Pace, Randi. **Mentioned only:** Vee, Brooke, his grandsupervisor.
+
+**Heat:** 2 — sustained charge from Randi's description of Vee and the layered threesome fantasy, with the sex itself brief.
+
+**Romance:** 2 — real tenderness between Pace and Randi, plus Randi's undefended feeling about Vee.
 
 **Motifs & images:**
-- Repeat: Randi wrapped in the cashmere blanket after sex (ch1).
-- Repeat: the white-gold bracelet she fingers.
-- Repeat: the small bowl and plate, with Randi's relation to food, now cleared.
-- Repeat: Pace slicing and cooking for her.
-- First: Sade playing, and the blue-painted toes.
-- Repeat: "Tell me."
-- First: "Pace, darling."
-- First: "Fuck Brooke."
+- Repeat: the white-gold bracelet, which she touches while praising Vee.
+- Repeat: Randi's blue toenails.
+- Repeat: the cashmere blanket, which Randi gets cold under after sex.
+- Repeat: playlist music low in the front rooms (Sade this time).
+- Repeat: Pace feeding her small plates.
+- Repeat: Randi's "He's hard to say no to" is not echoed here, but "Fuck Brooke" is new.
+- First sighting: Randi in his white undershirt.
+- First sighting: Randi finishing her whole plate.
 
-**Symbolism:** The empty plate is a reversal of the untouched stew. The blanket and shirt suggest Randi's real self surfacing when she's at his door ("she set it down at his door").
+**Symbolism:** the clean plate, after last chapter's untouched bowl, reads as appetite let back in. "Gone" works as a title for both women.
 
-**Characterization:** Randi deepens most: loving Vee, jealous in a hidden way, tender, hungry. Pace is consistent but a little thin as a man here, kind and oblivious. Vee is only reported, but the day matches her chapter.
+**Characterization:** Randi deepens, more openly conflicted and warm. Pace is consistent, but his certainty about Vee's shame feels a touch complacent. Vee is present only secondhand.
 
-**Pace — within the chapter:** Smooth and unhurried, with real rhythm. The Chicago exchange is a gentle lull. The first half earns its length.
+**Pace — within the chapter:** short and unhurried, and it earns its length. The quiet stretch in the kitchen is lovely.
 
-**Pace — chapter to chapter:** Quieter breather after the induction-dress and shopping chapters. It lowers the temperature before whatever comes next, and the dramatic irony against Vee's chapters makes it momentum rather than sag.
+**Pace — chapter to chapter:** it's a breath after two long Vee chapters about the dress and shoes, and it's low-key but tense with irony. Momentum is holding rather than building.

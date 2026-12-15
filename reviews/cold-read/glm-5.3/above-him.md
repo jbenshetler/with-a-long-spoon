@@ -1,31 +1,37 @@
 # Cold read (grounded) — Above Him
 
-*scene: scenes/above-him.md · model: glm-5.3 · memory: consensus ck-ch030@8bba688dbb25 + raw ch031..ch032 · reader-protocol: v3-grounded-checkpoint*
+*scene: scenes/above-him.md · model: glm-5.3 · memory: consensus ck-ch030@efec51883720 + raw ch031..ch037 · reader-protocol: v3-grounded-checkpoint*
 
 ## Reader reaction
 
-This chapter undid me in the best way. The opening — her folded over his chest with her hair making a red curtain around their faces, kissing him "inside it, blind" — is the tenderest post-sex moment the book has given us, and it belongs entirely to Vee's POV, which means I finally trust what I'm seeing. "He's all mine" is her thought, and I believed it, and my heart rose with her.
+# Above Him
 
-The photographs. That's the center of the chapter, and it's a study in how this book does heat: the most explicit thing on the page is arousal, and the most explicit thing under the page is trust. Her asking "Would a picture help?" while tapping her nail on her tooth — that's Vee at her bravest and most reckless, and the text doesn't pretend otherwise. She names the risk herself: "the cold sane thought any girl had about a picture like this," and then "believing him was the brave part." I love that the chapter lets the danger of the photo sit there honestly. Pace promises never to share it, and I want to believe him — but the whole book so far is a machine of things Vee doesn't know (that she was chosen, that Pace reports to Randi), and so that image now exists as a thing that could be seen by eyes she never planned for. That dread isn't on the page; the page is warm. But it's there in me, and I think the book knows it.
+The drawer. That's all I can think about. I finished the chapter ten minutes ago in my head and I'm still standing at that bathroom counter with her. He took everything that made him orderly — the blades, the comb, "the ordered ranks of a careful man" — and crammed it into one drawer so she could have the top one. "The easy one. The one your hand goes to first." I have been quietly devastated and delighted at once, and it's the best kind of ache because he never said a word about it. This is Pace's whole grammar in one gesture: not reassurance, *infrastructure*. She spent two weeks worrying whether he minded the counter, and he answered by building her a place and letting her find it herself.
 
-The erotic charge is high and strange in the best way: he arranges her "like a woman in an old calendar," kissing every place his hands have set her — hip, shoulder, knee — before taking the picture. It's worshipful and a little uncanny, Pace as the photographer and composer, and Vee willingly the composed object. "She was composed, arranged, a girl who had decided to be looked at" — that's the whole arc of Vee's shame-to-display journey in one sentence. The detail that he uses *her* phone, and she sends it to him — she gives him herself to keep. It's explicit, warm, and consensual to its bones. Heat 3 for me.
+The title took a minute. I assumed it was about her on top, the physical arrangement of the opening scene — and on reread, it is that, literally. But then the drawer scene lands on Friday and "above him" turns over into something better: she's the one reaching up into a high drawer that used to hold his things. She's being lifted. He keeps putting her above himself — her glass first, the better phone, the top drawer. The chapter title is his posture toward her.
 
-Then the drawer. If the photo is the chapter's heat, the drawer is its heart. The scrunchies missing from the counter — a genuine stomach-drop, the same "had he minded?" dread she's been carrying since "Not in Your Bed" — resolved by him having *moved his own things down a drawer* to give her the easy one. "There was no note. There is never a note." That's Pace saying love the only way he says anything, and it landed on me harder than the sex. Against her "I love him" (unsaid) and his never saying it — this is his saying it.
+The photo scene nearly stopped my heart. "I like you exactly like this" — I believed her when she went anyway, because the picture she wants to send is the version of herself she's assembled: poppy-red mouth, the pinup. What got me was the line "believing him was the brave part." And yes, my stomach dropped a little, knowing what I know that she doesn't — that Randi has already been inside his phone once, that this photograph is now sitting in a thread Randi has touched before, and that it will sit there like a lit fuse. "Promise you'll never share me with anyone," she says, and I don't think he will — but his phone isn't only his anymore, and he doesn't know that. That dread is mine, not the book's; the chapter itself earned no suspicion on the page. It's a warm scene doing what the warm scenes do: making the fall I can feel coming hurt more.
 
-The Thanksgiving exchange is the one shadow, and I think it's deliberate: "I don't go back," each word "set down clean and apart." After all the open doors around his family (checkpoint has them all still open), this is the firmest closure yet — and the coldest. Sheri gets mentioned fondly and without jealousy, which puts the flicker of Vee's jealousy ("another woman at his table") down as small and human; it went out fast for me too, the way it did for her. "She's alone" — that's a good man talking.
+The intimacy of the afterglow is some of the best in the book — his head on her breast, her half-formed theory about his comfort-kisses ("They're not about sex for him") and then his mouth closing over her nipple and "rather spoiled her theory, and pleased her to no end." That's Vee's whole mind on the page: building theories about being wanted and having them gently, happily disproven. And his honest answer about thinking of her — "Remembering you is a pale thing next to you being here" — is the most openly tender thing he's said. I want her to have this. I want them to have this.
 
-Trust vs. suspicion: no one felt off to me on the page. Pace's want is plain; Vee's bravery and hunger are her own. My only unease is the photograph itself — not suspicion of the text, just awareness of what this book has taught me about where Vee's images travel. The title "Above Him" — I read it as the literal image of his head on her breast, her above him for once, the reversal of every dynamic this book has run; also her rising above her own shame. Nothing given away by the title.
+"I don't go back." Four words and the temperature of the room changed. The door shut "two rooms away" — that old motif of his parents — and this time she stepped on it and he answered it, cleanly, finally, and she was kind about it. No explanation, no Daphne-adjacent probing. She just took her hand off it. That's her growing.
 
-I want next: Thanksgiving apart, the photo somewhere it shouldn't be, and Randi's brunch question still unanswered — whether that was a door or a trap.
+Friction, minor: the shutterbug sequence — him fiddling with lamp shade and orientation — runs a touch long, but it earns itself with "grinned like a boy who'd gotten away with something." And the Thanksgiving exchange is doing double duty quietly: Sheri at his table, and Vee's flicker of jealousy arriving and being corrected *in her own head*, honestly, without being fed to Randi or denied. That's new and I like who she's becoming.
 
-**Cast present (in person):** Vee, Pace. Mentioned only: Sheri, Vee's parents, Pace's parents.
+**Cast present (in person):** Vee, Pace. Mentioned only: Vee's parents, Pace's parents, Sheri.
 
-**Heat:** 3 — the arranging-and-photographing sequence burns; worshipful, explicit, fully consensual.
-**Romance:** 3 — the drawer scene is a quiet declaration; the photo is an act of trust as devotion.
-**Motifs & images:** The drawer (repeat/extension of the colonized-counter worry from "Not in Your Bed"); scrunchies (repeat, ch29 — now moved into "her" drawer); him watching her first bite (repeat, "the look he'd described to her in bed"); feeding and watching her eat (repeat, throughout); the mirror/being looked at (repeat, ch19's mirror); no note, never a note (echoes his wordlessness in "Not in Your Bed").
-**Symbolism:** the empty top drawer — making a place instead of making a promise; the photograph — desire fixed and handed over, trust made into an object that can travel.
-**Characterization:** Pace deepens — his consent-care now extends to image ("I'd never share your photograph") and his past hardens ("I don't go back"). Vee deepens — brave, greedy, happy, and honest about the risk she takes.
-**Pace — within the chapter:** earned its length; the cooking sequence could have trimmed a beat, but I liked resting there.
-**Pace — chapter to chapter:** building beautifully; the brunch chapter's unresolved tension and this one's warmth sit well together, different temperatures of the same love.
+**Heat:** 3 — the wanting runs the whole chapter; even the cool parts (cooking, wine) carry the charge of a couple who can't stop.
 
-**Pace — chapter to chapter:** rising — the relationship deepens on every axis (erotic, domestic, familial), while the unsent things (the game, Randi's door-or-trap, Pace's closed doors) keep their pressure underneath.
+**Romance:** 3 — the drawer, the promise, "gave him herself to keep"; the strongest declaration-by-deed in the book.
+
+**Motifs & images:** The drawer given her / his order folded down (first; echoes the counter-worry from ch31 "Not in Your Bed"). Scrunchies recur (dozens bought in ch29's wake — now given a home). Kitchen feeding and his watching her first bite (recurs from nearly every chapter). Blowing on the spoon "as he had since the tomatoes." No note — "There was no note," repeated pattern (the green scrunchies, ch29). The photograph — first occurrence, but it lands on top of Randi's phone snooping.
+
+**Symbolism:** the drawer: love as carpentry, a made place instead of a spoken reassurance.
+
+**Characterization:** Pace deepens — his answer about his parents, his honest self-disclosure about her, the boy-grin. Vee deepens — self-jealousy noticed and corrected internally, no externalizing. Nobody thin.
+
+**Pace — within the chapter:** the photo session slightly overlong; the drawer scene is short and perfect; Thanksgiving pivot handled with great economy.
+
+**Pace — chapter to chapter:** building beautifully; the domestic intimacy keeps escalating without going slack — each chapter adds one true new thing.
+
+**Pace — chapter to chapter:** steady rise; the photograph feels like it's setting something down that must be picked up later — a guess only.

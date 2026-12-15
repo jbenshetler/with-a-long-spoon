@@ -1,37 +1,35 @@
 # Cold read (grounded) — One Bite
 
-*scene: scenes/one-bite.md · model: glm-5.3 · memory: consensus ck-ch030@8bba688dbb25 (no window) · reader-protocol: v3-grounded-checkpoint*
+*scene: scenes/one-bite.md · model: glm-5.3 · memory: consensus ck-ch030@efec51883720 + raw ch031..ch034 · reader-protocol: v3-grounded-checkpoint*
 
 ## Reader reaction
 
-**Reader reaction — Chapter 31: "One Bite"**
+**Felt read**
 
-The felt read:
+This chapter landed on me hard, and mostly in the low half of my body before my head caught up. The whole brunch is one long, daylight version of the kitchen — Vee surrendering the story piece by piece, and each piece putting his hands back on her, and Randi leaning in like a confessional priest who's also the sin. "She said them anyway" — that's the engine of the chapter. Vee narrating the bet, the check, the slow strip, and *feeling every word she lays on the table* — the telling is itself a laying on of hands, and she knows it: "the laying-down was its own hand on her, worse than telling Cassie anything, worse than anything she had ever let out of her mouth." That line did something to me. And then the escalation is unmistakable: Randi paints the picture of herself in the dark bedroom ("knees wide, doing a private dance"), Vee hits the point of no return, flees to the bathroom, and — this is the gutting part — *Randi's face arrives behind her eyes at the threshold of her own body*. "The two would not hold in one body." She stops, one inch off the peak, because she cannot be looked at by Randi like that. I sat with that ache. That's the book saying the quiet part almost out loud.
 
-This chapter got me in the body before I got it in the head. It's all light — white muntins, cold flutes, ten in the morning — and that's exactly what makes it scald. Vee's confessions at that brunch table did something to me I wasn't braced for: she isn't telling Randi a story, she's *re-experiencing* it, and the prose makes us re-experience it with her. "He rubbed first. Before each one. And after, mostly, he kissed the spot." I felt that line in my spine. The whole middle stretch — her narrating the stripping, the heels, the covers under her cheek — reads as the hottest thing this book has done since the fitting chapter, and nobody's even touching anyone. It's shame transmuted into heat at a tablecloth, out loud, for an audience of one.
+"Sticky fingers?" is the cruelest, hottest line in the chapter. My body went with Vee's — total exposure, named, seen — and then the pivot to pastries, and I *could not tell either*. Is it a joke? A signal? A door? The text refuses to resolve it and I love it and hate it. My suspicion of Randi — which has been building since the fake text — is at its highest and most confused: she engineered that whole table, or she didn't, and either way she ends it with "you're my best friend in the whole world" and a kiss that stays "a beat past what a friend's would," and I melted even while watching myself melt. That's the chapter's trick: the warmth and the dread live in the same kiss.
 
-And that audience. Randi is doing what Randi does — the mimosa echo ("Two," she said, and never opened the wine list), the "walk me," the relish of the extraction — but the mixer story pushed her somewhere new for me. She narrates a nearly-sexual disaster and then the masturbation-in-a-stranger's-bedroom anecdote *directly at Vee*, watching her the whole time ("her clear eyes right on Vee's"). Whether she's working her or just telling the truth, I can't fully tell, and I don't want to resolve it. The page doesn't. "Dress up, panties to the side, knees wide, doing a private dance" — that image is the hinge of the chapter, because it arrives in Vee, *entire*, and she has to leave the table.
+And the ending. The glaze on her lip. "The glaze of a pastry she had never once touched." She never took a bite, and sweetness arrives on her mouth anyway — from Randi's mouth. I actually said "oh" out loud. The title clicks: Randi takes one bite and sets it down (the rationed eating, again — she "took one neat bite… and did not touch it again"); Vee is denied her bite in the bathroom; and what she finally tastes is secondhand, from Randi. One bite of Randi's pleasure passed to her. It's the whole book in a millimeter of sugar.
 
-The bathroom scene is the most honest writing about arousal and shame I've read in this book. Her body "so far out ahead of her permission that it shamed her even here" — and then Randi's face arrives behind her eyes, and she *stops*. The near-orgasm denied not by the interruption of the world but by an internal censor wearing the face of the person she wants. That curdling of the bright wanting into "something low and ashamed and obedient" hit me hard, and it also unsettled me — it's the most explicitly Vee has connected Randi's looking with control. The phrase "could not be looked at like that and keep her hand where it was" is the chapter's whole thesis in one line.
+Vee's want for Randi is no longer deniable to me as a reader — the text put Randi's face at the center of her orgasm, or rather *blocked* her orgasm with it. Cassie's "What does she want from you?" is still ringing under every beat, and I dread and want the answer.
 
-The two ambushes afterward. "Sticky fingers?" is nearly cruel — I gasped — and the pivot to the pastries is either mercy or gaslight, and the text refuses to say. "She could not tell whether her friend had just handed her a door or shown her there had never been one" — perfect, and I stayed just as unresolved. Then the goodbye: "You're my best friend in the whole world" lands like a warm knife. The floor goes out from under her "kindly this time." And the last image — the glaze on her lip that she never tasted, sweetness arriving secondhand from Randi's mouth — that's a kiss she didn't consent to and didn't refuse. I closed the chapter with my pulse up.
+**Structured block**
 
-Only friction: the ending glaze-transfer felt a touch *authored* — one image too clever for its own good. But it earned it. Title makes sense now: one bite of the pastry, one bite of everything — Vee fed by hand, always a step removed from wanting.
+**Cast present (in person):** Vee, Randi. Mentioned: Pace, Cassie (implied via "worse than telling Cassie"), Brooke/sisters (via Randi's mixer story), the blond boy from Radford.
 
-**Cast present (in person):** Vee, Randi. Mentioned only: Pace, Cassie (implied via "telling Cassie" comparison), the Robert Redford boy, the hostess/waiter.
+**Heat:** 3 — sustained, climbing charge across a fully clothed brunch table; the telling itself is the sex.
 
-**Heat:** 3 — no one touches anyone; the charge is entirely wanting, confession-as-foreplay, and the bathroom. Burns as hot as anything in the book.
+**Romance:** 2 — the "best friend in the whole world" declaration and the lingering goodbye kiss; tender and destabilizing at once.
 
-**Romance:** 2 — the best-friend declaration and the goodbye kiss carry real tenderness, but it's tenderness with a hook in it.
+**Motifs & images:** the mimosa as the cheapest yes (money shame, repeat of ordering cheap); Randi's single bite of pastry (repeat of the rationed eating — the untouched bowl, ch19); Randi's pleased mouth-corner "holding its shape" (echo of the mirror smile, ch1); the bathroom retreat (exact repeat of the practice-room bathroom, ch31-adjacent "Forward and Backward"); the glaze on the lip (first sighting — the closing image); Randi's kiss past the length of friendship (repeat of ch18/28 kisses); wrist under cold tap (first).
 
-**Motifs & images:** mimosas (repeat: ch17 Vee ordered "a mimosa like Randi"); Randi's mouth-corner smile (new, held); the goodbye kiss with the second press (repeat: ch15, ch24, now with "a little more in them"); food and appetite — Randi takes one bite and stops (repeat of the portioning pattern: thin apple slices, untouched bowls); the mirror/reflection in clinical light (repeat: ch19); Vee's shame-heat loop, "her body so far ahead of her permission" (repeat: ch27 soaked underwear). First sighting: sweetness entering Vee's body through Randi's mouth.
+**Symbolism:** the glaze — sweetness received without having taken a bite; Randi's one-bite-and-stop as her whole pattern of appetite denied; the glassed-in porch as a bright, witnessed arena for Vee's exposure (light she can't hide a blush in — opposite of Pace's dark bedroom where "there was no such thing as a witness").
 
-**Symbolism:** the untasted glaze on her lip — desire received by transmission, appetite satisfied vicariously; the "one bite" pastry = sampled, withheld plenty.
+**Characterization:** Vee deepens — her body's candor and her shame are now one thing ("the shame of it and the heat of it were not two things"). Randi deepens as both warmer and more unreadable; the "Sticky fingers?" beat is perfectly ambiguous. Pace is offstage but utterly present through Vee's telling.
 
-**Characterization:** Vee deepens enormously — the censored orgasm is new territory. Randi deepens and darkens simultaneously; her one-bite-and-stop is the old food-control motif resurfacing. Pace is warm offstage.
+**Pace — within the chapter:** earns every inch; the bathroom scene is the slowest and best, and the unresolved ending is exactly right.
 
-**Pace — within the chapter:** taut throughout; the bathroom and the "Sticky fingers?" beat earn every line. Nothing dragged.
+**Pace — chapter to chapter:** building beautifully; after the release of "We Find Out," this is the counterweight — the Randi-fronted charge I've been waiting for, delivered with the book's best closing image so far.
 
-**Pace — chapter to chapter:** building — after the idyll of ch29–30, this reintroduces want as a problem. The Randi–Vee thread is tightening exactly as Pace–Vee settled.
-
-Next: I dread and want the day Vee learns the truth about the choosing. I guess (guess only) that the next chapter goes to Pace or Cassie, because Vee can't metabolize this brunch alone.
+**Pace — chapter to chapter:** the Randi-Vee thread is finally, fully charged — I expect (guess from here) a moment where Vee stops getting up from the table.

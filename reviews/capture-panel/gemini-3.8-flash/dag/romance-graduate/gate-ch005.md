@@ -1,30 +1,30 @@
-*capture-dag-v3-grounded · gate ch005 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 086e3906abdc · dated · memory grounded: facts none + raw ch001..ch004 · history ch001..ch004 · ledger no seed e1efa890a1e2 · 2026-11-28*
+*capture-dag-v3-grounded · gate ch005 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 9d6e593c1284 · dated · memory grounded: facts none + raw ch001..ch004 · history ch001..ch004 · ledger no seed f20db9e63900 · 2026-12-14*
 
 REACTION
 
-The *chills* I got reading this chapter. My god. The sheer, terrifying elegance of how this trap was executed.
+The sheer, breathtaking audacity of the setup in that coffee shop made my skin crawl with pure narrative pleasure.
 
-First of all, Randi texting under the table. We know from Chapter 2 that "the place on Wilson" is where Randi told Brooke she was studying when she was actually with Pace. Randi steered them to his turf, sat there texting him the bat-signal while pretending to scroll a sorority calendar, and summoned him like a hitman. And Cassie—god bless Cassie, she has the radar of a submarine—sitting there watching Randi’s thumbs fly, clocking the weirdness without having the context to decode it yet.
+First of all, the title: *Substitution*. It works on every single level. In calculus, substitution is how you rewrite an impossible integral to make it solvable. In this sick little game they’re playing, Vee is literally being substituted in to take the heat off Randi. And in the scene itself, Pace seamlessly substitutes himself into Vee’s day under the absolute thinnest veneer of collegiate coincidence.
 
-And then Pace walks in. The absolute masterclass in psychological manipulation disguised as pure, wholesome gentlemanliness. The way he helped her with that math problem! It wasn’t just good tutoring; it was *seduction via competence*. The detail of him putting the pencil back in her hand so *she* could finish it, asking her what her professor told her instead of lecturing down to her, asking "What's drawing you to it?" instead of small talk... he is playing her like a Stradivarius. He is offering her the exact intellectual respect and undivided, unhurried attention she has been starving for her entire life. And Vee saying she loves behavioral economics because of *"the gap between what they say they're doing and what they're doing"*? The dramatic irony is so sharp it could draw blood.
+Watching the mechanics of the approach through Vee’s adoring, completely unsuspecting eyes was magnificent. She thinks she’s in a meet-cute. She thinks an intriguing, quiet guy with carpenter forearms just happened to overhear her frustration and swooped in to be the ultimate intellectual dream tutor. The way he helped her with that math—not taking over, giving her back the pencil so *she* got to feel smart and capable—is so utterly Pace. He dominates through patience and hyper-attunement. It makes him completely lethal to a woman who has spent her life being criticized or made to feel like she takes up too much space. When she realized she had let herself pile the frozen yogurt high without hearing her mother’s voice shaming her, my heart just broke for her. He’s already making himself the antidote to her lifelong shame, and she has zero idea that every single second of this was mapped out on Tuesday afternoon.
 
-Randi’s performance at the table made my skin prickle. When Vee borrowed Randi’s little introductory bit—*"Vivienne Thorne. V.T. Yes, like the university..."*—and Randi just sat there and said "Randi." One flat word. Randi couldn't do the bit because she had to play a stranger to her own boyfriend, but also... Randi was watching Vee use her armor. And Vee noticing Randi bringing the cup to her lips twice without sipping, filing it away as *she's bored*, when in reality Randi is sitting three inches away watching the man who had her begging on a walnut bench five days ago flirt with the girl she’s serving up to him on a silver platter.
+And Randi! God, Randi’s performance at that table was pure theater. The one-word introduction. The deliberate question about degrees of freedom—such an inside joke between them, pretending to be a mildly interested third wheel while Pace explains a concept about variance and lost degrees of freedom to his own secret girlfriend. The sheer discipline it took for Randi to sit there, fake-sipping an empty cup, playing the cheerleader friend, telling Vee to throw out the dating rules and go get him—it’s diabolical. She is actively feeding this poor girl to him with a smile, cheering her on while secretly holding the leash.
 
-And Cassie dropping that absolute bomb: *"He looked at her the way you'd look at somebody's great-aunt."* That had to sting Randi right to the bone, even while it served the mission.
+Cassie, once again, is the MVP of subtext. The comment about him looking at Randi like a great-aunt—Cassie clocks that the energy between them is weird and wrong, but she misreads it as complete indifference instead of suppressed, conspiratorial charge.
 
-Then the froyo date. *"This is the nicest a person has been to me in a really long time. And it's froyo."* Oh, Vee. My heart completely broke for her. She is so open, so completely undefended, so grateful for the bare minimum of human kindness. She thinks she's stepped into a sweet indie romance, and she has no idea she's being led by the hand straight to that bedroom with the custom bench and the Steely Dan. It’s sickeningly compelling. I can't breathe.
+The ending of their little afternoon walk—where she confesses that this is the nicest anyone has been to her in a really long time, and he just anchors her without judgment—cemented it. Vee is already halfway in love with the feeling of being seen by him. The trap didn’t just snap shut; she walked right in, sat down, and locked it from the inside.
 
 GATE 5 — Substitution
 DECISION: CONTINUE
-CAPTURE: 10
+CAPTURE: 9
 NEXT: 10
 HEAT: 1
-ROMANCE: 1
+ROMANCE: 2
 ALMOST-STOPPED: none
-WHY: The tension is unbearable in the best way; watching Pace and Randi execute this orchestrated meet-cute while sweet, starved Vee falls head over heels is agonizing psychological drama.
+WHY: The tension of watching Pace and Randi execute their engineered meet-cute right in front of Vee was unbearable in the best way. Seeing Pace use his trademark patience to dismantle Vee's defenses over calculus and froyo makes the impending psychological collision feel utterly inevitable.
 
 LEDGER
-+ SUSPICION: Randi was texting Pace under the table to summon him to the coffee shop.
-+ FEAR: Cassie is going to warn Vee, but Vee is too charmed by Pace to listen.
-~ F4.2 DEEPENED: Vee admitted to Pace that froyo is the nicest anyone has been to her in a long time; she is completely defenseless against his attention.
-~ S4.3 RESOLVED: Randi wasn't just planting seeds; she literally orchestrated the physical meet-cute at the coffee shop on Wilson.
++ SUSPICION: Cassie senses the dynamic between the three of them is fundamentally off and is going to try to intervene before Vee gets too deep
+~ S4.3 CONFIRMED: Randi steered Vee straight to Pace's hunting ground and coordinated the approach via text right at the table
+~ F4.2 DEEPENED: Vee being moved to near-tears by Pace simply buying her froyo and listening to her talk proves she is entirely defenseless against him
+~ F3.2 DEEPENED: Randi actively pushing Vee to disregard caution and go out with Pace confirms she is fully committed to offering Vee up as a shield

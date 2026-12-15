@@ -1,32 +1,27 @@
-*capture-dag-v3-grounded · gate ch061 · ergo-1.0 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 53dcf43805c3 · dated · memory grounded: facts ck-ch050@consensus (audited, 2 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch051..ch058 · history ch001..ch058 · ledger no seed 9beac73d329d · 2026-12-08*
+*capture-dag-v3-grounded · gate ch061 · ergo-1.0 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha fc7e77c34bc4 · dated · memory grounded: facts ck-ch050@consensus (audited, 2 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch051..ch057 · history ch001..ch057 · ledger no seed f3549ebc7a8f · 2026-12-08*
 
-REACTION — Oh, this one went straight through me. It still isn’t the Randi interior I’ve been begging for, but Randi walks in without her old authority and the whole chapter changes temperature. The deadbolt coming late, after she has already stopped inside, told me the ritual wasn’t holding her tonight. Then she asks, “Where have you been?” and stops his answer. She wants the truth of him and she does not want to hear it. I felt that in my stomach.
+REACTION — This got me, and then it made me restless.
 
-And the sex is filthy. Randi kissing her own taste off his mouth without a flicker of Vee’s “gross,” then putting his thumb between her lips — after the last two chapters, that felt like a second answer, not a better one. Hers. I liked that. “Subtle” / “Elegant” and the grave little cleanup made me laugh out loud; her taking the final rhythm for herself kept it from being only Pace conducting.
+The one-breath stop is not a tease to me. Vee is alone; nobody is asking her to prove she’s liberated, and she still cannot make her mouth cross that last little distance. Good. I don’t need her to taste herself and become a new woman by morning. Her tongue wanting it and her whole body flinching are both true. She can put her hand back between her legs and come without turning the stopped reach into a failure or a debt. That may be the most uncornered she has been all book.
 
-But Vee is in every inch of it. “I miss her during the day. More at night.” Pace’s “She kisses me first now” is a claim; “She looks at you, too” is a gift. Randi’s body answers both. When he says, “She makes me happy,” her rhythm falters, and mine did too. He isn’t merely enjoying a fantasy. He loves her. Randi can hear it.
+And Randi is in the room without Vee ever having to say the dangerous sentence. *Hadn’t minded* is already Vee sanding it down; the pulse answers *powerful* and *it turned me on*. Suddenly it is Randi’s fingers, Randi’s mouth, whose wetness went where. Vee thinks she is investigating a kiss. She is investigating the fact that, for one sentence, Randi wanted it and said so without making Pace the reason. Pace’s calm, glad face is where she starts because it is safe. Randi’s answer is what keeps changing the temperature.
 
-“I nearly turned around” is hot. “She does it on purpose. She knows exactly when I’m about to ask for more” made me want to reach through the page. Does she? Vee kissed her neck and then thanked her for advice. Randi is already turning an unguarded gesture into knowledge so she won’t have to risk being the one who says anything. That is the no-words plan wearing a new dress.
+The sensory stuff was filthy and exact — the hothouse smell instead of the boys’ joke, the shine all the way to her knuckles, the clench around nothing. Then she buttons the flannel, opens the window, and tries to give Cassie back an innocent room. She can air out the evidence; she cannot air out the question. *My mess. Mine to lie in* got me because it is ownership and punishment in the same gesture. She does not strip the bed. She does not run. She lies down in it.
 
-Which is why “I want her to know exactly what she does to me” knocked the air out of me. Not *I want her*. Not *for us*. She wants Vee to see what happens to her. The woman who rebuilt her face in that bathroom in chapter 1 wants to be seen feeling it. That is enormous. And she says it to Pace, in bed, where it costs her nothing with the person who matters.
+But I did feel the machinery at *Her mouth was still empty* — a little too perfectly placed, that last line, like the book setting a chocolate on my pillow. And after ch57’s actual “I do” across an actual table, another Vee-only circuit of appetite, shame, almost, release leaves me hungry for another head. I don’t need the next chapter to make her finish the reach. I need Randi after “I do” and the neck kiss, or Pace being asked something he cannot answer with breakfast.
 
-Then: “You know she loves you, right?” and “She’s not the only one in love.” I read Randi’s love for Vee first, given the whole scene, but the way she watches Pace’s face leaves another door open. No work, no hormones, no joke. He can’t tell her she’s wrong, and she doesn’t rescue him. I had to put the book down for a second.
-
-And still: they are lovers again. Vee has a public boyfriend and a public best friend, and those two people are in a private bed saying things she cannot hear. Wanting her to know is not telling her. I need Randi to say one true sentence to Vee’s face — and I need the truth about Pace in the same conversation. Also, I still want Randi’s head. But this moved.
-
-GATE 59 — My Pleasure
+GATE 58 — The Reach
 DECISION: CONTINUE
 CAPTURE: 9
-NEXT: 10
+NEXT: 8
 HEAT: 3
-ROMANCE: 3
-ALMOST-STOPPED: “She does it on purpose. She knows exactly when I'm about to ask for more.”
-WHY: Randi’s return is scorching, and wanting Vee to know what she does to her is a real turn toward being seen. But “she knows” is the old escape hatch, and I need Randi to tell Vee the truth instead of spending it in Pace’s bed.
+ROMANCE: 2
+ALMOST-STOPPED: “Greedy.”
+WHY: For half a page I thought I was in for the same shame wheel with nobody new in the room. The unforced almost-taste and Vee’s refusal to make either the curiosity or the flinch into a verdict kept me completely; now I need another head before the solitary almosts start feeling like stall.
 
 LEDGER
-+ FEAR: Randi will use “she knows” to turn Vee’s kisses into permission, handing Vee another retroactive yes instead of the truth and a real choice.
-~ L1.1 DEEPENED: Randi comes back without the old authority and says she wants Vee to know what she does to her; the wish to be seen is as naked as the wanting.
-~ G46.1 SHIFTED: This is real movement toward bravery — no “for us,” no hormones — but she says it to Pace, and “she knows exactly” still lets her avoid saying it to Vee.
-~ W16.1 DEEPENED: Randi’s desire is moving toward speech, but the fact that she and Pace are lovers is still hidden; Vee cannot choose any of this until both truths arrive.
-~ F58.1 SHIFTED: Randi has owned the wanting aloud, so it is no longer only Vee’s private sensation to manage. It still has not been spoken where Vee can answer it.
-~ W57.2 DEEPENED: Randi has told Pace what “I do” meant; she still has not answered Vee without putting Pace and Vee’s supposed body-knowledge between them.
+~ L3.1 DEEPENED: She does not have to become unshockable to be brave. She can want the taste, stop a breath away, still give herself pleasure, and lie down in the mess without making the stop a virtue or the wanting a crime.
+~ W51.2 SHIFTED: She still has not asked Pace why out loud. Alone, she follows the curiosity as far as smell and almost-taste, then stops; both the wanting and the flinch stay hers.
+~ F57.1 SHIFTED: “Enthusiastic” has not closed the question — it is in bed with her — but she still has not asked why Randi’s “I do” made her clench. She has turned it into fantasy, not a conversation.
+~ W34.2 DEEPENED: Uncornered and alone, Vee now lets Randi’s own experience feed the fantasy and her body answers. She still does not say she wants Randi; she stops at whose mouth, whose fingers.
++ FEAR: The book will keep Vee in solitary almosts until Randi’s “I do” becomes another private sensation to manage instead of something either woman has to answer for.

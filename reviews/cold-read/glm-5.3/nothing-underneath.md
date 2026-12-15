@@ -1,37 +1,35 @@
 # Cold read (grounded) — Nothing Underneath
 
-*scene: scenes/nothing-underneath.md · model: glm-5.3 · memory: consensus ck-ch040@616b9e22d61c + raw ch041..ch045 · reader-protocol: v3-grounded-checkpoint*
+*scene: scenes/nothing-underneath.md · model: glm-5.3 · memory: consensus ck-ch050@3cdf1919c77c + raw ch051..ch051 · reader-protocol: v3-grounded-checkpoint*
 
 ## Reader reaction
 
-The title got me. I read "Nothing Underneath" on the cover of the chapter and thought: that's the coat plan, that's obvious. Then the chapter made it double. Nothing underneath — and everything underneath. The chapter is forty minutes of what's underneath: her own hands on her own body, the shame-voice arriving and "finding nothing to hold to," the body telling on her (the bloom in the coat lining) and her *letting* it. The title stopped being a pun about the coat somewhere around the mirror scene and became a claim about Vee herself: there is nothing under her anymore, no hiding layer, and she went to him that way.
+Oh, this chapter. I've been waiting chapters for Vee to act, and she finally does — the whole thing is hers, and it's the hottest and the warmest the book has been at once.
 
-This chapter swept me completely. The preparation sequence is some of the best sustained heat in the book — and it's heat with Vee's whole interior riding on it. Her standing at the mirror, deliberately touching herself, deliberately *stopping*, twice ("denied a second time and no nearer anything that was hers to take" in the car — I gasped at the cop-light fake-out) — this is the shame-and-wanting braided thing this book does better than anything else I've read. The line that owns the whole chapter: "tonight she would take all the too-much of herself… and finally use it for the one thing it had always been for." That's Vee flipping the "stripper's body" shame she's carried since chapter fourteen and making it a weapon. I was rooting for her out loud.
+The preparation scene is where the chapter lives for me. Her hands going to the everyday bra out of habit and then correcting to "the pretty one" before catching up with the joke — Pace is getting neither — that tiny comedy of the body outpacing the plan was completely true. And the edging herself in the mirror: I love that she denies herself on purpose, that the denial is framed as *power* ("she left it. … it left her feeling, of all things, powerful"). It's not teasing for the reader; it's her deciding she wants him to be the one. Then the coat buttoned "to the collar, decent to the knee" over all of that — the respectable surface over the naked intent is such a Vee image, and it rhymes with everything this book does with surfaces.
 
-And the doorway scene. His aborted "Vee, I l—" and her cutting him off with the coat — I actually put the book down. Because here's the ambivalence I can't shake: she *heard* him start to say the word. The one she went to war over in December. The one she drove all night to avoid having to hear, because if he says it there, on the doorstep, mid-apology reflex, it's an accident, not a choice — and she wants it chosen, at the right time, for real. So she answers with her body instead of words: "the words had failed her and this would not." Whether the word will ever come, properly, the page leaves open, and so do I. But the sex reads as them: "hard and fast and graceless, which was the truth of them tonight." Then he puts his head on her breasts, calls her by name, and she cries — and I did too, honestly. "Nothing needed saying now" — I'm suspicious of that "now." It feels true tonight and fragile by morning.
+The drive is where I got genuinely worked up. Kayla with the laundry basket while Vee stands there "wearing not one stitch of the underwear Kayla was mourning" is the comic peak — dying by inches to a sock-by-sock laundry report. Then the masturbation at speed on the county road, and the siren: my stomach dropped with hers. "Her hand flew back to the wheel… her heart shot up into her throat" — the terror of being *caught*, in exactly the word she'd have used, the mother's vocabulary of shame closing over the fantasy. And then the cruiser passes her by. That whole sequence is the best sustained heat in the book so far, and almost none of it is sex with another person.
 
-Then the kitchen. Pancakes at midnight, and the apology she never got in December: "I'm sorry. I never meant to hurt you. I missed you so much." On one knee. His voice cracking. That's the romance peak of the book so far for me — more than the doorstep, more than the sex. He still hasn't said *the* word. She says she "had everything she had driven out through the cold to get," and I believe her, tonight. But I notice she's decided not to want the word "tonight" — "there was no room in her for wanting anything he hadn't given." That's a reprieve, not a resolution.
+The doorstep itself — "he looked at her like a starving man, and he looked at her like a man just told he is forgiven, and the two were one look" — that's the line of the chapter. What undoes me most is that she doesn't let him finish "Vee, I l—". She came for everything *but* the word, and the book withholds it again — and this time the withholding felt right rather than cruel, because what he gives her instead is the apology, on one knee, with his voice cracking. Whether he loves her is still open. I'm not letting the book or myself settle it.
 
-Kayla in the hallway is the funniest, most excruciating laundry-monologue cameo, and the Kayla beat ("If there were any justice she'd be struck where she stood") had me laughing while squirming. Cassie's Sunday "Hmm." is perfect — one syllable, the eyebrow, everything.
+Small friction: the pacing of the sex on the doorstep runs a touch choreographed (the hobble to the couch, "made it maybe three hobbling steps" — that beat felt written more than lived). And the ending with Cassie's "Hmm" — a perfect dry button, and the least "Hmm" Cassie has ever spent; she knows, and she's letting it be.
 
-Suspicion: none of anyone. Randi isn't on the page past the borrowed certainty in Vee's head, and the heels — those heels — carry her fingerprint all over this scene. The shoes "not there to hold the shoe on" from last chapter pay off exactly. If anything I feel the machinery of the Randi plan humming underneath my happiness: Vee is back inside his care, exactly as designed, still not knowing she was ever chosen. That ache is mine, not the book's.
+Title: "Nothing Underneath" is literal, of course, but also — this whole book is about what's under surfaces, and this chapter is Vee deciding that under all the shame she was shown to a woman ready. The volume title "A Warm Reception" finally lands: the warm house, the door left shut until she knocked, and his receiving her. Cover tagline wasn't in my packet beyond the cover-board line.
 
-I wanted the blonde to die — and Vee killed her at the door: "no man put on music like that for a woman." The music detail was genuinely tense for a half page.
+What I dread/expect next: he *almost* said love twice now. Randi doesn't know Vee kissed her — and Brooke's threat is still sitting over that. Guess only: Randi hears about tonight and it cuts her both ways — joy that Vee came back from the edge, and grief that it was Pace's door Vee knocked on, not hers.
 
-**What I want next:** I don't trust this peace to hold, and I don't want the word crisis resolved — I want the three-body problem back on the table. Guess from here: Randi's Brooke ultimatum and this reunion are on a collision course; the threesome configuration Pace kept building in his drunk kitchen picture is nearer than Vee knows.
+**Cast present (in person):** Vee, Pace, Kayla (hallway), Cassie (Sunday, at desk). Mentioned: Randi, Vee's mother.
 
-**Cast present (in person):** Vee, Pace. Kayla (hallway); Cassie (Sunday dorm, two lines). Mentioned only: Randi (via her heels and her voice in Vee's head), Vee's mother (via the word).
+**Heat:** 3 — sustained wanting from the mirror through the drive to the doorstep; the charge dominates the chapter.
 
-**Heat:** 3 — the wanting is the entire chapter; she spends it wound deliberately tight, and the doorstep scene burns.
+**Romance:** 3 — apology on one knee, cracked voice, pancakes at midnight; the reunion the book has been starving for.
 
-**Romance:** 3 — the apology on one knee and "I missed you so much" is the book's warmest declaration so far, all the more so for costing him.
+**Motifs & images:** the coat (church coat hiding the body — reversal of the flannel motif from ch10); heels put on "first, and just about only"; frosted plum polish kept up "for a man she'd no longer been sure would ever see them again" (repeat, ch17/36); open door banging in the wind; pancakes made from scratch (repeat of Pace-cooking motif); "Vee" spoken (repeat of December).
 
-**Motifs & images:** Heels first vs. "last thing, only thing" (repeat: Randi's shoes from last chapter); the mother's voice arriving and finding nothing (repeat: "floozie," ch16); the coat (repeat: cardigan, flannel — clothing as concealment, here inverted); feeding as love, pancakes at midnight (repeat: every meal Pace has made); the open door left banging.
+**Symbolism:** the coat as the respectable surface over naked truth; her body reclaimed from apology — "take all the too-much of herself… and finally use it for the one thing it had always been for."
 
-**Symbolism:** The coat itself — respectability buttoned over appetite, the church coat hiding the body that has decided to stop hiding. The dark bloom in the lining: the body's signature she finally signs instead of erasing.
+**Characterization:** Vee deepens enormously — shame and desire finally on the same side. Pace lands as consistent: he can't say love but can kneel. Cassie's single "Hmm" deepens her in four words.
 
-**Characterization:** Vee deepens enormously — this is her most agentic chapter in the book; she is the one who reaches, shows, decides. Pace gains in the apology: the wall comes down and what's under it is "so plainly glad and so plainly wrecked." Nobody thins.
+**Pace — within the chapter:** the mirror scene runs long but earns it; the kitchen afterward is warm and unhurried, exactly right.
 
-**Pace — within the chapter:** The solo preparation runs long but earns it; the drive sags a hair in the Kayla/diner stretch. Otherwise flawless build-and-release.
-
-**Pace — chapter to chapter:** Full recovery of momentum after four chapters of ache — the reunion the whole break arc was driving at, delivered.
+**Pace — chapter to chapter:** peak — the book's central tension (will they come back together) resolves its first movement; strong momentum for whatever the Randi fallout is.

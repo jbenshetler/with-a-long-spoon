@@ -309,6 +309,13 @@ the target and finding id.*
   (opus, sonnet), at CAPTURE 6 with NEXT 9, and both land on beats the author protects: the
   shirt told with pride, and Pace's routine in his voice. Every remaining retelling is a
   different version for this audience. It's a breather (see the standing standard).
+- **Run of 2026-12-14 (full: fact memory, capture ch1–52, cold reads, letters; $38.01).**
+  **vol1 C3, Kayla's Saturday hair appointment:** recorded, no change (author ruling
+  2026-12-14). One editor (opus) quotes it; it surfaced once before (11-22) inside the
+  ruled "friends vanish" finding and no reader in any lane has ever raised it. The
+  cluster's "3 editors" counted neon and muse, who complain about ch12 recap, not the
+  appointment. **vol1 C8, Brooke:** the institution is the intent (author ruling
+  2026-12-14; see 11-28); third run in a row with no new evidence.
 - **vol1 C7 (2026-12-11), slips:** the Ohio flight stands (`the-induction.md:33`): from
   parts of Ohio it's a ten-hour drive, and the flight's cost is about class and how Vee grew
   up. The Bench's "chapter dinner" on a Friday is now "the sisterhood thing"

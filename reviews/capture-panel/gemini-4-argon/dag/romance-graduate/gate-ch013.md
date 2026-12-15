@@ -1,28 +1,39 @@
-*capture-dag-v3-grounded · gate ch013 · gemini-4-argon · romance-graduate · prompt-sha f302bdd10d12 · prose-sha a687ce4c6f6f · dated · memory grounded: facts ck-ch010@consensus (audited, 1 non-fact sentence(s) dropped, 1 trimmed) + raw ch011..ch012 · history ch001..ch012 · ledger no seed c19efc8094f6 · 2026-11-28*
+*capture-dag-v3-grounded · gate ch013 · gemini-4-argon · romance-graduate · prompt-sha f302bdd10d12 · prose-sha a687ce4c6f6f · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 1 trimmed) + raw ch011..ch012 · history ch001..ch012 · ledger no seed 464a65b3913c · 2026-12-14*
 
 REACTION
 
-HE MAKES HIS OWN CLOTHES?! HE IS GOING TO SEW THE DRESS HIMSELF?!
+HOLD EVERYTHING.
 
-Wait. Stop. I have to put my face in my hands for thirty seconds because I literally put in my ledger after Chapter 10 that Pace or Randi was going to buy her that russet silk dress, and I was already half-bracing myself for how the book would pull it off without feeling like a tacky billionaire trope—and instead, *he didn't buy the dress*. He didn't even buy the brick-red shade she described from the magazine, because brick-red would have clashed with her copper hair! He went and bought a bolt of deep wine-burgundy silk that matches *her* coloring, laid it on the white oak table in his glassed-in porch overlooking the Blue Ridge mountains, and asked if he could measure her in her underwear in the afternoon sunlight and *build the gown for her with his own hands*!
+*"I'd like to make it for you," he said. "The dress. If you'll let me... To do it right I'd measure you first — down to what you'd wear under it, in good light, so I can see how it'll fall."*
 
-And the callback to Chapter 5! Remember when Vee first saw him in the coffee line on Wilson and thought: *"The shirt was the tell: soft with washing, the cuffs rolled back twice over forearms that filled them, and still it sat on his shoulders like someone had measured him for it. A workingman's shirt didn't fit like that."* AND THE FLANNEL SHIRT SHE KEPT FROM THE TRUCK HAD NO TAG IN IT BECAUSE HE SEWED IT HIMSELF! Everything in this book is load-bearing! Every single detail from eight chapters ago just clicks into place like one of Pace's screwless white-oak dowel joints!
+Excuse me while I slide off my chair onto the floor and die!!
 
-Okay, let me back up and scream about the title and the house tour first, because the dramatic irony in this chapter had me clutching my chest while my heart was simultaneously melting into a puddle.
-Look at the clues Vee walks right past on her tour of the house:
-1) *"The house was warm. Too warm — a close, even heat with no draft in it, and she almost said something, did you leave the heat on?"* Why does Pace always keep the house so warm?! Because in Chapter 1, Randi gets freezing cold after sex, AND because Pace already knew when he turned the thermostat up today that he was going to ask Vee to strip down to her satin underwear in the glass sunroom to be measured!
-2) The chapter title: *Two Towels*! *"Down a hall to the left: a bathroom, plain, clean, two towels on the rod."* Vee doesn't think a thing of it, just registers two towels in a clean bathroom—and WE know that's the bathroom where Randi locked the door in Chapter 1, and there are two towels on the rod because a woman regularly showers/stays here (or Pace put two clean ones out for himself and Vee today)!
-3) *"At the end of the hall a door was shut, the only closed door in the house. She stopped in front of it. 'What's back there?' 'My bedroom.'"* And remember in Chapter 1 when Pace gave Randi the house tour on her first visit?! *"He had told her, when she toured the house, that he had built the furniture. In his bedroom he lifted the top off the heavy, awkward table..."* When Randi toured the house, the bedroom door was open and the bench had its tabletop on! With Vee, she's wearing her good satin underwear hoping he'll take her straight through that door at two in the afternoon, and he *leaves the bedroom door shut*! Why? Because he's not rushing her to the bench (or the bed)—he's taking her to the sunlit porch with a measuring tape!
+Wait — back up, back ALL the way up, because my ledger note from Chapter 10 just came true in a way I never in a million years would have predicted! I thought he was going to *buy* her the russet silk dress from the magazine! No! Buying a dress is what a generic billionaire romance hero does! Pace didn't buy the dress — first of all, because the brick-red magazine color would have fought her copper hair and peach skin, so he went out and found a bolt of deep wine-burgundy silk that matched *her* instead of the magazine! And second, HE MAKES HIS OWN CLOTHES?!
 
-And can we talk about who Pace actually is in this chapter? Every layer we just got about him made me fall ten times harder:
-- The cracked-spine fantasy paperbacks on the bottom shelf from when he was a middle-schooler!
-- The small door closing in his face when she asks *"Are your parents rich?"* (File that away right next to the scar under his chin and Daphne!)
-- The MRI patent! Look at how his math brain works—and look at the metaphor tucked right into his explanation of error-correcting codes and MRI signal processing:
-*"How to send a message so it survives getting chewed up on the way out... Say it more than once so the noise can't kill it."*
-*"Finds the picture in the noise in a fraction of the passes."*
-That isn't just how his patent works—that is literally what he does with women! With Randi on the bench, waiting through the noise of her sorority performance until the real signal came through; with Vee, cutting through all the noise of her mother's shaming voice and her dating history to find the real picture of what she wants! And the fact that the part of his patent he actually cares about—the part that lights him up like a six-year-old talking about dinosaurs—is that a scared, sick kid doesn't have to lie in the loud MRI tube as long?! Shut up. Just shut up, I love him so much it's actually going to ruin my life when the secret blows up.
+Remember in Chapter 5 when Vee noticed his shirt at the coffee shop?! *"The cloth was better than a work shirt's had any business being, soft and close-woven, and the shoulder seam sat right on the bone where it belonged."* And in Chapter 8 when he picked her up for dinner in a pale blue broadcloth shirt that fit him like it was built on him! And the flannel shirt from the mountain had *no tag in it* because HE MADE IT HIMSELF! "I couldn't find a shirt I liked, so I made one." Who is this man?! He's a math PhD who licenses a signal-processing patent that gets scared sick kids out of MRI tubes faster, powerlifts in the mornings, builds dowel-jointed white-oak furniture in a spotless two-car woodshop, cooks with an old chipped KitchenAid, reads dragon fantasy paperbacks, AND drafts and sews custom shirts and silk evening gowns?! And somehow — *somehow* — it doesn't read like a cheesy Mary Sue wishlist because every single one of those things comes from the exact same character root: *"Patience. Paying attention."* If he wants a thing to fit right, he learns how the joints lock or how the seams lie flat and he builds it with his hands!
 
-And now we are standing in a glass room full of flat, bright afternoon light, she is wearing the satin underwear she put on for him this morning, he has a coiled measuring tape in his hand, and she just said *"Yes — of course, yes"* with no hedge in it. Give me Chapter 14 THIS INSTANT.
+And let's talk about the *erotic architecture* of what he just set up, because I am dizzy:
+1. Vee wears satin underwear to his house because Kayla told her *"He wants you for the afternoon."*
+2. She stops in front of the only closed door in the house — his bedroom! Where WE know the walnut spanking bench is sitting disguised under its tabletop! — and leans toward it, waiting for him to open the door and take her to bed.
+3. And just like on the front porch when he was the first man in her life to *stop* a kiss first, he doesn't open the bedroom door! He leaves her wanting, turns her gently by the elbow back toward the light, shows her his whole life and his mind and his hands, and brings her out to a glassed-in sunporch at two o'clock in the afternoon ("in good light" — that's why he invited her at 2 p.m.!! For the afternoon light through the glass!).
+4. And NOW, instead of taking her satin underwear off behind a closed bedroom door in the dark like she braced for, he is asking her permission to strip her down to that exact satin in the bright, pouring afternoon sun in front of a wall of windows and a mirror, and put a measuring tape all over her body!
+
+*"He couldn't make it without seeing her. That was the only thing standing between her and it — her own willingness to be looked at. 'Yes,' she said. 'Yes — of course, yes.'"*
+Once again: *Every yes was freely given. until saying yes is the most erotic thing she has ever done.* He is about to measure her in her satin underwear in the middle of the sunporch in broad daylight, and my heart is hammering!
+
+WAIT A SECOND. Before we get carried away by the romance of the burgundy silk, look at the chapter title:
+*Two Towels.*
+Why is the chapter called *Two Towels*?!
+Only one line in the entire chapter mentions it: *"Down a hall to the left: a bathroom, plain, clean, two towels on the rod."*
+Vee doesn't even think twice about it during the tour! She just walks right past it into the office!
+Why are there TWO towels on the rod in a one-bedroom house where a man lives alone?! Because *one of them is for Randi*! (Or wait — is the second towel Randi's from Chapter 1 / Chapter 11, or did Pace put out a fresh second towel for Vee, or is it the physical trace of the other woman in the house sitting right there in plain sight on the bathroom rod while Vee walks past it?!) And notice the other trace of Randi that Vee walks right past: *"The house was warm. Too warm — a close, even heat with no draft in it... She filed it under the small mysteries of him and let it go."* WE know from Chapter 1 and Chapter 6 and Chapter 11 why Pace keeps his house so warm — because Randi gets freezing cold, especially after sex, and likes the house warm!
+
+And two more huge catches in this chapter:
+1. When Vee asks *"Are your parents rich?"*, look at what happens to Pace: *"Something crossed him at parents — a small closing, there and gone, a door easing shut two rooms away. 'No,' he said."* Add "parents" to the list of Pace's mysteries right alongside the scars (eyebrow, under the chin), eating only with his right hand, and Daphne's closed door!
+2. Look at the book Vee pulls off his shelf: *"Error-correcting codes... How to send a message so it survives getting chewed up on the way out. You build the redundancy in... Say it more than once so the noise can't kill it."* AND his MRI patent: *"the machine's straining to pick up something really faint, and it comes in buried under noise, and the whole game is telling the real signal from the junk."*
+Hello?! Is that not the entire thematic thesis of Pace's character — and his tragic flaw with Randi?! His whole life's work in math is listening for the faint real signal buried under the noise, building redundancy in so the truth survives! With Vee, he hears the faint signal of her throwing away a dream about a dress on top of a mountain and brings it back to her made real. With Randi, he heard the faint real signal on the bench in Chapter 1, and now Randi is flooding the channel with so much noise that he's misreading her signal!
+
+I am on the edge of my seat. We are standing on the sunporch, the measuring tape is in his hand, the satin is under her clothes, and Chapter 14 is right there.
 
 GATE 13 — Two Towels
 DECISION: CONTINUE
@@ -31,12 +42,13 @@ NEXT: 10
 HEAT: 2
 ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: The reveal that Pace didn't buy the dress—he bought burgundy silk matched to *her* coloring and is going to sew it himself, just like he sewed the tagless flannel shirt she's been sleeping with—is one of the most romantic, character-perfect turns I've ever read. And ending right as she says "Yes" to being measured in her underwear in his glass sunroom has me frantic for the next chapter.
+WHY: The reveal that Pace invited her at 2 p.m. for the sunporch light so he could measure her—down to the satin underwear she wore for him—to *sew her the honor-society dress himself* out of burgundy silk matched to her skin made me weak in the knees. Meanwhile, the chapter title (*Two Towels*) hanging quietly in the hallway bathroom is pure Hitchcockian suspense.
 
 LEDGER
-+ LOVE: The reveal that Pace sewed his own shirts (explaining why Vee's borrowed flannel had no tag and why his shirt in Chapter 5 fit his shoulders like it was measured for him) and that he's going to *make* Vee's honor society dress himself.
-+ LOVE: Pace lighting up like a six-year-old over his MRI signal-processing patent because it gets scared, sick kids out of the loud tube faster—and the cracked-spine fantasy paperbacks on his bottom shelf.
-+ WAITING: To find out what's behind the "small closing, there and gone, a door easing shut two rooms away" when Vee asked about Pace's parents.
-+ WAITING: The measuring scene in the glassed-in porch right now—Vee in the satin underwear she wore for him, in broad daylight, with Pace's measuring tape.
-~ W10.3 ANSWERED: The dress came back ten times better than I guessed—Pace didn't buy the brick-red magazine dress; he bought a bolt of deep wine-burgundy silk matched to her copper hair and peach skin so he can build the gown on her body himself.
-~ W12.3 ANSWERED: Vee finally walked into Pace's house—noting the extra-warm thermostat, the two towels in the bathroom, the white-oak furniture with screwless dowel joints, and the *closed* bedroom door before he led her out to the glass porch with the bolt of silk.
++ LOVE: The reveal that Pace made the tagless flannel shirt (and his own well-cut shirts) himself, and that "Patience. Paying attention" is the single root behind his math, his woodworking, his cooking, and his tailoring.
++ LOVE: Pace's explanation of error-correcting codes ("Say it more than once so the noise can't kill it") and his MRI patent (finding the faint real signal buried under the noise) as a mirror of how he listens to people — and how he's getting jammed by Randi's noise.
++ SUSPICION: The chapter title *Two Towels* — Vee walks right past the two towels on the bathroom rod (and the too-warm house kept heated for Randi) without realizing she's looking at the trace of another woman.
++ WAITING: What happened with Pace's parents ("a small closing, there and gone, a door easing shut two rooms away").
++ WAITING: The fitting on the sunporch — Pace measuring Vee in her satin underwear in the bright afternoon light!
+~ W10.4 ANSWERED: The dress came back better than I ever imagined: Pace didn't buy the brick-red magazine dress; he bought a bolt of burgundy-wine silk that actually suits Vee's coloring and is going to sew the gown for her himself.
+~ W12.5 ANSWERED: Vee is inside Pace's house at two o'clock, and instead of taking her straight through the closed bedroom door (where the bench is!), he gave her the full tour of his life and brought her to the sunporch with a measuring tape.

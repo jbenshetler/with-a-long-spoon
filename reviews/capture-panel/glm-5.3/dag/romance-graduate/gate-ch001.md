@@ -1,31 +1,26 @@
-*capture-dag-v3-grounded · gate ch001 · glm-5.3 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 93e816807722 · dated · memory grounded: facts none · history none · ledger no seed f9519cff5c66 · 2026-11-28*
+*capture-dag-v3-grounded · gate ch001 · glm-5.3 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha b441d6f23332 · dated · memory grounded: facts none · history none · ledger no seed f9519cff5c66 · 2026-12-14*
 
 REACTION
 
-Okay. *Okay.* This is the thing I've been telling people I'm looking for and nobody believes exists.
+Okay. I've read a thousand of these scenes and I can usually predict the beats before the author gets there, and this time I couldn't. The apple thing alone — he's noticed she eats thin slices faster when the cut sides show, and she's never going to know he knows that. That's the kind of detail you can't fake. The whole book is watching a man watch her, and I actually believed him.
 
-I've read the "she begs and it's hot" scene four hundred times. This is not that. The moment that got me was him *listening for the right please* — the waiter-voice please versus the real one. I actually put the Kindle down. That's a man with an ear, and a writer with an ear, and I haven't seen either in a long time.
+The scene itself was hot — I'm not going to pretend otherwise. The edging and the begging and the "not yet" while he waits for the *right* please — the distinction between her waiter-please and the real one is the single best thing in the chapter. And then "There you are, Randi" — which is the first time I got actually gut-punched, because wait. **Randi.** The blurb says Randi and Pace want Vee. So this scene I just read as the emotional center of the book... is already off the rails. Randi is the *other woman in the plan* and Pace just dismantled her. That bathroom mirror sequence — her putting the face back on like armor, deciding in real time "not tonight — not ever" — is one of the more devastating things I've read in this genre. She got seen and her whole survival strategy is built on never being seen, and she chose the mask while I was still hoping she wouldn't.
 
-But the whole chapter is the bathroom. He does everything right — the water left out, the door he doesn't open, the Daphne backstory dropped in two sentences that tell me more about him than most heroes manage in three books — and she goes in the bathroom and rebuilds the face. "He could have the face. The face was very good. The one he had found was going back behind it, and she was not coming out again." I got chills. This is a horror beat hiding inside an erotic one, and it's working on me completely.
+The water-bottle cap under her thumbnail. He notices it, takes it from her, says nothing. And the lock clicking — a thing she'd never done in his house — and he *doesn't knock*, because of Daphne. That backstory drop is exactly the right amount: one name, one mistake, done.
 
-And the detail that broke my heart a little: the water bottle cap under her thumbnail. He clocks her hurting herself, small, and just... takes the bottle and pulls her closer. Doesn't say anything. I love him and I'm terrified for him.
-
-The heat is real — the apple straddle, the slow undressing on his knees, the bench scene itself, all of it landed. But the reason I'm not putting this down tonight is that final image: the bench as a table again, and the two of them going to "stay tonight" with her smile arranged and him quietly happy about a woman who isn't in the room anymore. The book *knows* the tragedy of the aftercare scene. He thinks it was a triumph. She thinks it was a breach. Same ten minutes.
-
-Wait — and the blurb says Randi is the one who's supposed to want Vee. So this Randi, this is *that* Randi, the sorority girl with a boyfriend whose last name her sisters don't know. The book has been quietly telling me who she is the whole time and I didn't clock it until I went back to the jacket. Oh, this is going to hurt someone.
+What kept me from peaking harder than I did: it's almost entirely in his head. The one moment we get inside her is the bathroom, and it's the best writing in the chapter. I wanted a little more of her before that. But the shift at the end — "she was going to have to figure out what to do about this" — leaves me genuinely unsure whether she's about to weaponize Vee or protect her, and I need to know which. That's a hook that works.
 
 GATE 1 — The Bench
 DECISION: CONTINUE
-CAPTURE: 9
-NEXT: 9
+CAPTURE: 8
+NEXT: 8
 HEAT: 3
 ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: Explicit and hot without a single recycled sex-scene sentence, and underneath it an actual psychological tragedy being built in real time. The bathroom mirror scene is the best thing I've read in the genre in years. I need to know what she does with this.
+WHY: Explicit and psychologically exact at the same time, which is exactly what I'm starving for. The mirror scene ruined me a little. I want to see what she does with this.
 
 LEDGER
-+ FEAR: That Randi will armor back up permanently and Pace will keep mistaking the face for her — that the tenderness he thinks they shared tonight is already lost
-+ LOVE: Pace — the man who leaves water out and doesn't knock on a locked door
-+ SUSPICION: The blurb's "plan" — Randi wants Vee and is using Pace; this chapter is why she can't want anything openly
-+ WAITING: Vee's entrance — the woman who doesn't know there's a plan
-+ WAITING: What Daphne cost Pace, and whether Randi's "not ever" is the thing this series is actually about
++ FEAR: that Randi is going to run the Vee plan partly to protect herself from ever being found again
++ LOVE: Pace — the way he slices the apple and waits and doesn't interpret for her
++ SUSPICION: the bench was built "for her" — he planned this dismantling of her more deliberately than the chapter admits
++ WAITING: how Randi's "figure out what to do about this" collides with the Vee plan

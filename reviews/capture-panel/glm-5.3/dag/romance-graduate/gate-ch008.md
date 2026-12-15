@@ -1,41 +1,31 @@
-*capture-dag-v3-grounded · gate ch008 · glm-5.3 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha b4dea2c4af1e · dated · memory grounded: facts none + raw ch001..ch007 · history ch001..ch007 · ledger no seed 521a20a94515 · 2026-11-28*
+*capture-dag-v3-grounded · gate ch008 · glm-5.3 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha b4dea2c4af1e · dated · memory grounded: facts none + raw ch001..ch007 · history ch001..ch007 · ledger no seed bfd0e533c3ef · 2026-12-14*
 
 REACTION
 
-Oh, this book. This book keeps doing the thing where the surface is warm and soft and the underneath is a load-bearing wall, and I keep catching it only after it's moved me.
+The three words of this chapter are in the title. *May I choose.* And I watched him win with them. The whole book has been teaching me to hear this man's asks the way you learn to hear a chord — "may I call you," "don't answer tonight," "red, tell me anytime" — so when he said "May I choose?" at that menu I actually put the book down for a second because I could see both doors again. He's taking her order for her the way he took her pencil back at the exact line she could solve. He's feeding her things she can't read. And Vee *sat there aroused by vocabulary* — "each soft sound a closed door with something behind it, wanting things she had no names for, content for once not to know" — and I thought, oh no, honey, the entire book is going to do that to you.
 
-First: "I don't kiss a man I've known a couple of days" — and her own feet refusing to walk. That's the whole Vee engine in one beat. The reflex — the old rule-keeping part that catches the thread before it drops — fires *at the worst possible moment*, out of pure habit, and then something newer and hungrier holds her in place. And I love that it's the *hand going taut between them* that stops him. He'd already given up. He'd smiled "like she'd told him something true and fine about herself" and turned back toward the dorm — he was *gone*, the kiss was over, never happened — and her body wouldn't go. And THEN the book has the nerve to make her say "but I'm making an exception" like a girl pretending to be in charge of a decision her feet already made. "Every yes freely given. That was the problem." I keep hearing the blurb like a bell.
+The hunger passage is the best thing since the pool. "The hollow only opened wider, asked for more before she'd swallowed... down into something that had been empty a lot longer than since noon." That's chapter one's apple girl and chapter six's "did she eat all of it?" all converging — he fed Randi slice by slice and Randi curates Vee's body for his consumption, and now he's literally feeding Vee, and the book is not even pretending the food isn't the body. And the moment where she notices she stopped watching herself eat — that's her mother's voice leaving the room, and it happened with a man the plan sent. Both doors. Always both doors.
 
-But Pace's half of it is what got me, honestly. He doesn't move. He leaves the last inch. She has to cross it twice — first the small kiss she brings, then the real one she takes *while the grin is still on her mouth*. "Felt him smile inside the kiss." I read that line twice. It's chapter 1's whole ethic — he takes only what she gives — but now it's aimed at a girl whose yeses arrive ahead of her, and the tension is that *he knows that about her* and is governing it, and I know he's doing it partly on Randi's behalf, and Vee thinks it's just who he is. The tenderness is real AND it's the plan. W3.3 is still open and the book just fed it a full candlelit dinner.
+Small things I loved: "right hand, a pattern now" — she's clocking his rules the way I'm clocking them. The powerlifting detail actually landed the forearms question from chapter five. Christine knowing him — he has roots, he's kind to older women, and none of it is performable. Cassie's "That's not a boy. That's a man" — she keeps being the only honest witness Vee has and the dread of that keeps me up.
 
-The hunger writing. I knew this was coming — she's been "quietly starving" since the jacket — but I didn't expect the dinner to be the starvation scene. "It went down into the hollow and the hollow only opened wider... something that had been empty a lot longer than since noon." That's not food writing, that's psychology wearing a bread basket. And "she wasn't watching herself eat, as some part of her almost always was, and she didn't notice she'd stopped" — Randi has the food police, Vee has the body-watching, and this chapter quietly turned off the watcher for one evening. The blurb said "fine has never once been enough," and this is Vee getting her first taste of not-fine.
+And the kiss. The RULE arriving at the worst moment — her old reflex coming back online right where the softness should have made it easy — and her feet refusing to follow it. She closed the distance HE had already given up. He stood in the shadow and left the last inch, and she took it. This book keeps making the woman make the move and making that the hottest thing on the page. "Felt the space he'd left her — let herself want it longer than she'd have thought she could bear. Then she leaned in and took it." I put the book down again.
 
-And the *right hand*. I noticed it with her, tracked it with her, and the book never winked. "Always the right, never the other, some consistent rule he kept." Why? Powerlifting injury? Something from Daphne? I have no map and I like having no map — that's W1.5-adjacent, a new little locked door this book will pay off or I'll grudge it forever.
-
-Cassie's "That's not a boy. That's a man." — flat, no teasing, and she *didn't tease her about this*. Cassie's approval is the loudest endorsement in this book and I don't know yet if it protects Vee or just raises the stakes. And the eleven words she says are all true, and nothing bad has happened yet, and that's exactly what scares me.
-
-Also — where was Randi this chapter? Entirely absent. And I noticed her absence like a draft. No texting Vee from the shadows, no check-in, nothing. Which means the last thing I know about Randi's mental state is chapter 6: the woman who drove to his house wet, narrating the future, keeping Vee's secret-confession out of her own mouth. Two chapters now where the plan advances without its author on stage. The bench is getting closer — "Do you think she'll like the bench?" — and Randi's getting no screen time as it approaches. That's either restraint or a fuse. I'm watching it.
-
-One honest fidget: this is now the second Vee-solo chapter out of the last three (the pool, then dinner), both quiet, both no Randi, and dinner ends on the first Pace/Vee kiss. I'm not stopping — the kiss was earned in a way most first kisses in this genre flatly are not — but the book has spent its heat on texture for two chapters running and I want the next one to cost something. Bring me back to Randi's head. Or bring Randi to the bench. Something's loaded and I want it fired.
+Two quiet Vee chapters' worth of worry from last week is over. This is the heat and the tenderness arriving together. If Randi doesn't get a POV of finding out this happened, I'll riot politely.
 
 GATE 8 — May I Choose
 DECISION: CONTINUE
 CAPTURE: 8
-NEXT: 8
+NEXT: 9
 HEAT: 2
 ROMANCE: 3
-ALMOST-STOPPED: "A little later a drip of the smoky one slipped off his bread" — mid-meal, I briefly wondered if the entire chapter was going to be a dinner; the right-hand pattern was what re-hooked me.
-WHY: The kiss under the tree is the best first kiss I've read in ages because she has to take it twice and he leaves the last inch both times — but it's a whole warm quiet chapter and Randi has now been offstage two of three chapters. I want the fuse.
+ALMOST-STOPPED: none
+WHY: The dinner is the trap working at full tenderness — feeding, choosing, the kiss she initiates under the tree — and every warm thing landed double because I know the plan. The hunger-writing and "May I choose?" are the series at its best.
 
 LEDGER
-+ FEAR: That Vee just handed over the last unguarded piece of herself — the watcher is off, the rules are making exceptions — right as the bench approaches; the girl with no brakes just found a man who never applies any
-+ LOVE: Pace and Vee under the tree — him leaving the last inch twice, her crossing it with the grin still on
-+ GRUDGE: The book has benched Randi two chapters out of three while her own plan closes on the target — I want her on stage and I'm starting to resent the substitution on the reader too
-+ SUSPICION: The right hand — a rule he keeps without thinking, always the right; injury, Daphne, something physical, and the book planted it on purpose
-+ WAITING: Vee's "I'm making an exception" — her rules are now officially breachable by him; what's the next rule to go, and does it go in a direction she chose
-~ F3.1 DEEPENED: The hunt's tenderest success yet — Vee's "don't kiss a man I've known a couple of days" rule broke on the second date, exactly on schedule for a plan I've watched from the inside
-~ W3.3 DEEPENED: Her first real *no*-shaped moment fired and her own body overrode it a beat later — the yes that costs her is still out there and the defenses are coming down one dinner at a time
-~ W7.3 RESOLVED: She answered — "I'd love to," sent Friday evening after typing it longer and taking it back down; the restraint was hers and so was the breaking of it
-~ W1.5 SHIFTED: The right hand joined the file of Pace's unexplained parts — Daphne's cost is accruing physical details
-~ F1.1 SHIFTED: Randi's absence itself is becoming the tell — the face offstage while her wanting does all the work is a new shape of the same armor
-~ L1.2 DEEPENED: He read the "couple of days" rule as "something true and fine about herself" and gave up the kiss without a flicker of pressure — the man keeps escalating in tenderness while the plan escalates in reach
++ FEAR: that every piece of Vee's surrender — the eating, the mint, the kiss she initiated — is being banked by the plan, and Randi will one day hear it all secondhand in Pace's lap
++ LOVE: the kiss under the tree — she made the exception, she closed the distance, and the grin inside the kiss
++ SUSPICION: the right-hand rule she noticed — there's a reason and the book is going to make it matter
++ WAITING: Randi finding out the dinner happened and the kiss happened — the debrief of THIS one
+~ W7.2 ANSWERED: the "don't answer tonight" yes was sent, and the dinner it bought has happened
+~ W4.3 DEEPENED: Vee fell for the whole evening while I sat here knowing the menu — the Randi-want collision is going to hurt worse now
+~ L3.2 DEEPENED: the laugh, the wanting-it-longer-than-she-could-bear, Vee is falling at speed

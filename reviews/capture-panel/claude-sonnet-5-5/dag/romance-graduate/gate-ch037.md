@@ -1,34 +1,37 @@
-*capture-dag-v3-grounded · gate ch037 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 5d1763c76303 · dated · memory grounded: facts ck-ch030@consensus (audited, 3 non-fact sentence(s) dropped, 1 trimmed) (stale) + raw ch031..ch036 · history ch001..ch036 · ledger no seed b2191f72608b · 2026-12-13*
+*capture-dag-v3-grounded · gate ch037 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 34db52c8c677 · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch036 · history ch001..ch036 · ledger no seed a8cf2e26e259 · 2026-12-14*
 
 REACTION
 
-Pace's head again, and he finally gets to be the one who watches. I wanted this and I'm a little ashamed of how much. The hot part is the squat rack. He stacks plates until he can't think, and the picture keeps getting through anyway: the Mercedes at the curb, the second kiss that doesn't leave, Vee's hand at Randi's waist. Weight is his way of not feeling things, and it fails him. The ending in the shower and then the bare bed with a towel on it is the heat, and it's solo, which suits this book. His fantasy ends with both women turning to find him at the foot of the bed, glad he's there. He needs to be wanted in the room more than he needs either of them.
+Oh, this is a Pace chapter that's one long held breath, and I read it with my jaw tight. It's the first time in a while I've been inside his head, and it's worse in there than I guessed. He has known about the kiss for a while. Vee handed it to him at the stove, "Not that kind of French," and he's been carrying it ever since. In his head it isn't a joke. He builds the curb, Randi up on her toes, Vee gone still and then soft, and he stands at a squat rack hard from it. He's turned on by the exact thing that's going to hurt her.
 
-The chapter knows things the other two don't, and it handed me some of it.
+The gym is the best writing here. One plate sits wrong, and three plates leave nowhere else to go. The weight is how he keeps his mind from going where it wants. It's physical and specific, and the "nothing else could find the door" line works without any explaining. It's also quietly damning. He puts his guilt under a bar.
 
-- **Randi's kiss.** Pace realizes Randi never told him about the mouth kiss, so she has her own secret. He's fine with it. He decides she's going to be Vee's first woman and that he'll be in the room.
-- **The "tits" text.** This is the one that made me sit up. "Vee did not say *tits*. It was nowhere in her." He is one inch from the phone, and he explains it away as costume. I'm clenching my jaw.
-- **"You did not tell someone what a gift was."** That's a creepy line, said with total tenderness.
-- **Stripping the bed.** He airs out the gardenia, the musk and the sheets so Randi doesn't walk into Vee's smell. It's considerate and it's also managing the scene. He has never once been told that's what he does.
+The hinge is the truck ride home. He decides Randi is further along than she's told him, and he works out that she's going there alone. Then he decides he'll be in the room. He'll be the one to put a hand on Vee and slow it down, to watch her face. "You did not tell someone what a gift was." I wanted to throw the book. He calls it care, and I believe he means it, and it's the same thing he did in ch19 when he insisted Vee must "choose every step" while keeping the plan from her. He sees three possible faces for Vee, wanting, hurt, or happy, and he can't make any one hold. That's the most honest he's been, and he still treats her hurt as one of three options.
 
-His "nobody leaving" is the saddest sentence in the book. He wants a house with both of them in it and thinks that's love. The jacket says what it costs. I believe him, and I fear for him.
+The forged text lands here, which I've waited ten chapters for. He knows he never wrote it. "Vee did not say *tits*." He notices exactly the right wrongness, a somebody else in the hall. And then he doesn't follow it. He uses it. He doesn't ask who wrote it, doesn't check who touched his phone, doesn't wonder what Randi had to do with it. He just rolls it into the fantasy and comes. That's the grudge. I'm furious and I think the book wants me to be. Either he suspects and won't look, or his mind is so loaded with Randi and Vee that the clue is just more fuel.
 
-The grudges are small. The gym stretch (plates, chalk, Hal, the big man) is leisurely, and "Good enough for Tom Platz" earns a smile but not much else. The book explains the three-ways-her-face-could-go bit a little too carefully. Randi is still not in her own head, and that's fifteen chapters now. But tonight she's coming, and I'll take that.
+The heat is high, and it's the three-way finally on the page, even if it's his imagination. Randi kneeling, the buckle, her hand going up under the silk, then the bed, then both of them turning to find him at the foot. It's explicit and it works. The ending, making the bed square with nobody in it, is cold and lonely, and that hit me harder than the climax.
+
+Gripes: the sweater description Vee gives him is a lot, and the gym inventory runs long. The fantasy over-explains its own wanting a little. But I was fully in.
+
+The dread: Randi arrives tonight, and the two of them are each holding something about that kiss.
 
 GATE 37 — Presence
 DECISION: CONTINUE
-CAPTURE: 8
+CAPTURE: 9
 NEXT: 10
 HEAT: 3
 ROMANCE: 1
-ALMOST-STOPPED: "The bar went down into the shelf and stayed there. That was the place." The plate-by-plate gym stretch was long before the fantasy got going.
-WHY: Pace alone with the kiss he never got told, and the "tits" text sitting right in front of him, is the dramatic irony I came for, and the solo scene is properly hot. The gym procedure ran long, but "Randi is coming tonight" has me reading on.
+ALMOST-STOPPED: none. The nearest was the gym-bag inventory at the start: "the knee wraps smeared pale with chalk where his hands had been..."
+WHY: Pace finally gets a head again, and he spots that the "tits" line isn't Vee's and does nothing with it except come. The squat-rack self-punishment and the "I'll be in the room" decision are the best, ugliest beats in a while. Randi tonight has me racing.
 
 LEDGER
-+ FEAR: Pace has decided to be in the room when Randi first kisses Vee, so the secret gets staged as a gift with him watching.
-+ SUSPICION: Randi hid the mouth kiss from Pace. She is further along than she's telling and wants it hers alone.
-+ WAITING: Randi arrives tonight, and I want to know what she tells Pace, what she leaves out, and whether he mentions the kiss.
-+ GRUDGE: Pace calls it a gift while planning to watch her face when it happens. He means it kindly and it still bothers me.
-~ S36.4 CONFIRMED: Pace heard "on the mouth" as heat, built the curb fantasy from it, and has started steering toward a three-way.
-~ W26.5 DEEPENED: Pace noticed "tits" isn't Vee's word, and he explained it as costume instead of checking the thread.
-~ F26.1 SHIFTED: The text may unravel through Pace noticing it rather than through Vee mentioning it.
++ FEAR: Pace plans to be in the room when Randi first kisses Vee, to watch her face, and means it as care. It will read as a betrayal.
++ GRUDGE: Pace noticed "tits" wasn't Vee's word, and used the forged text for a fantasy instead of asking who wrote it.
++ SUSPICION: Pace knows Randi is hiding the kiss from him, so he's holding something back from her too. Tonight is the first time each knows the other is holding something.
++ LOVE: The squat rack, one plate riding wrong and three plates leaving nowhere to go. His guilt written in his body.
++ WAITING: Randi arriving tonight, and whether Pace says anything about the kiss or the text.
+~ W34.3 DEEPENED: Pace's reaction to the forged line is finally seen. He knows it's not Vee's voice and doesn't act on it.
+~ S34.1 SHIFTED: He sensed a "somebody else" in the hall but went to fantasy, not to the thread or to Randi.
+~ W35.4 SHIFTED: Randi at his house is now set for tonight, and I'm still waiting for it.
+~ F36.4 DEEPENED: Pace's silence about the kiss, the text and the counter is shown from inside, and it's chosen.

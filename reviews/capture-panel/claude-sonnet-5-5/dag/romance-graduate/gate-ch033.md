@@ -1,31 +1,28 @@
-*capture-dag-v3-grounded · gate ch033 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha c0fe737f7acd · dated · memory grounded: facts ck-ch020@consensus (audited, 2 non-fact sentence(s) dropped, 1 trimmed) (stale) + raw ch021..ch028 · history ch001..ch028 · ledger no seed d520c15208fd · 2026-11-06*
+*capture-dag-v3-grounded · gate ch033 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 3ab79a1d9c35 · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch032 · history ch001..ch032 · ledger no seed b1ad47d6e33c · 2026-12-14*
 
 REACTION
 
-Oh, this one is fun, and it's the first time Vee has had the upper hand in a scene. She texts first. She laughs at him through the window. The air guitar to "Thunderstruck" is the most human thing Pace has done on the page, and I loved catching him unguarded. Then the chase, the shorts waved like a flag, the flash. Vee being quick and brave and silly in a house that used to make her careful is a real turn. She's playing now, not performing.
+This is the fun one, and it's the first time in a few chapters the book has let Vee be a person instead of a wound. The "Thunderstruck" air guitar through the siding is perfect. Her at the window like a thief, hand over her mouth. Pace is allowed to be silly and unguarded, and she gets to see it. I grinned.
 
-The heat is good, and I was with it. The bet is smart, because it lets her say yes without ever saying yes. The wetness being her old shame, and him looking at it like it's true and fine, is exactly the emotional intelligence I came for. "Slow. For me." and the juice and "wonderful" got me too. The scrunchies are lovely, a plain statement that he plans to be around.
+The chase is charming and then it gets properly hot. She's faster than him in heels, she flashes him on a dare to herself, and she notices the wall flinch when she hits his thigh. She's the aggressor for once, and I liked that. Then the spank turns the game, and the bet is a clean piece of consent architecture: "Either you admit you lost, or we find out." Her "Don't" and his hand leaving instantly, then her wanting it back, is the best beat in the chapter. The denial running on a loop while her hips lift is exactly what Randi has been trying to coax for a book, and Randi isn't there. I keep noticing that. "No Randi to be told" is the line, and I know she'll be told anyway.
 
-But I'm uneasy, and I think I'm meant to be. Randi's closet story is in Vee's head: "would she have to count out loud?" She expects Randi's version and gets Pace's, which is gentler. So Randi's script is already being measured against the real thing. And "no Randi to be told" is the first time Vee wants a room with no witness. That's the first crack in the Randi pipeline. I didn't expect it and I like it.
+Gripes: the narration walks me through the shame twice ("the old shame doubled," "her body had decided without her"), and I got it the first time. The Saturday bathroom monologue about Victorian LARPing is cute but a little cutesy, and the curry paragraph runs out of steam into a catalogue. Chapter title promises something and the ending is a bowl of curry, so the "we find out" payoff is mostly the spank. Fine.
 
-Small grudges. The long middle with her denying "I don't enjoy it" runs a bit repetitive. The "Shame wants a witness" line explains itself to me. The scar gets another glance and still no story. And the title promises someone finds out something, but nobody does yet. The curry ending is soft, so I'm waiting on that.
+Still, it's hot, it's tender, and the juice after is a lovely small thing. Vee is happy and I'm bracing for the cost. Cassie is absent, the Randi report is waiting, and the dread is just sitting there.
 
-No Randi head, eleven chapters now. I'm resigned and still hungry.
-
-GATE 29 — We Find Out
+GATE 33 — We Find Out
 DECISION: CONTINUE
 CAPTURE: 8
-NEXT: 9
+NEXT: 8
 HEAT: 3
 ROMANCE: 3
-ALMOST-STOPPED: "Shame wants a witness, and in the small lit country of his bed there was no such thing as a witness, anywhere" (the book explaining its own subtext)
-WHY: The play, the bet and Vee saying yes by saying "we find out" are hot and psychologically exact. Pace caught unguarded is a gift, and the "no Randi to be told" slip tells me the pipeline is cracking.
+ALMOST-STOPPED: none. The nearest was the curry catalogue at the end: "He diced peppers, green and red and yellow, carrots a hard bright orange..."
+WHY: The bet, the "Don't" and the hand leaving, then "We find out" is the hottest consent beat so far, and the silly air-guitar opening makes Pace human. Vee finds her hunger without Randi in the room. The curry ending is soft, but I want to see the fallout.
 
 LEDGER
-+ LOVE: Pace's air guitar to "Thunderstruck," seen through the window, the first time he's been unguarded on the page.
-+ LOVE: "Slow. For me." and the juice, "wonderful," and the stacks of green scrunchies, the care that says he plans to stay.
-+ SUSPICION: "No Randi to be told" means Vee is starting to want one thing that's only hers and Pace's, and Randi will feel it.
-+ WAITING: Whatever "We Find Out" means, whether it's Randi learning about the bench or Vee learning about the plan.
-~ F28.4 DEEPENED: Vee's want to be looked at and handled is growing, and this time Pace is feeding it, not Randi.
-~ W18.4 DEEPENED: Eleven chapters now without Randi's own head.
-~ S16.3 DEEPENED: Vee touches the scar again and still doesn't ask, and I'm still waiting for the story.
++ LOVE: Pace's air guitar to "Thunderstruck", and Vee watching through the window with her hand over her mouth.
++ LOVE: The bet, "Don't" and his hand leaving at once, then her "Yes. We find out." Consent as foreplay.
++ LOVE: Juice held to her mouth after, and "wonderful" said like a fact for the record.
++ FEAR: Vee is now carrying a second spanking Randi hasn't heard about, and the gap between what she tells Randi and what is real keeps growing.
++ SUSPICION: The scrunchies in bulk mean Pace plans her staying for good, and he still hasn't told her the truth.
+~ F32.3 DEEPENED: Vee is happy in Pace's bed while Cassie goes unmentioned, so the one who warned her is drifting out of frame.

@@ -1,0 +1,335 @@
+# Gold pairs for the structural-consensus matcher (tools/structural_match_eval.py).
+#
+# A pair names two findings by scope + model + finding number ("F13", strengths "S7"),
+# which is stable across the per-run letter shuffle. `a_claim` / `b_claim` are the first
+# words of each claim, so the scorer can warn when a letter is re-diagnosed and the
+# numbers point at different findings.
+#
+# label: same | part-of | related | different
+#   same     both make the same complaint about the book (fixing one addresses the other)
+#   part-of  one is a narrower case of the other; `narrower = "a"` or "b"
+#   related  same area, different complaint
+#   different
+# provisional = false: confirmed by the author. provisional = true: proposed by the
+# assistant (2026-12-14) for the author to review.
+
+[scopes.vol1]
+volume = 1
+through = false
+letters_bundle = "87874177b336"
+
+[scopes.vol2]
+volume = 2
+through = false
+letters_bundle = "0241980bf592"
+
+[scopes."vol1-2"]
+volume = 2
+through = true
+letters_bundle = "14aacba08098"
+
+# ---------------------------------------------------------------- author-confirmed
+
+[[pair]]
+scope = "vol1"
+a = "claude-opus-5-5 F1"
+b = "gemini-4-neon F4"
+label = "same"
+provisional = false
+a_claim = "Nearly every Vee–Pace event is dramatized"
+b_claim = "Following almost every date with back-to-back debriefs"
+note = "Events dramatized then retold to friends = back-to-back debriefs. The pair the strict matcher missed."
+
+[[pair]]
+scope = "vol1"
+a = "claude-opus-5-5 F13"
+b = "gemini-4-neon F3"
+label = "related"
+provisional = false
+a_claim = "Kayla, Meg and Theo get a full"
+b_claim = "Chapter 12 stalls forward momentum by recapping"
+note = "Same chapter (12); Kayla's plan never shown vs the chapter recaps. Different complaints."
+
+[[pair]]
+scope = "vol1"
+a = "claude-opus-5-5 F13"
+b = "muse-wonder F11"
+label = "related"
+provisional = false
+a_claim = "Kayla, Meg and Theo get a full"
+b_claim = "Chapter 12's dinner with Kayla and Meg"
+note = "Same chapter; dropped secondary cast vs repeated exposition."
+
+[[pair]]
+scope = "vol1"
+a = "gemini-4-neon F3"
+b = "muse-wonder F11"
+label = "same"
+provisional = false
+a_claim = "Chapter 12 stalls forward momentum by recapping"
+b_claim = "Chapter 12's dinner with Kayla and Meg"
+note = "Chapter 12 recaps what the reader already has."
+
+[[pair]]
+scope = "vol2"
+a = "claude-opus-5-5 F11"
+b = "gpt-5.6-sol F5"
+label = "different"
+provisional = false
+a_claim = "Three friends in a row prompt Vee"
+b_claim = "Vee and Cassie resume intimacy without directly"
+note = "Repeated friend question vs the unrepaired Cassie wound."
+
+[[pair]]
+scope = "vol2"
+a = "claude-opus-5-5 F11"
+b = "muse-wonder F5"
+label = "different"
+provisional = false
+a_claim = "Three friends in a row prompt Vee"
+b_claim = "Cassie's specific grievance is raised and then"
+note = "Repeated friend question vs Cassie's abandoned grievance."
+
+[[pair]]
+scope = "vol2"
+a = "gpt-5.6-sol F5"
+b = "muse-wonder F5"
+label = "same"
+provisional = false
+a_claim = "Vee and Cassie resume intimacy without directly"
+b_claim = "Cassie's specific grievance is raised and then"
+note = "The chapter-32 grievance is never repaired."
+
+# ---------------------------------------------------------------- provisional (review)
+
+[[pair]]
+scope = "vol1"
+a = "claude-opus-5-5 F4"
+b = "muse-wonder F6"
+label = "same"
+provisional = true
+a_claim = "Cassie is introduced as the one person"
+b_claim = "Cassie is established as the one person"
+note = "Cassie's clear sight of Randi set up, then dropped."
+
+[[pair]]
+scope = "vol1"
+a = "claude-opus-5-5 F5"
+b = "muse-wonder F7"
+label = "same"
+provisional = true
+a_claim = "Brooke and the sorority are set up"
+b_claim = "Brooke is built as the institutional power"
+note = "Brooke/sorority threat never escalates beyond scheduling."
+
+[[pair]]
+scope = "vol1"
+a = "claude-opus-5-5 F10"
+b = "gemini-4-neon F8"
+label = "same"
+provisional = true
+a_claim = "Randi's visits to Pace's house repeat one"
+b_claim = "Replaying the same five arrival-and-afterglow details across"
+note = "The Randi-at-Pace's ritual details repeat into a checklist."
+
+[[pair]]
+scope = "vol1"
+a = "muse-wonder F3"
+b = "gpt-5.6-sol F2"
+label = "same"
+provisional = true
+a_claim = "Three Randi–Vee meals run the same extraction"
+b_claim = "Randi’s confession-extraction scenes repeat nearly the same"
+note = "The Randi-Vee extraction meals repeat one shape."
+
+[[pair]]
+scope = "vol1"
+a = "claude-opus-5-5 F9"
+b = "muse-wonder F3"
+label = "part-of"
+narrower = "a"
+provisional = true
+a_claim = "Each Randi–Vee meal opens the same way,"
+b_claim = "Three Randi–Vee meals run the same extraction"
+note = "Opus names only the shared opening (self-deprecating man story); muse the whole extraction shape."
+
+[[pair]]
+scope = "vol1"
+a = "gemini-4-neon F6"
+b = "gpt-5.6-sol F4"
+label = "same"
+provisional = true
+a_claim = "Pace's decision to keep his relationship with"
+b_claim = "Pace’s move from consent absolutist to active"
+note = "Pace slides into concealment from Vee too easily."
+
+[[pair]]
+scope = "vol1"
+a = "gemini-4-neon F2"
+b = "muse-wonder F8"
+label = "same"
+provisional = true
+a_claim = "Excluding Randi's point of view for thirteen"
+b_claim = "Randi's interiority, dominant in Chapters 1–3, largely"
+note = "Randi's POV vanishes through the middle, so her turns go unshown."
+
+[[pair]]
+scope = "vol1"
+a = "claude-opus-5-5 F12"
+b = "muse-wonder F9"
+label = "related"
+provisional = true
+a_claim = "The two accounts of Daphne conflict, and"
+b_claim = "The scar, Daphne and Pace's real name"
+note = "Both touch Daphne; contradiction between two accounts vs late crowded unopened doors."
+
+[[pair]]
+scope = "vol1"
+a = "gemini-4-neon F1"
+b = "muse-wonder F1"
+label = "related"
+provisional = true
+a_claim = "Pace having changed his phone passcode from"
+b_claim = "The volume's own climax lands in Chapter"
+note = "Both chapter 26 phone; unset-up passcode vs chapter 26 displacing the chapter 25 climax."
+
+[[pair]]
+scope = "vol1"
+a = "gpt-5.6-sol F3"
+b = "muse-wonder F1"
+label = "related"
+provisional = true
+a_claim = "After chapter 25 answers the volume question,"
+b_claim = "The volume's own climax lands in Chapter"
+note = "Both chapters 25-26; sol: 26 delays the hook with familiar material; muse: 26's hook displaces 25. Near-opposite remedies."
+
+[[pair]]
+scope = "vol2"
+a = "claude-opus-5-5 F4"
+b = "gemini-4-neon F1"
+label = "same"
+provisional = true
+a_claim = "The \"wish I was a dress\" text"
+b_claim = "Chapters 34 and 37 directly contradict each"
+note = "Chapters 34/37 contradict about the dress text."
+
+[[pair]]
+scope = "vol2"
+a = "claude-opus-5-5 F7"
+b = "gpt-5.6-sol F3"
+label = "same"
+provisional = true
+a_claim = "The backstory that explains the volume's central"
+b_claim = "Daphne’s history supplies the decisive explanation for"
+note = "Daphne backstory arrives late without setup."
+
+[[pair]]
+scope = "vol2"
+a = "gpt-5.6-sol F6"
+b = "muse-wonder F8"
+label = "same"
+provisional = true
+a_claim = "Three long New Year’s Eve chapters delay"
+b_claim = "Three consecutive non-Vee chapters at the climax"
+note = "The three NYE chapters delay the post-rupture turn."
+
+[[pair]]
+scope = "vol2"
+a = "claude-opus-5-5 F3"
+b = "muse-wonder F7"
+label = "related"
+provisional = true
+a_claim = "Two scene shapes each recur twice with"
+b_claim = "Pace's POV chapters repeatedly convert Vee's experience"
+note = "Recurring scene shapes (incl. Randi narrating Vee in bed) vs Pace's POV stalling his arc."
+
+[[pair]]
+scope = "vol1-2"
+a = "claude-opus-5-5 F9"
+b = "gpt-5.6-sol F6"
+label = "same"
+provisional = true
+a_claim = "Chapter 42 opens on a date two"
+b_claim = "Chapter 42’s backward opening briefly disrupts an"
+note = "Chapter 42's backward date."
+
+[[pair]]
+scope = "vol1-2"
+a = "claude-opus-5-5 F5"
+b = "gemini-4-neon F2"
+label = "same"
+provisional = true
+a_claim = "Randi's six-week withdrawal from Pace, a major"
+b_claim = "Randi's six-week estrangement from Pace happens entirely"
+note = "Randi's six-week withdrawal happens off the page."
+
+[[pair]]
+scope = "vol1-2"
+a = "muse-wonder F1"
+b = "gpt-5.6-sol F1"
+label = "same"
+provisional = true
+a_claim = "The volume's climactic demand for a name"
+b_claim = "The climax restores Vee and Pace erotically"
+note = "Sexual reunion stands in for an account of why Vee accepts no name."
+
+[[pair]]
+scope = "vol1-2"
+a = "claude-opus-5-5 F1"
+b = "gemini-4-neon F1"
+label = "same"
+provisional = true
+a_claim = "The climax withholds the word through an"
+b_claim = "The volume's central dramatic question — whether"
+note = "Interruption evades the word; Pace's chapter-50 change not carried through."
+
+[[pair]]
+scope = "vol1-2"
+a = "claude-opus-5-5 F1"
+b = "gpt-5.6-sol F1"
+label = "related"
+provisional = true
+a_claim = "The climax withholds the word through an"
+b_claim = "The climax restores Vee and Pace erotically"
+note = "Same climax; Pace's unmade choice vs Vee's unexplained acceptance."
+
+[[pair]]
+scope = "vol1-2"
+a = "claude-opus-5-5 F13"
+b = "gemini-4-neon F13"
+label = "related"
+provisional = true
+a_claim = "The blonde who starts the volume's first"
+b_claim = "Sheri's sudden introduction in Chapter 29 as"
+note = "Old generous C10. Blonde's identity unresolved vs Sheri's intro/October sighting rubbing against secrecy. Shared Sheri, different complaint."
+
+[[pair]]
+scope = "vol1-2"
+a = "gpt-5.6-sol F3"
+b = "muse-wonder F7"
+label = "related"
+provisional = true
+a_claim = "Pace’s stated consent ethic conflicts with his"
+b_claim = "Pace's POV increasingly explains and eroticises the"
+note = "Old generous C9. Consent ethic vs concealment blind spot, vs Pace POV withholding his fear. Both Pace chapters 37/41/50."
+
+[[pair]]
+scope = "vol1-2"
+a = "claude-opus-5-5 F6"
+b = "gemini-4-neon F8"
+label = "same"
+provisional = false
+ruled = "author 2026-12-14: same complaint (visible denial at the ch51 kiss); neon's extra chapters are evidence, not a different problem"
+a_claim = "Vee initiates a long kiss with Randi,"
+b_claim = "By Chapter 51, Vee's complete lack of"
+note = "Old generous C7. Both ask for Vee's denial about Randi to be visible; opus only the chapter-52 silence after the kiss, neon the whole volume. Arguably same."
+
+[[pair]]
+scope = "vol1-2"
+a = "claude-opus-5-5 S7"
+b = "muse-wonder S4"
+label = "same"
+provisional = true
+a_claim = "Objects answer emotional questions without any dialogue."
+b_claim = "Domestic details carry emotional exposition more effectively"
+note = "Strength: objects/domestic details carry emotion."

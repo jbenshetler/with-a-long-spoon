@@ -4,26 +4,41 @@
 
 ## Reader reaction
 
-I'm reading this with a sick, fond feeling, because I know more than Vee does. She's glowing, and I can see the net.
+Nothing in this chapter is false, and almost all of it is hollow. I read it with the previous chapters in my head, and that changed what every line meant.
 
-The first scene is the swoon. Vee spilling it all to Cassie, "I stopped. I made *him* stop. And I kissed him… Me," then spinning into the bean bag, got to me. She's so happy, and it's the first time she's owned a want. Cassie is lovely here. "How much did he give you to drink?" is a protective question dressed as a joke, and Vee's "*Nothing*" is true. But I also know the evening's softness was built: "May I choose," the careful ordering, the delayed answer. The chapter doesn't let me forget that her "I did it on purpose" and his design can both be real at once. I'm holding that open, not condemning it. I like Cassie more every time Vee drifts from her. "It isn't really her place… Not her thing" is Vee quietly closing a door on her best friend, and the "something turned over, small, and she let it lie" line hurt.
+**Feelings about people.** Vee has never been sweeter to me, and I'm also uneasy about her. The spin in the dorm room is what I love most. She says "Me" three times about the kiss, and I want that for her completely. Then Randi gets hold of her at the Smoothie Bird. Vee arrives with the dignified line ready, "I made an exception." Randi says "Because you couldn't not. Because of him," and Vee hands her own agency back: "…Yeah. Because of him." I watched Randi do that and I felt sick. It works the same way Vee's own "May I choose" surrender worked on her. Randi is a harder case. I know she's Pace's girlfriend and Vee doesn't. Randi coaches Vee toward him ("Ask and then ravish") and calls him "your man." She says all of it warmly, and I can't tell whether it's generosity or hunger. Cassie is the one I ache for. She gets folded away twice: the look that goes past her, then "Not her thing." Vee tells herself it's healthy, and "something turned over, small, and she let it lie."
 
-The smoothie scene is where I got unsettled, and the page earned it. Randi's performance is excellent. Her "catastrophe" date reads as invented, and she pretends to blank on "Paul?" when she knows his name better than anyone. Her hand over Vee's, "Vee's my dear friend," is a real tenderness, and also a move made in front of Brooke. Under both, the second she goes lower, "Ask and then ravish," at Vee's own volume, is the one unperformed thing she says. The reader who watched her on the bench hears her wanting through Vee's story, and that is where the charge peaks. Randi is feeding Vee to Pace and drawing her closer for herself. She hears every detail of Vee's night with him and says "you little minx." I feel for Randi here, and I don't trust her at all. I don't know if she's being kind or cruel to Vee. I suspect she doesn't either.
+**Swoon and pull.** The Cassie scene is the warmest thing here. "Look at me" / "I'm looking." The second half is a different kind of pull. "Vee's my dear friend," with the cool damp hand held on the table in front of Brooke, made my stomach drop. Vee feels chosen, and the page lets me see what the choosing costs. "Dear" lands as affection used as currency, and the opening paragraphs make it ring differently now.
 
-Pace is offstage, but he's all over it. Vee reports "May I" with delight, and I know where that phrase came from. I feel protective of Vee and a little queasy about how much she hands over: "Not having to be in charge of everything." That's the swoon and the warning in one line. I can't tell whether Pace is a good man doing a gentle thing or a very skilled one, and the book isn't telling me.
+**Suspicion.** I have plenty, and the text earned it. Randi's lacrosse-guy catastrophe sounds invented, a story told "like a story she had told before." That's a guess from here, but she was spending her evenings with Pace. Her "Paul?" for Pace's name reads as a performance too. Brooke's earlier grilling gives the "missed you Thursday" moment a second layer. Randi's low line, "the first thing she had said all day at Vee's own volume," hints at heat she isn't naming.
 
-Friction: "Six days later" jumps forward, yet Randi still asks about the date and the hike is still "Sunday." That timeline muddled me. The Smoothie Bird repeats the high-table shelf from Chi Latte almost beat for beat, and "dressed in the same room" is used twice. I felt the author's thumb in "the whole room remembered she was sitting in it." The accent Vee attributes to Switzerland or Paris is a nice irony that I don't think I'm meant to catch yet.
+**Erotic charge.** It's a simmer, and it comes from the dramatic irony. Vee's hands run down her thighs while she pictures the trail, and Randi's voice drops to meet hers. The chapter holds the charge back on purpose, and I liked that. The bra-lift joke is a bit broad for the moment.
 
-Titles: "Dear" is "dear friend," a word Randi spends like currency. It also sounds like a letter's opening, an address to someone who doesn't know what's coming. It sits inside the book's "A Polite Invitation," and these two girls are being politely invited, one of them by the other. "With a Long Spoon" suggests dining with the devil, and I keep wondering who holds the spoon. I think that's Pace for now, but Randi is eating too.
+**Friction.** Some of the Smoothie Bird description is heavy-handed. "Two small skies where her eyes should have been" is a stretch, and "the cool finished force of the woman" over-explains Brooke. The shelf-chair image repeats Chi Latte's high table, which is deliberate but familiar by now.
 
-Next, I want the hike. I dread Vee getting hurt, and I dread Randi finding out she wants Vee in earnest.
+**Titles.** "Dear" first reads as the letter salutation, then lands as Randi's "dear friend," a word that is both intimate and a claim of ownership. It also fits Pace's formal courtesy. The series, WITH A LONG SPOON, and the volume, A POLITE INVITATION, now feel pointed. The invitation to Vee is exquisitely polite, and the proverb suggests that whoever sups with this devil needs a long spoon. I'm not sure who the devil is, and the book may want me unsure. No tagline was supplied.
 
-**Cast present (in person):** Vee, Cassie, Randi, Brooke, an unnamed taller girl with Brooke.
-**Mentioned only:** Pace, Christine, Meg's absent counterpart (none), the lacrosse date (probably invented), the professor, Thursday's chapter.
-**Heat:** 1 — charge sits in Vee's hands sliding over her thighs and Randi's low "ask and then ravish."
-**Romance:** 2 — Vee's glow about Pace, plus Randi's hand claiming her publicly.
-**Motifs & images:** Repeat: the high-table shelf (Chi Latte); "May I choose" (previous chapter); the cold window versus warmth; cardigan as armor; "Bye, babe"/"see you later" warmth as currency; Randi's two "small skies" eyes. First: the bruise-colored beet drink; the shelf as display.
-**Symbolism:** The high table as being put on display. The cold crack of window beside Vee's heat, as outside against inside.
-**Characterization:** Vee deepens as a happy, easily led girl. Cassie is warm and perceptive. Randi is double-layered and most interesting. Brooke is thin but chilling.
-**Pace — within the chapter:** The first scene is tight. The smoothie scene is slightly long but pays off in the hand-hold.
-**Pace — chapter to chapter:** Steady build with a slight echo of earlier café beats. It tightens the triangle without advancing events much.
+**Next.** I dread the hike. I want Cassie to say something sharp, and I half-hope Vee finds out in a way that hurts less than the alternative. I'll keep reading.
+
+**Cast present (in person):** Vee, Cassie, Randi, Brooke, and a silent taller girl with Brooke. Mentioned only: Pace, the lacrosse date, Meg's absence (unmentioned), the professor.
+
+**Heat:** 1 — charge sits at the edges, in Randi's lowered voice and Vee's hands on her thighs; no scene is about it.
+
+**Romance:** 2 — Vee's glow over the kiss and the hiking invitation, plus Randi's hand-hold and "dear friend."
+
+**Motifs & images:**
+- Repeat: the high table in the window, as at Chi Latte.
+- Repeat: Vee's cardigan, buttoned as armor.
+- Repeat: "Because of him" as an echo of Randi's "he's hard to say no to."
+- Repeat: the "May I choose" surrender, retold.
+- Repeat: Randi's hug and warm, cold-citrus presence.
+- First sighting: the cracked window letting in a thin line of cold.
+- First sighting: "I'd black my own eye."
+
+**Symbolism:** The shelf chair makes Vee a display piece. The cold line off the sill sits against her warmth, which she doesn't notice.
+
+**Characterization:** Vee is deepening, shown in how her phrasing bends toward Randi's. Randi is more opaque and more managing. Cassie is thin but sharp in two short beats. Brooke is a threat in a small way.
+
+**Pace — within the chapter:** The dorm scene is well-shaped and quick. The Smoothie Bird scene runs long on description before the stakes start, then pays off with the hand.
+
+**Pace — chapter to chapter:** It holds steady after the quiet date chapter. It adds a second angle on the same triangle rather than moving the plot, but the irony keeps it taut.

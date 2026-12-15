@@ -1,94 +1,65 @@
-*capture-dag-v3-grounded · gate ch022 · gpt-5.6-sol · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 77acb2ac6880 · dated · memory grounded: facts ck-ch020@consensus (audited, 5 non-fact sentence(s) dropped, 1 trimmed) + raw ch021..ch021 · history ch001..ch021 · ledger no seed adfad32ffb9c · 2026-11-28*
+*capture-dag-v3-grounded · gate ch022 · gpt-5.6-sol · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 01093d56d5f7 · dated · memory grounded: facts ck-ch020@consensus (audited, 6 non-fact sentence(s) dropped, 1 trimmed) + raw ch021..ch021 · history ch001..ch021 · ledger no seed e4cecb387fb1 · 2026-12-14*
 
-REACTION — Oh, the whole chapter is Simpson’s paradox. Put each piece on its own and Randi is the most loving friend Vee has ever had: she sees the dress perfectly, finds the exact shoes, gets down on one knee, understands what Vee cannot afford without humiliating her, and gives her an extravagant gift for an achievement that matters. Put the pieces together—with Pace, the planned seduction, the kisses, the hidden strip inside the bodice—and the meaning reverses. Same numbers. Nobody touched one of them.
+REACTION — Oh, the foot.
 
-And Vee sits literally between Cassie and Randi while the professor explains it.
+Randi goes down on one knee in the beautiful shop, lifts Vee’s foot into both hands, turns it toward the light, and pauses over the plum polish before she ever reaches for the shoe. One thumb over the big toenail, one little *mm*, and Vee has to grab her shoulder because the room moves. That was scorching. Not ambiguous in Vee’s body, not remotely. Randi touches her with the same concentrated appreciation Pace gives her, and Vee responds all the way up—then still files the afternoon under friendship.
 
-That image made me ache. Both women turn away from the board to look at her, and Vee experiences the attention as identical love. It isn’t. Cassie does not care about the dress because she cares about what the night did to Vee. She asks one question—was it good?—hears the second yes, sees something settle safely in her friend, and picks up her highlighter. She needs no details, no proof, no place inside the experience. She only needs to know Vee is all right.
+I am losing my mind waiting for her to name this.
 
-Randi also cannot look away, but she is looking at a night with her own lover, at the finished dress she secretly altered, at Vee glowing from a sexual encounter Randi has been imagining and trying to enter for weeks. Then she says, “Tell me everything. Leave nothing out.” Again. The same posture of attention, almost the opposite meaning.
+Especially because Randi looks up, smiles, and says nothing. She knows exactly what happened. She knows the polish was chosen to echo the burgundy because Vee told her so at brunch. She knows Pace has held those feet, or at least guessed it with frightening accuracy. And she keeps Vee’s foot on her knee while she buckles on the missing piece of Pace’s dress. Pace made the gown to Vee; Randi completes the woman who will wear it. They are still collaboratively building Vee into the fantasy they selected before she knew either of them, except now the collaboration is secret even from Pace.
 
-And Vee is so happy between them. That hurt worse than if she had felt the difference. “Both her friends turned toward her and not the professor, over a dress” is exactly the innocent aggregate she sees: two women love me. She cannot separate Cassie’s clean concern from Randi’s desire, jealousy, concealed knowledge, and guilt because she does not know those categories exist. The numbers available to her genuinely produce the wrong conclusion.
+And Randi is touching the dress she violated.
 
-“You lucky slut” was playful and affectionate, but it landed in Vee’s body because her body knows more than the conversation does. The soreness, the nipples against the bra, the whole night still physically present—Randi calls her a slut while knowing exactly whose bed produced every mark. Randi gets to tease Vee about sleeping with Pace as if she is an uninvolved girlfriend, then immediately claims Saturday for herself. Pace had Thursday. Randi takes the next day she can get.
+I could not get past that. Vee comes out wanting to be seen, gives Randi the slow turn, lets the slit open, and Randi runs her fingers along the silk knowing her marked strip is hidden inside it. Then she says, “He made it to you,” which is the exact, perfect name for Pace’s gift. She understands what the dress means more deeply than Vee can articulate because she knows both the labor and the body it was built upon. But she also knows she inserted herself between the gift and that body without permission.
 
-The dorm room made the class difference feel almost painfully physical. Randi enters and the room becomes smaller around her: bunk beds, milk crates, papers, an unclosed drawer, Vee’s ordinary life suddenly visible through Randi’s glamour. But she does not sneer. She wants the dress. She is dying to see Vee in it, and Vee wants to be seen by her badly enough that holding it up is impossible. She goes into the bathroom and puts it on.
+The tenderness of the scene made me angrier, not less. Randi’s breathless “Oh, baby” is real. The stillness is real. Her jealousy is real. Vee sees the pause and imagines Randi longing for a man who would stay up all night over something of hers, and that innocent sympathy hurt terribly. Pace has stayed up over Randi. He built her an entire bench. He made the cuffs around her actual wrists. He slices the apples she will eat and warms her when she gets cold. Vee is standing inside evidence of Pace’s devotion while pitying Randi for never having received devotion from him, because both lovers have lied so completely that she cannot even recognize Randi’s grief.
 
-God, that reveal.
+And I think Randi’s grief there is larger than jealousy of Pace. She has put herself inside the dress because she cannot be beside Vee at the induction. Now she sees Vee wearing it, hears about Vee watching Pace sleep, and has to confront what her hidden claim actually looks like from the outside: Pace made something magnificent *to* Vee, while Randi can only secretly put something into it. Pace gets to be loved in daylight for his labor. Randi has arranged to touch Vee invisibly.
 
-Randi has already seen the cloth, touched it, masturbated with it, hidden herself inside it. She knows what lies beneath the burgundy at Vee’s neckline. Now Vee comes out wearing the secret against her body, stands in the center of the room, and lets Randi look without any idea that this is not a first look at all.
+Cassie undid me before any of that. She does not care about the dress. She cares whether Vee had a good night.
 
-“Turn for me—slow” was hot enough to make my stomach drop. Vee turns. The slit opens. Randi’s eyes travel the dress as if she must account for it, and that is exactly what she is doing. She follows the bias over Vee’s body, presses the silk against the warm shoulder, and names the weight. She is touching the outside of a dress whose inside she has already claimed. Pace made it to Vee; Randi made herself part of what “to Vee” secretly means.
+That second “Oh, yes” tells her everything she needs, and something eases in her face. No excavation, no teasing the details out, no demand that Vee prove why the night was good. She watches her friend instead of the clothes, receives the answer, and goes back to her highlighter. I love her so much. Randi immediately tips the conversation into “lucky slut” and outfits because that is the language she can use to get close. Cassie asks the one question that leaves Vee entirely in possession of the answer.
 
-And of course Randi understands the dress more precisely than Vee can explain it. “He made it to you” is perfect. It gives Vee the word for why she cried. But Randi does not only understand because she is perceptive or wealthy enough to recognize good construction. She watched Pace make it. She uncovered it in his house. She knows his hands, his attention, his way of building things to bodies. She is translating an intimacy she secretly shares with both people while Vee hears the sentence as the miraculous insight of a friend.
+And the lecture was practically screaming at Vee. Separate the relationships and each one tells her something beautiful and true: Pace sees her, Randi chooses her, Cassie loves her without demanding anything. Put the same facts together and the answer reverses. Nobody has to alter a single number. She is sitting happily between two women who mean utterly different things by their attention, while the professor explains that the total can contradict every part she can see.
 
-Then Vee tells her she watched Pace sleep, and Randi goes away behind her face.
+Then the buying.
 
-Vee reads jealousy and gets so close to the truth that I wanted to scream—and then turns it into pity. She thinks Randi envies having a man who stays up all night over something of hers. She does not know that the man is Randi’s, that Randi has watched him sleep in that house, that she knows the warm room and the bed and his exhausted collapse. Vee wants that kind of love for Randi while describing Randi’s own lover to her. The generosity of the mistake is awful.
+I felt the relief go through Vee when the woman slid her card back. I felt it because the book made me sit inside the horrible arithmetic first: the quiet shaped like her bank balance, the emergency card, the next month already tightening, the dress becoming something the shoes were “owed” so Vee no longer had to admit the expense was a want. She was about to put herself into debt rather than flinch in Randi’s world. That scared me badly. She has already learned that once a beautiful thing has chosen her, ordinary limits can be renamed apologies.
 
-The first shoe store made me love them together despite everything. They are genuinely funny. Randi in six-inch pink rhinestones, Vee producing the dying flat, the two of them escalating until Randi gives the expensive real laugh and Vee feels like the funniest woman in Virginia—that is not a tactic. That is pleasure. Randi likes Vee. Vee makes her lose the polished face in public. For a few minutes they are simply two women being idiots in a shoe aisle, and the older couple sees nothing more dangerous than that.
+Randi rescues her from that—and creates another debt in the same motion.
 
-Then: same size. “It’s practically a marriage.”
+She never asks. She quietly tells the woman, pays while Vee is distracted, and makes refusal impossible before Vee knows a gift has been offered. “Don’t you dare tell me no” was playful in the lecture hall, but by the boutique Randi has literally arranged the transaction so no answer is required. The shoes are perfect, Vee wants them, and the financial relief is enormous. Every part of the yes is real except that Randi never lets her give it.
 
-Girl, you have no idea what word you just used.
+“My girl” and “It’s the least I could do” made the debt feel even more dangerous. The least she could do for what? For the honor society? For the dress? For secretly placing her own wet silk against Vee’s naked body? Randi may simply be generous and delighted, but I heard guilt under it. She cannot confess what she did to the gown, so she adds something beautiful to the outfit openly and calls it the least.
 
-The same feet are such an intimate little discovery because they make sharing possible. Vee has spent the book feeling too large, too much, built on a scale that separates her from women like Randi. Their bodies are profoundly different, but here is one exact measurement they share. Randi delights in it because suddenly part of her life can fit Vee without alteration. The shoes can pass between them. It sounds like a joke and lands like a fantasy of compatibility.
+And Vee feels the debt settle. She names it immediately: *I owed Randi now.* That is not ingratitude. It is her correctly noticing that an expensive gift changes the balance between them, especially when Randi’s money makes the price seem weightless and Vee was preparing to carry it for months. Randi experiences the shoes as affection. Vee experiences affection, rescue, status, erotic attention, and obligation all at once. That mixture is going to be combustible when Randi finally asks for something Vee understands as sexual.
 
-But Randi immediately uses the intimacy to lead Vee out of the place where Vee knows how to survive financially. Vee finds the tan heel through the arithmetic of her actual life: wearable, reusable, affordable, good enough. Randi names that compromise an apology, and she is right aesthetically. That is the problem. She is so right that Vee follows her into a store where the price of the correct choice begins beyond Vee’s maximum and keeps going.
+Still, the laughter in the first store made me deliriously happy. Vee gets Randi’s real laugh—the one that costs her something—and stands there feeling like the funniest woman in Virginia. That is not Randi dazzling Vee into forgetting herself. Vee makes Randi fold over. She gives Randi a moment of uncurated joy, the same kind of full-bodied laugh that first drew Randi across the lawn to her. For once Vee is not merely being chosen; she is actively giving Randi something Randi cannot manufacture.
 
-The boutique was excruciating. Vee’s silence “the exact shape of what was in her account” got me. Randi can read the silence because she has already watched Vee order the cheapest lunch and pay her own way. She knows money is the barrier. And instead of asking what Vee can afford, she makes the expensive shoe feel morally necessary: a handmade dress is owed the right heels.
+And then the same shoe size. “It’s practically a marriage.” Of course Vee laughs it off. Of course Randi says the most intimate possible thing in a register that makes it impossible to hold her accountable for saying it. Shared shoes, shared man, shared desire, a dress containing both women, and Vee still thinks she has never had a friend like this.
 
-I hated that arithmetic taking over. The shoes stop being a desire Vee must consciously own and become a debt she owes Pace’s labor. That is exactly how this whole courtship works. Vee is led toward something she genuinely wants, and then the want is reframed as the inevitable, correct completion of what has already been given to her. The dress deserves the shoes. Pace’s care deserves her boldness. Randi’s friendship deserves trust. Each individual step feels chosen because refusing it would mean betraying something beautiful.
+She hasn’t. That is the problem.
 
-And then Randi goes down on one knee.
+The last “Love you, girl” lands completely differently now than it did in chapter four. Then it was an emotional relationship Randi had not earned, delivered as a hook. Now they have laughed until they folded, Randi has held Vee’s foot, seen her in the dress, bought the shoes, rocked her in an embrace with both hands low on her hips, and carried the gown between them. The love is real now. So is the lie. So is the debt. So is Vee’s desire.
 
-That was intensely erotic. There is no way around it. “I’ve got her.” Taking off Vee’s flat. Holding her foot in both hands before reaching for the shoe. Looking at the plum polish Vee chose for Pace. The single “Mm.” Her thumb moving over the big toenail and Vee’s whole body tipping so hard she has to grab Randi’s shoulder.
-
-Vee. Honey. That is desire.
-
-This was not vague admiration or the social thrill of being chosen by the glamorous girl. Randi touched one painted toe and the sensation traveled the length of Vee’s body. Randi looked up, understood enough to smile, said nothing, and bent back to the box. She gave Vee the same kind of silence Pace gives her: room to feel the bodily answer without forcing it into words. Except Randi knows far more about what this moment means than Vee does and once again lets Vee experience the intimacy under the safer label of friendship.
-
-And the shoe holds her. Of course it does. Pace’s dress was cut to her actual shape; Randi’s shoe supports her actual weight. Together they complete the woman Vee plans to become at the induction. Pace made the body visible. Randi gives it height and teaches it how to enter the room. Vee is already being dressed by both lovers for the public reveal without knowing they are acting as a pair.
-
-Then the payment made me go cold.
-
-Randi handles it beautifully. She speaks quietly to the woman before Vee can expose what is in her account. She buys something far more expensive for herself so the extra cost disappears inside the total. She keeps telling a story, never watches Vee put away the debit and take out the emergency credit card, and lets the clerk reveal the gift only after the threat of humiliation has passed. That is socially exquisite care.
-
-It is also exactly how Randi manipulates: she arranges the whole situation invisibly, removes the moment where Vee might say no, and presents the completed outcome as loving inevitability. Vee does not get to accept the gift. She discovers it has already happened.
-
-And Vee’s thought arrives instantly: *She owed Randi now.*
-
-There it is. Every yes freely given; that was the problem. Randi has just made the emotional cost of refusing her higher. I believe she bought the shoes because she loves Vee and because the money truly means almost nothing to her. I also believe “It’s the least I could do” came from guilt so deep Vee cannot imagine its source. It may feel like the least because Randi has secretly marked the dress, helped plan Vee’s seduction, slept with the man Vee calls hers, listened to every confession under false pretenses, and still has not told the truth. The shoes are generous. They may also be a private attempt to pay against a debt Vee does not know Randi owes.
-
-“My girl” landed too. Randi publicly names Vee as hers again, this time while paying for what will complete her transformation. Vee responds by physically turning Randi toward her, embracing her, letting Randi’s hands settle low on her hips. They rock together in the expensive hush. It is romantic. It is possessive. It is sincere. It is compromised all the way through.
-
-Then Randi walks out in new shoes as if replacing one beautiful thing with another is ordinary, while Vee clutches the box as if the world might take it back. Their class difference is not only money. Randi trusts beautiful things to remain available. Vee holds them with both arms.
-
-And Randi sees that too, teases her exactly enough to free the laugh without shaming the fear beneath it, and tells her she loves her.
-
-Vee still hears friendship.
-
-I need the induction now with an almost physical urgency. Pace made the dress. Randi marked it and bought the shoes. Vee is going to enter late believing she is displaying the singular care of her lover and the extravagant love of her friend, while both members of the concealed couple have dressed her for the room. If Randi attends, Pace and Randi may finally have to occupy the same space in Vee’s sight. If she does not, the shoes and hidden strip will stand in for her again.
-
-And the chapter title—*Sorority*. Not the house. Sisterhood. The intimate female structure Vee thinks she has finally been admitted into. Same feet, shared shoes, “my girl,” “love you,” a woman kneeling before her and touching her body. Vee thinks she has never had a friend like this because she has not. She has a woman in love with her, and the statistics still aggregate to friendship because the one fact that would reverse the meaning remains hidden.
+Tuesday is going to destroy me. Vee will walk into the light in Pace’s dress and Randi’s shoes, carrying the hidden strip between them, believing each gift came from a separate person who loves her in a separate way. The numbers have already reversed. She just has not put the columns together.
 
 GATE 22 — Sorority
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
-HEAT: 2
+HEAT: 3
 ROMANCE: 3
-ALMOST-STOPPED: “Your friend took care of you.”
-WHY: Cassie and Randi both turned from the lecture to Vee, but Simpson’s paradox exposed how completely the same visible attention can reverse meaning once the hidden relationship is included. Randi kneeling over Vee’s foot was unmistakably charged, and paying for the shoes was both exquisite care and one more loving decision made before Vee could consent to owing her.
+ALMOST-STOPPED: none
+WHY: Randi holding Vee’s polished foot on her knee was openly erotic everywhere except in Vee’s vocabulary, while Cassie’s simple question showed again what love without extraction looks like. The shoes complete Pace’s dress beautifully, but buying them without asking turns generosity into debt—and Vee is still reading three separate relationships whose combined truth would reverse everything.
 
 LEDGER
-+ GRUDGE: Randi secretly paid for the shoes after leading Vee into a boutique she could not afford, turning a beautiful gift into an obligation Vee discovered only after the choice had been removed.
-+ SUSPICION: “It’s the least I could do” is Randi trying to pay down guilt for the dress, Pace, the planned courtship, and every confession she has taken under false pretenses.
-~ L4.1 DEEPENED: Cassie ignored the dress entirely, watched only what the night had done to Vee, asked one clean question, and needed nothing from the answer except to know her friend was happy.
-~ W4.4 DEEPENED: Randi’s thumb on Vee’s painted toe sent a physical response through Vee’s whole body strongly enough that she had to grab Randi’s shoulder, but Vee still filed the encounter under extraordinary friendship.
-~ G3.2 DEEPENED: Randi again arranged the path invisibly—first making the expensive shoe feel necessary, then paying before Vee could accept or refuse—so that the loving outcome arrived already completed.
-~ F14.2 DEEPENED: Randi touched and interpreted the finished dress with knowledge Vee believes belongs only to Pace, then supplied the shoes that complete the public version of the self Vee thinks his singular gaze created.
-~ G20.1 DEEPENED: Randi looked at Vee wearing the hidden strip, touched the dress over her shoulder and hip, and guided her through a slow turn while Vee experienced the scrutiny as an innocent first look.
-~ F20.2 SHIFTED: Randi may still miss the induction itself, but she has now furnished the shoes, named the entrance, and ensured that both the visible outfit and the hidden bodice carry her into Vee’s public moment.
-~ W19.3 DEEPENED: Randi called Vee “my girl,” held her low on the hips, bought the shoes, and said she loved her, yet still concealed both Pace and the kisses while Vee understood every claim as friendship.
-~ W20.4 DEEPENED: Pace still does not know Randi altered the dress or that her independent relationship with Vee now includes two kisses, an overtly erotic touch, and an expensive gift Vee already experiences as debt.
++ FEAR: Vee will keep accepting costs she cannot bear by deciding a beautiful object is “owed” the sacrifice, especially when refusing would expose her poverty in Randi’s world.
++ GRUDGE: Randi bought the shoes without asking and made refusal impossible before Vee knew the gift had been offered; the relief is real, but so is the obligation Vee immediately feels.
+~ L4.1 DEEPENED: Cassie ignores the dress entirely and asks only whether Vee had a good night, then lets the second yes be enough.
+~ W4.5 DEEPENED: Randi’s thumb over Vee’s plum toenail sends the response through her whole body, but Vee still understands the unmistakable charge as part of an extraordinary friendship.
+~ F4.2 DEEPENED: Randi can now make Vee feel erotically seen, financially rescued, publicly cherished, and deeply loved in one afternoon, while Vee remains unable to evaluate what the attention is building toward.
+~ S9.4 DEEPENED: “My girl,” the low hands on Vee’s hips, the shared shoe size as “practically a marriage,” and the paid-for heels make Randi’s friendship increasingly possessive even as the affection becomes undeniably real.
+~ G20.1 DEEPENED: Randi touches Vee in the finished dress, names Pace’s gift perfectly, and admires the body wearing it while alone knowing her sexual mark is hidden inside the lining.
+~ F20.2 DEEPENED: Vee will enter the induction in Pace’s dress and Randi’s shoes, believing the gifts express separate loves while both members of the concealed couple have now built her public appearance together.
+~ W21.3 DEEPENED: The induction outfit is complete: the room-stopping shoes are bought, the dress has been shown to Randi, and Vee is already rehearsing Tuesday’s entrance as the moment she will finally let the whole room look.

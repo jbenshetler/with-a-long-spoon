@@ -1,42 +1,35 @@
 # Cold read (grounded) — Famished
 
-*scene: scenes/famished.md · model: claude-sonnet-5-5 · memory: consensus ck-ch010@df70213441fd + raw ch011..ch016 · reader-protocol: v3-grounded-checkpoint*
+*scene: scenes/famished.md · model: claude-sonnet-5-5 · memory: consensus ck-ch010@776c1ae3b877 + raw ch011..ch016 · reader-protocol: v3-grounded-checkpoint*
 
 ## Reader reaction
 
-I was swept up. This is the chapter where Vee stops being led. She's the one who says "Famished," kisses him first, pulls the apron strap, and asks "Will you show me your bedroom?" After the fitting, where she was measured, pinned and looked at, her taking the lead landed hard. I'm with her completely. The line I'll keep is "they ran on the same wire, and she had stopped looking for one." Her shame and her heat were already tangled. Here the shame doesn't close her down. "She waited for the shame to crest and close her, the way it always had, and it didn't." That felt like a real event in her, not just a sex scene. It's also the first time she's allowed to be in this with him instead of watching herself.
+The chapter swept me up. The ending also made me wince a little, for her.
 
-Pace is lovely on this page, and I trust him in the room. He stills at the first sign of doubt. He asks, "Would you be bothered if I was too hard?" He watches her face instead of her body. He lets the careful thing go only when she's clearly past it. But I can't read him as innocent anymore, because I read last chapter. I know he told Randi "I don't tell her," and that he wants to be in the room for Vee with Randi. So his gladness here carries a second meaning I can't unsee, and Vee can't see it at all. That ache sits under every tender beat, and I feel it most at "the first time that had been true." What's true for her is only half the picture.
+Vee is the warmest she has been in the book, and also the most exposed. The week of waiting rings true: the flannel pressed to her nose while she chases a scent that has gone thin, and the plum polish "like the silk he'd held to her face." The green set bought "without trying it on, for the color" is her wanting something and not looking at it squarely. Then "Famished" comes out of her a beat before she hears it, and I felt that in the body. The pull was strongest at the fork in the kitchen, when he stills "the question already in his hands" and she doesn't want his care, "not that kind," and pulls the apron strap instead. I want her to have this. Right now she is simply a woman reaching for a thing, and it landed.
 
-The erotic charge is high and sustained. It peaks at his mouth, with the shame and the heat burning together and her hips moving "greedy" without her orders. It stays high through the bed scene, where he watches her and she can't hide her face. It's less specific in the middle, where the prose leans on generalities like "wet and rhythmic and unashamed of itself." The ending is the best part. She folds the panties in thirds with the wet spot centered, drops the sheet, and says "Trade." She hands him the evidence she was mortified by at the fitting as a gift. It's bold, funny and a bit devastating. His shoulders going "private" at it is a nice small ajar thing, and I won't fix what it means.
+The heat worked. The slow skirt, the question on his knees ("Would you be bothered if I was too hard?"), her hips answering before she lets them, and "the shame was still running and she was burning through it" all did real work. The line about heat and shame on "the same wire" is the chapter's best. The *floozie* loop is a little overused by the fourth appearance, though it earns its payoff when the shame never closes her. "It was the first time that had been true" is the swoon line. I trust Pace's body here: the watching, the held weight, and the control going at the end "nothing he chose." The thigh scar and the matching birthmark on his side are small, specific, and I want to know them.
 
-Friction is minor. "Crystal strings" is oddly coy about what it means. The "short story" skirt joke is cute but a little pat. The week-recap opening is brisk summary after a very immersive stretch. "Would you be bothered if I was too hard?" is slightly awkward as a line, though I get why it works. Randi is absent, and the want Vee felt for her isn't in Vee's head at all tonight. That felt like a pointed omission, and I noticed it.
+My unease isn't about anything in the scene, which is tender and consensual. It's what I know and she doesn't. Pace takes her whole self in, and last chapter he kept Vee's secrets from Randi while still feeding her pieces. Now "Trade" ends the chapter. She hands him the folded panties with "the spot exactly where she'd put it," a deliberate, proud, intimate offering. His shoulders go "private," and I read that as him holding something. I can't say what. I'm left suspecting those panties may go somewhere she'd never choose. That is a guess from here, but the page earned the chill. The sheet on the floor, "neither of them looked at it," is lovely and exposed at once. She ends naked in a kitchen, trusting.
 
-The title, "Famished," first gives away the hunger motif I've been following since the dinner chapter. Then it becomes a spoken word she hears "a beat after he did." After that it reads as her own admission. It fits the book's food-and-appetite language, with the panties as the final course, offered and not rationed. The cover line, "With a Long Spoon · Book One — A Polite Invitation," now carries a sly edge. An invitation this polite and this well-heated, with others plotting behind it, makes me think of the long-spoon proverb about supping with something dangerous. That's a guess from the title. I have no tagline in the packet.
+Friction: "the crystal strings" for her wetness is an odd, overdressed image. "Been told no" in the later paragraph muddles which question he'd asked. The "short story" skirt joke is cute but cuts against the nervous interior. Vee is also slightly flattened here into pure sensation, with less of Cassie and less of her own mind than I'd like.
 
-Next I want the oyster dress, the Friday-after, and Vee's reaction when the Randi truth lands. I dread that the sweetness I'm enjoying is the bait.
+Titles: "Famished" first reads as her word, then recolors into the book's hunger, since she has been starved all along (soup, wine she can't afford, being chosen). It didn't give anything away. The series title, *With a Long Spoon*, and "A Polite Invitation" now feel pointed: *may I*, polite asking, and the long spoon you'd need to sup with someone dangerous. Being asked politely is exactly what disarms her. No tagline appeared in my packet.
 
-**Cast present (in person):** Vee, Pace.
-**Mentioned only:** her mother (as the voice), a girl down the hall (the borrowed kitten heels). Randi is absent.
+Next, I want Randi's reaction, and I dread the moment Vee learns she was steered. I also half-expect the oyster silk to matter.
 
-**Heat:** 3 — sustained mutual wanting, with shame and arousal fused and then released in the oral and bed scenes. The ending offering of the panties keeps the charge going.
+**Cast present (in person):** Vee, Pace. Mentioned only: Randi (not named, only in my memory of the book), her mother (voice), Cassie not present.
 
-**Romance:** 2 — real intimacy and ease afterward, the quiet dinner and trust, but Vee's feeling carries irony I can see and she can't.
+**Heat:** 3 — sustained wanting, shame turning into heat, and her fighting herself to reach her yes.
 
-**Motifs & images:**
-- Repeat: the "floozie" voice, her mother's word, now arriving with arousal.
-- Repeat: Pace's flannel, now worn to bed, and its fading smell.
-- Repeat: the burgundy silk, remembered through the plum polish.
-- Repeat: Pace's "Are you hungry?" and food as intimacy (Chianti, fra diavolo). The "Famished" word is new.
-- Repeat: the deadbolt, which is absent here, though Pace's house music continues (Fleetwood Mac).
-- Repeat: the matching bra and panties she chose for the occasion.
-- First: the folded panties as a "trade."
-- First: the scar on his thigh and the pink mark on his side.
+**Romance:** 2 — real tenderness and attentiveness, and a first-time intimacy; undercut by what I know.
 
-**Symbolism:** The panties handed over read as her shame turned into an offering. The sheet dropping, with neither of them looking, shows her no longer covering. The frosted plum hidden in flat shoes is concealed desire.
+**Motifs & images:** "Floozie" in her mother's voice (repeat, ch4/5/10) · flannel shirt (repeat, ch10) · "May I"/the asked question (echoed in "Would you be bothered…") · frosted plum / burgundy cloth (echo of the dress) · heat in the house (repeat) · Pace's right-handed eating absent · folded panties as offering (first) · deadbolt not seen from her side (absence) · Steely Dan/Fleetwood Mac "Dreams" (first Fleetwood Mac; repeat of low music in front rooms).
 
-**Characterization:** Vee deepens a lot, moving from being seen to choosing. Pace stays consistent: patient, attentive and a little undone. He also stays a bit opaque, with the private shoulders and the unnamed thing in his mouth last chapter.
+**Symbolism:** Folded, spot-centered panties handed over: her shame turned to a gift and traded, with a dramatic-irony cost. Dropped sheet: shame finally laid down. The green set: a want chosen without trying it on.
 
-**Pace — within the chapter:** The opening recap is quick. The kitchen kiss and bedroom scene earn their length. The post-sex stretch is quiet and the end lands cleanly.
+**Characterization:** Vee deepens and becomes bolder and more self-aware. Pace stays attentive and consent-forward, but the "private" shoulders thin him toward a keeper of secrets. Randi is absent but looming.
 
-**Pace — chapter to chapter:** After the fitting and Pace's tense pre-trip chapter, this releases the pressure and pays it off. It's the high point so far, and the hidden knowledge makes it taut. It feels like the end of a movement, so the next beat has to turn.
+**Pace — within the chapter:** The opening week-summary is brisk and the dressing sequence lingers a bit long. The sex scene earns its length. The ending is tight.
+
+**Pace — chapter to chapter:** Building well. After the fitting and Pace's packing chapter, this is the payoff, with strong momentum. A heat peak is reached, so the next beat needs a turn.

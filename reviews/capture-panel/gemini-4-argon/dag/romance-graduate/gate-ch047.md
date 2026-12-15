@@ -1,61 +1,54 @@
-*capture-dag-v3-grounded · gate ch047 · gemini-4-argon · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 13a82a38202a · dated · memory grounded: facts ck-ch040@consensus (audited, 13 non-fact sentence(s) dropped, 5 trimmed) (stale) · history ch001..ch040 · ledger no seed 368c44cceb3c · 2026-11-06*
+*capture-dag-v3-grounded · gate ch047 · gemini-4-argon · romance-graduate · prompt-sha f302bdd10d12 · prose-sha ec332a5dd4db · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch045 · history ch001..ch045 · ledger no seed c4a1133780b1 · 2026-12-14*
 
 REACTION
 
-OH MY GOD.
-*"Words are cheap, and you still won't spend them on me."*
-*"Not the hand in place of the word."*
+Oh, Vee. Taking his flannel shirt off at three in the morning and lying topless in the freezing December air from Cassie's window because she would rather freeze in the real cold than be tricked by the warmth of her own body inside his shirt... my throat is so tight it hurts.
 
-I am sitting here with my hands shaking and tears in my eyes. Look at how forty chapters of build-up just converged on that doormat inside his front door! We knew from the jacket blurb from page one that this sentence was coming (*"When she asks what she is to him out in the world, he tells her to believe what he does, and says nothing more"*), and yet watching it actually happen—watching Vee stand on that mat with her coat buttoned to the throat and her bag left out in the cold car, refusing to cross the last step into his warmth—hit like a freight train.
+Look at the arc of that flannel shirt across the entire book:
+- In Chapter 10, he gave it to her in the pouring rain, and she wore it home and kept it.
+- In Chapter 12, she folded it like a treasure on her pillow.
+- In Chapter 27 and Chapter 40, when she had to wash it and it smelled like fabric softener and no one, she still wore it to bed.
+- In Chapter 43—literally three chapters ago!—she brought it back to his kitchen and demanded he wear it over his own shirt all weekend so she could have his scent back for the nights that weren't his.
+And now here in Chapter 46 (**Bare**!), she pulls off her sleep t-shirt so she can have his re-scented flannel directly against her bare skin, breathes in the sawdust and salt of him, and suddenly hits the wall:
+> *And it was warm because she was warm. That was the thing she couldn't stop feeling once she'd felt it — the heat in the shirt was her own, given back. He wasn't in it. He was twenty minutes away in his own bed, gone down easy as he always went, easy as a man with nothing grinding in him, and she was here holding a smell in the dark.*
 
-Look at every detail of her walking in:
-- She notices the house warmed up hours ago for her (the thing she used to glow over in Chapter 15, though we know he also warmed it for Randi in Chapter 11!) and *hates* that it goes through her.
-- The door unlocked for her (whereas Randi always locks it behind her!).
-- The two glasses of wine already poured on the counter—unlike Randi's one glass in Chapter 6, for Vee he pours two glasses!
-- And she stops dead on the mat, level with the chair by the door where her overnight bag goes on the nights she stays (the exact chair where Randi's overnight bag sat in Chapter 1 and Chapter 18!).
+Wait a second—look at how that connects straight back to her four strokes of dread at the bottom of the swimming pool in Chapter 36 (*"whether he was that good or she had made him that good, out of wanting"*)! The heat inside his shirt is *her own heat*, given back to her! And once she feels that—that she's wrapping herself in her own longing while he sleeps twenty minutes away without having given her a single word for what she is to him—she can't stand the comfort of the shirt anymore. She pulls it off over her head, leaves it in an unfolded heap ("where a dropped thing lands"), and lies bare-chested in the freezing draft until dawn before her 8 a.m. final!
 
-And then when she asks him *"What are we doing?"*—look at how literal, how infuriatingly, heartbreakingly *Pace* his first answer is:
-*"I thought we'd have the evening. I've got the chicken going. We eat, and then if you're warm enough we sit out on the porch a while. It's clear tonight, you can see everything."*
-He offers her the evening like an open palm! And when she presses him—*"What am I to you?"*—he gives her a sentence that would make any woman's heart stop if she didn't need the one word he's leaving out:
-**"You're the most important person in my life."**
-WAIT A SECOND. Did you hear what he just said?! Not Randi! Not anyone else! He looks straight into Vee's eyes and says, without lying, *"You're the most important person in my life."* Because she IS! And yet when she asks *"But what am I?"* and lays out the whole truth of their life inside the house versus outside the house—*"How do I say what this is to Cassie? To my father? What do I tell my mother, that he feeds me and we have a lot of sex? ... Out there. What is this relationship? What am I to you out there?"*—he CANNOT give her the word *girlfriend* or *mine* or *I love you*!
+Wait—HOLD ON. Before I get completely swept away by Vee's heartbreak, let me look at the first half of this chapter (Friday, December 11) with my suspicious reader hat on!
+Look at the two texts Vee gets on Friday, December 11:
+1) At a little after 3:00 p.m., Pace texts her: *"Short ribs tonight. They'll be ready whenever you are."*
+And Vee—partly because finals start Monday, and partly because since last Friday's fight/sex in Chapter 45 the nameless ache in her has been too big to carry out there—texts him back: *"I can't come this weekend. Finals start Monday and I'm so behind. I'm sorry."*
+And Pace replies immediately with his classic Daphne-trained, zero-fight grace: *"Of course. Study hard. I'll be here."*
+2) **THREE HOURS LATER, AT DINNERTIME:**
+Randi texts Vee:
+> *brunch tomorrow has to be a no 😭 two finals monday, one tuesday, and i haven't cracked a book. flying out wednesday. january is too far, gorgeous*
 
-WHY?!
-Look at what happens inside Pace during that silence:
-*"She watched him take the question seriously, reach for the thing she was asking for and not find it anywhere in himself, come back with the truest thing he had. 'Do any of your friends,' he said, 'have a relationship you'd rather have than this one?'"*
-And then:
-*"'Words are cheap,' he said. 'Believe what I do.'"*
-And when she hits him back with the line of the book—***"Words are cheap, and you still won't spend them on me"***—look at his body:
-*"Something went across his face and shut. He stepped back, his arms came up and folded, he held there, still, the still of a man holding a line at cost, and he said nothing."*
+WAIT A DAMN MINUTE.
+Why did Randi cancel Saturday brunch at *dinnertime on Friday night*—three hours AFTER Vee canceled her whole weekend with Pace?!
+Let's do the math!
+1) If Vee isn't at Pace's house on Friday night (and Pace has a whole pot of short ribs braised and ready at dinnertime on Friday!), did Pace call Randi over to eat the short ribs and spend Friday night/the weekend with him since Vee canceled?!
+2) AND/OR: why does Randi cancel Saturday brunch when she has never once missed a Saturday with Vee all semester?!
+- Either because there's no Friday night Pace-and-Vee story for Randi to extract at Saturday brunch (since Vee stayed in the dorm on Friday night!), AND Randi is at Pace's house all weekend instead!
+- OR because Randi is flying out Wednesday for Christmas break, AND ever since Tuesday, November 17 (Chapter 41, when Randi found Vee's top drawer and green panties in Pace's house) and Wednesday, November 18 (Chapter 42, *MIRANDA*), Randi has been pulling back or plotting something!
+Wait: notice that we never even saw the Saturday, December 5 brunch after Chapter 45 (*"Last Saturday had been the last one, then, and she hadn't known it while she was sitting in it"*)! And now Randi is flying out Wednesday, December 16, and Vee's finals end Thursday, December 17!
 
-Why is he holding that line at such terrible cost?!
-Two huge reasons braided together!
-First, there is **Peter**—the boy who didn't go back to his parents' house after fifteen, the boy with the long scar on his inner thigh and the door that shuts two rooms away, the boy who learned somewhere deep in his bones (maybe from his parents, maybe from Daphne!) that spoken words are lies or traps and only what you build and do with your hands is real.
-Second—and this is the part Vee doesn't know!—because **he is still sleeping with Randi!** Pace is a man who refuses to tell a direct, spoken lie if he can avoid it (remember *"Sometimes I take care of it myself"* and *"Never. I'd never share your photograph"*!). If he calls Vee his girlfriend out loud, or gives her the word she can take out into the world to Cassie and her father and mother, he would either have to lie to her face about exclusivity OR end things with Randi before the threesome game is even revealed! He has trapped himself inside his own code: he loves Vee more than anyone in his life, he has given her his top drawer and his shirts and his nights, and yet he cannot give her the word without either breaking his code of honesty or blowing up the secret architecture with Randi!
+Wait: today in the second half of the chapter is *Thursday, December 17* at 2:40 a.m.!
+Vee has her 8:00 a.m. final (and whatever her last Thursday final is) today, and then **the semester is over**!
+Vee hasn't seen Pace since the morning of Saturday, December 5 (almost two full weeks ago!). She hasn't slept all night. She is lying topless and freezing in her bunk with Pace's flannel shirt thrown in a heap beside her and the silence at the center of him grinding her down to the bone.
+What is she going to do today when her last final ends on Thursday, December 17?! Is she going straight out to Pace's house on zero sleep to finally force the question out into the open—or is she going to walk into Pace's house unannounced after finals and find something (or someone, though Randi said she was flying out Wednesday!) waiting?!
 
-And look at Vee when the tears break:
-*"She did not want him to have it, the crying, on top of everything else he had of her and would not name."*
-Compare that to Randi in Chapter 1 hiding her tears in the bathroom so Pace wouldn't have her vulnerability! Now Pace's refusal to name what they are has driven *Vee*—open, wholehearted Vee who never did anything halfway!—to hide her tears from him and walk straight out his front door into the December cold while his hand lifts too late to comfort her!
-*"Not the hand in place of the word... She went out into the cold, and it was worse, and she did not go back in."*
+I also have to say one thing about the pacing right here: Chapters 44, 45, and 46 have all been inside Vee's head turning over the exact same central ache—the missing word, the silence where *I love you* or *boyfriend* should be. Chapter 45 had the Chili's confrontation and that scorching, urgent bedroom scene, so I wasn't bored at all, and this two-page chapter is so viscerally written with the shirt metaphor that it hit me hard—but three chapters in a row on the same emotional note in Vee's head means I am *ready* for the collision now. Don't leave her spinning alone in the dark any longer—give me Thursday after finals!
 
-SHE JUST WALKED OUT ON HIM ON FRIDAY NIGHT.
-Just like she walked out on him at The Rusty Nail in Chapter 23—except this time she isn't wrong, there is no humble pie to bake, and tomorrow morning is **Saturday, December 12**.
-Where does Vee go on Saturday morning—or tonight, Friday night!—with her heart shattered because Pace wouldn't give her a word?!
-TO RANDI.
-And Randi—who just found Vee's bathroom drawer and kept panties at Pace's house before Thanksgiving—is waiting on the other side of that door! I cannot hit next chapter fast enough!
-
-GATE 41 — Believe Me
+GATE 46 — Bare
 DECISION: CONTINUE
-CAPTURE: 10
+CAPTURE: 9
 NEXT: 10
 HEAT: 0
 ROMANCE: 2
 ALMOST-STOPPED: none
-WHY: The confrontation the entire book has been building toward finally detonated on Pace's doormat, and Vee's devastating comeback—"Words are cheap, and you still won't spend them on me"—followed by her refusing his reaching hand ("Not the hand in place of the word") and walking out into the December dark had me in tears and desperate for what happens next.
+WHY: The realization that the warmth inside Pace's flannel shirt is only her own body heat given back to her—driving Vee to strip the shirt off, drop it in an unfolded heap, and lie bare-chested in the freezing December air—is a devastating payoff to a thirty-six-chapter motif. After three chapters building this ache of the missing word, I am desperate for the collision when her Thursday finals end.
 
 LEDGER
-+ LOVE: Vee leaving her overnight bag in the car, keeping her coat buttoned to the throat, and stopping dead on the doormat so Pace has to walk up to the physical space she refuses to cross.
-+ LOVE: The gut-punch of Vee's comeback—"Words are cheap, and you still won't spend them on me"—and her refusing to let his hands comfort her in place of the spoken word before walking out into the cold.
-+ SUSPICION: Pace folding his arms and "holding a line at cost" when Vee asks what she is to him "out there" isn't just his childhood distrust of words—it's because his strict personal code against telling a direct spoken lie won't let him call her his girlfriend while he is still secretly sleeping with Randi.
-+ WAITING: Where Vee goes after walking out of Pace's house on Friday night—and what Randi does when Vee brings this breakup/crisis straight to her.
-~ F32.6 CONFIRMED: Pace's refusal to put words to what they are finally broke them open—even after calling Vee "the most important person in my life," his insistence on "Words are cheap. Believe what I do" drove Vee to walk out of his warm house in tears rather than accept his hand in place of a name.
++ LOVE: The thirty-six-chapter arc of Pace's flannel shirt culminating in Vee realizing "the heat in the shirt was her own, given back," stripping it off, and choosing to lie bare-chested in the freezing draft rather than be comforted by a smell without a word.
++ SUSPICION: Randi canceling Saturday brunch at dinnertime on Friday—three hours after Vee canceled her weekend with Pace—means Pace invited Randi over to eat the short ribs and take the open weekend (or Randi saw no point in brunch once she knew Vee hadn't been at Pace's on Friday night).
+~ F36.5 DEEPENED: Vee's dread over the missing word reaches its breaking point at 2:40 a.m. during finals week: she can't find a single text she can send Pace that wouldn't come back "small and warm," and she finally throws his re-scented flannel shirt into an unfolded heap because everything he *does* means nothing without the word at the center.

@@ -1,42 +1,25 @@
-*capture-dag-v3-grounded · gate ch047 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 13a82a38202a · dated · memory grounded: facts ck-ch040@consensus (audited, 13 non-fact sentence(s) dropped, 5 trimmed) (stale) · history ch001..ch040 · ledger no seed 7d8d7712927f · 2026-11-06*
+*capture-dag-v3-grounded · gate ch047 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha ec332a5dd4db · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch045 · history ch001..ch045 · ledger no seed c049212bd6e6 · 2026-12-14*
 
-REACTION:
+REACTION
 
-THE BLURB. THE JACKET COPY WORD FOR WORD.
+That crumpled pile of flannel on the mattress hit me harder than any screaming match could have.
 
-*"When she asks what she is to him out in the world, he tells her to believe what he does, and says nothing more."*
+There is such a specific, devastating kind of grief in realizing that the physical tokens of a man cannot keep you warm when his words are missing. For weeks now, that oversized flannel has been Vee’s absolute lifeline—she washed it, begged him to wear it all weekend just to recharge his scent, and buried herself in it to survive the cold dorm nights. But lying there in the dark at nearly three in the morning, pulling it directly against her skin only to realize the heat coming off the fabric is just her own body heat being reflected back at her? God. That was an emotional gut-punch. The sensory comfort turned into an illusion right in front of her.
 
-I am sitting here with my knuckles pressed against my teeth, trying not to scream.
+And the texts. Look at the stark contrast in those two brief exchanges: Pace giving his trademark, immovable grace that leaves her completely stranded without a fight, and Randi breezy and unreachable until January. Both of them just slip effortlessly away into their own lives, perfectly comfortable, while Vee is left awake at 2:40 a.m. staring at a blank text field she knows she can't fill. You can't ask a man over text to define what you are when he’s built his entire fortress out of deliberate silence.
 
-*"Words are cheap, and you still won't spend them on me."*
+Stripping the shirt off entirely and just choosing to lie there bare in the freezing air coming through Cassie's cracked window felt like an internal snap. It’s the first time she hasn't actively smoothed over the void with physical indulgence or rationalization. She didn't neatly fold the shirt; she dropped it like trash and chose the cold instead. The hothouse spell is officially breaking.
 
-WHAT A LINE. Oh, god, what an absolute, devastating, magnificent line! That hit him right between the eyes. You could see the exact second the air left his chest. Vivienne Thorne did not flinch. She left her overnight bag in the car, kept her winter coat buttoned to the throat, stood on the welcome mat, and refused to let his warm house, his simmering spiced chicken, his poured wine, or his incredible, reverent hands seduce her into compliance.
-
-The tragedy of this entire confrontation is that *both* of them are telling their absolute, unvarnished truth, and their truths cannot occupy the same room.
-
-Pace giving her the best he has: *"You're the most important person in my life."* And asking if any of her friends have a relationship she’d rather have. It’s so mathematically rational, so profoundly male, and so heartbreakingly tone-deaf to what a woman actually needs to survive in the world! To Pace, a name is a cage, a cheap label people slap on mediocre, unexamined couplings. But to Vee—a girl raised on Ohio casseroles, a mother terrified of floozies, and a small town that demands to know what category you belong to—the lack of a name reduces the most transcendent intimacy of her life to: *"he feeds me and we have a lot of sex."* God, that cut so deep.
-
-And then the ending. The sheer discipline of her walking out! When his arms folded, that stubborn, defensive wall going up—and then dropping the second he saw her tears, reaching out with those big carpenter's hands to soothe her... and Vee refusing to take the hand in place of the word.
-
-She walked out into the freezing night. She left him standing there in a house he overheated just for her, with chicken on the stove and two glasses of wine poured.
-
-And tomorrow is Saturday.
-
-Tomorrow morning is brunch. She is driving back to the dorm tonight with no flannel, no boy, no label, and an open, bleeding wound in her chest. She is walking straight into Randi’s booth. I am holding my breath. Turn the page!
-
-GATE 41 — Believe Me
+GATE 46 — Bare
 DECISION: CONTINUE
-CAPTURE: 10
+CAPTURE: 9
 NEXT: 10
 HEAT: 0
-ROMANCE: 3
+ROMANCE: 1
 ALMOST-STOPPED: none
-WHY: The emotional confrontation was an absolute, devastating masterclass in dramatic payoff—Vee refusing to let Pace's physical tenderness substitute for a commitment and walking out into the cold was a breathtaking act of self-respect.
+WHY: The quiet devastation of Vee stripping off Pace's flannel and choosing to lie freezing in the dark because his scent can no longer disguise his silence was masterfully written. Watching her finally stop rationalizing his missing words feels like the true beginning of the end.
 
 LEDGER
-+ LOVE: Vee's devastating comeback: "Words are cheap, and you still won't spend them on me."
-+ FEAR: Vee walking out on Pace on Friday night means she is going to arrive at Saturday brunch completely emotionally shattered, walking straight into Randi's waiting trap.
-~ [F38.1] CONFIRMED: Pace's refusal to give their relationship a name or speak the word "love" finally broke Vee, driving her to confront him and walk out into the cold.
-~ [F39.1] DEEPENED: Vee officially walked out on Pace over having no name for what they are, setting up Saturday brunch with Randi to be an absolute emotional detonation.
-~ [W39.3] ANSWERED: Vee demanded to know what they are and explicitly laid out the fear of being reduced to "just sex" and good food with the door shut.
-~ [L1.2] SHIFTED: Pace's patience hit its absolute limit—folding his arms and refusing to spend words on her when his physical devotion wasn't enough to satisfy her need for a label.
++ FEAR: That Vee's growing emotional withdrawal over break will push Pace to lean harder on Randi, accelerating their mutual spiral
+~ [F44.1] RESOLVED: Vee didn't cling tighter to physical intimacy; she actively chose to stay away for finals and shed the physical comfort of his shirt entirely
+~ [F45.1] RESOLVED: Vee stopped using sex and physical tokens to drown out her doubts, confronting the cold reality of his silence alone in the dark

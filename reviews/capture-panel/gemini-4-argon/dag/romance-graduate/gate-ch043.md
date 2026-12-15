@@ -1,49 +1,56 @@
-*capture-dag-v3-grounded · gate ch043 · gemini-4-argon · romance-graduate · prompt-sha f302bdd10d12 · prose-sha c4680406e3c7 · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) (stale) + raw ch031..ch036 · history ch001..ch036 · ledger no seed a10b121fa3a5 · 2026-11-06*
+*capture-dag-v3-grounded · gate ch043 · gemini-4-argon · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 5bc3e2d065bc · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch042 · history ch001..ch042 · ledger no seed b95da1734f54 · 2026-12-14*
 
 REACTION
 
-Oh, I am an absolute puddle on the floor over that ending with the flannel shirt, AND at the exact same time I want to shake both of them by the shoulders!
+I am literally wiping my eyes right now. That ending with the flannel shirt just undid me completely!
 
-First, let's talk about the timeline because it just solved a huge question from the last two chapters! When Vee told Pace she needed a few nights to study because she was falling behind after Cassie's "You don't come home school nights" comment in Chapter 32, she took **five school nights off** (Sunday through Thursday, November 15–19!).
-1. That's why Monday night, November 16, was wide open for Randi to come over in *Four* and find Vee's bathroom drawer and green panties on Tuesday morning!
-2. And look at why those five nights still sat wrong in Vee:
-*"He'd said of course. That was all of it. Take the time you need, he'd said, I'll be here. He hadn't argued and he hadn't gone cold and he hadn't made her pay a cent for it, and the plain grace of that had cost her more than a fight would have, because some unreasonable corner of her had wanted him to fight, to want the nights badly enough to say so out loud. He never said so."*
-There it is again! Even his boundless, courtly respect for her boundaries has a shadow side now: because he never fights for her to stay, never says *I'll miss you* or *I want you here*, part of her is left aching for him to want her out loud! (And of course we know the ugly half-truth underneath his easy grace: having Monday night free meant he could have Randi over without conflict!)
+Before I get to the shirt, let me scream about TWO details in the first half of this chapter that gave me full-body goosebumps:
 
-Then comes that hallway undressing scene, which was hilarious, breathless, and so hot. Every single woman who has ever tried to strip out of cold, tight skinny jeans in a hurry while trying to look sexy felt that battle in her bones! Leaning back into him for balance, him calmly cupping both her breasts through the green satin bra and putting his hand flat over the wet front of her green thong while she's stuck with one leg half-out of her denim ("You're not helping" / "I'm helping"), hopping on one foot in white cotton socks, and then him just holding the back clasp of her bra so she unwinds out of it like a spool!
-AND WAIT A SECOND:
-*"The thong she took off herself, three steps into the room, and threw. It landed green on the long, unusually proportioned table that stood in the middle of his bedroom. She never looked to see where it went."*
-SHE JUST THREW HER GREEN SATIN THONG ONTO THE BENCH-TABLE!
-Look at the description: *"the long, unusually proportioned table that stood in the middle of his bedroom."* In Chapter 1, Chapter 3, and Chapter 25, Randi couldn't walk past that concealed spanking bench without staring at it or laying her hand flat on the wood and jiggling her bracelet. And tonight, Vee—who still has no idea what's underneath that tabletop!—casually flings her green satin thong straight onto the bench on her way to his bed!
+1) **THE GREEN THONG ON THE BENCH:**
+> *The thong she took off herself, three steps into the room, and threw. It landed green on the heavy, unusually proportioned table against his bedroom wall. She never looked to see where it went.*
 
-And the pizza! Remember in Chapter 32 when Vee thought about how she ate chicken piccata instead of cafeteria pizza at his table? Tonight he makes her *his* version of pizza—dough from scratch, roma tomatoes cooked down for half an hour with onion, garlic, wine, and a touch of cream, fresh water-buffalo mozzarella, cornmeal on a hot baking stone, and a Nebbiolo that tastes of dried cherry and tar! And her realization with her mouth full—*"I used to just eat... It was the difference, she thought, between cotton candy and a bowl of cut strawberries"*—felt like the culinary thesis statement of the whole book.
+STOP EVERYTHING.
+First of all: in Chapter 17 (*Famished*), Vee wore her green satin bra-and-panty set and traded Pace the green satin panties (which Randi found in Pace's undershirt drawer three days ago in Chapter 41!). How is Vee wearing "the green satin" AND a green thong tonight?! Because when you buy a nice lingerie set, or when you love how the green satin went over the first time, you have the matching thong (or bought a second green bottom)!
+Second: Three days ago, on Tuesday morning (Chapter 41), Randi found Vee's original green satin panties in Pace's drawer and rode him in tears with that green satin crushed between her palm and his chest. And tonight, Vee walks three steps into the bedroom, strips off her green satin thong, and blindly tosses it through the air—and it lands **square on top of the covered black walnut spanking bench**!
+Think about the visual and symbolic perfection of that: Vee's green satin thong sitting right on top of Randi's covered bench while Vee doesn't even look to see where it landed!
 
-AND THEN THE FLANNEL SHIRT AT THE END.
-Remember in Chapter 23 after the Rusty Nail fight when Vee had to wash his handmade tagless flannel shirt because she'd worn it every night until it went stale, and when she put it on at 2 a.m. it smelled like *"fabric softener and no one"*?!
-She has been carrying that washed shirt since October, and tonight she finally pulls it out of the bottom of her bag and hands it to him.
-And look at Pace's face for one heartbeat before she explains:
-*"something moved across his face. A puzzlement first, and under the puzzlement something she'd put there without meaning to, the start of a hurt, because he thought she was giving it back. He decided not to ask. He was good at not asking things."*
-WAIT A SECOND. Stop and look at those two sentences together:
-1. When he thinks she's returning his shirt, **he feels the start of a hurt**—we get to see, right on his face, how much it would wound him if she gave back the thing of his she keeps!
-2. And yet: **"He decided not to ask. He was good at not asking things."** Even when he's hurt, his instinct is to swallow it in silence and never ask!
-Which makes Vee blurting out the truth—*"No. This is still my shirt. You don't get to keep it... I had to wash it. It stopped smelling like you... I need you to wear it for me. The whole weekend. And give it back to me Sunday so it smells like you again"*—land ten times harder!
-When his face comes open with that rare, slow smile that costs him something, and he pulls the heavy flannel shirt right on *over the shirt he's already wearing* in his warm house ("All weekend... You'll have it back Sunday. Smelling like me"), my eyes stung right along with Vee's. Look at the trade they've made: he keeps her green satin panties from their first night at the bottom of his undershirt drawer, and she makes him wear two shirts all weekend in a warm house so she can sleep inside his scent while she's home in Ohio for Thanksgiving!
+2) **THE BATHROOM DRAWER:**
+In the very first paragraph, Vee is smiling across the dark grass thinking: *"Half of what she used to drag back and forth lived in the top drawer of his bathroom now and never had to be packed at all... Her space."*
+And later, after dinner, she kneels over her bag to put her makeup and creams away into the drawer—completely oblivious that three mornings ago, Randi stood in that exact bathroom, opened that exact drawer, and shattered into a million pieces! (Wait: so Randi didn't leave anything obvious in the drawer to blow it up—she just looked, saw Vee's whole life in there, and left it standing open an inch until Pace pushed it shut!)
 
-Except—WAIT. Tomorrow is Saturday, November 21! The last Saturday before Thanksgiving break!
-Is Vee going to Saturday brunch with Randi tomorrow morning—after Vee saw `MIRANDA` on Randi's laptop on Wednesday, AND after Randi found Vee's bathroom drawer and green panties in this very house on Tuesday morning?! What is going to happen when Vee and Randi sit down across from each other tomorrow?!
+And now can we talk about how hot, funny, and aching the entire hallway strip-down and the shirt scene are?!
+First, the psychology of the four-night gap (Monday Nov 16 through Thursday Nov 19):
+> *He hadn't argued and he hadn't gone cold and he hadn't made her pay a cent for it, and the plain grace of that had cost her more than a fight would have, because some unreasonable corner of her had wanted him to fight, to want the nights badly enough to say so out loud. He never said so.*
+Wait—look at how that echoes Randi's exact thought at the end of Chapter 39 (*"But he never asked, after. He had that much grace. Damn him"*)! Both women are running headfirst into the exact same wall of Pace's Daphne-trained respect for boundaries: when a woman sets a limit or closes a door, Pace honors it immediately and silently without pushing back a millimeter—and while part of them loves him for that grace, another part of them is starving for him to *fight* for them and say out loud how badly he wants them! (And of course, on Monday night when Vee stayed in her dorm, Pace didn't fight her partly because he respects her schoolwork AND partly because Randi was in his bed four times!)
 
-GATE 37 — The New Ordinary
+Second, that hallway striptease!
+I was laughing and blushing at the same time watching Vee try to do a sexy, urgent movie-style entrance while her cold, tight jeans get stuck halfway down one thigh outside his office, leaving her hopping around one-legged in green satin and white cotton socks ("and there was no dignity anywhere in any of it and she'd have burned the house down for him"), and then Pace catching the back of her bra and just *holding* it without pulling so she has to spin herself out of it like thread coming off a spool!
+And when he puts his mouth between her legs on the bed and she comes so fast and loud she feels like "her body had just published the number she'd gone to such trouble to keep private"—every single sentence of that bedroom scene felt so lived-in, warm, and deeply erotic ("The New Ordinary"!).
+
+And then the homemade water-buffalo mozzarella pizza (with Nebbiolo!), and the flannel shirt at the end.
+Oh, my heart.
+We have been watching Vee ration the smell of Pace on that giant handmade flannel shirt since Chapter 10—folding it on her pillow in Chapter 12, having to wash it when it went stale before Chapter 27, mourning that it smelled like fabric softener in Chapter 27 and Chapter 40, Kayla sniffing it in the laundry basket on Monday night and saying *"He smells kinda generic... To me"*!
+And when Vee pulls the folded flannel out of the bottom of her bag and hands it to him (*"Here"*), look at what flashes across Pace's face before he schools it:
+> *A puzzlement first, and under the puzzlement something she'd put there without meaning to, the start of a hurt, because he thought she was giving it back. He decided not to ask. He was good at not asking things.*
+
+PACE THOUGHT SHE WAS RETURNING HIS SHIRT! And because of who he is ("He was good at not asking things"), he was just going to swallow the hurt in silence and not ask why!
+Until Vee blurts out:
+> *"No. This is still my shirt. You don't get to keep it... I had to wash it. It stopped smelling like you. I wore it every night I wasn't here and it went stale, and I washed it, and it's smelled like nothing ever since. I need you to wear it for me. The whole weekend. And give it back to me Sunday so it smells like you again."*
+
+And Pace—without a single teasing joke, without making her feel silly or needy for a millisecond—just gives her that rare, slow smile that costs him something, says *"All weekend,"* and **pulls the flannel shirt on right over the shirt he's already wearing in his warm kitchen!**
+Standing there wearing two shirts in a heated house just because his girl needs her shirt re-scented with him before Sunday night! I am a puddle on the floor. How am I supposed to survive what's coming when I love them this much?!
+
+GATE 43 — The New Ordinary
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
-HEAT: 2
+HEAT: 3
 ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: From the comedy and heat of Vee getting stuck in her cold jeans in the hallway (and casually flinging her green thong onto the concealed spanking bench!) to the homemade water-buffalo mozzarella pizza and that heart-melting ending where Pace sees her holding out the flannel shirt, briefly flashes hurt thinking she's giving it back, and then puts it on over his own shirt for the whole weekend so it'll smell like him again, this chapter was pure romantic perfection.
+WHY: From the hilarious, high-heat hallway strip-down (where Vee's green thong lands blindly on top of the covered spanking bench!) to the heart-melting ending where Pace thinks she's giving his flannel shirt back until she demands he wear it all weekend to put his scent back in it—and he immediately pulls it on over his own shirt—this chapter is pure romance perfection.
 
 LEDGER
-~ F32.6 DEEPENED: Even when Vee asks for five nights off to study, Pace's easy, unarguing "of course" hurts her more than a fight would have because she wants him to want her nights badly enough to say so out loud—and later, when he thinks she's returning his flannel shirt, we see that even when he's hurt, "He decided not to ask. He was good at not asking things."
-+ LOVE: The hallway undressing battle with Vee's cold, tight jeans—Pace calmly cupping her breasts and holding the wet front of her green satin thong while she's stuck one-legged, then holding her bra clasp still so she unwinds out of it like a spool.
-+ LOVE: Vee casually tossing her green satin thong onto "the long, unusually proportioned table that stood in the middle of his bedroom" without even looking—having no idea she just threw her underwear onto the concealed bench from Chapter 1.
-+ LOVE: Pace's scratch-made pizza with water-buffalo mozzarella and half-hour tomato-cream sauce, and Vee realizing with her mouth full that "I used to just *eat*... It was the difference, she thought, between cotton candy and a bowl of cut strawberries."
-+ LOVE: The start of hurt crossing Pace's face when he thinks Vee is giving his handmade flannel shirt back, followed by his rare, open smile when she demands he wear it all weekend to recharge his scent—and him immediately pulling it on over the shirt he's already wearing in his warm kitchen.
++ LOVE: The visual irony of Vee blindly tossing her green satin thong across the bedroom and having it land square on top of the covered black walnut spanking bench without her ever looking.
++ LOVE: The hallway undressing comedy — Vee getting stuck one-legged in cold tight jeans, standing in green satin and white cotton socks, and Pace holding her bra clasp still so she has to unwind herself out of it like a spool.
++ LOVE: The four-chapter payoff of the washed flannel shirt — Pace's flash of silent hurt when he thinks she's giving it back, her blurted *"No. This is still my shirt. You don't get to keep it,"* and him immediately pulling it on over the shirt he's already wearing in his warm kitchen so it'll smell like him by Sunday.
+~ [S41.5] DISPROVED: When Vee unpacks her bag into the top bathroom drawer on Friday night, everything in her drawer is undisturbed — Randi didn't plant anything or sabotage the drawer on Tuesday morning, she only looked inside and left it open an inch.
