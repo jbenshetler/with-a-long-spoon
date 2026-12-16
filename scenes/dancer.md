@@ -4,6 +4,36 @@
 
 ---
 
+He'd gone to the gym. Vee lay in his bed with the covers up to her chin and listened to the truck go down the gravel, and then to the house with nobody else in it. The pillow beside her still had the dent of him. She looked at it a while.
+
+She called Randi.
+
+"I need to get out of here," she said. "Men suck."
+
+Randi didn't ask. "The mall?"
+
+"Yes!"
+
+"I'll pick you up at noon."
+
+"Sooner?"
+
+"Ooh." A pause, and the sound of Randi doing math. "Ten-thirty's the best I can do and still put my face on."
+
+"Text me when you're in front of Vawter."
+
+---
+
+When the Mercedes pulled up, the passenger window slid down and Randi leaned toward it, sunglasses down. "Get in, babe!"
+
+Vee got in. "I don't want to talk about men."
+
+"Is this about P—"
+
+"Shh!" Vee put a finger up between them. "Not discussing."
+
+"Heard!" said Randi, and reached over and turned up the stereo.
+
 Randi had the heat on high and the song on loud, and she was singing the man's half.
 
 She sang it badly and on purpose, low in her chest, leaning on every line like a fellow at a piano who'd had two drinks and believed in himself, one wrist on the wheel and the other hand conducting the dashboard. Vee had the woman's half. She'd come in a beat late the first time, laughing, and then not late at all, and by the second verse they were at it properly, Randi pleading and Vee refusing, all the way down the long hill into town with the defroster roaring and the wipers going at nothing.
@@ -24,7 +54,7 @@ The mall came up out of the flat lots off the bypass, wreathed and lit at eleven
 
 The boy took it. He looked at Randi and then across the car at Vee, and then back at Randi, and he forgot, visibly, for a second, what the key was for.
 
-They'd dressed for the world. That was what Vee would have said, if anyone had asked. Randi in a short pleated skirt and black tights and a cropped jacket the color of good cream, with her hair down for once, glossy and black over the collar; Vee in a skirt shorter than she'd have dared in October, bare-legged, because she ran warm and the cold only made her feel it, boots, and the olive coat open over a fitted rust top she'd bought for herself and not yet worn. She'd driven back from his house at nine to change, and stood at her own mirror longer than she meant to. She'd told herself it was the season.
+They'd dressed for the world. That was what Vee would have said, if anyone had asked. Randi in a short pleated skirt and black tights and a cropped jacket the color of good cream, with her hair down for once, glossy and black over the collar; Vee in a skirt shorter than she'd have dared in October, bare-legged, because she ran warm and the cold only made her feel it, boots, and the olive coat open over a fitted rust top she'd bought for herself and not yet worn. She'd stood at her own mirror longer than she meant to. She'd told herself it was the season.
 
 Randi came around the hood and took her arm.
 
@@ -231,4 +261,4 @@ Then the giggle went soft, and Vee went soft with it, and it was what it always 
 
 The Mercedes pulled out from the curb, and the taillights went off down the hill.
 
-Vee stood a moment on the sidewalk. She put her hand in her pocket. The foam nose was in there, where Randi had put it, still warm. She wouldn't have traded it for anything. She laughed out loud at herself, alone at the curb in her antlers, and went inside.
+Vee stood a moment on the sidewalk. She put her hand in her pocket. The foam nose was in there, where Randi had put it, still warm. She wouldn't have traded it for anything. She laughed out loud at herself, alone at the curb in her antlers, and thought of his bed and what he'd do to her there, and felt that she was wet, and dug in her purse for her keys.
