@@ -1768,6 +1768,13 @@ text = "They sat there until the pale became pink and the pink became gold on th
 note = "sanctioned gold-light keeper (author ruling 2026-11-05)"
 
 [[ok]]
+fp   = "0eac34b047c7"
+rule = "a-small"
+file = "scenes/dancer.md"
+text = "Above her the wife made a small sound in her throat."
+note = "standing sign-off: approved item 5 (2026-12-15)"
+
+[[ok]]
 fp   = "0b73ae915519"
 rule = "filter-verbs"
 file = "scenes/dancer.md"
@@ -1817,6 +1824,13 @@ text = "Randi paid before Vee could get her phone out, and didn't look at her wh
 note = "author 2026-12-15: stands (Dancer group 6)"
 
 [[ok]]
+fp   = "18dc378fd01d"
+rule = "the-way"
+file = "scenes/dancer.md"
+text = "And then, lower, the way a woman says a thing she means you to carry around all day: \"Everybody's going to want to pet the reindeer.\""
+note = "standing sign-off / author ack: approved item 4 (2026-12-15)"
+
+[[ok]]
 fp   = "2c91b38b419c"
 rule = "the-way"
 file = "scenes/dancer.md"
@@ -1859,6 +1873,20 @@ text = "\"Morning,\" Randi said, and handed him the key with two fingers, the wa
 note = "author 2026-12-15: stands (Dancer group 2)"
 
 [[ok]]
+fp   = "0b050249ec3b"
+rule = "warm"
+file = "scenes/dancer.md"
+text = "The foam nose was in there, where Randi had put it, still warm."
+note = "standing sign-off: approved ending revision (2026-12-15)"
+
+[[ok]]
+fp   = "4579f999397b"
+rule = "warm"
+file = "scenes/dancer.md"
+text = "Randi in a short pleated skirt and black tights and a cropped jacket the color of good cream, with her hair down for once, glossy and black over the collar; Vee in a skirt shorter than she'd have dared in October, bare-legged, because she ran warm and the cold only made her feel it, boots, and the olive coat open over a fitted rust top she'd bought for herself and not yet worn."
+note = "standing sign-off / author ack: approved item 4 (2026-12-15)"
+
+[[ok]]
 fp   = "5be12efaf7f4"
 rule = "warm"
 file = "scenes/dancer.md"
@@ -1871,6 +1899,13 @@ rule = "warm"
 file = "scenes/dancer.md"
 text = "The foam nose was in there, still warm."
 note = "author 2026-12-15: stands (Dancer group 7)"
+
+[[ok]]
+fp   = "8151ae5b3836"
+rule = "warm"
+file = "scenes/dancer.md"
+text = "He just keeps making it warmer inside than out, and leaves the door open.\""
+note = "standing sign-off: author-approved song revision 2026-12-15"
 
 [[ok]]
 fp   = "ba2bc8c5352d"
