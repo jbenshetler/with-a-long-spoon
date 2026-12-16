@@ -1,10 +1,12 @@
 # Believe Me
 
-*Vee POV, close third. Finals week, the night before she flies home; the last of the three displacements, after Bare, and the one that ruptures instead of papering over.*
+*Vee POV, close third. The night after finals, before she flies home; the last of the three displacements, after Bare, and the one that ruptures instead of papering over.*
 
 ---
 
 The truck was in the drive when she pulled in, pale against the trees, and past it the house held its light low in the windows the way it always did, lamplight and not the overhead, the glow of a room already warm. He would have brought the heat up hours ago. He did that before she came, every time, so she would never once be cold under his roof; she had worked that out a long while back without his ever saying it. It went through her now, and she hated that it did.
+
+She had arranged all of it. Cassie had gone home after her last exam on Thursday, and Randi the day before that, and at noon the hall had locked behind her with the suitcase already in the trunk. She had pushed her flight to the morning to steal one more night with him before she was gone until the new year, and he had said come for dinner, and as far as he knew that was all this was. Somewhere on the highway it had stopped being enough. At Thanksgiving her mother had asked her, over the dishes, what he was to her, and she'd had nothing to put in the answer, and tomorrow she would be standing in that kitchen again. Her whole world turned around him now, and she could not say what they were.
 
 She sat with the engine ticking down and made herself feel the wanting all the way through, because the wanting was the whole trouble. If it had been only the food, only his hands, only the warm, she could have taken it for what it was and driven home light. It was so much more than that to her. That was the thing she could not put down, and it had kept her up two nights running, holding a smell in the dark that told her nothing. What she could not know was whether it was more than that to him.
 
@@ -18,7 +20,7 @@ He stopped a step short, and then he looked down at the space of floor between t
 
 "Pace," she said. "What are we doing?"
 
-He looked at her a moment. "I thought we'd have the evening," he said. "I've got the chicken going. We eat, and then if you're warm enough we sit out on the porch a while. It's clear tonight, you can see everything." He offered it plainly, the whole good evening laid out for her to take. "That's what I thought we'd do."
+He looked at her a moment. "I thought we'd have the evening," he said. "I've got the chicken going. We eat, and then if you're warm enough we sit out on the porch a while. It's clear tonight, you can see everything." He offered it plainly, the whole good evening laid out for her to take. "That's what I thought we'd do. Our last night together."
 
 "No. Not tonight." She held his eyes. "What are *we* doing?"
 

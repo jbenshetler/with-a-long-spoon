@@ -4106,6 +4106,13 @@ text = "She'd been so sad for so long, twenty-nine days of it, and Randi had let
 note = "Deliberate echo of :171 'now there was a plan'; approved walk-back beat 2026-12-16 (standing sign-off)"
 
 [[ok]]
+fp   = "67a63182ecca"
+rule = "there-was-were"
+file = "scenes/my-friend-randi.md"
+text = "She'd been so sad for so long, twenty-eight days of it, and Randi had let her fall apart all over her bed and been so kind about it, and there hadn't been anywhere else to go, and then there was a plan, and the shoes, and tonight, all at once, out of nowhere."
+note = "Re-armed by approved 'twenty-eight' fix; deliberate echo of :171 (standing sign-off 2026-12-16)"
+
+[[ok]]
 fp   = "8aedd0ebe87c"
 rule = "there-was-were"
 file = "scenes/my-friend-randi.md"

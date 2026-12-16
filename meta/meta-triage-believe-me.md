@@ -283,8 +283,8 @@ Nothing from the cold-read pass itself. From the same-day scene review
 
 - **"two nights running" (the sleeplessness) is allowed** (author ruling
   2026-07-30): {{Bare}} renders the second night; the first is granted as
-  plausible off-page. (Holds after the 2026-11-17 re-date to Thu Dec 17:
-  Bare's night panel is now pre-dawn Thu Dec 17.) Not a continuity error.
+  plausible off-page. (Re-dated 2026-12-16 to Fri Dec 18: Bare's night panel, pre-dawn Thu Dec 17,
+  is the first night; Thursday night off-page the second.) Not a continuity error.
 
 ## Left standing — do not re-litigate
 
@@ -327,3 +327,14 @@ bearing for the January payoff in {{Nothing Underneath}}, First Weekend Back).
 The book was repeating "her palate woke up" in near-identical words across Book Two. The waking now belongs to {{All the Time}} (told) and {{The New Ordinary}} (the discovery); the other chapters keep their food and give it a different job.
 
 - **`:35`** "you feed me things I didn't know food could be" → "you feed me." The food stays in the inventory of what her bravery costs; the palate claim (an echo of {{Rock}}) goes.
+
+## Re-dated and the arrival paragraph — 2026-12-16
+
+Moved to Fri Dec 18, the night after finals (author). New paragraph after `:7`: she
+arranged the night (flight pushed to the morning to steal one more night; Cassie gone
+Thursday, Randi the day before; the hall locked at noon behind her, suitcase in the
+trunk); he thinks it is dinner; on the highway it stopped being enough; her mother asked
+at Thanksgiving, over the dishes; "Her whole world turned around him now, and she could
+not say what they were." The car is never said: the walkout leaves her nowhere, and Pace
+never knows. `:21` gains "Our last night together." after the protected "That's what I
+thought we'd do" (he means the year; the reader hears ever). `:15–29` otherwise unchanged.

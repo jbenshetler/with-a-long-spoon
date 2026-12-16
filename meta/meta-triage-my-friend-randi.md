@@ -263,11 +263,11 @@ Supersedes item **41** above. "under all those framed faces" (`:177`) repeated `
 
 `:95–101` revised (author-workshopped): Randi's advice now answers what Vee says she
 wants. Vee: "I tried that… I demanded it. A place outside his home. A name for the
-world… I won't lie, I've counted every one of the twenty-nine days… I don't care
+world… I won't lie, I've counted every one of the twenty-eight days… I don't care
 anymore. I want him back more than anything." / "This is what you want?" / "More than
 anything." / "Then you take this into your own hands. Words are the whole war. Don't use
 them. Don't get drawn back into a battle you just lost." Twenty-nine days = Believe Me
-(Thu Dec 17) to Fri Jan 15. Cut: "Saying it plainly was its own small collapse", "I got
+(Fri Dec 18, re-dated 2026-12-16) to Fri Jan 15. Cut: "Saying it plainly was its own small collapse", "I got
 a whole taste of my life without him over that break", the "Then hear me… peace sign"
 paragraph, and Vee's "How? After how it ended". "take this into your own hands" kept for
 `nothing-underneath.md:9`. "Dynamite in bed on top of it. I'm so jealous I could scream."
@@ -279,7 +279,7 @@ moved to `:53`, where Vee is praising him; no "you said", so it reads two ways
 Second use of the Volume Two kiss-rule exception (`meta-plan-satc-tracks.md:110`). On the
 walk back (`:183–187`) the kiss catches up with her; the question surfaces only as a body
 beat ("Her face went hot in the cold.") and she closes it in her head by overexplaining:
-the red-eye, twenty-nine days of sad, Randi's kindness, nowhere else to go, the plan, the
+the red-eye, twenty-eight days of sad, Randi's kindness, nowhere else to go, the plan, the
 shoes, tonight — "Anybody would have. After a month like that, anybody would have." Every
 reason is also a reason you kiss someone you love; never stated. The door dialogue is
 unchanged (author: no verbal extension to Randi — overexplaining is the tell, and she is

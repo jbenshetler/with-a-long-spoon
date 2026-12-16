@@ -92,7 +92,7 @@ Vee was crying again, quieter, a different kind.
 
 "So what do you actually want?" Randi said. "Underneath all of it."
 
-"I tried that." Vee wiped her face with the heel of her hand. "I asked for what I thought I wanted. No. I demanded it. A place outside his home. A name for the world." Her voice went, and she let it. "I thought I'd cry it out. I've broken up before. A month, I thought. A month would do it." She laughed, and it came out wet. "I won't lie, I've counted every one of the twenty-nine days. It's not even close. I can't miss him like this. I don't care anymore. I want him back more than anything."
+"I tried that." Vee wiped her face with the heel of her hand. "I asked for what I thought I wanted. No. I demanded it. A place outside his home. A name for the world." Her voice went, and she let it. "I thought I'd cry it out. I've broken up before. A month, I thought. A month would do it." She laughed, and it came out wet. "I won't lie, I've counted every one of the twenty-eight days. It's not even close. I can't miss him like this. I don't care anymore. I want him back more than anything."
 
 "This is what you want?"
 
@@ -182,7 +182,7 @@ Then she let go and laughed at herself, wet-eyed. "Sorry. God. I'm such a mess."
 
 Then Vee went out into the cold with a plan sitting where the wreckage had been.
 
-Halfway across the quad it caught up with her: her hands on Randi's face, and staying there, and Randi's breath stopping. Her face went hot in the cold. But she'd been up all night on that plane. She'd been so sad for so long, twenty-nine days of it, and Randi had let her fall apart all over her bed and been so kind about it, and there hadn't been anywhere else to go, and then there was a plan, and the shoes, and tonight, all at once, out of nowhere. Anybody would have. After a month like that, anybody would have.
+Halfway across the quad it caught up with her: her hands on Randi's face, and staying there, and Randi's breath stopping. Her face went hot in the cold. But she'd been up all night on that plane. She'd been so sad for so long, twenty-eight days of it, and Randi had let her fall apart all over her bed and been so kind about it, and there hadn't been anywhere else to go, and then there was a plan, and the shoes, and tonight, all at once, out of nowhere. Anybody would have. After a month like that, anybody would have.
 
 She walked back to the dorm to sleep. She would shower, and dress, and be the thing. Tonight she would go to him.
 
