@@ -67,6 +67,15 @@ the target and finding id.*
   template speaking. **Editor severity is a ranking within one letter, not a weight**
   (see the diagnose prompt): never carry it to the author as importance.
 
+- **Two standing notes on reading the editors** (author, 2026-12-14):
+  - **Secondary-cast drag is template pressure.** The editors complain of drag in chapters
+    built around secondary characters (Meg and Kayla, Cassie) and then ask for more of
+    those characters. Read such a drag finding as the template, not as signal.
+  - **A consensus finding counts only when its editors name the same problem.** Sharing
+    chapters, characters or a theme is not agreement. The consensus matcher enforces this
+    since 2026-12-15 (pairwise judgments, cliques not chains, every member signing the
+    shared statement with a verified quote; `tools/structural_edit.py`).
+
 ## Volume 1
 
 - **vol1 C1 — the soft ending** (dress and induction build, Rock closes on
@@ -405,3 +414,27 @@ gemini-4-neon.
   (the volume satisfies and hooks, per the standing standard); vol1-2 C10, wanting Vee to
   "form and reject" a thought about Randi (breaks the attraction rule: readers see it, Vee
   doesn't acknowledge it, `meta-note-vee-attraction-thread.md:48`).
+
+**Run of 2026-12-14 (Volume 2 and Vols 1–2), rulings and actions (author 2026-12-14/16)**
+- **vol2 C2 / vol1-2 C2–C3, the confession formula:** designed. Vee and Randi talking
+  about sex over lunch is the idea the book was built around. {{The Practice Room}} was
+  varied substantially and the finding did not move, so satisfying it would mean cutting
+  chapters or adding plot. The chapters carry the want, for the erotica and for
+  characterization. **Protected:** {{All the Time}} (reworked, now among the best
+  chapters), {{Four}} (essential; revelatory, not static), {{One Bite}} (tension
+  throughout and a stinger at the end). **{{Space}}: kept.**
+- **The stall (ch40–46):** acted on. The low run was the Cassie and floor chapters; the
+  readers missed Randi, offstage Nov 16–Dec 31. {{Dancer}} (Sat Dec 5) renders the last
+  Saturday; {{Cluster}} (Mon Nov 2) puts Randi back earlier.
+- **Cassie truce / The Outlier's back-step and trio:** acted on. The {{We Find Out}} wings
+  opener is the reconciliation, in reading order; {{The Outlier}}'s panel one is now
+  {{Cluster}}, with Cassie's one unheeded sentence. The diptych is knowingly given up.
+- **Daphne arriving late:** a seed in {{Four}} (`four.md:311`), image of the lie only,
+  in Pace's interior.
+- **vol2 C1, "presents this as full satisfaction":** answered from inside the book. Vee's
+  own decision in {{My Friend Randi}} ("I want him back more than anything"), held at the
+  door in {{Nothing Underneath}}, and "now she had him." {{Believe Me}} re-dated to Fri
+  Dec 18 so the walkout leaves her completely alone.
+- **Vee never questions the kisses:** a narrow exception to the Volume Two kiss rule,
+  used twice ({{Dancer}}, the thought broken off; {{My Friend Randi}}, explained away),
+  never about wanting Randi and never answered (`meta-plan-satc-tracks.md:110`).
