@@ -1,38 +1,32 @@
-*capture-dag-v3-grounded · gate ch063 · ergo-1.0 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 3caf882505bd · dated · memory grounded: facts ck-ch050@consensus (audited, 2 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch051..ch059 · history ch001..ch059 · ledger no seed e10bd72830e1 · 2026-12-08*
+*capture-dag-v3-grounded · gate ch063 · ergo-1.0 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 53dcf43805c3 · dated · memory grounded: facts ck-ch050@consensus (audited, 2 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch051..ch058 · history ch001..ch058 · ledger no seed 9beac73d329d · 2026-12-08*
 
-Oh, Sheri. I would follow that woman into a ditch.
+REACTION — Oh, this one went straight through me. It still isn’t the Randi interior I’ve been begging for, but Randi walks in without her old authority and the whole chapter changes temperature. The deadbolt coming late, after she has already stopped inside, told me the ritual wasn’t holding her tonight. Then she asks, “Where have you been?” and stops his answer. She wants the truth of him and she does not want to hear it. I felt that in my stomach.
 
-Vee buckling on Randi’s induction heels to fight a six-foot blonde who does not exist is so painfully, recognizably her — the whole armory, the borrowed skirt, the face done the brave way. And then Sheri looks at her. Not pricing her, not placing her, not doing any of the rapid female arithmetic Vee has been fluent in since high school. Just *enjoying* her, all the way down to the ridiculous shoes, until Vee laughs a month of invented rivalry out of her ribs. That was such a release.
+And the sex is filthy. Randi kissing her own taste off his mouth without a flicker of Vee’s “gross,” then putting his thumb between her lips — after the last two chapters, that felt like a second answer, not a better one. Hers. I liked that. “Subtle” / “Elegant” and the grave little cleanup made me laugh out loud; her taking the final rhythm for herself kept it from being only Pace conducting.
 
-But the chapter doesn’t make the jealousy stupid by making its object wrong. The blonde was false; the *we* is real. Sheri hugs Pace like his body is a place she knows, and his hand goes down on her back like it has a place there. Vee can be relieved and still have to sit with the fact that he has a whole country she hasn’t seen. I loved that the heat in her chest didn’t magically disappear just because Sheri turned out to be five feet tall and wearing crooked makeup.
+But Vee is in every inch of it. “I miss her during the day. More at night.” Pace’s “She kisses me first now” is a claim; “She looks at you, too” is a gift. Randi’s body answers both. When he says, “She makes me happy,” her rhythm falters, and mine did too. He isn’t merely enjoying a fantasy. He loves her. Randi can hear it.
 
-“And you get to motorboat them things?” followed by Pace actually blushing may be my favorite thing that has ever happened to his composure. Not because it humbled him for my entertainment — though I did enjoy that — but because Vee gets to see him off duty. Not hosting, not cooking, not carefully receiving somebody. Just leaning inside a friendship where a small loud woman has a license to tease him and he takes it without defense. “The philosophy of his food” got me, too. He talks about Vee when she isn’t there. He has been taking her seriously in rooms she hasn’t entered.
+“I nearly turned around” is hot. “She does it on purpose. She knows exactly when I’m about to ask for more” made me want to reach through the page. Does she? Vee kissed her neck and then thanked her for advice. Randi is already turning an unguarded gesture into knowledge so she won’t have to risk being the one who says anything. That is the no-words plan wearing a new dress.
 
-I already knew Sheri didn’t speak to her family. Hearing the tablecloth come off in her own voice was different. *Nobody caught a dish.* And “There. That’s all a body can be for you at a point like that. There.” Pace driving her home without questions, then showing up with coffee and donuts and fixing the lock — that is care with dirt under its nails. No epiphany, no beautiful speech, no promise that everybody will come around. He was simply still there the next morning.
+Which is why “I want her to know exactly what she does to me” knocked the air out of me. Not *I want her*. Not *for us*. She wants Vee to see what happens to her. The woman who rebuilt her face in that bathroom in chapter 1 wants to be seen feeling it. That is enormous. And she says it to Pace, in bed, where it costs her nothing with the person who matters.
 
-And Sheri does **not** turn that into another case against Vee wanting words. She is furious about the words she was owed; Pace’s gift was that he didn’t counterfeit any. Sheri needed presence without false promises. Vee needed an actual answer. Both things can be true. I felt my old chapter-twenty-seven hackles lift at another witness testifying to Pace’s spotless dance-hall conduct, but Sheri’s account has too much life and loss in it to feel like the bartender’s affidavit. I still don’t want decency in one room treated as immunity in another.
+Then: “You know she loves you, right?” and “She’s not the only one in love.” I read Randi’s love for Vee first, given the whole scene, but the way she watches Pace’s face leaves another door open. No work, no hormones, no joke. He can’t tell her she’s wrong, and she doesn’t rescue him. I had to put the book down for a second.
 
-The small splinter is that Vee learns “he hasn’t been home since he was sixteen” from Sheri. She already knew he didn’t go back; now she gets the number, and the shape of what he understood, through somebody else. He can open his whole world to her and still let another person say the exposing sentence. That is so Pace it almost made me laugh.
+And still: they are lovers again. Vee has a public boyfriend and a public best friend, and those two people are in a private bed saying things she cannot hear. Wanting her to know is not telling her. I need Randi to say one true sentence to Vee’s face — and I need the truth about Pace in the same conversation. Also, I still want Randi’s head. But this moved.
 
-Randi is absent except for the shoes on Vee’s feet, which is exactly the sort of absence this book knows how to make loud. And Sheri is the one who asked Pace whether Vee knew about Randi. So “I’ll tell you the rest another time” did not slide past me. It may be more about his father. It may be about why he never collects on a dance. It may be the thing Vee most needs and least expects. Valentine’s Saturday is now a lit match.
-
-The ending undid me anyway. Affection and ballast were never two different things with him. Vee keeping Sheri’s confidence instead of immediately spending it back to Pace. *Bacon cheeseburgers*, said to the window like a private little prayer. His hands at ten and two, carrying something full without spilling it. I am completely gone for all three of these odd people.
-
-This wasn’t the Randi interior I was begging for after chapter 59, and I did not care while Sheri was talking. Now I want the rest of her sentence, the dance, and Randi’s head — preferably before anybody decides Vee has been made sufficiently comfortable again.
-
-GATE 60 — Another Round
+GATE 59 — My Pleasure
 DECISION: CONTINUE
 CAPTURE: 9
-NEXT: 9
-HEAT: 1
+NEXT: 10
+HEAT: 3
 ROMANCE: 3
-ALMOST-STOPPED: none
-WHY: Sheri detonates Vee’s invented rival without making the jealousy itself ridiculous, and her own history gives Pace’s care a whole life outside Vee. The blush, the headlights, and Vee keeping Sheri’s confidence got me; now “the rest” and Randi’s silence are live wires.
+ALMOST-STOPPED: “She does it on purpose. She knows exactly when I'm about to ask for more.”
+WHY: Randi’s return is scorching, and wanting Vee to know what she does to her is a real turn toward being seen. But “she knows” is the old escape hatch, and I need Randi to tell Vee the truth instead of spending it in Pace’s bed.
 
 LEDGER
-~ L29.3 DEEPENED: In person Sheri is appetite, nerve, and exact calibration all at once; she enjoys Vee without competing with her and gives Pace a friendship where he gets to be off duty.
-~ L24.1 DEEPENED: The blush, the donuts-and-lock story, and the headlights held on Sheri’s door show Vee a Pace whose care predates her and doesn’t require an audience.
-~ F48.1 SHIFTED: He is anything but passive with Sheri; that makes his continuing failure to speak to Vee about Randi look more like a choice and less like a limitation.
-~ G27.2 DEEPENED: Another witness makes Pace’s dance-hall decency spotless. Sheri’s version is warmer and messier than the bartender’s, but I still don’t want it used as immunity for the questions he has earned.
-+ SUSPICION: Sheri’s “rest” includes Randi; she is the one person who has already asked Pace whether Vee knows.
-+ WAITING: Valentine’s Saturday at the hall — Vee entering Pace and Sheri’s world, and Sheri deciding what else Vee gets to hear.
++ FEAR: Randi will use “she knows” to turn Vee’s kisses into permission, handing Vee another retroactive yes instead of the truth and a real choice.
+~ L1.1 DEEPENED: Randi comes back without the old authority and says she wants Vee to know what she does to her; the wish to be seen is as naked as the wanting.
+~ G46.1 SHIFTED: This is real movement toward bravery — no “for us,” no hormones — but she says it to Pace, and “she knows exactly” still lets her avoid saying it to Vee.
+~ W16.1 DEEPENED: Randi’s desire is moving toward speech, but the fact that she and Pace are lovers is still hidden; Vee cannot choose any of this until both truths arrive.
+~ F58.1 SHIFTED: Randi has owned the wanting aloud, so it is no longer only Vee’s private sensation to manage. It still has not been spoken where Vee can answer it.
+~ W57.2 DEEPENED: Randi has told Pace what “I do” meant; she still has not answered Vee without putting Pace and Vee’s supposed body-knowledge between them.

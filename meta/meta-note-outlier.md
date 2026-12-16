@@ -1,6 +1,6 @@
 # Craft Note — The Outlier
 
-*Companion to `meta-condensed-outlier.md`. Diptych, one file. Close third on Vee.*
+*Companion to `meta-condensed-outlier.md`. Close third on Vee.* **Split 2026-12-16 (author):** panel one is now {{Cluster}}; notes below on panel one apply there, and the diptych rhyme is retired.
 
 ## POV razor (the one thing that breaks the book if missed)
 Vee's read must top out at *my friend is hurt by something her father did, that she had no hand in.* That reading is **true and shallow.** The instant her narration rises to *what Randi really is* — operator, the daughter who is her father — the engine collapses (Vee must never see the hunted woman; see `meta-plan-satc-tracks.md` DOs/DON'Ts and `meta-arch-randi.md` 🔒 THE NEED ENGINE). The operator dimension is **reader-only**, carried by the gap. Vee registers the *fact* (the name) and chooses kindness; she does not interpret Randi's character.

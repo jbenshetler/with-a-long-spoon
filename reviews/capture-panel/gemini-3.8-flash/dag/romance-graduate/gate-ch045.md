@@ -1,35 +1,32 @@
-*capture-dag-v3-grounded · gate ch045 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 82fcb0be4c34 · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch044 · history ch001..ch044 · ledger no seed 18294e9d8d8d · 2026-12-14*
+*capture-dag-v3-grounded · gate ch045 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 1253ac8cc2aa · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch043 · history ch001..ch043 · ledger no seed f3cc8d1bc8fa · 2026-12-14*
 
 REACTION
 
-My chest hurts. That was so painful, so profoundly perceptive about how intimacy curdles when words are withheld, and so completely devastating to read.
+Oh, God. The title of this volume just detonated right in my chest. *A warm reception.* A warm reception is also what you call walking into fire.
 
-First of all, the sensory nightmare of that restaurant booth. Dragging him to Chili’s out of pure, defensive spite—demanding the neon glare, the blaring TVs, the soggy industrial skillet—was such an ugly, gorgeous, deeply human move. She picked the exact opposite of his hand-rolled pasta and sun porch stillness because she wanted to force him into the real world. She wanted to test if their bond could survive fluorescence and noise, or if it only functions as a hothouse flower behind his drawn blinds.
+That entire sequence on the sun porch made my stomach drop into a cold, bottomless pit. Vee spent weeks constructing that metaphor—nursing it, polishing it, pouring the entirety of her massive, tender heart into an image she hoped could safely carry *I love you* across the gap without breaking her own unspoken rule. *"I had been eating crackers my whole life, and you fed me a meal."* It is so profoundly, achingly vulnerable. She handed him her soul on a plate.
 
-And the tragedy is, they were both right and both completely missing each other. Pace wasn’t disgusted by her; his hyper-observant, hyper-calibrated brain literally shorts out in rooms with four simultaneous screens and muddy ceiling speakers. He was genuinely overstimulated, squirming, turning his silverware just to keep an anchor, fighting to focus on her face. But to Vee—who is already drowning in the suspicion that she’s just a secret body he services in the woods—watching his eyes flick away to the television felt like public execution. It confirmed her absolute worst terror: that out in daylight, she isn't enough to hold him.
+And Pace—deliberate, hyper-rational, immovable Pace—caught it, weighed it, and very carefully pivoted it away from the heart and down into the groin.
 
-And then the contrast of that meal! That broke my heart. Realizing that the processed food she used to consider a solid Friday night now tastes like salt and paste because he has quietly, thoroughly educated her palate. He ruined cheap comfort for her, just like he ruined careless sex. He has expanded her entire capacity for sensation, and now she is trapped in that expansion without any structural reassurance.
+*"I love how good we are together. What you do—what your body does..."*
 
-When they got back to the house and she lashed out, accusing him of freezing her out to punish her, the tension was suffocating. His quiet answer—that in a loud room he listens with everything he has and still can't hear her, but that he's listening now—was so devastatingly tender that it knocked the breath right out of her. It’s why she can’t walk away. How do you leave a man who gives you that caliber of presence?
+I physically winced. It was like watching someone offer a bouquet of wildflowers only to have the other person compliment the vase's utility. He didn't miss it. He’s a mathematician; he understands mapping, symmetry, and nuance down to the millimeter. He heard the enormous declaration she was attempting, felt the emotional weight of it, and actively chose to dodge it. He wrapped her up, gave her the warm quilt, pressed his lips to her crown, and deflected total emotional communion into physical compatibility. He received her warmly—and that warmth was the exact smoke screen he used to avoid answering what she actually asked for.
 
-So she manufactures forgiveness. She builds a clean, heroic little mental narrative where she is the gracious one letting it go, just so she has permission to climb into his bed.
+And watching Vee in the laundry room trying to rationalize it broke my heart. That pile where she puts the things she can't make sense of—the things requiring silent repair work—is getting taller and taller. She's burying her instincts under the physical comfort of his home, convincing herself that being held is the same thing as being claimed.
 
-And then that sex scene. God. The erotic brilliance of her begging for his control to shatter, of needing him to drop the saintly, surgical pacing and just take her out of raw, desperate hunger—and then finally getting it. Feeling him completely lose his stoic footing, driving into her undone, coming undone together.
+The contrast with the Cassie cafeteria scene earlier was just as devastating. Vee admitting she had to put a verbal question mark on the word "boyfriend" when talking to her parents, realizing she can't tell a soul about how deeply he makes her feel seen because the truth of it looks "weird" to the outside world... she is completely isolated. Meg warned her, Cassie clocked it, and now Pace just demonstrated it: he gives her everything in the world except a word for what they are.
 
-Only to wake up in the quiet, sticky dark and realize that even at his most helpless, even with his walls pulverized, he *still didn't name her*.
-
-The physical release didn't fix a damn thing. It never does. Sweating together in the dark, full of his spend, realizing that she has given over her entire soul and body to something she can't even describe to her parents without feeling like a fraud. She has no word for what they are. The jacket copy has been sitting there warning us since page one, and watching her finally hit that stone wall with her bare hands is sheer, agonizing perfection.
-
-GATE 45 — Under the Rug
+GATE 44 — Cropped
 DECISION: CONTINUE
-CAPTURE: 10
+CAPTURE: 9
 NEXT: 10
-HEAT: 3
-ROMANCE: 2
+HEAT: 1
+ROMANCE: 1
 ALMOST-STOPPED: none
-WHY: The excruciating realism of their dinner date exposed the core wound of their relationship—he offers total physical presence and domestic reverence, but refuses to exist with her out in the daylight. Watching her break his legendary physical control in bed only to end up right back in the cold, nameless void is peak psychological romance.
+WHY: The agonizing psychological tension of Vee offering her deepest declaration of love only to have Pace deflect it into physical praise was masterfully painful. Watching the title's double meaning click into place while Vee tucks another unresolved doubt into her mental pile has me hooked.
 
 LEDGER
-+ FEAR: That Vee will continue using physical climax to drown out her doubts until her self-respect completely erodes
-~ [F44.1] DEEPENED: Vee actively used intense sex to bury her panic over his silence, proving she is leaning entirely on physical intimacy to avoid confronting the emptiness
-~ [F1.3] DEEPENED: Pace genuinely believes explaining his sensory overload at the restaurant fixes the issue, remaining totally blind to the fact that his refusal to name what they are is suffocating her
++ FEAR: That Pace's deliberate deflection of Vee's declaration will make her doubt her own worth and cling even tighter to physical intimacy to feel safe
++ GRUDGE: Pace deflecting Vee's profound emotional vulnerability into praise for "what your body does"
+~ [F1.3] DEEPENED: Pace dodging Vee's declaration of love to keep things unlabelled and physically focused proves his emotional evasion is going to shatter her
+~ [F14.2] DEEPENED: Vee swallowing her disappointment and filing his deflected answer away in secret makes her eventual realization of his deception all the more lethal

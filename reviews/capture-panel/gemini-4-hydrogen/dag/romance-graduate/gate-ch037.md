@@ -1,4 +1,4 @@
-*capture-dag-v3-grounded · gate ch036 · gemini-4-hydrogen · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 0a371aa0512c · dated · memory grounded: facts ck-ch030@consensus (audited, 6 non-fact sentence(s) dropped, 0 trimmed) + raw ch031..ch031 · history ch001..ch031 · ledger no seed 165eb97eab86 · 2026-11-19*
+*capture-dag-v3-grounded · gate ch037 · gemini-4-hydrogen · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 0a371aa0512c · dated · memory grounded: facts ck-ch030@consensus (audited, 6 non-fact sentence(s) dropped, 0 trimmed) + raw ch031..ch031 · history ch001..ch031 · ledger no seed 165eb97eab86 · 2026-11-19*
 
 REACTION
 

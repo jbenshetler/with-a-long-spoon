@@ -1,29 +1,30 @@
-*capture-dag-v3-grounded · gate ch047 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha ec332a5dd4db · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch045 · history ch001..ch045 · ledger no seed 2842911e0cf3 · 2026-12-14*
+*capture-dag-v3-grounded · gate ch047 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha e8b2877f6519 · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch045 · history ch001..ch045 · ledger no seed 2842911e0cf3 · 2026-12-15*
 
 REACTION
 
-Okay, that's the first chapter in a while that made my chest actually drop. Short, quiet, and it works. It's the book finally cashing the "wait" from chapters 44 and 45.
+Oh, this is a palate cleanser, and a deliberate one. She wakes in his bed, he's gone to the gym, she says "men suck," and the book runs straight to Randi and a mall. After the Chili's chapter I understand the instinct. I still notice what she did: she took her hurt about him to the one person who is secretly half of him.
 
-The first scene is all in what she doesn't say. Pace sends "Short ribs tonight. They'll be ready whenever you are," and he is offering. She turns it down with a finals lie, and he answers "Of course. Study hard. I'll be here." He won't fight, and she told us in 43 that she wanted him to. Now she's testing it for real, and she hasn't even said that's what she's doing. Randi's cancellation lands at the same moment, so Vee loses both in one evening. Wednesday, January, and "last Saturday had been the last one." I felt that. It's the first time the book has pulled both of them away from her at once, and it feels earned. Randi's 😭 and "gorgeous" are painful if you know what Randi is carrying about MIRA and Pace.
+The best thing is the car song. It's "Baby, It's Cold Outside," and Randi's reading of it is the whole book in miniature: "He never has to say it, honey. If he said it, she'd have to answer him." That's Pace's silence, and Vee laughs and doesn't hear it. I heard it. Randi is explaining her own man's withholding as seduction, and Vee takes it as a joke about a song. It was delicious and a little cruel.
 
-The 2:40 a.m. scene is the best part. The shirt over her own shirt, then the shirt on bare, then "the heat in the shirt was her own, given back." That's a perfect small insight, and it kills the thing I loved in 43. Last time the flannel was proof of him. Now it's her own warmth. She takes it off and lies in the cold, and the shirt is left "in a heap where a dropped thing lands." That's a real image, and it doesn't need explaining. I did feel the narration restate the no-name thing again ("not the big one and not the small one"). That's the fourth chapter running, and I got it.
+The mall is pure charm, and I don't resent it. Antlers, foam noses, Santa's lap, the Yorkie woman asking "Do you live together?" and Randi saying "We're not roommates." That line is the chapter. The date-couple frame has been sitting on these two for pages, and strangers read it instantly. This is also the public outing Vee asked Pace for, and she's getting it from Randi. That's the sharpest irony in the book. They're seen in public, together, being a couple, and Vee doesn't know she's getting it from the wrong person.
 
-The skip from Dec 11 to 17 is nice. A week of nothing, and I'm braced. The heat is zero, and I'm okay with it only because it's short and it turns the screw. My patience for Vee alone and wanting a name is nearly spent, though. I want the break. She's pulled back, Randi is gone until January, and Pace now has an empty house. Surely he will do something. Or Randi will, or Vee will show up unannounced and find something. Where's the collision?
+The heat is a real simmer. The sweater that's too small, "Everybody's going to want to pet the reindeer," her nipples answering, the green tights Randi picks for her hair. Then Santa's reaction under Vee's thigh. That's funny, but Randi's leg up and her look at Vee's face is the charge. The curb kiss is the turn: Vee stood waiting on it, and the kiss got longer again. Then she thinks of his bed and gets wet, and the book doesn't say whose heat it was. Vee doesn't ask.
 
-GATE 46 — Bare
+Gripes: the shopping wind-up is long, and it's the third soft chapter in a row. Randi keeps paying for things, and the price-tag tuck-in is the leash again. Also no Pace and no payoff for Chili's. "I'll tell you when you're ready" also tells me what Randi thinks she's doing.
+
+GATE 46 — Dancer
 DECISION: CONTINUE
 CAPTURE: 7
-NEXT: 8
-HEAT: 0
+NEXT: 7
+HEAT: 2
 ROMANCE: 2
-ALMOST-STOPPED: none. The nearest was the repeated no-name line: "there was no name in her for it, not the big one and not the small one, only every breath of him now"
-WHY: "The heat in the shirt was her own, given back" is a sharp turn on the flannel I loved in ch 43, and her pulling away from Pace and Randi at once finally moves things. It's heat-free and the no-name beat is on its fourth lap, so I need the break soon.
+ALMOST-STOPPED: none. The nearest was the long sweater-and-hosiery shopping stretch: "Randi went through a tower not reading, touching, and pulled two from near the bottom without unfolding them."
+WHY: "We're not roommates" and Randi's "if he said it, she'd have to answer him" are the best beats, the date Vee wanted from Pace being given to her by Randi. It's charming and simmering, but it's another soft chapter and I'm owed the collision.
 
 LEDGER
-+ LOVE: "The heat in the shirt was her own, given back." The flannel I loved in 43 turns on her, and the shirt dropped in a heap is the best image here.
-+ WAITING: What Pace does with a Vee who pulled away, and whether he fights for her or says "I'll be here" a third time.
-+ WAITING: Randi flying out Wednesday, so January. I want to know what she does with MIRA and the green panties in the break.
-+ SUSPICION: Vee skipping the weekend is a test of whether he'll fight, and he failed it again with "Of course."
-~ F44.3 DEEPENED: She's now pulling away instead of asking, and the not-saying is compounding toward a break.
-~ F45.3 DEEPENED: The counting has turned into a retreat. Two weekends are cancelled and the flannel no longer comforts.
-~ G45.4 DEEPENED: Fourth chapter running on "no name," and this one restates it twice more.
++ LOVE: "He never has to say it, honey. If he said it, she'd have to answer him." Randi explains Pace's silence through a song, and Vee laughs.
++ LOVE: "We're not roommates." Strangers read Vee and Randi as a couple at once.
++ SUSPICION: Vee ran to Randi with her Pace hurt, so Randi is now the place she brings every wound. That could tip Randi into saying something true.
++ GRUDGE: Randi paying, and tucking the price tag out of sight, is the leash again, and it's a third soft chapter.
+~ F35.2 DEEPENED: Vee stood waiting for the kiss rather than bracing, and the goodbye grew again.
+~ F22.1 DEEPENED: Randi paid for the sweaters and prints and hid the price, so Vee's debt grows.

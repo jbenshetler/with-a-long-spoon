@@ -1,60 +1,45 @@
-*capture-dag-v3-grounded · gate ch051 · gpt-5.6-sol · romance-graduate · prompt-sha f302bdd10d12 · prose-sha bb4cd7863344 · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch049 · history ch001..ch049 · ledger no seed c2eb28037703 · 2026-12-14*
+*capture-dag-v3-grounded · gate ch051 · gpt-5.6-sol · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 48b89f6849ba · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch048 · history ch001..ch048 · ledger no seed e669f6d23b95 · 2026-12-14*
 
-REACTION — Oh. He knew.
+REACTION — Oh, this is the same midnight, and Vee receives the fairytale from a woman lying cold against a stranger.
 
-He knew on the porch. Vee gave him the meal sentence, the true answer rose whole in him, and he deliberately chose the smaller truth. I had been holding open the possibility that her meaning somehow went past him, that this exquisitely perceptive man had failed at the one translation he does not naturally speak. No. He watched his answer reach her and fail. He let the failure stand because he was afraid.
+Knowing the other side of that text made every word vicious. Randi has just discovered that the entire approved life cannot reach her, deliberately cropped John and the emptiness out of the picture, and sent Vee the glittering version she knew Vee already imagined. Vee reads it exactly as intended: Randi is living lavishly and publicly, desired by some spectacular man, and still paused that abundant life to answer her. The message makes Vee feel chosen while confirming the fantasy Randi manufactured to avoid being known.
 
-I am furious, but this is the first explanation that makes his refusal feel human instead of doctrinal. “Words are cheap” was never what Pace believed. Words are catastrophically expensive to him. He said love once, lost Daphne, and built a private superstition from the wreckage: if he does not name love, loss cannot consume him again. He mistook the sequence for causation and has spent years treating emotional silence as a safety device. Then Vee arrived and became the person capable of disproving it.
+And Vee’s offer was so gentle. She knows about the money. She knows Miranda’s name was attached to the worst point in the data. She watched Randi’s face disappear and has carried that knowledge without ever making Randi account for it. *Talk, or not.* No demand, no hint that she saw, just an open place to put the truth if Randi wanted one. Randi answers that tenderness with a technically accurate lie.
 
-Because he has lost her without saying the words, and it has consumed him anyway.
+I understand why. I am still furious.
 
-That was the chapter’s knife. He kept love unspoken to limit the damage if she left. She left because he kept love unspoken. Now the whiskey cannot touch the memory, the house is full of her absence, and one passing engine breaks him over a bowl of chicken and broccoli. The words were never the dangerous part. Loving her was. He has already done it completely.
+The childhood bedroom hurt before Pace even entered it. It loves Vivienne perfectly and has no room for Vee. The ribbons, trophies, clarinet, abandoned friendships—every object lovingly preserves a girl who could fit her whole life beneath that low ceiling. Now her knees still have to bend because she outgrew the bed years ago, and the entire room feels like physical proof that she cannot return to the person who was satisfied there. “The cold room kept watch over the girl who was gone” nearly finished me.
 
-Sheri was exactly the person he needed, and I loved her for refusing every polished defense. Pace lays out the weeknights he gave Vee, the weekends he was present, the singular attention, “most important person in my life”—all the bricks he believes must add up to a house Vee can safely inhabit. Sheri does not dispute one brick. She asks why, if he wants Vee and she has told him what she needs, he will not say it. Then she gives him the arithmetic he has avoided: not saying it matters more to you than having her.
+And the beige days were awful in such an ordinary way. Nothing is wrong with the food, the ornaments, the wrapping, or her parents’ routines. Her mother’s cooking is love. It simply is not what Vee is hungry for anymore. Pace did not just introduce her to better food and better sex; he enlarged the air she can breathe, then refused to tell her whether she had any continuing right to the life where that enlargement happened.
 
-“And from this seat, that feels pretty shitty.” Bless her.
+The photographs made the split visible. Vee herself crops the induction image for her parents, removing the leg and the stride that made her feel most completely herself. Pace got the whole version. Randi helped put the shoe on the foot at the end of it. Both lovers have received parts of Vee her family cannot, and she still cannot say what either relationship is. She has not simply been hidden by Pace and Randi; she has learned to divide herself according to which house is looking.
 
-I also loved that she can puncture his solemnity without diminishing what he feels. The philosophy of his food absolutely deserved “Get over yourself,” and his first real laugh felt like somebody opening a window. Pace does see food as an argument about pleasure and attention, and Vee really does understand it—but he also needed a friend willing to steal his fries and tell him he is being an ass. Everyone else receives his care. Sheri gives him hell.
+What really scared me was how fast the namelessness turned into sexual paranoia. Pace has given her no public claim, no scheduled return, and no word that survives the shut door, so she cannot even tell herself she has standing to ask where he is. Sheri’s Thanksgiving dinner—something Vee understood generously when she felt secure—becomes retroactive evidence that he could be feeding anyone now. Every good fact loses its meaning once she no longer knows she is “the one.”
 
-Her own story quietly reframed his restraint too. Paige kept insisting Sheri repair the family estrangement because people who have never lost anything believe grief is a choice. Pace understands that immediately. He will not take Sheri’s distance from her family away from her, and he will not take Randi’s choosing away from her either. That sounds noble until the chapter shows the cost: Randi has been gone six weeks, after crying against him with Vee’s panties between them, and he has simply waited because “she had always been the one who came.”
+Then she invents the blonde.
 
-He finally knows the hormones explanation was false. Six weeks taught him what her tears could not—or what he would not let them. Yet he still frames contacting her as taking away her choice. Pace’s respect for room can become abandonment with immaculate manners. Vee is in Ohio believing he may not want her; Randi is across an ocean believing concealment is the only way to keep either lover; Pace is alone in the dark believing pursuit would trespass. All three are suffering inside space nobody actually asked to be left in.
+I hated it, and I understood it completely. Vee manufactures the exact woman her mother taught her Pace must secretly prefer: tan, narrow, effortless, a fashion-model body instead of Vee’s “stripper” body. She takes her own first night—the falling sheet, the wine light, the garlic and pepper—and installs this imaginary woman in it until she cannot keep possession of her own memory. Pace’s refusal to name the bond has not merely left Vee uncertain about the future. It is allowing fear to evict her from the past.
 
-And still he is imagining the kitchen afterward.
+That is the cost of “believe what I do.” Actions do not keep one stable meaning when the person receiving them has been refused the context that defines them. Cooking once meant Pace’s particular care for Vee. Now she can picture the same oil, garlic, plate, gaze, and warm house offered identically to someone else, and there is no word from him that makes the distinction. He asked her to believe the deeds, and then left her alone long enough for terror to rewrite them.
 
-That made me ache and scared me all over again. Vee in his sheet with too much honey, Randi with her feet up, the two women laughing across the table while he cooks: it is lovely. I want that ordinary morning too. But Pace is still imagining the three-person future as something he can worry about Vee’s capacity to “carry” before she has been told it exists. He has finally admitted he loves Vee, but he has not yet confronted the much larger truth he owes her. “I love you” may bring her back through the door. It will not make the staged collision, Randi’s identity, the stolen confidences, or the entire concealed plan disappear.
+The Rusty Nail returning here hurt because Vee reaches for every witness who once told her she was singular—the bartender, Randi—and none of it holds. Those reassurances only worked while she believed she knew her place. Now Randi’s “he leaves you the room” becomes unbearable, because yes, he does. Pace has left her all the room in the world, and she is freezing in it.
 
-The diner itself got me because Pace’s first thought is still whether Vee would love it. He has finally found the public place where he could actually hear her: quiet, ordinary, eleven miles from anything, the waitress knowing the usual. Chili’s was never proof he wanted her hidden. It was simply the wrong room for his nervous system. The tragedy is that Vee asked to be brought into the world, and Pace took her to the loudest possible version of it because she named the place. He responded literally again, generously again, and neither of them knew enough to choose the diner where they might have succeeded.
+Meanwhile Randi feels like the sure thing. A class with a date. A face guaranteed to light up. “Love you, gorgeous girl” given freely. Vee does not know that Randi has just consciously chosen concealment to preserve access to her, or that Pace may be silent partly because any honest name for Vee would expose Randi. The person Vee trusts as the stable relationship is the person whose secret position makes the other relationship impossible to understand.
 
-Then the house. The whiskey, the photographs, Daphne rising from the part of his life he keeps sealed, Randi’s blanket still in its appointed place, the freezer stocked with identical meals. Pace has built a life capable of surviving anyone’s absence. Everything is orderly, nutritionally sufficient, and dead.
+The ending left me sick. Vee holds both of them and cannot set either down, but only one comes with a circle on the calendar. She falls asleep asking *what about Pace?* after midnight has supplied no answer, and I need his side of this silence immediately. Is he respecting the space she demanded? Does he think she ended it? Is he waiting in the warm house with the same catastrophic faith that she will return? Or has he finally understood that she cannot cross that threshold again without the truth?
 
-The bleach stopped me. He lost hours. He was sick, cleaned it, showered, and woke with the evidence still in the hall. This man who makes every environment controlled and warm finally came apart alone badly enough that the house could not conceal it from him by morning. And then he feeds himself prison food because a body needs fuel. The contrast with everything he makes for Vee was brutal. He can nourish himself adequately. Pleasure is what entered the house with her.
-
-When the engine came, I knew it would not be her and wanted it to be her anyway. His body knew the wrong sound and still rose toward it. That is love stripped of every defense he built against the word: involuntary, humiliating, entirely unmanageable. Then the truck passes and he sobs over the table where he used to watch her first bite.
-
-And afterward he eats.
-
-That last act felt like Pace in miniature: devastated, hungry for nothing, still doing what survival requires. It is not recovery. It is the habit that kept him alive after Daphne, and now he finally understands that surviving loss is not the same thing as making love safe.
-
-I need him to move. Not merely call Vee and say the word, though God, yes, say it. I need him to stop treating waiting as respect when both women are disappearing inside it. I need him to tell Vee the truth before “I love you” becomes the most beautiful new way to bring her back into a relationship she still cannot knowingly choose.
-
-GATE 50 — The Usual
+GATE 49 — Old Acquaintances
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
 HEAT: 0
 ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: Pace finally admits that he understood Vee’s declaration, loved her, and knowingly answered with something smaller because Daphne taught him to mistake silence for protection against loss. Losing Vee without saying the words has destroyed that superstition, but love alone cannot repair the concealed relationship, and I need to see whether he reaches for the whole truth or only the declaration.
+WHY: Vee’s childhood room preserved the girl she has outgrown while Pace’s silence let fear rewrite even her safest memories of him. Randi’s covered “love you” became the one relationship Vee can circle on a calendar, making the concealed lover feel certain precisely when the unnamed man has become impossible to hold.
 
 LEDGER
-+ LOVE: Sheri stealing Pace’s fries, puncturing “the philosophy of my food,” and telling him without cruelty that choosing silence over Vee feels shitty.
-+ FEAR: Pace will say “I love you” and use that true, desperately needed declaration to bring Vee back before telling her about Randi and the plan she still cannot knowingly choose.
-+ WAITING: Pace has admitted he loves Vee and that fear made him lie by omission; I need his first action after that recognition.
-~ S1.4 DEEPENED: Daphne was Pace’s first love and only spoken “I love you”; her departure taught him the false rule that naming love, rather than loving, was what made loss consume him.
-~ W11.2 DEEPENED: Pace finally understands that Randi’s tears with Vee’s panties were not hormones, but six weeks of silence—not anything he asked her—had to teach him.
-~ F36.1 DEEPENED: Pace knowingly chose a smaller answer when Vee offered love, proving his wordless language was not merely natural reserve but a deliberate defense against being vulnerable to her.
-~ F46.1 SHIFTED: Pace no longer mistakes Vee’s absence for finals or harmless space; he understands she left because he refused the word and misses her badly enough that a passing engine breaks him.
-~ G47.1 DEEPENED: “Believe what I do” concealed the fact that Pace knew exactly what Vee was asking and deliberately withheld the answer because silence felt safer for him.
-~ F47.2 DEEPENED: Pace’s refusal came from his history with Daphne, but even after admitting that, he still imagines the three-person future without confronting that Vee needs the truth about Randi as urgently as she needs “I love you.”
-~ W47.3 ANSWERED: Pace did not follow because fear made him choose the smaller truth, then he treated waiting as respect; he now knows Vee left over that choice and that losing her hurts exactly as much as he hoped silence would prevent.
+~ F46.1 DEEPENED: Pace has now left Vee the entire break without pursuing or naming what happened, and his respectful room has become a silence in which she cannot tell whether the relationship still exists.
+~ F47.2 DEEPENED: Because Pace gave Vee no word or standing, she can imagine him feeding and holding any woman during the break; the hidden relationship is now making even an invented rival believable.
+~ W47.3 SHIFTED: Pace did not follow Vee into the cold or contact her across the break; I now need his side of the silence and whether he thinks he is waiting, respecting an ending, or still refusing the truth.
+~ F48.2 DEEPENED: Vee offers Randi a perfectly safe opening to tell the truth, and Randi’s cropped fairytale makes concealment feel like loving reassurance while Vee treats her as the one certain bond in the new year.
+~ W39.3 DEEPENED: January’s scheduled class with Randi is now the only reunion Vee can name, giving their concealed romance a dependable future while Pace has no place on her calendar.

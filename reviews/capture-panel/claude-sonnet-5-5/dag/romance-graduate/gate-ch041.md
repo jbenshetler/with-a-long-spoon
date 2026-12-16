@@ -1,34 +1,30 @@
-*capture-dag-v3-grounded · gate ch041 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 54c493772d6c · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) · history ch001..ch040 · ledger no seed bf9b4fb567d4 · 2026-12-14*
+*capture-dag-v3-grounded · gate ch041 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha a7767854789e · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch039 · history ch001..ch039 · ledger no seed 976ba0dfc532 · 2026-12-14*
 
 REACTION
 
-Finally, Randi and Pace in one room, and it's the chapter I've been begging for since ch 37. It delivered, and it's nasty in the best way.
+This is the soft, aching little chapter after Randi's dark bedroom, and it's a deliberate step down into Vee's ordinary world. I liked it more than I expected, though it's another quiet one. That makes the third or fourth in a row without a Randi-and-Pace collision, and my patience is a finite resource.
 
-The couch scene is the hottest the book has been in ages. Randi is bent over the rail, face turned away, narrating the kiss while he's inside her. The mirror she forgot is the detail. He gets her face the whole time. When he asks "Do you like it?" and she snaps "I'm doing it for *you*... it's *work*," I nearly cheered. "Oh, but I'm *doing the work,*" and she comes. That's a woman lying so hard her body calls her on it. And "God, I want her," then "For us. When she's ready." She heard herself.
+The best thing is Meg's end-of-chapter whisper: "He hasn't said it?" and then "Do you want him to?" Vee can't answer. That's the book's whole premise, surfacing in the mouth of a girl who knows nothing. Meg is the one who sees, the way Cassie does. Cassie is asleep with her face to the wall, and I'm uneasy about how few words she gets.
 
-The dramatic irony is thick, and the book runs it on both sides. Randi tells him the kiss as if it's news. He plays along, because he already knows. She hasn't realized he's been holding it for weeks. The reader's one step ahead, and I love it. His "You don't have to do it for me" is kind and also the cruelest thing he could say, because it takes away her excuse.
+The shirt scene is quietly cruel. Kayla sniffs it and says "kinda generic... to me," and Vee watches Meg fix it with "She just washed it." Vee has been scrubbing Pace out of his own flannel, and wears it to bed smelling of fabric softener. The line "we're not to the point of carrying my dirty undies out there" is a nice tell. Pace's house has a drawer for her, and still not a laundry basket.
 
-The morning is the gut punch. She walks in holding Vee's green panties, silent, shaking, and she cries on his chest. "It's hormones." And he lets it be hormones. Damn him. He even sees the grief and decides it's about HIS keeping a token, not that she's in love with the girl. He misreads her again, with perfect tenderness. Folding the panties in thirds, putting them back, and pushing Vee's drawer shut was a lovely, quiet ending.
+The cover story is the dramatic irony I was waiting for. "He reads to me. He even does voices." It's sweet and plausible, and it's nothing like what she told Randi. She edits the two audiences differently, and neither one gets the whole man. "That's your Pace face" and "Randi" in the same breath is how I'd like to see her get caught.
 
-Gripes: the first scene runs long on Vee-in-class retelling, and the narration spells out "she had carried it for two days, waiting to share it with him." I got it. Also Vee is only in secondhand, and it's still no one saying the true thing aloud. But this is the payoff chapter, and it's good.
+Gripes: no heat at all, just the flannel against bare skin. The popcorn-and-Titanic stretch is long for what it does. I also want Randi walking up that gravel road, because the book has put off Randi-meets-Pace for about eight chapters.
 
-GATE 41 — Four
+GATE 40 — Kernel
 DECISION: CONTINUE
-CAPTURE: 9
-NEXT: 9
-HEAT: 3
+CAPTURE: 6
+NEXT: 7
+HEAT: 1
 ROMANCE: 2
-ALMOST-STOPPED: none. The nearest was the opening class-retelling stretch: "She put her hands down in her lap like she was hiding something, and she went the most beautiful color."
-WHY: Finally Randi and Pace together, and the "it's work" lie with her body calling it, plus the wordless crying with the green panties, are the best, saddest beats in ages. He keeps misreading her with love.
+ALMOST-STOPPED: none. The nearest was the Titanic watching stretch: "By the time Jack slid away into the black water all three of them were crying, Kayla loudest, Meg with her jaw set hard."
+WHY: Meg's "He hasn't said it? Do you want him to?" and the fabric-softener flannel are small, precise hurts. It's a quiet, heat-free chapter, and I'm owed Randi and Pace in one room soon.
 
 LEDGER
-~ G40.4 RESOLVED: Randi and Pace finally share a scene, and it was worth the wait.
-~ W37.5 ANSWERED: Randi came to the house. Neither named the kiss outright, though both are holding it.
-~ W35.4 ANSWERED: Randi at Pace's house after brunch is finally on the page, with her retelling the kiss.
-~ S37.3 CONFIRMED: Pace let Randi tell him the kiss as news while he already knew, and she still doesn't know he knows.
-~ F30.4 SHIFTED: Randi now carries Vee's shape into Pace's bed, but she still has no idea he saw Vee's face.
-+ LOVE: "It's work" and "Oh, but I'm doing the work," her body outing her lie, and "God, I want her."
-+ LOVE: Randi crying on his chest with the green panties in her fist, and "It's hormones."
-+ FEAR: Pace reads her grief as being about his keeping Vee's panties, so he'll keep misreading it until it breaks.
-+ SUSPICION: Randi's "twenty-one and she found out a person can sleep" and "you see me, I feel real" mean she's closer to confessing, and the next push will break her.
-+ WAITING: The first real three-way, or the moment one of them says the true thing out loud.
++ LOVE: Meg's "He hasn't said it?... Do you want him to?" She's the new person who sees Vee clearly.
++ LOVE: Vee in the washed flannel, bare under it, smelling only of fabric softener.
++ SUSPICION: Vee tells each audience a different Pace (reads Alice with voices to the girls, spankings to Randi), so the stories will collide.
++ GRUDGE: Randi and Pace still haven't shared a scene since the kiss, and the book keeps stepping around the collision.
+~ F32.3 DEEPENED: Cassie is asleep face-to-wall and says nothing, while Meg takes over her role as the friend who sees.
+~ L36.2 DEEPENED: Meg asks outright whether he has said it, and Vee can't say she wants him to.

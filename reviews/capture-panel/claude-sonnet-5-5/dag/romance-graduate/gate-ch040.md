@@ -1,30 +1,31 @@
-*capture-dag-v3-grounded · gate ch040 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha a7767854789e · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch039 · history ch001..ch039 · ledger no seed 976ba0dfc532 · 2026-12-14*
+*capture-dag-v3-grounded · gate ch040 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 29ea1f88e825 · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch038 · history ch001..ch038 · ledger no seed a380dcc15206 · 2026-12-14*
 
 REACTION
 
-This is the soft, aching little chapter after Randi's dark bedroom, and it's a deliberate step down into Vee's ordinary world. I liked it more than I expected, though it's another quiet one. That makes the third or fourth in a row without a Randi-and-Pace collision, and my patience is a finite resource.
+This is the chapter where the book finally turns the camera around, and it's the best thing in a while. Vee's brunch is pure dramatic irony. She gives Randi "the amount of it" and "he wants *me*, with the body attached," and I watched it land on Randi like a slap. The catch in her breath, "It doesn't," low and uneven, is the whole book in two words. Randi's "you're just finally hungry out loud" is the jacket line, and now I know what it costs her to say it so warmly.
 
-The best thing is Meg's end-of-chapter whisper: "He hasn't said it?" and then "Do you want him to?" Vee can't answer. That's the book's whole premise, surfacing in the mouth of a girl who knows nothing. Meg is the one who sees, the way Cassie does. Cassie is asleep with her face to the wall, and I'm uneasy about how few words she gets.
+Vee leaning up the extra half-inch at the goodbye is the turn I've been reading toward. She decided she wanted it and didn't bother about it again. Randi's face from that close, with no smile for a second, is perfect.
 
-The shirt scene is quietly cruel. Kayla sniffs it and says "kinda generic... to me," and Vee watches Meg fix it with "She just washed it." Vee has been scrubbing Pace out of his own flannel, and wears it to bed smelling of fabric softener. The line "we're not to the point of carrying my dirty undies out there" is a nice tell. Pace's house has a drawer for her, and still not a laundry basket.
+The sorority half is the payoff for my Brooke fear. The nails, the toes, "the ginger" from Sloane. Her reaction to that is real. Then the bed scene is the hottest and saddest thing she's done. Her hand under the silk, the photo, her ear on Vee's heartbeat. The long run on the formal and the beater truck is excellent. She's ashamed of him and loves him for it. "He was the only one she had ever been naked with" is the line I'm keeping. "He never asked, after. Damn him." It's a gut punch.
 
-The cover story is the dramatic irony I was waiting for. "He reads to me. He even does voices." It's sweet and plausible, and it's nothing like what she told Randi. She edits the two audiences differently, and neither one gets the whole man. "That's your Pace face" and "Randi" in the same breath is how I'd like to see her get caught.
+Gripes: the litter-patrol scene runs long, with Mallory and the dog. The first half's tidy symmetry is slightly overexplained. And the nude photo is now in Randi's hands again, visibly, which sets up the nasty bit about his promise.
 
-Gripes: no heat at all, just the flannel against bare skin. The popcorn-and-Titanic stretch is long for what it does. I also want Randi walking up that gravel road, because the book has put off Randi-meets-Pace for about eight chapters.
-
-GATE 40 — Kernel
+GATE 39 — All the Time
 DECISION: CONTINUE
-CAPTURE: 6
-NEXT: 7
-HEAT: 1
-ROMANCE: 2
-ALMOST-STOPPED: none. The nearest was the Titanic watching stretch: "By the time Jack slid away into the black water all three of them were crying, Kayla loudest, Meg with her jaw set hard."
-WHY: Meg's "He hasn't said it? Do you want him to?" and the fabric-softener flannel are small, precise hurts. It's a quiet, heat-free chapter, and I'm owed Randi and Pace in one room soon.
+CAPTURE: 9
+NEXT: 9
+HEAT: 3
+ROMANCE: 3
+ALMOST-STOPPED: none. The nearest was the cleanup-field stretch with the Maltese and the golden retriever.
+WHY: Seeing Vee's brunch land on Randi, then Randi alone in the dark with "the only one she had ever been naked with," is the best double-vision yet. The goodbye kiss Vee prolonged is the turn. I want Randi and Pace face to face now.
 
 LEDGER
-+ LOVE: Meg's "He hasn't said it?... Do you want him to?" She's the new person who sees Vee clearly.
-+ LOVE: Vee in the washed flannel, bare under it, smelling only of fabric softener.
-+ SUSPICION: Vee tells each audience a different Pace (reads Alice with voices to the girls, spankings to Randi), so the stories will collide.
-+ GRUDGE: Randi and Pace still haven't shared a scene since the kiss, and the book keeps stepping around the collision.
-~ F32.3 DEEPENED: Cassie is asleep face-to-wall and says nothing, while Meg takes over her role as the friend who sees.
-~ L36.2 DEEPENED: Meg asks outright whether he has said it, and Vee can't say she wants him to.
++ LOVE: "He was the only one she had ever been naked with." Randi alone in the dark, finally saying it to herself, then "Damn him."
++ LOVE: Randi's "you're just finally hungry out loud," with the catch in her breath when Vee says "with the body attached."
++ FEAR: Vee showed Randi the full nude Pace took, so the photo he promised never to share is now in a second person's hands, and Randi may recognize the pose.
++ FEAR: Sloane's "the ginger" and Brooke's nails and the Friday-evening gravel road mean the house is closing on Randi's secret.
++ SUSPICION: Randi lying there knows Pace "never asked, after" and thinks he has grace. She'll test it by being in the room with Vee.
+~ F2.2 DEEPENED: Brooke's nails jab and Sloane's "ginger" show the house is circling.
+~ L36.2 SHIFTED: The loved one is now said aloud only by Randi in her head, not by Pace.
+~ W37.5 SHIFTED: Randi's night with Pace is still offstage; this chapter shows her alone in her room.
+~ W38.4 SHIFTED: Randi still hasn't come to Pace's house on the page.

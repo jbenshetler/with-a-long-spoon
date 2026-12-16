@@ -1,4 +1,4 @@
-*capture-dag-v3-grounded · gate ch036 · gpt-5.6-sol · queer-woman · prompt-sha 4dd55ee40bca · prose-sha 0a371aa0512c · dated · memory grounded: facts ck-ch030@consensus (audited, 3 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch034 · history ch001..ch034 · ledger no seed 983863347e39 · 2026-12-06*
+*capture-dag-v3-grounded · gate ch037 · gpt-5.6-sol · queer-woman · prompt-sha 4dd55ee40bca · prose-sha 0a371aa0512c · dated · memory grounded: facts ck-ch030@consensus (audited, 3 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch034 · history ch001..ch034 · ledger no seed 983863347e39 · 2026-12-06*
 
 REACTION — “You remember Randi?” I actually had to stop there. Vee is sitting in Pace’s kitchen introducing his own lover to him as a new friend, carefully reconstructing the collision and the stats-class coincidence, and he says *sure*. Just sure. He listens while she hands him the false beginning of her life with Randi and does not interrupt a single piece of it.
 

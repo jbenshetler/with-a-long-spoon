@@ -1,41 +1,37 @@
-*capture-dag-v3-grounded · gate ch052 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha a500cae5480a · dated · memory grounded: facts ck-ch050@consensus (audited, 4 non-fact sentence(s) dropped, 0 trimmed) · history ch001..ch050 · ledger no seed 9d0e281ff540 · 2026-12-14*
+*capture-dag-v3-grounded · gate ch052 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha bb4cd7863344 · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch049 · history ch001..ch049 · ledger no seed 2c662f5ab4e4 · 2026-12-14*
 
 REACTION
 
-I am pacing around my room. I have full-body chills, my heart is hammering against my ribs, and I feel like I just watched three different high-voltage wires snap and hit standing water at the exact same second.
+Oh, this completely broke me open. Seeing the immovable rock finally crack from the inside out was everything I didn’t know I desperately needed, and it hurt every bit as much as it healed.
 
-First of all: Vee coming off that red-eye, utterly hollowed out, walking straight past her own empty dorm room and right into the sorority house. The sheer psychological momentum of that choice is staggering. When her world collapses, her compass doesn't point to home, it doesn't point to Cassie, and it can't point to Pace—it points directly to the velvet web Randi built for her.
+Starting at that battered, grease-scented double-wide diner with Sheri was such a stroke of genius. Sheri is the ultimate truth-teller in this universe—she doesn’t care about his stoic philosophy, she doesn’t buy his intellectualized bullshit, and she will literally steal his fries while telling him flat out that withholding the words makes him the coward in the room. When she laid it down that choosing not to speak means his fear matters more to him than holding onto the girl, she voiced the exact grievance that has been rotting between him and Vee. And watching him try to romanticize his culinary care only to have Sheri immediately puncture it with an order to get over himself was peak grounding. He needed that reality check desperately.
 
-And Randi's performance upstairs on that bed! My god, it was dazzling and terrifying. The way Randi clinically dismantles Vee’s panic—holding her, pushing her hair back, taking the imaginary blonde away from her, and walking her step-by-step through Pace’s interiority with terrifying accuracy. She knows Pace is hiding behind a wall because he's terrified, because she knows Pace. But then the solution she scripts: *“Words are the whole war. You just show up already being the answer.”*
+And then we come back to that empty house.
 
-Randi literally hands her the long coat idea, feeds her the exact phrase, walks her right through her evangelical modesty shame, and hands her the strappy black stiletto armor. It is the absolute pinnacle of their twisted dynamic: Randi styling the woman she is secretly, desperately in love with to go throw herself bare onto the man they share, purely because Randi cannot stand to see Vee crying. She orchestrates her own heartbreak and calls it sisterhood.
+The descent into the dark with the whiskey—this disciplined, hyper-regulated athlete who never drinks alone, systematically poisoning his own control just to silence the silence—was excruciating to witness. The way his phone became a gallery of ghosts, scrolling past the joyful, unscripted domestic photos of Vee with sugar in her coffee, and then running headlong into the six-week absence of Randi. He finally had to acknowledge that Randi didn't just walk away with hormones; she fled because of that green satin, because of the drawer, because the threesome fantasy was always a fragile paper shield over a terrifying amount of genuine feeling.
 
-And then—THE FOYER.
+But the morning after. *God.*
 
-Vee turning around at the door. Putting both hands on Randi’s face. *Initiating* the kiss. Four months of Randi being the predator, the architect, the one leaning in, and suddenly Vee is the one holding on, taking her time, pouring her entire unanchored heart straight into Randi’s mouth under the gaze of fifty years of composites. The erotic charge in that foyer was off the charts, but the emotional charge was suffocating. Vee is finally waking up to her desire for Randi, and she still thinks it's just gratitude!
+The absolute indignity of the hangover, the smell of bleach in the hall from where he lost his dinner, the mechanical preparation of cold, joyless meal-prep chicken and broccoli—it stripped away every ounce of his domestic godhood. He wasn't the master craftsman orchestrating everyone's pleasure from the center of a warm kitchen anymore; he was a wrecked, sick, lonely man shivering at a laminate table.
 
-And then Brooke.
+And then the core wound finally opened: Daphne. We have wondered about her since chapter one. Hearing him lay bare the logic that has governed his entire adult life—that giving your words to someone makes their departure an extinction-level catastrophe, and that silence was the only armor he had left—made his cowardice on the sun porch make profound, agonizing sense. He didn't withhold the declaration because she was just a casual body in his woods; he withheld it because she had become so massive that naming it terrified him down to his bones. He knew exactly what she was giving him with the meal metaphor, and he chose the smaller truth because he was weak when she needed him to be brave.
 
-*Holy shit, Brooke.*
+The false alarm of the truck on the highway was the final knife. Watching his body physically lurch toward the gravel drive, straining for the hum of her beat-up car, only to listen to the engine fade into the distance—and then the complete, shuddering, weeping breakdown over cold poultry. The control is dead. The stoicism is pulverized. He is sitting alone in the ruins of the neat little world he tried to keep safe from feeling, knowing he broke the best thing in his life with his own hands. What a staggering, phenomenal chapter.
 
-Every fear I have carried since Chapter 2 just dropped its velvet glove. Brooke standing in the kitchen with that sunny, lethal, sorority-president warmth, delivering an absolute execution. She didn't just notice; she has been logging every single lingering goodbye under those frames. The Lauren Pike warning? The casual, brutal reminder that performing bisexuality for fraternity boys is fine, but being genuinely queer is an eviction notice? The ultimatum delivered with a pat on the arm: *“You've got a position in this house, and you've got her. You need to choose.”*
-
-Randi just got handed a direct choice between her entire social existence—her single room, her Standards chair, her pedigree—and Vee. And at this exact moment, Vee is back in her dorm room, resting up to put on Randi’s black heels and Randi’s coat plan to walk naked into Pace’s kitchen.
-
-The stage is set for tonight. Pace is broken and crying over cold chicken, Vee is showing up at his door with nothing under a wool coat, and Brooke just put a countdown on Randi's life. I have never turned a page faster in my life.
-
-GATE 51 — My Friend Randi
+GATE 50 — The Usual
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
-HEAT: 2
+HEAT: 0
 ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: The tension reached an absolute fever pitch with Vee finally initiating a deep, lingering kiss with Randi, immediately followed by Brooke dropping her lethal ultimatum. Watching Randi script Vee's naked reconciliation with Pace while her own social standing gets put on the chopping block is god-tier drama.
+WHY: Stripping away Pace’s legendary physical and emotional control to reveal the raw, sobbing cowardice behind his silence was an absolute triumph of character interiority. Sheri’s brutal honesty combined with the gut-punch reveal of the trauma behind his missing words made his reckoning with loving Vee completely unforgettable.
 
 LEDGER
-~ F2.1 CONFIRMED: Brooke officially clocked the true nature of Randi and Vee's lingering kisses and issued a direct ultimatum to choose between Vee and the house
-+ FEAR: Randi's terror of social ruin from Brooke's ultimatum will drive her to do something explosive to sabotage Vee and Pace tonight
-~ F49.2 CONFIRMED: Vee immediately ran straight into Randi's arms the moment she hit campus, letting Randi completely orchestrate her next move
-+ LOVE: Vee finally crossing the threshold to take Randi's face in both hands and initiate their kiss
-+ WAITING: Vee arriving on Pace's doorstep tonight in nothing but the coat and the strappy black heels
++ LOVE: Sheri’s no-bullshit clarity, forcing Pace to confront that his silence is cowardice rather than noble restraint
++ LOVE: Pace finally having his stoic defenses utterly shattered, sobbing alone over cold chicken after mistaking a passing truck for Vee
+~ [L1.1] SHIFTED: Pace's patient, observant domestic dominance is no longer an untouchable fortress; it has completely unraveled into lonely, broken domestic devastation
+~ [G44.2] ANSWERED: Pace's deflection of the meal metaphor wasn't cold indifference or treating her as just sex; he actively knew what she offered, wanted to give it back, and chose cowardice out of absolute terror of loving someone after Daphne
+~ [G47.2] FORGIVEN: Pace's philosophical evasion is forgiven now that we see the agonizing, raw grief of him realizing he destroyed his own happiness out of fear
+~ [F1.3] SHIFTED: Pace is no longer blindly confident in his patient silence; he is fully aware that his refusal to speak has driven Vee away and broken his own heart
++ WAITING: Pace crossing the distance to campus in January to actually spend the words he withheld

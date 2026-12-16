@@ -108,3 +108,15 @@ Edits re-fingerprinted two previously-accepted hits; all left standing, prose in
 ## The trio sentence (author 2026-12-14)
 
 `:17` "They'd been a three since September — the middle seat Vee's without discussion, the texts that assumed the other two." → "No one had to propose the three of them: the middle seat had been Vee's since September, without discussion." Structural run 2026-12-14 (vol2 C3 / vol1-2 C4): the trio read as settled friends, against `forward-and-backward.md:45` "You've never said ten words to her." The group now forms from where they sit. Kept the praised "middle seat… without discussion" (deepseek-pro authorship audit, deepseek capture); "the texts that assumed the other two" cut, over its one authorship-audit quote.
+
+## Split — 2026-12-16
+
+Panel one moved whole to {{Cluster}} (`cluster.md`, Mon Nov 2, author ruling): the
+protected positives above that quote panel one ("My dad got laid off in 2020" / "no
+handle left out", "didn't carry things into rooms she meant to walk out of", the trio
+sentence) now live there, unchanged, and keep their protection. This chapter opens on a
+one-sentence recall: "The project had been running since the first week of November,
+Cassie's numbers into Vee's model into Randi's pictures, and Randi still meaning to show
+them what her father's loans had done." The recall carries the father's loans so "There
+could be no other Miranda" still lands without panel one. The diptych and its rhyme with
+{{See You Later}} (`meta-note-outlier.md`) are knowingly given up.

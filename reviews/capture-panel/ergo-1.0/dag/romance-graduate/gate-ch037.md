@@ -1,33 +1,30 @@
-*capture-dag-v3-grounded · gate ch037 · ergo-1.0 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 5d1763c76303 · dated · memory grounded: facts ck-ch030@consensus (audited, 3 non-fact sentence(s) dropped, 1 trimmed) (stale) + raw ch031..ch036 · history ch001..ch036 · ledger no seed fa70d5db41a4 · 2026-12-13*
+*capture-dag-v3-grounded · gate ch037 · ergo-1.0 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 0a371aa0512c · dated · memory grounded: facts ck-ch030@consensus (audited, 3 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch034 · history ch001..ch034 · ledger no seed 70b7103eb465 · 2026-12-08*
 
-Oh, this is hot, and it is the most clearly Pace has ever indicted himself. He strips Vee out of the bed before Randi comes, opens the windows, makes the house smell of nothing. Part of that is real care—he doesn’t want Randi ambushed by another woman’s night still being in the pillow. Part of it is exactly his disease: manage the conditions, avoid the conversation, and call the resulting calm consideration. Then he spends the rest of the chapter proving you can wash sheets without removing anybody.
+REACTION — Oh, this one is tender and quietly awful. Vee is so happy it frightened me. The last tomato got me almost as much as the sex: she eats until she has had enough, in a house where there is always enough, and then calls the whole impossible abundance love. I believe her. The lift, the dropped coats, his slowness, the couch afterward, *Peter* whispered to a man who cannot answer—of course she loves him. But she hasn’t made peace with his silence. She’s making a virtue of not needing anything he hasn’t offered, and those are not the same thing.
 
-The gym should have been throat-clearing and wasn’t. The light bar rides wrong; the heavy one seats; under enough weight he can finally keep the voices out—except they are all in there first. Vee’s *yes*, Randi’s *I heard it*, *She’ll remember me.* When he stands at the rack hard and simply lets it be, I believed the size of the wanting. He is not above this. He is not the calm architect watching everybody else move. He is in it up to his neck.
+The bathroom counter gutted me. She finally brings the bag, spreads her whole unruly self across his one clean surface, and he looks at it, says nothing, and kisses her shoulder. That is welcome. That is also exactly the problem. He doesn’t sigh or move a bottle, and she still leaves carrying *Had he minded?* A kiss can answer *am I wanted?* It cannot answer every question, and she is already training herself not to ask the rest.
 
-And then he starts thinking about Vee eating, sleeping like a dropped coat, coming through the door already telling him something, and I am done for. He loves her. He may never say the word, but he wants her whole ordinary aliveness to keep happening in his house. *This house with both of them in it, and nobody leaving* is the most naked line in the chapter. The fantasy gives the same thing away: the turn that got me was not Randi’s hands or the two of them together on his bed. It was both women turning and being glad he was there. He doesn’t only want to watch. He is terrified of being outside the room.
+Then Randi came into that warm kitchen and put ice down my back. Vee happily retells the collision as a small-world accident and Randi’s double mouth-kiss as some adorable French custom, while Pace stands there knowing exactly whose kiss she means. His grin disappearing into that bedroom look made my stomach drop. He can make it filthy; he still doesn’t make it honest. And Vee’s “What else is there about you?” hurt, because there *is* more, and she is sitting there in his shirt with no idea.
 
-Which is why *Someone should be* made me so angry. Yes, Vee deserves slowness. Yes, she deserves not to be rushed. No, that does not make Pace the necessary witness and quality control for her first full wanting of a woman. He notices Randi has kept the mouth kiss from him, notices she is further along than she admitted, and his response is not to ask Randi what she wants or tell Vee what he knows. It is to decide he will be there. He has made Randi’s secrecy into permission for his own.
+Cassie remains such a gift. “Do you love him,” with no speech attached, and then she lets *maybe* stand without improving it. Even “You don’t come home school nights” is care rather than possessiveness: she makes Vee count something Vee had been floating past. And taking Vee back to the pool was exactly right. That is where she had a self before either of them. Her wondering whether Pace is that good or whether she built him out of wanting is the clearest thing she’s thought in weeks—not a rejection of him, just a little room around the story. She doesn’t have to answer it in one swim. The fact that she can ask is everything.
 
-The induction photograph got me too. *Exquisite.* *Me too.* All that private sweetness, and then he remembers Halloween and knows—knows—he never wrote *wish I was a dress*. He even knows *tits* is not Vee’s word. And he still does not ask her. He turns it into Vee trying on somebody else’s mouth. Randi’s theft is sitting right there inside one of his most intimate memories, and he will not look directly at it.
+I finished calmer than I started, and more afraid for her.
 
-The fantasy is filthy. Randi on her knees with the little buckle, the lotion, black hair and dark red hair together on his pillows—I felt it. But it never got to be just hot, because he is building it out of Vee’s private photograph and reports she never agreed to supply, and because he has already decided what the real-life scene will mean. *He was not going to tell her. You did not tell someone what a gift was.* He can imagine her hurt and still drive straight toward it. That is where I nearly put the book down: not because he wants two women, but because he thinks surprise is something you do to somebody for her own good.
-
-Then the dryer buzzes. He goes and makes the bed, fights the fitted sheet, squares every corner, smooths the blanket with nobody in it. After all that heat and longing, the final picture is a perfect empty bed. I laughed, and then it hurt. For a man so determined to be in the room, he ends the chapter alone with a phone, a towel, and a bed made for somebody else. I need tonight. I need Randi to walk into that scentless house, and I need one true sentence spoken before anybody gets touched.
-
-GATE 37 — Presence
+GATE 35 — Not in Your Bed
 DECISION: CONTINUE
 CAPTURE: 9
 NEXT: 10
 HEAT: 2
-ROMANCE: 2
-ALMOST-STOPPED: “He was not going to tell her. You did not tell someone what a gift was.”
-WHY: Pace is never more lovable or more dangerous: he wants Vee’s whole ordinary life, wants Randi, and wants not to be left outside either bond—but he still turns that longing into a surprise he gets to supervise. The fantasy is hot; the word “gift” made me furious. I need Randi’s account and one honest sentence tonight.
+ROMANCE: 3
+ALMOST-STOPPED: none
+WHY: Vee’s happiness is real, and so is the self-silencing underneath it; the cluttered counter made that contradiction ache. Cassie and the pool kept her from disappearing into Pace, while his reaction to Randi’s “French” kiss kept the lie live under every tender beat.
 
 LEDGER
-~ G1.2 DEEPENED: “Someone should be” is the whole problem in three words: he appoints himself Vee’s safeguard and witness, wants the sight for himself, and never considers letting her know and choose the room herself.
-~ W16.1 DEEPENED: He has decided outright not to tell her. The next “gift” may be Vee walking into Randi’s wanting with Pace already present, watching to see which face she makes.
-~ F8.1 DEEPENED: He can imagine hurt as clearly as wanting or happiness and still means to proceed; now the ambush itself could curdle everything he claims to be protecting.
-~ L24.1 DEEPENED: The bread, the dropped-coat sleep, and “nobody leaving” got me. His fantasy only completes when both women turn and want him there; the loneliness makes me love him and fear him more.
-~ F36.1 DEEPENED: He does want a future, not a season, but Vee is still left to read it out of food, beds, and silence while he plans around the questions she has not asked.
-~ S34.1 CONFIRMED: His stillness was recognition: he knows he never wrote the dress line. He still lets “I made you shy” stand and would rather call it a costume than trace the sentence.
-~ W31.3 DEEPENED: Now I also need to know whether Randi wants Pace anywhere near her first move, and whether she knows he has decided to insert himself.
+~ L3.1 DEEPENED: Vee can love him, question the story she has built around him, and still be hungry, funny, and entirely herself in the pool; I love her more for holding all of it.
+~ L24.1 DEEPENED: The lift, the slowness, the food, and the kiss over her cluttered kit are real care. His silence about what he feels is just as real.
+~ G1.2 DEEPENED: He hears whose double kiss Vee is describing and turns it into desire instead of disclosure, leaving her to do all the interpretive labor inside a story he could correct.
+~ F8.1 DEEPENED: Discovery now has Vee’s newly acknowledged love and her “I can live without the saying” bargain to poison.
+~ W1.5 DEEPENED: Vee describes Randi’s mouth kiss with her tongue brushing her own lip and still files it under French friendship; her body is closer than her story.
+~ S27.1 DEEPENED: The engineered collision is now simply “a small world” in Vee’s happy account, and Cassie’s unease gets dismissed as anti-sorority principle.
++ FEAR: Vee will make not-asking a proof of love—about the counter, her empty bed, and the missing word—and call the resulting loneliness peace.
++ WAITING: For “Did you mind?” or “Do you love me?” to be spoken out loud and answered without Pace reaching for her body instead.

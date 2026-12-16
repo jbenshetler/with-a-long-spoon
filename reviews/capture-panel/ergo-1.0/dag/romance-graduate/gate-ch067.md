@@ -1,39 +1,32 @@
-*capture-dag-v3-grounded · gate ch067 · ergo-1.0 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha ad7b998263b5 · dated · memory grounded: facts ck-ch060@consensus (audited, 6 non-fact sentence(s) dropped, 0 trimmed) (stale) + raw ch061..ch063 · history ch001..ch063 · ledger no seed 8e82102f58f2 · 2026-12-08*
+*capture-dag-v3-grounded · gate ch067 · ergo-1.0 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 4419fac22985 · dated · memory grounded: facts ck-ch060@consensus (audited, 6 non-fact sentence(s) dropped, 0 trimmed) (stale) + raw ch061..ch062 · history ch001..ch062 · ledger no seed 07c4dbced812 · 2026-12-08*
 
-REACTION — Oh, this was a payoff — and the first mercy was that it was not the ambush I had braced for. After that salon table, I expected Friday to open onto another room full of things Vee had not agreed to. Instead her plan works. She gets him first. “Cheers,” with champagne over the salt still on her tongue, while the man who always brings her over first sits there stunned and she is suddenly the one with all the hurry. No hidden participant turns her enthusiasm into a blanket yes. I needed that before I could let the rest of the chapter have me.
+REACTION — Oh, this got under my skin and then changed temperature on me. It was not the glossy little beauty treatment the title promised. It was exposure with the heat left on.
 
-The painting is almost too beautifully engineered. Every nut and leaf and piece of fruit has an assignment; I could feel the winch beginning to turn. Then Vee smears cantaloupe on his cheek with her breast and says “Oops,” and the whole contraption becomes play again. He laughs. He leaves it there. “Subtle” and “Occupational hazard” kept me laughing long after the scene had also made me extremely stupid. Her imperfection does not ruin the picture. It makes the picture survivable.
+I believed Vee sitting between those two girls: the one assembling herself to be looked at, and the one doing the private maintenance for somebody’s hands. Vee knows which one she is. The knowledge just doesn’t protect her once she’s on the table. Sondra’s hand coming down with “Don’t move” was the moment that really went through me. It isn’t cruel. It isn’t seductive. It isn’t secretly asking her for anything. That’s what makes Vee’s response so exposing: her body recognizes the grammar, and there is nobody she wants inside it. The wrong hand holding her exactly right and opening up that mile-wide ache for Pace’s hand — I felt that everywhere. She isn’t turned on by a stranger overpowering her. She’s turned on, ashamed of being turned on, and suddenly desperately lonely for one specific person, all at once.
 
-The gesso is the part I am going to carry around. There is enough of her for him to dip a brush in her and paint her with herself — and the shame and the pulse are both completely real. The book does not make her wetness prove she secretly enjoys humiliation, and it does not make her shame the price she has to pay for pleasure. She makes more. It escapes the picture. He gathers it. I was appalled and aching right along with her.
+Then came the rollover, and I went cold with her.
 
-And this is not the salon rollover. Nothing here depends on Vee having failed to ask what “the whole of it” contains. She can move; the brush goes away. She can wreck the composition and get a laugh instead of a correction. When she finally stops working so hard at stillness, it is not because another line has become too expensive to draw. She lets the bed hold her. The orgasm that follows is small and urgent and nowhere near enough, which felt exactly right: surrender does not tidy her wanting away. It opens more of it.
+Randi’s “barely stings” now sounds like a lie by omission, whether she meant it that way or not. She was exact about Sondra, the wine, the Draper Street address, the expensive feeling afterward — and silent about the part that left Vee blind and numb on the paper. I don’t know whether that was deliberate or just Randi filing something under what everybody already knows. Either way, her passport to this country suddenly looks a lot less charming.
 
-She wonders what her own slick would feel like on her lips, and the book does not answer by making her taste it. Good. I still do not need Vee converted into somebody unshockable. Then, at the end, there is that possible trace in Pace’s kiss — salt, something faintly sour, gone when her tongue goes looking — and his next thrust takes the question out of her. That is Vee all over: her body gets there before the sentence, and the sentence keeps getting dissolved. I still want the why out loud.
+Vee has the word *no* right there. Watching her talk herself out of it because she already said yes to “the whole of it” was awful — not because I couldn’t believe it, but because I could. Once you’re already undressed and bare on the table, drawing one more line can feel ridiculous. That is exactly how a person ends up enduring something she never actually chose. I wanted to reach into the page and sit her up myself.
 
-The photograph undid me. I loved that the grapes would not have fooled anybody and the cantaloupes were circles inside circles. It is glorious without being a masterpiece. Then: “No shame came. Pride did.” He takes every part of her the world has called excessive and makes the whole picture depend on there being more of it. And then he hands the phone back without asking for a copy. That may be the most romantic thing he has done all book. He does not merely desire the image. He lets it remain hers.
+And I’m glad the chapter doesn’t make that endurance secretly delicious. The back half has no lit thing in it, no hidden reward for being a good sport. Just the blind adjusting, the kitchen voice, and Vee holding still because now nobody has to tell her. Her managing to stay still is not another yes. The heat coming back later, when she’s alone and touches herself, belongs to something else: discovery, relief, astonishment, anticipation. It doesn’t reach backward and make the table okay.
 
-The one time the chapter lost me was when it explained that abundance thesis to me. Darling, I was there. I had already seen the orange breasts and the bright escaping line and the woman looking at herself without reaching for a smaller crop. Trust the picture.
+That smoothness got me. So did how quickly her own touch became the thought of his. It’s real wanting, not a failure to enjoy herself, but there’s a loneliness inside it too. She walks out feeling like the most expensive thing in the room, and nobody knows. Randi was right about that part. She was not right about “barely stings.”
 
-Randi is not owed that photograph. I want to be very clear about that. Vee is allowed one erotic country with a locked gate. But “God, no. This one was too much” is not the same sentence as “this one is mine.” She could hear Randi’s voice over the old photograph; with this one she cannot get past the breath before the sentence. That silence has heat and fear in it. After “Not my thing,” I do not know whether keeping Friday is sovereignty or another door closing — and I want Vee to get to know the difference.
+Now Friday has my whole body braced. I want Vee’s own plan — taking Pace first, before he can conduct the evening — to survive whatever he has arranged. I want her to ask one rude, practical question before her next yes. And I want Randi to have to answer for the part she left out.
 
-Tomorrow belongs to Randi. I need to see what Vee brings her, what she leaves out, and whether “I would not be telling her” stays a clean private boundary or becomes another beautiful account with the most alive part removed.
-
-GATE 64 — Still Life
+GATE 63 — Barely Stings
 DECISION: CONTINUE
-CAPTURE: 10
-NEXT: 9
-HEAT: 3
-ROMANCE: 3
-ALMOST-STOPPED: “He had taken every part of her the world called too much ... and made abundance the whole point.”
-WHY: This was explicit, funny, and emotionally expensive in the best way: Vee takes what she planned, breaks the perfect picture, and ends with an image of her own abundance that nobody else gets to hold. The caption explaining “abundance” briefly broke the spell; Randi’s absence at the end put a hook straight back in.
+CAPTURE: 9
+NEXT: 10
+HEAT: 2
+ROMANCE: 1
+ALMOST-STOPPED: “Okay. Roll over for me, hon. Onto your front.”
+WHY: The front half is filthy, exposing, and horribly exact about wanting one person’s hand inside a stranger’s neutral touch. The rollover nearly turned that heat into a trap, but Vee’s own hand brings the wanting back later without making her endurance and her desire the same thing.
 
 LEDGER
-~ L3.1 DEEPENED: Vee gets to plan, take, receive, laugh, and keep. “No shame came. Pride did” — and the unshared photograph is a new kind of authorship, not merely a new kind of exposure.
-~ W51.2 DEEPENED: She now wonders what her own slick would feel like on her lips and later searches for the trace in Pace’s kiss. The curiosity is alive; it is still not a question either of them answers out loud.
-~ S51.1 DEEPENED: Salt, a faint sourness, then nothing she can separate: the old possibility stays alive without becoming a confirmed trick.
-~ W62.2 ANSWERED: The surprise itself was a private still life, Vee’s own first-strike plan survived it, and no additional participant was folded into her yes. It did not produce the Randi-and-Pace disclosure; that remains open elsewhere.
-~ S62.1 SHIFTED: Friday gives me no proof Randi knew about the painting or prepared Vee for other people. Her exact salon advice and her silence about the rollover remain, but the specific ambush I feared did not happen.
-~ W63.1 DEEPENED: “Oops” proves this scene can survive Vee changing it, and the brush stops when she moves. She still has not had to say “that isn’t what I agreed to” and make an unwelcome thing stop.
-~ F53.1 SHIFTED: Vee has moved from polishing the reconciliation to choosing a whole new omission. Keeping Friday from Randi may be healthy privacy; “this one was too much” means fear may be choosing the lock.
-+ SUSPICION: Vee cannot imagine Randi’s voice on the still life because some part of her knows it would not remain a safe best-friend response.
-+ WAITING: What Vee tells Randi tomorrow — and whether she can keep the photograph without turning privacy into another story she has to maintain.
+~ S62.1 DEEPENED: Randi was exact about Sondra, the wine, and the expensive feeling afterward, and silent about the part that left Vee blind and numb; I still can’t tell whether that was ordinary shorthand or another clean-hands omission.
+~ F59.1 DEEPENED: Vee now supplies the retroactive consent herself — “I already said yes to the whole of it” — before she knows what the whole contains. Friday could make that habit very expensive.
+~ W62.2 DEEPENED: Friday night is here. I still need the truth before the surprise, and I need Vee’s own plan to take Pace first not to disappear inside somebody else’s staging.
++ WAITING: For Vee to say “that isn’t what I agreed to” without sunk cost making the decision for her — and for the no to be enough the first time.

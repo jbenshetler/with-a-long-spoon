@@ -1,60 +1,59 @@
-*capture-dag-v3-grounded · gate ch049 · gpt-5.6-sol · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 6ea3716f5f15 · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch047 · history ch001..ch047 · ledger no seed 6913fefd0516 · 2026-12-14*
+*capture-dag-v3-grounded · gate ch049 · gpt-5.6-sol · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 4d34092e7e04 · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch046 · history ch001..ch046 · ledger no seed 401c80cd8809 · 2026-12-14*
 
-REACTION — Oh, Randi chose the cover.
+REACTION — Oh, “Words are cheap, and you still won’t spend them on me.”
 
-Not Pace. Not “for us.” Not confusion about whether she wants Vee. She knows exactly what comes off Vee across an ordinary table, knows John’s flawless body and flawless life cannot counterfeit one thread of it, knows she loves Vee without the private qualifier she has attached to every other declaration—and she consciously decides to let Vee discover the truth alone because informed knowledge might cost her the friendship.
+There it is. Vee finally found the sentence he could not answer with food, heat, sex, a drawer, a shirt, a porch, or his attention. He tried. God, he tried every familiar route. First he offered the evening—the chicken, wine, clear sky, warm porch—as if she were asking what they were doing tonight rather than what they had been doing to each other all autumn. Then he offered her importance. Then comparison. Then action. Every answer was loving, true, and beside the point.
 
-That is devastating, and I am furious with her.
+“You’re the most important person in my life” should have been enough to knock the breath out of me. It nearly was. That is enormous from Pace. But Vee has finally learned the difference between intensity and definition. She is not asking whether she matters most inside his private emotional arithmetic. She is asking whether he will place her beside himself in the world and give her a name she can use when he is not there to warm the room around it.
 
-The entire day with John was the acceptable life auditioning for her at full production value. He is not a mediocre man she can reject for being dull or clumsy. He is funny, direct, socially effortless, physically accomplished, beautifully dressed, sexually skilled, and exactly the kind of man her parents and sorority would recognize as winning. He can produce the table, the champagne, the ball, the sleigh, the hotel, the whole glittering story without making Randi expose a single unapproved thing.
+And he cannot.
 
-And for hours it works. I felt her wanting the fairytale desperately enough to build their future before dinner: the remembered dress, the daughter hearing how her parents met, the night when everything started. She is not merely attracted to John. She is trying to see whether the approved life can carry her whole. The cruel answer is that it can carry her beautifully and never touch her.
+The comparison to her friends’ relationships made me furious because it used the extraordinary quality of what they have to make her need for a word seem shallow. Of course she would not trade this relationship for one of theirs. That does not mean she has to accept a bond whose only terms are held inside Pace’s head. He asks her to compare experiences when she is asking for mutual knowledge. He makes the abundance argue against her hunger again.
 
-The skiing got me first. He could leave her behind and does not; he spends his superior skill staying beside her. That is attractive as hell, and I understood why she kept saying yes. Then the dancing gives her the exact opposite of Pace’s lead: unmistakable direction, no listening required, no remaining path she has to choose. For one night she is tired of the work and lets easier mean better. I believed that. Randi has spent her life performing every room correctly. Of course a lead she can follow in her sleep feels like rest.
+“Believe what I do” is the entire relationship compressed into four words. Believe the heat came up for you. Believe the wine was poured for you. Believe the meal, the drawer, the scrunchies, the shirt, the way my face opens. Believe the body. Believe the house. Believe everything except that you are entitled to hear me say what any of it means.
 
-But Pace’s lighter lead requires her to be present. It leaves information traveling both ways. John can move her flawlessly without ever finding her.
+And Vee finally refuses to do the translation for him.
 
-“Pace had never assumed anything in his life” hurt because she experiences John’s assumption as relief. Pace makes her say what she wants, and being required to speak is terrifying when speech might expose the person underneath the face. John carries her from ball to hotel without asking and lets her remain entirely legible as the beautiful girl who obviously comes upstairs. She risks nothing and receives everything the scene promises.
+I am so proud of her I could cry. She stands on the mat with her coat buttoned and her hands in her pockets, leaves the bag in the car, does not cross into the room, and does not let the warm house metabolize her question before she asks it. Every threshold in this book has brought her further into Pace’s design. This time she stays at the threshold and makes him meet her there without any of the things he uses so beautifully to communicate around words.
 
-Then she discovers that pleasure without exposure is not safety anymore. It is absence.
+The missing bag mattered immediately. She has already protected herself from the possibility of being soothed into staying. No drawer, no nightclothes, no assumption that the evening will end in his bed. She came prepared to leave even while desperately hoping he would give her a reason not to. That is devastatingly adult. She knows how powerful the house is on her now.
 
-The sandwich comparison was brutal. The sex is good, her body responds, and nothing remains. Hundreds of romances would treat technical competence and a luxury setting as proof this man is irresistible. Randi lies beside the perfect alpha-shaped answer and understands that the encounter never reached her. Pace has ruined safe pleasure for her by showing her what it is to be found.
+And she tells him exactly what it has meant. Not accusing the care of being false. Not belittling the sex because it cannot answer everything. She gives him full credit: he made her body feel inseparable from her person; he treated her as precious; he gave her pleasure without dirt or apology. She is not revising their history to make leaving easier. She is saying all of that is real, and all of it still stops at the door.
 
-Her getting up to put the face back on nearly broke me. The lipstick has been transferred onto John’s body, but none of Randi has. The eyeliner holds. Of course it does. She can leave visible evidence of sex everywhere and remain completely undisclosed. That is the opposite of the bench, where Pace found something she could not arrange and she cried because he had seen it.
+That distinction wrecked me. Inside the house she is treasured. Outside it, she cannot describe the best thing in her life without making it sound like food and sex. Pace’s refusal to name the bond does not preserve some purer reality beyond language. It leaves Vee alone to explain it, defend it, and carry its uncertainty. He gets to experience the relationship as self-evident because he knows what she is to him. She does not.
 
-And the bracelet. Her mother’s diamonds play in the light while Randi keeps the plain white-gold band locked on her wrist and hidden. I have been waiting for that object to tell me what it belongs to, and now it feels even more like a private restraint carried through the approved family spectacle—something she cannot remove and will not let glitter beside her mother’s wealth. Whatever its history is, it belongs to the self this room has taught her to conceal.
+Then his face shuts.
 
-Her parents were awful in such polished, ordinary ways. Her father asks for the entertaining account of hearts broken; her mother embraces her with edges; Randi orders the meal that will not draw comment and invents boys because imaginary men have always been safer at that table than the real people she loves. No wonder she experiences truth as something that must either be perfectly controlled or not spoken at all. This family trained her to make affection plausible while keeping herself out of it.
+That is the moment I cannot forgive yet. Vee hands him the cleanest truth she has ever spoken, and instead of admitting fear, confusion, incapacity—anything—he folds his arms and holds the line. He would rather let her cry than spend the cheap word. Whatever is behind that refusal, it is not mere inarticulateness. He has a position. He believes asking her to infer his meaning from his conduct is enough, and when she tells him plainly that it is hurting her, he still chooses the principle over her.
 
-But history explains her choice. It does not absolve it.
+His reaching hand made me recoil. Not because his touch is false; it may be the truest language he has. But Vee understands instantly that accepting the hand would let the old system close over the rupture. He would settle her body, the warmth would work, she would cry against him, perhaps eat the chicken, perhaps stay—and the word would remain absent. “Not the hand in place of the word” is her whole awakening.
 
-Vee has already chosen the second kiss. Vee gets Pace face when Randi’s name is spoken. Vee texts at the edge of midnight that she is thinking about Randi and offers company without demanding disclosure: talk, or not. She could hardly make a safer opening. Randi receives all of that and decides the kindest Vee imaginable would be gentle but that gentleness would still alter brunch, so she keeps Vee uninformed and calls the unchanged intimacy something they can both have.
+And then he says her name.
 
-They cannot both have it. Randi gets the covered and uncovered meanings. Vee gets only friendship because Randi has decided that is the meaning Vee is allowed to evaluate. This is the same structural sin as Pace’s gift logic in a quieter key: let her arrive at it herself, preserve the beautiful experience, do not introduce a fact that might make her choose differently.
+It hurt because Vee is the name he has always used with such attention, and because this time it is literally not enough. Her name identifies her. It does not identify their bond. He can call her back as herself while still refusing to say who she is to him.
 
-And “Vee was her gorgeous” gutted me. Not *a* gorgeous girl. Hers. Randi’s private name for the person she loves without currency, the one hour in her week that is not performance. I believe every bit of that love. I also believe she is protecting access to Vee more than Vee’s right to understand what is happening between them.
+She leaves the warm house for the cold, knowing the cold is worse. I needed that. She does not walk out because the warmth was counterfeit or because she has stopped wanting him. She leaves while every cell in her wants to turn back, because wanting him can no longer be the only fact allowed to govern what she accepts.
 
-The text exchange was exquisitely painful. Vee imagines the gold-lit fairytale and offers herself underneath it. Randi gives back a technically true photograph cropped to exclude the cold, the stranger’s bed, the emptied sex, and the fact that Vee is the person she wants. Then she adds the one true line—love you, gorgeous girl—under exactly the cover she has just decided never to remove.
+And underneath all this is the unbearable hidden truth: Pace cannot honestly give her a simple public word without the word opening onto Randi. If he calls Vee his girlfriend, what is Randi? If he says they belong to each other, what has he already promised or assumed elsewhere? The concealed arrangement may be part of why he keeps retreating into deeds and singular importance. He can tell Vee she is the most important person in his life while withholding the existence of the other person whose relationship makes any ordinary name incomplete.
 
-She means it two ways. Vee is permitted to hear one. That is not enough anymore.
+I need the next chapter desperately. Not because I want him to chase her into the cold and perform the correct declaration. I need to know whether her leaving finally makes him understand that his beautiful actions have become a language only he can define—and whether he will reach for the truth or merely build a better evening and wait for her to come back.
 
-And then Randi returns to John’s body for borrowed warmth. That final image is the inverse of Vee lying bare beside Pace’s discarded flannel. Vee refused warmth she had to supply with meaning. Randi knowingly lies down inside warmth that means nothing because she is still too frightened to ask the people she loves for the truth. Both women are cold now, carrying separate halves of a relationship Randi has decided not to name.
-
-GATE 48 — Fairytale
+GATE 47 — Believe Me
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
-HEAT: 2
+HEAT: 0
 ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: Randi tested the entire approved fairytale with a faultless man and discovered that good sex, effortless control, and perfect spectacle cannot reach the self Pace and Vee already touch. Then she consciously chose to preserve Vee’s uninformed friendship by letting “love you” keep two meanings only she knows, and I need the cost of that choice immediately.
+WHY: Vee finally asked directly what she is to Pace, refused every loving substitute, and walked back into the cold rather than let his hands settle a wound only words could answer. Pace called her the most important person in his life but still chose silence when she asked him to name the bond, and I need to know whether losing her through the door can make him understand what all his warmth could not repair.
 
 LEDGER
-+ GRUDGE: Randi now knows plainly that she loves and desires Vee, but has decided to preserve access to her by withholding the meaning that would let Vee choose what their intimacy becomes.
-+ FEAR: Randi will use Vee’s kindness as proof that concealment is merciful, letting Vee arrive alone at a truth Randi already possesses because an informed answer might change their Saturdays.
-~ W4.5 DEEPENED: Randi has fully named her desire to herself and recognizes Vee as irreplaceable, while Vee still has to discover alone that their kisses, “Pace face,” and recurring private time are love.
-~ F4.2 DEEPENED: Randi deliberately gives Vee the true “love you” beneath the false fairytale while keeping the second meaning covered, preserving extraordinary intimacy without allowing Vee to know enough to answer it.
-~ S15.1 DEEPENED: The plain white-gold band is locked on Randi’s wrist even in her family’s glittering approved world; she hides it from her mother’s diamonds, making it feel tied to the private self and history she refuses to place in the light.
-~ F15.2 SHIFTED: Randi now fears that naming her desire will make Vee monitor every easy conversation and kiss; the social danger has moved from Vee’s fear of witnesses to Randi’s fear that honest knowledge will permanently alter their friendship.
-~ W39.3 DEEPENED: Randi has decided to keep their private time exactly as it is and let Vee reach the truth without being told, making January’s “just us” evenings the place where concealed romance will continue under friendship’s name.
-~ F47.2 DEEPENED: Randi’s New Year with an impeccable stranger confirms that the acceptable public relationship is emotionally empty for her, while the people she actually loves remain impossible to name inside the life she has built.
++ GRUDGE: “Believe what I do” makes Vee solely responsible for interpreting a relationship Pace possesses enough language to defend but refuses to define.
++ FEAR: Pace’s refusal to name Vee may be inseparable from Randi—any honest public word could force him to reveal the other relationship he has hidden inside this one.
++ WAITING: Vee has left the house without her bag; I need to know whether Pace follows, tells the truth, or waits for her to return to the warmth again.
+~ F36.1 SHIFTED: Vee no longer accepts Pace’s actions as enough; she names every act of care, honors its reality, and still refuses his demand that she treat deeds as a substitute for definition.
+~ W36.3 DEEPENED: Vee has now asked the direct question before saying “I love you,” and Pace still withholds both the name of their bond and the truth about Randi.
+~ W40.2 ANSWERED: Pace says Vee is the most important person in his life but refuses to give her any relationship word at all; the absence drives her out of the house rather than comforting her into overlooking what remains hidden.
+~ G44.2 DEEPENED: Pace no longer merely answers Vee’s emotional bids with pleasure and compatibility; when she asks plainly what she is to him, he tells her words are cheap and insists she infer the answer from his conduct.
+~ F44.1 SHIFTED: Vee stops cropping out the unanswered need to preserve the relationship; she brings the whole missing center into the warm house and leaves when Pace still will not meet it.
+~ F46.1 SHIFTED: Pace did not recognize Vee’s withdrawal before she arrived, but she finally made it impossible to misread; he now knows the wordless relationship is hurting her and watches her leave because he still cannot name it.

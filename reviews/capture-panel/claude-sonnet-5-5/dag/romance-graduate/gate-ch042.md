@@ -1,28 +1,34 @@
-*capture-dag-v3-grounded · gate ch042 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 5b79a5e7f92a · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch041 · history ch001..ch041 · ledger no seed 8aa19a301150 · 2026-12-14*
+*capture-dag-v3-grounded · gate ch042 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 54c493772d6c · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) · history ch001..ch040 · ledger no seed bf9b4fb567d4 · 2026-12-14*
 
-Well, that's a swerve. I came off a couch scene and a crying fit with the green panties, and the book hands me a statistics project and a cold lecture hall. I want to be annoyed, but the second half got me.
+REACTION
 
-Cassie is on the page, with a real scene. She wants the PPP topic, and "My dad got laid off in 2020" lands like a fact with no handle on it. Randi sits on the other side of Vee defending her father's loans "with the ease of a girl who'd grown up inside the thing." Vee in the middle loves both of them and can't follow where the room just went. That's the best use of the three-seat geometry so far. It also finally gives Cassie something to be right about, in public, in front of Randi.
+Finally, Randi and Pace in one room, and it's the chapter I've been begging for since ch 37. It delivered, and it's nasty in the best way.
 
-Then the MIRA tag. A giant outlier sits alone in the white, Randi's own county, and it's her father. The record opens on MIRANDA. "Cheating bastards," said raw and ragged, "a thing being said for the first time." I felt Randi go still, the withdrawal of motion. I loved that Vee watched Randi and not the screen. Cassie hears agreement while Vee hears a woman cursing her own blood. Randi has never had money trouble in her story, the Mercedes, the heels, the Switzerland nonsense. Now the money might be dirty. That's a new crack in the face, and it's not about Pace at all. I'm curious about it, and it makes sense of Kentucky.
+The couch scene is the hottest the book has been in ages. Randi is bent over the rail, face turned away, narrating the kiss while he's inside her. The mirror she forgot is the detail. He gets her face the whole time. When he asks "Do you like it?" and she snaps "I'm doing it for *you*... it's *work*," I nearly cheered. "Oh, but I'm *doing the work,*" and she comes. That's a woman lying so hard her body calls her on it. And "God, I want her," then "For us. When she's ready." She heard herself.
 
-And Vee doesn't tell her. She does the kind thing and hands Randi the write-up. Vee holds a secret of Randi's for once, which is a nice mirror of what everyone is holding from Vee. It's a small, decent act, and it cost her nothing yet.
+The dramatic irony is thick, and the book runs it on both sides. Randi tells him the kiss as if it's news. He plays along, because he already knows. She hasn't realized he's been holding it for weeks. The reader's one step ahead, and I love it. His "You don't have to do it for me" is kind and also the cruelest thing he could say, because it takes away her excuse.
 
-Gripes: the "outliers" lecture is the book leaning over to tell me the theme again ("the one that sits off by itself"). The last line about the point being invisible if you didn't know to look is the same thing, a third time. I got it. And the dating is odd. It opens Nov 2, then jumps to Nov 18, after chapter 41's Nov 17 morning. Two dated scenes in a cold, heat-free chapter, and I'm itching for Randi and Pace and Vee in one room. That's a second quiet chapter in a row, if you count the last one's tail. I'll stay, but only because MIRA is a real hook.
+The morning is the gut punch. She walks in holding Vee's green panties, silent, shaking, and she cries on his chest. "It's hormones." And he lets it be hormones. Damn him. He even sees the grief and decides it's about HIS keeping a token, not that she's in love with the girl. He misreads her again, with perfect tenderness. Folding the panties in thirds, putting them back, and pushing Vee's drawer shut was a lovely, quiet ending.
 
-GATE 42 — The Outlier
+Gripes: the first scene runs long on Vee-in-class retelling, and the narration spells out "she had carried it for two days, waiting to share it with him." I got it. Also Vee is only in secondhand, and it's still no one saying the true thing aloud. But this is the payoff chapter, and it's good.
+
+GATE 41 — Four
 DECISION: CONTINUE
-CAPTURE: 6
-NEXT: 7
-HEAT: 0
-ROMANCE: 0
-ALMOST-STOPPED: none. The nearest was the opening lecture-hall stretch: "He talked about it in the voice he used for everything, rote, clicking the slide forward and then back..."
-WHY: Randi going still at her own father's name on the outlier, and Vee quietly keeping it from her, is a sharp new crack in the face. Cassie finally gets a scene where she's right. It's heat-free and the outlier theme is spelled out again, so I need the triangle back soon.
+CAPTURE: 9
+NEXT: 9
+HEAT: 3
+ROMANCE: 2
+ALMOST-STOPPED: none. The nearest was the opening class-retelling stretch: "She put her hands down in her lap like she was hiding something, and she went the most beautiful color."
+WHY: Finally Randi and Pace together, and the "it's work" lie with her body calling it, plus the wordless crying with the green panties, are the best, saddest beats in ages. He keeps misreading her with love.
 
 LEDGER
-+ SUSPICION: Randi's father, the MIRA loans and the "cheating bastards" mean the money behind her is dirty, and the Kentucky-and-polish persona is hiding a family scandal as well as the accent.
-+ LOVE: Vee giving Randi the write-up to hold and never saying the name. She's keeping a secret out of kindness.
-+ LOVE: Cassie's "My dad got laid off in 2020," flat as a fact, and finally being right in front of Randi.
-+ FEAR: Vee now holds a piece of Randi's real life that Randi doesn't know she has, and it will come out wrong, because Vee reads it as kindness and Randi would read it as being seen.
-+ GRUDGE: The outlier lecture and closing line explain the theme a third time. The book keeps pointing at its own metaphor.
-~ F32.3 SHIFTED: Cassie and Vee are sitting side by side as project partners, warm, so the drift is paused again.
+~ G40.4 RESOLVED: Randi and Pace finally share a scene, and it was worth the wait.
+~ W37.5 ANSWERED: Randi came to the house. Neither named the kiss outright, though both are holding it.
+~ W35.4 ANSWERED: Randi at Pace's house after brunch is finally on the page, with her retelling the kiss.
+~ S37.3 CONFIRMED: Pace let Randi tell him the kiss as news while he already knew, and she still doesn't know he knows.
+~ F30.4 SHIFTED: Randi now carries Vee's shape into Pace's bed, but she still has no idea he saw Vee's face.
++ LOVE: "It's work" and "Oh, but I'm doing the work," her body outing her lie, and "God, I want her."
++ LOVE: Randi crying on his chest with the green panties in her fist, and "It's hormones."
++ FEAR: Pace reads her grief as being about his keeping Vee's panties, so he'll keep misreading it until it breaks.
++ SUSPICION: Randi's "twenty-one and she found out a person can sleep" and "you see me, I feel real" mean she's closer to confessing, and the next push will break her.
++ WAITING: The first real three-way, or the moment one of them says the true thing out loud.

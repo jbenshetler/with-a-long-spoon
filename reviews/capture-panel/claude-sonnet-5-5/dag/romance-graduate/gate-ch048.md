@@ -1,33 +1,29 @@
-*capture-dag-v3-grounded · gate ch048 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 4d34092e7e04 · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch046 · history ch001..ch046 · ledger no seed f6b961331bbb · 2026-12-14*
+*capture-dag-v3-grounded · gate ch048 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha ec332a5dd4db · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch045 · history ch001..ch045 · ledger no seed 2842911e0cf3 · 2026-12-14*
 
 REACTION
 
-There it is. Vee finally says it to his face, in his doorway, and I felt my chest drop. Chapter 45 and 46 were her circling it in the dark. This one makes her walk in and ask. I'm relieved the book stopped stalling.
+Okay, that's the first chapter in a while that made my chest actually drop. Short, quiet, and it works. It's the book finally cashing the "wait" from chapters 44 and 45.
 
-"Believe what I do" is the jacket line, and hearing it in his mouth hurt. The worst part is how reasonable he is. "Do any of your friends have a relationship you'd rather have than this one?" is a real answer, and it's also a dodge. She sees both and hates that he made the true thing pull against the point. "Words are cheap," and "you still won't spend them on me." That one is the best line she's had.
+The first scene is all in what she doesn't say. Pace sends "Short ribs tonight. They'll be ready whenever you are," and he is offering. She turns it down with a finals lie, and he answers "Of course. Study hard. I'll be here." He won't fight, and she told us in 43 that she wanted him to. Now she's testing it for real, and she hasn't even said that's what she's doing. Randi's cancellation lands at the same moment, so Vee loses both in one evening. Wednesday, January, and "last Saturday had been the last one." I felt that. It's the first time the book has pulled both of them away from her at once, and it feels earned. Randi's 😭 and "gorgeous" are painful if you know what Randi is carrying about MIRA and Pace.
 
-Her speech about the warm house, the care, "like my body comes with me attached," is lovely and ugly in the right proportion. I loved that she wouldn't take the escape hatch of "I'm not complaining."
+The 2:40 a.m. scene is the best part. The shirt over her own shirt, then the shirt on bare, then "the heat in the shirt was her own, given back." That's a perfect small insight, and it kills the thing I loved in 43. Last time the flannel was proof of him. Now it's her own warmth. She takes it off and lies in the cold, and the shirt is left "in a heap where a dropped thing lands." That's a real image, and it doesn't need explaining. I did feel the narration restate the no-name thing again ("not the big one and not the small one"). That's the fourth chapter running, and I got it.
 
-The dramatic irony is brutal. I know why he can't say it. He's got Randi, the secret, and the fact that any name he gave Vee would be a lie. The chapter never leans on that, and I'm grateful. His arms folding and the cold going out of him when he sees her cry is the best small beat. He reaches with his hand again, and she sees "not the hand in place of the word." She's learned his whole language and she's refusing it. That's growth.
+The skip from Dec 11 to 17 is nice. A week of nothing, and I'm braced. The heat is zero, and I'm okay with it only because it's short and it turns the screw. My patience for Vee alone and wanting a name is nearly spent, though. I want the break. She's pulled back, Randi is gone until January, and Pace now has an empty house. Surely he will do something. Or Randi will, or Vee will show up unannounced and find something. Where's the collision?
 
-Gripes: the opening drive-up is long. The heat and the porch and the "warm house" catalogue repeat what the last three chapters said. It's also an eleven-minute argument that I've basically read twice. But the walk-out finally breaks the pattern, and I'm racing.
-
-I want him to chase her. I'm afraid he stays.
-
-GATE 47 — Believe Me
+GATE 46 — Bare
 DECISION: CONTINUE
-CAPTURE: 8
-NEXT: 9
+CAPTURE: 7
+NEXT: 8
 HEAT: 0
-ROMANCE: 3
-ALMOST-STOPPED: none. The nearest was the long drive-up and warm-house stretch: "He would have brought the heat up hours ago."
-WHY: Vee finally asks to his face, and "Believe what I do" meets "Words are cheap, and you still won't spend them on me." She walks out instead of settling for the hand. It's heat-free and the premise is on its fifth lap, but the break has me racing.
+ROMANCE: 2
+ALMOST-STOPPED: none. The nearest was the repeated no-name line: "there was no name in her for it, not the big one and not the small one, only every breath of him now"
+WHY: "The heat in the shirt was her own, given back" is a sharp turn on the flannel I loved in ch 43, and her pulling away from Pace and Randi at once finally moves things. It's heat-free and the no-name beat is on its fourth lap, so I need the break soon.
 
 LEDGER
-+ LOVE: "Words are cheap, and you still won't spend them on me." Vee turning his own language back on him and refusing the hand in place of the word.
-+ FEAR: Pace stays silent after she walks out, saying "I'll be here" a third time, and Vee leaves for January with the break unrepaired.
-+ SUSPICION: Pace can't name her because any name would expose Randi, so the silence is cover as much as principle.
-~ F44.3 DEEPENED: She stopped counting and asked outright, and got "believe what I do."
-~ W46.2 ANSWERED: Pace said nothing and reached with his hand instead of fighting for her; she left.
-~ S46.4 CONFIRMED: He failed the test again, and she walked out rather than accept it.
-~ G45.4 RESOLVED: The no-name beat finally becomes a scene instead of a lap, so I'll stop grumbling.
++ LOVE: "The heat in the shirt was her own, given back." The flannel I loved in 43 turns on her, and the shirt dropped in a heap is the best image here.
++ WAITING: What Pace does with a Vee who pulled away, and whether he fights for her or says "I'll be here" a third time.
++ WAITING: Randi flying out Wednesday, so January. I want to know what she does with MIRA and the green panties in the break.
++ SUSPICION: Vee skipping the weekend is a test of whether he'll fight, and he failed it again with "Of course."
+~ F44.3 DEEPENED: She's now pulling away instead of asking, and the not-saying is compounding toward a break.
+~ F45.3 DEEPENED: The counting has turned into a retreat. Two weekends are cancelled and the flannel no longer comforts.
+~ G45.4 DEEPENED: Fourth chapter running on "no name," and this one restates it twice more.

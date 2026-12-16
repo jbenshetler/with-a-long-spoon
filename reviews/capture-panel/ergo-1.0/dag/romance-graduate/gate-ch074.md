@@ -1,47 +1,66 @@
-*capture-dag-v3-grounded · gate ch074 · ergo-1.0 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha c1b81b8d9103 · dated · memory grounded: facts ck-ch070@consensus (audited, 11 non-fact sentence(s) dropped, 3 trimmed) (stale) · history ch001..ch070 · ledger no seed e809b643202d · 2026-12-08*
+*capture-dag-v3-grounded · gate ch074 · ergo-1.0 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 48e03b2ce0f8 · dated · memory grounded: facts ck-ch060@consensus (audited, 6 non-fact sentence(s) dropped, 0 trimmed) (stale) + raw ch061..ch069 · history ch001..ch069 · ledger no seed 6306467f4e45 · 2026-12-08*
 
-REACTION — Oh, I am in trouble. I asked for Randi’s head and got Pace’s whole religion instead, and for long stretches I did not care.
+REACTION — Oh, this was filthy, and then it went straight for the saddest place in Vee and pressed.
 
-The thermos nearly undid me before the key did. He stood in a kitchen she wasn’t in and thought about what would please her. Then he takes her freezing hands and puts them against his bare chest without making her apologize for being cold. That is the best of him: nothing about her has to become warmer, easier, or less needy before he will hold it. And the key is real. I refuse to file it under another beautiful object standing in for an answer. It is access. It is future. It is a place he says he has never given anyone.
+She puts the skirt back. She buttons herself to the collarbone, puts on the pearls, keeps her hips out of the hello hug — and calls the whole project *don’t be a sex pervert*. That got me before anything explicit happened. She has dressed for Randi’s eyes for months; now being seen by her feels like evidence that must be suppressed. “In all the brunches since October she had never once dressed for Randi to see less of her” is such a lonely sentence. She thinks she is dressing for brunch. She is dressing for a trial.
 
-But she hears *house* and waits for *home*. The larger word rises, and she makes it sit back down. I felt that old wish stand up with her, and I felt exactly how practiced she has become at putting it away. A key can open his door. It cannot tell her where Randi lives in his life. And that oyster-pale silk under the key made my scalp prickle. She almost remembers it against her skin. I remember.
+Then Randi gets her laughing within five minutes, and Vee’s relief — *I can do this and not be a weirdo* — nearly broke my heart because of course she can’t, not on those terms. Randi’s ridiculous foot-fetish story is funny and safe and gets Vee’s own toes curling inside her boots. By the time they reach Friday, Randi has a foot in Vee’s lap and Vee is holding it there, telling her everything. The whole booth becomes that thing they do so well: intimacy arriving disguised as girl talk, with neither of them having to name who is touching whom.
 
-The mirror scene was almost too much. Somewhere around the little toe I thought, *darling, I have understood for several counties that you adore her.* Then he got to the exact things she hides — the spill, the wet, her body answering before she can agree to it — and I stopped being impatient. “The spill is the part I want most” is filth and mercy in one sentence. He does not tell her the shame is ridiculous. He stands there in the light and wants the evidence.
+And Vee tells it beautifully. The walnut, the parsley, the grapevine, the cantaloupes, half a melon across Pace’s face — she isn’t merely reporting a scene. She is giving Randi the experience of being let inside it. “Into me” costs her something; Randi’s soft breath and that poured-out *luscious* are the answer. I was right there with them.
 
-And just when it risks becoming an anatomy final, he says it is her laugh, her quick mind, the way she walks into frightening things. He sees the person. That is why the blindfold made me ache instead of only making me feral: she cannot check his face and manage what she finds there. She has to stand inside being described. That little shadow when *she* describes *him* did not disappear for me just because he made it disappear for her, either.
+Then Randi says, “I wish I could have seen it,” and I felt the old machinery engage.
 
-“Go ahead” was excruciating. She had asked for relief with his hands in mind, and he made her discover a different sentence without helping her say it. I do not entirely trust how beautifully that worked. Waiting until reaching for herself costs less than standing there is pressure, however gently he applies it. But when her hand finally moves, the scene does not remain his. She finds her own weight, her own heat, a roughness he is too reverent to give her. The self-spanking producing nothing but a flat little pat nearly made me laugh with her. Some of what he gives her requires him. Some of what she has requires only her. I love that both things get to be true.
+The photograph pressure nearly lost me. Vee has one erotic thing that belongs entirely to her, and within seconds Randi has her hand out, telling her she can’t tease a picture and then withhold it. Worse, Vee supplies the argument herself: if she keeps it private, that means she has made Randi into somebody it would *mean* something to show. A friend would just hand it over. Darling, no. A friend can also let you keep the lock on the door. Randi knows exactly how to make privacy look like shame and access look like trust.
 
-The shame and the wet arriving together, being watched making her want more rather than less, felt horribly exact. Then came that dark curtain of hair.
+But I can’t turn it into simple theft, because Vee also wants her to see. Her face burns; she goes wet; the pride comes up hard enough to hurt. She wants Randi to know how far gone she was, how much of her there was, how magnificent she looked. Both things are true: she is pressured, and she is choosing to be known. Randi taking the phone by closing her fingers over Vee’s is one of the most exposing gestures in the chapter.
 
-I sat straight up.
+“I’d hang that over my bed.”
 
-For one held breath Randi is there. Vee turns so fast she can almost call it nothing, says *you*, and comes apart on the word. Pace hears devotion. I heard the edit. It was scorching and sad and completely believable. She is not becoming more honest just because she is becoming less hidden.
+There it is. Not *Pace is lucky*. Not *what a cute little art project*. Randi looks directly at the most explicit image Vee has ever made of herself and answers without putting him between them. Low, hoarse, *Miss November* — and then glassy-eyed and silent when Vee comes back. I don’t know yet whether that sadness is desire, jealousy, grief over what Pace gets to have, recognition of what Vee just did in the bathroom, or all of it. Randi returning the phone matters. So does the fact that she is still holding it, screen lit, when Vee rounds the partition.
 
-And I did not like how easily that last yes came. He asks for future reports while she is already reaching for him again, and the book itself calls the answer small and barely attended. Perhaps he only wants to feel close. Perhaps it will be lovely. But a standing report is not nothing, especially when she has just cut Randi out of the first one. If he turns it into proof that she wants everything, or carries it back to Randi, I will be incandescent.
+The gesso conversation is where the chapter stopped being only hot for me. Vee finally gets near the real question — not whether her body is disgusting, but whether her *no* still means what it meant. Randi doesn’t laugh and doesn’t improve her. She says, “If it doesn’t mean no anymore, beautiful, maybe you should tell him.” That is a real door opening. It also sends Vee back toward Pace while Randi sits across from her with the picture.
 
-That was the first moment I felt my thumb hover — not because the heat had failed, but because the afterglow had grown another trapdoor.
+And Vee’s imagination immediately produces a hand that might be his and might be Randi’s.
 
-Now I need Randi’s head more than ever. I also need Vee to stop treating her own accuracy like bad manners. At 1 a.m. I would text somebody: *He gave her a KEY, made her come in daylight with her own hand, she thought of Randi and said YOU, and then asked for a subscription. I am unwell.*
+The bathroom is the payoff I have been circling for chapters, and it is not a conversion scene. Nobody makes Vee taste anything. She still cannot close that last distance, even inside her own head. What changes is whose face arrives in the space instead. Pace wipes his mouth; Randi does not. That perfect berry mouth comes up wet with her, lipstick gone soft, and does not apologize or turn away. Vee comes so hard her knees go. It is Randi’s mouth, Randi’s eyes, Randi’s specific face — not a woman-shaped idea, not Pace’s enthusiasm, not a show for Harrison.
 
-GATE 71 — Grace
+Then she washes her hands twice and tries to put herself back together with a paper towel.
+
+That may be the part I carry longest. She can know exactly what just happened in her head and still go looking in the mirror for the mysterious mark Randi must be reading, as if the desire were a smudge somebody else could identify. She nearly looks like a girl who merely went to the ladies’ room. Nearly. Randi’s delayed smile and dark, glassy eyes undo all that careful repair without either of them saying a word.
+
+And then the parking lot.
+
+Vee gives her the closed mouth. She withdraws before the second press. She produces “Nothing’s wrong. I had a lovely time,” which is such an obvious little lie that Randi does the only thing guaranteed to make it worse: she takes Vee’s face in both hands and says, “Let me say goodbye right.”
+
+No Harrison. No dance floor. No joke available. Just Randi beginning again from the beginning, attending to every press, taking her time — and Vee going soft, catching fistfuls of Randi’s coat, holding on. Randi’s breath is not quite steady afterward. Vee decides she must have been worried and is glad she could reassure her.
+
+Oh, honey.
+
+That is the whole tragedy in one interpretation. Randi finally kisses her like she means it, and Vee turns it into successful friendship maintenance. Then she sits in the cold car and reaches for *boyfriend*, *sex brain*, and “Starting now.” She has just come apart to Randi’s face and been kissed senseless in a parking lot, and her conclusion is that she needs better security. I am furious, aching, and completely unable to stop.
+
+I would text somebody at 1 a.m.: *Randi said she’d hang it over her bed, looked like she was about to cry, and then kissed her goodbye like goodbye was a whole language. Vee is still calling it her sex brain. I need Randi’s head or I’m going to start chewing the upholstery.*
+
+GATE 70 — Gesso
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
 HEAT: 3
 ROMANCE: 3
-ALMOST-STOPPED: “the word came out of her easy and breathy and barely attended at all, the way you say yes to something small.”
-WHY: I was inside this for every warm, humiliating, gorgeous minute: the key is real, Vee’s own appetite is real, and so is the pressure Pace builds around both. Randi walking through that “you” and the barely attended reporting yes put a hook straight through the afterglow; I need the next chapter now.
+ALMOST-STOPPED: “Gorgeous. Come on. You can’t tease a photo and then not show it.”
+WHY: Randi turning Vee’s privacy into proof that she has sexualized the friendship nearly made me put the book down. But Vee’s wish to be known is real too, and the bathroom fantasy finally gives her desire Randi’s unmistakable face; that unhurried goodbye then changes the bond again. Vee answering all of it with “Starting now” has me feral for Randi’s account.
 
 LEDGER
-+ FEAR: That barely attended “yes” becomes a standing report Vee thinks she owes, and she keeps editing Randi out until Pace mistakes the account for the whole truth.
-+ GRUDGE: Pace can make exposure feel like worship and still leave Vee alone in the dark until reaching for herself costs less than standing there; then he takes an easy yes on top of it.
-+ WAITING: For “you” to come back — Vee admitting who she saw first, or one of those promised reports making the edit impossible to maintain.
-~ L24.1 DEEPENED: The key, her cold hands against his chest, and “gusto, tenderness, nerve” made me love him more. He sees the woman, not only the body he has arranged.
-~ G1.2 SHIFTED: He loses the thread and says her body is not the point, but he still builds the field and treats what she does inside it as proof. The sight is real; so is the stagecraft.
-~ W20.1 DEEPENED: Oyster-pale silk is back under the key and Vee almost remembers it against her skin. I want to know whether it is the dress lining and what Pace thinks he is carrying forward.
-~ W35.2 SHIFTED: A key is a substantial answer to what she is, but “home” and the larger word still go unsaid while Vee talks herself into letting them go.
-~ W48.2 SHIFTED: This is an unforced, future-facing move into his house. It still does not include Randi, or room for Vee’s informed anger and no.
-~ F42.1 DEEPENED: The old wish rises twice and gets put down twice; then Randi’s image gets the same treatment. The pile is not gone, just better furnished.
-~ W34.2 DEEPENED: Vee now acts on her wanting in full view, but the first face she sees is the one she turns from fastest. “You” is an orgasm and an evasion.
-~ F70.2 DEEPENED: “Starting now” has already become a half-second edit: Randi’s mouth appears, and Vee calls the whole thing Pace before she has to feel it.
+~ L1.1 DEEPENED: Randi can look at Vee’s most explicit image and answer without hiding behind Pace, then kiss her with nothing joking anywhere in it. The glassy sadness and the returning smile keep the wanting and the mask in the same body.
+~ L3.1 DEEPENED: Vee tells, shows, comes to Randi’s face, and melts into the goodbye — then calls the whole thing her sex brain. Her appetite and her self-erasure are both getting stronger.
+~ S37.1 DEEPENED: “I wish I could have seen it,” the open hand, and “you can’t tease a photo” are clean-hands direction: Vee talks herself into supplying the picture while Randi never has to call it a demand.
+~ F42.1 DEEPENED: The dish rack, her own stopped fingers, salt and lime, and the one color that came without a kiss all line up. Vee insists they are separate things while her body connects every one.
+~ W34.2 SHIFTED: Vee’s fantasy now chooses Randi specifically and completely, and she answers the parking-lot kiss with her whole body. The spoken “I want you” is still nowhere.
+~ W51.2 SHIFTED: Randi moves the question from why Pace likes it to whether Vee’s no has changed. Vee still gets no answer out loud, and the imagined hand stops belonging clearly to either of them.
+~ W57.2 SHIFTED: “I’d hang that over my bed” is Randi answering Vee’s body without Pace between them for one unguarded second. She still does not explain “I do” or what she wants.
+~ S64.1 CONFIRMED: Randi’s response to the still life is not safely best-friend-shaped, and Vee’s fantasy supplies exactly the dangerous continuation she could not imagine in Pace’s bed.
+~ W64.2 ANSWERED: Vee tells Friday whole and shows Randi the photograph; the phone comes back, but privacy has become the price of proving Randi is still “just” her friend.
+~ F65.1 DEEPENED: “Show” has become “sex brain,” and now Vee is promising to start controlling it. She is making her own wanting the dangerous part while Randi’s kiss goes unexamined.
+~ W67.2 SHIFTED: Brunch brought the photograph, the bathroom, and a goodbye neither can call ordinary — but Vee never asks what Randi meant, and Saturday ends with another vow instead of a question.
++ SUSPICION: Randi’s glassy sadness is want and loss together, and “Let me say goodbye right” was an answer to the photograph and the booth, not a return to their old ritual.
++ FEAR: Vee’s “Starting now” will become avoidance, and Randi — already unable to survive another “Not my thing” — will read that avoidance as rejection and put the mask back on.
++ WAITING: Randi’s account of the booth and the parking lot: what she saw in the photograph, why her eyes were wet, and what she meant by goodbye “right.”

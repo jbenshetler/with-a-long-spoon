@@ -1,38 +1,41 @@
-*capture-dag-v3-grounded · gate ch053 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha e790cf65f074 · dated · memory grounded: facts ck-ch050@consensus (audited, 4 non-fact sentence(s) dropped, 0 trimmed) + raw ch051..ch051 · history ch001..ch051 · ledger no seed d4028202d5ea · 2026-12-14*
+*capture-dag-v3-grounded · gate ch053 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha a500cae5480a · dated · memory grounded: facts ck-ch050@consensus (audited, 4 non-fact sentence(s) dropped, 0 trimmed) · history ch001..ch050 · ledger no seed 9d0e281ff540 · 2026-12-14*
 
 REACTION
 
-I am sitting here with my heart in my throat, oscillating violently between wanting to scream in absolute romantic ecstasy and wanting to cover my face in sheer, agonizing dread.
+I am pacing around my room. I have full-body chills, my heart is hammering against my ribs, and I feel like I just watched three different high-voltage wires snap and hit standing water at the exact same second.
 
-First of all, the sheer physical and erotic audacity of Vee’s preparation and drive. That entire sequence in the dorm room—realizing she had dressed in reverse, putting the ridiculous strappy stilettos on first, standing in front of the closet mirror looking at her own naked abundance—was a masterpiece of self-reclamation. For four months, her sexual awakening has been carefully nurtured, paced, or provoked by someone else’s hands: Pace measuring her waist on the riser, Randi planting explicit stories across brunch tables. But here, Vee takes the machinery into her own hands. Watching her bring herself right to the edge, making the conscious, agonizing choice to stop and carry that unspent, vibrating charge out into the freezing night as a deliberate offering? That wasn't submissive deference; that was pure, breathtaking sexual agency.
+First of all: Vee coming off that red-eye, utterly hollowed out, walking straight past her own empty dorm room and right into the sorority house. The sheer psychological momentum of that choice is staggering. When her world collapses, her compass doesn't point to home, it doesn't point to Cassie, and it can't point to Pace—it points directly to the velvet web Randi built for her.
 
-And then the comedy and terror of the drive! Running into Kayla with the laundry basket—dying by inches while listening to a report on clean socks while literally bare under an overcoat—was hilarious, grounded, and so painfully real. Followed immediately by the heart-stopping panic of the police cruiser on the county road while she’s driving one-handed! The sheer sensory detail of the damp stain left behind on the pale coat lining, the fact that she left her purse behind on her desk—it gave the entire mission this desperate, wild, runaway momentum.
+And Randi's performance upstairs on that bed! My god, it was dazzling and terrifying. The way Randi clinically dismantles Vee’s panic—holding her, pushing her hair back, taking the imaginary blonde away from her, and walking her step-by-step through Pace’s interiority with terrifying accuracy. She knows Pace is hiding behind a wall because he's terrified, because she knows Pace. But then the solution she scripts: *“Words are the whole war. You just show up already being the answer.”*
 
-And then she gets to his porch.
+Randi literally hands her the long coat idea, feeds her the exact phrase, walks her right through her evangelical modesty shame, and hands her the strappy black stiletto armor. It is the absolute pinnacle of their twisted dynamic: Randi styling the woman she is secretly, desperately in love with to go throw herself bare onto the man they share, purely because Randi cannot stand to see Vee crying. She orchestrates her own heartbreak and calls it sisterhood.
 
-When she swung that coat open in the freezing dark, and the immovable, hyper-rational man simply ceased to function... god, my breath caught. The look on his face—the starving man and the forgiven man all at once—was everything. Pace didn't offer a single lecture. He didn't build a philosophical bridge. He just dropped straight to the cold deck boards and gave her his mouth. The contrast of the biting January wind against her wet, shivering nipples while he took her from below on his knees was scorching, filthy, and profoundly desperate. The sheer gracelessness of their reunion—the front door literally banging open in the wind, his jeans tangled around his thighs, the couch because they couldn't even make the bed—was the absolute truth of who they are when the neat masks are stripped away.
+And then—THE FOYER.
 
-And the pancakes at midnight! The comfort, the aftercare, demanding she leave those absurd heels on while wrapped in a blanket, and then going down on one knee by her chair with his voice cracking: *"I'm sorry. I never meant to hurt you. I missed you so much."* That confession felt so earned after his breakdown in chapter 50. In that moment, sitting with her mouth full of warm syrup and a proud man weeping into her lap, it feels complete.
+Vee turning around at the door. Putting both hands on Randi’s face. *Initiating* the kiss. Four months of Randi being the predator, the architect, the one leaning in, and suddenly Vee is the one holding on, taking her time, pouring her entire unanchored heart straight into Randi’s mouth under the gaze of fifty years of composites. The erotic charge in that foyer was off the charts, but the emotional charge was suffocating. Vee is finally waking up to her desire for Randi, and she still thinks it's just gratitude!
 
-Which is precisely why I feel sick to my stomach.
+And then Brooke.
 
-Because it *isn't* complete. Randi scripted this entire reconciliation. Randi handed her those heels, Randi told her to show up bare under the coat, and Randi’s core advice was: *don't ask for words, just be the physical answer.* And Vee followed that script to the millimeter! She got her man back, she got his tears, she got his domestic devotion—and she left the front door wide open for the exact same silence to swallow her again later. Pace apologized for hurting her, but he *still didn't name what they are*. He still didn't say the word.
+*Holy shit, Brooke.*
 
-And worse: back on campus, Brooke has put a ticking time bomb on Randi's head. Vee is walking back into the dorm on Sunday night in his baggy sweats and Randi's heels, floating on a cloud of romantic triumph, completely blind to the fact that her best friend is facing social ruin because of them, and that the man who just fed her pancakes spent the autumn sharing his bed with the girl who lent her the shoes. The fall from this high is going to be fatal.
+Every fear I have carried since Chapter 2 just dropped its velvet glove. Brooke standing in the kitchen with that sunny, lethal, sorority-president warmth, delivering an absolute execution. She didn't just notice; she has been logging every single lingering goodbye under those frames. The Lauren Pike warning? The casual, brutal reminder that performing bisexuality for fraternity boys is fine, but being genuinely queer is an eviction notice? The ultimatum delivered with a pat on the arm: *“You've got a position in this house, and you've got her. You need to choose.”*
 
-GATE 52 — Nothing Underneath
+Randi just got handed a direct choice between her entire social existence—her single room, her Standards chair, her pedigree—and Vee. And at this exact moment, Vee is back in her dorm room, resting up to put on Randi’s black heels and Randi’s coat plan to walk naked into Pace’s kitchen.
+
+The stage is set for tonight. Pace is broken and crying over cold chicken, Vee is showing up at his door with nothing under a wool coat, and Brooke just put a countdown on Randi's life. I have never turned a page faster in my life.
+
+GATE 51 — My Friend Randi
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
-HEAT: 3
+HEAT: 2
 ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: The sheer erotic velocity of Vee carrying her unspent desire through the cold to Pace's doorstep, paired with the raw, weeping vulnerability of their reunion, was romance writing at its absolute peak. Knowing the entire reconciliation was scripted by Randi to bypass the commitment talk makes the emotional trap ten times more devastating.
+WHY: The tension reached an absolute fever pitch with Vee finally initiating a deep, lingering kiss with Randi, immediately followed by Brooke dropping her lethal ultimatum. Watching Randi script Vee's naked reconciliation with Pace while her own social standing gets put on the chopping block is god-tier drama.
 
 LEDGER
-+ LOVE: Vee claiming her own body in the mirror and carrying her unspent arousal through the cold as a deliberate, powerful choice
-+ LOVE: Pace breaking his legendary composure to weep beside Vee's chair over midnight pancakes
-+ FEAR: That by accepting Pace's tearful apology without requiring daylight commitment, Vee has permanently surrendered her right to ask for a title
-~ [W50.3] RESOLVED: Pace didn't have to cross the distance to campus; Vee brought the confrontation to his porch, and his stoic defenses broke completely into tears and apology
-~ [W51.3] RESOLVED: Vee arrived on Pace's doorstep in nothing but the wool coat and Randi's black strappy heels, completely shattering his defenses
-~ [L1.1] DEEPENED: Pace cooking homemade pancakes at midnight, demanding the ridiculous heels stay on, and apologizing on his knees cements his domestic devotion as pure, devastating romance
+~ F2.1 CONFIRMED: Brooke officially clocked the true nature of Randi and Vee's lingering kisses and issued a direct ultimatum to choose between Vee and the house
++ FEAR: Randi's terror of social ruin from Brooke's ultimatum will drive her to do something explosive to sabotage Vee and Pace tonight
+~ F49.2 CONFIRMED: Vee immediately ran straight into Randi's arms the moment she hit campus, letting Randi completely orchestrate her next move
++ LOVE: Vee finally crossing the threshold to take Randi's face in both hands and initiate their kiss
++ WAITING: Vee arriving on Pace's doorstep tonight in nothing but the coat and the strappy black heels

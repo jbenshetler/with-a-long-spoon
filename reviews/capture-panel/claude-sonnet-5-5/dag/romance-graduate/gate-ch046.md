@@ -1,30 +1,32 @@
-*capture-dag-v3-grounded · gate ch046 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha e8b2877f6519 · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch045 · history ch001..ch045 · ledger no seed 2842911e0cf3 · 2026-12-15*
+*capture-dag-v3-grounded · gate ch046 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 82fcb0be4c34 · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch044 · history ch001..ch044 · ledger no seed 5b15c62f0802 · 2026-12-14*
 
 REACTION
 
-Oh, this is a palate cleanser, and a deliberate one. She wakes in his bed, he's gone to the gym, she says "men suck," and the book runs straight to Randi and a mall. After the Chili's chapter I understand the instinct. I still notice what she did: she took her hurt about him to the one person who is secretly half of him.
+Okay, this is the one I wanted. Vee finally says something out loud, too loud, in the dark, and it's ugly and true. "I'd just like to know if we'll ever be seen in public again." That's the question under all of Randi's brunches, and Vee puts it to the one person who can't answer it. I winced at "if we're just sex," because she's half right and wrong about the half that matters.
 
-The best thing is the car song. It's "Baby, It's Cold Outside," and Randi's reading of it is the whole book in miniature: "He never has to say it, honey. If he said it, she'd have to answer him." That's Pace's silence, and Vee laughs and doesn't hear it. I heard it. Randi is explaining her own man's withholding as seduction, and Vee takes it as a joke about a song. It was delicious and a little cruel.
+The Chili's scene is the best thing here, and the book is smart to run it from inside her misreading. I know what she can't: the television above her head, his eyes sliding up, the fork squared to the table edge, the flicker of irritation he hides. That isn't coldness. It's noise and sensory overload, and he tells her so, "I listen as hard as I know how and I still can't hear you." She reads it as shame at being seen with her. It's the jacket premise as a lovely, awful misunderstanding, and he answers with "I'm listening now" instead of the word. Her taking it as nearly enough, and calling it forgiveness, made my chest hurt.
 
-The mall is pure charm, and I don't resent it. Antlers, foam noses, Santa's lap, the Yorkie woman asking "Do you live together?" and Randi saying "We're not roommates." That line is the chapter. The date-couple frame has been sitting on these two for pages, and strangers read it instantly. This is also the public outing Vee asked Pace for, and she's getting it from Randi. That's the sharpest irony in the book. They're seen in public, together, being a couple, and Vee doesn't know she's getting it from the wrong person.
+The nachos are good. "To food what a billboard is to a painting." She's been ruined for her old life, and she says it to herself as a grudge: "He had ruined it for her."
 
-The heat is a real simmer. The sweater that's too small, "Everybody's going to want to pet the reindeer," her nipples answering, the green tights Randi picks for her hair. Then Santa's reaction under Vee's thigh. That's funny, but Randi's leg up and her look at Vee's face is the charge. The curb kiss is the turn: Vee stood waiting on it, and the kiss got longer again. Then she thinks of his bed and gets wet, and the book doesn't say whose heat it was. Vee doesn't ask.
+The sex is hot and has a new turn. She wants him rough and he's careful, then he breaks, and she has "the control she'd been begging him to lose." But the ending is the point: she lies awake, marked all over, and she doesn't have a name. "He'd given her all of it and not the name." I'm sick about it.
 
-Gripes: the shopping wind-up is long, and it's the third soft chapter in a row. Randi keeps paying for things, and the price-tag tuck-in is the leash again. Also no Pace and no payoff for Chili's. "I'll tell you when you're ready" also tells me what Randi thinks she's doing.
+Gripes: it's the third chapter in a row of Vee wondering about the name. I've now had this beat in 43, 44 and 45, and the narration says it twice more here (the "belonged to him, but did he belong to her" stretch). I got it. Pace has also withheld again, the fourth or fifth time. Randi, MIRA and the photo are all still offstage, and my patience is thinning. The heat saves it.
 
-GATE 46 — Dancer
+GATE 45 — Under the Rug
 DECISION: CONTINUE
 CAPTURE: 7
 NEXT: 7
-HEAT: 2
-ROMANCE: 2
-ALMOST-STOPPED: none. The nearest was the long sweater-and-hosiery shopping stretch: "Randi went through a tower not reading, touching, and pulled two from near the bottom without unfolding them."
-WHY: "We're not roommates" and Randi's "if he said it, she'd have to answer him" are the best beats, the date Vee wanted from Pace being given to her by Randi. It's charming and simmering, but it's another soft chapter and I'm owed the collision.
+HEAT: 3
+ROMANCE: 3
+ALMOST-STOPPED: none. The nearest was the closing lie-awake paragraph: "She had no name for the best thing in her life, not the big one he wouldn't give her and not the small one she couldn't find."
+WHY: The Chili's misreading, with his overload read as shame, is a sharp, painful use of dramatic irony, and the sex is properly hot. But it's the third "he won't say the name" chapter in a row, and I need Randi and the collision back.
 
 LEDGER
-+ LOVE: "He never has to say it, honey. If he said it, she'd have to answer him." Randi explains Pace's silence through a song, and Vee laughs.
-+ LOVE: "We're not roommates." Strangers read Vee and Randi as a couple at once.
-+ SUSPICION: Vee ran to Randi with her Pace hurt, so Randi is now the place she brings every wound. That could tip Randi into saying something true.
-+ GRUDGE: Randi paying, and tucking the price tag out of sight, is the leash again, and it's a third soft chapter.
-~ F35.2 DEEPENED: Vee stood waiting for the kiss rather than bracing, and the goodbye grew again.
-~ F22.1 DEEPENED: Randi paid for the sweaters and prints and hid the price, so Vee's debt grows.
++ LOVE: Chili's: the TV over her head, his eyes sliding up, the fork squared to the table. Vee reads overload as shame, and I read it as him.
++ LOVE: "I'm listening now." It's the nearest he gets to the word, and it's true.
++ FEAR: Vee has decided "forgiven" is enough for tonight, but she's counting what he hasn't given her, and the count will break something.
++ GRUDGE: Third chapter in a row on "he won't say the name"; the lying-awake paragraphs repeat the beat from 43 and 44.
++ SUSPICION: Pace's sound trouble at loud rooms is why he stays home, not shame, and he hasn't told her. It's another thing he absorbs and withholds.
+~ F44.3 DEEPENED: She finally said the fear aloud, "if we're just sex," and got a reasonable answer instead of the name.
+~ L44.1 DEEPENED: She wanted the name again and got "listening."
+~ F36.4 DEEPENED: He again answers with an act and explains the noise, but not what they are.

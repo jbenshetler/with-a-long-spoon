@@ -1,31 +1,37 @@
-*capture-dag-v3-grounded · gate ch038 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha b9f993750196 · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch037 · history ch001..ch037 · ledger no seed 06ce77af6ee7 · 2026-12-14*
+*capture-dag-v3-grounded · gate ch038 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 34db52c8c677 · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch036 · history ch001..ch036 · ledger no seed a8cf2e26e259 · 2026-12-14*
 
 REACTION
 
-This is a warm, domestic, mostly hot-then-soft chapter, and I read it with my stomach slowly sinking. Every sweet beat has a second reading I can't unsee.
+Oh, this is a Pace chapter that's one long held breath, and I read it with my jaw tight. It's the first time in a while I've been inside his head, and it's worse in there than I guessed. He has known about the kiss for a while. Vee handed it to him at the stove, "Not that kind of French," and he's been carrying it ever since. In his head it isn't a joke. He builds the curb, Randi up on her toes, Vee gone still and then soft, and he stands at a squat rack hard from it. He's turned on by the exact thing that's going to hurt her.
 
-The photo is the big one. He says "Remembering you is a pale thing next to you being here," she offers a picture, and he promises "I'd never share your photograph." Then she sends it. I know what happens to photos in this book: Randi took the last one from his phone. The exact promise is the knife, and she made him say it first. She wanted a promise, and he gave one, and he can't keep it if Randi finds it. Also, he took it on *her* phone, so it lives in her thread. Fine, but she sent it to him, and he's a man with a phone Randi opens. I felt that in my teeth.
+The gym is the best writing here. One plate sits wrong, and three plates leave nowhere else to go. The weight is how he keeps his mind from going where it wants. It's physical and specific, and the "nothing else could find the door" line works without any explaining. It's also quietly damning. He puts his guilt under a bar.
 
-Her reading of the breast-kissing, "They're not about sex for him," then spoiled by his hardness, is funny and tender, and "a girl who had a body, not a body that happened to have a girl attached" is a good line. The sex opening is hot, but quick. I wanted more of the picture-posing. The way he places her and kisses every spot is the best erotic beat, because it's him arranging her and loving every inch, and she finds it beautiful.
+The hinge is the truck ride home. He decides Randi is further along than she's told him, and he works out that she's going there alone. Then he decides he'll be in the room. He'll be the one to put a hand on Vee and slow it down, to watch her face. "You did not tell someone what a gift was." I wanted to throw the book. He calls it care, and I believe he means it, and it's the same thing he did in ch19 when he insisted Vee must "choose every step" while keeping the plan from her. He sees three possible faces for Vee, wanting, hurt, or happy, and he can't make any one hold. That's the most honest he's been, and he still treats her hurt as one of three options.
 
-"I don't go back" is the real moment. His face goes level. She does the right thing and lets it be. The Thanksgiving "This is my home" is a quiet wound. Sheri coming for the holiday, "She's alone," and Vee's small flicker is nice. Everyone has an edge of jealousy except the one who should. Sheri knows about Randi, remember.
+The forged text lands here, which I've waited ten chapters for. He knows he never wrote it. "Vee did not say *tits*." He notices exactly the right wrongness, a somebody else in the hall. And then he doesn't follow it. He uses it. He doesn't ask who wrote it, doesn't check who touched his phone, doesn't wonder what Randi had to do with it. He just rolls it into the fantasy and comes. That's the grudge. I'm furious and I think the book wants me to be. Either he suspects and won't look, or his mind is so loaded with Randi and Vee that the clue is just more fuel.
 
-The drawers are lovely and heartbreaking. She panics that he cleared her mess, and instead he gave her the top drawer and crammed himself into one. It answers her "did he mind?" without a word, in his language. I love him for it. It also settles in me the thing I fear: she builds her whole sense of being loved from acts, and the act that matters, telling her about Randi, he'll never do.
+The heat is high, and it's the three-way finally on the page, even if it's his imagination. Randi kneeling, the buckle, her hand going up under the silk, then the bed, then both of them turning to find him at the foot. It's explicit and it works. The ending, making the bed square with nobody in it, is cold and lonely, and that hit me harder than the climax.
 
-Gripes: a lot of food and wine tasting-note padding, and some narration explaining her interior ("believing him was the brave part"). Randi is nowhere, though Pace's chapter said she arrives, and I'm itching for it.
+Gripes: the sweater description Vee gives him is a lot, and the gym inventory runs long. The fantasy over-explains its own wanting a little. But I was fully in.
 
-GATE 38 — Above Him
+The dread: Randi arrives tonight, and the two of them are each holding something about that kiss.
+
+GATE 37 — Presence
 DECISION: CONTINUE
-CAPTURE: 7
-NEXT: 8
-HEAT: 2
-ROMANCE: 3
-ALMOST-STOPPED: none. The nearest was the wine and lemon-sauce catalogue: "the bright cut of grapefruit and lime, a green thing under it like cut grass."
-WHY: The drawer is the sweetest answer to "did he mind?" and "I'd never share your photograph" is a promise I'm sure will be broken. It's warm and soft, and I'm waiting for Randi to walk in.
+CAPTURE: 9
+NEXT: 10
+HEAT: 3
+ROMANCE: 1
+ALMOST-STOPPED: none. The nearest was the gym-bag inventory at the start: "the knee wraps smeared pale with chalk where his hands had been..."
+WHY: Pace finally gets a head again, and he spots that the "tits" line isn't Vee's and does nothing with it except come. The squat-rack self-punishment and the "I'll be in the room" decision are the best, ugliest beats in a while. Randi tonight has me racing.
 
 LEDGER
-+ FEAR: Vee's nude photo, sent to Pace after his "never share" promise, is going to be found by Randi on his phone.
-+ LOVE: The top drawer cleared for her scrunchies while he crammed himself into one. He answers "did he mind?" without words.
-+ SUSPICION: "I don't go back" about his parents is the same closed door as the scar, and Thanksgiving with Sheri will open some of it.
-+ WAITING: Randi's arrival at Pace's house, which Pace's chapter set for Tuesday and nothing since has shown.
-~ F36.4 DEEPENED: He again says nothing, about the counter, but this time answers it with the drawer, so Vee reads it as love.
++ FEAR: Pace plans to be in the room when Randi first kisses Vee, to watch her face, and means it as care. It will read as a betrayal.
++ GRUDGE: Pace noticed "tits" wasn't Vee's word, and used the forged text for a fantasy instead of asking who wrote it.
++ SUSPICION: Pace knows Randi is hiding the kiss from him, so he's holding something back from her too. Tonight is the first time each knows the other is holding something.
++ LOVE: The squat rack, one plate riding wrong and three plates leaving nowhere to go. His guilt written in his body.
++ WAITING: Randi arriving tonight, and whether Pace says anything about the kiss or the text.
+~ W34.3 DEEPENED: Pace's reaction to the forged line is finally seen. He knows it's not Vee's voice and doesn't act on it.
+~ S34.1 SHIFTED: He sensed a "somebody else" in the hall but went to fantasy, not to the thread or to Randi.
+~ W35.4 SHIFTED: Randi at his house is now set for tonight, and I'm still waiting for it.
+~ F36.4 DEEPENED: Pace's silence about the kiss, the text and the counter is shown from inside, and it's chosen.

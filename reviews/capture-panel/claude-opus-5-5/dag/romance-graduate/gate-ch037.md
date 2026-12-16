@@ -1,4 +1,4 @@
-*capture-dag-v3-grounded · gate ch036 · claude-opus-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 833975fab4c0 · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) (stale) + raw ch031..ch031 · history ch001..ch031 · ledger no seed 9000fe9aa45a · 2026-11-06*
+*capture-dag-v3-grounded · gate ch037 · claude-opus-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 833975fab4c0 · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) (stale) + raw ch031..ch031 · history ch001..ch031 · ledger no seed 9000fe9aa45a · 2026-11-06*
 
 **REACTION**
 

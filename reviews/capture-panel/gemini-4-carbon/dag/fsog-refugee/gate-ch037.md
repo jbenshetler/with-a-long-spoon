@@ -1,4 +1,4 @@
-*capture-dag-v3-grounded · gate ch036 · gemini-4-carbon · fsog-refugee · prompt-sha 17900228a72c · prose-sha 0a371aa0512c · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) (stale) + raw ch031..ch031 · history ch001..ch031 · ledger no seed 7c29e0352657 · 2026-11-11*
+*capture-dag-v3-grounded · gate ch037 · gemini-4-carbon · fsog-refugee · prompt-sha 17900228a72c · prose-sha 0a371aa0512c · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) (stale) + raw ch031..ch031 · history ch001..ch031 · ledger no seed 7c29e0352657 · 2026-11-11*
 
 REACTION
 

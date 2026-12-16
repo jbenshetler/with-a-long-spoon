@@ -1,35 +1,33 @@
-*capture-dag-v3-grounded · gate ch038 · ergo-1.0 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 1542d8929780 · dated · memory grounded: facts ck-ch030@consensus (audited, 3 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch035 · history ch001..ch035 · ledger no seed d3d0da05da8f · 2026-12-08*
+*capture-dag-v3-grounded · gate ch038 · ergo-1.0 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 5d1763c76303 · dated · memory grounded: facts ck-ch030@consensus (audited, 3 non-fact sentence(s) dropped, 1 trimmed) (stale) + raw ch031..ch036 · history ch001..ch036 · ledger no seed fa70d5db41a4 · 2026-12-13*
 
-REACTION — Oh, this got me. The opening is all aftermath and no hurry: his head on her breast, comfort turning into want and back again, and her thought *He’s all mine* is both completely earned and quietly unbearable. For one evening she gets to believe it. I couldn’t, not with Randi still in the story and no agreement that she should disappear.
+Oh, this is hot, and it is the most clearly Pace has ever indicted himself. He strips Vee out of the bed before Randi comes, opens the windows, makes the house smell of nothing. Part of that is real care—he doesn’t want Randi ambushed by another woman’s night still being in the pillow. Part of it is exactly his disease: manage the conditions, avoid the conversation, and call the resulting calm consideration. Then he spends the rest of the chapter proving you can wash sheets without removing anybody.
 
-Then Vee offers him a photograph, and the whole chapter tightens. It is her offer, her condition, her phone, her send. I even loved that he says he likes her exactly as she is and she goes anyway to make the face she wants him to keep. The wrecked woman and the arranged, poppy-mouthed pinup are both hers; neither has to cancel the other. But “Never. I’d never share your photograph” did not soothe me. I have seen what happened to the last photograph she sent him. Pace means it. He also doesn’t know everything I know. Vee believing him is brave, and I believe he is sincere, and neither belief makes that phone safe. Watching the bar reach *Delivered* felt like watching someone draw a bright line around something that can still be taken.
+The gym should have been throat-clearing and wasn’t. The light bar rides wrong; the heavy one seats; under enough weight he can finally keep the voices out—except they are all in there first. Vee’s *yes*, Randi’s *I heard it*, *She’ll remember me.* When he stands at the rack hard and simply lets it be, I believed the size of the wanting. He is not above this. He is not the calm architect watching everybody else move. He is in it up to his neck.
 
-The posing flirts with generic calendar-girl territory until he kisses every place his hands set and then grins over the phone like a boy getting away with something. Then it is entirely them. And what he says he thinks about when he’s alone—her first bite, her face afterward, the whole glorious sprawl of her—means he isn’t only keeping an image of her body. He is keeping her appetite and her pleasure too.
+And then he starts thinking about Vee eating, sleeping like a dropped coat, coming through the door already telling him something, and I am done for. He loves her. He may never say the word, but he wants her whole ordinary aliveness to keep happening in his house. *This house with both of them in it, and nobody leaving* is the most naked line in the chapter. The fantasy gives the same thing away: the turn that got me was not Randi’s hands or the two of them together on his bed. It was both women turning and being glad he was there. He doesn’t only want to watch. He is terrified of being outside the room.
 
-I should have gotten restless during all that lemon grating. I didn’t. The blown-on tastes, the hand held on the counter, the silence that doesn’t need filling: the cooking is the same conversation as the photograph and the bed. This is the ordinary life that makes the secrecy hurt so much. Then “I don’t go back” puts a locked door directly in front of Vee, and she takes her hand off it at once. No pushing, no punishment, no using her body to distract him. I ached for him. I also noticed how carefully she can accommodate somebody else’s silence.
+Which is why *Someone should be* made me so angry. Yes, Vee deserves slowness. Yes, she deserves not to be rushed. No, that does not make Pace the necessary witness and quality control for her first full wanting of a woman. He notices Randi has kept the mouth kiss from him, notices she is further along than she admitted, and his response is not to ask Randi what she wants or tell Vee what he knows. It is to decide he will be there. He has made Randi’s secrecy into permission for his own.
 
-The little flicker over Sheri felt human rather than ominous, and Vee lets it go as soon as she hears “She’s alone.” She doesn’t turn another woman into an enemy just to prove she matters. That is growth I felt in my body, not a lesson the book had to announce.
+The induction photograph got me too. *Exquisite.* *Me too.* All that private sweetness, and then he remembers Halloween and knows—knows—he never wrote *wish I was a dress*. He even knows *tits* is not Vee’s word. And he still does not ask her. He turns it into Vee trying on somebody else’s mouth. Randi’s theft is sitting right there inside one of his most intimate memories, and he will not look directly at it.
 
-And then the drawer. The bottom dropping out of her morning when the scrunchies are gone got me completely—of course she thinks she has finally been too much; of course she starts preparing to learn where a guest’s things go. Then the top drawer: her pins gathered into a dish, her bottles stood upright, empty liner left for more of her. His whole ordered life compressed into the drawer below. No note. He didn’t tell her she was welcome. He changed the furniture of his life so that *here* included her. I actually had to stop reading for a second.
+The fantasy is filthy. Randi on her knees with the little buckle, the lotion, black hair and dark red hair together on his pillows—I felt it. But it never got to be just hot, because he is building it out of Vee’s private photograph and reports she never agreed to supply, and because he has already decided what the real-life scene will mean. *He was not going to tell her. You did not tell someone what a gift was.* He can imagine her hurt and still drive straight toward it. That is where I nearly put the book down: not because he wants two women, but because he thinks surprise is something you do to somebody for her own good.
 
-I don’t want to make the drawer sinister just because I know more than Vee does. It is a real answer, and it answers *Did he mind?* without him reaching for her body. It does not answer *Do you love me?* or *What am I to you?* I don’t want its sweetness used to make those questions smaller. That is the ache of him: the place is real, and so is the missing word.
+Then the dryer buzzes. He goes and makes the bed, fights the fitted sheet, squares every corner, smooths the blanket with nobody in it. After all that heat and longing, the final picture is a perfect empty bed. I laughed, and then it hurt. For a man so determined to be in the room, he ends the chapter alone with a phone, a towel, and a bed made for somebody else. I need tonight. I need Randi to walk into that scentless house, and I need one true sentence spoken before anybody gets touched.
 
-My 1 a.m. text would be: *He gave her the top drawer and I am unwell. Also, if Randi touches that new photograph, I will need a minute.*
-
-GATE 36 — Above Him
+GATE 37 — Presence
 DECISION: CONTINUE
-CAPTURE: 10
-NEXT: 9
-HEAT: 3
-ROMANCE: 3
-ALMOST-STOPPED: none
-WHY: Vee’s photograph is scorching because she sets the condition and sends it herself; the drawer wrecked me because he answers the question she couldn’t ask with an actual place in his life. But that promise put Randi’s old theft right beside the new gift, and his larger silence is still intact.
+CAPTURE: 9
+NEXT: 10
+HEAT: 2
+ROMANCE: 2
+ALMOST-STOPPED: “He was not going to tell her. You did not tell someone what a gift was.”
+WHY: Pace is never more lovable or more dangerous: he wants Vee’s whole ordinary life, wants Randi, and wants not to be left outside either bond—but he still turns that longing into a surprise he gets to supervise. The fantasy is hot; the word “gift” made me furious. I need Randi’s account and one honest sentence tonight.
 
 LEDGER
-+ FEAR: Randi will get hold of Vee’s new nude despite Vee’s explicit “never share” condition; another theft would turn this private gift into retroactive humiliation.
-+ WAITING: Randi’s reaction to the private photograph and Vee’s drawer—whether she can leave one part of Vee’s new life untouched.
-~ S17.1 DEEPENED: The private photograph and the top drawer are more than hoarded details; Pace is building a life with Vee whose terms Randi has not seen and may not be able to enter.
-~ L24.1 DEEPENED: The photograph, the blown-on tastes, and the easy drawer make his care feel specific and future-facing. I love him more, which makes the secrecy worse.
-~ F35.1 SHIFTED: The cluttered-counter fear got a concrete answer: he did not merely tolerate her things, he made room for them. The larger habit of letting his silence stand is still alive.
-~ W35.2 SHIFTED: “Did he mind?” was answered without words and without sex. The spoken “Do you love me?” or “What am I to you?”—and an answer in language—remains ahead.
-~ F8.1 DEEPENED: Discovery now has the explicitly private photograph and the top-drawer home to poison, along with everything Vee believed she was freely giving.
+~ G1.2 DEEPENED: “Someone should be” is the whole problem in three words: he appoints himself Vee’s safeguard and witness, wants the sight for himself, and never considers letting her know and choose the room herself.
+~ W16.1 DEEPENED: He has decided outright not to tell her. The next “gift” may be Vee walking into Randi’s wanting with Pace already present, watching to see which face she makes.
+~ F8.1 DEEPENED: He can imagine hurt as clearly as wanting or happiness and still means to proceed; now the ambush itself could curdle everything he claims to be protecting.
+~ L24.1 DEEPENED: The bread, the dropped-coat sleep, and “nobody leaving” got me. His fantasy only completes when both women turn and want him there; the loneliness makes me love him and fear him more.
+~ F36.1 DEEPENED: He does want a future, not a season, but Vee is still left to read it out of food, beds, and silence while he plans around the questions she has not asked.
+~ S34.1 CONFIRMED: His stillness was recognition: he knows he never wrote the dress line. He still lets “I made you shy” stand and would rather call it a costume than trace the sentence.
+~ W31.3 DEEPENED: Now I also need to know whether Randi wants Pace anywhere near her first move, and whether she knows he has decided to insert himself.

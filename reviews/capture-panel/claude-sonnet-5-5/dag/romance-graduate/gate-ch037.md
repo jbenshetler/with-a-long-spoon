@@ -1,37 +1,32 @@
-*capture-dag-v3-grounded · gate ch037 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 34db52c8c677 · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch036 · history ch001..ch036 · ledger no seed a8cf2e26e259 · 2026-12-14*
+*capture-dag-v3-grounded · gate ch037 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha d9faa5ad3f63 · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch035 · history ch001..ch035 · ledger no seed 9456ca3dea9a · 2026-12-14*
 
-REACTION
+This one is Vee being happy for a whole chapter, and I read it with my shoulders up around my ears. It's the book giving her one last warm stretch before something falls.
 
-Oh, this is a Pace chapter that's one long held breath, and I read it with my jaw tight. It's the first time in a while I've been inside his head, and it's worse in there than I guessed. He has known about the kiss for a while. Vee handed it to him at the stove, "Not that kind of French," and he's been carrying it ever since. In his head it isn't a joke. He builds the curb, Randi up on her toes, Vee gone still and then soft, and he stands at a squat rack hard from it. He's turned on by the exact thing that's going to hurt her.
+The kitchen scene is the best part. She stands at his stove, tells Pace about "a new friend, Randi," and describes the goodbye kiss on the mouth that she calls French. I watched his grin spread and then leave, with "the look she knew from his bed" underneath it. And she reads it as jealous lust, so she goes and kisses him. She's handing him the exact thing he can't answer. He turns the fish and says "You like her." That's all he gets to say. He can't say "I know." He also can't say "that's not French, that's my girlfriend," and he has to stand there being teased about it. Her "Not *that* kind of French" made me wince. This is the closest the book has come to Pace caught inside his own silence, and I wish I had his head for it. I got only the smile and the hand on her breast.
 
-The gym is the best writing here. One plate sits wrong, and three plates leave nowhere else to go. The weight is how he keeps his mind from going where it wants. It's physical and specific, and the "nothing else could find the door" line works without any explaining. It's also quietly damning. He puts his guilt under a bar.
+The counter is the quiet echo of that. She spreads her whole self across his clean counter, he looks, and he says nothing. "He never said." She files it as "had he minded?" I file it as one more thing he isn't saying, next to the "wish I was a dress" text he never answered. I suspect there's a pattern: he absorbs and withholds, and she mistakes it for patience. It's her fear and it's mine, and I'm glad the book let her feel it without cracking it open.
 
-The hinge is the truck ride home. He decides Randi is further along than she's told him, and he works out that she's going there alone. Then he decides he'll be in the room. He'll be the one to put a hand on Vee and slow it down, to watch her face. "You did not tell someone what a gift was." I wanted to throw the book. He calls it care, and I believe he means it, and it's the same thing he did in ch19 when he insisted Vee must "choose every step" while keeping the plan from her. He sees three possible faces for Vee, wanting, hurt, or happy, and he can't make any one hold. That's the most honest he's been, and he still treats her hurt as one of three options.
+Her whispering "Peter" to his sleeping back is the line I'm carrying. She loves him, he hasn't said it, and she's decided she can live on what he does instead of what he says. That is exactly the jacket's premise, and she's wrong in a way I can see and she can't. It's tender and I don't like it.
 
-The forged text lands here, which I've waited ten chapters for. He knows he never wrote it. "Vee did not say *tits*." He notices exactly the right wrongness, a somebody else in the hall. And then he doesn't follow it. He uses it. He doesn't ask who wrote it, doesn't check who touched his phone, doesn't wonder what Randi had to do with it. He just rolls it into the fantasy and comes. That's the grudge. I'm furious and I think the book wants me to be. Either he suspects and won't look, or his mind is so loaded with Randi and Vee that the clue is just more fuel.
+Cassie coming back is a relief. "You're doing the streetlight thing again." The window is open its two inches, and the fight with Cassie seems mended without anyone saying so. Then "You don't come home school nights," and "Do you love him?" Vee answers "maybe," and the swim scene turns that into her real question: is he that good, or did she build him out of wanting? She's got four strokes of doubt before the wall comes. It's good, quiet writing, and it's the first time she's doubted him. The pool prose is lovely, though it runs long.
 
-The heat is high, and it's the three-way finally on the page, even if it's his imagination. Randi kneeling, the buckle, her hand going up under the silk, then the bed, then both of them turning to find him at the foot. It's explicit and it works. The ending, making the bed square with nobody in it, is cold and lonely, and that hit me harder than the climax.
+The heat is mostly recalled. The doorway lift, the "he never goes straight at his own finish" paragraph, and the burn from the tomato are all warm, but it's a simmer. There's no Randi in the room, and I miss her. This is the third soft chapter in a row. I'm patient because it's loaded, but I notice I'm waiting for the other shoe. The bras that no longer fit are a small, good detail, because Vee is eating and being fed and growing into herself.
 
-Gripes: the sweater description Vee gives him is a lot, and the gym inventory runs long. The fantasy over-explains its own wanting a little. But I was fully in.
-
-The dread: Randi arrives tonight, and the two of them are each holding something about that kiss.
-
-GATE 37 — Presence
+GATE 36 — Not in Your Bed
 DECISION: CONTINUE
-CAPTURE: 9
-NEXT: 10
-HEAT: 3
-ROMANCE: 1
-ALMOST-STOPPED: none. The nearest was the gym-bag inventory at the start: "the knee wraps smeared pale with chalk where his hands had been..."
-WHY: Pace finally gets a head again, and he spots that the "tits" line isn't Vee's and does nothing with it except come. The squat-rack self-punishment and the "I'll be in the room" decision are the best, ugliest beats in a while. Randi tonight has me racing.
+CAPTURE: 7
+NEXT: 8
+HEAT: 2
+ROMANCE: 3
+ALMOST-STOPPED: none. The nearest was the pool stretch: "She never had to decide what to swim, any more than she had ever once decided the second verse of a hymn."
+WHY: Vee describing Randi's "French" kiss to Pace at the stove, with his grin leaving, is the dramatic irony I came for, and "Peter" whispered to his sleeping back is the line I'm carrying. It's a soft, warm run and I'm waiting for Randi and Pace to collide.
 
 LEDGER
-+ FEAR: Pace plans to be in the room when Randi first kisses Vee, to watch her face, and means it as care. It will read as a betrayal.
-+ GRUDGE: Pace noticed "tits" wasn't Vee's word, and used the forged text for a fantasy instead of asking who wrote it.
-+ SUSPICION: Pace knows Randi is hiding the kiss from him, so he's holding something back from her too. Tonight is the first time each knows the other is holding something.
-+ LOVE: The squat rack, one plate riding wrong and three plates leaving nowhere to go. His guilt written in his body.
-+ WAITING: Randi arriving tonight, and whether Pace says anything about the kiss or the text.
-~ W34.3 DEEPENED: Pace's reaction to the forged line is finally seen. He knows it's not Vee's voice and doesn't act on it.
-~ S34.1 SHIFTED: He sensed a "somebody else" in the hall but went to fantasy, not to the thread or to Randi.
-~ W35.4 SHIFTED: Randi at his house is now set for tonight, and I'm still waiting for it.
-~ F36.4 DEEPENED: Pace's silence about the kiss, the text and the counter is shown from inside, and it's chosen.
++ LOVE: Vee telling Pace about Randi's "French" kiss at the stove while his grin leaves. She hands him the secret and he can't say a word.
++ LOVE: "Peter," breathed to his sleeping back. She loves him and he's never said it.
++ LOVE: Cassie's "You're doing the streetlight thing again," and the fight with her quietly mended.
++ FEAR: Pace never says anything, not about the counter, the text, or the kiss. Vee reads it as patience, and it's building toward a blow-up.
++ SUSPICION: Vee's four strokes of "did I build him out of wanting?" means the doubt is starting, and the plan will land on it.
+~ F32.3 SHIFTED: Cassie is back in the room and warm, so the drift is paused, but Vee still doesn't tell her about Randi or the spankings.
+~ W34.3 DEEPENED: Pace has had a week and a half with the forged line and hasn't acted, or hasn't shown it. His reaction is still unseen.
+~ W35.4 SHIFTED: Randi at Pace's house after brunch is still off the page. This chapter shows only Vee telling him about Randi.

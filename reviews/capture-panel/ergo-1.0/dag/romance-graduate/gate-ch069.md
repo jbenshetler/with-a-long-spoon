@@ -1,48 +1,50 @@
-*capture-dag-v3-grounded · gate ch069 · ergo-1.0 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 9cec131a8ee5 · dated · memory grounded: facts ck-ch060@consensus (audited, 6 non-fact sentence(s) dropped, 0 trimmed) (stale) + raw ch061..ch065 · history ch001..ch065 · ledger no seed a886f75f09bf · 2026-12-08*
+*capture-dag-v3-grounded · gate ch069 · ergo-1.0 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha b9b68adefc11 · dated · memory grounded: facts ck-ch060@consensus (audited, 6 non-fact sentence(s) dropped, 0 trimmed) (stale) + raw ch061..ch064 · history ch001..ch064 · ledger no seed 5f8b4653cabc · 2026-12-08*
 
-REACTION — Oh, this was filthy, and I do not trust a single clean feeling it gave me.
+Oh, I am feral. This was not just “they finally kissed.” Vee has been kissing Randi for chapters. This was Vee finally being unable to pretend she was kissing anybody *but* Randi — and Randi finding the escape hatch before Vee had even got her breath back.
 
-Vee driving down that county road in Randi’s skirt, with the thong still stuck to her, is one of the most exposing things she has done. She is not going toward Pace. She is going toward a wall at her back. She wants the plain male fact of him to crowd Randi out, to make her simple and straight by sheer force. And the sex is awful in exactly the way she needs it to be: no tending, no being read, her face hidden in his neck, trying to grind the other woman loose. Then the first orgasm doesn’t evict Randi, so she starts again. *It didn’t go.* That sat in my stomach.
+The date was real before the kiss. Vee’s yes comes out with no floor under it; Randi says, “You I just get to have”; and Vee happily divides her weekend between her devastating lover and her glamorous friend without hearing what she’s actually saying. Randi choosing the aqua because Vee lights up over it, then knowing exactly where that little skirt hangs in her closet, is real care. So is “I chose,” said with her arm around Vee in front of Brooke. I don’t want to call all of that cover just because Randi needs cover later.
 
-Pace feels it. Of course he does. For a minute I thought he was going to be magnificent: *That was angry, Vee.* No scold, no wounded male theater. He asks, and he waits.
+The bracelet did not slide past me, either. A beautiful thing called Love, with no clasp, that requires tools to remove? Darling. I don’t know whether Randi is wearing a promise, a lock, or both. And Brooke’s little recitation of every time she has seen Vee was not kindness, however warmly Vee received it. She remembers the cardigan, the smoothie shop, the early-morning emergency — and delicately leaves the worst visit out of the party. That is a file with excellent manners. Vee feeling grateful because Brooke doesn’t recite her most humiliating day made my skin tighten.
 
-Then he turns the confession into a tollbooth.
+Cassie’s capped highlighter and half-inch eyebrow were perfect. She doesn’t relaunch the sorority argument or forbid the skirt. She tells the truth about the hem, hears “Tonight I’m Randi’s date,” and lets Vee go. And Vee wanting to be looked at is so alive in those mirrors. The skirt being Randi’s lets her borrow the wanting along with the clothes: Randi’s party, Randi’s skirt, Randi’s night, therefore not Vee’s appetite to answer for. Except it is hers. She holds her own eyes in the mirror. She walks back and forth to feel the sheen move. She puts on the green thong for exactly those watching people. I loved her for all of it.
 
-That nearly lost me. Her participation is real — the laugh, the *Fine,* the way she leans her whole weight on his rule and finds that it holds. I am not going to pretend I wasn’t aroused. I hated how well it worked on me. But she is ashamed and desperate and he is rationing her pleasure until she produces the version he wants. Every time she reaches for the tidy sentence, he stops. Every time she gives him the part that implicates her own wanting, he pays. He is not merely listening. He is training the account.
+Then Randi puts both hands on her hips and moves them wider. Lifts Vee’s arms and holds them there. Vee knows the skirt is climbing; she knows the only way to stop it is to let go of Randi and become a careful person at the edge of the party again. She stays. That staying is hers. So are the shame afterward and the hot, unwelcome turn underneath it when she realizes being found out is not *only* awful. None of that makes her public property, and none of it is a blanket yes to whatever Randi decides the night meant.
 
-And he is not a neutral confessor. His hunger is in it. His erection is in it. Randi is his lover, and Vee does not know that. He gets to hear that Vee wanted Randi’s mouth without ever having to put his own history with Randi on the table. The care and the appetite are the same problem again, only now he has her pleasure in his two hands.
+“Make him wish he were *me*.”
 
-And still: **“I wanted it. I wanted her mouth on me.”**
+There it is. Not make him want us. **Me.**
 
-That sentence exists now. However he got it out of her, she said it. Not *Randi made me.* Not *it was only a show.* Not *Pace likes two girls.* She wanted the kiss. She wanted more than the kiss. Her mouth opened before she decided; Randi’s tongue was a *please*; salt and lime are still under everything after both orgasms. She can call it drinks and her sex brain and a stupid party afterward, but she has already put the true thing on the record.
+And then Randi holds her one inch away until Vee’s eyes and mouth stop pretending. The kiss is scorching because Vee is entirely present for it. Not “a girl,” not “the bit,” not Pace’s enthusiasm arriving to explain her own pulse. Randi’s hand in her hair, Randi’s other hand full of her through the skirt, salt and lime and the particular taste underneath. Vee pulls her deeper. Her hips ask before she can stop them. She wants Randi’s hands under the skirt and Randi’s mouth lower and somewhere they cannot possibly go in that room. I was so glad for her and so frightened for her.
 
-“I’m not gay” did not sound like a verdict to me. It sounded like the nearest wall. She is standing on *boyfriend* and *straight* while Randi is still in her mouth. Nothing is wrong with her for wanting Randi. The thing hollowing her out is having to call it nothing.
+Randi comes back from it breathing hard, blinking, shaking her head. Some part of that was not a performance. Then: “I almost believed it.”
 
-Pace’s “Anything else you want to tell me?” is where I started aching for all three of them. He saw the roadhouse kiss. He knows there is more. He gives her a door, and she looks straight at the goodbye kisses and her own hand in the dark and says, “Nothing.” The first lie goes down cold. Then he asks whether she wants to sleep with *a woman,* stepping so carefully around Randi’s name. Maybe that is mercy. Maybe it also saves him: if she says Randi, he has to answer for what Randi is to him.
+That is the knife.
 
-“You keep saying her name. Not me” is not *I don’t want her.* And “I don’t mind” may be the most dangerous sentence in the chapter. He can make room for Vee’s desire without making room for the truth.
+She hands Vee “show” because it is the only shape either of them is allowed to carry out of the room, and Vee takes it. “God, his face,” she says, in a voice that knows how to do this even while the rest of her is still open and ringing and waiting for more. Randi gets the kiss without having to ask for one; Vee gets praised for performing well. Vee’s desire is completely hers. Randi’s deniability is the theft.
 
-The blanket and water and coffee-tomorrow voice are real. I believe he loves her. I also believe Vee is catastrophically wrong that she “got away with it.” She has handed him a map, lied about the rest, and decided the bomb did not go off because he is holding her. If he takes that confession to Randi before Vee knows they are lovers, I will be incandescent.
+The worst part is that Vee is not left confused about whether she liked it. She knows. She knows it was good, knows she wants it again, knows her hands are shaking — and believes there is no version of the night in which she can ask. That is not innocence anymore. That is a gag made out of the only available story.
 
-And Tuesday is coming. She has two nights to build a face. Meanwhile her body is raw from not stopping when she should have, her boyfriend is asleep against her, and her mind has gone straight back to Randi’s mouth and the things it did not get to do. I need Randi’s head. I need Tuesday. I need somebody to say one true sentence in daylight.
+I don’t need Vee to announce a new identity by Sunday, or decide that Pace was never real, or turn this into a guilt spiral with a tidy moral. I need her not to let “we were performing” become proof that her own wanting was the dangerous, ridiculous part. And I need Randi’s head immediately: after that shaken breath, after “me,” after the kiss stopped being a bit. What did she almost believe — that Vee wanted her, or that she could get away with wanting Vee?
 
-GATE 66 — Boyfriend
+Somebody hand Vee a sentence. Then make Randi survive hearing it.
+
+GATE 65 — On Her Floor
 DECISION: CONTINUE
-CAPTURE: 9
+CAPTURE: 10
 NEXT: 10
 HEAT: 3
-ROMANCE: 2
-ALMOST-STOPPED: “the real story, and I'll give you what you want.”
-WHY: The truth-for-pleasure tollbooth nearly lost me, and Pace letting Vee call it meaningless afterward made me furious. But “I wanted her mouth on me” is a real turn, and Randi is still in Vee’s mouth under all that aftercare; Tuesday now feels unavoidable.
+ROMANCE: 3
+ALMOST-STOPPED: “I almost believed it.”
+WHY: Vee finally wants Randi without translating it into Pace, and the kiss is scorching because she answers with her whole body and asks for more. Then Randi calls it a show and leaves Vee no safe sentence for the wanting; I need Randi’s head immediately.
 
 LEDGER
-+ FEAR: Pace will carry Vee’s extracted confession to Randi as permission, and Vee will find herself inside somebody else’s “yes” before she knows Pace and Randi are lovers.
-+ SUSPICION: “You keep saying her name. Not me” is no denial. Pace wants Randi in the room as much as Vee does, but he still will not name his own place in Randi’s life.
-+ WAITING: Tuesday in Marsh’s class — the face Vee tries to put on, and whether Randi can tell that “it didn’t mean anything” is a lie.
-~ F65.1 DEEPENED: Vee is already building the official story out of drinks, her “sex brain,” and “I’m not gay”; the kiss is becoming the thing she survived rather than the thing she wanted.
-~ W34.2 SHIFTED: She has finally said “I wanted it” and “I wanted her mouth on me,” but to Pace and while he was rationing her pleasure. The unforced sentence to Randi is still ahead.
-~ W48.2 DEEPENED: Pace now has Vee’s desire for Randi in his hands and still offers no corresponding truth about himself and Randi.
-~ S43.2 DEEPENED: He steps around Randi’s name by asking about “a woman,” and Vee steps around her with “nothing”; the noun that would force the whole structure into the open remains unspoken.
-~ G1.2 DEEPENED: He still turns a field he controls into proof of what Vee “really” wants. This time the field is her confession, and he sets the price of every sentence.
-~ L24.1 SHIFTED: He felt how she was using him, asked without scolding, and tucked her in afterward — and he also made her buy release with the story he wanted. I love him less cleanly tonight.
-~ L3.1 DEEPENED: She can use him like an exorcism, lie to his face, and still force out “I wanted it.” None of that makes her less brave or less lovable.
+~ L1.1 DEEPENED: Randi can light up over Vee, dress her, and say “I chose” in front of Brooke — then use “show” to put the whole kiss back in a box. I love her nerve and ache at the retreat.
+~ L3.1 DEEPENED: Vee wants the looking, then wants Randi — specifically, actively, without translating any of it into Pace. Her body is not confused; her permitted vocabulary is.
+~ W34.2 SHIFTED: The wanting is conscious now and Vee acts on it, but “I want you” and “again” remain unsayable after Randi names the kiss a performance.
+~ G46.1 DEEPENED: Randi can be brave in public as Vee’s date and still make Vee carry the entire risk of the kiss by calling it a show.
+~ W11.1 DEEPENED: I need Randi’s head after the shaken breath and “I almost believed it” — what stopped being a bit, and who she thinks she protected by putting it back.
+~ F39.2 DEEPENED: The buried wanting came out sideways as choreography: the hem, Harrison, the held inch, then a joke before Vee could answer it.
+~ W57.2 DEEPENED: Randi has answered “I do” with her body, not with anything Vee can ask about; the question is bigger, not settled.
+~ W64.2 SHIFTED: Saturday arrives and Friday stays unspoken. The photograph is still Vee’s; now the kiss has joined the growing list of things she has no permitted sentence for.
++ FEAR: “We put on a show” will become the official story, and Vee will decide her own unscripted wanting was the dangerous part.
++ SUSPICION: “I almost believed it” is aimed at Randi too: she felt the performance become real and rebuilt it before Vee could ask her to mean it.

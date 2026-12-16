@@ -1,39 +1,25 @@
-*capture-dag-v3-grounded · gate ch048 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 4d34092e7e04 · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch046 · history ch001..ch046 · ledger no seed 3f19c4037130 · 2026-12-14*
+*capture-dag-v3-grounded · gate ch048 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha ec332a5dd4db · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch045 · history ch001..ch045 · ledger no seed c049212bd6e6 · 2026-12-14*
 
 REACTION
 
-*“Words are cheap, and you still won’t spend them on me.”*
+That crumpled pile of flannel on the mattress hit me harder than any screaming match could have.
 
-God. *God.* That line hit like a clean bullet straight between the ribs. I had to put my phone down flat on my desk and just press both palms into my eyes.
+There is such a specific, devastating kind of grief in realizing that the physical tokens of a man cannot keep you warm when his words are missing. For weeks now, that oversized flannel has been Vee’s absolute lifeline—she washed it, begged him to wear it all weekend just to recharge his scent, and buried herself in it to survive the cold dorm nights. But lying there in the dark at nearly three in the morning, pulling it directly against her skin only to realize the heat coming off the fabric is just her own body heat being reflected back at her? God. That was an emotional gut-punch. The sensory comfort turned into an illusion right in front of her.
 
-For forty-six chapters we have watched this man construct the most suffocating, immaculate, velvet-lined fortress of domestic and physical care around this woman. We watched him turn up the thermostat before she arrives so she never feels a chill; we watched him square off his life into a lower drawer to give her the top one; we watched him cook sauce for hours and slide warm wine across the counter. He built an entire paradise out of actions because actions are controllable, actions are neat, actions don't force him to look at the lie rotting beneath the foundation of his house.
+And the texts. Look at the stark contrast in those two brief exchanges: Pace giving his trademark, immovable grace that leaves her completely stranded without a fight, and Randi breezy and unreachable until January. Both of them just slip effortlessly away into their own lives, perfectly comfortable, while Vee is left awake at 2:40 a.m. staring at a blank text field she knows she can't fill. You can't ask a man over text to define what you are when he’s built his entire fortress out of deliberate silence.
 
-And Vee—standing on that doormat, keeping her coat buttoned to her throat, refusing to put her bag down, refusing to step into the warmth—finally shattered the illusion.
+Stripping the shirt off entirely and just choosing to lie there bare in the freezing air coming through Cassie's cracked window felt like an internal snap. It’s the first time she hasn't actively smoothed over the void with physical indulgence or rationalization. She didn't neatly fold the shirt; she dropped it like trash and chose the cold instead. The hothouse spell is officially breaking.
 
-It was so breathtakingly mature of her. She didn't come in screaming, she didn't throw an immature tantrum, and she didn't let him distract her with dinner or his hands. She explicitly gave him credit for the miracle he worked on her body and her soul: *“You want me and there's never anything dirty in it. Like my body comes with me attached.”* She laid out how profoundly he healed her shame, how much she treasures every single meal and every touch. And then she held up the cold, hard mirror to the cowardice behind it: *Inside this house, with the door shut.*
-
-And his answers! His answers were so classic, hyper-rational, evasive Pace that I wanted to shake him by his broad shoulders. *"Do any of your friends have a relationship you'd rather have than this one?"* That is such a brilliant, manipulative deflection. It sounds so wise, so philosophical, so above the petty performative nonsense of college dating. But it completely sidesteps the human need to be claimed out in the sun. He is basically telling her: *I give you luxury in private, so don't ask me for daylight.*
-
-And then the thesis statement of the entire book dropped right out of his mouth: *"Words are cheap. Believe what I do."*
-
-The jacket copy told us from page one that this was coming, but feeling it land in real time was devastating. Because words *aren't* cheap to a woman who has to explain her life to her family. Words aren't cheap when you're lying awake in a freezing dorm room feeling like a dirty secret. Words cost something—they cost vulnerability, they cost accountability, they cost choosing one person over everyone else. Pace can spend hours kneading dough, can spend entire paychecks on wine and charmeuse silk, can spend all his physical energy bringing her to climax three times a night—but he will not spend a single syllable of commitment. Because saying *you are my girlfriend* means he can't have Randi. It means the threesome fantasy dies. It means he has to dismantle the neat little compartmentalized universe he’s built where both women orbit him in secret.
-
-When he folded his arms and shut down, holding that line at cost, the tragedy was absolute. And then, the moment he saw her tears, his immediate instinct wasn't to speak—it was to reach out with his hands. To soothe her somatically. To use touch to drown out the doubt, the exact way he's done all autumn.
-
-Vee walking out that door into the freezing night, leaving him standing there with only her name in his mouth, was the bravest, most agonizing thing she has ever done. She chose the cold over the warm trap. I am in absolute pieces.
-
-GATE 47 — Believe Me
+GATE 46 — Bare
 DECISION: CONTINUE
-CAPTURE: 10
+CAPTURE: 9
 NEXT: 10
 HEAT: 0
-ROMANCE: 3
+ROMANCE: 1
 ALMOST-STOPPED: none
-WHY: Vee confronting Pace on the threshold and refusing to let his physical comfort replace an actual commitment was an emotional masterpiece. Her cutting through his philosophical deflection with *"words are cheap, and you still won't spend them on me"* delivered the jacket copy's core promise with devastating psychological power.
+WHY: The quiet devastation of Vee stripping off Pace's flannel and choosing to lie freezing in the dark because his scent can no longer disguise his silence was masterfully written. Watching her finally stop rationalizing his missing words feels like the true beginning of the end.
 
 LEDGER
-+ LOVE: Vee finding the spine to walk out into the cold rather than let Pace's hands substitute for being claimed in the daylight
-+ GRUDGE: Pace using philosophical deflection ("do any of your friends have a relationship you'd rather have") to avoid giving Vee the commitment she deserves
-~ [F1.3] DEEPENED: Pace watching Vee walk out into the cold because he refused to spend a single word of commitment proves his hyper-rational stoicism is actively destroying their bond.
-~ [F14.2] SHIFTED: Vee isn't completely defenseless anymore; by walking out on his physical comfort to demand daylight clarity, she is starting to build real emotional armor before the secret crashes down.
-~ [G44.2] DEEPENED: Pace's refusal to define what they are out in the world solidifies his evasion as a deep, defensive selfishness.
++ FEAR: That Vee's growing emotional withdrawal over break will push Pace to lean harder on Randi, accelerating their mutual spiral
+~ [F44.1] RESOLVED: Vee didn't cling tighter to physical intimacy; she actively chose to stay away for finals and shed the physical comfort of his shirt entirely
+~ [F45.1] RESOLVED: Vee stopped using sex and physical tokens to drown out her doubts, confronting the cold reality of his silence alone in the dark

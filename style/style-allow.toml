@@ -1663,6 +1663,13 @@ text = "She was smiling, remembering last time — Randi pointing to the very sp
 note = "re-armed by want-arc pass edits 2026-11-13; author acked wholesale 2026-11-14"
 
 [[ok]]
+fp   = "bdbf57452cc7"
+rule = "flat-interrogative"
+file = "scenes/cluster.md"
+text = "\"So do I.\""
+note = "Statement, not a question: Cassie's 'So do I.' answers 'She just loves her dad.' Author sign-off 2026-12-16"
+
+[[ok]]
 fp   = "606e39e6af25"
 rule = "began-to"
 file = "scenes/colors.md"

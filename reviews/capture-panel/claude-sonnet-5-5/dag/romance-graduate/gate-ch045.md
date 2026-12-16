@@ -1,32 +1,30 @@
-*capture-dag-v3-grounded · gate ch045 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 82fcb0be4c34 · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch044 · history ch001..ch044 · ledger no seed 5b15c62f0802 · 2026-12-14*
+*capture-dag-v3-grounded · gate ch045 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 1253ac8cc2aa · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch043 · history ch001..ch043 · ledger no seed 035f99087cf9 · 2026-12-14*
 
 REACTION
 
-Okay, this is the one I wanted. Vee finally says something out loud, too loud, in the dark, and it's ugly and true. "I'd just like to know if we'll ever be seen in public again." That's the question under all of Randi's brunches, and Vee puts it to the one person who can't answer it. I winced at "if we're just sex," because she's half right and wrong about the half that matters.
+Oh, that one landed in my stomach. The whole chapter is Vee's sentence. "I had been eating crackers my whole life, and you fed me a meal." She builds it for weeks around the words she can't say. Then he answers "I love how good we are together," and the small *wait* behind her breastbone is the best, most exact beat in a while. He gets two breaths, two half-started responses with his hand, and then picks the safe sentence. He heard her. He chose. And he kissed her hair a beat too long, which is what a man does when he's being kind instead of honest.
 
-The Chili's scene is the best thing here, and the book is smart to run it from inside her misreading. I know what she can't: the television above her head, his eyes sliding up, the fork squared to the table edge, the flicker of irritation he hides. That isn't coldness. It's noise and sensory overload, and he tells her so, "I listen as hard as I know how and I still can't hear you." She reads it as shame at being seen with her. It's the jacket premise as a lovely, awful misunderstanding, and he answers with "I'm listening now" instead of the word. Her taking it as nearly enough, and calling it forgiveness, made my chest hurt.
+It's the jacket premise made flesh. She has made a rule, that he says it first, and then she is the one who obeys it. The laundry-room scene, "not the same shape," is quiet and brutal. She won't test it because the one person who could answer is the one she can't ask. I'm furious at Pace and I understand him, because I just watched him let Randi's crying be "hormones." He's a man who absorbs and withholds, and every kindness is a small lie of omission.
 
-The nachos are good. "To food what a billboard is to a painting." She's been ruined for her old life, and she says it to herself as a grudge: "He had ruined it for her."
+The Cassie dinner is lovely and does real work. "Is it that you can't say, or that you don't want to?" "Both." Cassie is the one asking the true question again, and gently this time, and Vee is grateful and a little not. The lie to her mother about dancing, "How am I supposed to tell her it's the sex?", is funny. "Boyfriend" with a question mark is the other small wound. Her father pricing the dress is sharp.
 
-The sex is hot and has a new turn. She wants him rough and he's careful, then he breaks, and she has "the control she'd been begging him to lose." But the ending is the point: she lies awake, marked all over, and she doesn't have a name. "He'd given her all of it and not the name." I'm sick about it.
+Gripes: no heat at all, and the narration explains her own silence a lot ("the not-saying had a particular shape"). The dinner recaps the induction photo, and cropping it is a nice echo of the nude she cropped, though I wanted that said. And it's another soft chapter with Randi and Pace offstage. But it's loaded, and it's short enough that it didn't wear on me.
 
-Gripes: it's the third chapter in a row of Vee wondering about the name. I've now had this beat in 43, 44 and 45, and the narration says it twice more here (the "belonged to him, but did he belong to her" stretch). I got it. Pace has also withheld again, the fourth or fifth time. Randi, MIRA and the photo are all still offstage, and my patience is thinning. The heat saves it.
-
-GATE 45 — Under the Rug
+GATE 44 — Cropped
 DECISION: CONTINUE
 CAPTURE: 7
-NEXT: 7
-HEAT: 3
+NEXT: 8
+HEAT: 0
 ROMANCE: 3
-ALMOST-STOPPED: none. The nearest was the closing lie-awake paragraph: "She had no name for the best thing in her life, not the big one he wouldn't give her and not the small one she couldn't find."
-WHY: The Chili's misreading, with his overload read as shame, is a sharp, painful use of dramatic irony, and the sex is properly hot. But it's the third "he won't say the name" chapter in a row, and I need Randi and the collision back.
+ALMOST-STOPPED: none. The nearest was the long run-up to the sentence: "She had been thinking about it for weeks. It had assembled itself in her piece by piece."
+WHY: Vee's "crackers to a meal" confession, and Pace's two held breaths before the safe "I love how good we are together," is the jacket premise in one small beat. Cassie's "can't or don't want to" is the other good one. It's heat-free and Randi's absent, so I'm owed the collision.
 
 LEDGER
-+ LOVE: Chili's: the TV over her head, his eyes sliding up, the fork squared to the table. Vee reads overload as shame, and I read it as him.
-+ LOVE: "I'm listening now." It's the nearest he gets to the word, and it's true.
-+ FEAR: Vee has decided "forgiven" is enough for tonight, but she's counting what he hasn't given her, and the count will break something.
-+ GRUDGE: Third chapter in a row on "he won't say the name"; the lying-awake paragraphs repeat the beat from 43 and 44.
-+ SUSPICION: Pace's sound trouble at loud rooms is why he stays home, not shame, and he hasn't told her. It's another thing he absorbs and withholds.
-~ F44.3 DEEPENED: She finally said the fear aloud, "if we're just sex," and got a reasonable answer instead of the name.
-~ L44.1 DEEPENED: She wanted the name again and got "listening."
-~ F36.4 DEEPENED: He again answers with an act and explains the noise, but not what they are.
++ LOVE: Vee's "crackers... and you fed me a meal," and Pace's two breaths and the dodge. The jacket premise in one small beat.
++ LOVE: Cassie asking "Is it that you can't say, or that you don't want to?" and not pushing.
++ FEAR: Vee has filed this beside her other small repairs and won't ask, so the not-saying is compounding toward a break.
++ GRUDGE: Narration explains her silence and the not-saying's "shape" more than the scenes needed.
+~ L36.2 DEEPENED: She loves him, tried to say it sideways, and he answered with a different sentence.
+~ F36.4 DEEPENED: His withholding is now aimed at her direct offer, and she reads it, then buries it.
+~ F43.4 SHIFTED: The bench and thong stay offstage this chapter.
+~ F32.3 SHIFTED: Cassie is warm and asking the true question again, so the drift is paused.
