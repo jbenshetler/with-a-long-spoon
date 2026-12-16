@@ -180,7 +180,11 @@ Then she let go and laughed at herself, wet-eyed. "Sorry. God. I'm such a mess."
 
 "Go rest up," Randi said. "Tonight you get your man back, gorgeous." *Man* had room in it to turn around, and *back* took a corner before it finished, the little bit of elsewhere in her voice nearer the surface than Vee had ever heard it. *That's how she sounds at home,* Vee thought.
 
-Then Vee went out into the cold with a plan sitting where the wreckage had been, and walked back to the dorm to sleep. She would shower, and dress, and be the thing. Tonight she would go to him.
+Then Vee went out into the cold with a plan sitting where the wreckage had been.
+
+Halfway across the quad it caught up with her: her hands on Randi's face, and staying there, and Randi's breath stopping. Her face went hot in the cold. But she'd been up all night on that plane. She'd been so sad for so long, twenty-nine days of it, and Randi had let her fall apart all over her bed and been so kind about it, and there hadn't been anywhere else to go, and then there was a plan, and the shoes, and tonight, all at once, out of nowhere. Anybody would have. After a month like that, anybody would have.
+
+She walked back to the dorm to sleep. She would shower, and dress, and be the thing. Tonight she would go to him.
 
 ---
 

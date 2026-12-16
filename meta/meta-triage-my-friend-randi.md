@@ -273,3 +273,15 @@ paragraph, and Vee's "How? After how it ended". "take this into your own hands" 
 `nothing-underneath.md:9`. "Dynamite in bed on top of it. I'm so jealous I could scream."
 moved to `:53`, where Vee is praising him; no "you said", so it reads two ways
 (Randi knows first-hand).
+
+## The kiss explained away — 2026-12-16
+
+Second use of the Volume Two kiss-rule exception (`meta-plan-satc-tracks.md:110`). On the
+walk back (`:183–187`) the kiss catches up with her; the question surfaces only as a body
+beat ("Her face went hot in the cold.") and she closes it in her head by overexplaining:
+the red-eye, twenty-nine days of sad, Randi's kindness, nowhere else to go, the plan, the
+shoes, tonight — "Anybody would have. After a month like that, anybody would have." Every
+reason is also a reason you kiss someone you love; never stated. The door dialogue is
+unchanged (author: no verbal extension to Randi — overexplaining is the tell, and she is
+lying to herself). "She didn't kiss her friends like that" was drafted and replaced (too
+on the nose).
