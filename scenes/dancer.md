@@ -174,9 +174,13 @@ Vee had put the sweater on over nothing but her bra, and the inside of it was ne
 
 She looked at herself a long moment. Then she looked at Randi, in the mirror, looking at her.
 
-Randi came up behind her and lifted Vee's hair out from under the collar where it had caught, both hands, and laid it down her back, and smoothed the fuzz flat across her shoulders, and straightened the antlers a quarter inch.
+Randi came up behind her and lifted Vee's hair out from under the collar where it had caught, both hands, and laid it down her back, and smoothed the fuzz flat across her shoulders, and straightened the antlers a quarter inch. Then she set her chin on Vee's shoulder, in all that fuzz, and looked at her in the mirror.
 
-"*Now* you're ready," she said.
+"Do you know how gorgeous you are?"
+
+Vee laughed. "In antlers?"
+
+"Especially in antlers." Randi lifted her chin. "*Now* you're ready."
 
 They wore it all to the register. The clerk scanned the tags hanging off their collars and their hips one by one while they stood there in front of her, Vee with her hand over her mouth, and Randi paid without looking at the screen, and they went down the escalator in a cloud of white lint and bells toward the center court.
 
@@ -226,7 +230,7 @@ The flash went.
 
 "Two more," said the elf, a little faintly.
 
-Randi put both hands on Santa's shoulder, and without getting off his knee she brought her right leg up, straight up, red tights from the boot to the hip, the pleats falling back off her thigh, her toe pointed at the ceiling of the mall and held there, easy.
+Randi slid one arm around behind Santa's shoulders and leaned back against it, and without getting off his knee she brought her outside leg up, straight up, red tights from the boot to the hip, the pleats falling back off her thigh, her toe pointed at the ceiling of the mall and held there, easy, her free arm lifted and rounded over her head like a ballerina's.
 
 The flash went.
 
