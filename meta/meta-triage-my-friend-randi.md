@@ -258,3 +258,18 @@ Groups R and C (verbal habits, intended callbacks), 2026-11-22/23:
 ## Framed-faces rephrase (author 2026-12-14)
 
 Supersedes item **41** above. "under all those framed faces" (`:177`) repeated `broken-in.md:203` word for word; rephrased to "fifty years of sisters went on looking to the left while Vee kissed her best friend", picking up `:167` ("every one of them photographed looking slightly to the left") so the foyer stays identifiable and Brooke's "You always say goodbye under the composites" (`:213`) still rests on it. Praise check: one verbatim quote (argon capture gate, quoting the kiss sentence whole as the initiation beat, not the phrase); the triage entry was the only weight. Commit `5a40bd7c`.
+
+## Vee's decision rewrite — 2026-12-16
+
+`:95–101` revised (author-workshopped): Randi's advice now answers what Vee says she
+wants. Vee: "I tried that… I demanded it. A place outside his home. A name for the
+world… I won't lie, I've counted every one of the twenty-nine days… I don't care
+anymore. I want him back more than anything." / "This is what you want?" / "More than
+anything." / "Then you take this into your own hands. Words are the whole war. Don't use
+them. Don't get drawn back into a battle you just lost." Twenty-nine days = Believe Me
+(Thu Dec 17) to Fri Jan 15. Cut: "Saying it plainly was its own small collapse", "I got
+a whole taste of my life without him over that break", the "Then hear me… peace sign"
+paragraph, and Vee's "How? After how it ended". "take this into your own hands" kept for
+`nothing-underneath.md:9`. "Dynamite in bed on top of it. I'm so jealous I could scream."
+moved to `:53`, where Vee is praising him; no "you said", so it reads two ways
+(Randi knows first-hand).

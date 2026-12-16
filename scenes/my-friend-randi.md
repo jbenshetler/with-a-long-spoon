@@ -50,7 +50,7 @@ This close, their knees touching, Vee could see all of it: the brows lying where
 
 And Vee, because Randi asked, told it. The truck in the drive. The house already warm, the heat brought up hours ahead so she'd never once be cold in it. The chicken going. Two glasses of wine poured out on the counter, waiting for her.
 
-"He'd cooked," Randi said. "He had the wine out. He'd warmed the house for you." Not questions. Just setting each thing down where Vee could see it. "And then?"
+"He'd cooked," Randi said. "He had the wine out. He'd warmed the house for you." Not questions. Just setting each thing down where Vee could see it. "Dynamite in bed on top of it. I'm so jealous I could scream." She said it warm and easy and it passed. "And then?"
 
 "And then I started a fight."
 
@@ -92,13 +92,13 @@ Vee was crying again, quieter, a different kind.
 
 "So what do you actually want?" Randi said. "Underneath all of it."
 
-"I want him back." Saying it plainly was its own small collapse. "I got a whole taste of my life without him over that break. More than anything. I want him back."
+"I tried that." Vee wiped her face with the heel of her hand. "I asked for what I thought I wanted. No. I demanded it. A place outside his home. A name for the world." Her voice went, and she let it. "I thought I'd cry it out. I've broken up before. A month, I thought. A month would do it." She laughed, and it came out wet. "I won't lie, I've counted every one of the twenty-nine days. It's not even close. I can't miss him like this. I don't care anymore. I want him back more than anything."
 
-"Then hear me. A man who cooks for you, wine poured before you're through the door, and dynamite in bed on top of it. I'm so jealous I could scream." She said it warm and easy and it passed. "He was set up for a beautiful night and you blindsided him with a fight. You have to show him you don't want to fight. Give him a peace sign he can't misread."
+"This is what you want?"
 
-"How? After how it ended, how do I even—"
+"More than anything."
 
-"You take this into your own hands. You don't do it with words. Words are the whole war." Her voice dropped, certain, and Vee felt it settle over her like a thing being decided for her and by her at once. "You've got that good long coat." A beat. She stopped there, and let the rest hang in the room, and waited for Vee to find it.
+"Then you take this into your own hands. Words are the whole war. Don't use them. Don't get drawn back into a battle you just lost." Her voice dropped, certain, and Vee felt it settle over her like a thing being decided for her and by her at once. "You've got that good long coat." A beat. She stopped there, and let the rest hang in the room, and waited for Vee to find it.
 
 "You mean…?"
 
