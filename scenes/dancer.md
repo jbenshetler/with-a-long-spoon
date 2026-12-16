@@ -10,7 +10,7 @@ She called Randi.
 
 "I need to get out of here," she said. "Men suck."
 
-Randi didn't ask. "The mall?"
+Randi didn't ask. "Men suck," she agreed, and for a second she sounded like somebody had made her cry. Then, bright: "The mall?"
 
 "Yes!"
 
