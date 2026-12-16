@@ -4337,6 +4337,13 @@ text = "She reached for the word after it and didn't have one, and laughed at he
 note = "author kept: 'the whole of himself turned on her' — climactic totality-as-content use, panel-praised paragraph"
 
 [[ok]]
+fp   = "b42b61547994"
+rule = "began-to"
+file = "scenes/nothing-underneath.md"
+text = "The lock began to turn, and she held on to what Randi had told her."
+note = "Author ack 2026-12-16: the half-second she steadies herself as the door starts to open"
+
+[[ok]]
 fp   = "21487d40a57f"
 rule = "filter-verbs"
 file = "scenes/nothing-underneath.md"
@@ -4391,6 +4398,13 @@ rule = "look-at-her"
 file = "scenes/nothing-underneath.md"
 text = "She sat on the edge of the bed and put Randi's heels on, and got her first proper look at them as she did: open at the toe, the straps crossing up the calf in little Xs to the middle of it, a zip drawing each one shut up the back, the heel under it a spike near two-thirds the length of her foot."
 note = "Author ruling 2026-07-30: not the generic appreciation beat the rule targets — the clause establishes that Vee has NOT examined the heels until this moment (Randi handed them over the previous chapter and she took them on faith), which is what earns 'trust Randi' two sentences later."
+
+[[ok]]
+fp   = "f666b2d8c068"
+rule = "there-was-were"
+file = "scenes/nothing-underneath.md"
+text = "She sat there with her mouth full of the pancakes he'd made her at midnight and her eyes gone hot and a grown man on his knee with his face cracked open under hers, and she was so full, of the food and the warmth and the plain relief of being back inside his care, that tonight there was no room in her for wanting anything he hadn't given."
+note = "Re-armed by approved edit 2026-12-16; the praised 'no room in her' line (6 readers) — standing sign-off"
 
 [[ok]]
 fp   = "215c2d30b5d5"

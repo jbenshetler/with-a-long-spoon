@@ -420,3 +420,15 @@ Stage P4: agency — she carries her body to him because the words failed.
 ## Fact audit — gpt-5.6-sol, 2026-11-14 (author rulings)
 
 - **Left standing: `:21` "he had never once seen her like this, stood up on purpose in a lit room with her heels on, made into an offering"** — flagged against `made-up.md:63–69` (Halloween: heels and nothing else, in the lamp's circle). Author: in {{Made-Up}} Vee was not an offering; she was not surrendering, she was in control. Here she is surrendering. The difference is the claim, so the line is true. Do not re-litigate.
+
+## Forgoing the word, made hers — 2026-12-16
+
+- `:59` (author-workshopped): as the lock begins to turn she holds on to Randi's advice,
+  quoted from `my-friend-randi.md:101` — *Words are the whole war. Don't use them.* /
+  *Don't get drawn back into a battle you just lost.* — with her own "Not one question.
+  Not one word he could fold his arms against" and "She wanted him back more than
+  anything." So when she cuts off "Vee, I l—" (`:63–65`) she is obeying the plan and her
+  want; the irony (the word she drove out for in December, refused) is never remarked.
+- `:131`: the praised "no room in her for wanting anything he hadn't given" (6 readers;
+  three caught the irony) kept; added "She had wanted him back more than anything, and
+  now she had him." before the hand in his hair. The section's last line now means him.

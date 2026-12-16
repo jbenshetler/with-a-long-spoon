@@ -56,7 +56,9 @@ His truck was in the drive. The house sat back through the trees with a lamp on 
 
 The cold took her legs. She went up to the door in the heels, careful on the gravel, the coat held closed, and the porch light was off and the door was shut, because she was not expected, because no one had left it open for her. She knocked. Through the door, under the wind, music was going somewhere back in the house — low, a horn in it, slow and sad, wandering off wherever it was going — and the cold spiked through her ahead of the weather: someone was there. The blonde arrived, tan and laughing in his kitchen, and could get no grip, because no man put on music like that for a woman. So this was what the house sounded like when she wasn't in it. And then nothing was left but to stand and wait to see which way it went, bare under a coat on his doorstep in the dark, everything she had staked on the one card with nothing smaller behind it. If the door opened onto the man who'd folded his arms in December and let her walk out, she would have no move left, and no way back that did not start with a naked woman turning around in the cold. She did not knock again, and she did not bolt for the car.
 
-The porch light flicked on, the lock turned. He opened the door.
+The porch light flicked on. The lock began to turn, and she held on to what Randi had told her. *Words are the whole war. Don't use them.* Not one question. Not one word he could fold his arms against. *Don't get drawn back into a battle you just lost.* She wanted him back more than anything.
+
+He opened the door.
 
 He was in the jeans and the t-shirt still, or again, and the light from behind him put his face half in the dark, the horn going low somewhere. She watched him place her, watched him go still with it. Pain came into his face first, and she knew that one. Then something else came over it, and his hand came off the frame of the door, and she knew that too: the wall, coming up.
 
@@ -126,7 +128,7 @@ He came around the counter, and before she'd swallowed the bite in her mouth he 
 
 "I'm sorry," he said. "I never meant to hurt you." And then, lower: "I missed you so much." His voice cracked on it and did not quite come back.
 
-She sat there with her mouth full of the pancakes he'd made her at midnight and her eyes gone hot and a grown man on his knee with his face cracked open under hers, and she was so full, of the food and the warmth and the plain relief of being back inside his care, that tonight there was no room in her for wanting anything he hadn't given. She put her hand in his hair. She had everything she had driven out through the cold to get.
+She sat there with her mouth full of the pancakes he'd made her at midnight and her eyes gone hot and a grown man on his knee with his face cracked open under hers, and she was so full, of the food and the warmth and the plain relief of being back inside his care, that tonight there was no room in her for wanting anything he hadn't given. She had wanted him back more than anything, and now she had him. She put her hand in his hair. She had everything she had driven out through the cold to get.
 
 ---
 
