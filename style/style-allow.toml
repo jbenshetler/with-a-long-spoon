@@ -1915,6 +1915,13 @@ text = "Randi in a short pleated skirt and black tights and a cropped jacket the
 note = "author 2026-12-15: stands (Dancer group 2)"
 
 [[ok]]
+fp   = "845dbccf782d"
+rule = "whole-of"
+file = "scenes/dancer.md"
+text = "The green went up her legs dark and smooth and disappeared under the hem, and the whole of her in the long mirror was white and green and red-haired and tall, a woman who had been gift-wrapped and knew it."
+note = "standing sign-off: approved retail-screen swap (2026-12-15); previously acked"
+
+[[ok]]
 fp   = "e999b034f347"
 rule = "whole-of"
 file = "scenes/dancer.md"

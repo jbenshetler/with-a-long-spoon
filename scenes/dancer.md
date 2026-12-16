@@ -34,7 +34,7 @@ Vee got in. "I don't want to talk about men."
 
 "Heard!" said Randi, and reached over and turned up the stereo.
 
-Randi had the heat on high and the song on loud, and she was singing the man's half.
+Randi had the heat on high, and she was singing the man's half.
 
 She sang it badly and on purpose, low in her chest, leaning on every line like a fellow at a piano who'd had two drinks and believed in himself, one wrist on the wheel and the other hand conducting the dashboard. Vee had the woman's half. She'd come in a beat late the first time, laughing, and then not late at all, and by the second verse they were at it properly, Randi pleading and Vee refusing, all the way down the long hill into town with the defroster roaring and the wipers going at nothing.
 
@@ -48,13 +48,15 @@ She sang it badly and on purpose, low in her chest, leaning on every line like a
 
 Vee laughed and looked out at the gray.
 
-The mall came up out of the flat lots off the bypass, wreathed and lit at eleven in the morning, its big entrance hung with a red bow the size of a car. Randi did not look for a space. She drove straight up to the striped curb under the bow, where a boy in a red vest was stamping his feet against the cold, and stopped the Mercedes in front of him with the song still going, the woman's half coming out the open window as she rolled it down.
+The mall came up out of the flat lots off the bypass, wreathed and lit at eleven in the morning, its big entrance hung with a red bow the size of a car. Randi did not look for a space. She drove straight up to the striped curb under the bow, where the valet, in a red vest, was stamping his feet against the cold, and stopped the Mercedes in front of him with the song still going, the woman's half coming out the open window as she rolled it down.
 
 "Morning," Randi said, and handed him the key with two fingers, the way you'd hand someone a cherry by the stem.
 
-The boy took it. He looked at Randi and then across the car at Vee, and then back at Randi, and he forgot, visibly, for a second, what the key was for.
+The valet took it. He looked at Randi and then across the car at Vee, and then back at Randi, and he forgot, visibly, for a second, what the key was for.
 
-They'd dressed for the world. That was what Vee would have said, if anyone had asked. Randi in a short pleated skirt and black tights and a cropped jacket the color of good cream, with her hair down for once, glossy and black over the collar; Vee in a skirt shorter than she'd have dared in October, bare-legged, because she ran warm and the cold only made her feel it, boots, and the olive coat open over a fitted rust top she'd bought for herself and not yet worn. She'd stood at her own mirror longer than she meant to. She'd told herself it was the season.
+They'd dressed for the world. That was what Vee would have said, if anyone had asked.
+
+Randi in a short pleated skirt and black tights and a cropped jacket the color of good cream, with her hair down for once, glossy and black over the collar; Vee in a skirt shorter than she'd have dared in October, bare-legged, because she ran warm and the cold only made her feel it, boots, and the olive coat open over a fitted rust top she'd bought for herself and not yet worn. She'd stood at her own mirror longer than she meant to. She'd told herself it was the season.
 
 Randi came around the hood and took her arm.
 
@@ -68,7 +70,9 @@ They did a lap of it first, arm in arm, for no reason but the lap. Past the pret
 
 They came round the fountain and there he was.
 
-He had a whole kingdom at the center court: a throne in red velvet, a sleigh behind it with a stuffed reindeer in harness, a fence of candy-cane posts with a velvet rope looping between them, fake snow banked up against everything in drifts you could see the seams in. And on the throne, Santa himself — a pillow of a belly under the red, a white beard hooked over his ears, his boots planted wide, a basset hound in a plaid bow tie standing on his knees with its paws on his chest and its ears hanging down past his belt while a girl in an elf hat crouched behind a camera and squeaked a rubber toy to make it look.
+He had a whole kingdom at the center court: a throne in red velvet, a sleigh behind it with a stuffed reindeer in harness, a fence of candy-cane posts with a velvet rope looping between them, fake snow banked up against everything in drifts you could see the seams in.
+
+And on the throne, Santa himself — a pillow of a belly under the red, a white beard hooked over his ears, his boots planted wide, a basset hound in a plaid bow tie standing on his knees with its paws on his chest and its ears hanging down past his belt while a young woman in an elf hat crouched behind a camera and squeaked a rubber toy to make it look.
 
 "Oh," Vee said. "Oh, *look.*"
 
@@ -100,7 +104,7 @@ Randi reached up and put the antlers on her anyway, settling them into her hair 
 
 "We're reindeer," said Randi, and that was all she'd say.
 
-So Vee took the other pair and put them on Randi, who stood still for it with her chin up and her eyes on Vee's face the whole time, and then the two of them went to the register and dipped their heads to the girl behind it so she could scan the tags off their antlers, bells going, Vee biting her lip to keep from laughing in the girl's face. They held the noses out to her in their palms, one each. The girl scanned them and put them in a little bag and did not crack.
+So Vee took the other pair and put them on Randi, who stood still for it with her chin up and her eyes on Vee's face the whole time, and then the two of them went to the register and dipped their heads to the clerk behind it so she could scan the tags off their antlers, bells going, Vee biting her lip to keep from laughing in the clerk's face. They held the noses out to her in their palms, one each. The clerk scanned them and put them in a little bag and did not crack.
 
 Vee tapped her phone on the reader before Randi could get to her wallet.
 
@@ -116,7 +120,7 @@ Vee shook her head just to hear the bell. "Okay. I'm ready."
 
 Vee laughed, and said okay, and went.
 
-The department store was at the far end, three floors of it, and Randi went in through the cosmetics like a woman coming home, past the counters and the girls in black and the smell of forty perfumes, and up the escalator, with Vee behind her in antlers drawing looks from every direction and finding she didn't mind any of them.
+The department store was at the far end, three floors of it, and Randi went in through the cosmetics without slowing, past the counters and the women in black and the smell of forty perfumes, and up the escalator, with Vee behind her in antlers drawing looks from every direction and finding she didn't mind any of them.
 
 The sweaters were on two long tables in the middle of the floor, folded in towers. Randi went through a tower not reading, touching, and pulled two from near the bottom without unfolding them. White. Fuzzy past all reason, a long soft pile that stood up off the knit and shed on Vee's coat the second Randi held one against her.
 
@@ -134,7 +138,7 @@ Something gleamed in Randi. "No, honey," she said. "It's just right." And then, 
 
 Vee laughed, a real one, out loud in the middle of the floor, and under it her nipples drew up tight under her bra as if they'd been addressed. She put it down to the laughing, and took the sweater.
 
-Vee turned over the tag on hers before she could stop herself. She read the right side first. She always did.
+Vee turned over the tag on hers before she could stop herself, and read the price. She always did.
 
 Randi took the tag out of her fingers and tucked it back inside the collar, out of sight.
 
@@ -166,7 +170,7 @@ Vee stood there with the rust showing through all that white like a fire behind 
 
 They came out of their two doors at nearly the same time and met in front of the mirror. Randi in white fuzz to the hip and the pleated skirt and red legs all the way down into her little boots, the antlers tipped a degree to one side. She looked like something off the top of a very expensive cake. She looked delighted with herself.
 
-Vee had put the sweater on over nothing but her bra, and the inside of it was nearly as soft as the outside; it moved on her when she breathed. It stopped at the top of her skirt. The green went up her legs dark and smooth and disappeared under the hem, and the whole of her in the long mirror was white and green and red-haired and tall, a girl who had been gift-wrapped and knew it.
+Vee had put the sweater on over nothing but her bra, and the inside of it was nearly as soft as the outside; it moved on her when she breathed. It stopped at the top of her skirt. The green went up her legs dark and smooth and disappeared under the hem, and the whole of her in the long mirror was white and green and red-haired and tall, a woman who had been gift-wrapped and knew it.
 
 She looked at herself a long moment. Then she looked at Randi, in the mirror, looking at her.
 
@@ -182,7 +186,9 @@ The line had moved on without them and come round again, and it was mostly coupl
 
 "Her," said the wife. "Go ahead."
 
-Vee crouched in her short skirt and her green tights, the white fuzz stretching tight across her as she went down, and got both hands into the terrier's wiry coat, and the terrier leaned into her and sighed. Above her the wife made a small sound in her throat. Vee looked up. The husband was gazing at the terrier, at the top of its head, with an intensity no terrier had ever earned. Vee pressed her lips together and it got out anyway, a snort and then a giggle she turned into a cough, and she stood up quick with her face hot and didn't dare look at Randi.
+Vee crouched in her short skirt and her green tights, the white fuzz stretching tight across her as she went down, and got both hands into the terrier's wiry coat, and the terrier leaned into her and sighed.
+
+Above her the wife made a small sound in her throat. Vee looked up. The husband was gazing at the terrier, at the top of its head, with an intensity no terrier had ever earned. Vee pressed her lips together and it got out anyway, a snort and then a giggle she turned into a cough, and she stood up quick with her face hot and didn't dare look at Randi.
 
 They turned around. Behind them was a couple in their thirties, her in a good wool coat and him in a knit cap, and in her arms a Yorkie with a red Christmas bow tied up in the hair between its ears. Vee crouched again and made noises at it she'd have been embarrassed to make at a baby, and the Yorkie licked her chin.
 
@@ -224,10 +230,11 @@ Randi put both hands on Santa's shoulder, and without getting off his knee she b
 
 The flash went.
 
-Under Vee's thigh, something that had nothing to do with Christmas announced itself. Vee looked down at his lap, and her mouth went into a round *oh*, and she looked up at Randi. She watched Randi's eyes go where hers had gone, down to Santa's lap, the leg still up in the air, and then come back up to Vee's face, and Randi broke into a cackle. Vee went over sideways against her, shaking, and Randi's leg came down and the two of them nearly went off the front of his knees together in a heap of white fuzz and antlers and bells, and Santa, God bless him, put one arm out and caught them both by the waist and held them on, and said, from deep in the beard, with enormous dignity, "Ho. Ho. Ho."
+Under Vee's thigh, something that had nothing to do with Christmas announced itself. Vee looked down at his lap, and her mouth went into a round *oh*, and she looked up at Randi. She watched Randi's eyes go where hers had gone, down to Santa's lap, the leg still up in the air, and then come back up to Vee's face, and Randi broke into a cackle.
+
+Vee went over sideways against her, shaking, and Randi's leg came down and the two of them nearly went off the front of his knees together in a heap of white fuzz and antlers and bells, and Santa, God bless him, put one arm out and caught them both by the waist and held them on, and said, from deep in the beard, with enormous dignity, "Ho. Ho. Ho."
 
 The flash went a third time.
-
 
 The elf printed them while they stood at the little counter by the sleigh with their noses still on, Santa behind them already saying hello to a dachshund in a voice that had not quite come all the way back. Three prints, in a cardboard folder with a snowflake on it. Randi paid before Vee could get her phone out, and didn't look at her while she did it.
 
@@ -247,11 +254,15 @@ They walked out through the court with their noses and antlers still on, ringing
 
 "How's your week?" Randi said.
 
-"Finals." Vee watched the boy in the red vest come round the end of the lot with the Mercedes. "So. Finals."
+"Finals." Vee watched the valet come round the end of the lot with the Mercedes. "So. Finals."
 
 Randi nodded, and didn't ask anything else, and Vee didn't offer, and they stood there in the cold with their bells going, perfectly happy.
 
-She drove Vee back to the dorm with the heat roaring and the song on again, and they didn't sing it this time, only hummed it, and at the curb Randi put the car in park and came around and pulled her into the hug right there on the sidewalk, white fuzz into white fuzz, the antlers knocking together over their heads, and Vee stood in it humming all over, the whole day still going in her, ready for what came after the hug. There'd been a time she had to brace for it. Now she stood waiting on it. It was a funny thing, if you stopped to look at it, that there wasn't anyone else she said goodbye to like—
+She drove Vee back to the dorm with the heat roaring and the song on again, and they didn't sing it this time, only hummed it.
+
+At the curb Randi put the car in park and came around and pulled her into the hug right there on the sidewalk, white fuzz into white fuzz, the antlers knocking together over their heads, and Vee stood in it humming all over, the whole day still going in her, ready for what came after the hug.
+
+There'd been a time she had to brace for it. Now she stood waiting on it. It was a funny thing, if you stopped to look at it, that there wasn't anyone else she said goodbye to like—
 
 "Hold still," Randi said, and reached up and took Vee's nose off, and put it in Vee's coat pocket, and left her hand there. Her own she kept on. She came up on her toes and kissed her, and the foam of it brushed Vee's cheek, and the giggle came up out of Vee and took the thought with it.
 
