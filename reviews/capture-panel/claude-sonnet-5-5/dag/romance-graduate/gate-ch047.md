@@ -1,30 +1,30 @@
-*capture-dag-v3-grounded · gate ch047 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha e8b2877f6519 · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch045 · history ch001..ch045 · ledger no seed 2842911e0cf3 · 2026-12-15*
+*capture-dag-v3-grounded · gate ch047 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 6ff659966f39 · dated · memory grounded: facts ck-ch040@consensus (audited, 9 non-fact sentence(s) dropped, 4 trimmed) + raw ch041..ch046 · history ch001..ch046 · ledger no seed a06a09fda776 · 2026-12-16*
 
 REACTION
 
-Oh, this is a palate cleanser, and a deliberate one. She wakes in his bed, he's gone to the gym, she says "men suck," and the book runs straight to Randi and a mall. After the Chili's chapter I understand the instinct. I still notice what she did: she took her hurt about him to the one person who is secretly half of him.
+This is the first chapter in a while where I laughed the whole way through, and under the laughing I was getting steadily more uneasy. Vee wakes up alone in Pace's bed, calls Randi, and says "Men suck." The book has spent three chapters building the missing word, and now Vee takes the ache to the one person who is part of what's causing it. Randi doesn't ask a thing. She turns the stereo up. I'd call that the best soft landing she's done, because it's so light that Vee never notices she's being caught.
 
-The best thing is the car song. It's "Baby, It's Cold Outside," and Randi's reading of it is the whole book in miniature: "He never has to say it, honey. If he said it, she'd have to answer him." That's Pace's silence, and Vee laughs and doesn't hear it. I heard it. Randi is explaining her own man's withholding as seduction, and Vee takes it as a joke about a song. It was delicious and a little cruel.
+The car song is the sharpest moment. Randi explains that the man never asks the woman to stay, he just keeps making it warmer inside and leaves the door open. "He never has to say it, honey. If he said it, she'd have to answer him." That is Pace and the whole book, and she says it to Vee's face while Vee giggles. Randi is analyzing her own boyfriend's silence for the girl that silence is hurting, and she sounds almost tender about it. I got a real chill. She also sounded like she'd been crying when Vee said "men suck," and nobody on the page picked that up.
 
-The mall is pure charm, and I don't resent it. Antlers, foam noses, Santa's lap, the Yorkie woman asking "Do you live together?" and Randi saying "We're not roommates." That line is the chapter. The date-couple frame has been sitting on these two for pages, and strangers read it instantly. This is also the public outing Vee asked Pace for, and she's getting it from Randi. That's the sharpest irony in the book. They're seen in public, together, being a couple, and Vee doesn't know she's getting it from the wrong person.
+The Santa scene is funny and charged, which I didn't expect. The antlers, the "we're not roommates," the sweater that's a size too small and the "everybody's going to want to pet the reindeer" line, Vee's body answering like she'd been addressed, and Santa's very un-Santa reaction. Vee has stopped bracing for the kiss. She now stands there waiting for it, and the goodbye finally comes with her nose in her pocket and a second kiss with more in it. She goes home wet and thinking about Pace, which is the part I find nastiest and also most erotic, because Randi's mouth is feeding the other man's bed.
 
-The heat is a real simmer. The sweater that's too small, "Everybody's going to want to pet the reindeer," her nipples answering, the green tights Randi picks for her hair. Then Santa's reaction under Vee's thigh. That's funny, but Randi's leg up and her look at Vee's face is the charge. The curb kiss is the turn: Vee stood waiting on it, and the kiss got longer again. Then she thinks of his bed and gets wet, and the book doesn't say whose heat it was. Vee doesn't ask.
+Randi keeping the falling photo, thumb on the corner, is a lovely small ache. She pays for everything again and tucks the price tag out of sight, the same leash as the shoes, but this time Vee bought the antlers first and it felt like parity. That's more dangerous.
 
-Gripes: the shopping wind-up is long, and it's the third soft chapter in a row. Randi keeps paying for things, and the price-tag tuck-in is the leash again. Also no Pace and no payoff for Chili's. "I'll tell you when you're ready" also tells me what Randi thinks she's doing.
+Gripes: it's another mall-and-shopping-gag chapter, with a long set-up and a repeated beat structure. It's low on plot. Nothing moves toward the reveal, and Pace is offstage except as the thing Vee fled. The narration also does its "she'd have to answer him" job twice. But the heat and the dread are both real.
 
-GATE 46 — Dancer
+GATE 47 — Dancer
 DECISION: CONTINUE
-CAPTURE: 7
-NEXT: 7
+CAPTURE: 8
+NEXT: 8
 HEAT: 2
 ROMANCE: 2
-ALMOST-STOPPED: none. The nearest was the long sweater-and-hosiery shopping stretch: "Randi went through a tower not reading, touching, and pulled two from near the bottom without unfolding them."
-WHY: "We're not roommates" and Randi's "if he said it, she'd have to answer him" are the best beats, the date Vee wanted from Pace being given to her by Randi. It's charming and simmering, but it's another soft chapter and I'm owed the collision.
+ALMOST-STOPPED: none. The nearest was the long department-store sweater sequence, "The sweaters were on two long tables in the middle of the floor, folded in towers."
+WHY: Randi explaining Pace's silence to Vee through a pop song, and Vee now waiting for the kiss instead of bracing, is the best dread beat in a few chapters. The Santa lap is a surprisingly hot, funny set piece. It's a lighter, shopping-style bridge, but the pull toward Randi is the engine now.
 
 LEDGER
-+ LOVE: "He never has to say it, honey. If he said it, she'd have to answer him." Randi explains Pace's silence through a song, and Vee laughs.
-+ LOVE: "We're not roommates." Strangers read Vee and Randi as a couple at once.
-+ SUSPICION: Vee ran to Randi with her Pace hurt, so Randi is now the place she brings every wound. That could tip Randi into saying something true.
-+ GRUDGE: Randi paying, and tucking the price tag out of sight, is the leash again, and it's a third soft chapter.
-~ F35.2 DEEPENED: Vee stood waiting for the kiss rather than bracing, and the goodbye grew again.
-~ F22.1 DEEPENED: Randi paid for the sweaters and prints and hid the price, so Vee's debt grows.
++ FEAR: Vee runs to Randi whenever Pace's missing word hurts, so Randi is now the soft landing for the exact wound she helps cause.
++ LOVE: Randi singing the man's half badly on purpose, and the car song's "he never has to say it, honey."
++ LOVE: The reindeer photo set, and Randi keeping the falling one, thumb at the corner.
++ SUSPICION: Randi sounded like she'd been crying when Vee said "men suck," and nothing has explained it.
+~ F40.3 DEEPENED: Vee now stands waiting for the goodbye kiss and thinks of Pace's bed afterward, so the pull runs both ways.
+~ W46.4 SHIFTED: The plan still hasn't moved, but Vee's wound is feeding Randi directly, so the next break should come soon.

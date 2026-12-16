@@ -1,32 +1,30 @@
-*capture-dag-v3-grounded · gate ch029 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha b1f671200c5d · dated · memory grounded: facts ck-ch020@consensus (audited, 6 non-fact sentence(s) dropped, 1 trimmed) + raw ch021..ch028 · history ch001..ch028 · ledger no seed fe07d9a3c102 · 2026-12-14*
+*capture-dag-v3-grounded · gate ch029 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha b1f671200c5d · dated · memory grounded: facts ck-ch020@consensus (audited, 8 non-fact sentence(s) dropped, 3 trimmed) + raw ch021..ch028 · history ch001..ch028 · ledger no seed 4dd5dec10fdf · 2026-12-16*
 
-Randi in his foyer, flushed and pleased, handing him a version of Vee's morning as if it were a gift. That's the chapter, and I felt it in my teeth. It's the second time I've watched her walk into his house carrying Vee, and this time she can't hide how happy it makes her. She never says it, but she's the girl who got the confession. She's also the one who knows Vee is coming tomorrow night, in her shoes and her scarf, because she arranged it.
+Randi shows up as the soft landing again, and this time I got to watch her do it to Pace. I think it's her best work in the book. She told him Vee "cried," and in ch28 Vee didn't. She called Vee "a wreck." She said "I wanted to keep her," and that part is true, which is why it works. Then she said "Give her a day" twice, as if it were a soothing prediction. It's an instruction, the same one she gave Vee about waiting a day before going to Pace. Both of them are now holding still on her say-so. Pace doesn't see it. He "would not text her. That was not a thing he had decided. It was only what he was." That's the sweetest and most damning line in the chapter, because his best trait is being used as the lock.
 
-The report is edited, and the edits are the point. "She cried." I was in that room, and Vee didn't cry. Randi tells him Vee went through it "the parts that made her look bad first", which is both flattering and a kind of lie. Then there's "Give her a day", said to him as if the day were his to give. She told Vee "He won't text you", and now she's telling Pace to wait, so each of them is being handed the same script from opposite sides. Pace says it himself at the end: he won't text her, "not a thing he had decided. It was only what he was." That's how well Randi's got him read, and it's chilling. She isn't even steering him anymore. She's just predicting him, and he's staying in the box she drew.
+The sex is hot, and it's the "tell me" ritual with the roles flipped. Randi isn't asking this time. She volunteers the bra, the walk around her, the hands up the skirt, the thumb behind the knee and the sound Vee made. She tells it to Pace while it's happening to her own body, so she's feeding him and feeding herself in the same breath. I noticed the details that were left out. There's no scarf, no "move in," no kiss at the door, and no plan for tomorrow. She gave him the erotic version and hid the logistics, and he took it. The bit where she presses her hand flat on the table that's a bench, and fidgets with the bracelet, is a lovely small tell. She knows what it is, he doesn't know she knows, and neither will say it.
 
-The heat is real. The "in her bra" story starts it. Then the shoe scene gets retold from underneath the long skirt, ankle to thigh, her thumb in the soft place behind the knee, "she made a sound and hoped I didn't hear it", and Randi riding him while she tells it with her own body answering. After a book of Vee's side of that scene (I read it two chapters ago as "just dress-up"), getting the other side is deliciously nasty. Vee thought it was nothing. Randi hasn't stopped thinking about it. And that hand on the table that is the bench, the bracelet jiggled, the look that isn't the look you give a table. She knows. She knows Vee told her what's under that tabletop, and she folds her clothes on it anyway.
+The fake text still hasn't surfaced. Pace's phone is in the same room and he has no idea. I'm at the point where the book is deliberately making me wait, and that's working, though I'm getting impatient.
 
-I'm gladder than I expected about the Sheri ride. It's a bit sudden, a new woman at the end of a chapter. But it's the first time anyone outside the triangle has said it plainly: "Two of them at once." "Not yet." Pace tells her Randi "likes her", and Sheri is the first person to say "complicated" and "worth it" in the same breath. Pace gushing about Vee's thumb on the oak joint and the math book put back "like it had burned her" is the loveliest, most damning thing in the chapter, because it's love, and Sheri hears it before he does. "Listen to you." Her having watched Vee glare into one drink adds a quiet little cut.
-
-Small gripe: Sheri's "hell of a backside" and the swinging ponytail lingers a bit long for a walk-on, and the "she could turn it on a person inside a breath" line is the narrator explaining a woman I just met. But it's a real scene, not filler.
-
-The dread is clean now. Tomorrow night Vee walks into his den in Randi's black dress, Randi's shoes, Randi's scarf, apologizing in Randi's timing. Pace thinks he's receiving the real Vee. And Randi, tonight, is the only one who knows how much of it is hers.
+Then the Saturday ride with Sheri. It's a bit of a jolt to meet a new character, and a quiet, talky coda after a peak. But "Two of them at once," "She knows. She likes her," and "And the redhead?" "Not yet" are the clearest anyone has said the plan out loud. It's a bit on the nose, and the book explains itself again. I did like Pace being unable to stop talking about Vee. His speech about the oak chair is the realest love in the chapter, and Sheri hearing it makes the dread worse. Tonight is Saturday night, and Vee is walking into his house in Randi's shoes and Randi's scarf.
 
 GATE 29 — Space
 DECISION: CONTINUE
 CAPTURE: 8
-NEXT: 9
+NEXT: 10
 HEAT: 3
 ROMANCE: 2
-ALMOST-STOPPED: none. The nearest was Sheri's handlebar chatter: "Sheri remarked on women the way other people remarked on the weather."
-WHY: Randi retelling the morning in bed, with her own body answering the story, is the hottest and sneakiest thing she's done. Her edits ("She cried"), her "Give her a day", and Pace calmly agreeing to be what she predicted make the apology scene feel set. Sheri's "Listen to you" is the first honest outside voice.
+ALMOST-STOPPED: none. The nearest was the Sheri ride coda, "Sheri remarked on women the way other people remarked on the weather."
+WHY: Randi turning Vee's worst night into her own bedroom story, and into Pace's silence, is the best ugly beat in a while. The hand on the bench-table and the heat of the telling are properly charged. Sheri's "Not yet" spells things out, but I'm racing to Saturday night.
 
 LEDGER
-+ SUSPICION: Randi told Pace Vee "cried" and "give her a day". She's shaping what both of them believe about the fight, and he's following her script without knowing it.
-+ FEAR: Pace not texting is "just what he was", so Randi's prediction is now a trap. Vee will walk in dressed by Randi to a man waiting exactly as Randi said.
-+ LOVE: Pace telling Sheri about Vee's thumb on the oak joint and the math book she put back "like it had burned her".
-+ LOVE: Randi's "I haven't stopped thinking about her", the thumb behind the knee, her own body answering the story.
-+ WAITING: Saturday night, Vee in the black dress, cognac shoes and green scarf at Pace's door, with Randi's fingerprints all over it.
-+ SUSPICION: Sheri is a new outside witness who already knows about both women, so the triangle won't stay sealed.
-~ S28.2 CONFIRMED: Randi's "He won't text you" matches what she tells Pace here, and she's managing both ends of the fight.
-~ S23.3 DEEPENED: Randi edits what Pace hears ("she cried") and Pace edits what Randi hears about the bar.
++ FEAR: Randi's "give her a day" has now kept both Pace and Vee waiting on her say-so, so the reunion is her stage-managed scene and neither of them knows.
++ GRUDGE: Sheri's "Two of them at once... Not yet" lays the plan out in plain words, and the ride tacked onto the end reads like a recap.
++ SUSPICION: Randi lied that Vee cried, and left the scarf, the dress and the timing out of her telling to Pace, so he thinks Saturday is spontaneous.
++ LOVE: Pace talking about Vee and the oak chair, and Sheri saying "Listen to you."
++ WAITING: Saturday night, with Vee at his door in Randi's shoes, Randi's scarf and the little black dress, and whether the "wish I was a dress" text finally comes up.
+~ S28.2 DEEPENED: Randi again shaped what Pace hears first, and his phone is still in the house, with the fake text still unmentioned.
+~ G27.4 DEEPENED: The fake text is still unmentioned by anyone. It reads as deliberate now, and I'm impatient.
+~ W26.5 DEEPENED: Pace and Vee haven't spoken, so the text still can't come up until Saturday at the earliest.
+~ S23.3 DEEPENED: Randi again told Pace only the heated half of the day, and cut the plan.
+~ F28.1 DEEPENED: Randi's script for Vee's apology is now matched by Pace's enforced silence, so both sides of the reunion are hers.

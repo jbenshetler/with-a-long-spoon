@@ -92,13 +92,13 @@ Vee was crying again, quieter, a different kind.
 
 "So what do you actually want?" Randi said. "Underneath all of it."
 
-"I tried that." Vee wiped her face with the heel of her hand. "I asked for what I thought I wanted. No. I demanded it. A place outside his home. A name for the world." Her voice went, and she let it. "I thought I'd cry it out. I've broken up before. A month, I thought. A month would do it." She laughed, and it came out wet. "I won't lie, I've counted every one of the twenty-eight days. It's not even close. I can't miss him like this. I don't care anymore. I want him back more than anything."
+"I tried that." Vee wiped her face with the heel of her hand. "I asked for what I thought I wanted. No. I demanded it. A place outside his home. A name for the world." Her voice went, and she let it. "I thought I'd cry it out. I've broken up before. A month, I thought. A month would do it." She laughed, and it came out wet. "I won't lie, I've counted every one of the twenty-eight days. It's not even close. I can't miss him like this. I want him back more than anything."
 
-"This is what you want?"
+"You're sure?" Randi wasn't smiling. "Really sure, gorgeous?"
 
-"More than anything."
+"I've seen what my life is like without him. I can't live that way." It came out steadier than anything she'd said since the plane. "I'd rather have him without a name. Without my pride. I'd rather have him."
 
-"Then you take this into your own hands. Words are the whole war. Don't use them. Don't get drawn back into a battle you just lost." Her voice dropped, certain, and Vee felt it settle over her like a thing being decided for her and by her at once. "You've got that good long coat." A beat. She stopped there, and let the rest hang in the room, and waited for Vee to find it.
+"Okay." Randi let out a breath. "Then I know what to do. Words are the whole war. Don't use them. Don't get drawn back into a battle you just lost." Her voice dropped, certain, and Vee felt it settle over her like a thing being decided for her and by her at once. "You've got that good long coat." A beat. She stopped there, and let the rest hang in the room, and waited for Vee to find it.
 
 "You mean…?"
 

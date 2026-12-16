@@ -1,33 +1,31 @@
-*capture-dag-v3-grounded · gate ch049 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 4d34092e7e04 · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch046 · history ch001..ch046 · ledger no seed f6b961331bbb · 2026-12-14*
+*capture-dag-v3-grounded · gate ch049 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 282248fe5e2e · dated · memory grounded: facts ck-ch040@consensus (audited, 9 non-fact sentence(s) dropped, 4 trimmed) + raw ch041..ch048 · history ch001..ch048 · ledger no seed f8ed6e2f4d18 · 2026-12-16*
 
 REACTION
 
-There it is. Vee finally says it to his face, in his doorway, and I felt my chest drop. Chapter 45 and 46 were her circling it in the dark. This one makes her walk in and ask. I'm relieved the book stopped stalling.
+Finally. After four chapters of the ache getting restated, she says it straight at the door. She doesn't take the sentence to Randi, and she doesn't shove it down under a quilt. She asks "What am I to you?" with her coat still buttoned, and I wanted to stand up. The detail that works best is her not bringing the bag in. She has made herself ready to leave, and that makes it real.
 
-"Believe what I do" is the jacket line, and hearing it in his mouth hurt. The worst part is how reasonable he is. "Do any of your friends have a relationship you'd rather have than this one?" is a real answer, and it's also a dodge. She sees both and hates that he made the true thing pull against the point. "Words are cheap," and "you still won't spend them on me." That one is the best line she's had.
+Pace's answers are the awful part, and I mean awful as praise. "Most important person in my life" is lovely and does nothing. Then "Do any of your friends have a relationship you'd rather have?" is a real dodge. It's a true thing used to push on the wrong question. Then "Words are cheap. Believe what I do," which is exactly the jacket line, and she turns it right back: "you still won't spend them on me." That's her best line in the book. His arms folding and the line held at cost made me want to shake him and hold him at once. I know why he can't. He'd have to lie or confess, and his courtesy has locked him in. I'm furious at him in the good way.
 
-Her speech about the warm house, the care, "like my body comes with me attached," is lovely and ugly in the right proportion. I loved that she wouldn't take the escape hatch of "I'm not complaining."
+The exit is great. She cries, turns her face so he doesn't get that too, and he reaches with the hand that settles everything. The narration says "Not the hand in place of the word," which is a little explaining, but she's right and she doesn't take it. "Vee," once, and not the word she came for. Cold outside, and she doesn't go back in.
 
-The dramatic irony is brutal. I know why he can't say it. He's got Randi, the secret, and the fact that any name he gave Vee would be a lie. The chapter never leans on that, and I'm grateful. His arms folding and the cold going out of him when he sees her cry is the best small beat. He reaches with his hand again, and she sees "not the hand in place of the word." She's learned his whole language and she's refusing it. That's growth.
+Gripes: the drive-up opening re-explains the ache for the fifth time, and "all of that is in here, inside this house" repeats the ch46 speech. The jacket's cost is finally here, though, and the plan has to break now. Randi's offstage, flying out, and I'm worried Vee's heading straight to a text to her.
 
-Gripes: the opening drive-up is long. The heat and the porch and the "warm house" catalogue repeat what the last three chapters said. It's also an eleven-minute argument that I've basically read twice. But the walk-out finally breaks the pattern, and I'm racing.
-
-I want him to chase her. I'm afraid he stays.
-
-GATE 47 — Believe Me
+GATE 49 — Believe Me
 DECISION: CONTINUE
-CAPTURE: 8
-NEXT: 9
+CAPTURE: 9
+NEXT: 10
 HEAT: 0
 ROMANCE: 3
-ALMOST-STOPPED: none. The nearest was the long drive-up and warm-house stretch: "He would have brought the heat up hours ago."
-WHY: Vee finally asks to his face, and "Believe what I do" meets "Words are cheap, and you still won't spend them on me." She walks out instead of settling for the hand. It's heat-free and the premise is on its fifth lap, but the break has me racing.
+ALMOST-STOPPED: none. The nearest was the drive-up rumination, "Her whole world turned around him now, and she could not say what they were."
+WHY: Vee asking it straight, getting "Believe what I do," and handing back "you still won't spend them on me" is the confrontation I've waited ten chapters for. Walking out into the cold is the right move. The opening rehashes the ache, but I need to know what he does now.
 
 LEDGER
-+ LOVE: "Words are cheap, and you still won't spend them on me." Vee turning his own language back on him and refusing the hand in place of the word.
-+ FEAR: Pace stays silent after she walks out, saying "I'll be here" a third time, and Vee leaves for January with the break unrepaired.
-+ SUSPICION: Pace can't name her because any name would expose Randi, so the silence is cover as much as principle.
-~ F44.3 DEEPENED: She stopped counting and asked outright, and got "believe what I do."
-~ W46.2 ANSWERED: Pace said nothing and reached with his hand instead of fighting for her; she left.
-~ S46.4 CONFIRMED: He failed the test again, and she walked out rather than accept it.
-~ G45.4 RESOLVED: The no-name beat finally becomes a scene instead of a lap, so I'll stop grumbling.
++ LOVE: "Words are cheap, and you still won't spend them on me." Vee finally throws it back at him.
++ LOVE: Vee refusing the door kiss and not carrying her bag in. The ultimatum is in her body before her mouth.
++ FEAR: Pace's "believe what I do" is the one sentence he can say without lying. The plan is going to be what breaks it, and he'll hold the line until it does.
++ WAITING: What Pace does once she's gone, and whether he tells Vee or Randi first.
++ SUSPICION: Vee is flying home in the morning with the question unanswered, and Randi is already gone. Pace may finally break while both women are away.
+~ F44.3 RESOLVED: She asked outright this time and left when he wouldn't answer. The silence isn't hardening into a rule anymore.
+~ F45.3 RESOLVED: She asked a third time and walked out when he held the line, so she isn't learning to stop asking.
+~ W46.4 ANSWERED: The plan moved. The missing word finally cost something real.
+~ F48.1 SHIFTED: Both doors being closed has turned into Vee closing Pace's herself.

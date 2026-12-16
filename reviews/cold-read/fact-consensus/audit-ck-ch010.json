@@ -1,90 +1,21 @@
 {
  "checkpoint": "reviews/cold-read/fact-consensus/ck-ch010.md",
- "checkpoint_sha256": "97cf163b34160d10b9d357b670367ec7bbf723b809888efbd8ba07c51552eb95",
+ "checkpoint_sha256": "ac73eb847ee18bf6ec325eca5f865f06704671ebd2223f9b15a039e98c95d0d7",
  "auditor": "claude-opus-5-5",
  "prompt_sha256": "6bd7a907436eed73dc0cc6159ce03d6df0642815ae6e938ea9099239aa6515a3",
- "date": "2026-12-14",
- "bundle_sha256": "f1f38a1e5d1d0a4655821dde6deb0069858282658c6f173279f0337e7627f6e3",
+ "date": "2026-12-16",
+ "bundle_sha256": "6e5282c78a86e8074bc6fc7c164ae5680c49fe99151935285e094157118ebc79",
  "counts": {
-  "FACT": 308,
-  "INFERENCE": 5,
-  "TRIM": 1
+  "FACT": 335,
+  "INFERENCE": 2,
+  "TRIM": 3,
+  "CONTRADICTED": 1
  },
  "units": [
   {
    "id": "U001",
    "section": "Who's who",
-   "text": "Randi is petite. (ch1)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"She was petite, and her face tilted up to him with the slight perpetual surprise\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U002",
-   "section": "Who's who",
-   "text": "Randi has blue eyes. (ch1)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"The blue eyes, which were her best feature, which were the feature she had used.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U003",
-   "section": "Who's who",
-   "text": "Randi has black hair. (ch1)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"He brushed a strand of black hair back behind her ear with one hand\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U004",
-   "section": "Who's who",
-   "text": "Randi lived in Kentucky until she was nine. (ch1)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"She had told him once, sheepish, when he asked — Kentucky, until she was nine\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U005",
-   "section": "Who's who",
-   "text": "Randi has a decade of dance and cheer training. (ch1)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"the line of her doing what a decade of dance and cheer had trained the line of her to do\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U006",
-   "section": "Who's who",
-   "text": "Randi is twenty-one. (ch1)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"past everything she had spent twenty-one years making sure was all there was to find\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U007",
-   "section": "Who's who",
-   "text": "Randi belongs to a sorority. (ch1)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"her sorority took only girls built to the one scale\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U008",
-   "section": "Who's who",
-   "text": "Pace built the furniture in his house. (ch1)",
+   "text": "Pace built his own furniture. (ch1)",
    "label": "FACT",
    "kept": null,
    "quote": "\"He had told her, when she toured the house, that he had built the furniture.\"",
@@ -92,7 +23,7 @@
    "final": "FACT"
   },
   {
-   "id": "U009",
+   "id": "U002",
    "section": "Who's who",
    "text": "Pace built the bench himself. (ch1)",
    "label": "FACT",
@@ -102,9 +33,59 @@
    "final": "FACT"
   },
   {
-   "id": "U010",
+   "id": "U003",
    "section": "Who's who",
-   "text": "Daphne is a woman from Pace's past. (ch1)",
+   "text": "Randi is petite. (ch1)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"She was petite, and her face tilted up to him\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U004",
+   "section": "Who's who",
+   "text": "Randi has black hair. (ch1)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"He brushed a strand of black hair back behind her ear\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U005",
+   "section": "Who's who",
+   "text": "Randi has startlingly blue eyes. (ch1)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"her eyes were intensely blue and very awake.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U006",
+   "section": "Who's who",
+   "text": "Randi lived in Kentucky until she was nine. (ch1)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"She had told him once, sheepish, when he asked — Kentucky, until she was nine\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U007",
+   "section": "Who's who",
+   "text": "Randi is twenty-one. (ch1)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"past everything she had spent twenty-one years making sure was all there was to find\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U008",
+   "section": "Who's who",
+   "text": "Pace once failed to respect an emotional boundary set by Daphne. (ch1)",
    "label": "FACT",
    "kept": null,
    "quote": "\"Daphne had built a door, once, and he had not respected it.\"",
@@ -112,7 +93,7 @@
    "final": "FACT"
   },
   {
-   "id": "U011",
+   "id": "U009",
    "section": "Who's who",
    "text": "Brooke is the chapter president. (ch2)",
    "label": "FACT",
@@ -122,9 +103,9 @@
    "final": "FACT"
   },
   {
-   "id": "U012",
+   "id": "U010",
    "section": "Who's who",
-   "text": "Randi sits on the sorority board as Standards. (ch2)",
+   "text": "Randi sits on the sorority's Standards board. (ch2)",
    "label": "FACT",
    "kept": null,
    "quote": "\"she sat on the board herself, Standards\"",
@@ -132,27 +113,27 @@
    "final": "FACT"
   },
   {
-   "id": "U013",
+   "id": "U011",
    "section": "Who's who",
    "text": "Sloane is a sorority sister. (ch2)",
    "label": "FACT",
    "kept": null,
-   "quote": "\"It always was at this hour, the sisters drifting in and out for Pilates or coffee or brunch.\"",
+   "quote": "\"Sloane on the couch with the coffee and the laptop.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U014",
+   "id": "U012",
    "section": "Who's who",
    "text": "Kinsey is a sorority sister. (ch2)",
    "label": "FACT",
    "kept": null,
-   "quote": "\"It always was at this hour, the sisters drifting in and out for Pilates or coffee or brunch.\"",
+   "quote": "\"Kinsey cross-legged on the rug with a bowl of cereal.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U015",
+   "id": "U013",
    "section": "Who's who",
    "text": "Pace is a math PhD student. (ch2)",
    "label": "FACT",
@@ -162,9 +143,9 @@
    "final": "FACT"
   },
   {
-   "id": "U016",
+   "id": "U014",
    "section": "Who's who",
-   "text": "Randi has a single room because of her Standards seat. (ch2)",
+   "text": "Randi's Standards position entitles her to a private room. (ch2)",
    "label": "FACT",
    "kept": null,
    "quote": "\"Standards rated a single — one of the few tangible perquisites of a seat on the board\"",
@@ -172,29 +153,29 @@
    "final": "FACT"
   },
   {
+   "id": "U015",
+   "section": "Who's who",
+   "text": "Sloane is in the sorority house common room. (ch2)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"Sloane on the couch with the coffee and the laptop.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U016",
+   "section": "Who's who",
+   "text": "Kinsey is in the sorority house common room. (ch2)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"Kinsey cross-legged on the rug with a bowl of cereal.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
    "id": "U017",
    "section": "Who's who",
-   "text": "Vee has dark red hair. (ch3)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"a warm dark red that sparked to copper wherever the wind lifted it into the sun\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U018",
-   "section": "Who's who",
-   "text": "Vee has cinnamon freckles and a snub nose. (ch3)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"A snub nose, tipped up at the end, and cinnamon freckles thrown across it\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U019",
-   "section": "Who's who",
-   "text": "Vee is tall with an hourglass figure. (ch3)",
+   "text": "Vee is tall and curvy. (ch3)",
    "label": "FACT",
    "kept": null,
    "quote": "\"Tall, and built on a lavish scale, lush in a way that had nothing curated about it\"",
@@ -202,39 +183,89 @@
    "final": "FACT"
   },
   {
-   "id": "U020",
+   "id": "U018",
    "section": "Who's who",
-   "text": "Cassie is Vee's classmate. (ch4)",
+   "text": "Vee has dark red hair that turns copper in the sun. (ch3)",
    "label": "FACT",
    "kept": null,
-   "quote": "\"with Cassie beside her unpacking a granola bar and the wrong textbook\"",
+   "quote": "\"a warm dark red that sparked to copper wherever the wind lifted it into the sun\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U019",
+   "section": "Who's who",
+   "text": "Vee has a snub nose and cinnamon freckles. (ch3)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"A snub nose, tipped up at the end, and cinnamon freckles thrown across it\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U020",
+   "section": "Who's who",
+   "text": "Vee moves like an athlete. (ch3)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"And she moved like an athlete despite all of it\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
    "id": "U021",
    "section": "Who's who",
-   "text": "Meg lives on Vee's floor. (ch4)",
+   "text": "Cassie is Vee’s classmate. (ch4)",
    "label": "FACT",
    "kept": null,
-   "quote": "\"She'd been coming out of the dining hall with Meg from her floor\"",
+   "quote": "\"took her usual two-thirds of the way back, with Cassie beside her unpacking a granola bar\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
    "id": "U022",
    "section": "Who's who",
-   "text": "Vee wears a cardigan over her better shirt on purpose. (ch4)",
+   "text": "Meg lives on Vee's floor. (ch4)",
    "label": "FACT",
    "kept": null,
-   "quote": "\"She had worn the cardigan over the better shirt on purpose this morning, as she did most mornings\"",
+   "quote": "\"coming out of the dining hall with Meg from her floor, dark-haired, easygoing Meg\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
    "id": "U023",
    "section": "Who's who",
-   "text": "Vivienne's surname is Thorne. (ch5)",
+   "text": "Meg is dark-haired and easygoing. (ch4)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"coming out of the dining hall with Meg from her floor, dark-haired, easygoing Meg\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U024",
+   "section": "Who's who",
+   "text": "Vee covers herself with a cardigan on purpose. (ch4)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"She had worn the cardigan over the better shirt on purpose this morning\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U025",
+   "section": "Who's who",
+   "text": "Vee thinks with her mother's disapproving voice. (ch4)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"the one that lived in her mother's mouth and had moved into hers\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U026",
+   "section": "Who's who",
+   "text": "Vee's full name is Vivienne Thorne. (ch5)",
    "label": "FACT",
    "kept": null,
    "quote": "\"Vivienne Thorne. V.T. Yes, like the university.\"",
@@ -242,9 +273,29 @@
    "final": "FACT"
   },
   {
-   "id": "U024",
+   "id": "U027",
    "section": "Who's who",
-   "text": "Pace has brown hair. (ch5)",
+   "text": "Pace is a math graduate student. (ch5)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"Did I just warn a math PhD that my calculus was hard?\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U028",
+   "section": "Who's who",
+   "text": "Pace is finishing a PhD. (ch5)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"Underneath it he seemed young to be finishing a PhD\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U029",
+   "section": "Who's who",
+   "text": "Pace has brown hair cut close. (ch5)",
    "label": "FACT",
    "kept": null,
    "quote": "\"a high forehead under brown hair cut close\"",
@@ -252,7 +303,7 @@
    "final": "FACT"
   },
   {
-   "id": "U025",
+   "id": "U030",
    "section": "Who's who",
    "text": "Pace has a cleft chin. (ch5)",
    "label": "FACT",
@@ -262,7 +313,7 @@
    "final": "FACT"
   },
   {
-   "id": "U026",
+   "id": "U031",
    "section": "Who's who",
    "text": "Pace has a birthmark near his ear. (ch5)",
    "label": "FACT",
@@ -272,19 +323,29 @@
    "final": "FACT"
   },
   {
-   "id": "U027",
+   "id": "U032",
    "section": "Who's who",
-   "text": "Pace is finishing a math PhD. (ch5)",
+   "text": "Pace has a nick through his eyebrow and a birthmark by his ear. (ch5)",
    "label": "FACT",
    "kept": null,
-   "quote": "\"Underneath it he seemed young to be finishing a PhD\"",
+   "quote": "\"a thin pale nick through the eyebrow, and a mark by his ear\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U028",
+   "id": "U033",
    "section": "Who's who",
-   "text": "Randi drives a car with the top down. (ch6)",
+   "text": "Pace has thick-knuckled hands. (ch5)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"his fingers were thick at the knuckles\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U034",
+   "section": "Who's who",
+   "text": "Randi drives a convertible. (ch6)",
    "label": "FACT",
    "kept": null,
    "quote": "\"The top was down. She had the heat blowing on her legs\"",
@@ -292,19 +353,49 @@
    "final": "FACT"
   },
   {
-   "id": "U029",
+   "id": "U035",
    "section": "Who's who",
-   "text": "Vee has clear green eyes and peach skin. (ch6)",
+   "text": "Vee has clear green eyes with gold in them. (ch6)",
    "label": "FACT",
    "kept": null,
-   "quote": "\"Tall and lush, clear green eyes, the gold in their depths visible only on close inspection. Peach skin that loved to blush.\"",
+   "quote": "\"clear green eyes, the gold in their depths visible only on close inspection\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U030",
+   "id": "U036",
    "section": "Who's who",
-   "text": "Cassie wears a plain navy swimsuit. (ch7)",
+   "text": "Vee has freckles under her makeup. (ch6)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"under a base that hid them from the room and not from her\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U037",
+   "section": "Who's who",
+   "text": "Pace's house is reached by gravel. (ch6)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"By the time the gravel came up under her tires she was wet\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U038",
+   "section": "Who's who",
+   "text": "Cassie has a boxy frame. (ch7)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"she'd sooner put her boxy frame in a t-shirt and cut-offs\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U039",
+   "section": "Who's who",
+   "text": "Cassie has a boxy frame and a plain navy swimsuit. (ch7)",
    "label": "FACT",
    "kept": null,
    "quote": "\"The suit was navy and plain and older than their friendship\"",
@@ -312,7 +403,7 @@
    "final": "FACT"
   },
   {
-   "id": "U031",
+   "id": "U040",
    "section": "Who's who",
    "text": "Vee did synchronized swimming at sixteen. (ch7)",
    "label": "FACT",
@@ -322,17 +413,17 @@
    "final": "FACT"
   },
   {
-   "id": "U032",
+   "id": "U041",
    "section": "Who's who",
-   "text": "Christine works at the Middle Eastern restaurant. (ch8)",
+   "text": "Christine runs the restaurant and knows Pace. (ch8)",
    "label": "FACT",
    "kept": null,
-   "quote": "\"The woman who came around the counter to seat them was older, gray coming in\"",
+   "quote": "\"Christine fed me twice what I ordered and wouldn't put it on the bill.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U033",
+   "id": "U042",
    "section": "Who's who",
    "text": "Pace is a competitive powerlifter. (ch8)",
    "label": "FACT",
@@ -342,37 +433,7 @@
    "final": "FACT"
   },
   {
-   "id": "U034",
-   "section": "Who's who",
-   "text": "Pace's best competition finish is third. (ch8)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"Badly. Best I've ever done is third.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U035",
-   "section": "Who's who",
-   "text": "Pace has lived in town four years. (ch8)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"Four years he'd been in town.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U036",
-   "section": "Who's who",
-   "text": "Pace writes six hours a day. (ch8)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"He wrote six hours a day and then stopped, because after six it was no good.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U037",
+   "id": "U043",
    "section": "Who's who",
    "text": "Vee likes Carole King. (ch8)",
    "label": "FACT",
@@ -382,9 +443,29 @@
    "final": "FACT"
   },
   {
-   "id": "U038",
+   "id": "U044",
    "section": "Who's who",
-   "text": "Vee is to be inducted into an honor society. (ch10)",
+   "text": "Brooke is Randi's sorority president. (ch9)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"Brooke was the chapter president and did not need to stand\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U045",
+   "section": "Who's who",
+   "text": "Pace's blue synthetic hiking shirt. (ch10)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"His shirt was bright blue. Synthetic, fitted close\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U046",
+   "section": "Who's who",
+   "text": "Vee is being inducted into an honor society. (ch10)",
    "label": "FACT",
    "kept": null,
    "quote": "\"The honor society, the one with the certificate and the dinner\"",
@@ -392,19 +473,19 @@
    "final": "FACT"
   },
   {
-   "id": "U039",
+   "id": "U047",
    "section": "Who's who",
-   "text": "Vee's mother will come to the induction, but her father will not. (ch10)",
+   "text": "Vee's mother will come to the induction and her father will not. (ch10)",
    "label": "FACT",
    "kept": null,
-   "quote": "\"whether her parents would come down, her mother yes and her father no for work\"",
+   "quote": "\"her mother yes and her father no for work\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U040",
+   "id": "U048",
    "section": "Who's who",
-   "text": "Vee owns a black dress for dinners. (ch10)",
+   "text": "Vee owns one black dress for formal dinners. (ch10)",
    "label": "FACT",
    "kept": null,
    "quote": "\"There's a black dress in the back of my closet.\"",
@@ -412,79 +493,29 @@
    "final": "FACT"
   },
   {
-   "id": "U041",
+   "id": "U049",
    "section": "Relationships",
-   "text": "Randi is Pace's girlfriend. (ch1)",
+   "text": "Pace wraps Randi in the cashmere blanket she brought to his house. (ch1)",
    "label": "FACT",
    "kept": null,
-   "quote": "\"the face of a woman who had just had an extraordinary evening with her boyfriend\"",
+   "quote": "\"the cashmere one she had brought after the second week\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U042",
+   "id": "U050",
    "section": "Relationships",
-   "text": "Randi gives Pace the safeword red. (ch1)",
+   "text": "Randi and Pace have done bondage before this night. (ch1)",
    "label": "FACT",
    "kept": null,
-   "quote": "\"Tell me your word.\"",
+   "quote": "\"in control even when blindfolded and tied\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U043",
+   "id": "U051",
    "section": "Relationships",
-   "text": "Randi locks the bathroom door. (ch1)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"he heard the small click of the lock turning over, which was not a thing she had ever done before\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U044",
-   "section": "Relationships",
-   "text": "Randi decided to hide herself from Pace behind her face. (ch1)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"The one he had found was going back behind it, and she was not coming out again.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U045",
-   "section": "Relationships",
-   "text": "In the past, Pace intruded on Daphne's feelings, and it cost him. (ch1)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"he had gone in where he had not been asked, and it had cost him more than he had known\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U046",
-   "section": "Relationships",
-   "text": "Randi routinely locks Pace's front door when she enters. (ch1)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"she always locked it behind her, first thing, before anything else\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U047",
-   "section": "Relationships",
-   "text": "Pace calls Randi beautiful after the scene. (ch1)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"The face had been called beautiful, on the bed, by the man who had put her on the bench\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U048",
-   "section": "Relationships",
-   "text": "Randi lies to Brooke about where she spent the night. (ch2)",
+   "text": "Randi lies to Brooke about her paper and where she was. (ch2)",
    "label": "FACT",
    "kept": null,
    "quote": "\"There's the place on Wilson that stays open.\"",
@@ -492,87 +523,77 @@
    "final": "FACT"
   },
   {
-   "id": "U049",
-   "section": "Relationships",
-   "text": "Brooke questions Randi about where she spent the night. (ch2)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"Where did you end up working?\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U050",
-   "section": "Relationships",
-   "text": "Brooke questions Randi about Pace. (ch2)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"That's actually his name? Like he goes by Pace?\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U051",
-   "section": "Relationships",
-   "text": "Randi frames the desire as a threesome for Pace. (ch3)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"A threesome, with him. He would not have to find her a woman\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
    "id": "U052",
    "section": "Relationships",
-   "text": "Randi deliberately collides with Vee. (ch3)",
+   "text": "Pace asks whether Randi wants to taste another woman. (ch3)",
    "label": "FACT",
    "kept": null,
-   "quote": "\"Randi giving half a head and enough weight that the accident appeared entirely to happen to her\"",
+   "quote": "\"Would you like to taste another woman?\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
    "id": "U053",
    "section": "Relationships",
-   "text": "Pace points out Vee to Randi. (ch3)",
+   "text": "Randi frames the desire as a threesome gift to Pace. (ch3)",
    "label": "FACT",
    "kept": null,
-   "quote": "\"Pace said, and pointed. He had his eyes on Randi\"",
+   "quote": "\"but a girlfriend offering her man a gift, which was merely sexy.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
    "id": "U054",
    "section": "Relationships",
-   "text": "Randi chooses Vee. (ch3)",
+   "text": "Randi and Pace have been together four weeks. (ch3)",
    "label": "FACT",
    "kept": null,
-   "quote": "\"Yeah. I like her.\"",
+   "quote": "\"Four weeks in she'd learned he did things\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
    "id": "U055",
    "section": "Relationships",
-   "text": "Pace accepts Randi's condition that he participate. (ch3)",
+   "text": "Randi sits beside Vee in stats. (ch4)",
    "label": "FACT",
    "kept": null,
-   "quote": "\"All right, then: with him. He could show her.\"",
+   "quote": "\"Randi dropped into the seat on Vee's other side, the aisle side\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
    "id": "U056",
    "section": "Relationships",
-   "text": "Randi tells Vee she loves her. (ch4)",
+   "text": "Randi calls Vee a fox. (ch4)",
    "label": "FACT",
    "kept": null,
-   "quote": "\"This was the best. *Love you, girl.*\"",
+   "quote": "\"You're a total fox, you know that?\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
    "id": "U057",
+   "section": "Relationships",
+   "text": "Cassie declines to go to coffee with Randi. (ch4)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"just a person declining a thing that wasn't hers\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U058",
+   "section": "Relationships",
+   "text": "Pace helps Vee solve a calculus problem. (ch5)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"Pace's small crossed mark in the margin, her own clean lines under it, the problem solved\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U059",
    "section": "Relationships",
    "text": "Pace asks permission to call Vee. (ch5)",
    "label": "FACT",
@@ -582,7 +603,7 @@
    "final": "FACT"
   },
   {
-   "id": "U058",
+   "id": "U060",
    "section": "Relationships",
    "text": "Vee gives Pace her number. (ch5)",
    "label": "FACT",
@@ -592,57 +613,47 @@
    "final": "FACT"
   },
   {
-   "id": "U059",
-   "section": "Relationships",
-   "text": "Randi urges Vee to date Pace. (ch5)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"You should go out with him.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U060",
-   "section": "Relationships",
-   "text": "Pace takes Vee for frozen yogurt. (ch5)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"By late afternoon she and Pace were standing under the neon in a too-bright shop\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
    "id": "U061",
    "section": "Relationships",
-   "text": "Pace teaches Vee how to solve the challenge problem. (ch5)",
+   "text": "Cassie says Pace looked at Randi like a great-aunt. (ch5)",
    "label": "FACT",
    "kept": null,
-   "quote": "\"Put them together, at right angles, and they're one thing.\"",
+   "quote": "\"the way you'd look at somebody's great-aunt.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
    "id": "U062",
    "section": "Relationships",
-   "text": "Pace tells Randi about his date with Vee. (ch6)",
-   "label": "FACT",
+   "text": "Their frozen-yogurt outing is their first date. (ch5)",
+   "label": "INFERENCE",
    "kept": null,
-   "quote": "\"like nobody had ever told her when to stop\"",
-   "quote_verified": true,
-   "final": "FACT"
+   "quote": "",
+   "quote_verified": null,
+   "final": "INFERENCE"
   },
   {
    "id": "U063",
    "section": "Relationships",
-   "text": "Randi says she already likes Vee. (ch6)",
+   "text": "Randi demands details about Pace’s time with Vee. (ch6)",
    "label": "FACT",
    "kept": null,
-   "quote": "\"I already do,\" Randi said, and it came out easy and bright",
+   "quote": "\"she had come here tonight wanting to hear about a girl\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
    "id": "U064",
+   "section": "Relationships",
+   "text": "Randi drives to Pace’s house after his outing with Vee. (ch6)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"he had known she would come; he had known since about the second block of the walk home\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U065",
    "section": "Relationships",
    "text": "Pace asks Vee to dinner on Saturday. (ch7)",
    "label": "FACT",
@@ -652,49 +663,49 @@
    "final": "FACT"
   },
   {
-   "id": "U065",
-   "section": "Relationships",
-   "text": "Cassie defends Vee against the catcallers. (ch7)",
-   "label": "INFERENCE",
-   "kept": null,
-   "quote": "",
-   "quote_verified": null,
-   "final": "INFERENCE"
-  },
-  {
    "id": "U066",
    "section": "Relationships",
-   "text": "Vee accepts Pace's dinner invitation. (ch8)",
+   "text": "Pace tells Vee not to answer his invitation that night. (ch7)",
    "label": "FACT",
    "kept": null,
-   "quote": "\"The froyo had been yesterday, and tomorrow was already his\"",
+   "quote": "\"Who asked a girl out and then told her not to answer?\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
    "id": "U067",
    "section": "Relationships",
-   "text": "Vee lets Pace order for her. (ch8)",
+   "text": "Vee accepts Pace’s dinner invitation. (ch8)",
    "label": "FACT",
    "kept": null,
-   "quote": "\"the relief of handing the choice across the table went through her\"",
+   "quote": "\"It's—Saturday. We're getting dinner.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
    "id": "U068",
    "section": "Relationships",
-   "text": "Pace asks permission to choose Vee's meal. (ch8)",
+   "text": "Vee lets Pace order for her. (ch8)",
    "label": "FACT",
    "kept": null,
-   "quote": "\"and then he said, 'May I choose?'\"",
+   "quote": "\"Three words, and the relief of handing the choice across the table went through her\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
    "id": "U069",
    "section": "Relationships",
-   "text": "Vee and Pace share their first kiss after dinner. (ch8)",
+   "text": "Pace holds Vee's hand after dinner. (ch8)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"He held out his hand to her. No ceremony in it, and no hurry. She took it.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U070",
+   "section": "Relationships",
+   "text": "Vee kisses Pace first. (ch8)",
    "label": "FACT",
    "kept": null,
    "quote": "\"She kept it small — her mouth to his, light, hardly there, and held.\"",
@@ -702,149 +713,69 @@
    "final": "FACT"
   },
   {
-   "id": "U070",
-   "section": "Relationships",
-   "text": "Pace accepts Vee's refusal without arguing. (ch8)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"He didn't argue. He didn't do anything she'd braced for\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
    "id": "U071",
    "section": "Relationships",
-   "text": "Vee initiates her first kiss with Pace. (ch8)",
+   "text": "Randi holds Vee’s hand in front of Brooke. (ch8)",
    "label": "FACT",
    "kept": null,
-   "quote": "\"He was already walking away and I pulled him back and I did it.\"",
+   "quote": "\"She had taken Vee's hand somewhere in the saying of it\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
    "id": "U072",
    "section": "Relationships",
-   "text": "Vee initiates a second kiss with Pace. (ch8)",
+   "text": "Pace asks Vee hiking. (ch9)",
    "label": "FACT",
    "kept": null,
-   "quote": "\"Then she leaned in and took it.\"",
+   "quote": "\"and he asked me hiking. After, walking back.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
    "id": "U073",
    "section": "Relationships",
-   "text": "Vee tells Cassie she kissed Pace. (ch9)",
+   "text": "Randi calls Vee her dear friend in front of Brooke. (ch9)",
    "label": "FACT",
    "kept": null,
-   "quote": "\"He was already walking away and I pulled him back and I did it.\"",
+   "quote": "\"Vee's my dear friend\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
    "id": "U074",
    "section": "Relationships",
-   "text": "Vee accepts Pace's hiking invitation. (ch9)",
+   "text": "Pace treats Vee's blister. (ch10)",
    "label": "FACT",
    "kept": null,
-   "quote": "\"I said yes. I said yes so fast it was\"",
+   "quote": "\"Hot spot. We can fix that.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
    "id": "U075",
    "section": "Relationships",
-   "text": "Vee tells Randi that she kissed Pace. (ch9)",
+   "text": "Pace gives Vee his only dry shirt. (ch10)",
    "label": "FACT",
    "kept": null,
-   "quote": "\"Two days I'd known him. I do not do that\"",
+   "quote": "\"His only dry shirt.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
    "id": "U076",
    "section": "Relationships",
-   "text": "Randi calls Vee her dear friend in front of Brooke. (ch9)",
+   "text": "Vee undresses in front of Pace by choice. (ch10)",
    "label": "FACT",
    "kept": null,
-   "quote": "\"at *dear friend,* at the cool, damp hand closing over hers in front of these women\"",
+   "quote": "\"Then her hands went to the top button of her shirt.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
    "id": "U077",
    "section": "Relationships",
-   "text": "Randi holds Vee's hand in front of Brooke. (ch9)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"she held it there on the white top in plain view of the two of them\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U078",
-   "section": "Relationships",
-   "text": "Vee excludes Cassie from the smoothie outing. (ch9)",
-   "label": "INFERENCE",
-   "kept": null,
-   "quote": "",
-   "quote_verified": null,
-   "final": "INFERENCE"
-  },
-  {
-   "id": "U079",
-   "section": "Relationships",
-   "text": "Randi asks Vee for a full report about Pace. (ch9)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"Okay, I need a full report and I need it now.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U080",
-   "section": "Relationships",
-   "text": "Pace removes Vee's boot to treat her heel. (ch10)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"He had the boot unlaced. He worked the heel free and slid it off\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U081",
-   "section": "Relationships",
-   "text": "Pace apologizes for not asking about Vee's boots. (ch10)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"I'm sorry. I didn't think to ask about the boots.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U082",
-   "section": "Relationships",
-   "text": "Pace gives Vee his only dry shirt. (ch10)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"Folded. Clean. Dry. He drew it out from under the rest and held it out to her\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U083",
-   "section": "Relationships",
-   "text": "Vee removes her wet shirt. (ch10)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"The shirt came open the whole way and her hands went up to her shoulders and pushed it back.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U084",
-   "section": "Relationships",
-   "text": "Pace looks at Vee without touching her. (ch10)",
+   "text": "Pace looks at Vee but does not touch her. (ch10)",
    "label": "FACT",
    "kept": null,
    "quote": "\"He didn't lean in. He didn't lift a hand.\"",
@@ -852,19 +783,19 @@
    "final": "FACT"
   },
   {
-   "id": "U085",
+   "id": "U078",
    "section": "Relationships",
-   "text": "Vee keeps Pace's flannel shirt. (ch10)",
+   "text": "Vee keeps Pace's flannel. (ch10)",
    "label": "FACT",
    "kept": null,
-   "quote": "\"I kept the shirt. I didn't ask. He didn't ask for it back.\"",
+   "quote": "\"I kept the shirt. I didn't ask.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U086",
+   "id": "U079",
    "section": "What I know that they don't",
-   "text": "Randi decides Pace must not know more about the self he found. (ch1)",
+   "text": "Pace does not know Randi has decided to hide herself from him. (ch1)",
    "label": "FACT",
    "kept": null,
    "quote": "\"something in her needed him not to know any more than he already did\"",
@@ -872,169 +803,29 @@
    "final": "FACT"
   },
   {
-   "id": "U087",
+   "id": "U080",
    "section": "What I know that they don't",
-   "text": "Pace does not know what Randi decided in the bathroom. (ch1)",
+   "text": "Brooke does not know where Randi really spent the night. (ch2)",
    "label": "FACT",
    "kept": null,
-   "quote": "\"the smile of a man who had just had a beautiful night with a beautiful woman\"",
+   "quote": "\"I — went to a study group at first and then I just wanted somewhere quieter.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U088",
+   "id": "U081",
    "section": "What I know that they don't",
-   "text": "Brooke asks Randi how her paper is progressing. (ch2)",
+   "text": "Vee does not know Pace is watching from a light pole. (ch3)",
    "label": "FACT",
    "kept": null,
-   "quote": "\"How's the paper coming?\"",
+   "quote": "\"far enough back to be nobody, a man waiting on someone\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U089",
+   "id": "U082",
    "section": "What I know that they don't",
-   "text": "Randi's sorority sisters do not know where she actually spent the night. (ch2)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"There's the place on Wilson that stays open.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U090",
-   "section": "What I know that they don't",
-   "text": "Vee does not know the collision was staged. (ch3)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"one of those collisions where both people apologize and neither one did it\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U091",
-   "section": "What I know that they don't",
-   "text": "Vee is unsure who caused the collision with Randi. (ch4)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"Or she walked into the girl; it had genuinely not been clear\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U092",
-   "section": "What I know that they don't",
-   "text": "Vee assumes Randi is texting some boy. (ch5)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"Some boy, Vee thought, amused, and looked back at her page.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U093",
-   "section": "What I know that they don't",
-   "text": "Randi introduces herself to Pace as if they were strangers. (ch5)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"She gave him her name as a single bare word and waited.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U094",
-   "section": "What I know that they don't",
-   "text": "Vee does not know Pace approached as part of his plan with Randi. (ch5)",
-   "label": "INFERENCE",
-   "kept": null,
-   "quote": "",
-   "quote_verified": null,
-   "final": "INFERENCE"
-  },
-  {
-   "id": "U095",
-   "section": "What I know that they don't",
-   "text": "Pace withholds Vee's private confession from Randi. (ch6)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"the true thing she had asked him to pretend she hadn't — and did not hand it over. It was hers.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U096",
-   "section": "What I know that they don't",
-   "text": "Vee does not know that Pace reports her date to Randi. (ch6)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"like nobody had ever told her when to stop\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U097",
-   "section": "What I know that they don't",
-   "text": "Randi asks if Pace's name is Paul. (ch9)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"Randi snapped her fingers twice, reaching after it and not catching it.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U098",
-   "section": "Motifs & images",
-   "text": "Pace says “There you are” to Randi. (ch1)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"There you are, Randi.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U099",
-   "section": "Motifs & images",
-   "text": "Randi feels a hum like a key turning in a lock. (ch1)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"almost not there, the size of a key turning in a lock\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U100",
-   "section": "Motifs & images",
-   "text": "The bench hides under a removable tabletop. (ch1)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"he lifted the top off the heavy, awkward table that stood there, revealing the bench it hid\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U101",
-   "section": "Motifs & images",
-   "text": "Randi said Pace is hard to say no to. (ch2)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"*He's hard to say no to,* she had said, in the kitchen\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U102",
-   "section": "Motifs & images",
-   "text": "Randi refuses to eat a cheeseburger. (ch3)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"I can't eat that.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U103",
-   "section": "Motifs & images",
-   "text": "Randi asks about the bench. (ch3)",
+   "text": "Vee does not know Randi and Pace are considering her for a threesome. (ch3)",
    "label": "FACT",
    "kept": null,
    "quote": "\"Do you think she'll like the bench?\"",
@@ -1042,47 +833,237 @@
    "final": "FACT"
   },
   {
-   "id": "U104",
-   "section": "Motifs & images",
-   "text": "Randi greets Vee with \"There you are.\". (ch4)",
+   "id": "U083",
+   "section": "What I know that they don't",
+   "text": "Pace knows Randi’s body responds strongly to the idea of another woman. (ch3)",
    "label": "FACT",
    "kept": null,
-   "quote": "\"until Randi said it, and all those red curls came whipping around\"",
+   "quote": "\"She had wanted it, and her body had said so before she could make the wanting mean anything safer.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U084",
+   "section": "What I know that they don't",
+   "text": "Vee thinks the collision with Randi was an accident. (ch4)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"it had genuinely not been clear, one of those collisions where both people apologize\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U085",
+   "section": "What I know that they don't",
+   "text": "Vee does not know her collision with Randi was engineered. (ch4)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"all of it folded down into three seconds of execution so clean it looked like nothing\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U086",
+   "section": "What I know that they don't",
+   "text": "Vee does not know Randi and Pace know each other. (ch5)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"She gave him her name as a single bare word and waited.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U087",
+   "section": "What I know that they don't",
+   "text": "Vee reads Randi's restlessness as boredom. (ch5)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"and her brain helpfully provided the explanation\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U088",
+   "section": "What I know that they don't",
+   "text": "Pace withholds Vee’s vulnerable confession from Randi. (ch6)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"the true thing she had asked him to pretend she hadn't — and did not hand it over\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U089",
+   "section": "What I know that they don't",
+   "text": "Cassie knows Vee has a Saturday dinner date with Pace. (ch8)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"It's—Saturday. We're getting dinner.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U090",
+   "section": "What I know that they don't",
+   "text": "Vee has not seen Pace's house. (ch9)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"I haven't been out there yet. To the house.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U091",
+   "section": "What I know that they don't",
+   "text": "Vee does not know about the sorority's Thursday chapter. (ch9)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"the fact of a Thursday Vee knew nothing about\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U092",
+   "section": "What I know that they don't",
+   "text": "Cassie knows Vee removed her wet shirt in front of Pace. (ch10)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"And I took my wet shirt off in front of him.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U093",
+   "section": "Motifs & images",
+   "text": "Randi locks the deadbolt as soon as she arrives. (ch1)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"she always locked it behind her, first thing, before anything else\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U094",
+   "section": "Motifs & images",
+   "text": "Steely Dan playing low in the house. (ch1)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"Steely Dan was going low under it all\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U095",
+   "section": "Motifs & images",
+   "text": "Pace slices an apple thin for Randi. (ch1)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"He had sliced it thin because she would eat thin slices\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U096",
+   "section": "Motifs & images",
+   "text": "Pace feeds Randi thin apple slices. (ch1)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"who tonight had finally let someone feed her\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U097",
+   "section": "Motifs & images",
+   "text": "Pace tells Randi that he has found her. (ch1)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"There you are, Randi.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U098",
+   "section": "Motifs & images",
+   "text": "The bench is hidden beneath a heavy tabletop. (ch1)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"he lifted the top off the heavy, awkward table that stood there, revealing the bench it hid\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U099",
+   "section": "Motifs & images",
+   "text": "Randi closes the sorority house door without her usual confident click. (ch2)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"Randi closed it behind her quietly, which was already wrong.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U100",
+   "section": "Motifs & images",
+   "text": "Randi's Kentucky accent comes out under strain. (ch3)",
+   "label": "TRIM",
+   "kept": "Randi's Kentucky accent comes out",
+   "quote": "\"had lost its edges: Kentucky, coming on.\"",
+   "quote_verified": true,
+   "final": "TRIM"
+  },
+  {
+   "id": "U101",
+   "section": "Motifs & images",
+   "text": "The bench appears disguised as a table again. (ch3)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"On her way into the bedroom she had slowed at the heavy table, ungainly with its top back on.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U102",
+   "section": "Motifs & images",
+   "text": "Pace responds by suggesting that they feed Randi. (ch3)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"Let's go feed you\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U103",
+   "section": "Motifs & images",
+   "text": "Randi says she will see Vee later. (ch4)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"See you later, okay?\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U104",
+   "section": "Motifs & images",
+   "text": "Stirring spoons ring throughout Chi Latte. (ch4)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"spoons going against the insides of cups, all over the room\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
    "id": "U105",
    "section": "Motifs & images",
-   "text": "Randi's flattery goes into Vee like a key in a lock. (ch4)",
-   "label": "FACT",
+   "text": "Vee hears her mother's voice about food. (ch5)",
+   "label": "CONTRADICTED",
    "kept": null,
-   "quote": "\"that Vee had felt it go in like a key in a lock\"",
+   "quote": "\"Today there was nothing. She bit her lower lip\"",
    "quote_verified": true,
-   "final": "FACT"
+   "final": "CONTRADICTED"
   },
   {
    "id": "U106",
-   "section": "Motifs & images",
-   "text": "The word \"floozies\" comes to Vee in her mother's voice. (ch4)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"the word arriving whole and in her mother's voice\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U107",
-   "section": "Motifs & images",
-   "text": "Vee hears the \"may\" in Pace's question. (ch5)",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"She heard it the way you hear a word that does not belong to the room\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U108",
    "section": "Motifs & images",
    "text": "Pace feeds Vee by buying frozen yogurt. (ch5)",
    "label": "FACT",
@@ -1092,9 +1073,19 @@
    "final": "FACT"
   },
   {
-   "id": "U109",
+   "id": "U107",
    "section": "Motifs & images",
-   "text": "Randi remembers the bench while driving. (ch6)",
+   "text": "Pace says \"may\". (ch5)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"But I'd love to see you sometime. May I call you?\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U108",
+   "section": "Motifs & images",
+   "text": "Randi relives the bench while driving. (ch6)",
    "label": "FACT",
    "kept": null,
    "quote": "\"The grips. Her hands closed on them, and she was facedown in the cradle again\"",
@@ -1102,9 +1093,19 @@
    "final": "FACT"
   },
   {
+   "id": "U109",
+   "section": "Motifs & images",
+   "text": "Randi relives \"there you are.\". (ch6)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"And then his voice, close, very soft.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
    "id": "U110",
    "section": "Motifs & images",
-   "text": "Randi locks the deadbolt on arrival. (ch6)",
+   "text": "Randi locks the deadbolt at Pace's. (ch6)",
    "label": "FACT",
    "kept": null,
    "quote": "\"The deadbolt went over before he had got up off the couch.\"",
@@ -1114,57 +1115,127 @@
   {
    "id": "U111",
    "section": "Motifs & images",
-   "text": "Steely Dan plays low in the front rooms. (ch6)",
+   "text": "Steely Dan plays at Pace's. (ch6)",
    "label": "FACT",
    "kept": null,
-   "quote": "\"and Steely Dan was going low in the front rooms\"",
+   "quote": "\"Steely Dan was going low in the front rooms.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
    "id": "U112",
    "section": "Motifs & images",
-   "text": "Randi remembers Pace saying \"There you are.\". (ch6)",
+   "text": "Randi feeds Pace wine from her mouth. (ch6)",
    "label": "FACT",
    "kept": null,
-   "quote": "\"And then his voice, close, very soft.\"",
+   "quote": "\"she came down and kissed him with it still in her mouth\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
    "id": "U113",
    "section": "Motifs & images",
-   "text": "Pace always eats with his right hand. (ch8)",
+   "text": "Randi's smile arranges. (ch6)",
    "label": "FACT",
    "kept": null,
-   "quote": "\"always the right, never the other, some consistent rule he kept\"",
+   "quote": "\"The flat of her hands stopped in his hair. Her smile arranged.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
    "id": "U114",
    "section": "Motifs & images",
-   "text": "Vee repeats Pace's \"May I choose?\" to Randi. (ch9)",
+   "text": "Water gives Vee relief from being watched. (ch7)",
    "label": "FACT",
    "kept": null,
-   "quote": "\"and then he said, 'May I choose?'\"",
+   "quote": "\"Nobody up there could see her. Nobody down here wanted anything.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
    "id": "U115",
    "section": "Motifs & images",
-   "text": "Pace feeds Vee a sandwich he made. (ch10)",
+   "text": "Pace eats with his right hand only. (ch8)",
    "label": "FACT",
    "kept": null,
-   "quote": "\"He pulled sandwiches from the pack, wrapped in wax paper twisted at the ends\"",
+   "quote": "\"always the right, never the other\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
    "id": "U116",
    "section": "Motifs & images",
-   "text": "Vee's mother's voice calls her a floozie. (ch10)",
+   "text": "Vee forgets to watch herself eat. (ch8)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"She wasn't watching herself eat, as some part of her almost always was, and she didn't notice she'd stopped.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U117",
+   "section": "Motifs & images",
+   "text": "Pace's phrase may I, first with the number and again at the menu. (ch8)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"May I. Not can I. Who even says that.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U118",
+   "section": "Motifs & images",
+   "text": "Pace feeds Vee by choosing a meal she cannot read from the menu. (ch8)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"when she shook her head he ordered, unhurried, deliberate, building it as he went\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U119",
+   "section": "Motifs & images",
+   "text": "Randi publicly names Vee as dear. (ch9)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"Vee's my dear friend\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U120",
+   "section": "Motifs & images",
+   "text": "Vee wears the cardigan in a room of bare arms. (ch9)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"in a room of bare arms and cropped quarter-zips it covered her like an apology\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U121",
+   "section": "Motifs & images",
+   "text": "Vee sits at a high window table. (ch9)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"The only seats left were a high white table in the window\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U122",
+   "section": "Motifs & images",
+   "text": "Randi's word \"ravish\" returns on the trail. (ch10)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"And Randi's word came up the trail behind her.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U123",
+   "section": "Motifs & images",
+   "text": "Vee's mother's voice says floozie. (ch10)",
    "label": "FACT",
    "kept": null,
    "quote": "\"The voice said *floozie* in her mother's exact word\"",
@@ -1172,7 +1243,37 @@
    "final": "FACT"
   },
   {
-   "id": "U117",
+   "id": "U124",
+   "section": "Motifs & images",
+   "text": "Leave no trace with the cherry pits. (ch10)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"We take nothing and leave nothing\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U125",
+   "section": "Motifs & images",
+   "text": "Pace feeds Vee a homemade sandwich after the climb. (ch10)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"He pulled sandwiches from the pack, wrapped in wax paper twisted at the ends\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U126",
+   "section": "Motifs & images",
+   "text": "Pace teaches Vee without making her feel small. (ch10)",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"She had it and he hadn't made her small to give it to her.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U127",
    "section": "Story so far",
    "text": "**Ch1 The Bench.**",
    "label": "FACT",
@@ -1182,149 +1283,49 @@
    "final": "FACT"
   },
   {
-   "id": "U119",
-   "section": "Story so far",
-   "text": "Randi begs Pace to make her come.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"Please make me come.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U120",
-   "section": "Story so far",
-   "text": "Pace slices a honeycrisp apple thin for Randi.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"The apple was a honeycrisp. He had sliced it thin\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U121",
-   "section": "Story so far",
-   "text": "Randi straddles Pace on the kitchen chair.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"Her knees bracketed his hips on the chair.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U122",
-   "section": "Story so far",
-   "text": "Pace uncovers the bench in his bedroom before Randi arrives.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"He leaned the top against the wall and went to the kitchen to wait for her.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U123",
-   "section": "Story so far",
-   "text": "Randi tells Brooke she has a paper before leaving a sorority event early.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"I left the sisterhood thing early, Pace. I told Brooke I had a paper.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U124",
-   "section": "Story so far",
-   "text": "Randi eats apple slices while sitting on Pace.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"She ate several slices like that. Bite, kiss, bite.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U125",
-   "section": "Story so far",
-   "text": "Pace reveals the hidden bench to Randi.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"She walked three steps into the bedroom and stopped.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U126",
+   "id": "U129",
    "section": "Story so far",
    "text": "Pace tells Randi he made the bench for her.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"He knew what she was reading — he had built it.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U127",
-   "section": "Story so far",
-   "text": "Pace undresses Randi in the bedroom.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"He reached up and took off her cardigan first\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U128",
-   "section": "Story so far",
-   "text": "Pace positions Randi facedown on the bench.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"until her chest met the shelf and her face settled into the cradle\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U129",
-   "section": "Story so far",
-   "text": "Pace places Randi facedown on the bench and spanks her.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"He brought his hand down on her, the first strike, palm flat\"",
+   "quote": "\"For you. Tonight.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
    "id": "U130",
    "section": "Story so far",
-   "text": "Pace edges Randi repeatedly.",
+   "text": "Randi arrives early after leaving a sorority event.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"He did not begin the edging until her ass was beautifully red\"",
+   "quote": "\"I left the sisterhood thing early, Pace.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
    "id": "U131",
    "section": "Story so far",
-   "text": "Randi cries quietly after her orgasm.",
+   "text": "Pace wraps Randi in a blanket and holds her on the bed.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"She was crying quietly with her face turned sideways against the head pad of the bench\"",
+   "quote": "\"he wrapped it around her shoulders and over her hips and tucked her into it\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
    "id": "U132",
    "section": "Story so far",
-   "text": "Pace wraps Randi in her cashmere blanket.",
+   "text": "Randi's safeword is red.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"the cashmere one she had brought after the second week\"",
+   "quote": "\"Red,\" she said. The word came out small.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
    "id": "U133",
    "section": "Story so far",
-   "text": "Randi flinches when Pace tells her she is beautiful.",
+   "text": "Randi flinches when Pace calls her beautiful.",
    "label": "FACT",
    "kept": null,
    "quote": "\"She flinched. Involuntary, the kind of flinch a body makes\"",
@@ -1334,20 +1335,20 @@
   {
    "id": "U134",
    "section": "Story so far",
-   "text": "Randi goes into Pace's bathroom alone.",
+   "text": "Randi locks the bathroom door.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"She went in. She shut the door behind her, gently\"",
+   "quote": "\"he heard the small click of the lock turning over\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
    "id": "U135",
    "section": "Story so far",
-   "text": "Randi arranges her face before returning to Pace.",
+   "text": "Randi decides she will hide herself from Pace from now on.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"the smile arranged on her face, the bright slightly surprised smile that was her best smile\"",
+   "quote": "\"The one he had found was going back behind it, and she was not coming out again.\"",
    "quote_verified": true,
    "final": "FACT"
   },
@@ -1357,52 +1358,172 @@
    "text": "Randi agrees to stay the night.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"The bed was made, because she had not slept in it.\"",
+   "quote": "\"Yes,\" she said, against his neck.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
    "id": "U137",
    "section": "Story so far",
-   "text": "Pace brings Randi to orgasm on the bench.",
+   "text": "Pace uncovers the bench in his bedroom before Randi arrives.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"A few slow strokes later she was coming.\"",
+   "quote": "\"he lifted the top off the heavy, awkward table that stood there, revealing the bench it hid\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
    "id": "U138",
    "section": "Story so far",
-   "text": "Randi arrives early at Pace's house.",
+   "text": "Randi straddles Pace at the kitchen table.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"I left the sisterhood thing early, Pace.\"",
+   "quote": "\"Her knees bracketed his hips on the chair.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
    "id": "U139",
    "section": "Story so far",
-   "text": "Randi lies against Pace while concealing her decision from him.",
+   "text": "Randi eats apple slices while sitting on Pace’s lap.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"She closed her eyes more tightly. She breathed against his neck. She let him hold her.\"",
+   "quote": "\"She ate several slices like that. Bite, kiss, bite.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
    "id": "U140",
    "section": "Story so far",
-   "text": "Pace respects the locked bathroom door because of his experience with Daphne.",
+   "text": "Pace reveals the uncovered bench to Randi.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"A closed door was hers, not his; you did not open it just because you could hear through it.\"",
+   "quote": "\"He opened the door, and stepped back, and held it open for her\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
    "id": "U141",
+   "section": "Story so far",
+   "text": "Randi asks Pace to show her.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"Show me,\" she said.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U142",
+   "section": "Story so far",
+   "text": "Pace undresses Randi slowly in the bedroom.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"He reached up and took off her cardigan first\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U143",
+   "section": "Story so far",
+   "text": "Pace positions Randi facedown on the bench.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"Hands on the grips. Get the position. I'll adjust you.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U144",
+   "section": "Story so far",
+   "text": "Pace spanks Randi while alternating strikes with touch.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"strikes and then touch and then strikes again\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U145",
+   "section": "Story so far",
+   "text": "Pace edges Randi repeatedly.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"He did not begin the edging until her ass was beautifully red\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U146",
+   "section": "Story so far",
+   "text": "Randi begs Pace to make her orgasm.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"Please make me come.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U147",
+   "section": "Story so far",
+   "text": "Pace gives Randi permission to orgasm.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"He put his fingers between her legs and stroked her as he had been, and this time he did not stop.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U148",
+   "section": "Story so far",
+   "text": "Randi cries quietly after her orgasm.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"She was crying quietly with her face turned sideways against the head pad\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U149",
+   "section": "Story so far",
+   "text": "Randi presses a bottle cap into her own nail bed.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"set the sharp inner edge of the cap under her thumbnail and pressed\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U150",
+   "section": "Story so far",
+   "text": "Randi returns to the bedroom with her social smile restored.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"the smile arranged on her face, the bright slightly surprised smile that was her best smile\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U151",
+   "section": "Story so far",
+   "text": "Pace hears Randi cry briefly but does not knock or call out.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"He did not knock. He did not call out.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U152",
+   "section": "Story so far",
+   "text": "Pace plans to put the table top back on the bench the next day.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"Tomorrow he would put the top back on and the bench would be an ungainly table again\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U153",
    "section": "Story so far",
    "text": "**Ch2 Standards.**",
    "label": "FACT",
@@ -1412,49 +1533,99 @@
    "final": "FACT"
   },
   {
-   "id": "U143",
+   "id": "U155",
    "section": "Story so far",
-   "text": "Randi says Pace does not teach her section.",
+   "text": "Pace drives a white pickup.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"He's not anywhere near mine.\"",
+   "quote": "\"is that the white pickup I keep seeing parked behind Hahn?\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U144",
+   "id": "U156",
    "section": "Story so far",
-   "text": "Randi returns to the sorority house before ten on Saturday morning.",
+   "text": "Randi claims she worked at a quiet place on Wilson.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"the common room was not empty. Saturday morning, before ten.\"",
+   "quote": "\"There's the place on Wilson that stays open.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U145",
+   "id": "U157",
    "section": "Story so far",
-   "text": "Brooke confirms Pace's name.",
+   "text": "Brooke asks whether Pace teaches Randi’s math section.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"said Brooke, like she was filing it\"",
+   "quote": "\"you're not in one of his sections\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U146",
+   "id": "U158",
    "section": "Story so far",
-   "text": "Brooke releases Randi from the conversation.",
+   "text": "Randi told the sisters Pace is hard to say no to.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"The conversation was over because Brooke had decided it was over.\"",
+   "quote": "\"she had said, in the kitchen, when the girls had asked why\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U147",
+   "id": "U159",
    "section": "Story so far",
-   "text": "Randi lies on her untouched bed in her clothes and shoes.",
+   "text": "Randi comes back to the sorority house on Saturday morning in last night's clothes.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"in last night's clothes, on a Saturday\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U160",
+   "section": "Story so far",
+   "text": "Brooke stops Randi in the common room to ask about the paper.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"How's the paper coming?\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U161",
+   "section": "Story so far",
+   "text": "Brooke checks Pace's name.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"like she was filing it\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U162",
+   "section": "Story so far",
+   "text": "Kinsey calls Pace short-cute.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"I feel like he's a short-cute.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U163",
+   "section": "Story so far",
+   "text": "Brooke ends the conversation and sends Randi to shower.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"Anyway, I'm sure you want to shower\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U164",
+   "section": "Story so far",
+   "text": "Randi lies on her bed in her clothes and shoes.",
    "label": "FACT",
    "kept": null,
    "quote": "\"She lay down on her bed on her back, in last night's clothes, with her shoes still on.\"",
@@ -1462,7 +1633,7 @@
    "final": "FACT"
   },
   {
-   "id": "U148",
+   "id": "U165",
    "section": "Story so far",
    "text": "Randi does not cry.",
    "label": "FACT",
@@ -1472,9 +1643,19 @@
    "final": "FACT"
   },
   {
-   "id": "U149",
+   "id": "U166",
    "section": "Story so far",
-   "text": "Randi does not read the two notifications on her phone.",
+   "text": "Randi reaches her private room after Brooke releases her.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"She opened the door of her room and went in and closed it\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U167",
+   "section": "Story so far",
+   "text": "Randi ignores two phone notifications.",
    "label": "FACT",
    "kept": null,
    "quote": "\"The screen showed two notifications. She did not read them.\"",
@@ -1482,27 +1663,7 @@
    "final": "FACT"
   },
   {
-   "id": "U150",
-   "section": "Story so far",
-   "text": "Brooke stops Randi in the common room and asks about her paper.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"Brooke was the chapter president and did not need to stand to stop someone\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U151",
-   "section": "Story so far",
-   "text": "Brooke notices Randi arriving in the previous night's clothes.",
-   "label": "INFERENCE",
-   "kept": null,
-   "quote": "",
-   "quote_verified": null,
-   "final": "INFERENCE"
-  },
-  {
-   "id": "U152",
+   "id": "U168",
    "section": "Story so far",
    "text": "**Ch3 The Pointing Game.**",
    "label": "FACT",
@@ -1512,9 +1673,19 @@
    "final": "FACT"
   },
   {
-   "id": "U154",
+   "id": "U170",
    "section": "Story so far",
-   "text": "Vee is in a stats class with Randi.",
+   "text": "Randi comes hard when Pace asks the question.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"The question reached her body before it reached her, and it took her all at once\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U171",
+   "section": "Story so far",
+   "text": "Vee and Randi share a stats class.",
    "label": "FACT",
    "kept": null,
    "quote": "\"And we've got a stats class together.\"",
@@ -1522,57 +1693,37 @@
    "final": "FACT"
   },
   {
-   "id": "U155",
+   "id": "U172",
    "section": "Story so far",
-   "text": "Pace asks again afterward, and Randi answers with a threesome.",
+   "text": "Randi makes her collision with Vee look accidental.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"Do you actually want to taste another woman?\"",
+   "quote": "\"Randi giving half a head and enough weight that the accident appeared entirely to happen to her\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U156",
+   "id": "U173",
    "section": "Story so far",
-   "text": "Randi asks Pace to do something different.",
+   "text": "Randi refuses food.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"*Let's do something different,* she said.\"",
+   "quote": "\"I can't eat that.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U157",
+   "id": "U174",
    "section": "Story so far",
-   "text": "Pace takes Randi to bed after she asks for something different.",
+   "text": "Randi asks Pace to do something different with her.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"He said nothing to it. He took her to bed.\"",
+   "quote": "\"She had asked for something different with her eyes on the table.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U158",
-   "section": "Story so far",
-   "text": "Pace asks Randi whether she wants to taste another woman.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"Would you like to taste another woman?\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U159",
-   "section": "Story so far",
-   "text": "Randi comes hard at the question.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"she came, hard, her sex clenching around him\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U160",
+   "id": "U175",
    "section": "Story so far",
    "text": "Pace asks the question again after sex.",
    "label": "FACT",
@@ -1582,9 +1733,9 @@
    "final": "FACT"
   },
   {
-   "id": "U161",
+   "id": "U176",
    "section": "Story so far",
-   "text": "Pace takes Randi for a walk on campus.",
+   "text": "Pace suggests a walk on campus.",
    "label": "FACT",
    "kept": null,
    "quote": "\"Let's go for a walk on campus\"",
@@ -1592,99 +1743,9 @@
    "final": "FACT"
   },
   {
-   "id": "U162",
+   "id": "U177",
    "section": "Story so far",
-   "text": "Randi rejects a woman who resembles her.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"She could have been Randi's sister.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U163",
-   "section": "Story so far",
-   "text": "Pace sets the rules: he points and Randi picks.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"I point. You pick.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U164",
-   "section": "Story so far",
-   "text": "Pace begins pointing out women for Randi to consider.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"he was *pointing*, in daylight, at a girl on the path\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U165",
-   "section": "Story so far",
-   "text": "Randi says maybe to the woman wearing round wire glasses.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"a real considering, the longest she'd held any of them\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U166",
-   "section": "Story so far",
-   "text": "Randi strongly rejects a blond girl in a blazer.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"Randi said, fast, and there was real feeling in the\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U167",
-   "section": "Story so far",
-   "text": "Pace points at Vee.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"Pace said, and pointed. He had his eyes on Randi\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U168",
-   "section": "Story so far",
-   "text": "Randi says yes to Vee.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"The word came out alone, with nothing around it\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U169",
-   "section": "Story so far",
-   "text": "Pace tells Randi to go get her.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"Go get her.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U170",
-   "section": "Story so far",
-   "text": "Pace offers to feed Randi.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"Let's go feed you\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U171",
-   "section": "Story so far",
-   "text": "Randi rejects two athletic-center women because they appear inseparable.",
+   "text": "Pace points at women and Randi rejects them.",
    "label": "FACT",
    "kept": null,
    "quote": "\"Those two go everywhere together. You'd get both or neither.\"",
@@ -1692,9 +1753,79 @@
    "final": "FACT"
   },
   {
-   "id": "U172",
+   "id": "U178",
    "section": "Story so far",
-   "text": "Randi learns Vee's name.",
+   "text": "Pace sets the game's rules.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"I point. You pick.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U179",
+   "section": "Story so far",
+   "text": "Randi says maybe to a girl on the library steps.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"the longest she'd held any of them. \"Maybe,\" Randi said.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U180",
+   "section": "Story so far",
+   "text": "Randi strongly rejects a blond woman who runs rooms.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"Randi said, fast, and there was real feeling\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U181",
+   "section": "Story so far",
+   "text": "Pace points to Vee outside the dining hall.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"Pace said, and pointed.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U182",
+   "section": "Story so far",
+   "text": "Randi says yes when Pace points out Vee.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"The word came out alone, with nothing around it\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U183",
+   "section": "Story so far",
+   "text": "Pace tells Randi to go get her.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"Go get her.\" Her eyes came open.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U184",
+   "section": "Story so far",
+   "text": "Randi approaches Vee after choosing her.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"their shoulders met, Randi giving half a head\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U185",
+   "section": "Story so far",
+   "text": "Randi learns Vee’s name.",
    "label": "FACT",
    "kept": null,
    "quote": "\"Her name is Vee.\"",
@@ -1702,7 +1833,57 @@
    "final": "FACT"
   },
   {
-   "id": "U173",
+   "id": "U186",
+   "section": "Story so far",
+   "text": "Randi asks whether Vee will like the bench.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"Do you think she'll like the bench?\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U187",
+   "section": "Story so far",
+   "text": "Randi looks at the covered bench before asking for something different.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"Now she looked at it, and her breath left her in a whoosh.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U188",
+   "section": "Story so far",
+   "text": "Pace brings Randi to orgasm with his mouth.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"She came the first time with his mouth on her\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U189",
+   "section": "Story so far",
+   "text": "Randi rejects a matched athletic pair because they would come together or not at all.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"Those two go everywhere together. You'd get both or neither.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U190",
+   "section": "Story so far",
+   "text": "Randi returns glowing and kisses Pace with delight.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"She arrived in front of him glowing.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U191",
    "section": "Story so far",
    "text": "**Ch4 See You Later.**",
    "label": "FACT",
@@ -1712,37 +1893,87 @@
    "final": "FACT"
   },
   {
-   "id": "U175",
+   "id": "U193",
    "section": "Story so far",
-   "text": "Vee waits for Randi in the statistics lecture room.",
+   "text": "Vee remains covered in her cardigan while believing she could wear the same revealing clothes.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"Vee got her notebook open and her pencil out and did not look at the door.\"",
+   "quote": "\"She kept her cardigan where it was.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U176",
+   "id": "U194",
    "section": "Story so far",
    "text": "Randi arrives and sits beside Vee.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"Randi dropped into the seat on Vee's other side, the aisle side\"",
+   "quote": "\"Randi dropped into the seat on Vee's other side\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U177",
+   "id": "U195",
    "section": "Story so far",
-   "text": "Randi introduces herself to Cassie.",
+   "text": "Randi sits between Vee and the aisle.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"Hi — I'm Randi. Yes, like the adjective.\"",
+   "quote": "\"the aisle side, so that Vee was between her and Cassie now\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U178",
+   "id": "U196",
+   "section": "Story so far",
+   "text": "Randi calls Vee a total fox.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"You're a total fox, you know that?\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U197",
+   "section": "Story so far",
+   "text": "Randi tells Vee she loves her.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"This was the best. *Love you, girl.*\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U198",
+   "section": "Story so far",
+   "text": "Randi uses a set bit when introducing herself.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"Yes, like the adjective. No, it's not a coincidence.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U199",
+   "section": "Story so far",
+   "text": "Vee sits at the high window table.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"The high table was by the window, two stools, tall.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U200",
+   "section": "Story so far",
+   "text": "Vee waits in the stats lecture to see if Randi will come.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"and was now in the third minute of not looking at the door.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U201",
    "section": "Story so far",
    "text": "Cassie responds with only her name.",
    "label": "FACT",
@@ -1752,29 +1983,19 @@
    "final": "FACT"
   },
   {
-   "id": "U179",
+   "id": "U202",
    "section": "Story so far",
-   "text": "Randi invites Vee to Chi Latte.",
+   "text": "Vee enters Chi Latte with Randi.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"Come to Chi Latte with me. Both of you.\"",
+   "quote": "\"Now she was walking under it with Randi holding the door\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U180",
+   "id": "U203",
    "section": "Story so far",
-   "text": "Cassie declines Randi's invitation.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"just a person declining a thing that wasn't hers\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U181",
-   "section": "Story so far",
-   "text": "Randi buys Vee an oat-milk latte.",
+   "text": "Randi orders Vee an oat-milk latte.",
    "label": "FACT",
    "kept": null,
    "quote": "\"Randi had ordered her an oat-milk latte\"",
@@ -1782,79 +2003,29 @@
    "final": "FACT"
   },
   {
-   "id": "U182",
+   "id": "U204",
    "section": "Story so far",
-   "text": "Randi calls Vee a fox.",
+   "text": "Vee cannot remember what they talked about.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"You're a total fox, you know that?\"",
+   "quote": "\"the feeling was total and the transcript was blank\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U183",
+   "id": "U205",
    "section": "Story so far",
-   "text": "Randi promises to see Vee later.",
+   "text": "Randi hugs Vee after coffee.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"See you later, okay?\"",
+   "quote": "\"Randi pulled her into a hug\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U184",
+   "id": "U206",
    "section": "Story so far",
-   "text": "Vee sits with Randi at the high table.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"and she was a girl at the high table at Chi Latte\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U185",
-   "section": "Story so far",
-   "text": "Vee cannot later reconstruct most of their conversation.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"to reconstruct what they had actually talked about, and she could not do it\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U186",
-   "section": "Story so far",
-   "text": "Randi hugs Vee outside the café.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"out on the sidewalk under the gold Greek sign Randi pulled her into a hug\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U187",
-   "section": "Story so far",
-   "text": "Randi enters through the back of the room.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"She had come in the back, which Vee had not thought to watch\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U188",
-   "section": "Story so far",
-   "text": "Randi sits between Vee and the aisle.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"Randi dropped into the seat on Vee's other side, the aisle side\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U189",
-   "section": "Story so far",
-   "text": "Vee walks home by the long route.",
+   "text": "Vee goes home the long way.",
    "label": "FACT",
    "kept": null,
    "quote": "\"went home the long way, in no hurry at all\"",
@@ -1862,17 +2033,57 @@
    "final": "FACT"
   },
   {
-   "id": "U190",
+   "id": "U207",
    "section": "Story so far",
-   "text": "Vee recalls meeting Randi after leaving the dining hall with Meg.",
+   "text": "Randi invites Vee and Cassie to Chi Latte.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"She'd been coming out of the dining hall with Meg from her floor\"",
+   "quote": "\"Come to Chi Latte with me. Both of you.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U191",
+   "id": "U208",
+   "section": "Story so far",
+   "text": "Vee considers the coffee hour her best in months.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"It was the best hour she'd had in months.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U209",
+   "section": "Story so far",
+   "text": "Vee pays more attention to Randi than to the lecture.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"she was letting it go by like scenery, because the better thing was right here at her elbow\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U210",
+   "section": "Story so far",
+   "text": "Vee finally understands the Greek pun on the Chi Latte sign.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"the joke arriving a half-second after the alphabet\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U211",
+   "section": "Story so far",
+   "text": "Vee evaluates the clothes and bodies of the women inside Chi Latte.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"worked-for bodies deliberately underdressed and wanting to be seen\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U212",
    "section": "Story so far",
    "text": "**Ch5 Substitution.**",
    "label": "FACT",
@@ -1882,49 +2093,29 @@
    "final": "FACT"
   },
   {
-   "id": "U193",
+   "id": "U214",
    "section": "Story so far",
-   "text": "Vee usually hears her mother's voice limiting food.",
+   "text": "Randi urges Vee to go out with Pace.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"Usually she heard her mother before she'd finished\"",
+   "quote": "\"You should go out with him.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U194",
+   "id": "U215",
    "section": "Story so far",
-   "text": "Vee is stuck on a calculus integral at the place on Wilson.",
+   "text": "Pace takes Vee for frozen yogurt.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"when Randi suggested they move to the place on Wilson\"",
+   "quote": "\"By late afternoon she and Pace were standing under the neon\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U195",
+   "id": "U216",
    "section": "Story so far",
-   "text": "Cassie alerts Vee that a man is looking at her.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"That cute guy in line is looking at you.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U196",
-   "section": "Story so far",
-   "text": "Pace offers to help with the math.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"It sounds like you're having trouble with math. Can I help?\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U197",
-   "section": "Story so far",
-   "text": "Vee borrows Randi's name bit for herself.",
+   "text": "Vee borrows Randi's introduction bit.",
    "label": "FACT",
    "kept": null,
    "quote": "\"She had watched Randi do it in the lecture hall, the practiced little swerve\"",
@@ -1932,37 +2123,77 @@
    "final": "FACT"
   },
   {
-   "id": "U198",
+   "id": "U217",
    "section": "Story so far",
-   "text": "Pace identifies a substitution using Euler's formula.",
+   "text": "Vee, Randi, and Cassie study at the place on Wilson.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"Put them together, at right angles, and they're one thing.\"",
+   "quote": "\"when Randi suggested they move to the place on Wilson\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U199",
+   "id": "U218",
    "section": "Story so far",
-   "text": "Vee talks about a research project she wants to do.",
+   "text": "Cassie points out the man looking at Vee.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"She talked for what was probably four or five minutes about a research project she wanted to do\"",
+   "quote": "\"That cute guy in line is looking at you.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U200",
+   "id": "U219",
+   "section": "Story so far",
+   "text": "Pace introduces himself.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"I'm Pace,\" he said.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U220",
+   "section": "Story so far",
+   "text": "Pace shows Vee how Euler's formula solves the integral.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"came out and did the work in a few clean lines\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U221",
+   "section": "Story so far",
+   "text": "Randi asks Pace about Bessel's correction.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"Bessel's correction. It accounts for the fact that you've estimated the mean\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U222",
+   "section": "Story so far",
+   "text": "Pace listens to Vee describe her interest in economics.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"He sat across from her and listened.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U223",
    "section": "Story so far",
    "text": "Pace leaves without his coffee.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"walked out of a coffee shop empty-handed\"",
+   "quote": "\"Did you notice what he left without? His coffee.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U201",
+   "id": "U224",
    "section": "Story so far",
    "text": "Pace texts Vee twenty minutes after leaving.",
    "label": "FACT",
@@ -1972,89 +2203,9 @@
    "final": "FACT"
   },
   {
-   "id": "U202",
+   "id": "U225",
    "section": "Story so far",
-   "text": "Pace explains a system for stacking frozen yogurt.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"Tart on the bottom holds up under the heavy ones.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U203",
-   "section": "Story so far",
-   "text": "Vee tells Pace his froyo outing is unusually kind.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"This is the nicest a person has been to me in a really long time.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U204",
-   "section": "Story so far",
-   "text": "Pace approaches Vee at the coffee shop.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"A man was crossing to their table.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U205",
-   "section": "Story so far",
-   "text": "Pace pays for both frozen-yogurt cups.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"paid for both before she'd found her wallet\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U206",
-   "section": "Story so far",
-   "text": "Pace gives Vee the pencil back when she can solve the problem.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"He set the pencil back in her hand.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U207",
-   "section": "Story so far",
-   "text": "Randi texts while Vee works.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"Randi was texting — thumbs quick, eyes down\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U208",
-   "section": "Story so far",
-   "text": "Vee solves the problem after Pace's hint.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"At the bottom sat a plain answer with no circle left in it.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U209",
-   "section": "Story so far",
-   "text": "Vee builds a larger frozen-yogurt cup than usual.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"She built her cup without thinking, and it got away from her\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U210",
-   "section": "Story so far",
-   "text": "Randi tells Vee not to make Pace wait.",
+   "text": "Randi urges Vee to answer without waiting.",
    "label": "FACT",
    "kept": null,
    "quote": "\"The rule's for boys you're not sure about.\"",
@@ -2062,7 +2213,97 @@
    "final": "FACT"
   },
   {
-   "id": "U211",
+   "id": "U226",
+   "section": "Story so far",
+   "text": "Vee overfills her froyo cup.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"She built her cup without thinking, and it got away from her\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U227",
+   "section": "Story so far",
+   "text": "Pace pays for both cups.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"paid for both before she'd found her wallet\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U228",
+   "section": "Story so far",
+   "text": "Vee tells Pace that his kindness means a great deal to her.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"This is the nicest a person has been to me in a really long time.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U229",
+   "section": "Story so far",
+   "text": "Pace returns the pencil so Vee can complete the solution herself.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"He set the pencil back in her hand.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U230",
+   "section": "Story so far",
+   "text": "Vee struggles with an optional calculus problem at a coffee shop.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"It's just the challenge problem — nobody has to do it.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U231",
+   "section": "Story so far",
+   "text": "Randi suggests Vee stop working on the problem.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"Take a break,\" Randi said, mildly.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U232",
+   "section": "Story so far",
+   "text": "Vee completes the solution herself.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"She went on from there.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U233",
+   "section": "Story so far",
+   "text": "Pace asks Vee what draws her to economics.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"What's drawing you to it?\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U234",
+   "section": "Story so far",
+   "text": "Pace reveals that he is finishing a math PhD.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"Underneath it he seemed young to be finishing a PhD\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U235",
    "section": "Story so far",
    "text": "**Ch6 Tannin.**",
    "label": "FACT",
@@ -2072,27 +2313,7 @@
    "final": "FACT"
   },
   {
-   "id": "U213",
-   "section": "Story so far",
-   "text": "Randi relives the bench scene during the drive.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"The nothing under her, where a table should have been.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U214",
-   "section": "Story so far",
-   "text": "Randi recalls Vee's hug and her undone top buttons.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"That the top button had been undone, and the one under it, on a girl who buttoned to the throat.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U215",
+   "id": "U237",
    "section": "Story so far",
    "text": "Randi fantasizes about undressing Vee for Pace.",
    "label": "FACT",
@@ -2102,67 +2323,7 @@
    "final": "FACT"
   },
   {
-   "id": "U216",
-   "section": "Story so far",
-   "text": "Pace says Randi will like Vee.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"You'll like her.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U217",
-   "section": "Story so far",
-   "text": "Randi straddles Pace and drinks the red wine he poured for her.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"She put a knee to either side of his thighs and settled\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U218",
-   "section": "Story so far",
-   "text": "Randi kisses Pace immediately after entering.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"her arms up around his neck, her mouth on his. There was no hello in it.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U219",
-   "section": "Story so far",
-   "text": "Randi demands that Pace tell her about Vee.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"and the one word arrived hot against it\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U220",
-   "section": "Story so far",
-   "text": "Randi feeds Pace red wine mouth to mouth.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"she came down and kissed him with it still in her mouth\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U221",
-   "section": "Story so far",
-   "text": "Pace drinks none of the wine himself.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"He had not had a drop of it.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U222",
+   "id": "U238",
    "section": "Story so far",
    "text": "Pace says Vee is easy to listen to.",
    "label": "FACT",
@@ -2172,9 +2333,79 @@
    "final": "FACT"
   },
   {
-   "id": "U223",
+   "id": "U239",
    "section": "Story so far",
-   "text": "Randi finishes the wine.",
+   "text": "Pace tells Randi she will like Vee.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"into her hair. \"You'll like her.\"\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U240",
+   "section": "Story so far",
+   "text": "Randi straddles Pace on the couch.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"She put a knee to either side of his thighs and settled\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U241",
+   "section": "Story so far",
+   "text": "Randi drives to Pace's house with the top down.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"The top was down.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U242",
+   "section": "Story so far",
+   "text": "Randi remembers Vee's hug and the open buttons.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"That the top button had been undone, and the one under it, on a girl who buttoned to the throat.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U243",
+   "section": "Story so far",
+   "text": "Randi kisses Pace as soon as she arrives.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"her arms up around his neck, her mouth on his\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U244",
+   "section": "Story so far",
+   "text": "Randi drinks the wine Pace poured for her.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"poured and left to open while he waited for her\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U245",
+   "section": "Story so far",
+   "text": "Pace tells Randi that Vee built her froyo cup without stopping.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"like nobody had ever told her when to stop.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U246",
+   "section": "Story so far",
+   "text": "Randi finishes the wine in one swallow.",
    "label": "FACT",
    "kept": null,
    "quote": "\"finished the glass in one long swallow\"",
@@ -2182,37 +2413,27 @@
    "final": "FACT"
   },
   {
-   "id": "U224",
+   "id": "U247",
    "section": "Story so far",
-   "text": "Pace tells Randi that Vee built a large frozen-yogurt cup.",
+   "text": "Randi asks whether Vee ate all of it.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"like nobody had ever told her when to stop\"",
+   "quote": "\"Did she eat all of it?\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U225",
+   "id": "U248",
    "section": "Story so far",
-   "text": "Randi recalls seeing Vee in statistics class.",
+   "text": "Randi tells Pace she already likes Vee.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"In the stats room she had come in at the back and along the row\"",
+   "quote": "\"I already do,\" Randi said, and it came out easy and bright\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U226",
-   "section": "Story so far",
-   "text": "Randi drives to Pace's house wanting details about Vee.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"that she had come here tonight wanting to hear about a girl\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U227",
+   "id": "U249",
    "section": "Story so far",
    "text": "**Ch7 Water Wings.**",
    "label": "FACT",
@@ -2222,37 +2443,7 @@
    "final": "FACT"
   },
   {
-   "id": "U229",
-   "section": "Story so far",
-   "text": "Pace asks Vee to dinner Saturday and tells her not to answer that night.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"Saturday, he'd said — would she have dinner with him.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U230",
-   "section": "Story so far",
-   "text": "Cassie privately insults the hecklers.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"Cassie said it low, just for the two of them, still walking.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U231",
-   "section": "Story so far",
-   "text": "Vee wonders what Pace does with his hands besides math.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"At the coffee shop she'd wondered what he did with them, besides math.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U232",
+   "id": "U251",
    "section": "Story so far",
    "text": "Vee and Cassie go to the rec pool.",
    "label": "FACT",
@@ -2262,97 +2453,147 @@
    "final": "FACT"
   },
   {
-   "id": "U233",
+   "id": "U252",
    "section": "Story so far",
-   "text": "Men in the bleachers catcall Vee.",
+   "text": "Men in the bleachers heckle Vee.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"the laugh that's really the guys applauding each other\"",
+   "quote": "\"the bleachers breaking up behind it, the laugh that's really the guys applauding each other\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U234",
+   "id": "U253",
    "section": "Story so far",
-   "text": "Vee submerges herself in the deep water.",
+   "text": "Cassie privately insults the men for Vee.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"took the breath she'd taken ten thousand times, and went under.\"",
+   "quote": "\"Cassie said it low, just for the two of them, still walking.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U235",
+   "id": "U254",
    "section": "Story so far",
-   "text": "Cassie splashes Vee.",
+   "text": "Cassie quietly insults the hecklers and makes Vee laugh.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"sink her cupped hands to the wrists and drive them forward, fast\"",
+   "quote": "\"They will never know the love of a woman.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U236",
+   "id": "U255",
+   "section": "Story so far",
+   "text": "Vee remembers Pace asking her to dinner.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"He'd asked her at the end of the walk last night\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U256",
+   "section": "Story so far",
+   "text": "Cassie splashes Vee into a water fight.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"a low sheet of water leaping the whole gap to break light over Vee's head\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U257",
+   "section": "Story so far",
+   "text": "Cassie splashes Vee from the shallow water.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"Cassie waded to the middle of her ribs and stopped, planted\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U258",
    "section": "Story so far",
    "text": "Vee splashes Cassie back.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"get her feet and both arms under it and give it back for real\"",
+   "quote": "\"into the shallow where she could get her feet and both arms under it and give it back for real\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U237",
+   "id": "U259",
    "section": "Story so far",
-   "text": "Cassie draws Vee out of sadness with a water fight.",
+   "text": "Vee dives into the deep end and stays under.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"You can't grieve and fight your best friend for a mouthful of pool at the same time\"",
+   "quote": "\"let her feet lose the floor, took the breath she'd taken ten thousand times, and went under.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U238",
+   "id": "U260",
    "section": "Story so far",
-   "text": "Vee showers alone after Cassie leaves.",
+   "text": "Vee swims beneath the surface into quiet.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"Vee took the end shower, the one with real pressure\"",
+   "quote": "\"The room switched off.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U239",
+   "id": "U261",
    "section": "Story so far",
-   "text": "Vee decides Pace is not gorgeous but odd.",
+   "text": "Vee grieves underwater.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"He wasn't gorgeous. She'd decided that on the walk\"",
+   "quote": "\"in the quiet and the old uncomplicated belonging, and grieved, a little.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U240",
+   "id": "U262",
    "section": "Story so far",
-   "text": "At a crosswalk, Vee opens Pace's text thread.",
+   "text": "Cassie leaves first while Vee showers.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"At the crosswalk she took her phone out and opened the thread\"",
+   "quote": "\"Cassie was dressed before Vee had wrung her hair out.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U241",
+   "id": "U263",
    "section": "Story so far",
-   "text": "Vee leaves her reply unsent while the signal cycles.",
+   "text": "Vee considers Pace odd.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"her thumb hung over the keys while the light went to WALK, and back.\"",
+   "quote": "\"Odd. He was odd. She liked it more\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U242",
+   "id": "U264",
+   "section": "Story so far",
+   "text": "Vee wonders what Pace does with his hands.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"At the coffee shop she'd wondered what he did with them, besides math.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U265",
+   "section": "Story so far",
+   "text": "Vee holds her phone over Pace's text at a crosswalk.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"her thumb hung over the keys while the light went to WALK, and back\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U266",
    "section": "Story so far",
    "text": "**Ch8 May I Choose.**",
    "label": "FACT",
@@ -2362,59 +2603,59 @@
    "final": "FACT"
   },
   {
-   "id": "U244",
+   "id": "U268",
    "section": "Story so far",
-   "text": "Christine greets Pace as someone she knows.",
+   "text": "Pace has been in town four years.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"and she knew him — something in her eased at who'd walked in\"",
+   "quote": "\"Four years he'd been in town.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U245",
+   "id": "U269",
    "section": "Story so far",
-   "text": "Pace tells Vee he competes in powerlifting.",
+   "text": "Pace writes six hours a day.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"I'm a powerlifter. I compete.\"",
+   "quote": "\"He wrote six hours a day and then stopped\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U246",
+   "id": "U270",
    "section": "Story so far",
-   "text": "Vee texts Pace that she would love to have dinner.",
+   "text": "Cassie calls Pace a man.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"She sent it Friday evening, when she was still coming down off an afternoon in the water\"",
+   "quote": "\"she said. \"That's a man.\"\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U247",
+   "id": "U271",
    "section": "Story so far",
-   "text": "Cassie calls Pace a man, not a boy.",
+   "text": "Vee says she does not kiss a man she has known a couple of days.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"That's not a boy\"",
+   "quote": "\"I don't kiss a man I've known a couple of days\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U248",
+   "id": "U272",
    "section": "Story so far",
-   "text": "Pace waits in Vee's dormitory lobby.",
+   "text": "Vee chooses a longer second kiss.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"And he was already there, standing, not yet looking her way\"",
+   "quote": "\"Then she leaned in and took it.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U249",
+   "id": "U273",
    "section": "Story so far",
-   "text": "Pace arranges to meet Vee in her lobby at seven.",
+   "text": "Pace meets Vee in her dorm lobby at seven.",
    "label": "FACT",
    "kept": null,
    "quote": "\"I'll meet you in your lobby at seven.\"",
@@ -2422,27 +2663,27 @@
    "final": "FACT"
   },
   {
-   "id": "U250",
+   "id": "U274",
    "section": "Story so far",
-   "text": "Pace walks Vee to a nearby restaurant.",
+   "text": "Vee spent the afternoon choosing a dress with Cassie and borrowed shoes.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"The place was close enough to walk to\"",
+   "quote": "\"the shoes borrowed off a girl down the hall because nothing of Vee's was right\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U251",
+   "id": "U275",
    "section": "Story so far",
-   "text": "Vee has not eaten since breakfast.",
+   "text": "They walk to a small Middle Eastern restaurant.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"She hadn't eaten since breakfast.\"",
+   "quote": "\"It was Middle Eastern. I couldn't read one word of the menu.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U252",
+   "id": "U276",
    "section": "Story so far",
    "text": "Pace orders baba ghanoush and tabbouleh.",
    "label": "FACT",
@@ -2452,79 +2693,89 @@
    "final": "FACT"
   },
   {
-   "id": "U253",
+   "id": "U277",
    "section": "Story so far",
-   "text": "Vee eats without watching herself.",
+   "text": "Vee had not eaten since breakfast.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"She wasn't watching herself eat, as some part of her almost always was\"",
+   "quote": "\"She hadn't eaten since breakfast.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U254",
+   "id": "U278",
    "section": "Story so far",
-   "text": "Vee stops watching herself eat.",
+   "text": "Mint tea ends the meal.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"and she didn't notice she'd stopped\"",
+   "quote": "\"when the tea came and brought her up. The smell reached her first — mint\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U255",
+   "id": "U279",
    "section": "Story so far",
-   "text": "Vee drinks mint tea at the end of dinner.",
+   "text": "Pace walks Vee back across campus and stops under a tree.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"mint, sharp and green and clean\"",
+   "quote": "\"under it he slowed, and stopped, and turned to her\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U256",
+   "id": "U280",
    "section": "Story so far",
-   "text": "Pace holds Vee's hand after dinner.",
+   "text": "Pace asks permission to choose Vee’s meal.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"He held out his hand to her. No ceremony in it\"",
+   "quote": "\"set his own menu down. \"May I choose?\"\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U257",
+   "id": "U281",
    "section": "Story so far",
-   "text": "Pace offers Vee his hand outside.",
+   "text": "Vee knows Pace deliberately gave her time before answering his invitation.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"He held out his hand to her. No ceremony in it\"",
+   "quote": "\"He just left it with me. Like it could keep.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U258",
+   "id": "U282",
    "section": "Story so far",
-   "text": "Vee says she doesn't kiss men she's known a couple of days.",
+   "text": "Pace answers that he will meet her in her lobby at seven.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"I don't kiss a man I've known a couple of days\"",
+   "quote": "\"I'll meet you in your lobby at seven.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U259",
+   "id": "U283",
    "section": "Story so far",
-   "text": "Vee initially refuses to kiss Pace.",
+   "text": "Vee admits she cannot understand most of the menu.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"I don't kiss a man I've known a couple of days\"",
+   "quote": "\"After that it's just — beautiful nonsense. I have no map.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U260",
+   "id": "U284",
    "section": "Story so far",
-   "text": "Pace accepts Vee's refusal without argument.",
+   "text": "Pace tells Vee about his powerlifting.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"I'm a powerlifter. I compete.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U285",
+   "section": "Story so far",
+   "text": "Pace accepts Vee’s rule without argument.",
    "label": "FACT",
    "kept": null,
    "quote": "\"He didn't argue. He didn't do anything she'd braced for\"",
@@ -2532,7 +2783,7 @@
    "final": "FACT"
   },
   {
-   "id": "U261",
+   "id": "U286",
    "section": "Story so far",
    "text": "Vee stops Pace from walking away.",
    "label": "FACT",
@@ -2542,77 +2793,17 @@
    "final": "FACT"
   },
   {
-   "id": "U262",
+   "id": "U287",
    "section": "Story so far",
-   "text": "Vee kisses Pace.",
+   "text": "Vee declares that she is making an exception.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"She kept it small — her mouth to his, light, hardly there, and held.\"",
+   "quote": "\"I'm making an exception.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U263",
-   "section": "Story so far",
-   "text": "Vee chooses a deeper second kiss.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"This time he met her all the way.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U264",
-   "section": "Story so far",
-   "text": "Pace leaves the depth of the kiss to Vee's choice.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"He wasn't going to take it any further than she had.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U265",
-   "section": "Story so far",
-   "text": "Pace explains that Christine once overfed him without charging him.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"Christine fed me twice what I ordered and wouldn't put it on the bill.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U266",
-   "section": "Story so far",
-   "text": "Pace arrives showered, shaved, and carefully dressed in maintained clothes.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"He'd showered and shaved and dressed and come to get her\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U267",
-   "section": "Story so far",
-   "text": "Vee admits she cannot read most of the menu.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"The menu was a single page, dog-eared, most of it words she didn't know.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U268",
-   "section": "Story so far",
-   "text": "Vee eats unfamiliar Middle Eastern dishes.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"the ones whose names she'd heard and couldn't have repeated\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U269",
+   "id": "U288",
    "section": "Story so far",
    "text": "**Ch9 Dear.**",
    "label": "FACT",
@@ -2622,9 +2813,9 @@
    "final": "FACT"
   },
   {
-   "id": "U271",
+   "id": "U290",
    "section": "Story so far",
-   "text": "Pace lives west of town off route 614.",
+   "text": "Pace lives west of town off six-fourteen.",
    "label": "FACT",
    "kept": null,
    "quote": "\"He lives out west of town, off six-fourteen, past where it goes to gravel.\"",
@@ -2632,119 +2823,109 @@
    "final": "FACT"
   },
   {
-   "id": "U272",
+   "id": "U291",
    "section": "Story so far",
-   "text": "Cassie asks whether Pace gave Vee alcohol.",
+   "text": "Cassie has practice and a team.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"How much did he give you to drink?\"",
+   "quote": "\"Cassie had the team and the lab and a dozen things\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U273",
+   "id": "U292",
    "section": "Story so far",
-   "text": "Vee spins around the room from excitement.",
+   "text": "Cassie leaves class while Vee remains with Randi.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"she spun, once, quick, arms going up, hair going everywhere\"",
+   "quote": "\"Cassie went up the aisle and was gone\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U274",
+   "id": "U293",
    "section": "Story so far",
-   "text": "Six days later, Randi takes Vee to the Smoothie Bird after stats.",
+   "text": "Randi orders a beet, wheatgrass, and egg white smoothie.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"Six days later, the professor took them up to the edge of something\"",
+   "quote": "\"beet and wheatgrass and egg white and oat milk\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U275",
+   "id": "U294",
    "section": "Story so far",
-   "text": "Brooke is Randi's sorority president.",
+   "text": "Cassie asks whether Pace is rich.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"Brooke was the chapter president and did not need to stand\"",
+   "quote": "\"Rich people hike. Poor people walk.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U276",
+   "id": "U295",
    "section": "Story so far",
-   "text": "Randi tells Vee a false story about a Friday date.",
-   "label": "INFERENCE",
-   "kept": null,
-   "quote": "",
-   "quote_verified": null,
-   "final": "INFERENCE"
-  },
-  {
-   "id": "U277",
-   "section": "Story so far",
-   "text": "Randi sexualizes Vee's planned hike.",
+   "text": "Brooke says the sorority missed Randi on Thursday.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"Hair down, no bra, let your mountain man ravish you against a tree.\"",
+   "quote": "\"We missed you Thursday\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U278",
+   "id": "U296",
    "section": "Story so far",
-   "text": "Vee says Pace would ask before ravishing her.",
+   "text": "Vee tells Cassie she kissed Pace on purpose.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"Before he ravished me.\"",
+   "quote": "\"I did it because I wanted to and I did it on purpose.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U279",
+   "id": "U297",
    "section": "Story so far",
-   "text": "Brooke greets Randi at the Smoothie Bird.",
+   "text": "Randi asks Vee for a full report on Pace.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"It came from across the room, bright and certain\"",
+   "quote": "\"Okay, I need a full report and I need it now.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U280",
+   "id": "U298",
    "section": "Story so far",
-   "text": "Brooke proposes a future dinner.",
+   "text": "Randi's word \"ravish.\".",
    "label": "FACT",
    "kept": null,
-   "quote": "\"We should all get dinner sometime\"",
+   "quote": "\"let your mountain man ravish you against a tree\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U281",
+   "id": "U299",
    "section": "Story so far",
-   "text": "Randi hugs Vee on the sidewalk.",
+   "text": "Vee says Pace would ask first.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"on the sidewalk Randi pulled her in with both arms\"",
+   "quote": "\"He'd ask, though,\" she said, quieter, when it had gone by.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U282",
+   "id": "U300",
    "section": "Story so far",
-   "text": "Vee knows nothing of Randi's Thursday chapter meeting.",
+   "text": "Vee spins once in happiness.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"the fact of a Thursday Vee knew nothing about\"",
+   "quote": "\"she spun, once, quick, arms going up\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U283",
+   "id": "U301",
    "section": "Story so far",
-   "text": "Vee tells Cassie about the date in their dorm room.",
+   "text": "Vee tells Cassie about dinner with Pace.",
    "label": "FACT",
    "kept": null,
    "quote": "\"She'd been talking, really, since the door\"",
@@ -2752,49 +2933,9 @@
    "final": "FACT"
   },
   {
-   "id": "U284",
+   "id": "U302",
    "section": "Story so far",
-   "text": "Vee tells Cassie that she initiated the kiss.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"He was already walking away and I pulled him back and I did it.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U285",
-   "section": "Story so far",
-   "text": "Vee tells Cassie about the planned hike.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"Oh — and he asked me hiking.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U286",
-   "section": "Story so far",
-   "text": "Vee tells Cassie where Pace lives.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"He lives out west of town, off six-fourteen, past where it goes to gravel.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U287",
-   "section": "Story so far",
-   "text": "Cassie asks for Pace's name in case Vee disappears.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"What's his name, so I know what to tell the state troopers\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U288",
-   "section": "Story so far",
-   "text": "Vee and Randi go to the Smoothie Bird.",
+   "text": "Vee goes to the Smoothie Bird with Randi.",
    "label": "FACT",
    "kept": null,
    "quote": "\"The Smoothie Bird sat on its corner with the windows full of orange.\"",
@@ -2802,9 +2943,29 @@
    "final": "FACT"
   },
   {
-   "id": "U289",
+   "id": "U303",
    "section": "Story so far",
-   "text": "Vee tells Randi about Pace choosing the meal.",
+   "text": "Vee orders oat milk because Randi is there.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"felt faintly that she had said the oat milk because Randi was standing right there\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U304",
+   "section": "Story so far",
+   "text": "Randi tells Vee about a supposedly bad date.",
+   "label": "INFERENCE",
+   "kept": null,
+   "quote": "",
+   "quote_verified": null,
+   "final": "INFERENCE"
+  },
+  {
+   "id": "U305",
+   "section": "Story so far",
+   "text": "Vee describes Pace asking permission to choose her meal.",
    "label": "FACT",
    "kept": null,
    "quote": "\"and then he said, 'May I choose?'\"",
@@ -2812,7 +2973,37 @@
    "final": "FACT"
   },
   {
-   "id": "U290",
+   "id": "U306",
+   "section": "Story so far",
+   "text": "Vee says she kissed Pace because of him.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"Yeah,\" she said. \"Because of him.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U307",
+   "section": "Story so far",
+   "text": "Brooke and a taller woman stop at the table.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"The second came a step behind, taller, a coffee in one hand\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U308",
+   "section": "Story so far",
+   "text": "Brooke suggests dinner sometime and leaves.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"We should all get dinner sometime\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U309",
    "section": "Story so far",
    "text": "Vee walks home feeling picked.",
    "label": "FACT",
@@ -2822,27 +3013,87 @@
    "final": "FACT"
   },
   {
-   "id": "U291",
+   "id": "U310",
    "section": "Story so far",
-   "text": "Randi publicly calls Vee her dear friend.",
+   "text": "Randi hugs Vee goodbye on the sidewalk.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"at *dear friend,* at the cool, damp hand closing over hers in front of these women\"",
+   "quote": "\"on the sidewalk Randi pulled her in with both arms\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U292",
+   "id": "U311",
    "section": "Story so far",
-   "text": "Vee admits she liked surrendering the choice.",
+   "text": "Vee tells Cassie she stopped Pace from walking away.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"It was just nice. Not having to be in charge of everything for once.\"",
+   "quote": "\"He was already walking away and I pulled him back and I did it.\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
-   "id": "U293",
+   "id": "U312",
+   "section": "Story so far",
+   "text": "Cassie asks how much Pace gave Vee to drink.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"How much did he give you to drink?\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U313",
+   "section": "Story so far",
+   "text": "Vee tells Randi she stopped monitoring herself during dinner.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"I wasn't watching myself the way I always am.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U314",
+   "section": "Story so far",
+   "text": "Vee tells Randi that she kissed Pace after knowing him for two days.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"Two days I'd known him.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U315",
+   "section": "Story so far",
+   "text": "Vee identifies herself only as Randi’s statistics classmate.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"We have stats together.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U316",
+   "section": "Story so far",
+   "text": "Cassie jokes about needing Pace's name for the state troopers.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"what to tell the state troopers when you go missing on a mountain\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U317",
+   "section": "Story so far",
+   "text": "Vee says Cassie would not enjoy the smoothie shop because it is not her kind of place.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"And it isn't really her place, the smoothie one.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U318",
    "section": "Story so far",
    "text": "**Ch10 Leave No Trace.**",
    "label": "FACT",
@@ -2852,167 +3103,7 @@
    "final": "FACT"
   },
   {
-   "id": "U295",
-   "section": "Story so far",
-   "text": "Meg owns the boots Vee borrows.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"Meg's boots, a half-size big, stiff at the ankle\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U296",
-   "section": "Story so far",
-   "text": "Pace wears a bright blue fitted shirt on the hike.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"His shirt was bright blue. Synthetic, fitted close\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U297",
-   "section": "Story so far",
-   "text": "Pace sets a hiking speed suited to Vee.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"He walked at the speed of her not knowing how.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U298",
-   "section": "Story so far",
-   "text": "Vee's borrowed right boot rubs her heel.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"Her heel lifted inside the right one when she pushed off.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U299",
-   "section": "Story so far",
-   "text": "Pace applies moleskin to Vee's heel.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"cut a square of moleskin, pressed it to her heel with his thumb\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U300",
-   "section": "Story so far",
-   "text": "Pace relaces the boot to improve its fit.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"He laced it different — tight near the ankle, loose across the top\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U301",
-   "section": "Story so far",
-   "text": "Vee arrives at a steep mountain trail with Pace.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"the path went up at a pitch her legs read before her eyes did\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U302",
-   "section": "Story so far",
-   "text": "Vee steps onto the trail despite her fear.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"She looked at the trees. She looked at him. She stepped onto the trail.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U303",
-   "section": "Story so far",
-   "text": "Vee sees a lake surrounded by autumn ridges.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"in the valley lay a lake holding the silver sky in it\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U304",
-   "section": "Story so far",
-   "text": "Pace watches Vee react to the summit view.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"not at the valley, at her face in front of the valley\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U305",
-   "section": "Story so far",
-   "text": "Pace gives Vee a sandwich made that morning.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"He pulled sandwiches from the pack, wrapped in wax paper twisted at the ends\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U306",
-   "section": "Story so far",
-   "text": "Pace serves rye sandwiches with horseradish.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"Rye bread and horseradish and cherries.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U307",
-   "section": "Story so far",
-   "text": "Vee shares Pace's water bottle.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"he drank from it where her mouth had been\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U308",
-   "section": "Story so far",
-   "text": "Pace picks up Vee's spat cherry pit.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"He picked the pit up between two fingers\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U309",
-   "section": "Story so far",
-   "text": "Pace teaches Vee to leave no waste on the mountain.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"We take nothing and leave nothing\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U310",
-   "section": "Story so far",
-   "text": "Vee tells Pace about her honor-society induction.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"The talk came back over the cherries. She told him about the induction.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U311",
+   "id": "U320",
    "section": "Story so far",
    "text": "Vee describes a russet silk dress she cannot afford.",
    "label": "FACT",
@@ -3022,49 +3113,9 @@
    "final": "FACT"
   },
   {
-   "id": "U312",
+   "id": "U321",
    "section": "Story so far",
-   "text": "Pace says the dress sounds beautiful.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"That sounds like a beautiful dress.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U313",
-   "section": "Story so far",
-   "text": "Pace decides they should descend before rain begins.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"It's going to come down.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U314",
-   "section": "Story so far",
-   "text": "Heavy rain catches them on the way down.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"It came down hard.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U315",
-   "section": "Story so far",
-   "text": "Pace stands outside in the rain so Vee can change.",
-   "label": "TRIM",
-   "kept": "Pace stands outside in the rain",
-   "quote": "\"he walked a few steps off and stood with his back to the truck\"",
-   "quote_verified": true,
-   "final": "TRIM"
-  },
-  {
-   "id": "U316",
-   "section": "Story so far",
-   "text": "Vee calls Pace back into the cab.",
+   "text": "Vee calls Pace back into the truck.",
    "label": "FACT",
    "kept": null,
    "quote": "\"She lifted a hand off the bench and crooked a finger at him.\"",
@@ -3072,69 +3123,129 @@
    "final": "FACT"
   },
   {
-   "id": "U317",
-   "section": "Story so far",
-   "text": "Vee unbuttons her wet shirt while holding Pace's gaze.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"Her hands knew the buttons. She didn't look down for them. She kept her eyes on his.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U318",
-   "section": "Story so far",
-   "text": "Vee realizes she wants Pace to see her.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"And under it, slower — *I want him to see me.*\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U319",
-   "section": "Story so far",
-   "text": "Vee discovers that Pace is shivering.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"He was shivering. He'd been shivering.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U320",
-   "section": "Story so far",
-   "text": "A campus police vehicle interrupts their goodbye.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"The campus cop, pulled up behind, lights going.\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
-   "id": "U321",
-   "section": "Story so far",
-   "text": "The police vehicle follows Pace away.",
-   "label": "FACT",
-   "kept": null,
-   "quote": "\"and the cop pulled out after him\"",
-   "quote_verified": true,
-   "final": "FACT"
-  },
-  {
    "id": "U322",
    "section": "Story so far",
-   "text": "Vee enters the dormitory wearing Pace's flannel.",
+   "text": "Vee presses Pace’s hand against her warm belly.",
    "label": "FACT",
    "kept": null,
-   "quote": "\"Cassie's eyes went straight to the flannel\"",
+   "quote": "\"She brought his hand in against her belly, under the flannel\"",
    "quote_verified": true,
    "final": "FACT"
   },
   {
    "id": "U323",
    "section": "Story so far",
-   "text": "Vee tells Cassie about the hike in the flannel.",
+   "text": "Meg owns the boots Vee borrows.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"Meg's boots, a half-size big\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U324",
+   "section": "Story so far",
+   "text": "Pace sets a slow pace up the trail.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"the pace he set was slower than she'd braced for\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U325",
+   "section": "Story so far",
+   "text": "Vee reaches the summit.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"The trees ended all at once and the world fell open in front of her\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U326",
+   "section": "Story so far",
+   "text": "Pace watches Vee instead of the view.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"not at the valley, at her face in front of the valley\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U327",
+   "section": "Story so far",
+   "text": "Pace gives Vee a homemade sandwich.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"He pulled sandwiches from the pack, wrapped in wax paper\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U328",
+   "section": "Story so far",
+   "text": "Vee spits a cherry pit onto the rock.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"She spit the pit. It hit the rock a few feet off\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U329",
+   "section": "Story so far",
+   "text": "Pace retrieves the discarded pit.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"He picked the pit up between two fingers\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U330",
+   "section": "Story so far",
+   "text": "Rain catches them on the way down.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"It came down hard.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U331",
+   "section": "Story so far",
+   "text": "Pace stands outside in the rain to give Vee privacy.",
+   "label": "TRIM",
+   "kept": "Pace stands outside in the rain",
+   "quote": "\"he walked a few steps off and stood with his back to the truck\"",
+   "quote_verified": true,
+   "final": "TRIM"
+  },
+  {
+   "id": "U332",
+   "section": "Story so far",
+   "text": "A campus cop's siren cuts off Vee at the dorm.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"it took the rest of her sentence with it\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U333",
+   "section": "Story so far",
+   "text": "Pace drives off with the cop following.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"the cop pulled out after him\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U334",
+   "section": "Story so far",
+   "text": "Vee tells Cassie about the hike and the truck.",
    "label": "FACT",
    "kept": null,
    "quote": "\"So Vee told her: the boots that didn't fit, the blister\"",
@@ -3142,7 +3253,7 @@
    "final": "FACT"
   },
   {
-   "id": "U324",
+   "id": "U335",
    "section": "Story so far",
    "text": "Cassie tells Vee to keep the shirt.",
    "label": "FACT",
@@ -3150,7 +3261,167 @@
    "quote": "\"Keep the shirt.\"",
    "quote_verified": true,
    "final": "FACT"
+  },
+  {
+   "id": "U336",
+   "section": "Story so far",
+   "text": "Vee arrives at a steep mountain trail with Pace.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"The trail came out of the gravel lot and went straight up into the trees\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U337",
+   "section": "Story so far",
+   "text": "Vee steps onto the trail despite her apprehension.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"She stepped onto the trail.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U338",
+   "section": "Story so far",
+   "text": "Vee’s right boot rubs a raw place on her heel.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"He found the raw place, pink and risen\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U339",
+   "section": "Story so far",
+   "text": "Pace removes Vee’s boot and sock.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"Then the sock, peeled down off her heel\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U340",
+   "section": "Story so far",
+   "text": "Pace covers the blister with moleskin.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"cut a square of moleskin, pressed it to her heel with his thumb\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U341",
+   "section": "Story so far",
+   "text": "Vee eats horseradish for the first time in the scene.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"It's the horseradish. It does that.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U342",
+   "section": "Story so far",
+   "text": "Pace calls the dress beautiful without offering to buy it.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"That sounds like a beautiful dress.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U343",
+   "section": "Story so far",
+   "text": "Pace decides they should descend before the rain.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"It's going to come down.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U344",
+   "section": "Story so far",
+   "text": "Vee and Pace reach his white pickup truck.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"his truck in it, alone — the old white pickup\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U345",
+   "section": "Story so far",
+   "text": "Vee realizes she wants Pace to watch her change.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"wanted it with him, wanted him watching her be it\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U346",
+   "section": "Story so far",
+   "text": "Vee puts on Pace’s flannel without buttoning it.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"She didn't button it.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U347",
+   "section": "Story so far",
+   "text": "Vee discovers Pace’s hand is shaking from cold.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"her fingers closed around it and it was shaking\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U348",
+   "section": "Story so far",
+   "text": "A campus police vehicle signals Pace to move from the fire lane.",
+   "label": "TRIM",
+   "kept": "A campus police vehicle signals Pace",
+   "quote": "\"The campus cop, pulled up behind, lights going.\"",
+   "quote_verified": true,
+   "final": "TRIM"
+  },
+  {
+   "id": "U349",
+   "section": "Story so far",
+   "text": "Vee enters the dorm wearing Pace’s flannel.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"Cassie's eyes went straight to the flannel\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U350",
+   "section": "Story so far",
+   "text": "Vee tells Cassie about undressing in front of Pace.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"And I took my wet shirt off in front of him.\"",
+   "quote_verified": true,
+   "final": "FACT"
+  },
+  {
+   "id": "U351",
+   "section": "Story so far",
+   "text": "Pace drives Vee back to her dorm.",
+   "label": "FACT",
+   "kept": null,
+   "quote": "\"The rain was still coming when he pulled up at her dorm.\"",
+   "quote_verified": true,
+   "final": "FACT"
   }
  ],
- "raw_output": "U001 FACT \"She was petite, and her face tilted up to him with the slight perpetual surprise\"\nU002 FACT \"The blue eyes, which were her best feature, which were the feature she had used.\"\nU003 FACT \"He brushed a strand of black hair back behind her ear with one hand\"\nU004 FACT \"She had told him once, sheepish, when he asked — Kentucky, until she was nine\"\nU005 FACT \"the line of her doing what a decade of dance and cheer had trained the line of her to do\"\nU006 FACT \"past everything she had spent twenty-one years making sure was all there was to find\"\nU007 FACT \"her sorority took only girls built to the one scale\"\nU008 FACT \"He had told her, when she toured the house, that he had built the furniture.\"\nU009 FACT \"He knew what she was reading — he had built it.\"\nU010 FACT \"Daphne had built a door, once, and he had not respected it.\"\nU011 FACT \"Brooke was the chapter president and did not need to stand\"\nU012 FACT \"she sat on the board herself, Standards\"\nU013 FACT \"It always was at this hour, the sisters drifting in and out for Pilates or coffee or brunch.\"\nU014 FACT \"It always was at this hour, the sisters drifting in and out for Pilates or coffee or brunch.\"\nU015 FACT \"Math,\" Randi said. \"PhD.\"\nU016 FACT \"Standards rated a single — one of the few tangible perquisites of a seat on the board\"\nU017 FACT \"a warm dark red that sparked to copper wherever the wind lifted it into the sun\"\nU018 FACT \"A snub nose, tipped up at the end, and cinnamon freckles thrown across it\"\nU019 FACT \"Tall, and built on a lavish scale, lush in a way that had nothing curated about it\"\nU020 FACT \"with Cassie beside her unpacking a granola bar and the wrong textbook\"\nU021 FACT \"She'd been coming out of the dining hall with Meg from her floor\"\nU022 FACT \"She had worn the cardigan over the better shirt on purpose this morning, as she did most mornings\"\nU023 FACT \"Vivienne Thorne. V.T. Yes, like the university.\"\nU024 FACT \"a high forehead under brown hair cut close\"\nU025 FACT \"freckles too faint to count, a cleft in the chin\"\nU026 FACT \"a mark by his ear, pink, uneven at its edges — a birthmark\"\nU027 FACT \"Underneath it he seemed young to be finishing a PhD\"\nU028 FACT \"The top was down. She had the heat blowing on her legs\"\nU029 FACT \"Tall and lush, clear green eyes, the gold in their depths visible only on close inspection. Peach skin that loved to blush.\"\nU030 FACT \"The suit was navy and plain and older than their friendship\"\nU031 FACT \"the one she'd worn at sixteen, for synchronized swimming\"\nU032 FACT \"The woman who came around the counter to seat them was older, gray coming in\"\nU033 FACT \"I'm a powerlifter. I compete.\"\nU034 FACT \"Badly. Best I've ever done is third.\"\nU035 FACT \"Four years he'd been in town.\"\nU036 FACT \"He wrote six hours a day and then stopped, because after six it was no good.\"\nU037 FACT \"she said Carole King before she could think of anything cooler\"\nU038 FACT \"The honor society, the one with the certificate and the dinner\"\nU039 FACT \"whether her parents would come down, her mother yes and her father no for work\"\nU040 FACT \"There's a black dress in the back of my closet.\"\nU041 FACT \"the face of a woman who had just had an extraordinary evening with her boyfriend\"\nU042 FACT \"Tell me your word.\"\nU043 FACT \"he heard the small click of the lock turning over, which was not a thing she had ever done before\"\nU044 FACT \"The one he had found was going back behind it, and she was not coming out again.\"\nU045 FACT \"he had gone in where he had not been asked, and it had cost him more than he had known\"\nU046 FACT \"she always locked it behind her, first thing, before anything else\"\nU047 FACT \"The face had been called beautiful, on the bed, by the man who had put her on the bench\"\nU048 FACT \"There's the place on Wilson that stays open.\"\nU049 FACT \"Where did you end up working?\"\nU050 FACT \"That's actually his name? Like he goes by Pace?\"\nU051 FACT \"A threesome, with him. He would not have to find her a woman\"\nU052 FACT \"Randi giving half a head and enough weight that the accident appeared entirely to happen to her\"\nU053 FACT \"Pace said, and pointed. He had his eyes on Randi\"\nU054 FACT \"Yeah. I like her.\"\nU055 FACT \"All right, then: with him. He could show her.\"\nU056 FACT \"This was the best. *Love you, girl.*\"\nU057 FACT \"But I'd love to see you sometime. May I call you?\"\nU058 FACT \"She gave it to him. He typed it into his phone\"\nU059 FACT \"You should go out with him.\"\nU060 FACT \"By late afternoon she and Pace were standing under the neon in a too-bright shop\"\nU061 FACT \"Put them together, at right angles, and they're one thing.\"\nU062 FACT \"like nobody had ever told her when to stop\"\nU063 FACT \"I already do,\" Randi said, and it came out easy and bright\nU064 FACT \"Saturday, he'd said — would she have dinner with him.\"\nU065 INFERENCE\nU066 FACT \"The froyo had been yesterday, and tomorrow was already his\"\nU067 FACT \"the relief of handing the choice across the table went through her\"\nU068 FACT \"and then he said, 'May I choose?'\"\nU069 FACT \"She kept it small — her mouth to his, light, hardly there, and held.\"\nU070 FACT \"He didn't argue. He didn't do anything she'd braced for\"\nU071 FACT \"He was already walking away and I pulled him back and I did it.\"\nU072 FACT \"Then she leaned in and took it.\"\nU073 FACT \"He was already walking away and I pulled him back and I did it.\"\nU074 FACT \"I said yes. I said yes so fast it was\"\nU075 FACT \"Two days I'd known him. I do not do that\"\nU076 FACT \"at *dear friend,* at the cool, damp hand closing over hers in front of these women\"\nU077 FACT \"she held it there on the white top in plain view of the two of them\"\nU078 INFERENCE\nU079 FACT \"Okay, I need a full report and I need it now.\"\nU080 FACT \"He had the boot unlaced. He worked the heel free and slid it off\"\nU081 FACT \"I'm sorry. I didn't think to ask about the boots.\"\nU082 FACT \"Folded. Clean. Dry. He drew it out from under the rest and held it out to her\"\nU083 FACT \"The shirt came open the whole way and her hands went up to her shoulders and pushed it back.\"\nU084 FACT \"He didn't lean in. He didn't lift a hand.\"\nU085 FACT \"I kept the shirt. I didn't ask. He didn't ask for it back.\"\nU086 FACT \"something in her needed him not to know any more than he already did\"\nU087 FACT \"the smile of a man who had just had a beautiful night with a beautiful woman\"\nU088 FACT \"How's the paper coming?\"\nU089 FACT \"There's the place on Wilson that stays open.\"\nU090 FACT \"one of those collisions where both people apologize and neither one did it\"\nU091 FACT \"Or she walked into the girl; it had genuinely not been clear\"\nU092 FACT \"Some boy, Vee thought, amused, and looked back at her page.\"\nU093 FACT \"She gave him her name as a single bare word and waited.\"\nU094 INFERENCE\nU095 FACT \"the true thing she had asked him to pretend she hadn't — and did not hand it over. It was hers.\"\nU096 FACT \"like nobody had ever told her when to stop\"\nU097 FACT \"Randi snapped her fingers twice, reaching after it and not catching it.\"\nU098 FACT \"There you are, Randi.\"\nU099 FACT \"almost not there, the size of a key turning in a lock\"\nU100 FACT \"he lifted the top off the heavy, awkward table that stood there, revealing the bench it hid\"\nU101 FACT \"*He's hard to say no to,* she had said, in the kitchen\"\nU102 FACT \"I can't eat that.\"\nU103 FACT \"Do you think she'll like the bench?\"\nU104 FACT \"until Randi said it, and all those red curls came whipping around\"\nU105 FACT \"that Vee had felt it go in like a key in a lock\"\nU106 FACT \"the word arriving whole and in her mother's voice\"\nU107 FACT \"She heard it the way you hear a word that does not belong to the room\"\nU108 FACT \"He weighed his own cup and paid for both before she'd found her wallet\"\nU109 FACT \"The grips. Her hands closed on them, and she was facedown in the cradle again\"\nU110 FACT \"The deadbolt went over before he had got up off the couch.\"\nU111 FACT \"and Steely Dan was going low in the front rooms\"\nU112 FACT \"And then his voice, close, very soft.\"\nU113 FACT \"always the right, never the other, some consistent rule he kept\"\nU114 FACT \"and then he said, 'May I choose?'\"\nU115 FACT \"He pulled sandwiches from the pack, wrapped in wax paper twisted at the ends\"\nU116 FACT \"The voice said *floozie* in her mother's exact word\"\nU117 FACT \"CHAPTER 1: The Bench\"\nU119 FACT \"Please make me come.\"\nU120 FACT \"The apple was a honeycrisp. He had sliced it thin\"\nU121 FACT \"Her knees bracketed his hips on the chair.\"\nU122 FACT \"He leaned the top against the wall and went to the kitchen to wait for her.\"\nU123 FACT \"I left the sisterhood thing early, Pace. I told Brooke I had a paper.\"\nU124 FACT \"She ate several slices like that. Bite, kiss, bite.\"\nU125 FACT \"She walked three steps into the bedroom and stopped.\"\nU126 FACT \"He knew what she was reading — he had built it.\"\nU127 FACT \"He reached up and took off her cardigan first\"\nU128 FACT \"until her chest met the shelf and her face settled into the cradle\"\nU129 FACT \"He brought his hand down on her, the first strike, palm flat\"\nU130 FACT \"He did not begin the edging until her ass was beautifully red\"\nU131 FACT \"She was crying quietly with her face turned sideways against the head pad of the bench\"\nU132 FACT \"the cashmere one she had brought after the second week\"\nU133 FACT \"She flinched. Involuntary, the kind of flinch a body makes\"\nU134 FACT \"She went in. She shut the door behind her, gently\"\nU135 FACT \"the smile arranged on her face, the bright slightly surprised smile that was her best smile\"\nU136 FACT \"The bed was made, because she had not slept in it.\"\nU137 FACT \"A few slow strokes later she was coming.\"\nU138 FACT \"I left the sisterhood thing early, Pace.\"\nU139 FACT \"She closed her eyes more tightly. She breathed against his neck. She let him hold her.\"\nU140 FACT \"A closed door was hers, not his; you did not open it just because you could hear through it.\"\nU141 FACT \"CHAPTER 2: Standards\"\nU143 FACT \"He's not anywhere near mine.\"\nU144 FACT \"the common room was not empty. Saturday morning, before ten.\"\nU145 FACT \"said Brooke, like she was filing it\"\nU146 FACT \"The conversation was over because Brooke had decided it was over.\"\nU147 FACT \"She lay down on her bed on her back, in last night's clothes, with her shoes still on.\"\nU148 FACT \"She lay under the duvet and looked at the ceiling and did not cry.\"\nU149 FACT \"The screen showed two notifications. She did not read them.\"\nU150 FACT \"Brooke was the chapter president and did not need to stand to stop someone\"\nU151 INFERENCE\nU152 FACT \"CHAPTER 3: The Pointing Game\"\nU154 FACT \"And we've got a stats class together.\"\nU155 FACT \"Do you actually want to taste another woman?\"\nU156 FACT \"*Let's do something different,* she said.\"\nU157 FACT \"He said nothing to it. He took her to bed.\"\nU158 FACT \"Would you like to taste another woman?\"\nU159 FACT \"she came, hard, her sex clenching around him\"\nU160 FACT \"Do you actually want to taste another woman?\"\nU161 FACT \"Let's go for a walk on campus\"\nU162 FACT \"She could have been Randi's sister.\"\nU163 FACT \"I point. You pick.\"\nU164 FACT \"he was *pointing*, in daylight, at a girl on the path\"\nU165 FACT \"a real considering, the longest she'd held any of them\"\nU166 FACT \"Randi said, fast, and there was real feeling in the\"\nU167 FACT \"Pace said, and pointed. He had his eyes on Randi\"\nU168 FACT \"The word came out alone, with nothing around it\"\nU169 FACT \"Go get her.\"\nU170 FACT \"Let's go feed you\"\nU171 FACT \"Those two go everywhere together. You'd get both or neither.\"\nU172 FACT \"Her name is Vee.\"\nU173 FACT \"CHAPTER 4: See You Later\"\nU175 FACT \"Vee got her notebook open and her pencil out and did not look at the door.\"\nU176 FACT \"Randi dropped into the seat on Vee's other side, the aisle side\"\nU177 FACT \"Hi — I'm Randi. Yes, like the adjective.\"\nU178 FACT \"she just put her name down flat in the space, one word\"\nU179 FACT \"Come to Chi Latte with me. Both of you.\"\nU180 FACT \"just a person declining a thing that wasn't hers\"\nU181 FACT \"Randi had ordered her an oat-milk latte\"\nU182 FACT \"You're a total fox, you know that?\"\nU183 FACT \"See you later, okay?\"\nU184 FACT \"and she was a girl at the high table at Chi Latte\"\nU185 FACT \"to reconstruct what they had actually talked about, and she could not do it\"\nU186 FACT \"out on the sidewalk under the gold Greek sign Randi pulled her into a hug\"\nU187 FACT \"She had come in the back, which Vee had not thought to watch\"\nU188 FACT \"Randi dropped into the seat on Vee's other side, the aisle side\"\nU189 FACT \"went home the long way, in no hurry at all\"\nU190 FACT \"She'd been coming out of the dining hall with Meg from her floor\"\nU191 FACT \"CHAPTER 5: Substitution\"\nU193 FACT \"Usually she heard her mother before she'd finished\"\nU194 FACT \"when Randi suggested they move to the place on Wilson\"\nU195 FACT \"That cute guy in line is looking at you.\"\nU196 FACT \"It sounds like you're having trouble with math. Can I help?\"\nU197 FACT \"She had watched Randi do it in the lecture hall, the practiced little swerve\"\nU198 FACT \"Put them together, at right angles, and they're one thing.\"\nU199 FACT \"She talked for what was probably four or five minutes about a research project she wanted to do\"\nU200 FACT \"walked out of a coffee shop empty-handed\"\nU201 FACT \"He'd been gone twenty minutes and the table had gone back to its books\"\nU202 FACT \"Tart on the bottom holds up under the heavy ones.\"\nU203 FACT \"This is the nicest a person has been to me in a really long time.\"\nU204 FACT \"A man was crossing to their table.\"\nU205 FACT \"paid for both before she'd found her wallet\"\nU206 FACT \"He set the pencil back in her hand.\"\nU207 FACT \"Randi was texting — thumbs quick, eyes down\"\nU208 FACT \"At the bottom sat a plain answer with no circle left in it.\"\nU209 FACT \"She built her cup without thinking, and it got away from her\"\nU210 FACT \"The rule's for boys you're not sure about.\"\nU211 FACT \"CHAPTER 6: Tannin\"\nU213 FACT \"The nothing under her, where a table should have been.\"\nU214 FACT \"That the top button had been undone, and the one under it, on a girl who buttoned to the throat.\"\nU215 FACT \"Vee in his bedroom with Randi behind her, the cardigan off her shoulders first\"\nU216 FACT \"You'll like her.\"\nU217 FACT \"She put a knee to either side of his thighs and settled\"\nU218 FACT \"her arms up around his neck, her mouth on his. There was no hello in it.\"\nU219 FACT \"and the one word arrived hot against it\"\nU220 FACT \"she came down and kissed him with it still in her mouth\"\nU221 FACT \"He had not had a drop of it.\"\nU222 FACT \"She's easy to listen to.\"\nU223 FACT \"finished the glass in one long swallow\"\nU224 FACT \"like nobody had ever told her when to stop\"\nU225 FACT \"In the stats room she had come in at the back and along the row\"\nU226 FACT \"that she had come here tonight wanting to hear about a girl\"\nU227 FACT \"CHAPTER 7: Water Wings\"\nU229 FACT \"Saturday, he'd said — would she have dinner with him.\"\nU230 FACT \"Cassie said it low, just for the two of them, still walking.\"\nU231 FACT \"At the coffee shop she'd wondered what he did with them, besides math.\"\nU232 FACT \"The rec pool made you wear a real suit\"\nU233 FACT \"the laugh that's really the guys applauding each other\"\nU234 FACT \"took the breath she'd taken ten thousand times, and went under.\"\nU235 FACT \"sink her cupped hands to the wrists and drive them forward, fast\"\nU236 FACT \"get her feet and both arms under it and give it back for real\"\nU237 FACT \"You can't grieve and fight your best friend for a mouthful of pool at the same time\"\nU238 FACT \"Vee took the end shower, the one with real pressure\"\nU239 FACT \"He wasn't gorgeous. She'd decided that on the walk\"\nU240 FACT \"At the crosswalk she took her phone out and opened the thread\"\nU241 FACT \"her thumb hung over the keys while the light went to WALK, and back.\"\nU242 FACT \"CHAPTER 8: May I Choose\"\nU244 FACT \"and she knew him — something in her eased at who'd walked in\"\nU245 FACT \"I'm a powerlifter. I compete.\"\nU246 FACT \"She sent it Friday evening, when she was still coming down off an afternoon in the water\"\nU247 FACT \"That's not a boy\"\nU248 FACT \"And he was already there, standing, not yet looking her way\"\nU249 FACT \"I'll meet you in your lobby at seven.\"\nU250 FACT \"The place was close enough to walk to\"\nU251 FACT \"She hadn't eaten since breakfast.\"\nU252 FACT \"*Baba ghanoush.* *Tabbouleh.* They meant nothing to her\"\nU253 FACT \"She wasn't watching herself eat, as some part of her almost always was\"\nU254 FACT \"and she didn't notice she'd stopped\"\nU255 FACT \"mint, sharp and green and clean\"\nU256 FACT \"He held out his hand to her. No ceremony in it\"\nU257 FACT \"He held out his hand to her. No ceremony in it\"\nU258 FACT \"I don't kiss a man I've known a couple of days\"\nU259 FACT \"I don't kiss a man I've known a couple of days\"\nU260 FACT \"He didn't argue. He didn't do anything she'd braced for\"\nU261 FACT \"a few inches on it pulled taut between them and stopped him\"\nU262 FACT \"She kept it small — her mouth to his, light, hardly there, and held.\"\nU263 FACT \"This time he met her all the way.\"\nU264 FACT \"He wasn't going to take it any further than she had.\"\nU265 FACT \"Christine fed me twice what I ordered and wouldn't put it on the bill.\"\nU266 FACT \"He'd showered and shaved and dressed and come to get her\"\nU267 FACT \"The menu was a single page, dog-eared, most of it words she didn't know.\"\nU268 FACT \"the ones whose names she'd heard and couldn't have repeated\"\nU269 FACT \"CHAPTER 9: Dear\"\nU271 FACT \"He lives out west of town, off six-fourteen, past where it goes to gravel.\"\nU272 FACT \"How much did he give you to drink?\"\nU273 FACT \"she spun, once, quick, arms going up, hair going everywhere\"\nU274 FACT \"Six days later, the professor took them up to the edge of something\"\nU275 FACT \"Brooke was the chapter president and did not need to stand\"\nU276 INFERENCE\nU277 FACT \"Hair down, no bra, let your mountain man ravish you against a tree.\"\nU278 FACT \"Before he ravished me.\"\nU279 FACT \"It came from across the room, bright and certain\"\nU280 FACT \"We should all get dinner sometime\"\nU281 FACT \"on the sidewalk Randi pulled her in with both arms\"\nU282 FACT \"the fact of a Thursday Vee knew nothing about\"\nU283 FACT \"She'd been talking, really, since the door\"\nU284 FACT \"He was already walking away and I pulled him back and I did it.\"\nU285 FACT \"Oh — and he asked me hiking.\"\nU286 FACT \"He lives out west of town, off six-fourteen, past where it goes to gravel.\"\nU287 FACT \"What's his name, so I know what to tell the state troopers\"\nU288 FACT \"The Smoothie Bird sat on its corner with the windows full of orange.\"\nU289 FACT \"and then he said, 'May I choose?'\"\nU290 FACT \"She felt picked. She carried it the whole way home.\"\nU291 FACT \"at *dear friend,* at the cool, damp hand closing over hers in front of these women\"\nU292 FACT \"It was just nice. Not having to be in charge of everything for once.\"\nU293 FACT \"CHAPTER 10: Leave No Trace\"\nU295 FACT \"Meg's boots, a half-size big, stiff at the ankle\"\nU296 FACT \"His shirt was bright blue. Synthetic, fitted close\"\nU297 FACT \"He walked at the speed of her not knowing how.\"\nU298 FACT \"Her heel lifted inside the right one when she pushed off.\"\nU299 FACT \"cut a square of moleskin, pressed it to her heel with his thumb\"\nU300 FACT \"He laced it different — tight near the ankle, loose across the top\"\nU301 FACT \"the path went up at a pitch her legs read before her eyes did\"\nU302 FACT \"She looked at the trees. She looked at him. She stepped onto the trail.\"\nU303 FACT \"in the valley lay a lake holding the silver sky in it\"\nU304 FACT \"not at the valley, at her face in front of the valley\"\nU305 FACT \"He pulled sandwiches from the pack, wrapped in wax paper twisted at the ends\"\nU306 FACT \"Rye bread and horseradish and cherries.\"\nU307 FACT \"he drank from it where her mouth had been\"\nU308 FACT \"He picked the pit up between two fingers\"\nU309 FACT \"We take nothing and leave nothing\"\nU310 FACT \"The talk came back over the cherries. She told him about the induction.\"\nU311 FACT \"I can't afford it. Obviously.\"\nU312 FACT \"That sounds like a beautiful dress.\"\nU313 FACT \"It's going to come down.\"\nU314 FACT \"It came down hard.\"\nU315 TRIM {Pace stands outside in the rain} \"he walked a few steps off and stood with his back to the truck\"\nU316 FACT \"She lifted a hand off the bench and crooked a finger at him.\"\nU317 FACT \"Her hands knew the buttons. She didn't look down for them. She kept her eyes on his.\"\nU318 FACT \"And under it, slower — *I want him to see me.*\"\nU319 FACT \"He was shivering. He'd been shivering.\"\nU320 FACT \"The campus cop, pulled up behind, lights going.\"\nU321 FACT \"and the cop pulled out after him\"\nU322 FACT \"Cassie's eyes went straight to the flannel\"\nU323 FACT \"So Vee told her: the boots that didn't fit, the blister\"\nU324 FACT \"Keep the shirt.\"\n"
+ "raw_output": "U001 FACT \"He had told her, when she toured the house, that he had built the furniture.\"\nU002 FACT \"He knew what she was reading — he had built it.\"\nU003 FACT \"She was petite, and her face tilted up to him\"\nU004 FACT \"He brushed a strand of black hair back behind her ear\"\nU005 FACT \"her eyes were intensely blue and very awake.\"\nU006 FACT \"She had told him once, sheepish, when he asked — Kentucky, until she was nine\"\nU007 FACT \"past everything she had spent twenty-one years making sure was all there was to find\"\nU008 FACT \"Daphne had built a door, once, and he had not respected it.\"\nU009 FACT \"Brooke was the chapter president and did not need to stand\"\nU010 FACT \"she sat on the board herself, Standards\"\nU011 FACT \"Sloane on the couch with the coffee and the laptop.\"\nU012 FACT \"Kinsey cross-legged on the rug with a bowl of cereal.\"\nU013 FACT \"Math,\" Randi said. \"PhD.\"\nU014 FACT \"Standards rated a single — one of the few tangible perquisites of a seat on the board\"\nU015 FACT \"Sloane on the couch with the coffee and the laptop.\"\nU016 FACT \"Kinsey cross-legged on the rug with a bowl of cereal.\"\nU017 FACT \"Tall, and built on a lavish scale, lush in a way that had nothing curated about it\"\nU018 FACT \"a warm dark red that sparked to copper wherever the wind lifted it into the sun\"\nU019 FACT \"A snub nose, tipped up at the end, and cinnamon freckles thrown across it\"\nU020 FACT \"And she moved like an athlete despite all of it\"\nU021 FACT \"took her usual two-thirds of the way back, with Cassie beside her unpacking a granola bar\"\nU022 FACT \"coming out of the dining hall with Meg from her floor, dark-haired, easygoing Meg\"\nU023 FACT \"coming out of the dining hall with Meg from her floor, dark-haired, easygoing Meg\"\nU024 FACT \"She had worn the cardigan over the better shirt on purpose this morning\"\nU025 FACT \"the one that lived in her mother's mouth and had moved into hers\"\nU026 FACT \"Vivienne Thorne. V.T. Yes, like the university.\"\nU027 FACT \"Did I just warn a math PhD that my calculus was hard?\"\nU028 FACT \"Underneath it he seemed young to be finishing a PhD\"\nU029 FACT \"a high forehead under brown hair cut close\"\nU030 FACT \"freckles too faint to count, a cleft in the chin\"\nU031 FACT \"a mark by his ear, pink, uneven at its edges — a birthmark\"\nU032 FACT \"a thin pale nick through the eyebrow, and a mark by his ear\"\nU033 FACT \"his fingers were thick at the knuckles\"\nU034 FACT \"The top was down. She had the heat blowing on her legs\"\nU035 FACT \"clear green eyes, the gold in their depths visible only on close inspection\"\nU036 FACT \"under a base that hid them from the room and not from her\"\nU037 FACT \"By the time the gravel came up under her tires she was wet\"\nU038 FACT \"she'd sooner put her boxy frame in a t-shirt and cut-offs\"\nU039 FACT \"The suit was navy and plain and older than their friendship\"\nU040 FACT \"the one she'd worn at sixteen, for synchronized swimming\"\nU041 FACT \"Christine fed me twice what I ordered and wouldn't put it on the bill.\"\nU042 FACT \"I'm a powerlifter. I compete.\"\nU043 FACT \"she said Carole King before she could think of anything cooler\"\nU044 FACT \"Brooke was the chapter president and did not need to stand\"\nU045 FACT \"His shirt was bright blue. Synthetic, fitted close\"\nU046 FACT \"The honor society, the one with the certificate and the dinner\"\nU047 FACT \"her mother yes and her father no for work\"\nU048 FACT \"There's a black dress in the back of my closet.\"\nU049 FACT \"the cashmere one she had brought after the second week\"\nU050 FACT \"in control even when blindfolded and tied\"\nU051 FACT \"There's the place on Wilson that stays open.\"\nU052 FACT \"Would you like to taste another woman?\"\nU053 FACT \"but a girlfriend offering her man a gift, which was merely sexy.\"\nU054 FACT \"Four weeks in she'd learned he did things\"\nU055 FACT \"Randi dropped into the seat on Vee's other side, the aisle side\"\nU056 FACT \"You're a total fox, you know that?\"\nU057 FACT \"just a person declining a thing that wasn't hers\"\nU058 FACT \"Pace's small crossed mark in the margin, her own clean lines under it, the problem solved\"\nU059 FACT \"But I'd love to see you sometime. May I call you?\"\nU060 FACT \"She gave it to him. He typed it into his phone\"\nU061 FACT \"the way you'd look at somebody's great-aunt.\"\nU062 INFERENCE\nU063 FACT \"she had come here tonight wanting to hear about a girl\"\nU064 FACT \"he had known she would come; he had known since about the second block of the walk home\"\nU065 FACT \"Saturday, he'd said — would she have dinner with him.\"\nU066 FACT \"Who asked a girl out and then told her not to answer?\"\nU067 FACT \"It's—Saturday. We're getting dinner.\"\nU068 FACT \"Three words, and the relief of handing the choice across the table went through her\"\nU069 FACT \"He held out his hand to her. No ceremony in it, and no hurry. She took it.\"\nU070 FACT \"She kept it small — her mouth to his, light, hardly there, and held.\"\nU071 FACT \"She had taken Vee's hand somewhere in the saying of it\"\nU072 FACT \"and he asked me hiking. After, walking back.\"\nU073 FACT \"Vee's my dear friend\"\nU074 FACT \"Hot spot. We can fix that.\"\nU075 FACT \"His only dry shirt.\"\nU076 FACT \"Then her hands went to the top button of her shirt.\"\nU077 FACT \"He didn't lean in. He didn't lift a hand.\"\nU078 FACT \"I kept the shirt. I didn't ask.\"\nU079 FACT \"something in her needed him not to know any more than he already did\"\nU080 FACT \"I — went to a study group at first and then I just wanted somewhere quieter.\"\nU081 FACT \"far enough back to be nobody, a man waiting on someone\"\nU082 FACT \"Do you think she'll like the bench?\"\nU083 FACT \"She had wanted it, and her body had said so before she could make the wanting mean anything safer.\"\nU084 FACT \"it had genuinely not been clear, one of those collisions where both people apologize\"\nU085 FACT \"all of it folded down into three seconds of execution so clean it looked like nothing\"\nU086 FACT \"She gave him her name as a single bare word and waited.\"\nU087 FACT \"and her brain helpfully provided the explanation\"\nU088 FACT \"the true thing she had asked him to pretend she hadn't — and did not hand it over\"\nU089 FACT \"It's—Saturday. We're getting dinner.\"\nU090 FACT \"I haven't been out there yet. To the house.\"\nU091 FACT \"the fact of a Thursday Vee knew nothing about\"\nU092 FACT \"And I took my wet shirt off in front of him.\"\nU093 FACT \"she always locked it behind her, first thing, before anything else\"\nU094 FACT \"Steely Dan was going low under it all\"\nU095 FACT \"He had sliced it thin because she would eat thin slices\"\nU096 FACT \"who tonight had finally let someone feed her\"\nU097 FACT \"There you are, Randi.\"\nU098 FACT \"he lifted the top off the heavy, awkward table that stood there, revealing the bench it hid\"\nU099 FACT \"Randi closed it behind her quietly, which was already wrong.\"\nU100 TRIM {Randi's Kentucky accent comes out} \"had lost its edges: Kentucky, coming on.\"\nU101 FACT \"On her way into the bedroom she had slowed at the heavy table, ungainly with its top back on.\"\nU102 FACT \"Let's go feed you\"\nU103 FACT \"See you later, okay?\"\nU104 FACT \"spoons going against the insides of cups, all over the room\"\nU105 CONTRADICTED \"Today there was nothing. She bit her lower lip\"\nU106 FACT \"He weighed his own cup and paid for both before she'd found her wallet\"\nU107 FACT \"But I'd love to see you sometime. May I call you?\"\nU108 FACT \"The grips. Her hands closed on them, and she was facedown in the cradle again\"\nU109 FACT \"And then his voice, close, very soft.\"\nU110 FACT \"The deadbolt went over before he had got up off the couch.\"\nU111 FACT \"Steely Dan was going low in the front rooms.\"\nU112 FACT \"she came down and kissed him with it still in her mouth\"\nU113 FACT \"The flat of her hands stopped in his hair. Her smile arranged.\"\nU114 FACT \"Nobody up there could see her. Nobody down here wanted anything.\"\nU115 FACT \"always the right, never the other\"\nU116 FACT \"She wasn't watching herself eat, as some part of her almost always was, and she didn't notice she'd stopped.\"\nU117 FACT \"May I. Not can I. Who even says that.\"\nU118 FACT \"when she shook her head he ordered, unhurried, deliberate, building it as he went\"\nU119 FACT \"Vee's my dear friend\"\nU120 FACT \"in a room of bare arms and cropped quarter-zips it covered her like an apology\"\nU121 FACT \"The only seats left were a high white table in the window\"\nU122 FACT \"And Randi's word came up the trail behind her.\"\nU123 FACT \"The voice said *floozie* in her mother's exact word\"\nU124 FACT \"We take nothing and leave nothing\"\nU125 FACT \"He pulled sandwiches from the pack, wrapped in wax paper twisted at the ends\"\nU126 FACT \"She had it and he hadn't made her small to give it to her.\"\nU127 FACT \"CHAPTER 1: The Bench\"\nU129 FACT \"For you. Tonight.\"\nU130 FACT \"I left the sisterhood thing early, Pace.\"\nU131 FACT \"he wrapped it around her shoulders and over her hips and tucked her into it\"\nU132 FACT \"Red,\" she said. The word came out small.\"\nU133 FACT \"She flinched. Involuntary, the kind of flinch a body makes\"\nU134 FACT \"he heard the small click of the lock turning over\"\nU135 FACT \"The one he had found was going back behind it, and she was not coming out again.\"\nU136 FACT \"Yes,\" she said, against his neck.\"\nU137 FACT \"he lifted the top off the heavy, awkward table that stood there, revealing the bench it hid\"\nU138 FACT \"Her knees bracketed his hips on the chair.\"\nU139 FACT \"She ate several slices like that. Bite, kiss, bite.\"\nU140 FACT \"He opened the door, and stepped back, and held it open for her\"\nU141 FACT \"Show me,\" she said.\"\nU142 FACT \"He reached up and took off her cardigan first\"\nU143 FACT \"Hands on the grips. Get the position. I'll adjust you.\"\nU144 FACT \"strikes and then touch and then strikes again\"\nU145 FACT \"He did not begin the edging until her ass was beautifully red\"\nU146 FACT \"Please make me come.\"\nU147 FACT \"He put his fingers between her legs and stroked her as he had been, and this time he did not stop.\"\nU148 FACT \"She was crying quietly with her face turned sideways against the head pad\"\nU149 FACT \"set the sharp inner edge of the cap under her thumbnail and pressed\"\nU150 FACT \"the smile arranged on her face, the bright slightly surprised smile that was her best smile\"\nU151 FACT \"He did not knock. He did not call out.\"\nU152 FACT \"Tomorrow he would put the top back on and the bench would be an ungainly table again\"\nU153 FACT \"CHAPTER 2: Standards\"\nU155 FACT \"is that the white pickup I keep seeing parked behind Hahn?\"\nU156 FACT \"There's the place on Wilson that stays open.\"\nU157 FACT \"you're not in one of his sections\"\nU158 FACT \"she had said, in the kitchen, when the girls had asked why\"\nU159 FACT \"in last night's clothes, on a Saturday\"\nU160 FACT \"How's the paper coming?\"\nU161 FACT \"like she was filing it\"\nU162 FACT \"I feel like he's a short-cute.\"\nU163 FACT \"Anyway, I'm sure you want to shower\"\nU164 FACT \"She lay down on her bed on her back, in last night's clothes, with her shoes still on.\"\nU165 FACT \"She lay under the duvet and looked at the ceiling and did not cry.\"\nU166 FACT \"She opened the door of her room and went in and closed it\"\nU167 FACT \"The screen showed two notifications. She did not read them.\"\nU168 FACT \"CHAPTER 3: The Pointing Game\"\nU170 FACT \"The question reached her body before it reached her, and it took her all at once\"\nU171 FACT \"And we've got a stats class together.\"\nU172 FACT \"Randi giving half a head and enough weight that the accident appeared entirely to happen to her\"\nU173 FACT \"I can't eat that.\"\nU174 FACT \"She had asked for something different with her eyes on the table.\"\nU175 FACT \"Do you actually want to taste another woman?\"\nU176 FACT \"Let's go for a walk on campus\"\nU177 FACT \"Those two go everywhere together. You'd get both or neither.\"\nU178 FACT \"I point. You pick.\"\nU179 FACT \"the longest she'd held any of them. \"Maybe,\" Randi said.\"\nU180 FACT \"Randi said, fast, and there was real feeling\"\nU181 FACT \"Pace said, and pointed.\"\nU182 FACT \"The word came out alone, with nothing around it\"\nU183 FACT \"Go get her.\" Her eyes came open.\"\nU184 FACT \"their shoulders met, Randi giving half a head\"\nU185 FACT \"Her name is Vee.\"\nU186 FACT \"Do you think she'll like the bench?\"\nU187 FACT \"Now she looked at it, and her breath left her in a whoosh.\"\nU188 FACT \"She came the first time with his mouth on her\"\nU189 FACT \"Those two go everywhere together. You'd get both or neither.\"\nU190 FACT \"She arrived in front of him glowing.\"\nU191 FACT \"CHAPTER 4: See You Later\"\nU193 FACT \"She kept her cardigan where it was.\"\nU194 FACT \"Randi dropped into the seat on Vee's other side\"\nU195 FACT \"the aisle side, so that Vee was between her and Cassie now\"\nU196 FACT \"You're a total fox, you know that?\"\nU197 FACT \"This was the best. *Love you, girl.*\"\nU198 FACT \"Yes, like the adjective. No, it's not a coincidence.\"\nU199 FACT \"The high table was by the window, two stools, tall.\"\nU200 FACT \"and was now in the third minute of not looking at the door.\"\nU201 FACT \"she just put her name down flat in the space, one word\"\nU202 FACT \"Now she was walking under it with Randi holding the door\"\nU203 FACT \"Randi had ordered her an oat-milk latte\"\nU204 FACT \"the feeling was total and the transcript was blank\"\nU205 FACT \"Randi pulled her into a hug\"\nU206 FACT \"went home the long way, in no hurry at all\"\nU207 FACT \"Come to Chi Latte with me. Both of you.\"\nU208 FACT \"It was the best hour she'd had in months.\"\nU209 FACT \"she was letting it go by like scenery, because the better thing was right here at her elbow\"\nU210 FACT \"the joke arriving a half-second after the alphabet\"\nU211 FACT \"worked-for bodies deliberately underdressed and wanting to be seen\"\nU212 FACT \"CHAPTER 5: Substitution\"\nU214 FACT \"You should go out with him.\"\nU215 FACT \"By late afternoon she and Pace were standing under the neon\"\nU216 FACT \"She had watched Randi do it in the lecture hall, the practiced little swerve\"\nU217 FACT \"when Randi suggested they move to the place on Wilson\"\nU218 FACT \"That cute guy in line is looking at you.\"\nU219 FACT \"I'm Pace,\" he said.\"\nU220 FACT \"came out and did the work in a few clean lines\"\nU221 FACT \"Bessel's correction. It accounts for the fact that you've estimated the mean\"\nU222 FACT \"He sat across from her and listened.\"\nU223 FACT \"Did you notice what he left without? His coffee.\"\nU224 FACT \"He'd been gone twenty minutes and the table had gone back to its books\"\nU225 FACT \"The rule's for boys you're not sure about.\"\nU226 FACT \"She built her cup without thinking, and it got away from her\"\nU227 FACT \"paid for both before she'd found her wallet\"\nU228 FACT \"This is the nicest a person has been to me in a really long time.\"\nU229 FACT \"He set the pencil back in her hand.\"\nU230 FACT \"It's just the challenge problem — nobody has to do it.\"\nU231 FACT \"Take a break,\" Randi said, mildly.\"\nU232 FACT \"She went on from there.\"\nU233 FACT \"What's drawing you to it?\"\nU234 FACT \"Underneath it he seemed young to be finishing a PhD\"\nU235 FACT \"CHAPTER 6: Tannin\"\nU237 FACT \"Vee in his bedroom with Randi behind her, the cardigan off her shoulders first\"\nU238 FACT \"She's easy to listen to.\"\nU239 FACT \"into her hair. \"You'll like her.\"\"\nU240 FACT \"She put a knee to either side of his thighs and settled\"\nU241 FACT \"The top was down.\"\nU242 FACT \"That the top button had been undone, and the one under it, on a girl who buttoned to the throat.\"\nU243 FACT \"her arms up around his neck, her mouth on his\"\nU244 FACT \"poured and left to open while he waited for her\"\nU245 FACT \"like nobody had ever told her when to stop.\"\nU246 FACT \"finished the glass in one long swallow\"\nU247 FACT \"Did she eat all of it?\"\nU248 FACT \"I already do,\" Randi said, and it came out easy and bright\"\nU249 FACT \"CHAPTER 7: Water Wings\"\nU251 FACT \"The rec pool made you wear a real suit\"\nU252 FACT \"the bleachers breaking up behind it, the laugh that's really the guys applauding each other\"\nU253 FACT \"Cassie said it low, just for the two of them, still walking.\"\nU254 FACT \"They will never know the love of a woman.\"\nU255 FACT \"He'd asked her at the end of the walk last night\"\nU256 FACT \"a low sheet of water leaping the whole gap to break light over Vee's head\"\nU257 FACT \"Cassie waded to the middle of her ribs and stopped, planted\"\nU258 FACT \"into the shallow where she could get her feet and both arms under it and give it back for real\"\nU259 FACT \"let her feet lose the floor, took the breath she'd taken ten thousand times, and went under.\"\nU260 FACT \"The room switched off.\"\nU261 FACT \"in the quiet and the old uncomplicated belonging, and grieved, a little.\"\nU262 FACT \"Cassie was dressed before Vee had wrung her hair out.\"\nU263 FACT \"Odd. He was odd. She liked it more\"\nU264 FACT \"At the coffee shop she'd wondered what he did with them, besides math.\"\nU265 FACT \"her thumb hung over the keys while the light went to WALK, and back\"\nU266 FACT \"CHAPTER 8: May I Choose\"\nU268 FACT \"Four years he'd been in town.\"\nU269 FACT \"He wrote six hours a day and then stopped\"\nU270 FACT \"she said. \"That's a man.\"\"\nU271 FACT \"I don't kiss a man I've known a couple of days\"\nU272 FACT \"Then she leaned in and took it.\"\nU273 FACT \"I'll meet you in your lobby at seven.\"\nU274 FACT \"the shoes borrowed off a girl down the hall because nothing of Vee's was right\"\nU275 FACT \"It was Middle Eastern. I couldn't read one word of the menu.\"\nU276 FACT \"*Baba ghanoush.* *Tabbouleh.* They meant nothing to her\"\nU277 FACT \"She hadn't eaten since breakfast.\"\nU278 FACT \"when the tea came and brought her up. The smell reached her first — mint\"\nU279 FACT \"under it he slowed, and stopped, and turned to her\"\nU280 FACT \"set his own menu down. \"May I choose?\"\"\nU281 FACT \"He just left it with me. Like it could keep.\"\nU282 FACT \"I'll meet you in your lobby at seven.\"\nU283 FACT \"After that it's just — beautiful nonsense. I have no map.\"\nU284 FACT \"I'm a powerlifter. I compete.\"\nU285 FACT \"He didn't argue. He didn't do anything she'd braced for\"\nU286 FACT \"a few inches on it pulled taut between them and stopped him\"\nU287 FACT \"I'm making an exception.\"\nU288 FACT \"CHAPTER 9: Dear\"\nU290 FACT \"He lives out west of town, off six-fourteen, past where it goes to gravel.\"\nU291 FACT \"Cassie had the team and the lab and a dozen things\"\nU292 FACT \"Cassie went up the aisle and was gone\"\nU293 FACT \"beet and wheatgrass and egg white and oat milk\"\nU294 FACT \"Rich people hike. Poor people walk.\"\nU295 FACT \"We missed you Thursday\"\nU296 FACT \"I did it because I wanted to and I did it on purpose.\"\nU297 FACT \"Okay, I need a full report and I need it now.\"\nU298 FACT \"let your mountain man ravish you against a tree\"\nU299 FACT \"He'd ask, though,\" she said, quieter, when it had gone by.\"\nU300 FACT \"she spun, once, quick, arms going up\"\nU301 FACT \"She'd been talking, really, since the door\"\nU302 FACT \"The Smoothie Bird sat on its corner with the windows full of orange.\"\nU303 FACT \"felt faintly that she had said the oat milk because Randi was standing right there\"\nU304 INFERENCE\nU305 FACT \"and then he said, 'May I choose?'\"\nU306 FACT \"Yeah,\" she said. \"Because of him.\"\nU307 FACT \"The second came a step behind, taller, a coffee in one hand\"\nU308 FACT \"We should all get dinner sometime\"\nU309 FACT \"She felt picked. She carried it the whole way home.\"\nU310 FACT \"on the sidewalk Randi pulled her in with both arms\"\nU311 FACT \"He was already walking away and I pulled him back and I did it.\"\nU312 FACT \"How much did he give you to drink?\"\nU313 FACT \"I wasn't watching myself the way I always am.\"\nU314 FACT \"Two days I'd known him.\"\nU315 FACT \"We have stats together.\"\nU316 FACT \"what to tell the state troopers when you go missing on a mountain\"\nU317 FACT \"And it isn't really her place, the smoothie one.\"\nU318 FACT \"CHAPTER 10: Leave No Trace\"\nU320 FACT \"I can't afford it. Obviously.\"\nU321 FACT \"She lifted a hand off the bench and crooked a finger at him.\"\nU322 FACT \"She brought his hand in against her belly, under the flannel\"\nU323 FACT \"Meg's boots, a half-size big\"\nU324 FACT \"the pace he set was slower than she'd braced for\"\nU325 FACT \"The trees ended all at once and the world fell open in front of her\"\nU326 FACT \"not at the valley, at her face in front of the valley\"\nU327 FACT \"He pulled sandwiches from the pack, wrapped in wax paper\"\nU328 FACT \"She spit the pit. It hit the rock a few feet off\"\nU329 FACT \"He picked the pit up between two fingers\"\nU330 FACT \"It came down hard.\"\nU331 TRIM {Pace stands outside in the rain} \"he walked a few steps off and stood with his back to the truck\"\nU332 FACT \"it took the rest of her sentence with it\"\nU333 FACT \"the cop pulled out after him\"\nU334 FACT \"So Vee told her: the boots that didn't fit, the blister\"\nU335 FACT \"Keep the shirt.\"\nU336 FACT \"The trail came out of the gravel lot and went straight up into the trees\"\nU337 FACT \"She stepped onto the trail.\"\nU338 FACT \"He found the raw place, pink and risen\"\nU339 FACT \"Then the sock, peeled down off her heel\"\nU340 FACT \"cut a square of moleskin, pressed it to her heel with his thumb\"\nU341 FACT \"It's the horseradish. It does that.\"\nU342 FACT \"That sounds like a beautiful dress.\"\nU343 FACT \"It's going to come down.\"\nU344 FACT \"his truck in it, alone — the old white pickup\"\nU345 FACT \"wanted it with him, wanted him watching her be it\"\nU346 FACT \"She didn't button it.\"\nU347 FACT \"her fingers closed around it and it was shaking\"\nU348 TRIM {A campus police vehicle signals Pace} \"The campus cop, pulled up behind, lights going.\"\nU349 FACT \"Cassie's eyes went straight to the flannel\"\nU350 FACT \"And I took my wet shirt off in front of him.\"\nU351 FACT \"The rain was still coming when he pulled up at her dorm.\"\n"
 }

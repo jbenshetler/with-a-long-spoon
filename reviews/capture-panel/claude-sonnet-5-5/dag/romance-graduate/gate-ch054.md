@@ -1,34 +1,32 @@
-*capture-dag-v3-grounded · gate ch054 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha e790cf65f074 · dated · memory grounded: facts ck-ch050@consensus (audited, 4 non-fact sentence(s) dropped, 0 trimmed) + raw ch051..ch051 · history ch001..ch051 · ledger no seed 2d479d438786 · 2026-12-14*
+*capture-dag-v3-grounded · gate ch054 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha d6dcf86cd473 · dated · memory grounded: facts ck-ch050@consensus (audited, 8 non-fact sentence(s) dropped, 6 trimmed) + raw ch051..ch053 · history ch001..ch053 · ledger no seed 857750fb5a36 · 2026-12-16*
 
 REACTION
 
-Okay. Heat, finally, a lot of it, and I'll say it plainly: this is the hottest the book has been in ages, and it's also the most obviously *built* chapter. The mirror scene is explicit, specific, and it works. Her taking the weight of her breasts, the stripper's-body line she lets be said, the denial at the edge, "powerful" as the surprise word. I liked that she stops herself, and that the want is hers. The car is the same wire pulled tighter, and the siren is a lovely cold-water cut. The purse on the desk is a good detail. The dark bloom on the lining made me grin.
+Well, the book answered me, and it answered with a bang, and I have mixed feelings I can only describe as hungry and cheated at once.
 
-The doorstep is the payoff of the whole coat plan. His face when she opens it is the best beat: "starving man" and "forgiven" in one look. The wall coming down. Doorway, cold on wet nipples, the open door banging, the graceless couch. That's the "believe what I do" language at full volume, and she's using it too now. Hot.
+The heat first, because it's real. The mirror scene is the longest, most deliberate solo stretch in the book. She takes the weight of her own breasts, stops herself on purpose, and "denied by no one but herself" makes her feel powerful. I buy that, and it's the strongest version of her choosing. The drive is the best beat. Her hand leaving the wheel, the county road, then the siren, then the cruiser going past, and the purse left on the desk. That's the ch10 siren coming back as a joke on her. The dark stain on the coat lining is a lovely, filthy detail. The doorstep is hot and graceless in the way the chapter says it should be: the cold on wet nipples, his knees on the boards, the open door banging.
 
-But here's my 1 a.m. text: he starts "Vee, I l—" and she *cuts him off*. He was about to say it. Oh, you two. She wouldn't hear him out because Randi told her words are the whole war. So Randi's advice, meant to send her back to him, just ate the one sentence the whole book has been waiting for. I am howling. And then he apologizes and says "I missed you so much," cracked open, and she's so fed she wants nothing else. The name is still unspoken, and now she's sated and not asking. That's the fear: she's rewarded the silence.
+But here's what I'm chewing on. Pace opens the door and says "Vee, I l—" and she cuts him off. I nearly threw the book. After ten chapters of waiting, he starts the word and she, on Randi's orders, "Don't use words," steps on it with her own body. Randi's script literally prevented the one thing Vee wanted. That's the cruelest irony the book has done, and I'm not sure the book sees it. Then he says only "You sure know how to make an entrance," apologizes, "I missed you so much," and it's all warm and settled. Nothing's resolved, and it's the same silence, now sweetened. She's "got everything she drove out to get," and I know she hasn't.
 
-Also, Randi sent her in there. Randi's heels, Randi's script, Randi's coat plan. Vee's own hands in the car. Pace still doesn't know Randi's behind this, and Vee still doesn't know Pace is Randi's. The jacket's heat is coming up exactly as promised.
+The pancakes and the tears at her name are tender. Him folding batter "not a stroke more," on one knee, cracked voice. I believe he's wrecked. And I know about the fork and the engine, so his face landing on her coat is the payoff I wanted.
 
-Gripes: the narration over-explains again, the mirror's "tonight she would take all the too-much of herself" speech, the shoe-last paragraph. The porch music paragraph with the imagined blonde is another lap of that. And Cassie's "Hmm" is lovely but she's gotten no scene in ages.
+Gripes: the narration over-explains again ("it was not hers to finish"), the mirror run is long, and the Kayla laundry bit is padding. Also the Cassie coda is a shrug. And the Sheri-blonde misunderstanding isn't touched at all. Still, it's the hottest chapter in a while, and I'm now dreading the word being stepped on again.
 
-GATE 52 — Nothing Underneath
+GATE 54 — Nothing Underneath
 DECISION: CONTINUE
-CAPTURE: 9
-NEXT: 9
+CAPTURE: 8
+NEXT: 8
 HEAT: 3
 ROMANCE: 3
-ALMOST-STOPPED: none. The nearest was the long shoe-and-toes dressing paragraph: "a girl puts her shoes on last. Always."
-WHY: The mirror, the car, and the coat opening on his face are properly hot, and "Vee, I l—" cut off by her is the cruelest irony in the book. Pace was about to say it. I want to know what he does next, and what Randi hears.
+ALMOST-STOPPED: none. The nearest was the Kayla laundry-basket stall, "Kayla was already three sentences into it."
+WHY: The mirror, the drive and the doorstep are the hottest sustained stretch in a long while, and Pace's cracked "I missed you so much" works. But Vee cutting off "Vee, I l—" on Randi's orders, so the word gets stepped on again, is the best irony here, and nothing is solved.
 
 LEDGER
-+ FEAR: Vee cut off "Vee, I l—" and got sex and pancakes instead. She's now rewarded the silence, and the word may not come again.
-+ SUSPICION: Pace was about to say it. After Sheri's challenge, he'd made up his mind, so his next try will either come or be swallowed by Randi's secret.
-+ LOVE: The coat opening on his face, "starving man" and "forgiven" in one look.
-+ LOVE: Pace on one knee at the pancakes, "I missed you so much," voice cracking.
-+ GRUDGE: Narration walks through Vee's courage and the shoe logic in paragraphs; the mirror speech over-explains.
-+ WAITING: Whether Pace tries the word again, and what Randi hears about this weekend from either of them.
-~ F51.3 DEEPENED: Vee did the coat and heels exactly as scripted, and Pace was blindsided, though glad.
-~ F47.2 SHIFTED: The silence broke with a reunion, but the question is still unanswered.
-~ S51.5 DEEPENED: Randi's script is now fully on Pace's doorstep, so the lie about Gstaad will matter more.
-~ S50.3 SHIFTED: He tried to say it at the door, so it's a wound he's pushing through, and Vee shut it off.
++ FEAR: Vee cut off Pace's "I l—" on Randi's advice, so the word stays unsaid and now feels like a closed door she closed herself.
++ SUSPICION: Pace's "I missed you so much" and the apology are real, but he still hasn't said the word, and Vee thinks the nudity fixed it.
++ GRUDGE: Vee gets "everything she'd driven to get" while the one thing she needed went unsaid; the book may be treating this as a happy reset.
++ LOVE: Pace on one knee at the chair, face cracked open, "I missed you so much."
++ WAITING: Whether Pace tries the word again, and the sheri-blonde misunderstanding coming out.
+~ F53.1 RESOLVED: She went in bare under the coat and he took her back, though not in the way I feared.
+~ W53.5 ANSWERED: Vee at Pace's door: he opened it, started "I l—," and she showed him the coat.
+~ S53.4 DEEPENED: The Sheri blonde never came up, so the misunderstanding is still waiting.

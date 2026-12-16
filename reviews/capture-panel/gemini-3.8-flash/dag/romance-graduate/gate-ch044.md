@@ -1,32 +1,28 @@
-*capture-dag-v3-grounded · gate ch044 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 5bc3e2d065bc · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch042 · history ch001..ch042 · ledger no seed 9a8f54a5de5c · 2026-12-14*
+*capture-dag-v3-grounded · gate ch044 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 5bc3e2d065bc · dated · memory grounded: facts ck-ch040@consensus (audited, 9 non-fact sentence(s) dropped, 4 trimmed) + raw ch041..ch043 · history ch001..ch043 · ledger no seed 0377d30fab6c · 2026-12-16*
 
 REACTION
 
-I am sitting here with the absolute sweetest, sharpest ache in my chest, and I can barely stand how much I love them even while the ground beneath them is actively giving way.
+Oh, this one just reached straight into my ribcage and squeezed. It is so quiet, so desperately tender, and so heavy with the kind of love that ruins a person.
 
-After the sheer, frantic, clawing velocity of Vee tearing through his front door—hopping one-legged trying to shuck cold denim, losing her bra like thread coming off an unwinding spool, tossing her green lace straight onto the disguised bench without even looking—the contrast of that quiet kitchen scene wrecked me completely. That is Helen Rivers’ greatest superpower: she can write absolute, undignified, ravenous physical heat that borders on feral, and then immediately pivot into the kind of grown-up, domestic tenderness that makes your throat tighten.
+The contrast between the sheer kinetic velocity of her entrance—stripping off clothes in a blind, stumbling rush through the hall, four days of self-denial collapsing all at once—and the absolute stillness of his kitchen afterward was breathtaking. When she kicked off her boots and dragged him along by his shirt, she wasn’t just horny; she was starving. That undignified hop to get out of her cold jeans, standing in the hallway in green satin and plain white socks while he just calmly enjoys the sight of her... it was so gloriously uncurated and human. It’s the exact opposite of Randi’s hyper-orchestrated, mirror-conscious choreography. Vee doesn't perform. She just wants him, completely and messily, with her whole body.
 
-The shirt. The washed flannel shirt. God, that killed me.
+And the green thong landing on the table. God, that detail hit like a physical punch to the chest. *The heavy, unusually proportioned table.* She tossed it right onto the bench! The very instrument of Randi’s shame, the thing built for Randi’s discipline that Vee still thinks is just an awkward nightstand, now holding her discarded lace while she pulls Peter down onto the bed. The tragic dramatic irony of that image is almost suffocating.
 
-Watching Vee swallow her pride to hand it over, terrified he’d misunderstand, blurting out the embarrassing, deeply vulnerable truth—that she had to wash it, that it stopped smelling like him, that generic laundry soap couldn't sustain her through the cold dorm nights, and that she needs him to wear it all weekend just so she can take his scent back to campus—was the most nakedly romantic moment of the book so far. And Pace! That fleeting, unguarded flash of hurt when he thought she was returning it, followed by that rare, slow, unguarded smile when he understood what she was really asking for? He didn't mock her. He didn't tease her for being needy. He just pulled it on right over the clothes he was already wearing, standing there in two shirts in a warm house because she needed him to.
+Then we get to the kitchen. Watching Pace cook—pulling fresh dough, grating buffalo mozzarella, sliding pizza off a peel with that practiced flick of his wrist—was pure, domestic romance at its peak. But it’s Vee’s realization that broke me: *“The care was only the shape his attention took when it came down on a thing.”* She understands him so deeply. She sees that his gentleness isn’t a performance to seduce her; it’s his nature.
 
-It is so profoundly, heart-stoppingly tender.
+And then the shirt. *Oh, the shirt.* Handing it over, terrified he’d misunderstand, blurting out the embarrassing, raw truth that she washed out his scent and needs him to recharge it for her... my eyes welled up right alongside hers. That momentary flicker of hurt across his face when he thought she was returning it proved how much he cherishes holding ground in her life. And then putting it on immediately, standing in a warm room wearing two shirts just to make sure she leaves on Sunday wrapped in his smell... it’s an unbearable kind of devotion. He is anchoring himself to her skin while keeping a secret that will burn both of them to ash.
 
-And that is precisely what makes the dramatic irony feel like a vise crushing my lungs. Because while Vee is reveling in "her drawer" and setting down roots in a clean man's house, we know what happened in this exact house four days ago. We know Randi stood in that same bedroom clutching Vee’s green silk panties against Pace’s chest, weeping until his neck was soaked. We know Randi pulled that top bathroom drawer open and clocked Vee’s entire life taking over his space. We know that while Vee is eating artisanal pizza and planning to sleep inside Pace's scent, Randi is spiraling out from finding her father's fraud and drowning in her agonizing love for both of them.
-
-Every single milestone of domestic security Vee claims—the drawer, the traded clothes, the scent, the keys—is built directly on top of a fault line that has already fractured. When the earthquake hits, she isn't just going to lose a boyfriend; she is going to lose the very home she thought she was building.
-
-GATE 43 — The New Ordinary
+GATE 44 — The New Ordinary
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
 HEAT: 3
 ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: The contrast between the feral, hilarious, undignified rush of their physical reunion and the heartbreakingly tender confession about the flannel shirt was romance writing at its absolute finest. Knowing Vee is burying herself deeper into his domestic life just as Randi's secrets are reaching a boiling point makes the dramatic tension unbearable.
+WHY: The desperate, clumsy hallway stripping led into one of the most achingly tender domestic chapters in the entire book. Watching Vee throw her underwear right onto the bench, paired with Pace wearing two shirts just to recharge his scent for her, makes the emotional stakes almost unbearably high.
 
 LEDGER
-+ LOVE: Pace immediately pulling on the washed flannel over his clothes to recharge his scent for Vee without teasing her
-~ [L1.1] DEEPENED: Pace cooking pizza from scratch and wearing two shirts in a warm kitchen just so Vee can take his scent home cements his domestic devotion as pure, heartbreaking romance
-~ [F14.2] DEEPENED: Vee being so hopelessly, openly in love that she asks him to recharge his scent on her flannel makes the impending revelation of the setup an absolute extinction-level catastrophe
-~ [W33.3] SHIFTED: Vee literally threw her thong right onto the disguised bench without realizing it, keeping the shadow of impact play lingering directly beneath their romantic domesticity
++ LOVE: Pace immediately pulling on the washed flannel over his clothes so it will smell like him by Sunday
+~ [L1.1] DEEPENED: Pace's unhurried care—kneading dough, feeding her slices hot off the peel, and holding her fast-breaking arousal without a shred of judgment
+~ [F1.3] DEEPENED: Pace's quiet willingness to play along with the flannel talisman shows how deeply bonded he is, making his silence about Randi all the more catastrophic
+~ [F14.2] DEEPENED: Vee tossing her green underwear directly onto the disguised bench while giving herself completely to Peter makes the impending reveal of the setup an absolute extinction-level betrayal

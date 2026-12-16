@@ -1,28 +1,28 @@
-*capture-dag-v3-grounded · gate ch043 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 5b79a5e7f92a · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch041 · history ch001..ch041 · ledger no seed 8aa19a301150 · 2026-12-14*
+*capture-dag-v3-grounded · gate ch043 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha a9348d090ce2 · dated · memory grounded: facts ck-ch040@consensus (audited, 9 non-fact sentence(s) dropped, 4 trimmed) + raw ch041..ch042 · history ch001..ch042 · ledger no seed 2a9f216a510a · 2026-12-16*
 
-Well, that's a swerve. I came off a couch scene and a crying fit with the green panties, and the book hands me a statistics project and a cold lecture hall. I want to be annoyed, but the second half got me.
+REACTION
 
-Cassie is on the page, with a real scene. She wants the PPP topic, and "My dad got laid off in 2020" lands like a fact with no handle on it. Randi sits on the other side of Vee defending her father's loans "with the ease of a girl who'd grown up inside the thing." Vee in the middle loves both of them and can't follow where the room just went. That's the best use of the three-seat geometry so far. It also finally gives Cassie something to be right about, in public, in front of Randi.
+Oh, that's a good one, and it's the first time the spreadsheet pays off the way I hoped. The chapter that looked like a cold bridge in ch36 turns out to have been a fuse. The tag MIRA, the point alone in the white, Randi going still. "The withdrawal of motion" is a great line. Then the name opens, MIRANDA, and "Cheating bastards," ragged, with no plural folded down to hide in. That's the first unrehearsed thing Randi has said in front of anyone since the bathroom in ch1. I felt it in my stomach.
 
-Then the MIRA tag. A giant outlier sits alone in the white, Randi's own county, and it's her father. The record opens on MIRANDA. "Cheating bastards," said raw and ragged, "a thing being said for the first time." I felt Randi go still, the withdrawal of motion. I loved that Vee watched Randi and not the screen. Cassie hears agreement while Vee hears a woman cursing her own blood. Randi has never had money trouble in her story, the Mercedes, the heels, the Switzerland nonsense. Now the money might be dirty. That's a new crack in the face, and it's not about Pace at all. I'm curious about it, and it makes sense of Kentucky.
+Cassie reads it as agreement, and Vee reads it right. Vee sees what nobody else does and keeps it. I love that she doesn't say the name, doesn't tell Randi, just hands her the write-up to hold. That's the first time Vee has been the soft landing instead of receiving one, and it's tender and a little ironic, since she's the only one at the table who doesn't know Randi has been running her. Her closing thought, that the kindest thing is not to make Randi carry it in front of anyone, is generous and wrong in the way I like. She now holds a secret about Randi, as Randi holds Vee's nude. Power just shifted a little and neither of them knows it.
 
-And Vee doesn't tell her. She does the kind thing and hands Randi the write-up. Vee holds a secret of Randi's for once, which is a nice mirror of what everyone is holding from Vee. It's a small, decent act, and it cost her nothing yet.
+Also: Randi's "cheating bastards" is about her father, and "cheating" is the book's word for everything she's doing. That's probably too neat, but I didn't mind.
 
-Gripes: the "outliers" lecture is the book leaning over to tell me the theme again ("the one that sits off by itself"). The last line about the point being invisible if you didn't know to look is the same thing, a third time. I got it. And the dating is odd. It opens Nov 2, then jumps to Nov 18, after chapter 41's Nov 17 morning. Two dated scenes in a cold, heat-free chapter, and I'm itching for Randi and Pace and Vee in one room. That's a second quiet chapter in a row, if you count the last one's tail. I'll stay, but only because MIRA is a real hook.
+It's no heat at all. It's the second chapter in a row without the sex, and the narration over-explains a few things ("the withdrawal of motion," "Randi had no idea she'd been looked at"). But it's short, charged, and it finally cracks the Kentucky wall. I want to see whether Vee ever uses it, or whether Randi finds out she knows.
 
-GATE 42 — The Outlier
+GATE 43 — The Outlier
 DECISION: CONTINUE
-CAPTURE: 6
-NEXT: 7
+CAPTURE: 8
+NEXT: 9
 HEAT: 0
-ROMANCE: 0
-ALMOST-STOPPED: none. The nearest was the opening lecture-hall stretch: "He talked about it in the voice he used for everything, rote, clicking the slide forward and then back..."
-WHY: Randi going still at her own father's name on the outlier, and Vee quietly keeping it from her, is a sharp new crack in the face. Cassie finally gets a scene where she's right. It's heat-free and the outlier theme is spelled out again, so I need the triangle back soon.
+ROMANCE: 1
+ALMOST-STOPPED: none. The nearest was the opening project-status paragraph, "The project had been running since the first week of November."
+WHY: Randi's name on the worst point in her own graph, and her unrehearsed "Cheating bastards," is the first real crack in the wall. Vee quietly seeing it and keeping it is a lovely turn. There's no heat, but it's charged, and I want to know what Vee does with what she knows.
 
 LEDGER
-+ SUSPICION: Randi's father, the MIRA loans and the "cheating bastards" mean the money behind her is dirty, and the Kentucky-and-polish persona is hiding a family scandal as well as the accent.
-+ LOVE: Vee giving Randi the write-up to hold and never saying the name. She's keeping a secret out of kindness.
-+ LOVE: Cassie's "My dad got laid off in 2020," flat as a fact, and finally being right in front of Randi.
-+ FEAR: Vee now holds a piece of Randi's real life that Randi doesn't know she has, and it will come out wrong, because Vee reads it as kindness and Randi would read it as being seen.
-+ GRUDGE: The outlier lecture and closing line explain the theme a third time. The book keeps pointing at its own metaphor.
-~ F32.3 SHIFTED: Cassie and Vee are sitting side by side as project partners, warm, so the drift is paused again.
+~ S36.1 CONFIRMED: Randi's own father's company is the big outlier in the data, and the loans were real and bad.
+~ W36.2 ANSWERED: The PPP project collided with Randi's family, and Cassie never saw it.
++ LOVE: Vee quietly handing Randi the write-up to hold, and not saying the name.
++ SUSPICION: Randi's "cheating bastards" means she didn't know what her father did, or didn't want to. It might be the first real grief about home.
++ WAITING: Whether Vee ever tells Randi she saw the name, and whether Randi finds out she did.
++ FEAR: Vee is now holding a secret about Randi, and a kind silence is another way of being managed, or of managing.

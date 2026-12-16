@@ -324,7 +324,11 @@ the target and finding id.*
   ruled "friends vanish" finding and no reader in any lane has ever raised it. The
   cluster's "3 editors" counted neon and muse, who complain about ch12 recap, not the
   appointment. **vol1 C8, Brooke:** the institution is the intent (author ruling
-  2026-12-14; see 11-28); third run in a row with no new evidence.
+  2026-12-14; see 11-28); third run in a row with no new evidence. **vol1 C5, the
+  {{Rock}} fireside runs long (math, Ohio food):** chapter-level, not structural (author
+  ruling 2026-12-16). One passage in one chapter; all 14 capture lanes score {{Rock}} 7–10.
+  It belongs to the chapter's triage, which keeps the math riff (`meta-triage-rock.md:135`)
+  and holds the Ohio-food stretch as an open singleton (`meta-triage-rock.md:245`).
 - **vol1 C7 (2026-12-11), slips:** the Ohio flight stands (`the-induction.md:33`): from
   parts of Ohio it's a ten-hour drive, and the flight's cost is about class and how Vee grew
   up. The Bench's "chapter dinner" on a Friday is now "the sisterhood thing"
@@ -438,3 +442,8 @@ gemini-4-neon.
 - **Vee never questions the kisses:** a narrow exception to the Volume Two kiss rule,
   used twice ({{Dancer}}, the thought broken off; {{My Friend Randi}}, explained away),
   never about wanting Randi and never answered (`meta-plan-satc-tracks.md:110`).
+- **vol1-2 C5, Randi's withdrawal from Pace happens off the page:** designed (author
+  2026-12-16). Randi's interior stays closed. The withdrawal shows from outside: the
+  "hormones" in {{Four}}, and "Men suck," she agreed in {{Dancer}}, sounding "like
+  somebody had made her cry." She and Pace don't meet again until {{Among Friends}}, and
+  Pace thinks about it in {{The Usual}}.

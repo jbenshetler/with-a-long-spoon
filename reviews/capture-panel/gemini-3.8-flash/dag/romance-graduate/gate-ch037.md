@@ -1,39 +1,29 @@
-*capture-dag-v3-grounded · gate ch037 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha d9faa5ad3f63 · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch035 · history ch001..ch035 · ledger no seed 5e4985afacfe · 2026-12-14*
+*capture-dag-v3-grounded · gate ch037 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha d9faa5ad3f63 · dated · memory grounded: facts ck-ch030@consensus (audited, 3 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch036 · history ch001..ch036 · ledger no seed 08feb68afa40 · 2026-12-16*
 
 REACTION
 
-My heart is lodged directly behind my collarbone, and I feel like I'm watching a gorgeous glass sculpture balance on the edge of a table while an eighteen-wheeler barrels down the street outside.
+God, the sheer, agonizing beauty of this chapter. It felt like holding your breath under water while watching someone build a cathedral out of matchsticks, knowing a single spark is going to burn the entire thing to ash.
 
-This chapter was so profoundly tender, so quiet, and so entirely drenched in dramatic agony that I almost couldn't stand it. After the filthy, claustrophobic psychological warfare of the last five chapters—the soundproof music closet, the bare-thighed strut in four-inch heels, the mimosa table where Randi practically induced a somatic climax with dirty stories—dropping into this deep, domestic stillness felt like stepping out of an air raid into a quiet kitchen. And that is exactly why it is so lethal.
+First of all, Vee telling Pace about Randi. The physical ache in my chest during that entire kitchen conversation was suffocating. Watching Vee lean against the counter in his oversized shirt, sipping Greek white wine, happily chattering about her glamorous new best friend while Pace calmly flips the salmon... my stomach was in absolute freefall. The tragic irony was deafening. Vee describing Randi’s "European" goodbye kiss—*"No, on the mouth. And then she comes back and does it again... It's French, I guess"*—and Pace turning around with the spatula, playing along, letting the grin leave his face while he locks eyes with her. Pace *knows*. He knows Randi. He knows the kiss. He knows the text from chapter 34 that he never sent. He knows the entire architectural blueprint of the trap Randi is weaving around this girl. And yet, he stands there, holds his frame, feeds Vee, takes her to the couch, and stays completely, utterly silent. The courtly, gentle monster inside his restraint is terrifying. He is letting Vee fall deeper and deeper into love with him, and deeper into Randi's web, without raising a single hand to stop the collision.
 
-First of all, Vee sitting at his table in his shirt, sipping Greek wine, rambling happily about Randi while he cooks salmon. *I could barely breathe.* She’s just casually dropping pieces of the puzzle right into his lap: *Oh, I bumped into Randi outside the dining hall, small world! She has this cute little accent from living abroad! She kisses me right on the mouth like it's French!*
+And Vee admitting to herself that she loves him. *“Peter,” she said. Barely the breath of it, to the sleeping shape of him.* That broke me. She is using his real name in the dark. She has moved into his house in every way that matters—her makeup and pins colonizing his pristine bathroom counter, her bra bands finally fitting right because she’s eating real food and not starving herself, her bed in the dorm sitting empty night after night. She is fully, entirely his.
 
-Pace knows Randi lived in Kentucky until she was nine. Pace knows the "accidental" collision outside the dining hall was an engineered stalk-and-capture because *he watched it happen*. Pace knows Randi’s mouth intimately. And after the Halloween text where Vee threw the stolen dirty-talk back in his face, Pace already knows Randi has crossed the line into active impersonation. Watching Vee sit there, radiant, laughing, completely oblivious to the fact that every single detail she offers confirms a predatory conspiracy... and Pace just turning back to the stove, keeping it all locked down behind his immovable, stoic mask? The man is carrying a live grenade in his chest, and he’s choosing to cook her fish with fresh dill rather than pull the pin.
+Then we get that gorgeous, grounded dorm scene with Cassie. Cassie calling her a "streetlight" and a "public utility" because she’s glowing so hard it’s practically visible from space was hilarious and so deeply affectionate. But Cassie’s blunt, unvarnished question—*"Do you love him?"*—cut right through the romance like a scalpel. Cassie isn’t trying to spoil her joy; Cassie is taking inventory. She sees Vee disappearing into this man, abandoning her own bed on school nights, and she’s trying to throw down an anchor before Vee gets completely swept away.
 
-And then the night itself. Vee turning on her side in the dark, watching the birthmark on his ribs, watching his broad chest rise and fall, and whispering his real name to the dark: *"Peter."*
+And finally, the swimming. Rivers writing Vee in the pool is always pure poetry, but here it reached a whole new level of psychological precision. The rhythm of the laps stripping the words away until only the raw, terrifying truth is left: *“she could not tell, for about four strokes, whether the man she was turning over was Pace or was somebody she had built out of wanting him.”* That single thought sent a shiver straight down my spine. That is the core question of the entire novel. Is Peter the savior who sees her and feeds her, or is he a mirage engineered by his own silence and Randi’s voyeurism? She shook the thought off to finish her set, but it’s out there now, swimming right alongside her.
 
-She loves him. She knows she loves him. She has dismantled all her lifelong defenses, tossed aside her mother's purity rules, and fully moved into his space. Bringing her kit to his bathroom, scattering her face cream and pins across his bare counter—that was such a massive, symbolic threshold for a girl who used to slip away before breakfast without an overnight bag. And his silent acceptance of it, wrapping his arms around her at the glass, was breathtakingly romantic.
-
-Which made Cassie’s flat, quiet interrogation hit like a bucket of ice water. Cassie folded in that bean bag, clocking the empty beds on school nights, clocking the burn on her breast, and asking the one question that strips away all the romantic fog: *"Do you love him?"*
-
-Watching Vee shrink, stammer out a defensive "maybe," and then take that confusion straight to the pool was an absolute masterclass in character interiority. Vee underwater is always my favorite version of her. In the quiet lane, stripped of words and social performance, the real terror finally surfaced for four fleeting strokes: *Did she build him out of wanting? Is he that good, or did two months of being looked at turn a phantom into a god?*
-
-She doesn't know how right she is. He *is* good to her—the care, the food, the reverent worship of her body is entirely real. But the pedestal she built him on is sitting directly over a sinkhole. She loves him, she's moving into his house, and she has no idea that the "best friend" kissing her on the mouth has been sharing his bed and orchestrating her surrender from day one. When this floor gives way, the fall is going to be fatal.
-
-GATE 36 — Not in Your Bed
+GATE 37 — Not in Your Bed
 DECISION: CONTINUE
-CAPTURE: 9
+CAPTURE: 10
 NEXT: 10
-HEAT: 1
+HEAT: 2
 ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: The domestic peace and emotional vulnerability between Vee and Pace made the invisible web around them ten times more suffocating. Watching Vee ramble about Randi's "French" kisses to the man who knows the whole truth, followed by her quiet reckoning in the pool lanes, was breathtaking psychological storytelling.
+WHY: The suffocating dramatic irony of Vee casually explaining Randi's mouth-kisses to Pace while he cooked her salmon was astonishingly tense. The emotional vulnerability of Vee whispering his real name in the dark, contrasted with her haunting realization in the pool about whether she's invented him out of pure wanting, makes this impossible to put down.
 
 LEDGER
-+ LOVE: Vee bringing her overnight kit to his house and scattering her real, messy self across his bare counter
-+ FEAR: Pace continuing to stay silent about Randi now that Vee has named the engineered collision and the mouth-kisses aloud
-~ L1.1 DEEPENED: Pace cooking plain salmon with fresh dill and quietly wrapping Vee at the mirror cements his domestic tenderness as pure devotion
-~ F1.3 DEEPENED: Pace listening to Vee talk about Randi and choosing to say nothing proves his stoic silence will make the eventual explosion catastrophic
-~ F14.2 DEEPENED: Vee admitting to herself in the dark that she loves Peter makes the impending reveal of the setup an absolute extinction-level betrayal
-~ S24.3 ANSWERED: Vee noticed the birthmark and thigh scar naturally in the dark as an ordinary part of the man she loves, letting the mystery settle into domestic intimacy
-~ S35.1 FADED: Whether the Radford story was real or fake matters far less now that Vee has carried the intimacy of it straight into her bond with both of them
++ LOVE: Vee bringing the overnight bag and accidentally colonizing Pace's bare bathroom counter with her messy products
++ FEAR: That Pace's refusal to speak up after Vee explicitly described Randi's mouth-kisses means he is complicit in letting Randi trap her
+~ L1.1 DEEPENED: Pace cooking salmon, nursing her tomato burn, and letting her clutter his pristine bathroom without a word
+~ F1.3 DEEPENED: Pace hearing Vee describe Randi's kisses and still saying nothing proves his silent hyper-control is leading them all into disaster
+~ F14.2 DEEPENED: Vee whispering Peter's real name in the dark and realizing she loves him makes the inevitable betrayal an absolute extinction-level event

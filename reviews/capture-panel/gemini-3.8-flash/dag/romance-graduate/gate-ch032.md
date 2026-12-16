@@ -1,18 +1,14 @@
-*capture-dag-v3-grounded · gate ch032 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 52bfaf14d38d · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch031 · history ch001..ch031 · ledger no seed af8795551d62 · 2026-12-14*
+*capture-dag-v3-grounded · gate ch032 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 52bfaf14d38d · dated · memory grounded: facts ck-ch030@consensus (audited, 3 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch031 · history ch001..ch031 · ledger no seed f5a3107103d3 · 2026-12-16*
 
-REACTION — your felt response to this chapter, in your voice, at whatever length you'd actually have to say:
+REACTION
 
-Oh, that hurt. That was a quiet, suffocating knife right between the ribs.
+Cassie. Oh, God, Cassie. That whole confrontation hurt down to the bone because Cassie is the *only* person in Vee’s entire universe telling her the unvarnished, terrifying truth, and Vee just cannot afford to hear it.
 
-We’ve had thirty-one chapters of exquisite erotic choreography, psychological manipulation, and dizzying irony, but this chapter stripped all the velvet away and exposed the actual human casualties of the game Randi and Pace are playing. And the person taking the brunt of it right now isn't even Vee—it’s Cassie.
+The contrast between Cassie’s grounded, protective fury and the seductive web Randi has spun around Vee is devastating. When Cassie said, *“I saved you a seat,”* my chest physically ached. It was such a small, quiet, devastating line. Cassie isn’t jealous of Randi’s money or clothes; she’s grieving the fact that her best friend is discarding her in real time for a shiny, dangerous illusion. And Vee lashing out with the ugliest, cheapest weapon she could find—accusing Cassie of jealousy—felt so painfully, horribly real. When you’re caught doing something you know is reckless and boundary-crossing, you attack the person holding the mirror.
 
-Cassie saving that seat in stats, holding that space every single morning, watching Vee turn her back mid-sentence to chase the high of Randi’s attention... and then bringing the window down with that hard, furious bang. Cassie isn’t stupid. She’s the only person in this entire book who isn't performing, who doesn't have an angle, who just genuinely loves Vee and has zero illusions about girls like Randi. When she said, *"Your car didn't get better. Your shoes didn't get sharper. You didn't rush,"* it was brutal, but it was coming from pure, frantic loyalty. She sees the trap even if she doesn't know the exact mechanics of it.
+And then Vee lying in her bunk, holding Randi’s note to her chest while wearing Pace’s shirt, trying so hard to rationalize Randi’s motives... it’s tragic dramatic irony at its absolute peak. *“What could Randi want?”* Vee literally thinks she has nothing Randi could possibly take. She genuinely believes she’s just being blessed by this miraculous, unconditional friendship where she gets to feel like the most interesting girl in the room. She has zero defense against someone making her feel chosen.
 
-And Vee’s reaction was so painfully, defensively real. Snapping back with the cheapest, ugliest weapon she had—*"You're just jealous"*—because she’s terrified that Cassie might be right. If Randi isn't drawn to her out of miraculous, unconditional adoration, then what is she? Vee literally cannot afford to examine what Cassie is pointing at, because looking directly at it would mean giving up the intoxicating feeling of being the chosen one.
-
-The moment on the top bunk with his flannel shirt on, clutching that folded note to her chest and staring at the cafeteria memory of the girl in the purple hoodie whose name she couldn't even remember? That was devastating. Vee realizing that she used to be the girl at the good table who never looked over, and that Cassie was the girl sitting on the outside. It added such a rich, aching layer of class and social guilt to Vee's interiority.
-
-And then that final beat in the dark. Vee cracking the window two inches to let the cold back in, easing it down so it won't wake her, and seeing Cassie's open eyes in the dark. Cassie pulling up the blanket without a word. No screaming match, no cheap tidy resolution, just the cold draft on the floor and the silent, unbearable rift widening between two best friends because a predator handed one of them a silk scarf and a taste of submission. God, the prose here was just flawless.
+That memory of high school—the girl with the purple hoodie from chem lab whose name Vee couldn't even remember—was such a masterclass in interiority. Rivers gives Vee this deep, aching conscience. She isn't callous; she's just desperately, dangerously hungry for validation. And that quiet gesture at the end—cracking the window open those two inches in the freezing dark, an unspoken apology across the room while Cassie pulls up the blanket—almost made me tear up. Cassie is her anchor, and the storm is about to hit.
 
 GATE 32 — Forward and Backward
 DECISION: CONTINUE
@@ -21,10 +17,9 @@ NEXT: 10
 HEAT: 0
 ROMANCE: 1
 ALMOST-STOPPED: none
-WHY: The sudden shift from the suffocating eroticism of the practice room to the raw, freezing reality of Vee fracturing her friendship with Cassie was an absolute masterclass in emotional stakes. Watching Vee aggressively rationalize Randi's predatory grooming while lying on her top bunk clutching that note makes the impending crash feel utterly heartbreaking.
+WHY: Cassie confronting Vee with the brutal truth about girls like Randi was agonizingly real and heartbreaking. The emotional depth of Vee trying to rationalize Randi's predatory attention while quietly apologizing to Cassie by cracking the window made for a stunning, necessary bridge chapter.
 
 LEDGER
-+ LOVE: Cassie's fierce, protective, uncompromising loyalty and refusal to let Vee lie to herself
-+ FEAR: That Vee's defensive loyalty to Randi will permanently destroy her friendship with Cassie before the truth comes out
-~ S5.1 CONFIRMED: Cassie confronted Vee directly about Randi's motives, sensing the predatory dynamic even without knowing about Pace
-~ F31.2 DEEPENED: Vee actively lashed out at Cassie to defend Randi, isolating herself on the top bunk clutching Randi's note while their room goes cold
++ LOVE: Cassie's fierce, protective loyalty and willingness to call Vee out directly
+~ S5.1 CONFIRMED: Cassie confronted Vee about Randi's motives and warned her she's being used
++ FEAR: Vee's defense of Randi will permanently alienate Cassie right before the trap snaps shut

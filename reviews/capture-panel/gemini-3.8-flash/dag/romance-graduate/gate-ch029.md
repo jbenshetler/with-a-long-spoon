@@ -1,16 +1,18 @@
-*capture-dag-v3-grounded · gate ch029 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha b1f671200c5d · dated · memory grounded: facts ck-ch020@consensus (audited, 6 non-fact sentence(s) dropped, 1 trimmed) + raw ch021..ch028 · history ch001..ch028 · ledger no seed 7101717bc479 · 2026-12-14*
+*capture-dag-v3-grounded · gate ch029 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha b1f671200c5d · dated · memory grounded: facts ck-ch020@consensus (audited, 8 non-fact sentence(s) dropped, 3 trimmed) + raw ch021..ch028 · history ch001..ch028 · ledger no seed b080e164d2b4 · 2026-12-16*
 
-REACTION:
+REACTION
 
-I feel like I need to take a cold shower and then immediately lie down in a dark room. The sheer psychological sickness of this chapter had my jaw on the floor.
+The sheer, sickening psychological weight of this chapter! I felt like I was watching a train wreck happen in breathtaking slow motion while the conductor smiles and admires the craftsmanship of the rails.
 
-Randi showing up on a Friday night—which is usually *never* her night—riding the high of having had Vee half-naked, vulnerable, and crying in her bedroom, was chilling enough. But the way she weaponized Vee’s confession as foreplay? The way she climbed on top of Pace and literally fed him the sensory play-by-play of running her hands up under Vee’s skirt, feeling the lotion on her thighs, pressing her thumb into the soft hollow behind her knee, watching Vee stand in her black lace bra? It was obscene. It was brilliant. It was deeply, deeply demented.
+Seeing Friday night from Pace’s point of view—he’s in his garage, covered in oak shavings, trying to lose himself in the joinery, nursing the quiet ache of Vee walking away from him at the bar. And then that Mercedes pulls in. Randi arriving unannounced on a *Friday*—which had always been Vee’s day—locking the deadbolt behind her, sweeping the wood curls off his chest, and immediately playing the role of the benevolent architect.
 
-And Pace! Pace just lies back and drinks it down like wine. He tells himself he’s so noble, so patient, so careful with Vee’s tender heart—he literally reflects on how sweet it is that the two women have a private bond without him—while he’s actively getting rock hard listening to Randi describe grooming her on the sorority rug. He is so hopelessly blind to his own complicity. He thinks he’s giving Vee space and letting her choose, but he’s letting Randi curate the entire board. Randi literally told him, "Give her a day," and he just accepts it as his own stoic nature: *I will not text her, because that is who I am.* No, you idiot, you’re not texting her because your lover told you she styled an apology outfit for Saturday night!
+The way Randi weaponized Vee’s vulnerability to get him hard was utterly diabolical and suffocatingly erotic. She didn't just tell him Vee came by; she served up Vee’s tears, her shame, her coat buttoned to the chin, and then explicitly narrated stripping Vee down to her bra. *“Standing on my rug with her hands at her sides letting me look... I had my hands on her legs... I put my thumb in the back of her knee, right in the soft place, and she made a sound, Pace.”* God! The sheer voyeuristic power dynamic! Pace was practically paralyzed under her, completely helpless to the sensory reality of Randi touching the woman he’s in love with. And Randi rode him to climax off the high of having handled Vee. It is so twisted, so brilliant, and so completely out of control.
 
-And then we cut to Saturday morning on the bikes with Sheri. What a brilliant, sharp breath of cold mountain air. Sheri is such a fantastic secondary character—she clocks everything, pulls no punches, and sees right through him. When Pace starts rambling about Vee touching his woodworking and looking at his math books, Sheri's dry little "Listen to you" said everything. He is falling so hard and so genuinely for Vee, and he can’t even see the absolute disaster he’s cycling straight into.
+And Pace—oh, Pace. He’s so blind! He genuinely believes this is sweet: *“He was relieved there had been somewhere for her to go, and that it was here, in a sense, that she had gone; it warmed him that the two of them had that between them without him.”* He actually thinks it’s beautiful that his two lovers are becoming friends! He has no idea Randi is orchestrating the timing, manipulating the board, and feeding off both of them like a parasite.
 
-When Sheri asked if the redhead knows about Randi, and Pace just gave that flat, factual "Not yet," my stomach plummeted. Sheri thinks it’s just a lucky guy juggling two pretty girls, but we know the rot underneath. Tonight is Saturday. Vee is putting on the black dress, the cognac heels, and the silk scarf Randi tied around her throat, thinking she’s walking into an honest, hard-earned romantic reconciliation. Instead, she’s walking into a room where both of them spent Friday night getting off on her humiliation. The fallout is going to be apocalyptic.
+Then we cut to Saturday morning with Sheri on the bikes. I loved Sheri immediately—that sharp, no-bullshit riding buddy who cuts right to the bone. Pace gushing about Vee running her thumb over his wood joints, totally exposed without realizing it. And Sheri’s brutal, casual arithmetic: *“And the redhead? Not yet... If that's not already complicated, it will be.”*
+
+Tonight is Saturday night. Vee is coming in the black dress, wearing Randi’s cognac heels and Randi’s silk scarf, walking straight into this house where Randi spent Friday night in his bed, leaving her scent and her fingernail scratches on his chest. I am hyperventilating.
 
 GATE 29 — Space
 DECISION: CONTINUE
@@ -19,10 +21,12 @@ NEXT: 10
 HEAT: 3
 ROMANCE: 1
 ALMOST-STOPPED: none
-WHY: The sheer psychological audacity of Randi turning Vee's vulnerable, half-naked bedroom confession into explicit dirty-talk to ride Pace on Friday night was suffocatingly hot and morally sickening. Pace's total blindness to how deeply he is violating Vee's trust makes the impending Saturday night collision feel like an absolute runaway train.
+WHY: The sheer psychological horror and suffocating eroticism of Randi narrating her intimate physical manipulation of Vee while riding Pace was astonishing. The dramatic irony has reached absolute critical mass as Vee prepares to walk into his house tonight wearing Randi's shoes and perfume.
 
 LEDGER
-+ LOVE: Sheri cutting straight through Pace's stoic bullshit on the bike ride and forcing him to hear how smitten he sounds
-+ FEAR: That Pace will look at Vee in the black dress and cognac heels on Saturday night and see Randi's hands all over her instead of Vee's genuine heart
-~ F1.3 DEEPENED: Pace convincing himself that Randi and Vee having a private friendship is sweet and healthy proves his blind spots regarding their manipulation will completely annihilate Vee
-~ F28.2 DEEPENED: Randi literally primed Pace on Friday night for how beautiful Vee is going to look walking in on Saturday, turning Vee's sincere apology into an orchestrated erotic spectacle
++ LOVE: Sheri's sharp, blunt presence and immediate ability to read right through Pace's rationalizations
+~ [F1.3] DEEPENED: Pace finding comfort in the fact that Vee ran to Randi proves his blind spots will cause absolute destruction
+~ [F3.2] DEEPENED: Randi literally using her intimate touching of Vee to fuel her orgasm with Pace proves she is consuming Vee alive
+~ [F28.1] CONFIRMED: Randi spent Friday night marking Pace with her body and setting up Vee's arrival for Saturday
+~ [S28.2] CONFIRMED: Randi deliberately stalled Vee until Saturday so she could claim Friday night with Pace and orchestrate Vee's entrance
++ FEAR: Vee is going to smell Randi's citrus perfume on Pace's sheets or see Randi's mark on his chest when she goes to make up with him

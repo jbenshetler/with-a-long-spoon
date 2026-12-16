@@ -1,27 +1,29 @@
-*capture-dag-v3-grounded · gate ch044 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 5bc3e2d065bc · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch042 · history ch001..ch042 · ledger no seed 3868a15f28b5 · 2026-12-14*
+*capture-dag-v3-grounded · gate ch044 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 5bc3e2d065bc · dated · memory grounded: facts ck-ch040@consensus (audited, 9 non-fact sentence(s) dropped, 4 trimmed) + raw ch041..ch043 · history ch001..ch043 · ledger no seed a3af46f70218 · 2026-12-16*
 
 REACTION
 
-Well, there's the heat I was starving for, and it's also a chapter that spends it on something I mostly knew was coming. Vee has come back after four nights of her own choosing, and the hallway undressing is funny and hot together. The one-legged hopping, the jeans on the office door, the bra he catches and won't pull, the thong thrown onto the bench without a look. She lands on that table and doesn't see it. I saw it. Her whole body "published the number" she'd tried to keep private, which is a great line, and the coming-fast-then-slow is very good sex writing.
+Okay. This is a hot, warm, domestic reset after the cold bridge of 43, and I'll say what it did to me: it made me ache a little, which I did not expect from a chapter this plainly about sex and pizza.
 
-What got me is the shirt. She washed it, it smelled like nothing, and she's embarrassed enough to nearly cry. "I need you to wear it for me. The whole weekend." It's the sweetest thing in the book, and it's the exact opposite of what Randi does with the green panties. Vee asks for what she wants out loud, over a flannel. Pace just says "Smelling like me." He answers everything with an act, and she takes that as the whole language. That's the jacket premise again, and it's still working on me.
+The undressing is the best thing in it. The jeans fighting her, the socks, him holding the back of her bra and letting her unwind off it like a spool, "She'd lost. She knew it. She put her mouth back on him anyway." That's play, that's heat, and it's a good echo of ch33. "Her body had just published the number she'd gone to such trouble to keep private" is a lovely line. The sex is fast and loose and then slow, and I wasn't bored.
 
-The opening about the four nights is the most interesting part. She wanted him to fight for her and he never will. She notes it herself, and I wanted her to take one step further. Boston "done to them" versus these four done by her is a nice distinction. Pace never says it, and she's the one counting.
+But the real chapter is the shirt. She washed it, it stopped smelling like him, and she's so embarrassed she asks him to wear it all weekend to refill it. He wears two shirts. That's the ch41 ghost-shirt ache answered, and it's tender in a way I believe. It's also a quiet horror. She "decided" on four nights apart for school, and the book lets her notice the unreasonable corner that wanted him to fight for the nights. He never says so. Meg's "Do you want him to?" is sitting right under this whole chapter. Vee is turning his not-saying into grace again, and I'm the one who knows what the silence is made of.
 
-Gripes: I've now had quite a few chapters of Vee glowing in his kitchen. The pizza tasting-note paragraph is the same catalogue I keep seeing, and "I used to just eat" is a bit pat. And Randi, MIRA, the photograph, the green panties Randi just cried over: all out of frame, while the book lets us bask. The panties are in his second drawer. Vee's green thong is on the bench, and I felt the echo. I want the two storylines to meet. This is good, but it's the third soft-ish one since the couch scene, and my thumb is itching.
+The thong landing on the heavy, unusually proportioned table is a nice dry wink. The bench is just furniture to her now.
 
-GATE 43 — The New Ordinary
+Gripes: the narration says "that was the part she could have watched all night" and explains his care, and the pizza flavors run long. Nothing about Randi, the nude, or the forged text. Pace is a pleasure here and I'm still waiting for something to break. The title, "The New Ordinary," is telling me this is the calm before it.
+
+GATE 44 — The New Ordinary
 DECISION: CONTINUE
-CAPTURE: 7
+CAPTURE: 8
 NEXT: 8
 HEAT: 3
 ROMANCE: 3
-ALMOST-STOPPED: none. The nearest was the pizza tasting paragraph: "a bright acid with a sweetness the long cooking had pulled up, and under that something faintly sour and alive."
-WHY: The undressing in the hall is properly hot, and "I need you to wear it for me" is the sweetest thing she's asked for. I'm waiting for the other storylines, though, because this is a lot of glow with the dread offstage.
+ALMOST-STOPPED: none. The nearest was the pizza-tasting stretch, "She could taste all of it, every flavor laid out separately for her to walk down one at a time."
+WHY: The undressing game is properly hot, and the washed flannel she asks him to wear to refill is a tender, aching beat. I know what his silence is built on, so the sweetness hurts. I want something to crack.
 
 LEDGER
-+ LOVE: Vee asking Pace to wear the washed flannel all weekend so it smells like him again, and his "Smelling like me."
-+ LOVE: The hallway undressing, hopping out of the jeans while he enjoys every second of it.
-+ SUSPICION: Vee's four nights of "school" were really a test of whether he'd fight for her, and his easy "of course" will keep reading as not wanting enough.
-+ FEAR: Vee tossed her thong onto the bench without looking, and the bench is where all the secrets in this house sit.
-~ F36.4 DEEPENED: He again says nothing about wanting her nights, and she is the one counting, wishing he'd fight.
++ LOVE: Vee asking Pace to wear the washed flannel all weekend so it smells like him again, and him wearing two shirts without a word.
++ LOVE: The undressing chase down the hall, the bra held and not pulled, "She'd lost. She knew it."
++ FEAR: Vee turned her own four nights apart into proof of his grace, when part of her wanted him to fight for them, and she's building love on that silence.
+~ S41.3 DEEPENED: Vee's flannel confession to Pace is her first honest version of the missing-him ache, but she still doesn't ask for the word.
+~ L41.2 RESOLVED: The ghost shirt got its answer, Pace wearing it to refill the smell.

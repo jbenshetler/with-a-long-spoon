@@ -1,20 +1,18 @@
-*capture-dag-v3-grounded · gate ch034 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha f36f1d62f78c · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch033 · history ch001..ch033 · ledger no seed 03ef789f2e75 · 2026-12-14*
+*capture-dag-v3-grounded · gate ch034 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha f36f1d62f78c · dated · memory grounded: facts ck-ch030@consensus (audited, 3 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch033 · history ch001..ch033 · ledger no seed e4f122a3b9ba · 2026-12-16*
 
 REACTION
 
-I am sitting here with my hands clamped over my mouth, utterly breathless. The sheer, terrifying velocity of that ticking clock just jumped into hyperdrive.
+My jaw is on the floor and my pulse is pounding in my ears. The sheer, suffocating dramatic irony of this chapter felt like watching someone playfully strike a match right over an open drum of gasoline.
 
-She brought up the text. She actually said it out loud to his face.
+The setup was so lush, so tender, so heartbreakingly domestic. Watching Pace at the sink, the quiet warmth of his house on Halloween night away from the college circus, and Vee realizing she wants to give him the debut he missed. The way she models the burgundy dress—striding across his den in those four-inch heels, intentionally working the high slit just for him, claiming the full power of her body and his craftsmanship—was breathtaking. It was sensual, commanding, and so completely full of love.
 
-When she stood at the mouth of that hallway, laughing, shaking her shoulders inside the burgundy charmeuse and throwing that dirty line right back at him—*does it still make you wish you were a dress?*—my stomach violently dropped through the floorboards. Watching Vee misread his absolute, deer-in-the-headlights shock as sweet, flustered shyness was excruciating. She thinks she caught her stoic, hyper-competent man being sheepish about late-night dirty talk! And in reality, Pace is sitting in that recliner completely paralyzed because *he never sent that text*.
+And then she said it.
 
-He knows his phone. He knows his own words. And more importantly, he knows exactly who else has been alone with his phone, who took Vee's picture, and who has an unhinged, escalating obsession with being inside Vee's clothes. The math is clicking together behind his eyes in real time. Randi went into his phone, Randi impersonated him, and Randi sent explicit messages to Vee. The entire house of cards just felt its first catastrophic tremor.
+*“The way this dress hugs my tits... does it still make you wish you were a dress?”*
 
-And the heartbreaking, agonizing tragedy of it is that this was Vee’s absolute masterpiece of an evening. The erotic confidence she brought into that room—walking down the hall in the silk, showing him the long bare-thighed stride the room got, and then stepping out of the gown entirely to stand naked in four-inch strappy heels under the lamplight—is the absolute summit of her sexual liberation. She has spent her whole life hiding her curves, terrified of being perceived as a floozie, and here she is, offering herself up with total bodily joy and wicked humor, completely cured of her shame.
+I physically recoiled from my screen. My stomach dropped straight through the floor. She quoted Randi’s stolen, secret text right to his face. And poor, sweet, brilliant, blind Vee completely misread his reaction—she thought she made him *shy*! She thought he was just a quiet, formal man flustered by hearing his late-night dirty talk thrown back at him. Meanwhile, Pace’s entire world just shuddered on its axis. He knows he never sent that text. He knows he refused to even show Randi the photo at the airport. He knows someone had his phone, and he is smart enough—he’s a terrifyingly exact mathematician—to calculate the arithmetic in a fraction of a second. The look on his face wasn't embarrassment; it was the sickening, freezing realization of an absolute security breach. Randi’s fingerprints are suddenly visible all over his private sanctuary.
 
-And every single layer of that triumph is poisoned. The dress was crafted by him, but marked by Randi’s hidden wax-soaked silk. The shoes were paid for by Randi to manufacture an erotic debt. And the text that gave Vee the nerve to be that filthy in the first place came from Randi's fingers while Pace slept.
-
-Pace staying in that chair, holding his wine, letting his gaze be the touch while telling her that this viewing is "just for me"—god, he is so profoundly in love with her. But the ground beneath their feet is already crumbling. Pace cannot unhear that line. The moment she goes to sleep, or the moment he gets five minutes alone with his thoughts, he has to confront the monstrous violation Randi committed. The collision isn't just coming anymore; it is happening right now in the quiet of this house.
+And then Vee steps out of the dress and walks down that hall wearing nothing but the heels, completely exposed, trusting him with every single inch of her skin and soul, reveling in being treasured *just for him.* The contrast between her pure, radiant, unguarded devotion and the toxic secret that just detonated between them is unbearable. Pace held his frame, took in the gift she was giving him, and called her sunset, but the fuse is lit. He knows. He has to know. And the fallout from this is going to be absolute devastation.
 
 GATE 34 — Made-Up
 DECISION: CONTINUE
@@ -23,10 +21,9 @@ NEXT: 10
 HEAT: 3
 ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: Vee speaking the impersonated text aloud to Pace’s face ratcheted the dramatic irony to an unbearable, heart-stopping peak. Watching her revel in the ultimate triumph of her sexual confidence while Pace silently registers Randi’s catastrophic breach of trust was pure psychological brilliance.
+WHY: Vee quoting Randi's forged text directly to Pace's face while modeling the dress was a breathtaking, stomach-dropping moment of pure dramatic terror. The sheer erotic charge of her walking the hall in nothing but those heels, juxtaposed against Pace realizing Randi violated his phone, makes the tension utterly suffocating.
 
 LEDGER
-+ FEAR: Pace realizing Randi impersonated him on his phone will force an immediate, volatile confrontation between them before Vee knows the truth
-~ [F26.1] CONFIRMED: Vee brought up the "wish I was a dress" text directly to Pace's face, freezing him in his chair and exposing the breach
-~ [L14.1] DEEPENED: Vee offering her naked body in just the heels under the lamplight proves Pace's reverent gaze has completely dismantled her lifelong physical shame
-~ [F14.2] DEEPENED: Vee reaching the absolute zenith of her erotic and emotional vulnerability with Pace makes the impending exposure of Randi's text an extinction-level catastrophe
++ SUSPICION: Pace immediately recognized that he never sent the "wish I was a dress" text and now knows Randi went into his phone behind his back
++ FEAR: Pace will confront Randi about the forged text and trigger an explosive, messy fallout before Vee ever learns the truth
+~ F26.1 CONFIRMED: Vee brought up the text to Pace in person, setting the timer on the explosion

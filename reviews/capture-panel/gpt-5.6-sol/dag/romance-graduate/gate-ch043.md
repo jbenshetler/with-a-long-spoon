@@ -1,49 +1,38 @@
-*capture-dag-v3-grounded · gate ch043 · gpt-5.6-sol · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 5b79a5e7f92a · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch041 · history ch001..ch041 · ledger no seed cb1e272f3b74 · 2026-12-14*
+*capture-dag-v3-grounded · gate ch043 · gpt-5.6-sol · romance-graduate · prompt-sha f302bdd10d12 · prose-sha a9348d090ce2 · dated · memory grounded: facts ck-ch040@consensus (audited, 9 non-fact sentence(s) dropped, 4 trimmed) + raw ch041..ch042 · history ch001..ch042 · ledger no seed 6e30d79b4704 · 2026-12-16*
 
-REACTION — Oh, Vee saw the face come off.
+REACTION — Oh, Vee has learned Pace’s version of care.
 
-Not the laughing version, not the bright sorority certainty, not the tiny accent escaping because she is moved. She saw Randi receive a fact she could not possibly have prepared for, watched the color leave and the machinery stop, heard two words come out before they could be polished—and then she protected her without asking for the wound.
+She saw the truth, saw what it did to Randi, and immediately decided love meant helping her carry on without having to speak. In the moment it was exquisitely kind. Sliding the laptop toward herself, manufacturing small useful questions, keeping Randi’s hands occupied until she could come back into her face—I felt how precisely Vee read her. Randi has spent this whole book making Vee feel uniquely seen, and now Vee has seen her in return: not the Mercedes, the approval, the jokes, or the woman who always knows what to say, but a daughter watching her father’s good story collapse into government numbers.
 
-That got me so deeply because Vee has spent this whole book being extracted from. Randi sees the blush and asks the next exquisitely calibrated question. Pace sees the bodily response and patiently builds the conditions in which she can expose more. Even their care so often has a destination. Vee sees Randi break and does not make the break pay her anything. She does not ask whether Miranda is her, whether that is her father’s company, whether Randi knew, whether the whole polished life rests on money taken from workers like Cassie’s dad. She gives Randi logistics. Sections. Framing. Small answerable questions. Somewhere to put her hands.
+And then Vee protected the collapse so completely that Randi never even knew she had been witnessed.
 
-That may be the most loving thing Vee has ever done for Randi, and Randi does not even know she did it.
+That is where the tenderness turned dangerous for me. Pace sees Randi’s face go wrong and supplies an explanation that lets her remain silent. Vee has now done the gentler, more accurate version of the same thing. She correctly understands that Randi has been handed something rotten and did not choose to receive it. But she goes straight from *this is not her fault* to *the kindest thing is not to make her carry it in front of anyone*. Those are not the same conclusion. She has decided what Randi can bear without asking her, then helped restore the bright face that hides the wound.
 
-The return to November 2 made the whole thing worse. I remembered Vee and Cassie’s fight later, remembered Cassie asking why Randi wanted her and Vee reaching for jealousy as the cheapest weapon. Here they are before that rupture, already an effortless three, Vee’s middle seat belonging to her without discussion. Cassie says her father was laid off and leaves no handle on the fact. Randi answers from the opposite side with the confidence of a daughter who believes the loans did exactly what her father said they did. Vee loves both women and immediately feels the room step somewhere she cannot follow. She was already the point between two truths that were going to collide.
+And the name was not merely her father’s. It was MIRANDA.
 
-And then the data chooses Randi’s real name.
+I do not yet know what that means legally, but I do not believe it is decorative. The companies may be named for her, registered to her, held in some structure intended to become hers, or using her identity in a way she has never understood. “Cheating bastards” was plural, ragged, and new. Randi did not react like a woman learning that one company in her county behaved badly. She reacted like someone discovering that the family story she defended is attached to her own name.
 
-MIRA becoming MIRANDA was horrible. Randi has spent her life making truth presentable, making the right picture, finding the version that can cross a room—and the graph she built exposes her own family as the clearest evidence against the story she came intending to prove. She did not lose an argument. She discovered that the account of her father she had carried into the room was false, and discovered it beside the daughter of a man harmed by exactly that kind of lie.
+Cassie being right hurt too. She did not gloat. She did not even know how personally right she was. Her father lost his job, she gathered the records, and the model made the country admit what she already knew. Then the most damning point in the data opened into Randi’s private catastrophe, and Vee concealed the identifying fact from Cassie because she loved Randi and understood the exposure. I cannot blame her for not announcing it in that glass room. I would not have done that either. But Cassie did the labor that uncovered this, and now Vee possesses a piece of its meaning that she has silently decided Cassie must not receive. The middle seat has become secrecy.
 
-“Cheating bastards” hurt because it was not a performance. I do not think she knew. That ragged plural was the first honest shape the knowledge could take: her father, his companies, possibly every adult who let her grow up believing the loans had saved people. She could not say *my father*. She could barely say *they*. But she did not defend him. She did not massage the data or call the outlier unrepresentative. The instant the proof became undeniable, some moral part of her knew what it meant.
+The outlier metaphor worked for me this time because the book did not explain it. Randi has spent her life looking like the singular exception that proves privilege can be good, tasteful, generous, properly managed. The data says the apparent exception may actually be the largest and clearest instance of the harm. And emotionally, she is the same point: obvious if anyone knows what to look for, invisible because everyone accepts the polished picture she gives them.
 
-Cassie’s response was brutal without being cruel because she had no idea whose name was on the page. “That’s the whole thing, right there.” Yes. To Cassie it is a model finally telling the truth about what happened to families like hers. To Randi it is her own family becoming the model’s most visible villain. And Vee alone can see both meanings. The middle seat is not decorative. She is the only person in that room holding the full human shape of the result.
+What wrecked me most was that Randi came back brighter than she had been all afternoon. That brightness is not recovery. It is the face rebuilding itself under Vee’s loving assistance. Vee walks away believing she spared her friend shame, while Randi walks away not knowing that the woman she loves has seen through the family, the money, and the performance—and stayed.
 
-I am also newly sick over Randi’s money. The Mercedes, the restaurants, the shoes Vee cannot afford, the house where status turns every gift into proof of belonging—some of that wealth may come directly from loans that were meant to keep workers employed and did not. Randi did not choose its source, and this chapter makes me believe she did not know it. But she has been using that money to create the beautiful, frictionless world in which Vee feels rescued. The shoes under Vee’s feet may now carry another hidden cost neither woman consented to understand.
+I desperately need the first private moment between them after this. Vee now knows something real about Randi that Randi did not deliberately curate or counterfeit for her. Whether she keeps it forever or finds a way to say *I saw, and I’m still here* may decide whether their intimacy becomes honest or merely another exquisitely maintained silence.
 
-And Randi comes back. Of course she does. Color, jokes, brightness—the return of the face happening slowly enough that Vee can feel every mechanism restart. The fact that she is brighter than before when they leave did not reassure me at all. That is overcorrection. That is Randi making sure nobody can look back at the hour and locate the exact minute Miranda appeared on the screen.
-
-Vee decides the kindest thing is not to make her carry it in front of anyone, and in this moment I agree with her. This is not Pace accepting “hormones” because the answer might disturb his fantasy. Vee understands what happened. She knows whose name she saw, knows the shame is inherited rather than earned, and deliberately gives Randi privacy without erasing the truth in her own mind. That is restraint grounded in accurate seeing.
-
-But the secret has entered their friendship now. Vee knows Randi’s real first name, her father’s fraud, and the exact appearance of her unarranged face. Randi does not know she has given Vee any of it. For once, Vee is the person carrying dangerous private knowledge while Randi believes she controlled what was visible.
-
-And God, the outlier. Randi has spent the whole book trying to be the perfect point inside every social model, while the family name sits alone in the white, enormous and unmistakable. Easy to see if you know to look. Invisible if you do not. That is not merely her father’s company. That is Randi herself.
-
-GATE 42 — The Outlier
+GATE 43 — The Outlier
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
 HEAT: 0
 ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: Vee saw Randi’s social machinery stop under a family betrayal and, instead of extracting a confession, gave her useful work and kept the knowledge private. The data turning Randi’s father into the clearest proof of Cassie’s loss has placed all three women inside one truth none of them yet holds together.
+WHY: Vee saw Randi’s family story collapse under her own name and cared for her with extraordinary precision, but chose concealment as the form that care should take. The data vindicated Cassie completely, while “MIRANDA” turned an academic result into a secret Vee now carries between the two women she loves.
 
 LEDGER
-+ LOVE: Vee seeing Randi break, understanding exactly enough, and giving her logistics instead of making the wound produce a confession.
-+ FEAR: The money Randi uses to feed, dress, and rescue Vee may come partly from loans her father took while cutting the workers they were meant to protect.
-+ WAITING: I need to know what Randi does with the discovery that her father lied—and what happens when she learns Vee saw her name on the record and silently protected her.
-~ F1.1 SHIFTED: Vee has now seen Randi’s face disappear before it could be arranged and accurately understood the wound; Pace keeps stopping at the recovered expression, but Vee quietly witnessed the whole transition.
-~ L4.1 DEEPENED: Cassie’s flat account of her father’s layoff becomes the moral truth of the project, and she lets the data speak without knowing the worst point belongs to Randi’s family.
-~ G22.2 DEEPENED: Randi’s extravagant gifts now carry a possible hidden source—family wealth preserved through loans that did not preserve workers—making Vee’s unchosen debt darker than either woman knew.
-~ S2.2 DEEPENED: Randi’s polished place in Brooke’s world may rest on family money whose ugliest fact is now sitting in a federal record under her full name.
-~ F4.2 SHIFTED: For once Vee is the one who knows something substantial and intimate about Randi while Randi does not know she has been seen; Vee uses the asymmetry to protect rather than extract.
-~ W32.2 DEEPENED: Before wounding Cassie with “jealous,” Vee had already watched Cassie’s family loss collide with Randi’s family guilt and chosen to protect Randi’s secret; any apology must eventually reckon with how much Vee knew Cassie had actually lost.
++ FEAR: Vee will mistake protecting Randi from exposure for loving her well, helping her restore the bright face instead of letting honest intimacy begin.
++ SUSPICION: The companies or loans are legally tied to Randi—not merely named sentimentally for her—and her father may have placed the family’s conduct under her identity or future ownership.
+~ S36.1 CONFIRMED: The PPP data destroys Randi’s inherited certainty: her county’s largest outlier is tied to MIRANDA, and the companies took loans while cutting payroll anyway.
+~ W36.2 ANSWERED: Cassie’s records and Vee’s model show loans rising while jobs fell; Randi’s own county contains the clearest, largest example, attached to her formal name.
+~ S4.4 DEEPENED: Cassie’s evidence proves the polished family reality false, but she cannot see the identifying record and does not know Vee has begun protecting Randi from what the data exposed.
+~ F32.1 DEEPENED: Vee no longer forgets Cassie beside Randi, but she now withholds the most important meaning in Cassie’s own evidence to spare Randi, turning the middle seat into a secret allegiance.

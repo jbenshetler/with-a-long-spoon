@@ -1,135 +1,53 @@
 {
  "boundary": 10,
- "bundle_sha256": "f1f38a1e5d1d0a4655821dde6deb0069858282658c6f173279f0337e7627f6e3",
+ "bundle_sha256": "6e5282c78a86e8074bc6fc7c164ae5680c49fe99151935285e094157118ebc79",
  "slots": {
   "anthropic": {
    "model": "claude-opus-5-5",
    "letter": "A",
-   "parsed": 283,
-   "verified": 283
+   "parsed": 306,
+   "verified": 305
   },
   "openai": {
    "model": "gpt-5.6-sol",
    "letter": "B",
-   "parsed": 368,
-   "verified": 364
+   "parsed": 336,
+   "verified": 328
   },
   "moonshot": {
    "model": "kimi-k3.1-pro",
    "letter": "C",
-   "parsed": 263,
-   "verified": 235
+   "parsed": 368,
+   "verified": 341
   },
   "diversity": {
    "model": "glm-5.3",
    "letter": "D",
-   "parsed": 121,
-   "verified": 106
+   "parsed": 173,
+   "verified": 147
   }
  },
  "quorum": 2,
  "matcher": "claude-opus-5-5",
  "extract_prompt_sha256": "0247e38c835f10047e0a517523dce68d86b4e9413f1061a4f04f2a4bac6abac6",
  "match_prompt_sha256": "4b9b98e91f65e3e7e61197d894ff05eb59f4e973b59c57349d892078d5d0bb33",
- "date": "2026-12-14",
+ "date": "2026-12-16",
  "support_sizes": {
-  "3": 107,
-  "2": 116,
-  "4": 81
+  "3": 104,
+  "2": 120,
+  "4": 107
  },
  "admitted": [
   {
    "section": "WHO",
    "ch": 1,
-   "text": "Randi is petite.",
-   "quote": "She was petite, and her face tilted up to him with the slight perpetual surprise that her resting expression carried",
-   "detail_quote": "She was petite, and her face tilted up to him with the slight perpetual surprise that her resting expression carried",
-   "support": [
-    "A9",
-    "B5",
-    "C7"
-   ]
-  },
-  {
-   "section": "WHO",
-   "ch": 1,
-   "text": "Randi has blue eyes.",
-   "quote": "the flat oval and the startlingly blue eyes",
-   "detail_quote": "the flat oval and the *startlingly* blue eyes.",
-   "support": [
-    "A10",
-    "B7",
-    "C7"
-   ]
-  },
-  {
-   "section": "WHO",
-   "ch": 1,
-   "text": "Randi has black hair.",
-   "quote": "He brushed a strand of black hair back behind her ear with one hand, slowly",
-   "detail_quote": "He brushed a strand of black hair back behind her ear with one hand, slowly",
-   "support": [
-    "A11",
-    "B6",
-    "C7"
-   ]
-  },
-  {
-   "section": "WHO",
-   "ch": 1,
-   "text": "Randi lived in Kentucky until she was nine.",
-   "quote": "Kentucky, until she was nine — one more of the things she let him see that nobody else did",
-   "detail_quote": "Kentucky, until she was nine — one more of the things she let him see that nobody else did",
-   "support": [
-    "A12",
-    "B8",
-    "C8"
-   ]
-  },
-  {
-   "section": "WHO",
-   "ch": 1,
-   "text": "Randi has a decade of dance and cheer training.",
-   "quote": "the line of her doing what a decade of dance and cheer had trained the line of her to do under pressure",
-   "detail_quote": "the line of her doing what a decade of dance and cheer had trained the line of her to do under pressure",
-   "support": [
-    "A14",
-    "C9"
-   ]
-  },
-  {
-   "section": "WHO",
-   "ch": 1,
-   "text": "Randi is twenty-one.",
-   "quote": "past everything she had spent twenty-one years making sure was all there was to find",
-   "detail_quote": "past everything she had spent twenty-one years making sure was all there was to find.",
-   "support": [
-    "A17",
-    "B9",
-    "C6"
-   ]
-  },
-  {
-   "section": "WHO",
-   "ch": 1,
-   "text": "Randi belongs to a sorority.",
-   "quote": "her sorority took only girls built to the one scale",
-   "detail_quote": "I left the sisterhood thing early, Pace. I told Brooke I had a paper.",
-   "support": [
-    "A19",
-    "B10"
-   ]
-  },
-  {
-   "section": "WHO",
-   "ch": 1,
-   "text": "Pace built the furniture in his house.",
+   "text": "Pace built his own furniture.",
    "quote": "He had told her, when she toured the house, that he had built the furniture.",
    "detail_quote": "He had told her, when she toured the house, that he had built the furniture.",
    "support": [
-    "A6",
-    "B11",
-    "C5"
+    "A4",
+    "B10",
+    "C6"
    ]
   },
   {
@@ -137,193 +55,277 @@
    "ch": 1,
    "text": "Pace built the bench himself.",
    "quote": "He knew what she was reading — he had built it.",
-   "detail_quote": "He had told her, when she toured the house, that he had built the furniture.",
+   "detail_quote": "In his bedroom he lifted the top off the heavy, awkward table that stood there, revealing the bench it hid.",
    "support": [
-    "A7",
-    "C5",
-    "D6"
+    "A5",
+    "D5"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 1,
+   "text": "Pace tells Randi he made the bench for her.",
+   "quote": "For you. Tonight.",
+   "detail_quote": "For you. Tonight.",
+   "support": [
+    "A43",
+    "C18"
    ]
   },
   {
    "section": "WHO",
    "ch": 1,
-   "text": "Daphne is a woman from Pace's past.",
+   "text": "Randi is petite.",
+   "quote": "She was petite, and her face tilted up to him with the slight perpetual surprise that her resting expression carried",
+   "detail_quote": "She was petite, and her face tilted up to him with the slight perpetual surprise that her resting expression carried",
+   "support": [
+    "A8",
+    "B5",
+    "C2"
+   ]
+  },
+  {
+   "section": "WHO",
+   "ch": 1,
+   "text": "Randi has black hair.",
+   "quote": "He brushed a strand of black hair back behind her ear with one hand, slowly",
+   "detail_quote": "She was petite, and her face tilted up to him with the slight perpetual surprise",
+   "support": [
+    "A9",
+    "B6",
+    "C2"
+   ]
+  },
+  {
+   "section": "WHO",
+   "ch": 1,
+   "text": "Randi has startlingly blue eyes.",
+   "quote": "the flat oval and the startlingly blue eyes",
+   "detail_quote": "They were the first thing anyone noticed about her, and she had built her whole adult life around being looked at for them.",
+   "support": [
+    "A10",
+    "B7",
+    "C2"
+   ]
+  },
+  {
+   "section": "WHO",
+   "ch": 1,
+   "text": "Randi lived in Kentucky until she was nine.",
+   "quote": "Kentucky, until she was nine — one more of the things she let him see that nobody else did.",
+   "detail_quote": "Kentucky, until she was nine — one more of the things she let him see that nobody else did.",
+   "support": [
+    "A11",
+    "B8",
+    "C4"
+   ]
+  },
+  {
+   "section": "WHO",
+   "ch": 1,
+   "text": "Randi is twenty-one.",
+   "quote": "past everything she had spent twenty-one years making sure was all there was to find",
+   "detail_quote": "past everything she had spent twenty-one years making sure was all there was to find",
+   "support": [
+    "A17",
+    "B9",
+    "C3"
+   ]
+  },
+  {
+   "section": "WHO",
+   "ch": 1,
+   "text": "Pace once failed to respect an emotional boundary set by Daphne.",
    "quote": "Daphne had built a door, once, and he had not respected it.",
-   "detail_quote": "Daphne had built a door, once, and he had not respected it.",
+   "detail_quote": "A closed door was hers, not his; you did not open it just because you could hear through it.",
    "support": [
-    "A20",
-    "B12",
-    "C10"
-   ]
-  },
-  {
-   "section": "REL",
-   "ch": 1,
-   "text": "Randi is Pace's girlfriend.",
-   "quote": "the face of a woman who had just had an extraordinary evening with her boyfriend",
-   "detail_quote": "the face of a woman who had just had an extraordinary evening with her boyfriend",
-   "support": [
-    "A21",
-    "D3"
-   ]
-  },
-  {
-   "section": "REL",
-   "ch": 1,
-   "text": "Randi gives Pace the safeword red.",
-   "quote": "Red,\" she said. The word came out small.",
-   "detail_quote": "\\\"Tell me your word.\\\" \\\"Red,\\\" she said.",
-   "support": [
-    "A22",
-    "B18",
-    "D8"
+    "A18",
+    "B15",
+    "C7",
+    "D16"
    ]
   },
   {
    "section": "STORY",
    "ch": 1,
-   "text": "Randi begs Pace to make her come.",
-   "quote": "Please make me come.",
-   "detail_quote": "\\\"Please. *Please.* I'm—I'm begging, please, please—\\",
+   "text": "Randi arrives early after leaving a sorority event.",
+   "quote": "You're early,\" he said.",
+   "detail_quote": "I left the sisterhood thing early, Pace. I told Brooke I had a paper.",
    "support": [
-    "A23",
-    "B43",
-    "C21"
+    "A39",
+    "B12",
+    "C11"
    ]
   },
   {
    "section": "REL",
    "ch": 1,
-   "text": "Randi locks the bathroom door.",
-   "quote": "the small click of the lock turning over",
-   "detail_quote": "which was not a thing she had ever done before in his house.",
+   "text": "Pace wraps Randi in the cashmere blanket she brought to his house.",
+   "quote": "he wrapped it around her shoulders and over her hips",
+   "detail_quote": "the cashmere one she had brought after the second week when she had registered that she got cold after sex",
    "support": [
-    "A24",
-    "B30",
-    "C25"
+    "A22",
+    "B38"
    ]
   },
   {
-   "section": "REL",
+   "section": "STORY",
    "ch": 1,
-   "text": "Randi decided to hide herself from Pace behind her face.",
-   "quote": "The one he had found was going back behind it, and she was not coming out again.",
-   "detail_quote": "The one he had found was going back behind it, and she was not coming out again.",
+   "text": "Pace wraps Randi in a blanket and holds her on the bed.",
+   "quote": "he wrapped it around her shoulders and over her hips and tucked her into it",
+   "detail_quote": "She was crying quietly with her face turned sideways against the head pad of the bench",
    "support": [
-    "A25",
-    "B21",
-    "C28",
-    "D14"
-   ]
-  },
-  {
-   "section": "REL",
-   "ch": 1,
-   "text": "In the past, Pace intruded on Daphne's feelings, and it cost him.",
-   "quote": "he had gone in where he had not been asked, and it had cost him more than he had known",
-   "detail_quote": "he had gone in where he had not been asked, and it had cost him more than he had known",
-   "support": [
-    "A26",
-    "C10",
+    "A51",
+    "B38",
+    "C29",
     "D13"
    ]
   },
   {
-   "section": "KNOW",
-   "ch": 1,
-   "text": "Randi decides Pace must not know more about the self he found.",
-   "quote": "something in her needed him not to know any more than he already did",
-   "detail_quote": "something in her needed him not to know any more than he already did",
-   "support": [
-    "A28",
-    "B21"
-   ]
-  },
-  {
-   "section": "KNOW",
-   "ch": 1,
-   "text": "Pace does not know what Randi decided in the bathroom.",
-   "quote": "the smile of a man who had just had a beautiful night with a beautiful woman",
-   "detail_quote": "the smile of a man who had just had a beautiful night with a beautiful woman",
-   "support": [
-    "A29",
-    "B25",
-    "C31",
-    "D15"
-   ]
-  },
-  {
    "section": "REL",
    "ch": 1,
-   "text": "Randi routinely locks Pace's front door when she enters.",
+   "text": "Randi and Pace have done bondage before this night.",
+   "quote": "He had seen her composed, amused, in control even when blindfolded and tied.",
+   "detail_quote": "He had seen her composed, amused, in control even when blindfolded and tied.",
+   "support": [
+    "A23",
+    "C42"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 1,
+   "text": "Randi's safeword is red",
+   "quote": "Tell me your word.",
+   "detail_quote": "The word came out small. The word came out hers.",
+   "support": [
+    "A24",
+    "B32",
+    "C20",
+    "D9"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 1,
+   "text": "Randi flinches when Pace calls her beautiful.",
+   "quote": "She flinched. Involuntary, the kind of flinch a body makes when something lands somewhere it was not braced for.",
+   "detail_quote": "She flinched. Involuntary, the kind of flinch a body makes when something lands somewhere it was not braced for.",
+   "support": [
+    "A25",
+    "B39",
+    "D14"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 1,
+   "text": "Randi locks the bathroom door.",
+   "quote": "he heard the small click of the lock turning over",
+   "detail_quote": "he heard the small click of the lock turning over, which was not a thing she had ever done before in his house.",
+   "support": [
+    "A26",
+    "B23",
+    "C33",
+    "D14"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 1,
+   "text": "Randi decides she will hide herself from Pace from now on.",
+   "quote": "The one he had found was going back behind it, and she was not coming out again.",
+   "detail_quote": "The one he had found was going back behind it, and she was not coming out again.",
+   "support": [
+    "A27",
+    "B41",
+    "C36",
+    "D4"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 1,
+   "text": "Randi agrees to stay the night.",
+   "quote": "She lay there with her eyes closed, against the warmth of his shoulder, while he held her",
+   "detail_quote": "She lay there with her eyes closed, against the warmth of his shoulder, while he held her",
+   "support": [
+    "A28",
+    "B44",
+    "D17"
+   ]
+  },
+  {
+   "section": "KNOW",
+   "ch": 1,
+   "text": "Pace does not know Randi has decided to hide herself from him.",
+   "quote": "something in her needed him not to know any more than he already did",
+   "detail_quote": "The one he had found was going back behind it, and she was not coming out again.",
+   "support": [
+    "A29",
+    "B16",
+    "C44"
+   ]
+  },
+  {
+   "section": "MOTIF",
+   "ch": 1,
+   "text": "Randi locks the deadbolt as soon as she arrives.",
    "quote": "she always locked it behind her, first thing, before anything else",
    "detail_quote": "she always locked it behind her, first thing, before anything else",
    "support": [
-    "A30",
-    "B13",
-    "C12",
-    "D3"
+    "A31",
+    "B18",
+    "C9",
+    "D7"
    ]
   },
   {
-   "section": "STORY",
+   "section": "MOTIF",
    "ch": 1,
-   "text": "Pace slices a honeycrisp apple thin for Randi.",
-   "quote": "The apple was a honeycrisp. He had sliced it thin because she would eat thin slices",
-   "detail_quote": "He had sliced it thin because she would eat thin slices and would not eat thick ones",
+   "text": "Steely Dan playing low in the house",
+   "quote": "Steely Dan was going low under it all",
+   "detail_quote": "Steely Dan was going low under it all — that smooth sound, cool and unhurried",
    "support": [
     "A32",
-    "B15",
-    "C14",
-    "D5"
+    "B19",
+    "C47",
+    "D8"
    ]
   },
   {
-   "section": "STORY",
+   "section": "MOTIF",
    "ch": 1,
-   "text": "Randi straddles Pace on the kitchen chair.",
-   "quote": "She straddled him.",
-   "detail_quote": "She ate several slices like that. Bite, kiss, bite.",
+   "text": "Pace slices an apple thin for Randi.",
+   "quote": "He had sliced it thin because she would eat thin slices and would not eat thick ones",
+   "detail_quote": "He had sliced it thin because she would eat thin slices and would not eat thick ones",
    "support": [
     "A33",
-    "B34",
-    "C15",
-    "D5"
+    "B13",
+    "C13",
+    "D6"
    ]
   },
   {
    "section": "MOTIF",
    "ch": 1,
-   "text": "Pace says “There you are” to Randi.",
+   "text": "Pace feeds Randi thin apple slices.",
+   "quote": "He had sliced it thin because she would eat thin slices",
+   "detail_quote": "He had sliced it thin because she would eat thin slices",
+   "support": [
+    "B20",
+    "C15"
+   ]
+  },
+  {
+   "section": "MOTIF",
+   "ch": 1,
+   "text": "Pace tells Randi that he has found her.",
    "quote": "There you are, Randi.",
-   "detail_quote": "\\\"There you are,\\\" he said, very softly.",
+   "detail_quote": "There you are, Randi.",
    "support": [
-    "A34",
-    "B29",
-    "D11"
-   ]
-  },
-  {
-   "section": "MOTIF",
-   "ch": 1,
-   "text": "Randi feels a hum like a key turning in a lock.",
-   "quote": "the size of a key turning in a lock",
-   "detail_quote": "almost not there, the size of a key turning in a lock",
-   "support": [
-    "A35",
-    "B31"
-   ]
-  },
-  {
-   "section": "MOTIF",
-   "ch": 1,
-   "text": "The bench hides under a removable tabletop.",
-   "quote": "Tomorrow he would put the top back on and the bench would be an ungainly table again",
-   "detail_quote": "Tomorrow he would put the top back on and the bench would be an ungainly table again",
-   "support": [
-    "A36",
-    "B28",
-    "D16"
+    "B22",
+    "C28"
    ]
   },
   {
@@ -331,100 +333,105 @@
    "ch": 1,
    "text": "Pace uncovers the bench in his bedroom before Randi arrives.",
    "quote": "he lifted the top off the heavy, awkward table that stood there, revealing the bench it hid",
-   "detail_quote": "In his bedroom he lifted the top off the heavy, awkward table that stood there, revealing the bench it hid.",
+   "detail_quote": "he lifted the top off the heavy, awkward table that stood there, revealing the bench it hid",
    "support": [
     "A38",
-    "B32",
-    "C11",
-    "D4"
+    "B24",
+    "C8"
    ]
   },
   {
-   "section": "STORY",
+   "section": "MOTIF",
    "ch": 1,
-   "text": "Randi tells Brooke she has a paper before leaving a sorority event early.",
-   "quote": "I left the sisterhood thing early, Pace. I told Brooke I had a paper.",
-   "detail_quote": "I left the sisterhood thing early, Pace. I told Brooke I had a paper.",
+   "text": "The bench is hidden beneath a heavy tabletop.",
+   "quote": "revealing the bench it hid",
+   "detail_quote": "In his bedroom he lifted the top off the heavy, awkward table that stood there, revealing the bench it hid.",
    "support": [
-    "A39",
-    "B14",
-    "C13"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 1,
-   "text": "Randi eats apple slices while sitting on Pace.",
-   "quote": "She ate several slices like that. Bite, kiss, bite.",
-   "detail_quote": "She ate several slices like that. Bite, kiss, bite.",
-   "support": [
-    "A40",
-    "B35",
-    "C15",
+    "B21",
     "D5"
    ]
   },
   {
    "section": "STORY",
    "ch": 1,
-   "text": "Pace reveals the hidden bench to Randi.",
-   "quote": "He opened the door, and stepped back, and held it open for her",
-   "detail_quote": "She walked three steps into the bedroom and stopped. She was looking at the bench.",
+   "text": "Randi straddles Pace at the kitchen table.",
+   "quote": "She straddled him.",
+   "detail_quote": "She ate several slices like that. Bite, kiss, bite.",
+   "support": [
+    "A40",
+    "B26",
+    "C15"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 1,
+   "text": "Randi eats apple slices while sitting on Pace’s lap.",
+   "quote": "She ate several slices like that. Bite, kiss, bite.",
+   "detail_quote": "She ate several slices like that. Bite, kiss, bite.",
+   "support": [
+    "A40",
+    "B27"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 1,
+   "text": "Pace reveals the uncovered bench to Randi.",
+   "quote": "She walked three steps into the bedroom and stopped.",
+   "detail_quote": "She walked three steps into the bedroom and stopped.",
    "support": [
     "A41",
-    "B16",
-    "C16",
-    "D6"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 1,
-   "text": "Pace tells Randi he made the bench for her.",
-   "quote": "\\\"For you. Tonight.\\",
-   "detail_quote": "\\\"For you. Tonight.\\",
-   "support": [
-    "A42",
+    "B28",
     "C17",
-    "D6"
+    "D10"
    ]
   },
   {
    "section": "STORY",
    "ch": 1,
-   "text": "Pace undresses Randi in the bedroom.",
+   "text": "Randi asks Pace to show her.",
+   "quote": "She turned then and looked at him.",
+   "detail_quote": "She turned then and looked at him.",
+   "support": [
+    "A44",
+    "B29"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 1,
+   "text": "Pace undresses Randi slowly in the bedroom.",
    "quote": "She stood naked in the middle of his bedroom and let him look at her.",
    "detail_quote": "She stood naked in the middle of his bedroom and let him look at her.",
    "support": [
-    "A43",
-    "B38",
-    "C18",
-    "D7"
+    "A45",
+    "B30",
+    "C19",
+    "D11"
    ]
   },
   {
    "section": "STORY",
    "ch": 1,
    "text": "Pace positions Randi facedown on the bench.",
-   "quote": "her chest met the shelf and her face settled into the cradle",
+   "quote": "her face settled into the cradle",
    "detail_quote": "He brought his hand down on her, the first strike, palm flat, not hard, on the right side of her ass.",
    "support": [
-    "A44",
-    "B39",
-    "D8"
+    "A46",
+    "B31",
+    "D12"
    ]
   },
   {
    "section": "STORY",
    "ch": 1,
-   "text": "Pace places Randi facedown on the bench and spanks her.",
-   "quote": "He brought his hand down on her, the first strike, palm flat, not hard, on the right side of her ass.",
-   "detail_quote": "He brought his hand down on her, the first strike, palm flat, not hard, on the right side of her ass.",
+   "text": "Pace spanks Randi while alternating strikes with touch.",
+   "quote": "He kept going, varying the rhythm and placement, strikes and then touch and then strikes again",
+   "detail_quote": "He kept going, varying the rhythm and placement, strikes and then touch and then strikes again",
    "support": [
-    "A44",
-    "B41",
-    "C19",
-    "D9"
+    "B33",
+    "C21"
    ]
   },
   {
@@ -434,10 +441,34 @@
    "quote": "When her breathing began to break and the sound rose again he took his hand away.",
    "detail_quote": "He did not begin the edging until her ass was beautifully red and she was trembling continuously.",
    "support": [
-    "A45",
-    "B42",
-    "C20",
-    "D9"
+    "A47",
+    "B34",
+    "C24",
+    "D12"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 1,
+   "text": "Randi begs Pace to make her orgasm.",
+   "quote": "Please make me come.",
+   "detail_quote": "I'm—I'm begging, please, please—",
+   "support": [
+    "A49",
+    "B35",
+    "C25"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 1,
+   "text": "Pace gives Randi permission to orgasm.",
+   "quote": "Yes,\" he said.",
+   "detail_quote": "A few slow strokes later she was coming.",
+   "support": [
+    "A49",
+    "B36",
+    "C26"
    ]
   },
   {
@@ -445,150 +476,82 @@
    "ch": 1,
    "text": "Randi cries quietly after her orgasm.",
    "quote": "She was crying quietly with her face turned sideways against the head pad",
-   "detail_quote": "She was crying. She was crying quietly with her face turned sideways against the head pad of the bench",
-   "support": [
-    "A46",
-    "B44",
-    "C23",
-    "D10"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 1,
-   "text": "Pace wraps Randi in her cashmere blanket.",
-   "quote": "he wrapped it around her shoulders and over her hips and tucked her into it",
-   "detail_quote": "he wrapped it around her shoulders and over her hips and tucked her into it.",
-   "support": [
-    "A47",
-    "B45",
-    "C24",
-    "D11"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 1,
-   "text": "Randi flinches when Pace tells her she is beautiful.",
-   "quote": "\\\"You're beautiful,\\\" he said. She flinched.",
-   "detail_quote": "\\\"You're beautiful,\\\" he said. She flinched.",
-   "support": [
-    "A49",
-    "D12"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 1,
-   "text": "Randi goes into Pace's bathroom alone.",
-   "quote": "She went in. She shut the door behind her, gently",
-   "detail_quote": "the very quiet sound of a woman crying again, briefly, then stopping",
+   "detail_quote": "She was crying quietly with her face turned sideways against the head pad of the bench",
    "support": [
     "A50",
-    "B46"
+    "B37",
+    "C27",
+    "D13"
    ]
   },
   {
    "section": "STORY",
    "ch": 1,
-   "text": "Randi arranges her face before returning to Pace.",
-   "quote": "the smile arranged on her face, the bright slightly surprised smile that was her best smile",
-   "detail_quote": "the smile arranged on her face, the bright slightly surprised smile that was her best smile",
+   "text": "Randi presses a bottle cap into her own nail bed.",
+   "quote": "set the sharp inner edge of the cap under her thumbnail and pressed",
+   "detail_quote": "set the sharp inner edge of the cap under her thumbnail and pressed",
    "support": [
-    "A51",
-    "B47",
-    "C27"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 1,
-   "text": "Randi agrees to stay the night.",
-   "quote": "\\\"Stay tonight,\\\" he said. \\\"Yes,\\\" she said, against his neck.",
-   "detail_quote": "\\\"Stay tonight,\\\" he said. \\\"Yes,\\\" she said, against his neck.",
-   "support": [
-    "A53",
-    "B23"
-   ]
-  },
-  {
-   "section": "REL",
-   "ch": 1,
-   "text": "Pace calls Randi beautiful after the scene.",
-   "quote": "You're beautiful,\" he said.",
-   "detail_quote": "You're beautiful,\" he said.",
-   "support": [
-    "B20",
-    "D12"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 1,
-   "text": "Pace brings Randi to orgasm on the bench.",
-   "quote": "A few slow strokes later she was coming.",
-   "detail_quote": "She was crying quietly with her face turned sideways",
-   "support": [
-    "B19",
-    "C22",
-    "D10"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 1,
-   "text": "Randi arrives early at Pace's house.",
-   "quote": "You're early,\" he said.",
-   "detail_quote": "I left the sisterhood thing early, Pace. I told Brooke I had a paper.",
-   "support": [
-    "B33",
-    "A39"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 1,
-   "text": "Randi lies against Pace while concealing her decision from him.",
-   "quote": "She lay there with her eyes closed, against the warmth of his shoulder",
-   "detail_quote": "She lay there with her eyes closed, against the warmth of his shoulder",
-   "support": [
-    "B48",
+    "A52",
     "C31"
    ]
   },
   {
    "section": "STORY",
    "ch": 1,
-   "text": "Pace respects the locked bathroom door because of his experience with Daphne.",
-   "quote": "A closed door was hers, not his",
-   "detail_quote": "Daphne had built a door, once, and he had not respected it.",
+   "text": "Randi returns to the bedroom with her social smile restored.",
+   "quote": "the bright slightly surprised smile that was her best smile",
+   "detail_quote": "the bright slightly surprised smile that was her best smile",
    "support": [
-    "C26",
-    "D13"
+    "A53",
+    "B42",
+    "C37",
+    "D15"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 1,
+   "text": "Pace hears Randi cry briefly but does not knock or call out.",
+   "quote": "He did not knock. He did not call out.",
+   "detail_quote": "A closed door was hers, not his; you did not open it just because you could hear through it.",
+   "support": [
+    "C34",
+    "D16"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 1,
+   "text": "Pace plans to put the table top back on the bench the next day",
+   "quote": "Tomorrow he would put the top back on and the bench would be an ungainly table again",
+   "detail_quote": "Tomorrow he would put the top back on and the bench would be an ungainly table again",
+   "support": [
+    "C41",
+    "D18"
    ]
   },
   {
    "section": "WHO",
    "ch": 2,
    "text": "Brooke is the chapter president.",
-   "quote": "Brooke was the chapter president and did not need to stand to stop someone in her own common room",
-   "detail_quote": "Brooke was the chapter president and did not need to stand to stop someone in her own common room",
+   "quote": "Brooke was the chapter president and did not need to stand to stop someone in her own common room.",
+   "detail_quote": "Brooke was the chapter president and did not need to stand to stop someone in her own common room.",
    "support": [
-    "A55",
-    "B51",
-    "C36"
+    "A57",
+    "B46",
+    "C50"
    ]
   },
   {
    "section": "WHO",
    "ch": 2,
-   "text": "Randi sits on the sorority board as Standards.",
+   "text": "Randi sits on the sorority's Standards board.",
    "quote": "she sat on the board herself, Standards",
    "detail_quote": "she sat on the board herself, Standards",
    "support": [
-    "A56",
-    "B52",
-    "C37"
+    "A59",
+    "B47",
+    "C54"
    ]
   },
   {
@@ -598,9 +561,8 @@
    "quote": "Sloane on the couch with the coffee and the laptop.",
    "detail_quote": "Sloane on the couch with the coffee and the laptop.",
    "support": [
-    "A57",
-    "B53",
-    "C39"
+    "A60",
+    "C52"
    ]
   },
   {
@@ -610,132 +572,180 @@
    "quote": "Kinsey cross-legged on the rug with a bowl of cereal.",
    "detail_quote": "Kinsey cross-legged on the rug with a bowl of cereal.",
    "support": [
-    "A58",
-    "B54",
-    "C40"
+    "A61",
+    "C53"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 2,
+   "text": "Pace drives a white pickup.",
+   "quote": "is that the white pickup I keep seeing parked behind Hahn?",
+   "detail_quote": "Wait — is that the white pickup I keep seeing parked behind Hahn?",
+   "support": [
+    "A62",
+    "C61",
+    "D24"
    ]
   },
   {
    "section": "WHO",
    "ch": 2,
    "text": "Pace is a math PhD student.",
-   "quote": "\\\"Math,\\\" Randi said. \\\"PhD.\\",
-   "detail_quote": "No,\" she said. \"Not his section.",
+   "quote": "Math,\" Randi said. \"PhD.",
+   "detail_quote": "Math,\" Randi said. \"PhD.",
    "support": [
-    "A59",
-    "B59",
-    "D20"
+    "A63",
+    "B60"
    ]
   },
   {
    "section": "WHO",
    "ch": 2,
-   "text": "Randi has a single room because of her Standards seat.",
-   "quote": "Standards rated a single — one of the few tangible perquisites of a seat on the board",
-   "detail_quote": "She lay down on her bed on her back, in last night's clothes, with her shoes still on.",
-   "support": [
-    "A60",
-    "B55",
-    "C38",
-    "D22"
-   ]
-  },
-  {
-   "section": "REL",
-   "ch": 2,
-   "text": "Randi lies to Brooke about where she spent the night.",
-   "quote": "There's the place on Wilson that stays open.",
-   "detail_quote": "I — went to a study group at first and then I just wanted somewhere quieter.",
-   "support": [
-    "A63",
-    "B57",
-    "C43",
-    "D19"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 2,
-   "text": "Randi says Pace does not teach her section.",
-   "quote": "No,\" she said. \"Not his section.",
-   "detail_quote": "\\\"No,\\\" she said. \\\"Not his section.\\",
+   "text": "Randi's Standards position entitles her to a private room.",
+   "quote": "Standards rated a single",
+   "detail_quote": "She lay under the duvet on her back in last night's clothes, with the cardigan buttoned and the shoes on, and waited for nothing in particular",
    "support": [
     "A64",
-    "B67",
-    "C45",
-    "D20"
+    "C55",
+    "D27"
    ]
   },
   {
    "section": "KNOW",
    "ch": 2,
-   "text": "Brooke asks Randi how her paper is progressing.",
-   "quote": "How's the paper coming?",
-   "detail_quote": "I was going to ask about it last night and you'd already left. Where did you end up working?",
+   "text": "Brooke does not know where Randi really spent the night.",
+   "quote": "I — went to a study group at first and then I just wanted somewhere quieter.",
+   "detail_quote": "wanted to be at the stairs and up them before the house registered that she was only now coming in",
    "support": [
-    "A65",
-    "B65"
+    "A66",
+    "B53",
+    "C71",
+    "D20"
    ]
   },
   {
-   "section": "MOTIF",
+   "section": "REL",
    "ch": 2,
-   "text": "Randi said Pace is hard to say no to.",
-   "quote": "*He's hard to say no to,* she had said, in the kitchen",
-   "detail_quote": "*He's hard to say no to,* she had said, in the kitchen",
+   "text": "Randi lies to Brooke about her paper and where she was.",
+   "quote": "Pretty good. I'm — I think I'll do another pass on the conclusion.",
+   "detail_quote": "I — went to a study group at first and then I just wanted somewhere quieter.",
    "support": [
     "A67",
-    "B72"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 2,
-   "text": "Randi returns to the sorority house before ten on Saturday morning.",
-   "quote": "Saturday morning, before ten.",
-   "detail_quote": "Through the archway from the foyer the common room was not empty.",
-   "support": [
-    "A68",
-    "B63",
-    "C41",
-    "D18"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 2,
-   "text": "Brooke confirms Pace's name.",
-   "quote": "\\\"*Pace.* That's actually his name? Like he goes by Pace?\\",
-   "detail_quote": "Wait — is that the white pickup I keep seeing parked behind Hahn?",
-   "support": [
-    "A70",
-    "C44"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 2,
-   "text": "Brooke releases Randi from the conversation.",
-   "quote": "Anyway, I'm sure you want to shower",
-   "detail_quote": "\\\"Anyway, I'm sure you want to shower,\\\" she said. \\\"Sorry to grill you. Go.\\",
-   "support": [
-    "A73",
-    "B69",
-    "C46",
+    "B51",
+    "C70",
     "D21"
    ]
   },
   {
    "section": "STORY",
    "ch": 2,
-   "text": "Randi lies on her untouched bed in her clothes and shoes.",
-   "quote": "She lay down on her bed on her back, in last night's clothes, with her shoes still on.",
-   "detail_quote": "She lay down on her bed on her back, in last night's clothes, with her shoes still on.",
+   "text": "Randi claims she worked at a quiet place on Wilson.",
+   "quote": "I just wanted somewhere quieter. There's the place on Wilson that stays open.",
+   "detail_quote": "I just wanted somewhere quieter. There's the place on Wilson that stays open.",
+   "support": [
+    "B58",
+    "C59"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 2,
+   "text": "Brooke asks whether Pace teaches Randi’s math section.",
+   "quote": "you're not in one of his sections",
+   "detail_quote": "you're not in one of his sections",
+   "support": [
+    "A68",
+    "B59",
+    "D25"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 2,
+   "text": "Randi told the sisters Pace is hard to say no to.",
+   "quote": "*He's hard to say no to,* she had said, in the kitchen",
+   "detail_quote": "He's hard to say no to, she heard, in her room, in a different key.",
+   "support": [
+    "A69",
+    "B56",
+    "C68",
+    "D28"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 2,
+   "text": "Randi comes back to the sorority house on Saturday morning in last night's clothes.",
+   "quote": "in last night's clothes, on a Saturday",
+   "detail_quote": "wanted to be at the stairs and up them before the house registered that she was only now coming in",
+   "support": [
+    "A70",
+    "B57",
+    "C56",
+    "D22"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 2,
+   "text": "Brooke stops Randi in the common room to ask about the paper.",
+   "quote": "How's the paper coming?\" Brooke said.",
+   "detail_quote": "And — I just want to make sure I have this.",
+   "support": [
+    "A71",
+    "B50",
+    "C58",
+    "D23"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 2,
+   "text": "Brooke checks Pace's name.",
+   "quote": "Pace,\" said Brooke, like she was filing it.",
+   "detail_quote": "That's actually his name? Like he goes by Pace?",
+   "support": [
+    "A72",
+    "C60",
+    "D23"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 2,
+   "text": "Kinsey calls Pace short-cute.",
+   "quote": "Like — short-cute? I feel like he's a short-cute.",
+   "detail_quote": "Like — short-cute? I feel like he's a short-cute.",
+   "support": [
+    "A73",
+    "B61",
+    "C62"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 2,
+   "text": "Brooke ends the conversation and sends Randi to shower.",
+   "quote": "Anyway, I'm sure you want to shower,\" she said.",
+   "detail_quote": "Anyway, I'm sure you want to shower,\" she said.",
    "support": [
     "A74",
-    "B71",
-    "C48",
-    "D22"
+    "C63",
+    "D26"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 2,
+   "text": "Randi lies on her bed in her clothes and shoes.",
+   "quote": "She lay down on her bed on her back, in last night's clothes, with her shoes still on.",
+   "detail_quote": "She lay under the duvet on her back in last night's clothes, with the cardigan buttoned and the shoes on, and waited for nothing in particular",
+   "support": [
+    "A75",
+    "B64",
+    "C67",
+    "D27"
    ]
   },
   {
@@ -743,247 +753,235 @@
    "ch": 2,
    "text": "Randi does not cry.",
    "quote": "She lay under the duvet and looked at the ceiling and did not cry.",
-   "detail_quote": "She lay down on her bed on her back, in last night's clothes, with her shoes still on.",
+   "detail_quote": "She lay under the duvet on her back in last night's clothes, with the cardigan buttoned and the shoes on, and waited for nothing in particular",
    "support": [
-    "A75",
-    "B73",
-    "C49",
-    "D22"
-   ]
-  },
-  {
-   "section": "REL",
-   "ch": 2,
-   "text": "Brooke questions Randi about where she spent the night.",
-   "quote": "Where did you end up working?",
-   "detail_quote": "Where did you end up working?",
-   "support": [
-    "B56",
-    "D19"
-   ]
-  },
-  {
-   "section": "REL",
-   "ch": 2,
-   "text": "Brooke questions Randi about Pace.",
-   "quote": "Pace. That's actually his name?",
-   "detail_quote": "Pace. That's actually his name?",
-   "support": [
-    "B58",
-    "D19"
-   ]
-  },
-  {
-   "section": "KNOW",
-   "ch": 2,
-   "text": "Randi's sorority sisters do not know where she actually spent the night.",
-   "quote": "I — went to a study group at first and then I just wanted somewhere quieter.",
-   "detail_quote": "I — went to a study group at first and then I just wanted somewhere quieter.",
-   "support": [
-    "B60",
-    "C50"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 2,
-   "text": "Randi does not read the two notifications on her phone.",
-   "quote": "The screen showed two notifications. She did not read them.",
-   "detail_quote": "The screen showed two notifications. She did not read them.",
-   "support": [
-    "C47",
-    "D23"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 2,
-   "text": "Brooke stops Randi in the common room and asks about her paper.",
-   "quote": "\\\"How's the paper coming?\\\" Brooke said.",
-   "detail_quote": "Through the archway from the foyer the common room was not empty.",
-   "support": [
-    "A69",
-    "D18"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 2,
-   "text": "Brooke notices Randi arriving in the previous night's clothes.",
-   "quote": "she was only now coming in, in last night's clothes, on a Saturday",
-   "detail_quote": "she was only now coming in, in last night's clothes, on a Saturday",
-   "support": [
-    "B64",
-    "D18"
-   ]
-  },
-  {
-   "section": "WHO",
-   "ch": 3,
-   "text": "Vee has dark red hair.",
-   "quote": "a warm dark red that sparked to copper wherever the wind lifted it into the sun",
-   "detail_quote": "a warm dark red that sparked to copper wherever the wind lifted it into the sun",
-   "support": [
-    "A77",
-    "C55"
-   ]
-  },
-  {
-   "section": "WHO",
-   "ch": 3,
-   "text": "Vee has cinnamon freckles and a snub nose.",
-   "quote": "A snub nose, tipped up at the end, and cinnamon freckles thrown across it",
-   "detail_quote": "a warm dark red that sparked to copper wherever the wind lifted it into the sun",
-   "support": [
-    "A78",
-    "C55"
-   ]
-  },
-  {
-   "section": "WHO",
-   "ch": 3,
-   "text": "Vee is tall with an hourglass figure.",
-   "quote": "Tall, and built on a lavish scale, lush in a way that had nothing curated about it",
-   "detail_quote": "Tall, and built on a lavish scale, lush in a way that had nothing curated about it",
-   "support": [
-    "A79",
-    "C54"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 3,
-   "text": "Vee is in a stats class with Randi.",
-   "quote": "\\\"Her name is Vee.\\\" She arrived in front of him glowing. \\\"And we've got a stats class together.\\",
-   "detail_quote": "\\\"Her name is Vee.\\\" She arrived in front of him glowing. \\\"And we've got a stats class together.\\",
-   "support": [
-    "A80",
-    "B104",
-    "C64",
-    "D32"
-   ]
-  },
-  {
-   "section": "MOTIF",
-   "ch": 3,
-   "text": "Randi refuses to eat a cheeseburger.",
-   "quote": "\\\"No.\\\" Easy, automatic, not even a glance back at the tray. \\\"I can't eat that.\\",
-   "detail_quote": "\\\"No.\\\" Easy, automatic, not even a glance back at the tray. \\\"I can't eat that.\\",
-   "support": [
-    "A81",
-    "B86",
-    "C70"
-   ]
-  },
-  {
-   "section": "REL",
-   "ch": 3,
-   "text": "Randi frames the desire as a threesome for Pace.",
-   "quote": "a girlfriend offering her man a gift",
-   "detail_quote": "\\\"Only in a threesome,\\\" she said against his throat, smiling, all silk. \\\"With you.\\",
-   "support": [
-    "A84",
-    "B91"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 3,
-   "text": "Pace asks again afterward, and Randi answers with a threesome.",
-   "quote": "\\\"Do you actually want to taste another woman?\\",
-   "detail_quote": "Only in a threesome,\" she said against his throat, smiling, all silk. \"With you.",
-   "support": [
-    "A93",
-    "B77",
-    "C59",
+    "A76",
+    "B65",
+    "C69",
     "D27"
    ]
   },
   {
+   "section": "WHO",
+   "ch": 2,
+   "text": "Sloane is in the sorority house common room.",
+   "quote": "Sloane on the couch with the coffee and the laptop.",
+   "detail_quote": "Sloane on the couch with the coffee and the laptop.",
+   "support": [
+    "B48",
+    "C57"
+   ]
+  },
+  {
+   "section": "WHO",
+   "ch": 2,
+   "text": "Kinsey is in the sorority house common room.",
+   "quote": "Kinsey cross-legged on the rug with a bowl of cereal.",
+   "detail_quote": "Kinsey cross-legged on the rug with a bowl of cereal.",
+   "support": [
+    "B49",
+    "C57"
+   ]
+  },
+  {
+   "section": "MOTIF",
+   "ch": 2,
+   "text": "Randi closes the sorority house door without her usual confident click.",
+   "quote": "Randi closed it behind her quietly, which was already wrong.",
+   "detail_quote": "Randi closed it behind her quietly, which was already wrong.",
+   "support": [
+    "B55",
+    "C72"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 2,
+   "text": "Randi reaches her private room after Brooke releases her.",
+   "quote": "She opened the door of her room and went in",
+   "detail_quote": "She opened the door of her room and went in",
+   "support": [
+    "B62",
+    "C64"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 2,
+   "text": "Randi ignores two phone notifications.",
+   "quote": "The screen showed two notifications. She did not read them.",
+   "detail_quote": "The screen showed two notifications. She did not read them.",
+   "support": [
+    "B63",
+    "C66"
+   ]
+  },
+  {
    "section": "REL",
    "ch": 3,
-   "text": "Randi deliberately collides with Vee.",
-   "quote": "A small collision. Nothing.",
-   "detail_quote": "Randi giving half a head and enough weight that the accident appeared entirely to happen to her",
+   "text": "Pace asks whether Randi wants to taste another woman.",
+   "quote": "Would you like to taste another woman?",
+   "detail_quote": "Would you like to taste another woman?",
+   "support": [
+    "A78",
+    "B68",
+    "C77",
+    "D34"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 3,
+   "text": "Randi comes hard when Pace asks the question.",
+   "quote": "The question reached her body before it reached her, and it took her all at once",
+   "detail_quote": "The question reached her body before it reached her, and it took her all at once",
+   "support": [
+    "A79",
+    "B80",
+    "C78",
+    "D34"
+   ]
+  },
+  {
+   "section": "REL",
+   "ch": 3,
+   "text": "Randi frames the desire as a threesome gift to Pace.",
+   "quote": "a girlfriend offering her man a gift, which was merely sexy",
+   "detail_quote": "Only in a threesome,\" she said against his throat, smiling, all silk. \"With you.",
+   "support": [
+    "A80",
+    "B69",
+    "C80",
+    "D35"
+   ]
+  },
+  {
+   "section": "REL",
+   "ch": 3,
+   "text": "Randi and Pace have been together four weeks",
+   "quote": "Four weeks in she'd learned he did things",
+   "detail_quote": "Four weeks in she'd learned he did things",
+   "support": [
+    "A81",
+    "D30"
+   ]
+  },
+  {
+   "section": "WHO",
+   "ch": 3,
+   "text": "Vee is tall and curvy.",
+   "quote": "Tall, and built on a lavish scale, lush in a way that had nothing curated about it",
+   "detail_quote": "Tall, and built on a lavish scale, lush in a way that had nothing curated about it",
+   "support": [
+    "A83",
+    "C94",
+    "D40"
+   ]
+  },
+  {
+   "section": "WHO",
+   "ch": 3,
+   "text": "Vee has dark red hair that turns copper in the sun.",
+   "quote": "a warm dark red that sparked to copper wherever the wind lifted it into the sun",
+   "detail_quote": "a warm dark red that sparked to copper wherever the wind lifted it into the sun",
+   "support": [
+    "A84",
+    "C94"
+   ]
+  },
+  {
+   "section": "WHO",
+   "ch": 3,
+   "text": "Vee has a snub nose and cinnamon freckles.",
+   "quote": "A snub nose, tipped up at the end, and cinnamon freckles thrown across it",
+   "detail_quote": "A snub nose, tipped up at the end, and cinnamon freckles thrown across it",
    "support": [
     "A85",
-    "B101",
-    "C67",
-    "D31"
+    "C94"
+   ]
+  },
+  {
+   "section": "WHO",
+   "ch": 3,
+   "text": "Vee moves like an athlete.",
+   "quote": "And she moved like an athlete despite all of it, or under all of it",
+   "detail_quote": "And she moved like an athlete despite all of it, or under all of it",
+   "support": [
+    "A86",
+    "C95"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 3,
+   "text": "Vee and Randi share a stats class.",
+   "quote": "And we've got a stats class together.",
+   "detail_quote": "And we've got a stats class together.",
+   "support": [
+    "A87",
+    "B93",
+    "C90",
+    "D43"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 3,
+   "text": "Randi makes her collision with Vee look accidental.",
+   "quote": "their shoulders met, Randi giving half a head",
+   "detail_quote": "their shoulders met, Randi giving half a head and enough weight that the accident appeared entirely to happen to her",
+   "support": [
+    "A88",
+    "B91",
+    "C88",
+    "D42"
    ]
   },
   {
    "section": "KNOW",
    "ch": 3,
-   "text": "Vee does not know the collision was staged.",
-   "quote": "It was the redhead who pulled up short, stricken, apologizing",
-   "detail_quote": "their shoulders met, Randi giving half a head and enough weight that the accident appeared entirely to happen to her",
+   "text": "Vee does not know Pace is watching from a light pole.",
+   "quote": "He could see all of it and hear none of it, which suited him.",
+   "detail_quote": "Pace did not follow. He found a light pole at a comfortable angle to the lawn",
    "support": [
-    "A86",
+    "A89",
+    "B72"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 3,
+   "text": "Randi refuses food.",
+   "quote": "Easy, automatic, not even a glance back at the tray.",
+   "detail_quote": "No.\" Easy, automatic, not even a glance back at the tray. \"I can't eat that.",
+   "support": [
+    "A90",
     "B84",
-    "D33"
+    "C82"
    ]
   },
   {
    "section": "MOTIF",
    "ch": 3,
-   "text": "Randi asks about the bench.",
-   "quote": "\\\"Do you think she'll like the bench?\\",
-   "detail_quote": "\\\"Do you think she'll like the bench?\\",
-   "support": [
-    "A89",
-    "B83",
-    "C65"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 3,
-   "text": "Randi asks Pace to do something different.",
-   "quote": "Let's do something different, she said. Today.",
-   "detail_quote": "*Let's do something different,* she said. *Today.*",
-   "support": [
-    "A90",
-    "B75",
-    "C56",
-    "D25"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 3,
-   "text": "Pace takes Randi to bed after she asks for something different.",
-   "quote": "He said nothing to it. He took her to bed.",
-   "detail_quote": "He said nothing to it. He took her to bed.",
-   "support": [
-    "B88",
-    "D25"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 3,
-   "text": "Pace asks Randi whether she wants to taste another woman.",
-   "quote": "Would you like to taste another woman?",
-   "detail_quote": "\\\"Would you like to taste another woman?\\",
+   "text": "Randi's Kentucky accent comes out under strain.",
+   "quote": "Kentucky, coming on. A good sport, in that voice.",
+   "detail_quote": "Kentucky, coming on. A good sport, in that voice.",
    "support": [
     "A91",
-    "B76",
-    "C57",
-    "D26"
+    "C98"
    ]
   },
   {
    "section": "STORY",
    "ch": 3,
-   "text": "Randi comes hard at the question.",
-   "quote": "she came, hard, her sex clenching around him",
-   "detail_quote": "The question reached her body before it reached her, and it took her all at once",
+   "text": "Randi asks Pace to do something different with her.",
+   "quote": "Let's do something different, she said. Today.",
+   "detail_quote": "Not a question. She handed him the day as she handed him every one.",
    "support": [
-    "A92",
-    "B89",
-    "C58",
-    "D26"
+    "A93",
+    "B67",
+    "C75",
+    "D33"
    ]
   },
   {
@@ -991,279 +989,465 @@
    "ch": 3,
    "text": "Pace asks the question again after sex.",
    "quote": "Do you actually want to taste another woman?",
-   "detail_quote": "\\\"Do you actually want to taste another woman?\\",
-   "support": [
-    "A93",
-    "B90"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 3,
-   "text": "Pace takes Randi for a walk on campus.",
-   "quote": "Let's go for a walk on campus",
-   "detail_quote": "Students moved through it in the loose Tuesday-afternoon current",
+   "detail_quote": "Only in a threesome,\" she said against his throat, smiling, all silk.",
    "support": [
     "A94",
-    "B92",
-    "C60",
-    "D28"
+    "B81",
+    "C79",
+    "D35"
    ]
   },
   {
    "section": "STORY",
    "ch": 3,
-   "text": "Randi rejects a woman who resembles her.",
-   "quote": "No,\" Randi said.",
-   "detail_quote": "\\\"Too—\\\" She watched the ponytail reach the shade of the colonnade and turn. \\\"Too expected.\\",
+   "text": "Pace suggests a walk on campus.",
+   "quote": "Let's go for a walk on campus,\" he said.",
+   "detail_quote": "Let's go for a walk on campus,\" he said.",
    "support": [
     "A95",
-    "B94",
-    "D29"
+    "B83",
+    "C81",
+    "D36"
    ]
   },
   {
    "section": "STORY",
    "ch": 3,
-   "text": "Pace sets the rules: he points and Randi picks.",
-   "quote": "\\\"I'm not the one being asked,\\\" he said, mild — and then",
-   "detail_quote": "\\\"I'm not the one being asked,\\\" he said, mild — and then",
-   "support": [
-    "A96",
-    "B79",
-    "C61",
-    "D28"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 3,
-   "text": "Pace begins pointing out women for Randi to consider.",
-   "quote": "What about her?",
-   "detail_quote": "I point. You pick.",
-   "support": [
-    "B93",
-    "C61"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 3,
-   "text": "Randi says maybe to the woman wearing round wire glasses.",
-   "quote": "Maybe,\" Randi said.",
-   "detail_quote": "Randi's look stayed on her — past the quick verdicts she'd been handing down",
+   "text": "Pace points at women and Randi rejects them.",
+   "quote": "Too—\" She watched the ponytail reach the shade of the colonnade and turn. \"Too expected.",
+   "detail_quote": "Too—\" She watched the ponytail reach the shade of the colonnade and turn. \"Too expected.",
    "support": [
     "A97",
-    "B95",
-    "D29"
+    "B70",
+    "C83",
+    "D37"
    ]
   },
   {
    "section": "STORY",
    "ch": 3,
-   "text": "Randi strongly rejects a blond girl in a blazer.",
-   "quote": "\\\"God, no,\\\" Randi said, fast, and there was real feeling in the *no*.",
-   "detail_quote": "\\\"God, no,\\\" Randi said, fast, and there was real feeling in the *no*.",
+   "text": "Pace sets the game's rules.",
+   "quote": "I point. You pick.",
+   "detail_quote": "I point. You pick.",
    "support": [
     "A98",
-    "B96"
+    "C85"
    ]
   },
   {
    "section": "STORY",
    "ch": 3,
-   "text": "Pace points at Vee.",
-   "quote": "Her,\" Pace said, and pointed.",
-   "detail_quote": "\\\"Her,\\\" Pace said, and pointed.",
+   "text": "Randi says maybe to a girl on the library steps.",
+   "quote": "Randi's look stayed on her — past the quick verdicts she'd been handing down",
+   "detail_quote": "Randi's look stayed on her — past the quick verdicts she'd been handing down",
    "support": [
     "A99",
-    "B98",
-    "D30"
-   ]
-  },
-  {
-   "section": "REL",
-   "ch": 3,
-   "text": "Pace points out Vee to Randi.",
-   "quote": "Her,\" Pace said, and pointed.",
-   "detail_quote": "it was the redhead who pulled up short, stricken, apologizing",
-   "support": [
-    "B80",
-    "C63"
+    "B86",
+    "D38"
    ]
   },
   {
    "section": "STORY",
    "ch": 3,
-   "text": "Randi says yes to Vee.",
-   "quote": "Yes,\" she said.",
-   "detail_quote": "\\\"Yes,\\\" she said. The word came out alone, with nothing around it",
+   "text": "Randi strongly rejects a blond woman who runs rooms.",
+   "quote": "God, no,\" Randi said, fast, and there was real feeling in the *no*.",
+   "detail_quote": "God, no,\" Randi said, fast, and there was real feeling in the *no*.",
    "support": [
     "A100",
-    "B99",
-    "D30"
+    "B87",
+    "D38"
    ]
   },
   {
-   "section": "REL",
+   "section": "STORY",
    "ch": 3,
-   "text": "Randi chooses Vee.",
+   "text": "Pace points to Vee outside the dining hall.",
+   "quote": "Her,\" Pace said, and pointed.",
+   "detail_quote": "Yes,\" she said. The word came out alone, with nothing around it",
+   "support": [
+    "A101",
+    "B88",
+    "C86",
+    "D40"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 3,
+   "text": "Randi says yes when Pace points out Vee.",
    "quote": "Yes,\" she said. The word came out alone",
    "detail_quote": "Yes,\" she said. The word came out alone",
    "support": [
-    "B81",
-    "C66"
+    "A101",
+    "B76",
+    "C87"
    ]
   },
   {
    "section": "STORY",
    "ch": 3,
    "text": "Pace tells Randi to go get her.",
-   "quote": "\\\"Go get her.\\\" Her eyes came open. \\\"For us?\\\" \\\"For us.\\",
-   "detail_quote": "\\\"Go get her.\\\" Her eyes came open. \\\"For us?\\\" \\\"For us.\\",
+   "quote": "Can you imagine kissing her?",
+   "detail_quote": "Can you imagine kissing her?",
    "support": [
-    "A101",
-    "B82",
+    "A102",
+    "B90",
+    "D41"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 3,
+   "text": "Randi approaches Vee after choosing her.",
+   "quote": "Her name is Vee.",
+   "detail_quote": "Two minutes, in fact.",
+   "support": [
+    "A103",
+    "B71",
+    "D43"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 3,
+   "text": "Randi learns Vee’s name.",
+   "quote": "Her name is Vee.",
+   "detail_quote": "Her name is Vee.",
+   "support": [
+    "A104",
+    "B92",
+    "C90",
+    "D43"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 3,
+   "text": "Randi asks whether Vee will like the bench.",
+   "quote": "Do you think she'll like the bench?",
+   "detail_quote": "Do you think she'll like the bench?",
+   "support": [
+    "A105",
+    "B94",
+    "C92",
+    "D44"
+   ]
+  },
+  {
+   "section": "KNOW",
+   "ch": 3,
+   "text": "Vee does not know Randi and Pace are considering her for a threesome.",
+   "quote": "Can you imagine kissing her?\" \"Uh-huh.\" \"Go get her.",
+   "detail_quote": "Can you imagine kissing her?\" \"Uh-huh.\" \"Go get her.",
+   "support": [
+    "B73",
+    "C97"
+   ]
+  },
+  {
+   "section": "KNOW",
+   "ch": 3,
+   "text": "Pace knows Randi’s body responds strongly to the idea of another woman.",
+   "quote": "The question reached her body before it reached her",
+   "detail_quote": "He knew her body's answer. He did not take it for her answer.",
+   "support": [
+    "B74",
     "D31"
    ]
   },
   {
-   "section": "STORY",
+   "section": "MOTIF",
    "ch": 3,
-   "text": "Pace offers to feed Randi.",
-   "quote": "\\\"Let's go feed you,\\\" he said.",
-   "detail_quote": "\\\"Let's go feed you,\\\" he said.",
+   "text": "The bench appears disguised as a table again.",
+   "quote": "the heavy table, ungainly with its top back on",
+   "detail_quote": "On her way into the bedroom she had slowed at the heavy table, ungainly with its top back on.",
    "support": [
-    "A103",
-    "B105"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 3,
-   "text": "Randi rejects two athletic-center women because they appear inseparable.",
-   "quote": "You'd get both or neither.",
-   "detail_quote": "You'd get both or neither.",
-   "support": [
-    "C62",
-    "D29"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 3,
-   "text": "Randi learns Vee's name.",
-   "quote": "Her name is Vee.",
-   "detail_quote": "Her name is Vee.",
-   "support": [
-    "B103",
-    "C64",
+    "B75",
+    "C99",
     "D32"
    ]
   },
   {
-   "section": "REL",
+   "section": "MOTIF",
    "ch": 3,
-   "text": "Pace accepts Randi's condition that he participate.",
-   "quote": "Okay,\" he said, easy.",
-   "detail_quote": "They could find it together.",
+   "text": "Pace responds by suggesting that they feed Randi.",
+   "quote": "Let's go feed you,",
+   "detail_quote": "Let's go feed you,\" he said.",
+   "support": [
+    "B77",
+    "C93"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 3,
+   "text": "Randi looks at the covered bench before asking for something different.",
+   "quote": "Now she looked at it, and her breath left her in a whoosh.",
+   "detail_quote": "Now she looked at it, and her breath left her in a whoosh.",
    "support": [
     "B78",
-    "C66"
+    "C75"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 3,
+   "text": "Pace brings Randi to orgasm with his mouth.",
+   "quote": "She came the first time with his mouth on her",
+   "detail_quote": "She came the first time with his mouth on her",
+   "support": [
+    "B79",
+    "C76"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 3,
+   "text": "Randi rejects a matched athletic pair because they would come together or not at all.",
+   "quote": "Those two go everywhere together. You'd get both or neither.",
+   "detail_quote": "Those two go everywhere together. You'd get both or neither.",
+   "support": [
+    "C84",
+    "D38"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 3,
+   "text": "Randi returns glowing and kisses Pace with delight.",
+   "quote": "She arrived in front of him glowing.",
+   "detail_quote": "She arrived in front of him glowing.",
+   "support": [
+    "C91",
+    "D44"
    ]
   },
   {
    "section": "WHO",
    "ch": 4,
-   "text": "Cassie is Vee's classmate.",
+   "text": "Cassie is Vee’s classmate.",
    "quote": "with Cassie beside her unpacking a granola bar",
    "detail_quote": "with Cassie beside her unpacking a granola bar and the wrong textbook and then the right one",
    "support": [
-    "A105",
-    "B112"
+    "A107",
+    "B97",
+    "C103"
    ]
   },
   {
    "section": "WHO",
    "ch": 4,
    "text": "Meg lives on Vee's floor.",
-   "quote": "She'd been coming out of the dining hall with Meg from her floor, dark-haired, easygoing Meg",
-   "detail_quote": "She'd been coming out of the dining hall with Meg from her floor, dark-haired, easygoing Meg",
+   "quote": "with Meg from her floor, dark-haired, easygoing Meg",
+   "detail_quote": "She'd been coming out of the dining hall with Meg from her floor",
    "support": [
-    "A106",
-    "B113",
-    "C74"
+    "A110",
+    "B98",
+    "C104"
    ]
   },
   {
-   "section": "REL",
+   "section": "WHO",
    "ch": 4,
-   "text": "Randi tells Vee she loves her.",
-   "quote": "\\\"This was the best. *Love you, girl.*\\",
-   "detail_quote": "\\\"This was the best. *Love you, girl.*\\",
+   "text": "Meg is dark-haired and easygoing.",
+   "quote": "Meg from her floor, dark-haired, easygoing Meg",
+   "detail_quote": "coming out of the dining hall with Meg from her floor",
+   "support": [
+    "B99",
+    "C104"
+   ]
+  },
+  {
+   "section": "WHO",
+   "ch": 4,
+   "text": "Vee covers herself with a cardigan on purpose.",
+   "quote": "She had worn the cardigan over the better shirt on purpose this morning",
+   "detail_quote": "She had worn the cardigan over the better shirt on purpose this morning",
    "support": [
     "A111",
-    "B119",
-    "D40"
-   ]
-  },
-  {
-   "section": "MOTIF",
-   "ch": 4,
-   "text": "Randi greets Vee with \"There you are.\"",
-   "quote": "\\\"*There* you are.\\",
-   "detail_quote": "\\\"*There* you are.\\",
-   "support": [
-    "A115",
-    "B122"
-   ]
-  },
-  {
-   "section": "MOTIF",
-   "ch": 4,
-   "text": "Randi's flattery goes into Vee like a key in a lock.",
-   "quote": "Vee had felt it go in like a key in a lock",
-   "detail_quote": "Vee had felt it go in like a key in a lock",
-   "support": [
-    "A117",
-    "B124"
+    "D48",
+    "C121"
    ]
   },
   {
    "section": "STORY",
    "ch": 4,
-   "text": "Vee waits for Randi in the statistics lecture room.",
-   "quote": "She had decided not to look at the door.",
-   "detail_quote": "was now in the third minute of not looking at the door.",
+   "text": "Vee remains covered in her cardigan while believing she could wear the same revealing clothes.",
+   "quote": "And she was the one covered to the collarbone.",
+   "detail_quote": "And she was the one covered to the collarbone.",
    "support": [
-    "A119",
-    "B125",
-    "C75"
+    "C121",
+    "D54"
+   ]
+  },
+  {
+   "section": "WHO",
+   "ch": 4,
+   "text": "Vee thinks with her mother's disapproving voice.",
+   "quote": "the word arriving whole and in her mother's voice",
+   "detail_quote": "the word arriving whole and in her mother's voice",
+   "support": [
+    "A112",
+    "C120"
+   ]
+  },
+  {
+   "section": "KNOW",
+   "ch": 4,
+   "text": "Vee thinks the collision with Randi was an accident.",
+   "quote": "one of those collisions where both people apologize and neither one did it",
+   "detail_quote": "one of those collisions where both people apologize and neither one did it",
+   "support": [
+    "A113",
+    "B100"
+   ]
+  },
+  {
+   "section": "KNOW",
+   "ch": 4,
+   "text": "Vee does not know her collision with Randi was engineered",
+   "quote": "it had genuinely not been clear, one of those collisions where both people apologize and neither one did it",
+   "detail_quote": "it had genuinely not been clear, one of those collisions where both people apologize and neither one did it",
+   "support": [
+    "B105",
+    "C130",
+    "D46"
+   ]
+  },
+  {
+   "section": "REL",
+   "ch": 4,
+   "text": "Randi sits beside Vee in stats.",
+   "quote": "Randi dropped into the seat on Vee's other side",
+   "detail_quote": "She had come in the back, which Vee had not thought to watch",
+   "support": [
+    "A115",
+    "B101",
+    "C110"
    ]
   },
   {
    "section": "STORY",
    "ch": 4,
    "text": "Randi arrives and sits beside Vee.",
-   "quote": "Randi dropped into the seat on Vee's other side, the aisle side",
-   "detail_quote": "Randi dropped into the seat on Vee's other side, the aisle side",
+   "quote": "*There* you are.",
+   "detail_quote": "She had come in the back",
    "support": [
-    "A120",
-    "B114",
-    "C77",
-    "D36"
+    "A126",
+    "B111",
+    "D49"
    ]
   },
   {
    "section": "STORY",
    "ch": 4,
-   "text": "Randi introduces herself to Cassie.",
-   "quote": "Hi — I'm Randi.",
+   "text": "Randi sits between Vee and the aisle.",
+   "quote": "Vee was between her and Cassie now",
+   "detail_quote": "She had come in the back, which Vee had not thought to watch",
+   "support": [
+    "B112",
+    "C110"
+   ]
+  },
+  {
+   "section": "REL",
+   "ch": 4,
+   "text": "Randi calls Vee a fox.",
+   "quote": "You're a total fox, you know that?",
+   "detail_quote": "the feeling was total and the transcript was blank.",
+   "support": [
+    "A116",
+    "B103",
+    "C124",
+    "D56"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 4,
+   "text": "Randi calls Vee a total fox.",
+   "quote": "You're a total fox, you know that?",
+   "detail_quote": "You're a total fox, you know that?",
+   "support": [
+    "B123",
+    "C124"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 4,
+   "text": "Randi tells Vee she loves her.",
+   "quote": "Love you, girl.",
+   "detail_quote": "This was the best. *Love you, girl.*",
+   "support": [
+    "A117",
+    "B124",
+    "C127"
+   ]
+  },
+  {
+   "section": "REL",
+   "ch": 4,
+   "text": "Cassie declines to go to coffee with Randi.",
+   "quote": "I've got a thing,\" she said. \"You go.",
+   "detail_quote": "I've got a thing,\" she said. \"You go.",
+   "support": [
+    "A119",
+    "B102",
+    "C116",
+    "D52"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 4,
+   "text": "Randi uses a set bit when introducing herself.",
+   "quote": "Yes, like the adjective. No, it's not a coincidence.",
    "detail_quote": "Yes, like the adjective. No, it's not a coincidence.",
    "support": [
-    "A121",
-    "B128",
-    "D37"
+    "A120",
+    "B113",
+    "C112",
+    "D50"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 4,
+   "text": "Vee sits at the high window table.",
+   "quote": "The high table was by the window, two stools, tall.",
+   "detail_quote": "They had the lavender thing,\" Randi said, handing it over.",
+   "support": [
+    "A123",
+    "B120",
+    "C123",
+    "D55"
+   ]
+  },
+  {
+   "section": "MOTIF",
+   "ch": 4,
+   "text": "Randi says she will see Vee later.",
+   "quote": "See you later, okay?",
+   "detail_quote": "See you later, okay?",
+   "support": [
+    "A124",
+    "B108",
+    "C127",
+    "D57"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 4,
+   "text": "Vee waits in the stats lecture to see if Randi will come.",
+   "quote": "She had decided not to look at the door.",
+   "detail_quote": "She had decided not to look at the door.",
+   "support": [
+    "A125",
+    "B110",
+    "C105",
+    "D49"
    ]
   },
   {
@@ -1271,211 +1455,191 @@
    "ch": 4,
    "text": "Cassie responds with only her name.",
    "quote": "Cassie,\" Cassie said.",
-   "detail_quote": "Yes, like the adjective. No, it's not a coincidence.",
-   "support": [
-    "A112",
-    "B129",
-    "D37"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 4,
-   "text": "Randi invites Vee to Chi Latte.",
-   "quote": "Come to Chi Latte with me.",
-   "detail_quote": "Come to Chi Latte with me. Both of you.",
-   "support": [
-    "A123",
-    "B115",
-    "C79"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 4,
-   "text": "Cassie declines Randi's invitation.",
-   "quote": "I've got a thing,\" she said. \"You go.",
-   "detail_quote": "\\\"Have fun,\\\" Cassie said. And then, plainly, as she said everything: \\\"Goodbye, Vee.\\",
-   "support": [
-    "A124",
-    "B116"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 4,
-   "text": "Randi buys Vee an oat-milk latte.",
-   "quote": "Randi had ordered her an oat-milk latte",
-   "detail_quote": "Randi had ordered her an oat-milk latte",
-   "support": [
-    "A126",
-    "B117",
-    "C83",
-    "D38"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 4,
-   "text": "Randi calls Vee a fox.",
-   "quote": "You're a total fox, you know that?",
-   "detail_quote": "\\\"You're a total fox, you know that?\\",
+   "detail_quote": "Cassie,\" Cassie said.",
    "support": [
     "A127",
+    "B114",
+    "D50"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 4,
+   "text": "Vee enters Chi Latte with Randi.",
+   "quote": "Now she was walking under it with Randi holding the door",
+   "detail_quote": "Now she was walking under it with Randi holding the door",
+   "support": [
+    "A129",
     "B118",
-    "C84",
-    "D40"
+    "D53"
    ]
   },
   {
    "section": "STORY",
    "ch": 4,
-   "text": "Randi promises to see Vee later.",
-   "quote": "See you later, okay?",
-   "detail_quote": "\\\"See you later, okay?\\",
+   "text": "Randi orders Vee an oat-milk latte.",
+   "quote": "Randi had ordered her an oat-milk latte",
+   "detail_quote": "They had the lavender thing,\" Randi said, handing it over.",
    "support": [
-    "A128",
-    "B136",
-    "C86",
-    "D40"
+    "A130",
+    "B119",
+    "C122",
+    "D55"
    ]
   },
   {
    "section": "STORY",
    "ch": 4,
-   "text": "Vee sits with Randi at the high table.",
-   "quote": "she was a girl at the high table at Chi Latte",
-   "detail_quote": "The high table was by the window, two stools, tall.",
-   "support": [
-    "A118",
-    "B133",
-    "D38"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 4,
-   "text": "Vee cannot later reconstruct most of their conversation.",
+   "text": "Vee cannot remember what they talked about.",
    "quote": "the feeling was total and the transcript was blank",
-   "detail_quote": "the feeling was total and the transcript was blank",
+   "detail_quote": "the words it had been leaning toward had not stayed",
    "support": [
-    "B134",
-    "C85",
-    "D38"
+    "A131",
+    "B121",
+    "C125",
+    "D56"
    ]
   },
   {
    "section": "STORY",
    "ch": 4,
-   "text": "Randi hugs Vee outside the café.",
+   "text": "Randi hugs Vee after coffee.",
    "quote": "Randi pulled her into a hug",
    "detail_quote": "Randi pulled her into a hug",
    "support": [
-    "B135",
-    "C86",
-    "D40"
+    "A132",
+    "B104",
+    "C127",
+    "D57"
    ]
   },
   {
    "section": "STORY",
    "ch": 4,
-   "text": "Randi enters through the back of the room.",
-   "quote": "She had come in the back",
-   "detail_quote": "Randi dropped into the seat on Vee's other side",
-   "support": [
-    "B126",
-    "C77"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 4,
-   "text": "Randi sits between Vee and the aisle.",
-   "quote": "the aisle side, so that Vee was between her and Cassie",
-   "detail_quote": "the aisle side, so that Vee was between her and Cassie",
-   "support": [
-    "B127",
-    "D36"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 4,
-   "text": "Vee walks home by the long route.",
+   "text": "Vee goes home the long way.",
    "quote": "Vee dropped the cup in the bin on the corner and went home the long way",
-   "detail_quote": "Vee dropped the cup in the bin on the corner and went home the long way",
+   "detail_quote": "Vee dropped the cup in the bin on the corner and went home the long way, in no hurry at all",
    "support": [
-    "B137",
-    "C87"
+    "A133",
+    "B125",
+    "C128",
+    "D58"
    ]
   },
   {
    "section": "MOTIF",
    "ch": 4,
-   "text": "The word \"floozies\" comes to Vee in her mother's voice.",
-   "quote": "*Floozies,* Vee thought, the word arriving whole and in her mother's voice",
-   "detail_quote": "*Floozies,* Vee thought, the word arriving whole and in her mother's voice",
+   "text": "Stirring spoons ring throughout Chi Latte.",
+   "quote": "everyone stirring up the sweetness at the bottom of their drinks",
+   "detail_quote": "everyone stirring up the sweetness at the bottom of their drinks",
    "support": [
-    "A116",
-    "C82"
-   ]
-  },
-  {
-   "section": "WHO",
-   "ch": 4,
-   "text": "Vee wears a cardigan over her better shirt on purpose.",
-   "quote": "She had worn the cardigan over the better shirt on purpose this morning",
-   "detail_quote": "She had worn the cardigan over the better shirt on purpose this morning",
-   "support": [
-    "A110",
-    "C90"
-   ]
-  },
-  {
-   "section": "KNOW",
-   "ch": 4,
-   "text": "Vee is unsure who caused the collision with Randi.",
-   "quote": "Or she walked into the girl; it had genuinely not been clear",
-   "detail_quote": "it had genuinely not been clear, one of those collisions where both people apologize",
-   "support": [
-    "A114",
-    "B120"
+    "B109",
+    "C133"
    ]
   },
   {
    "section": "STORY",
    "ch": 4,
-   "text": "Vee recalls meeting Randi after leaving the dining hall with Meg.",
-   "quote": "She had met Randi yesterday.",
-   "detail_quote": "we should sit together\" like it was a thing she'd been hoping for",
+   "text": "Randi invites Vee and Cassie to Chi Latte.",
+   "quote": "Come to Chi Latte with me. Both of you.",
+   "detail_quote": "Come to Chi Latte with me. Both of you.",
    "support": [
-    "C76",
-    "D35"
+    "B116",
+    "C115",
+    "D52"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 4,
+   "text": "Vee considers the coffee hour her best in months.",
+   "quote": "It was the best hour she'd had in months.",
+   "detail_quote": "It was the best hour she'd had in months.",
+   "support": [
+    "B122",
+    "C126"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 4,
+   "text": "Vee pays more attention to Randi than to the lecture.",
+   "quote": "the better thing was right here at her elbow",
+   "detail_quote": "he talked about residuals for fifty minutes, and Vee took notes for some of it",
+   "support": [
+    "B115",
+    "C114"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 4,
+   "text": "Vee finally understands the Greek pun on the Chi Latte sign.",
+   "quote": "the joke arriving a half-second after the alphabet",
+   "detail_quote": "Now she was walking under it with Randi holding the door",
+   "support": [
+    "C118",
+    "D53"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 4,
+   "text": "Vee evaluates the clothes and bodies of the women inside Chi Latte.",
+   "quote": "Vee read the room as she always did a room she wasn't sure of",
+   "detail_quote": "Vee read the room as she always did a room she wasn't sure of",
+   "support": [
+    "C119",
+    "D54"
    ]
   },
   {
    "section": "WHO",
    "ch": 5,
-   "text": "Vivienne's surname is Thorne.",
+   "text": "Vee's full name is Vivienne Thorne.",
    "quote": "Vivienne Thorne. V.T. Yes, like the university.",
-   "detail_quote": "\\\"Vivienne Thorne. V.T. Yes, like the university.\\",
+   "detail_quote": "Vivienne Thorne. V.T. Yes, like the university.",
    "support": [
-    "A130",
-    "B143",
-    "C92",
-    "D43"
+    "A135",
+    "B147",
+    "C136"
    ]
   },
   {
    "section": "WHO",
    "ch": 5,
-   "text": "Pace has brown hair.",
-   "quote": "a high forehead under brown hair cut close",
+   "text": "Pace is a math graduate student.",
+   "quote": "Grad student.\" \"In what?\" \"Math.",
+   "detail_quote": "Did I just warn a math PhD that my calculus was hard?",
+   "support": [
+    "A141",
+    "B127",
+    "C137",
+    "D67"
+   ]
+  },
+  {
+   "section": "WHO",
+   "ch": 5,
+   "text": "Pace is finishing a PhD.",
+   "quote": "Finishing a PhD.",
+   "detail_quote": "Finishing a PhD.\" A pause. \"More or less.",
+   "support": [
+    "A141",
+    "B128",
+    "C137"
+   ]
+  },
+  {
+   "section": "WHO",
+   "ch": 5,
+   "text": "Pace has brown hair cut close.",
+   "quote": "under brown hair cut close",
    "detail_quote": "a pleasant, ordinary face, round through the cheeks, a high forehead under brown hair cut close",
    "support": [
-    "A131",
-    "B140",
-    "C94"
+    "A137",
+    "B129",
+    "C138"
    ]
   },
   {
@@ -1483,11 +1647,11 @@
    "ch": 5,
    "text": "Pace has a cleft chin.",
    "quote": "freckles too faint to count, a cleft in the chin",
-   "detail_quote": "a mark by his ear, pink, uneven at its edges — a birthmark.",
+   "detail_quote": "a thin pale nick through the eyebrow, and a mark by his ear",
    "support": [
-    "A132",
-    "B141",
-    "C94"
+    "A138",
+    "B130",
+    "C138"
    ]
   },
   {
@@ -1495,23 +1659,67 @@
    "ch": 5,
    "text": "Pace has a birthmark near his ear.",
    "quote": "a mark by his ear, pink, uneven at its edges — a birthmark",
-   "detail_quote": "a thin pale nick through the eyebrow, and a mark by his ear, pink, uneven at its edges — a birthmark",
+   "detail_quote": "a thin pale nick through the eyebrow, and a mark by his ear, pink",
    "support": [
-    "A133",
-    "B142",
-    "C94"
+    "A139",
+    "B131"
    ]
   },
   {
    "section": "WHO",
    "ch": 5,
-   "text": "Pace is finishing a math PhD.",
-   "quote": "\\\"Finishing a PhD.\\\" A pause. \\\"More or less.\\",
-   "detail_quote": "\\\"Finishing a PhD.\\\" A pause. \\\"More or less.\\",
+   "text": "Pace has a nick through his eyebrow and a birthmark by his ear.",
+   "quote": "a thin pale nick through the eyebrow, and a mark by his ear, pink",
+   "detail_quote": "a thin pale nick through the eyebrow, and a mark by his ear, pink",
    "support": [
-    "A136",
-    "B139",
-    "C93"
+    "A139",
+    "C138"
+   ]
+  },
+  {
+   "section": "WHO",
+   "ch": 5,
+   "text": "Pace has thick-knuckled hands.",
+   "quote": "his fingers were thick at the knuckles",
+   "detail_quote": "his fingers were thick at the knuckles in the way that meant a person used his hands",
+   "support": [
+    "A140",
+    "C139"
+   ]
+  },
+  {
+   "section": "KNOW",
+   "ch": 5,
+   "text": "Vee does not know Randi and Pace know each other.",
+   "quote": "She gave him her name as a single bare word and waited.",
+   "detail_quote": "He did glance at Randi then, briefly — the courtesy of a stranger",
+   "support": [
+    "A144",
+    "B137",
+    "C169"
+   ]
+  },
+  {
+   "section": "KNOW",
+   "ch": 5,
+   "text": "Vee reads Randi's restlessness as boredom.",
+   "quote": "she's bored, this is going on too long for her",
+   "detail_quote": "she's bored, this is going on too long for her",
+   "support": [
+    "A147",
+    "C170"
+   ]
+  },
+  {
+   "section": "REL",
+   "ch": 5,
+   "text": "Pace helps Vee solve a calculus problem.",
+   "quote": "He set the pencil back in her hand.",
+   "detail_quote": "Pardon me,\" he said. \"It sounds like you're having trouble with math. Can I help?",
+   "support": [
+    "A148",
+    "B132",
+    "D65"
    ]
   },
   {
@@ -1521,183 +1729,168 @@
    "quote": "But I'd love to see you sometime. May I call you?",
    "detail_quote": "But I'd love to see you sometime. May I call you?",
    "support": [
-    "A138",
-    "B147",
-    "C105",
-    "D47"
+    "A149",
+    "B133",
+    "C156",
+    "D68"
    ]
   },
   {
    "section": "REL",
    "ch": 5,
    "text": "Vee gives Pace her number.",
-   "quote": "She gave it to him. He typed it into his phone, repeated it back to her once to confirm",
-   "detail_quote": "She gave it to him. He typed it into his phone, repeated it back to her once to confirm",
+   "quote": "She gave it to him.",
+   "detail_quote": "But I'd love to see you sometime. May I call you?",
    "support": [
-    "A139",
-    "B148",
-    "D47"
+    "A150",
+    "B134",
+    "C156",
+    "D68"
    ]
   },
   {
    "section": "REL",
    "ch": 5,
-   "text": "Randi urges Vee to date Pace.",
-   "quote": "You should go out with him.",
-   "detail_quote": "\\\"He was cute,\\\" she said. A beat. \\\"You should go out with him.\\",
+   "text": "Cassie says Pace looked at Randi like a great-aunt.",
+   "quote": "the way you'd look at somebody's great-aunt",
+   "detail_quote": "the way you'd look at somebody's great-aunt",
    "support": [
-    "A140",
-    "B149",
-    "C108",
-    "D48"
-   ]
-  },
-  {
-   "section": "REL",
-   "ch": 5,
-   "text": "Pace takes Vee for frozen yogurt.",
-   "quote": "By late afternoon she and Pace were standing under the neon",
-   "detail_quote": "By late afternoon she and Pace were standing under the neon in a too-bright shop",
-   "support": [
-    "A141",
-    "B151",
-    "C113",
-    "D49"
-   ]
-  },
-  {
-   "section": "KNOW",
-   "ch": 5,
-   "text": "Vee assumes Randi is texting some boy.",
-   "quote": "Some boy, Vee thought, amused, and looked back at her page.",
-   "detail_quote": "Some boy, Vee thought, amused, and looked back at her page.",
-   "support": [
-    "A142",
+    "A151",
     "B154"
    ]
   },
   {
-   "section": "KNOW",
+   "section": "STORY",
    "ch": 5,
-   "text": "Randi introduces herself to Pace as if they were strangers.",
-   "quote": "\\\"Randi,\\\" said Randi. One word.",
-   "detail_quote": "\\\"Randi,\\\" said Randi. One word.",
+   "text": "Randi urges Vee to go out with Pace.",
+   "quote": "He was cute,\" she said. A beat. \"You should go out with him.",
+   "detail_quote": "He was cute,\" she said. A beat. \"You should go out with him.",
    "support": [
-    "A143",
-    "D44"
+    "A152",
+    "B153",
+    "C158",
+    "D69"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 5,
+   "text": "Pace takes Vee for frozen yogurt.",
+   "quote": "she and Pace were standing under the neon",
+   "detail_quote": "By late afternoon she and Pace were standing under the neon in a too-bright shop",
+   "support": [
+    "A153",
+    "B157",
+    "C162",
+    "D71"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 5,
+   "text": "Vee borrows Randi's introduction bit.",
+   "quote": "She had watched Randi do it in the lecture hall, the practiced little swerve",
+   "detail_quote": "She had watched Randi do it in the lecture hall, the practiced little swerve",
+   "support": [
+    "A154",
+    "C145",
+    "D63"
    ]
   },
   {
    "section": "MOTIF",
    "ch": 5,
-   "text": "Vee hears the \"may\" in Pace's question.",
-   "quote": "She heard the *may.*",
-   "detail_quote": "But I'd love to see you sometime. May I call you?",
-   "support": [
-    "A144",
-    "C114",
-    "D47"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 5,
-   "text": "Vee usually hears her mother's voice limiting food.",
+   "text": "Vee hears her mother's voice about food.",
    "quote": "Usually she heard her mother before she'd finished, *that's plenty, that's enough now.*",
    "detail_quote": "Usually she heard her mother before she'd finished, *that's plenty, that's enough now.*",
    "support": [
-    "A146",
-    "C111",
-    "D50"
+    "A157",
+    "C172"
    ]
   },
   {
    "section": "STORY",
    "ch": 5,
-   "text": "Vee is stuck on a calculus integral at the place on Wilson.",
-   "quote": "I'm stuck on this integral I can't solve.",
-   "detail_quote": "Pardon me,\" he said. \"It sounds like you're having trouble with math. Can I help?",
+   "text": "Vee, Randi, and Cassie study at the place on Wilson.",
+   "quote": "Randi suggested they move to the place on Wilson",
+   "detail_quote": "Randi suggested they move to the place on Wilson",
    "support": [
-    "A148",
-    "B158",
-    "C96",
-    "D42"
+    "A158",
+    "C141"
    ]
   },
   {
    "section": "STORY",
    "ch": 5,
-   "text": "Cassie alerts Vee that a man is looking at her.",
+   "text": "Cassie points out the man looking at Vee.",
    "quote": "That cute guy in line is looking at you.",
-   "detail_quote": "\\\"That cute guy in line is looking at you.\\",
+   "detail_quote": "That cute guy in line is looking at you.",
    "support": [
-    "A149",
-    "B160",
-    "C98"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 5,
-   "text": "Pace offers to help with the math.",
-   "quote": "\\\"Pardon me,\\\" he said. \\\"It sounds like you're having trouble with math. Can I help?\\",
-   "detail_quote": "\\\"Pardon me,\\\" he said. \\\"It sounds like you're having trouble with math. Can I help?\\",
-   "support": [
-    "A150",
+    "A159",
     "B145",
-    "C99",
-    "D42"
+    "D61"
    ]
   },
   {
    "section": "STORY",
    "ch": 5,
-   "text": "Vee borrows Randi's name bit for herself.",
-   "quote": "She had watched Randi do it in the lecture hall, the practiced little swerve",
-   "detail_quote": "She had watched Randi do it in the lecture hall, the practiced little swerve",
+   "text": "Pace introduces himself.",
+   "quote": "I'm Pace,\" he said.",
+   "detail_quote": "It sounds like you're having trouble with math. Can I help?",
    "support": [
-    "A151",
-    "C100",
-    "D43"
+    "A160",
+    "B146",
+    "C144",
+    "D62"
    ]
   },
   {
    "section": "STORY",
    "ch": 5,
-   "text": "Pace identifies a substitution using Euler's formula.",
-   "quote": "You've done Euler's. e-to-the-i-x.",
-   "detail_quote": "\\\"You've done Euler's. *e*-to-the-*i*-*x*.\\",
+   "text": "Pace shows Vee how Euler's formula solves the integral.",
+   "quote": "You've done Euler's. *e*-to-the-*i*-*x*.",
+   "detail_quote": "It's for this.\" He touched the little cross.",
    "support": [
-    "A152",
-    "B163",
-    "C102",
-    "D45"
+    "A161",
+    "B148",
+    "C148",
+    "D65"
    ]
   },
   {
    "section": "STORY",
    "ch": 5,
-   "text": "Vee talks about a research project she wants to do.",
-   "quote": "She talked for what was probably four or five minutes about a research project she wanted to do",
+   "text": "Randi asks Pace about Bessel's correction.",
+   "quote": "Bessel's correction. It accounts for the fact that you've estimated the mean from the data",
+   "detail_quote": "Bessel's correction. It accounts for the fact that you've estimated the mean from the data",
+   "support": [
+    "A162",
+    "C151"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 5,
+   "text": "Pace listens to Vee describe her interest in economics.",
+   "quote": "He sat across from her and listened.",
    "detail_quote": "She talked for what was probably four or five minutes about a research project she wanted to do",
    "support": [
-    "A154",
-    "B165",
-    "C104",
-    "D46"
+    "A163",
+    "B150",
+    "C154",
+    "D66"
    ]
   },
   {
    "section": "STORY",
    "ch": 5,
    "text": "Pace leaves without his coffee.",
-   "quote": "and walked out of a coffee shop empty-handed",
+   "quote": "Did you notice what he left without? His coffee.",
    "detail_quote": "But I'd love to see you sometime. May I call you?",
    "support": [
-    "A155",
-    "B168",
-    "C105",
-    "D47"
+    "A164",
+    "C157",
+    "D68"
    ]
   },
   {
@@ -1707,371 +1900,233 @@
    "quote": "He'd been gone twenty minutes",
    "detail_quote": "He'd been gone twenty minutes and the table had gone back to its books",
    "support": [
-    "A156",
-    "B150",
-    "C107"
+    "A165",
+    "B135",
+    "C160",
+    "D70"
    ]
   },
   {
    "section": "STORY",
    "ch": 5,
-   "text": "Pace explains a system for stacking frozen yogurt.",
-   "quote": "Tart on the bottom holds up under the heavy ones.",
-   "detail_quote": "Tart on the bottom holds up under the heavy ones.",
+   "text": "Randi urges Vee to answer without waiting.",
+   "quote": "The rule's for boys you're not sure about.",
+   "detail_quote": "The rule's for boys you're not sure about.",
    "support": [
-    "A157",
-    "D49"
+    "A166",
+    "B156",
+    "C161",
+    "D70"
    ]
   },
   {
    "section": "STORY",
    "ch": 5,
-   "text": "Vee tells Pace his froyo outing is unusually kind.",
+   "text": "Vee overfills her froyo cup.",
+   "quote": "She built her cup without thinking, and it got away from her",
+   "detail_quote": "She built her cup without thinking, and it got away from her",
+   "support": [
+    "A167",
+    "B158",
+    "C164",
+    "D71"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 5,
+   "text": "Pace pays for both cups.",
+   "quote": "He weighed his own cup and paid for both before she'd found her wallet",
+   "detail_quote": "He weighed his own cup and paid for both before she'd found her wallet",
+   "support": [
+    "A168",
+    "C165"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 5,
+   "text": "Vee tells Pace that his kindness means a great deal to her.",
    "quote": "This is the nicest a person has been to me in a really long time.",
-   "detail_quote": "\\\"This is the nicest a person has been to me in a really long time. And it's froyo.\\",
+   "detail_quote": "This is the nicest a person has been to me in a really long time. And it's froyo.",
    "support": [
-    "A158",
-    "B173",
-    "C112",
-    "D51"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 5,
-   "text": "Pace approaches Vee at the coffee shop.",
-   "quote": "A man was crossing to their table.",
-   "detail_quote": "Pardon me,\" he said. \"It sounds like you're having trouble with math. Can I help?",
-   "support": [
-    "B144",
-    "C99",
-    "D42"
+    "A169",
+    "B159",
+    "C166"
    ]
   },
   {
    "section": "REL",
    "ch": 5,
-   "text": "Pace teaches Vee how to solve the challenge problem.",
-   "quote": "You already know every piece of this.",
-   "detail_quote": "You already know every piece of this.",
+   "text": "Their frozen-yogurt outing is their first date.",
+   "quote": "He wants to see you naked.",
+   "detail_quote": "By late afternoon she and Pace were standing under the neon",
    "support": [
-    "B146",
-    "D45"
+    "B136",
+    "C168"
    ]
   },
   {
    "section": "STORY",
    "ch": 5,
-   "text": "Pace pays for both frozen-yogurt cups.",
-   "quote": "paid for both before she'd found her wallet",
-   "detail_quote": "paid for both before she'd found her wallet",
-   "support": [
-    "B152",
-    "C110",
-    "D49"
-   ]
-  },
-  {
-   "section": "KNOW",
-   "ch": 5,
-   "text": "Vee does not know Pace approached as part of his plan with Randi.",
-   "quote": "Pardon me,\" he said. \"It sounds like you're having trouble with math.",
-   "detail_quote": "Pardon me,\" he said. \"It sounds like you're having trouble with math.",
-   "support": [
-    "B153",
-    "D52"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 5,
-   "text": "Pace gives Vee the pencil back when she can solve the problem.",
+   "text": "Pace returns the pencil so Vee can complete the solution herself.",
    "quote": "He set the pencil back in her hand.",
-   "detail_quote": "At the bottom sat a plain answer with no circle left in it.",
+   "detail_quote": "He set the pencil back in her hand.",
    "support": [
-    "B155",
-    "C103",
-    "D45"
+    "B140",
+    "C149",
+    "D65"
    ]
   },
   {
    "section": "STORY",
    "ch": 5,
-   "text": "Randi texts while Vee works.",
-   "quote": "Randi was texting — thumbs quick, eyes down",
-   "detail_quote": "Randi was texting — thumbs quick, eyes down",
+   "text": "Vee struggles with an optional calculus problem at a coffee shop.",
+   "quote": "It's just the challenge problem — nobody has to do it.",
+   "detail_quote": "It's just the challenge problem — nobody has to do it.",
    "support": [
-    "B159",
-    "C97"
+    "B143",
+    "C140",
+    "D60"
    ]
   },
   {
    "section": "STORY",
    "ch": 5,
-   "text": "Vee solves the problem after Pace's hint.",
+   "text": "Randi suggests Vee stop working on the problem.",
+   "quote": "So leave it.",
+   "detail_quote": "You finished the rest of the set. It's just the challenge problem",
+   "support": [
+    "B144",
+    "C142"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 5,
+   "text": "Vee completes the solution herself.",
    "quote": "At the bottom sat a plain answer with no circle left in it.",
    "detail_quote": "At the bottom sat a plain answer with no circle left in it.",
    "support": [
-    "B164",
-    "C103"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 5,
-   "text": "Vee builds a larger frozen-yogurt cup than usual.",
-   "quote": "too much, the cone of it leaning",
-   "detail_quote": "too much, the cone of it leaning",
-   "support": [
-    "B172",
-    "C111",
-    "D50"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 5,
-   "text": "Randi tells Vee not to make Pace wait.",
-   "quote": "Why would you do that?",
-   "detail_quote": "The rule's for boys you're not sure about.",
-   "support": [
-    "B170",
-    "C108",
-    "D48"
+    "B149",
+    "C150",
+    "D65"
    ]
   },
   {
    "section": "MOTIF",
    "ch": 5,
    "text": "Pace feeds Vee by buying frozen yogurt.",
-   "quote": "He weighed his own cup and paid for both",
-   "detail_quote": "Usually she heard her mother before she'd finished",
+   "quote": "paid for both before she'd found her wallet",
+   "detail_quote": "paid for both before she'd found her wallet",
    "support": [
-    "B157",
-    "C115"
-   ]
-  },
-  {
-   "section": "WHO",
-   "ch": 6,
-   "text": "Randi drives a car with the top down.",
-   "quote": "The top was down.",
-   "detail_quote": "The top was down.",
-   "support": [
-    "A161",
-    "B187"
+    "B142",
+    "C165"
    ]
   },
   {
    "section": "STORY",
-   "ch": 6,
-   "text": "Randi relives the bench scene during the drive.",
-   "quote": "she was facedown in the cradle again",
-   "detail_quote": "The grips. Her hands closed on them, and she was facedown in the cradle again",
+   "ch": 5,
+   "text": "Pace asks Vee what draws her to economics.",
+   "quote": "What's drawing you to it?",
+   "detail_quote": "He sat across from her and listened.",
    "support": [
-    "A174",
-    "B188",
-    "C118",
-    "D55"
+    "B150",
+    "C152",
+    "D66"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 5,
+   "text": "Pace reveals that he is finishing a math PhD.",
+   "quote": "Finishing a PhD.\" A pause. \"More or less.",
+   "detail_quote": "Did I just warn a math PhD that my calculus was hard?",
+   "support": [
+    "B151",
+    "C155",
+    "D67"
    ]
   },
   {
    "section": "MOTIF",
-   "ch": 6,
-   "text": "Randi remembers the bench while driving.",
-   "quote": "The grips. Her hands closed on them",
-   "detail_quote": "she was facedown in the cradle again",
+   "ch": 5,
+   "text": "Pace says \"may\".",
+   "quote": "She heard the *may.*",
+   "detail_quote": "Can I get your number?",
    "support": [
-    "B183",
-    "C132"
+    "C171",
+    "A156",
+    "B133"
    ]
   },
   {
    "section": "WHO",
    "ch": 6,
-   "text": "Vee has clear green eyes and peach skin.",
-   "quote": "Tall and lush, clear green eyes, the gold in their depths visible only on close inspection. Peach skin that loved to blush.",
-   "detail_quote": "Tall and lush, clear green eyes, the gold in their depths visible only on close inspection. Peach skin that loved to blush.",
+   "text": "Randi drives a convertible.",
+   "quote": "The top was down.",
+   "detail_quote": "The top was down.",
    "support": [
-    "A162",
-    "D56"
+    "A172",
+    "C174"
    ]
   },
   {
-   "section": "STORY",
+   "section": "WHO",
    "ch": 6,
-   "text": "Randi recalls Vee's hug and her undone top buttons.",
-   "quote": "That the top button had been undone, and the one under it, on a girl who buttoned to the throat.",
-   "detail_quote": "That the top button had been undone, and the one under it, on a girl who buttoned to the throat.",
+   "text": "Vee has clear green eyes with gold in them.",
+   "quote": "clear green eyes, the gold in their depths visible only on close inspection",
+   "detail_quote": "clear green eyes, the gold in their depths visible only on close inspection",
+   "support": [
+    "A173",
+    "C178"
+   ]
+  },
+  {
+   "section": "WHO",
+   "ch": 6,
+   "text": "Vee has freckles under her makeup.",
+   "quote": "under a base that hid them from the room and not from her",
+   "detail_quote": "under a base that hid them from the room and not from her",
+   "support": [
+    "A174",
+    "C178"
+   ]
+  },
+  {
+   "section": "WHO",
+   "ch": 6,
+   "text": "Pace's house is reached by gravel.",
+   "quote": "By the time the gravel came up under her tires she was wet",
+   "detail_quote": "By the time the gravel came up under her tires she was wet",
    "support": [
     "A175",
-    "C119",
-    "D56"
+    "C181"
    ]
   },
   {
    "section": "STORY",
    "ch": 6,
    "text": "Randi fantasizes about undressing Vee for Pace.",
-   "quote": "Held up in Randi's two hands and turned to him. *Here.*",
-   "detail_quote": "Held up in Randi's two hands and turned to him. *Here.*",
+   "quote": "Held up in Randi's two hands and turned to him.",
+   "detail_quote": "Vee in his bedroom with Randi behind her, the cardigan off her shoulders",
    "support": [
-    "A164",
-    "B190",
-    "C121"
+    "A178",
+    "B173",
+    "C180",
+    "D78"
    ]
   },
   {
    "section": "REL",
    "ch": 6,
-   "text": "Pace tells Randi about his date with Vee.",
-   "quote": "\\\"She built a cup,\\\" he said, \\\"like nobody had ever told her when to stop.\\",
-   "detail_quote": "\\\"She built a cup,\\\" he said, \\\"like nobody had ever told her when to stop.\\",
-   "support": [
-    "A165",
-    "B178",
-    "C124",
-    "D58"
-   ]
-  },
-  {
-   "section": "REL",
-   "ch": 6,
-   "text": "Randi says she already likes Vee.",
-   "quote": "\\\"I already do,\\\" Randi said, and it came out easy and bright",
-   "detail_quote": "\\\"I already do,\\\" Randi said, and it came out easy and bright",
-   "support": [
-    "A166",
-    "B180",
-    "D60"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 6,
-   "text": "Pace says Randi will like Vee.",
-   "quote": "You'll like her.",
-   "detail_quote": "I already do,\" Randi said",
-   "support": [
-    "B196",
-    "D60"
-   ]
-  },
-  {
-   "section": "KNOW",
-   "ch": 6,
-   "text": "Pace withholds Vee's private confession from Randi.",
-   "quote": "and did not hand it over. It was hers.",
-   "detail_quote": "the true thing she had asked him to pretend she hadn't — and did not hand it over. It was hers.",
-   "support": [
-    "A167",
-    "B179",
-    "C129",
-    "D59"
-   ]
-  },
-  {
-   "section": "KNOW",
-   "ch": 6,
-   "text": "Vee does not know that Pace reports her date to Randi.",
-   "quote": "\\\"Did she eat all of it?\\\" she said. \\\"All of it. She took her time.\\",
-   "detail_quote": "\\\"Did she eat all of it?\\\" she said. \\\"All of it. She took her time.\\",
-   "support": [
-    "A168",
-    "C130"
-   ]
-  },
-  {
-   "section": "MOTIF",
-   "ch": 6,
-   "text": "Randi locks the deadbolt on arrival.",
-   "quote": "She always locked it behind her, first thing, and he knew the sound of it now as he knew his own name",
-   "detail_quote": "She always locked it behind her, first thing, and he knew the sound of it now as he knew his own name",
-   "support": [
-    "A169",
-    "B185"
-   ]
-  },
-  {
-   "section": "MOTIF",
-   "ch": 6,
-   "text": "Steely Dan plays low in the front rooms.",
-   "quote": "The house was warm, as he kept it, and Steely Dan was going low in the front rooms.",
-   "detail_quote": "The house was warm, as he kept it, and Steely Dan was going low in the front rooms.",
-   "support": [
-    "A170",
-    "C131"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 6,
-   "text": "Randi straddles Pace and drinks the red wine he poured for her.",
-   "quote": "She put a knee to either side of his thighs and settled",
-   "detail_quote": "the same adjustment she made on the kitchen chair, finding where she wanted to be",
-   "support": [
-    "A171",
-    "C123",
-    "D57"
-   ]
-  },
-  {
-   "section": "MOTIF",
-   "ch": 6,
-   "text": "Randi remembers Pace saying \"There you are.\"",
-   "quote": "And then his voice, close, very soft. *There you are.*",
-   "detail_quote": "And then his voice, close, very soft. *There you are.*",
-   "support": [
-    "A172",
-    "B184"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 6,
-   "text": "Randi kisses Pace immediately after entering.",
-   "quote": "she was through the front room and into him before he was fully standing",
-   "detail_quote": "she was through the front room and into him before he was fully standing",
-   "support": [
-    "A176",
-    "B177",
-    "C122",
-    "D57"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 6,
-   "text": "Randi demands that Pace tell her about Vee.",
+   "text": "Randi demands details about Pace’s time with Vee.",
    "quote": "Tell me,\" she said.",
-   "detail_quote": "Tell me,\" she said.",
+   "detail_quote": "Tell me,\" she said again, against his mouth.",
    "support": [
-    "B192",
-    "D57"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 6,
-   "text": "Randi feeds Pace red wine mouth to mouth.",
-   "quote": "she came down and kissed him with it still in her mouth — dry, dark, the tannin catching",
-   "detail_quote": "she came down and kissed him with it still in her mouth — dry, dark, the tannin catching",
-   "support": [
-    "A177",
-    "B186",
-    "C123",
-    "D61"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 6,
-   "text": "Pace drinks none of the wine himself.",
-   "quote": "He had not had a drop of it. He could taste nothing else.",
-   "detail_quote": "He had not had a drop of it. He could taste nothing else.",
-   "support": [
-    "A181",
-    "D61"
+    "A179",
+    "B163",
+    "D79"
    ]
   },
   {
@@ -2079,82 +2134,316 @@
    "ch": 6,
    "text": "Pace says Vee is easy to listen to.",
    "quote": "She's easy to listen to.",
-   "detail_quote": "\\\"She's easy to listen to.\\\" Randi went quiet under his hands.",
+   "detail_quote": "She's easy to listen to.",
    "support": [
-    "A179",
-    "B195",
-    "C127"
+    "A180",
+    "B180",
+    "C187"
    ]
   },
   {
    "section": "STORY",
    "ch": 6,
-   "text": "Randi finishes the wine.",
+   "text": "Pace tells Randi she will like Vee.",
+   "quote": "She's fun,\" he said, into her hair. \"You'll like her.",
+   "detail_quote": "She's fun,\" he said, into her hair. \"You'll like her.",
+   "support": [
+    "A181",
+    "C189",
+    "D83"
+   ]
+  },
+  {
+   "section": "MOTIF",
+   "ch": 6,
+   "text": "Randi relives the bench while driving.",
+   "quote": "The grips. Her hands closed on them, and she was facedown in the cradle again",
+   "detail_quote": "The grips. Her hands closed on them, and she was facedown in the cradle again",
+   "support": [
+    "A182",
+    "B168",
+    "C175",
+    "D77"
+   ]
+  },
+  {
+   "section": "MOTIF",
+   "ch": 6,
+   "text": "Randi relives \"there you are.\"",
+   "quote": "And then his voice, close, very soft.",
+   "detail_quote": "And then his voice, close, very soft.",
+   "support": [
+    "A183",
+    "C176"
+   ]
+  },
+  {
+   "section": "MOTIF",
+   "ch": 6,
+   "text": "Randi locks the deadbolt at Pace's.",
+   "quote": "She always locked it behind her, first thing",
+   "detail_quote": "The deadbolt went over before he had got up off the couch.",
+   "support": [
+    "A184",
+    "B169",
+    "D75"
+   ]
+  },
+  {
+   "section": "MOTIF",
+   "ch": 6,
+   "text": "Steely Dan plays at Pace's.",
+   "quote": "The house was warm, as he kept it, and Steely Dan was going low in the front rooms.",
+   "detail_quote": "The house was warm, as he kept it, and Steely Dan was going low in the front rooms.",
+   "support": [
+    "A185",
+    "B170",
+    "C193"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 6,
+   "text": "Randi straddles Pace on the couch.",
+   "quote": "She put a knee to either side of his thighs",
+   "detail_quote": "she came down and kissed him with it still in her mouth",
+   "support": [
+    "A186",
+    "B175",
+    "C185",
+    "D80"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 6,
+   "text": "Randi drives to Pace's house with the top down.",
+   "quote": "Now and then the wind got in over the glass and tossed the ponytail",
+   "detail_quote": "Now and then the wind got in over the glass and tossed the ponytail",
+   "support": [
+    "A188",
+    "B172",
+    "C174",
+    "D77"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 6,
+   "text": "Randi remembers Vee's hug and the open buttons.",
+   "quote": "That the top button had been undone, and the one under it, on a girl who buttoned to the throat.",
+   "detail_quote": "That the top button had been undone, and the one under it, on a girl who buttoned to the throat.",
+   "support": [
+    "A189",
+    "C177"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 6,
+   "text": "Randi kisses Pace as soon as she arrives.",
+   "quote": "There was no hello in it.",
+   "detail_quote": "There was no hello in it.",
+   "support": [
+    "A190",
+    "B174",
+    "C183",
+    "D79"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 6,
+   "text": "Randi drinks the wine Pace poured for her.",
+   "quote": "She reached past his shoulder for the glass.",
+   "detail_quote": "one glass on the low table, red, poured and left to open while he waited for her",
+   "support": [
+    "A191",
+    "B176",
+    "C184"
+   ]
+  },
+  {
+   "section": "MOTIF",
+   "ch": 6,
+   "text": "Randi feeds Pace wine from her mouth.",
+   "quote": "she came down and kissed him with it still in her mouth",
+   "detail_quote": "Everything he was going to have of it he was going to have like this.",
+   "support": [
+    "A192",
+    "B171",
+    "C195",
+    "D76"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 6,
+   "text": "Pace tells Randi that Vee built her froyo cup without stopping.",
+   "quote": "She built a cup,\" he said, \"like nobody had ever told her when to stop.",
+   "detail_quote": "She built a cup,\" he said, \"like nobody had ever told her when to stop.",
+   "support": [
+    "A193",
+    "B178",
+    "C186",
+    "D81"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 6,
+   "text": "Randi finishes the wine in one swallow.",
    "quote": "finished the glass in one long swallow",
    "detail_quote": "and got up off him, and held out her hand",
    "support": [
-    "A180",
-    "B197",
-    "C128"
+    "A194",
+    "B181",
+    "C190",
+    "D84"
+   ]
+  },
+  {
+   "section": "REL",
+   "ch": 6,
+   "text": "Randi drives to Pace’s house after his outing with Vee.",
+   "quote": "By the time the gravel came up under her tires",
+   "detail_quote": "By the time the gravel came up under her tires",
+   "support": [
+    "B162",
+    "C174"
+   ]
+  },
+  {
+   "section": "KNOW",
+   "ch": 6,
+   "text": "Pace withholds Vee’s vulnerable confession from Randi.",
+   "quote": "and did not hand it over. It was hers.",
+   "detail_quote": "and did not hand it over. It was hers.",
+   "support": [
+    "B164",
+    "C192",
+    "D74"
    ]
   },
   {
    "section": "STORY",
    "ch": 6,
-   "text": "Pace tells Randi that Vee built a large frozen-yogurt cup.",
-   "quote": "She built a cup",
-   "detail_quote": "All of it. She took her time.",
+   "text": "Randi asks whether Vee ate all of it.",
+   "quote": "Did she eat all of it?",
+   "detail_quote": "Did she eat all of it?\" she said.",
    "support": [
-    "B193",
-    "C125"
+    "B179",
+    "D82"
    ]
   },
   {
    "section": "STORY",
    "ch": 6,
-   "text": "Randi recalls seeing Vee in statistics class.",
-   "quote": "In the stats room she had come in at the back",
-   "detail_quote": "In the stats room she had come in at the back",
+   "text": "Randi tells Pace she already likes Vee.",
+   "quote": "I already do,\" Randi said",
+   "detail_quote": "I already do,\" Randi said",
    "support": [
-    "B189",
-    "D55"
+    "B182",
+    "C190",
+    "D84"
    ]
   },
   {
-   "section": "STORY",
+   "section": "MOTIF",
    "ch": 6,
-   "text": "Randi drives to Pace's house wanting details about Vee.",
-   "quote": "She had it ready for him.",
-   "detail_quote": "She had it ready for him.",
+   "text": "Randi's smile arranges.",
+   "quote": "The flat of her hands stopped in his hair. Her smile arranged.",
+   "detail_quote": "The flat of her hands stopped in his hair. Her smile arranged.",
    "support": [
-    "B176",
-    "C120",
-    "D55"
+    "A187",
+    "C188"
    ]
   },
   {
    "section": "WHO",
    "ch": 7,
-   "text": "Cassie wears a plain navy swimsuit.",
-   "quote": "The suit was navy and plain and older than their friendship",
-   "detail_quote": "The suit was navy and plain and older than their friendship",
+   "text": "Cassie has a boxy frame.",
+   "quote": "she'd sooner put her boxy frame in a t-shirt and cut-offs",
+   "detail_quote": "she'd sooner put her boxy frame in a t-shirt and cut-offs",
    "support": [
-    "A183",
-    "C135",
-    "D63"
+    "A196",
+    "B184",
+    "C199"
+   ]
+  },
+  {
+   "section": "WHO",
+   "ch": 7,
+   "text": "Cassie has a boxy frame and a plain navy swimsuit.",
+   "quote": "she'd sooner put her boxy frame in a t-shirt and cut-offs",
+   "detail_quote": "she'd sooner put her boxy frame in a t-shirt and cut-offs",
+   "support": [
+    "A196",
+    "C198"
    ]
   },
   {
    "section": "WHO",
    "ch": 7,
    "text": "Vee did synchronized swimming at sixteen.",
-   "quote": "the one she'd worn at sixteen, for synchronized swimming, when there'd been less of her to fill it",
+   "quote": "the one she'd worn at sixteen, for synchronized swimming",
    "detail_quote": "the one she'd worn at sixteen, for synchronized swimming, when there'd been less of her to fill it",
    "support": [
-    "A184",
-    "B201",
-    "C134",
-    "D63"
+    "A197",
+    "B185",
+    "C197",
+    "D86"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 7,
+   "text": "Vee and Cassie go to the rec pool.",
+   "quote": "The rec pool made you wear a real suit",
+   "detail_quote": "Cassie banged her locker shut and they headed out",
+   "support": [
+    "A206",
+    "B186",
+    "C200",
+    "D88"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 7,
+   "text": "Men in the bleachers heckle Vee.",
+   "quote": "You won't need floaties with *those*!",
+   "detail_quote": "You won't need floaties with *those*!",
+   "support": [
+    "A207",
+    "B194",
+    "C201",
+    "D88"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 7,
+   "text": "Cassie privately insults the men for Vee.",
+   "quote": "They will never know the love of a woman.",
+   "detail_quote": "Tossers.\" A beat. \"They will never know the love of a woman.",
+   "support": [
+    "A200",
+    "B195",
+    "C202",
+    "D89"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 7,
+   "text": "Cassie quietly insults the hecklers and makes Vee laugh.",
+   "quote": "They will never know the love of a woman.",
+   "detail_quote": "And Vee laughed — more than the joke had earned",
+   "support": [
+    "B187",
+    "C202",
+    "D89"
    ]
   },
   {
@@ -2164,107 +2453,72 @@
    "quote": "Saturday, he'd said — would she have dinner with him.",
    "detail_quote": "Saturday, he'd said — would she have dinner with him.",
    "support": [
-    "A187",
-    "B205"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 7,
-   "text": "Pace asks Vee to dinner Saturday and tells her not to answer that night.",
-   "quote": "\\\"Don't answer tonight.\\",
-   "detail_quote": "\\\"Don't answer tonight.\\",
-   "support": [
-    "A187",
-    "C143",
-    "D67"
+    "A202",
+    "B188",
+    "C210",
+    "D92"
    ]
   },
   {
    "section": "REL",
    "ch": 7,
-   "text": "Cassie defends Vee against the catcallers.",
-   "quote": "\\\"Tossers.\\\" A beat. \\\"They will never know the love of a woman.\\",
-   "detail_quote": "\\\"Tossers.\\\" A beat. \\\"They will never know the love of a woman.\\",
+   "text": "Pace tells Vee not to answer his invitation that night.",
+   "quote": "Don't answer tonight.",
+   "detail_quote": "when he said, \"Don't answer tonight.",
    "support": [
-    "A188",
-    "B203",
-    "D64"
+    "A202",
+    "B189",
+    "C210",
+    "D92"
    ]
   },
   {
    "section": "STORY",
    "ch": 7,
-   "text": "Cassie privately insults the hecklers.",
-   "quote": "They will never know the love of a woman.",
-   "detail_quote": "They will never know the love of a woman.",
+   "text": "Vee remembers Pace asking her to dinner.",
+   "quote": "would she have dinner with him",
+   "detail_quote": "would she have dinner with him",
    "support": [
-    "B212",
-    "D64"
+    "B201",
+    "C210",
+    "D92"
+   ]
+  },
+  {
+   "section": "MOTIF",
+   "ch": 7,
+   "text": "Water gives Vee relief from being watched.",
+   "quote": "Nobody up there could see her.",
+   "detail_quote": "Nobody up there could see her. Nobody down here wanted anything.",
+   "support": [
+    "A203",
+    "B190",
+    "C204"
    ]
   },
   {
    "section": "STORY",
    "ch": 7,
-   "text": "Vee wonders what Pace does with his hands besides math.",
-   "quote": "At the coffee shop she'd wondered what he did with them, besides math.",
-   "detail_quote": "At the coffee shop she'd wondered what he did with them, besides math.",
+   "text": "Cassie splashes Vee into a water fight.",
+   "quote": "a low sheet of water leaping the whole gap to break light over Vee's head",
+   "detail_quote": "outrage out of all proportion to the actual amount of water, which was the point",
    "support": [
-    "A189",
-    "C145",
-    "D68"
+    "A201",
+    "B191",
+    "C207",
+    "D91"
    ]
   },
   {
    "section": "STORY",
    "ch": 7,
-   "text": "Vee and Cassie go to the rec pool.",
-   "quote": "The rec pool made you wear a real suit",
-   "detail_quote": "The rec pool made you wear a real suit",
+   "text": "Cassie splashes Vee from the shallow water.",
+   "quote": "drive them forward, fast",
+   "detail_quote": "outrage out of all proportion to the actual amount of water, which was the point",
    "support": [
-    "A190",
-    "B210",
-    "C136",
-    "D63"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 7,
-   "text": "Men in the bleachers catcall Vee.",
-   "quote": "\\\"You won't need floaties with *those*!\\",
-   "detail_quote": "They will never know the love of a woman.",
-   "support": [
-    "A191",
-    "B211",
-    "C137",
-    "D64"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 7,
-   "text": "Vee submerges herself in the deep water.",
-   "quote": "She crossed it, let her feet lose the floor",
-   "detail_quote": "Something in her chest that had stood at attention all afternoon quietly sat down.",
-   "support": [
-    "A192",
-    "B213",
-    "C139",
-    "D65"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 7,
-   "text": "Cassie splashes Vee.",
-   "quote": "a low sheet of water leaping the whole gap",
-   "detail_quote": "You can't grieve and fight your best friend for a mouthful of pool at the same time",
-   "support": [
-    "A193",
-    "B215",
-    "C140",
-    "D66"
+    "B198",
+    "C207",
+    "D91"
    ]
   },
   {
@@ -2272,156 +2526,148 @@
    "ch": 7,
    "text": "Vee splashes Cassie back.",
    "quote": "both arms under it and give it back for real",
-   "detail_quote": "You can't grieve and fight your best friend for a mouthful of pool at the same time",
+   "detail_quote": "outrage out of all proportion to the actual amount of water, which was the point",
    "support": [
-    "B216",
-    "C141",
-    "D66"
+    "B199",
+    "C208",
+    "D91"
    ]
   },
   {
    "section": "STORY",
    "ch": 7,
-   "text": "Cassie draws Vee out of sadness with a water fight.",
-   "quote": "a low sheet of water leaping the whole gap",
-   "detail_quote": "You can't grieve and fight your best friend for a mouthful of pool at the same time",
+   "text": "Vee dives into the deep end and stays under.",
+   "quote": "She crossed it, let her feet lose the floor, took the breath she'd taken ten thousand times, and went under.",
+   "detail_quote": "She crossed it, let her feet lose the floor, took the breath she'd taken ten thousand times, and went under.",
    "support": [
-    "B204",
-    "C140",
-    "D66"
+    "A208",
+    "B197",
+    "C203",
+    "D90"
    ]
   },
   {
    "section": "STORY",
    "ch": 7,
-   "text": "Vee showers alone after Cassie leaves.",
-   "quote": "Vee took the end shower, the one with real pressure",
-   "detail_quote": "Vee took the end shower, the one with real pressure",
+   "text": "Vee swims beneath the surface into quiet.",
+   "quote": "The room switched off.",
+   "detail_quote": "Nobody up there could see her. Nobody down here wanted anything.",
    "support": [
-    "A194",
-    "B217",
-    "C142"
+    "B196",
+    "C204",
+    "D90"
    ]
   },
   {
    "section": "STORY",
    "ch": 7,
-   "text": "Vee decides Pace is not gorgeous but odd.",
-   "quote": "Odd. He was odd. She liked it more than she'd have admitted to anybody",
+   "text": "Vee grieves underwater.",
+   "quote": "in the quiet and the old uncomplicated belonging, and grieved, a little",
+   "detail_quote": "in the quiet and the old uncomplicated belonging, and grieved, a little",
+   "support": [
+    "A209",
+    "C206",
+    "D90"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 7,
+   "text": "Cassie leaves first while Vee showers.",
+   "quote": "Meet you back,\" she said, hair dripping down the back of her shirt, and went",
+   "detail_quote": "Meet you back,\" she said, hair dripping down the back of her shirt, and went",
+   "support": [
+    "A210",
+    "B200",
+    "C209"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 7,
+   "text": "Vee considers Pace odd.",
+   "quote": "Odd. He was odd.",
    "detail_quote": "Odd. He was odd. She liked it more than she'd have admitted to anybody",
    "support": [
-    "A195",
-    "C144",
-    "D68"
+    "A211",
+    "B202",
+    "C211",
+    "D93"
    ]
   },
   {
    "section": "STORY",
    "ch": 7,
-   "text": "At a crosswalk, Vee opens Pace's text thread.",
-   "quote": "At the crosswalk she took her phone out and opened the thread",
-   "detail_quote": "At the crosswalk she took her phone out and opened the thread",
+   "text": "Vee wonders what Pace does with his hands.",
+   "quote": "At the coffee shop she'd wondered what he did with them, besides math.",
+   "detail_quote": "At the coffee shop she'd wondered what he did with them, besides math.",
    "support": [
-    "A196",
-    "B220",
-    "C146"
+    "A205",
+    "B203",
+    "C212",
+    "D93"
    ]
   },
   {
    "section": "STORY",
    "ch": 7,
-   "text": "Vee leaves her reply unsent while the signal cycles.",
+   "text": "Vee holds her phone over Pace's text at a crosswalk.",
    "quote": "her thumb hung over the keys while the light went to WALK, and back",
-   "detail_quote": "her thumb hung over the keys while the light went to WALK, and back",
+   "detail_quote": "her thumb hung over the keys while the light went to WALK, and back.",
    "support": [
-    "B221",
-    "C146"
+    "A212",
+    "B192",
+    "C213",
+    "D94"
    ]
   },
   {
    "section": "WHO",
    "ch": 8,
-   "text": "Christine works at the Middle Eastern restaurant.",
-   "quote": "the woman who came around the counter to seat them was older",
-   "detail_quote": "Christine fed me twice what I ordered and wouldn't put it on the bill.",
+   "text": "Christine runs the restaurant and knows Pace.",
+   "quote": "he said \"Christine\" like a name he was glad to get to say",
+   "detail_quote": "he said \"Christine\" like a name he was glad to get to say",
    "support": [
-    "A198",
-    "B223",
-    "C150",
-    "D75"
+    "A215",
+    "B206",
+    "C228"
    ]
   },
   {
    "section": "STORY",
    "ch": 8,
-   "text": "Christine greets Pace as someone she knows.",
-   "quote": "she knew him — something in her eased at who'd walked in",
-   "detail_quote": "he said \\\"Christine\\\" like a name he was glad to get to say.",
+   "text": "Pace has been in town four years.",
+   "quote": "Four years he'd been in town.",
+   "detail_quote": "Four years he'd been in town.",
    "support": [
-    "B247",
-    "C150"
+    "A216",
+    "C235",
+    "D105"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 8,
+   "text": "Pace writes six hours a day.",
+   "quote": "He wrote six hours a day and then stopped, because after six it was no good.",
+   "detail_quote": "He wrote six hours a day and then stopped, because after six it was no good.",
+   "support": [
+    "A217",
+    "C235",
+    "D105"
    ]
   },
   {
    "section": "WHO",
    "ch": 8,
    "text": "Pace is a competitive powerlifter.",
-   "quote": "\\\"Before that, I lift.\\\" A beat. \\\"I'm a powerlifter. I compete.\\",
-   "detail_quote": "\\\"Before that, I lift.\\\" A beat. \\\"I'm a powerlifter. I compete.\\",
-   "support": [
-    "A199",
-    "B224",
-    "C153",
-    "D76"
-   ]
-  },
-  {
-   "section": "WHO",
-   "ch": 8,
-   "text": "Pace's best competition finish is third.",
-   "quote": "\\\"Badly. Best I've ever done is third.\\",
-   "detail_quote": "\\\"Badly. Best I've ever done is third.\\",
-   "support": [
-    "A200",
-    "B225",
-    "C153"
-   ]
-  },
-  {
-   "section": "WHO",
-   "ch": 8,
-   "text": "Pace has lived in town four years.",
-   "quote": "Four years he'd been in town.",
-   "detail_quote": "Four years he'd been in town.",
-   "support": [
-    "A201",
-    "B226",
-    "C151",
-    "D76"
-   ]
-  },
-  {
-   "section": "WHO",
-   "ch": 8,
-   "text": "Pace writes six hours a day.",
-   "quote": "He wrote six hours a day and then stopped, because after six it was no good.",
-   "detail_quote": "He wrote six hours a day and then stopped, because after six it was no good.",
-   "support": [
-    "A202",
-    "B252",
-    "C152",
-    "D76"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 8,
-   "text": "Pace tells Vee he competes in powerlifting.",
    "quote": "I'm a powerlifter. I compete.",
-   "detail_quote": "I'm a powerlifter. I compete.",
+   "detail_quote": "I'm a powerlifter. I compete.\" Something wry came up at the corner of his mouth. \"Badly. Best I've ever done is third.",
    "support": [
-    "B253",
-    "D76"
+    "A218",
+    "B207",
+    "C236",
+    "D105"
    ]
   },
   {
@@ -2431,128 +2677,158 @@
    "quote": "she said Carole King before she could think of anything cooler",
    "detail_quote": "she said Carole King before she could think of anything cooler",
    "support": [
-    "A203",
-    "C159"
+    "A220",
+    "C226"
    ]
   },
   {
    "section": "REL",
    "ch": 8,
-   "text": "Vee accepts Pace's dinner invitation.",
+   "text": "Vee accepts Pace’s dinner invitation.",
    "quote": "I'd love to.",
-   "detail_quote": "I'll meet you in your lobby at seven.",
+   "detail_quote": "What she sent was the shortest one.",
    "support": [
-    "A205",
-    "B227",
-    "C154",
-    "D71"
+    "A221",
+    "B209",
+    "C218",
+    "D99"
    ]
   },
   {
    "section": "STORY",
    "ch": 8,
-   "text": "Vee texts Pace that she would love to have dinner.",
-   "quote": "I'd love to.",
-   "detail_quote": "I'll meet you in your lobby at seven.",
+   "text": "Cassie calls Pace a man.",
+   "quote": "That's not a boy,\" she said. \"That's a man.",
+   "detail_quote": "That's not a boy,\" she said. \"That's a man.",
    "support": [
-    "B242",
-    "D71"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 8,
-   "text": "Cassie calls Pace a man, not a boy.",
-   "quote": "\\\"That's not a boy,\\\" she said. \\\"That's a man.\\",
-   "detail_quote": "\\\"That's not a boy,\\\" she said. \\\"That's a man.\\",
-   "support": [
-    "A206",
-    "B244",
-    "C156",
-    "D72"
+    "A222",
+    "B222",
+    "C222",
+    "D101"
    ]
   },
   {
    "section": "REL",
    "ch": 8,
    "text": "Vee lets Pace order for her.",
-   "quote": "\\\"May I choose?\\",
-   "detail_quote": "Yes,\" she said. \"Please.",
-   "support": [
-    "A207",
-    "B231",
-    "D74"
-   ]
-  },
-  {
-   "section": "REL",
-   "ch": 8,
-   "text": "Pace asks permission to choose Vee's meal.",
    "quote": "May I choose?",
-   "detail_quote": "May I choose?",
+   "detail_quote": "the relief of handing the choice across the table went through her",
    "support": [
-    "B230",
-    "C162"
+    "A223",
+    "B212",
+    "C230",
+    "D103"
    ]
   },
   {
    "section": "REL",
    "ch": 8,
-   "text": "Vee and Pace share their first kiss after dinner.",
-   "quote": "This time he met her all the way.",
-   "detail_quote": "\\\"But,\\\" she said, and let the thread go, and closed the distance he'd already given up, \\\"I'm making an exception.\\",
+   "text": "Pace holds Vee's hand after dinner.",
+   "quote": "He held out his hand to her. No ceremony in it, and no hurry. She took it.",
+   "detail_quote": "He held out his hand to her. No ceremony in it, and no hurry. She took it.",
    "support": [
-    "A208",
-    "C171",
-    "D79"
+    "A224",
+    "B214",
+    "C238",
+    "D107"
    ]
   },
   {
    "section": "STORY",
    "ch": 8,
-   "text": "Pace waits in Vee's dormitory lobby.",
-   "quote": "he was already there, standing",
-   "detail_quote": "*I'll meet you in your lobby at seven.*",
+   "text": "Vee says she does not kiss a man she has known a couple of days.",
+   "quote": "I don't kiss a man I've known a couple of days,\" she said.",
+   "detail_quote": "I don't kiss a man I've known a couple of days,\" she said.",
    "support": [
-    "A211",
-    "B245",
-    "D73"
+    "A225",
+    "B234",
+    "C239",
+    "D108"
+   ]
+  },
+  {
+   "section": "REL",
+   "ch": 8,
+   "text": "Vee kisses Pace first.",
+   "quote": "She kissed him.",
+   "detail_quote": "She kissed him.",
+   "support": [
+    "A226",
+    "B213",
+    "C242",
+    "D95"
    ]
   },
   {
    "section": "STORY",
    "ch": 8,
-   "text": "Pace arranges to meet Vee in her lobby at seven.",
+   "text": "Vee chooses a longer second kiss.",
+   "quote": "Then she leaned in and took it.",
+   "detail_quote": "This time he met her all the way.",
+   "support": [
+    "A227",
+    "B240",
+    "C243"
+   ]
+  },
+  {
+   "section": "MOTIF",
+   "ch": 8,
+   "text": "Pace eats with his right hand only.",
+   "quote": "always the right, never the other, some consistent rule he kept",
+   "detail_quote": "always the right, never the other, some consistent rule he kept",
+   "support": [
+    "A228",
+    "D98"
+   ]
+  },
+  {
+   "section": "MOTIF",
+   "ch": 8,
+   "text": "Vee forgets to watch herself eat.",
+   "quote": "She wasn't watching herself eat, as some part of her almost always was",
+   "detail_quote": "She wasn't watching herself eat, as some part of her almost always was",
+   "support": [
+    "A229",
+    "B218",
+    "C232",
+    "D104"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 8,
+   "text": "Pace meets Vee in her dorm lobby at seven.",
    "quote": "I'll meet you in your lobby at seven.",
-   "detail_quote": "I'll meet you in your lobby at seven.",
+   "detail_quote": "a stretch she'd somehow never turned down in two years of living a ten-minute walk away",
    "support": [
-    "B228",
-    "C155",
-    "D71"
+    "A230",
+    "B210",
+    "D102"
    ]
   },
   {
    "section": "STORY",
    "ch": 8,
-   "text": "Pace walks Vee to a nearby restaurant.",
-   "quote": "The place was close enough to walk to",
-   "detail_quote": "off a split block a few streets back from campus",
+   "text": "Vee spent the afternoon choosing a dress with Cassie and borrowed shoes.",
+   "quote": "the shoes borrowed off a girl down the hall because nothing of Vee's was right",
+   "detail_quote": "the shoes borrowed off a girl down the hall because nothing of Vee's was right",
    "support": [
-    "A213",
-    "B246",
-    "C158",
-    "D73"
+    "A231",
+    "C227"
    ]
   },
   {
    "section": "STORY",
    "ch": 8,
-   "text": "Vee has not eaten since breakfast.",
-   "quote": "She hadn't eaten since breakfast.",
-   "detail_quote": "She hadn't eaten since breakfast.",
+   "text": "They walk to a small Middle Eastern restaurant.",
+   "quote": "Inside it was small, eight or nine tables and half of them full",
+   "detail_quote": "a stretch she'd somehow never turned down in two years of living a ten-minute walk away",
    "support": [
-    "A214",
-    "C160"
+    "A233",
+    "B224",
+    "C224",
+    "D102"
    ]
   },
   {
@@ -2560,550 +2836,511 @@
    "ch": 8,
    "text": "Pace orders baba ghanoush and tabbouleh.",
    "quote": "*Baba ghanoush.* *Tabbouleh.*",
-   "detail_quote": "*Baba ghanoush.* *Tabbouleh.*",
+   "detail_quote": "She wasn't watching herself eat",
    "support": [
-    "A215",
-    "D74"
+    "A234",
+    "B228",
+    "C232"
    ]
   },
   {
    "section": "STORY",
    "ch": 8,
-   "text": "Vee eats without watching herself.",
-   "quote": "She wasn't watching herself eat, as some part of her almost always was",
-   "detail_quote": "She wasn't watching herself eat, as some part of her almost always was",
+   "text": "Vee had not eaten since breakfast.",
+   "quote": "She hadn't eaten since breakfast.",
+   "detail_quote": "She hadn't eaten since breakfast.",
    "support": [
-    "A216",
-    "B240",
-    "C163",
-    "D74"
+    "A235",
+    "C227"
    ]
   },
   {
    "section": "STORY",
    "ch": 8,
-   "text": "Vee stops watching herself eat.",
-   "quote": "She wasn't watching herself eat",
-   "detail_quote": "she stopped doing any of the things she normally did",
+   "text": "Mint tea ends the meal.",
+   "quote": "It came in glasses, not cups",
+   "detail_quote": "the mint went all the way down clean and woke her up by degrees",
    "support": [
-    "B251",
-    "C173"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 8,
-   "text": "Vee drinks mint tea at the end of dinner.",
-   "quote": "The smell reached her first — mint",
-   "detail_quote": "small ones, set into little cages of worked brass with a handle off the side",
-   "support": [
-    "A217",
-    "B254",
-    "C165"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 8,
-   "text": "Pace holds Vee's hand after dinner.",
-   "quote": "He held out his hand to her.",
-   "detail_quote": "He held out his hand to her. No ceremony in it, and no hurry. She took it.",
-   "support": [
-    "A218",
+    "A236",
     "B232",
-    "C166"
+    "C237",
+    "D106"
    ]
   },
   {
    "section": "STORY",
    "ch": 8,
-   "text": "Pace offers Vee his hand outside.",
-   "quote": "He held out his hand to her.",
-   "detail_quote": "He held out his hand to her.",
+   "text": "Pace walks Vee back across campus and stops under a tree.",
+   "quote": "Somewhere past the quad a tree had dropped its shadow across the path in the moonlight",
+   "detail_quote": "Somewhere past the quad a tree had dropped its shadow across the path in the moonlight",
    "support": [
-    "B256",
-    "C166"
+    "A237",
+    "D95"
    ]
   },
   {
    "section": "STORY",
    "ch": 8,
-   "text": "Vee says she doesn't kiss men she's known a couple of days.",
-   "quote": "\\\"I don't kiss a man I've known a couple of days,\\\" she said.",
-   "detail_quote": "\\\"I don't kiss a man I've known a couple of days,\\\" she said.",
+   "text": "Pace asks permission to choose Vee’s meal.",
+   "quote": "May I choose?",
+   "detail_quote": "the relief of handing the choice across the table went through her",
    "support": [
-    "A219",
-    "B233",
-    "C167",
-    "D78"
+    "B211",
+    "C230",
+    "D103"
+   ]
+  },
+  {
+   "section": "KNOW",
+   "ch": 8,
+   "text": "Cassie knows Vee has a Saturday dinner date with Pace.",
+   "quote": "Saturday. We're getting dinner.",
+   "detail_quote": "Saturday. We're getting dinner.",
+   "support": [
+    "B215",
+    "C220"
    ]
   },
   {
    "section": "STORY",
    "ch": 8,
-   "text": "Vee initially refuses to kiss Pace.",
-   "quote": "I don't kiss a man I've known a couple of days",
-   "detail_quote": "I don't kiss a man I've known a couple of days",
+   "text": "Vee knows Pace deliberately gave her time before answering his invitation.",
+   "quote": "He just left it with me. Like it could keep.",
+   "detail_quote": "He just left it with me. Like it could keep.",
    "support": [
-    "B257",
-    "C167"
+    "B216",
+    "C221",
+    "D101"
    ]
   },
   {
-   "section": "REL",
+   "section": "STORY",
    "ch": 8,
-   "text": "Pace accepts Vee's refusal without arguing.",
+   "text": "Pace answers that he will meet her in her lobby at seven",
+   "quote": "I'll meet you in your lobby at seven.",
+   "detail_quote": "His came back before she'd set the phone down.",
+   "support": [
+    "B221",
+    "C219",
+    "D100"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 8,
+   "text": "Vee admits she cannot understand most of the menu.",
+   "quote": "After that it's just — beautiful nonsense.",
+   "detail_quote": "After that it's just — beautiful nonsense. I have no map.",
+   "support": [
+    "B226",
+    "C229",
+    "D103"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 8,
+   "text": "Pace tells Vee about his powerlifting.",
+   "quote": "I'm a powerlifter. I compete.",
+   "detail_quote": "I'm a powerlifter. I compete.",
+   "support": [
+    "B230",
+    "C236",
+    "D105"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 8,
+   "text": "Pace accepts Vee’s rule without argument.",
    "quote": "He didn't argue.",
    "detail_quote": "He didn't argue.",
    "support": [
-    "B234",
-    "C168"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 8,
-   "text": "Pace accepts Vee's refusal without argument.",
-   "quote": "He didn't argue.",
-   "detail_quote": "started them gently back along the path",
-   "support": [
-    "B258",
-    "C168"
+    "B235",
+    "C240"
    ]
   },
   {
    "section": "STORY",
    "ch": 8,
    "text": "Vee stops Pace from walking away.",
-   "quote": "The hand he was holding stayed too",
-   "detail_quote": "The hand he was holding stayed too",
-   "support": [
-    "B259",
-    "C169"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 8,
-   "text": "Vee kisses Pace.",
-   "quote": "She kissed him.",
-   "detail_quote": "This time he met her all the way.",
-   "support": [
-    "A220",
-    "B260",
-    "C170",
-    "D78"
-   ]
-  },
-  {
-   "section": "REL",
-   "ch": 8,
-   "text": "Vee initiates her first kiss with Pace.",
-   "quote": "She kissed him.",
-   "detail_quote": "She kissed him.",
+   "quote": "Her feet stayed where they were.",
+   "detail_quote": "Her feet stayed where they were.",
    "support": [
     "B236",
-    "C170",
-    "D79"
+    "C241"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 8,
+   "text": "Vee declares that she is making an exception.",
+   "quote": "I'm making an exception.",
+   "detail_quote": "I'm making an exception.",
+   "support": [
+    "B237",
+    "C241"
    ]
   },
   {
    "section": "REL",
    "ch": 8,
-   "text": "Vee initiates a second kiss with Pace.",
-   "quote": "Then she leaned in and took it.",
-   "detail_quote": "Then she leaned in and took it.",
+   "text": "Randi holds Vee’s hand in front of Brooke.",
+   "quote": "her fingers cool and a little damp from the iced cup",
+   "detail_quote": "her fingers cool and a little damp from the iced cup",
    "support": [
-    "B237",
-    "C170"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 8,
-   "text": "Vee chooses a deeper second kiss.",
-   "quote": "This time he met her all the way.",
-   "detail_quote": "This time he met her all the way.",
-   "support": [
-    "B262",
-    "C170"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 8,
-   "text": "Pace leaves the depth of the kiss to Vee's choice.",
-   "quote": "He wasn't going to take it any further than she had.",
-   "detail_quote": "He wasn't going to take it any further than she had.",
-   "support": [
-    "B261",
-    "C172"
+    "B245",
+    "C245"
    ]
   },
   {
    "section": "MOTIF",
    "ch": 8,
-   "text": "Pace always eats with his right hand.",
-   "quote": "It was the right hand again, a pattern now",
-   "detail_quote": "It was the right hand again, a pattern now",
+   "text": "Pace's phrase may I, first with the number and again at the menu",
+   "quote": "May I choose?",
+   "detail_quote": "Three words, and the relief of handing the choice",
    "support": [
-    "A210",
-    "D77"
+    "C247",
+    "D97"
    ]
   },
   {
-   "section": "STORY",
+   "section": "MOTIF",
    "ch": 8,
-   "text": "Pace explains that Christine once overfed him without charging him.",
-   "quote": "Christine fed me twice what I ordered and wouldn't put it on the bill.",
-   "detail_quote": "Christine fed me twice what I ordered and wouldn't put it on the bill.",
+   "text": "Pace feeds Vee by choosing a meal she cannot read from the menu.",
+   "quote": "She looked at what she'd agreed to without knowing",
+   "detail_quote": "the relief of handing the choice across the table went through her",
    "support": [
-    "C164",
-    "D75"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 8,
-   "text": "Pace arrives showered, shaved, and carefully dressed in maintained clothes.",
-   "quote": "Nothing new, nothing bought to impress her",
-   "detail_quote": "Nothing new, nothing bought to impress her",
-   "support": [
-    "C157",
-    "D73"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 8,
-   "text": "Vee admits she cannot read most of the menu.",
-   "quote": "After that it's just — beautiful nonsense. I have no map.",
-   "detail_quote": "After that it's just — beautiful nonsense. I have no map.",
-   "support": [
-    "B248",
-    "C161"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 8,
-   "text": "Vee eats unfamiliar Middle Eastern dishes.",
-   "quote": "the soft promises turned solid",
-   "detail_quote": "She wasn't watching herself eat",
-   "support": [
-    "B250",
-    "C163"
-   ]
-  },
-  {
-   "section": "REL",
-   "ch": 9,
-   "text": "Vee tells Cassie she kissed Pace.",
-   "quote": "\\\"And I didn't go.\\\" Vee looked up. \\\"Cass. I stopped. I made *him* stop. And I kissed him.\\",
-   "detail_quote": "\\\"And I didn't go.\\\" Vee looked up. \\\"Cass. I stopped. I made *him* stop. And I kissed him.\\",
-   "support": [
-    "A228",
-    "B264",
-    "C175",
-    "D82"
-   ]
-  },
-  {
-   "section": "REL",
-   "ch": 9,
-   "text": "Vee accepts Pace's hiking invitation.",
-   "quote": "I said yes.",
-   "detail_quote": "Oh — and he asked me hiking.",
-   "support": [
-    "A229",
-    "B267",
-    "C180",
-    "D83"
+    "B217",
+    "C246"
    ]
   },
   {
    "section": "STORY",
    "ch": 9,
-   "text": "Pace lives west of town off route 614.",
+   "text": "Pace lives west of town off six-fourteen.",
    "quote": "He lives out west of town, off six-fourteen, past where it goes to gravel.",
    "detail_quote": "He lives out west of town, off six-fourteen, past where it goes to gravel.",
    "support": [
-    "A222",
-    "B289",
-    "D84"
+    "A239",
+    "B247",
+    "C257",
+    "D115"
    ]
   },
   {
    "section": "STORY",
    "ch": 9,
-   "text": "Cassie asks whether Pace gave Vee alcohol.",
-   "quote": "How much did he give you to drink?",
-   "detail_quote": "\\\"How much did he give you to drink?\\",
-   "support": [
-    "A241",
-    "B265",
-    "C177"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 9,
-   "text": "Vee spins around the room from excitement.",
-   "quote": "she spun, once, quick, arms going up",
-   "detail_quote": "she came down into the bean bag chair in a heap, breathless, laughing at herself",
+   "text": "Cassie has practice and a team.",
+   "quote": "Cassie had the team and the lab and a dozen things Vee was no part of",
+   "detail_quote": "Cassie had the team and the lab and a dozen things Vee was no part of",
    "support": [
     "A242",
-    "B286",
-    "C179",
-    "D82"
+    "B261",
+    "D116"
    ]
   },
   {
    "section": "STORY",
    "ch": 9,
-   "text": "Six days later, Randi takes Vee to the Smoothie Bird after stats.",
-   "quote": "The Smoothie Bird sat on its corner with the windows full of orange.",
-   "detail_quote": "The Smoothie Bird sat on its corner with the windows full of orange.",
+   "text": "Cassie leaves class while Vee remains with Randi.",
+   "quote": "Cassie went up the aisle and was gone",
+   "detail_quote": "Cassie went up the aisle and was gone",
+   "support": [
+    "B246",
+    "C260",
+    "D116"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 9,
+   "text": "Randi orders a beet, wheatgrass, and egg white smoothie.",
+   "quote": "beet and wheatgrass and egg white and oat milk, blended down with ice",
+   "detail_quote": "beet and wheatgrass and egg white and oat milk, blended down with ice",
+   "support": [
+    "A243",
+    "C264",
+    "D118"
+   ]
+  },
+  {
+   "section": "WHO",
+   "ch": 9,
+   "text": "Brooke is Randi's sorority president.",
+   "quote": "That was Brooke,\" Randi said, as if Vee had asked. \"Our president.",
+   "detail_quote": "That was Brooke,\" Randi said, as if Vee had asked. \"Our president.",
    "support": [
     "A244",
-    "B290",
-    "D85"
+    "C280"
+   ]
+  },
+  {
+   "section": "KNOW",
+   "ch": 9,
+   "text": "Vee has not seen Pace's house.",
+   "quote": "I haven't been out there yet. To the house.",
+   "detail_quote": "I haven't been out there yet. To the house.",
+   "support": [
+    "A246",
+    "C258"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 9,
+   "text": "Cassie asks whether Pace is rich.",
+   "quote": "Is he rich?\" Cassie said. \"Rich people hike. Poor people walk.",
+   "detail_quote": "Is he rich?\" Cassie said. \"Rich people hike. Poor people walk.",
+   "support": [
+    "A260",
+    "C258"
+   ]
+  },
+  {
+   "section": "KNOW",
+   "ch": 9,
+   "text": "Vee does not know about the sorority's Thursday chapter.",
+   "quote": "the fact of a Thursday Vee knew nothing about",
+   "detail_quote": "the fact of a Thursday Vee knew nothing about",
+   "support": [
+    "A248",
+    "D123"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 9,
+   "text": "Brooke says the sorority missed Randi on Thursday.",
+   "quote": "We missed you Thursday,",
+   "detail_quote": "We missed you Thursday,\" Brooke said to Randi",
+   "support": [
+    "C275",
+    "D123"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 9,
+   "text": "Vee tells Cassie she kissed Pace on purpose.",
+   "quote": "I did it because I wanted to and I did it on purpose.",
+   "detail_quote": "I did it because I wanted to and I did it on purpose.",
+   "support": [
+    "A249",
+    "B257",
+    "C253",
+    "D113"
    ]
   },
   {
    "section": "REL",
    "ch": 9,
-   "text": "Vee tells Randi that she kissed Pace.",
-   "quote": "I kissed him.",
-   "detail_quote": "\\\"I kissed him.\\\" It came out flat and proud.",
+   "text": "Pace asks Vee hiking.",
+   "quote": "And he asked me hiking. After, walking back.",
+   "detail_quote": "And he asked me hiking. After, walking back.",
    "support": [
-    "A230",
-    "B273",
-    "C190"
+    "A250",
+    "B243",
+    "C255",
+    "D114"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 9,
+   "text": "Randi asks Vee for a full report on Pace.",
+   "quote": "Okay, I need a full report and I need it now.",
+   "detail_quote": "Okay, I need a full report and I need it now.",
+   "support": [
+    "A252",
+    "B260",
+    "C260",
+    "D116"
    ]
   },
   {
    "section": "REL",
    "ch": 9,
    "text": "Randi calls Vee her dear friend in front of Brooke.",
-   "quote": "\\\"Vee's my dear friend,\\\" Randi said.",
-   "detail_quote": "her fingers cool and a little damp from the iced cup",
+   "quote": "Vee's my dear friend,\" Randi said.",
+   "detail_quote": "No one had chosen her out loud like that in a long time.",
    "support": [
-    "A231",
-    "B274",
-    "C198",
-    "D90"
-   ]
-  },
-  {
-   "section": "REL",
-   "ch": 9,
-   "text": "Randi holds Vee's hand in front of Brooke.",
-   "quote": "She had taken Vee's hand somewhere in the saying of it",
-   "detail_quote": "She had taken Vee's hand somewhere in the saying of it",
-   "support": [
-    "A232",
-    "B275",
-    "D90"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 9,
-   "text": "Brooke is Randi's sorority president.",
-   "quote": "That was Brooke,\" Randi said",
-   "detail_quote": "\\\"That was Brooke,\\\" Randi said, as if Vee had asked. \\\"Our president.\\",
-   "support": [
-    "A251",
-    "B276"
+    "A253",
+    "B244",
+    "C277",
+    "D124"
    ]
   },
   {
    "section": "MOTIF",
    "ch": 9,
-   "text": "Vee repeats Pace's \"May I choose?\" to Randi.",
-   "quote": "and then he said, 'May I choose?'",
-   "detail_quote": "and then he said, 'May I choose?'",
+   "text": "Randi publicly names Vee as dear.",
+   "quote": "Vee's my dear friend",
+   "detail_quote": "her fingers cool and a little damp from the iced cup",
    "support": [
-    "A237",
-    "B281"
+    "B252",
+    "C283",
+    "D112"
+   ]
+  },
+  {
+   "section": "MOTIF",
+   "ch": 9,
+   "text": "Vee wears the cardigan in a room of bare arms.",
+   "quote": "in a room of bare arms and cropped quarter-zips it covered her like an apology",
+   "detail_quote": "in a room of bare arms and cropped quarter-zips it covered her like an apology",
+   "support": [
+    "A256",
+    "C287",
+    "D111"
+   ]
+  },
+  {
+   "section": "MOTIF",
+   "ch": 9,
+   "text": "Vee sits at a high window table.",
+   "quote": "Vee climbed onto one and understood at once that she had been set up on a shelf.",
+   "detail_quote": "Vee climbed onto one and understood at once that she had been set up on a shelf.",
+   "support": [
+    "A257",
+    "C286"
    ]
   },
   {
    "section": "STORY",
    "ch": 9,
-   "text": "Randi tells Vee a false story about a Friday date.",
-   "quote": "Friday. A date. Tall, dreamy, dressed like money",
-   "detail_quote": "and he drives us half an hour out to this little candlelit French place",
-   "support": [
-    "A245",
-    "B293",
-    "C187",
-    "D86"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 9,
-   "text": "Randi sexualizes Vee's planned hike.",
-   "quote": "let your mountain man ravish you against a tree",
+   "text": "Randi's word \"ravish.\"",
+   "quote": "Hair down, no bra, let your mountain man ravish you against a tree.",
    "detail_quote": "Hair down, no bra, let your mountain man ravish you against a tree.",
    "support": [
-    "A246",
-    "B297",
-    "C192"
+    "A258",
+    "B267",
+    "C271",
+    "D122"
    ]
   },
   {
    "section": "STORY",
    "ch": 9,
-   "text": "Vee says Pace would ask before ravishing her.",
-   "quote": "\\\"He'd ask, though,\\\" she said, quieter",
-   "detail_quote": "\\\"He'd ask, though,\\\" she said, quieter",
-   "support": [
-    "A247",
-    "B298",
-    "C193"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 9,
-   "text": "Brooke greets Randi at the Smoothie Bird.",
-   "quote": "\\\"We missed you Thursday,\\\" Brooke said to Randi",
-   "detail_quote": "\\\"We missed you Thursday,\\\" Brooke said to Randi",
-   "support": [
-    "A249",
-    "B299",
-    "D89"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 9,
-   "text": "Brooke proposes a future dinner.",
-   "quote": "We should all get dinner sometime",
-   "detail_quote": "\\\"We should all get dinner sometime,\\\" she said",
-   "support": [
-    "A250",
-    "B302",
-    "C196"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 9,
-   "text": "Randi hugs Vee on the sidewalk.",
-   "quote": "Randi pulled her in with both arms",
-   "detail_quote": "\\\"Bye, babe,\\\" Randi said, and held her a second by the arms",
-   "support": [
-    "A252",
-    "B303"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 9,
-   "text": "Vee knows nothing of Randi's Thursday chapter meeting.",
-   "quote": "it set down on the table the fact of a Thursday Vee knew nothing about",
-   "detail_quote": "it set down on the table the fact of a Thursday Vee knew nothing about",
-   "support": [
-    "A234",
-    "C194",
-    "D89"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 9,
-   "text": "Vee tells Cassie about the date in their dorm room.",
-   "quote": "She'd been talking, really, since the door",
-   "detail_quote": "Vee had come in out of the night still warm from the evening",
-   "support": [
-    "A240",
-    "B284",
-    "C175"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 9,
-   "text": "Vee tells Cassie that she initiated the kiss.",
-   "quote": "I made him stop. And I kissed him.",
-   "detail_quote": "I pulled him back and I did it. Me.",
-   "support": [
-    "B285",
-    "C176"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 9,
-   "text": "Vee tells Cassie about the planned hike.",
-   "quote": "I'm going hiking. Me.",
-   "detail_quote": "I'm going hiking. Me.",
-   "support": [
-    "B287",
-    "C180"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 9,
-   "text": "Vee tells Cassie where Pace lives.",
-   "quote": "He lives out west of town, off six-fourteen",
-   "detail_quote": "He lives out west of town, off six-fourteen",
+   "text": "Vee says Pace would ask first.",
+   "quote": "Before he ravished me.",
+   "detail_quote": "Before he ravished me.",
    "support": [
     "B268",
-    "C181",
-    "D84"
+    "C273",
+    "D122"
    ]
   },
   {
    "section": "STORY",
    "ch": 9,
-   "text": "Cassie asks for Pace's name in case Vee disappears.",
-   "quote": "What's his name, so I know what to tell the state troopers",
-   "detail_quote": "What's his name, so I know what to tell the state troopers",
+   "text": "Vee spins once in happiness.",
+   "quote": "she spun, once, quick",
+   "detail_quote": "and she spun, once, quick, arms going up, hair going everywhere",
    "support": [
-    "B288",
-    "D84"
-   ]
-  },
-  {
-   "section": "REL",
-   "ch": 9,
-   "text": "Vee excludes Cassie from the smoothie outing.",
-   "quote": "it isn't really her place, the smoothie one",
-   "detail_quote": "it isn't really her place, the smoothie one",
-   "support": [
-    "B271",
-    "C184"
+    "A259",
+    "B258",
+    "C254",
+    "D114"
    ]
   },
   {
    "section": "STORY",
    "ch": 9,
-   "text": "Vee and Randi go to the Smoothie Bird.",
+   "text": "Vee tells Cassie about dinner with Pace.",
+   "quote": "She'd been talking, really, since the door",
+   "detail_quote": "and she spun, once, quick, arms going up, hair going everywhere",
+   "support": [
+    "A259",
+    "B254",
+    "C250",
+    "D113"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 9,
+   "text": "Vee goes to the Smoothie Bird with Randi.",
    "quote": "The Smoothie Bird sat on its corner",
    "detail_quote": "The Smoothie Bird sat on its corner with the windows full of orange.",
    "support": [
-    "A244",
-    "B292",
-    "C185",
-    "D85"
+    "A261",
+    "B262"
    ]
   },
   {
    "section": "STORY",
    "ch": 9,
-   "text": "Vee tells Randi about Pace choosing the meal.",
-   "quote": "May I choose?",
+   "text": "Vee orders oat milk because Randi is there.",
+   "quote": "felt faintly that she had said the oat milk because Randi was standing right there",
+   "detail_quote": "felt faintly that she had said the oat milk because Randi was standing right there",
+   "support": [
+    "A262",
+    "C265",
+    "D118"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 9,
+   "text": "Randi tells Vee about a supposedly bad date.",
+   "quote": "My love life is a disaster.",
+   "detail_quote": "And then he talked. About himself. For the entire night.",
+   "support": [
+    "A263",
+    "B263",
+    "C267",
+    "D119"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 9,
+   "text": "Vee describes Pace asking permission to choose her meal.",
+   "quote": "and then he said, 'May I choose?'",
+   "detail_quote": "You let him choose for you.\" Randi said it slowly, holding it up to the light.",
+   "support": [
+    "A264",
+    "B264",
+    "C268",
+    "D120"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 9,
+   "text": "Vee says she kissed Pace because of him.",
+   "quote": "…Yeah,\" she said. \"Because of him.",
    "detail_quote": "Because you couldn't not. Because of him.",
    "support": [
-    "C188",
-    "B294",
-    "D87"
+    "A265",
+    "C270",
+    "D121"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 9,
+   "text": "Brooke and a taller woman stop at the table.",
+   "quote": "Two of them, threading between the tables.",
+   "detail_quote": "We missed you Thursday,\" Brooke said to Randi",
+   "support": [
+    "A268",
+    "B269",
+    "C274",
+    "D123"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 9,
+   "text": "Brooke suggests dinner sometime and leaves.",
+   "quote": "We should all get dinner sometime,\" she said, which was lovely, and meant nothing",
+   "detail_quote": "We should all get dinner sometime,\" she said, which was lovely, and meant nothing",
+   "support": [
+    "A269",
+    "B273",
+    "C278"
    ]
   },
   {
@@ -3113,54 +3350,281 @@
    "quote": "She felt picked. She carried it the whole way home.",
    "detail_quote": "She felt picked. She carried it the whole way home.",
    "support": [
-    "B304",
-    "C197",
-    "D91"
+    "A270",
+    "B275",
+    "C281",
+    "D125"
    ]
   },
   {
    "section": "STORY",
    "ch": 9,
-   "text": "Randi publicly calls Vee her dear friend.",
-   "quote": "Vee's my dear friend",
-   "detail_quote": "Vee's my dear friend,\" Randi said.",
+   "text": "Randi hugs Vee goodbye on the sidewalk.",
+   "quote": "Randi pulled her in with both arms",
+   "detail_quote": "She felt picked. She carried it the whole way home.",
    "support": [
-    "B301",
-    "C195",
-    "D90"
+    "B274",
+    "D125"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 9,
+   "text": "Vee tells Cassie she stopped Pace from walking away.",
+   "quote": "I stopped. I made him stop.",
+   "detail_quote": "He was already walking away and I pulled him back and I did it.",
+   "support": [
+    "B255",
+    "C251",
+    "D113"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 9,
+   "text": "Cassie asks how much Pace gave Vee to drink.",
+   "quote": "How much did he give you to drink?",
+   "detail_quote": "How much did he give you to drink?",
+   "support": [
+    "B256",
+    "C252"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 9,
+   "text": "Vee tells Randi she stopped monitoring herself during dinner.",
+   "quote": "I wasn't watching myself the way I always am.",
+   "detail_quote": "The whole night went soft. I stopped keeping track of myself.",
+   "support": [
+    "B265",
+    "D120"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 9,
+   "text": "Vee tells Randi that she kissed Pace after knowing him for two days.",
+   "quote": "Two days I'd known him.",
+   "detail_quote": "Two days I'd known him.",
+   "support": [
+    "B266",
+    "C269"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 9,
+   "text": "Vee identifies herself only as Randi’s statistics classmate.",
+   "quote": "We have stats together.",
+   "detail_quote": "We have stats together.",
+   "support": [
+    "B271",
+    "C276"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 9,
+   "text": "Cassie jokes about needing Pace's name for the state troopers.",
+   "quote": "so I know what to tell the state troopers when you go missing",
+   "detail_quote": "He lives out west of town, off six-fourteen, past where it goes to gravel.",
+   "support": [
+    "C256",
+    "D115"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 9,
+   "text": "Vee says Cassie would not enjoy the smoothie shop because it is not her kind of place.",
+   "quote": "And it isn't really her place, the smoothie one.",
+   "detail_quote": "And it isn't really her place, the smoothie one.",
+   "support": [
+    "C261",
+    "D117"
+   ]
+  },
+  {
+   "section": "WHO",
+   "ch": 10,
+   "text": "Pace's blue synthetic hiking shirt",
+   "quote": "His shirt was bright blue.",
+   "detail_quote": "His shirt was bright blue. Synthetic, fitted close",
+   "support": [
+    "A272",
+    "C294",
+    "D129"
+   ]
+  },
+  {
+   "section": "WHO",
+   "ch": 10,
+   "text": "Vee is being inducted into an honor society.",
+   "quote": "The honor society, the one with the certificate and the dinner",
+   "detail_quote": "the grades were the grades, and Intermediate Micro had thinned the major",
+   "support": [
+    "A276",
+    "B278",
+    "C336"
+   ]
+  },
+  {
+   "section": "WHO",
+   "ch": 10,
+   "text": "Vee's mother will come to the induction and her father will not.",
+   "quote": "her mother yes and her father no for work",
+   "detail_quote": "her mother yes and her father no for work",
+   "support": [
+    "A277",
+    "C309"
+   ]
+  },
+  {
+   "section": "WHO",
+   "ch": 10,
+   "text": "Vee owns one black dress for formal dinners.",
+   "quote": "There's a black dress in the back of my closet.",
+   "detail_quote": "There's a black dress in the back of my closet.",
+   "support": [
+    "A278",
+    "C311"
    ]
   },
   {
    "section": "REL",
-   "ch": 9,
-   "text": "Randi asks Vee for a full report about Pace.",
-   "quote": "I need a full report and I need it now.",
-   "detail_quote": "I need a full report and I need it now.",
+   "ch": 10,
+   "text": "Pace treats Vee's blister.",
+   "quote": "He took a kit from the pack, opened it on his knee, cut a square of moleskin",
+   "detail_quote": "He took a kit from the pack, opened it on his knee, cut a square of moleskin",
    "support": [
-    "B270",
-    "D85"
+    "A280",
+    "B280",
+    "D135"
    ]
   },
   {
    "section": "STORY",
-   "ch": 9,
-   "text": "Vee admits she liked surrendering the choice.",
-   "quote": "Not having to be in charge of everything for once.",
-   "detail_quote": "Not having to be in charge of everything for once.",
+   "ch": 10,
+   "text": "Vee describes a russet silk dress she cannot afford.",
+   "quote": "It was silk. Russet",
+   "detail_quote": "I saw a dress.\" She was holding a cherry and she looked at it instead of him.",
    "support": [
-    "C189",
-    "D87"
+    "A282",
+    "B307",
+    "C310"
    ]
   },
   {
-   "section": "KNOW",
-   "ch": 9,
-   "text": "Randi asks if Pace's name is Paul.",
-   "quote": "Randi snapped her fingers twice, reaching after it and not catching it. \\\"Paul?\\",
-   "detail_quote": "Randi snapped her fingers twice, reaching after it and not catching it. \\\"Paul?\\",
+   "section": "REL",
+   "ch": 10,
+   "text": "Pace gives Vee his only dry shirt.",
+   "quote": "His only dry shirt.",
+   "detail_quote": "He opened his door and got out.",
    "support": [
-    "B279",
-    "A235"
+    "A283",
+    "B281",
+    "C316",
+    "D142"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 10,
+   "text": "Vee calls Pace back into the truck.",
+   "quote": "She lifted a hand off the bench and crooked a finger at him.",
+   "detail_quote": "She lifted a hand off the bench and crooked a finger at him.",
+   "support": [
+    "A284",
+    "B315",
+    "C319",
+    "D143"
+   ]
+  },
+  {
+   "section": "REL",
+   "ch": 10,
+   "text": "Vee undresses in front of Pace by choice.",
+   "quote": "Then her hands went to the top button of her shirt.",
+   "detail_quote": "The shirt came open the whole way and her hands went up to her shoulders and pushed it back.",
+   "support": [
+    "A285",
+    "B282",
+    "C320"
+   ]
+  },
+  {
+   "section": "REL",
+   "ch": 10,
+   "text": "Pace looks at Vee but does not touch her.",
+   "quote": "He didn't lean in. He didn't lift a hand.",
+   "detail_quote": "It was on the seat between them and she reached to bring it to her mouth",
+   "support": [
+    "A286",
+    "B283",
+    "C321",
+    "D144"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 10,
+   "text": "Vee presses Pace’s hand against her warm belly.",
+   "quote": "She brought his hand in against her belly",
+   "detail_quote": "She brought his hand in against her belly, under the flannel",
+   "support": [
+    "A287",
+    "B320",
+    "C324"
+   ]
+  },
+  {
+   "section": "REL",
+   "ch": 10,
+   "text": "Vee keeps Pace's flannel.",
+   "quote": "I kept the shirt. I didn't ask. He didn't ask for it back.",
+   "detail_quote": "I kept the shirt. I didn't ask. He didn't ask for it back.",
+   "support": [
+    "A288",
+    "B284",
+    "C333",
+    "D127"
+   ]
+  },
+  {
+   "section": "MOTIF",
+   "ch": 10,
+   "text": "Randi's word \"ravish\" returns on the trail.",
+   "quote": "And Randi's word came up the trail behind her. *Ravish.*",
+   "detail_quote": "And Randi's word came up the trail behind her. *Ravish.*",
+   "support": [
+    "A289",
+    "C295"
+   ]
+  },
+  {
+   "section": "MOTIF",
+   "ch": 10,
+   "text": "Vee's mother's voice says floozie.",
+   "quote": "The voice said *floozie* in her mother's exact word",
+   "detail_quote": "The voice said *floozie* in her mother's exact word",
+   "support": [
+    "A290",
+    "C340",
+    "D131"
+   ]
+  },
+  {
+   "section": "MOTIF",
+   "ch": 10,
+   "text": "Leave no trace with the cherry pits.",
+   "quote": "We take nothing and leave nothing,\" he said.",
+   "detail_quote": "We take nothing and leave nothing,\" he said.",
+   "support": [
+    "A291",
+    "B285",
+    "C306",
+    "D130"
    ]
   },
   {
@@ -3170,485 +3634,367 @@
    "quote": "Meg's boots, a half-size big",
    "detail_quote": "Meg's boots, a half-size big, stiff at the ankle where her foot didn't fill them",
    "support": [
-    "A269",
-    "B306",
-    "C206",
-    "D95"
+    "A294",
+    "B277",
+    "C292",
+    "D133"
    ]
   },
   {
    "section": "STORY",
    "ch": 10,
-   "text": "Pace wears a bright blue fitted shirt on the hike.",
-   "quote": "His shirt was bright blue. Synthetic, fitted close",
-   "detail_quote": "His shirt was bright blue. Synthetic, fitted close",
-   "support": [
-    "A270",
-    "C208",
-    "D96"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 10,
-   "text": "Pace sets a hiking speed suited to Vee.",
+   "text": "Pace sets a slow pace up the trail.",
    "quote": "He walked at the speed of her not knowing how.",
-   "detail_quote": "He walked at the speed of her not knowing how.",
+   "detail_quote": "the pace he set was slower than she'd braced for",
    "support": [
-    "B307",
-    "C207",
-    "D96"
+    "A295",
+    "B279",
+    "C293",
+    "D134"
    ]
   },
   {
    "section": "STORY",
    "ch": 10,
-   "text": "Vee's borrowed right boot rubs her heel.",
-   "quote": "The right one. It's rubbing.",
-   "detail_quote": "The right one. It's rubbing.",
+   "text": "Vee reaches the summit.",
+   "quote": "The trees ended all at once and the world fell open",
+   "detail_quote": "in the valley lay a lake holding the silver sky in it flat as a poured thing",
    "support": [
-    "B330",
-    "C209",
-    "D97"
+    "A296",
+    "B299",
+    "C300",
+    "D136"
    ]
   },
   {
    "section": "STORY",
    "ch": 10,
-   "text": "Pace applies moleskin to Vee's heel.",
-   "quote": "cut a square of moleskin, pressed it to her heel",
-   "detail_quote": "cut a square of moleskin, pressed it to her heel with his thumb",
-   "support": [
-    "A271",
-    "B331",
-    "C210",
-    "D97"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 10,
-   "text": "Pace relaces the boot to improve its fit.",
-   "quote": "He laced it different — tight near the ankle, loose across the top",
-   "detail_quote": "He laced it different — tight near the ankle, loose across the top",
-   "support": [
-    "B332",
-    "C210",
-    "D97"
-   ]
-  },
-  {
-   "section": "REL",
-   "ch": 10,
-   "text": "Pace removes Vee's boot to treat her heel.",
-   "quote": "He had the boot unlaced.",
-   "detail_quote": "Hot spot. We can fix that.",
-   "support": [
-    "B308",
-    "D97"
-   ]
-  },
-  {
-   "section": "REL",
-   "ch": 10,
-   "text": "Pace apologizes for not asking about Vee's boots.",
-   "quote": "I'm sorry. I didn't think to ask about the boots.",
-   "detail_quote": "I'm sorry. I didn't think to ask about the boots.",
-   "support": [
-    "B309",
-    "C211"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 10,
-   "text": "Vee arrives at a steep mountain trail with Pace.",
-   "quote": "The trail came out of the gravel lot and went straight up into the trees",
-   "detail_quote": "The trail came out of the gravel lot and went straight up into the trees",
-   "support": [
-    "B328",
-    "D95"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 10,
-   "text": "Vee steps onto the trail despite her fear.",
-   "quote": "She stepped onto the trail.",
-   "detail_quote": "She stepped onto the trail.",
-   "support": [
-    "B329",
-    "C205"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 10,
-   "text": "Vee sees a lake surrounded by autumn ridges.",
-   "quote": "in the valley lay a lake holding the silver sky",
-   "detail_quote": "and in the valley lay a lake holding the silver sky in it flat as a poured thing",
-   "support": [
-    "A272",
-    "B334",
-    "C212",
-    "D98"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 10,
-   "text": "Pace watches Vee react to the summit view.",
+   "text": "Pace watches Vee instead of the view.",
    "quote": "not at the valley, at her face in front of the valley",
-   "detail_quote": "and in the valley lay a lake holding the silver sky in it flat as a poured thing",
+   "detail_quote": "not at the valley, at her face in front of the valley",
    "support": [
-    "B335",
-    "C213",
-    "D98"
+    "A297",
+    "B300",
+    "C301",
+    "D137"
    ]
   },
   {
    "section": "STORY",
    "ch": 10,
-   "text": "Pace gives Vee a sandwich made that morning.",
-   "quote": "Made them this morning",
-   "detail_quote": "Lettuce against the bread. Keeps the wet from going through.",
-   "support": [
-    "B336",
-    "C214",
-    "D99"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 10,
-   "text": "Pace serves rye sandwiches with horseradish.",
-   "quote": "\\\"It's the horseradish. It does that.\\",
-   "detail_quote": "the heat of it bloomed all the way up into her sinuses",
-   "support": [
-    "A273",
-    "B337",
-    "D99"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 10,
-   "text": "Vee shares Pace's water bottle.",
-   "quote": "she handed it back and he drank from it where her mouth had been",
-   "detail_quote": "she handed it back and he drank from it where her mouth had been",
-   "support": [
-    "B338",
-    "D99"
-   ]
-  },
-  {
-   "section": "MOTIF",
-   "ch": 10,
-   "text": "Pace feeds Vee a sandwich he made.",
+   "text": "Pace gives Vee a homemade sandwich.",
    "quote": "He pulled sandwiches from the pack",
-   "detail_quote": "The hike had made her hungry first.",
+   "detail_quote": "It's the horseradish. It does that.",
    "support": [
-    "B323",
-    "C234"
+    "A298",
+    "B301",
+    "C302",
+    "D138"
    ]
   },
   {
    "section": "STORY",
    "ch": 10,
-   "text": "Pace picks up Vee's spat cherry pit.",
-   "quote": "\\\"We take nothing and leave nothing,\\\" he said. Gentle.",
-   "detail_quote": "\\\"We take nothing and leave nothing,\\\" he said. Gentle.",
+   "text": "Vee spits a cherry pit onto the rock.",
+   "quote": "She spit the pit.",
+   "detail_quote": "He picked the pit up between two fingers, smoothed a square of wax paper open on the rock",
    "support": [
-    "A274",
-    "B340"
+    "A299",
+    "C305",
+    "D139",
+    "B303"
    ]
   },
   {
    "section": "STORY",
    "ch": 10,
-   "text": "Pace teaches Vee to leave no waste on the mountain.",
-   "quote": "We take nothing and leave nothing",
-   "detail_quote": "We take nothing and leave nothing,\" he said.",
+   "text": "Pace retrieves the discarded pit.",
+   "quote": "He picked the pit up between two fingers",
+   "detail_quote": "He picked the pit up between two fingers",
    "support": [
-    "B311",
-    "C215",
-    "D100"
-   ]
-  },
-  {
-   "section": "WHO",
-   "ch": 10,
-   "text": "Vee is to be inducted into an honor society.",
-   "quote": "The honor society, the one with the certificate and the dinner",
-   "detail_quote": "The honor society, the one with the certificate and the dinner",
-   "support": [
-    "A257",
-    "C203"
+    "B304",
+    "C307"
    ]
   },
   {
    "section": "STORY",
    "ch": 10,
-   "text": "Vee tells Pace about her honor-society induction.",
-   "quote": "She told him about the induction.",
-   "detail_quote": "That sounds like a beautiful dress.",
-   "support": [
-    "B342",
-    "C216",
-    "D101"
-   ]
-  },
-  {
-   "section": "WHO",
-   "ch": 10,
-   "text": "Vee's mother will come to the induction, but her father will not.",
-   "quote": "her mother yes and her father no for work",
-   "detail_quote": "her mother yes and her father no for work",
-   "support": [
-    "A258",
-    "C204"
-   ]
-  },
-  {
-   "section": "WHO",
-   "ch": 10,
-   "text": "Vee owns a black dress for dinners.",
-   "quote": "There's a black dress in the back of my closet.",
-   "detail_quote": "There's a black dress in the back of my closet.",
-   "support": [
-    "A259",
-    "C218"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 10,
-   "text": "Vee describes a russet silk dress she cannot afford.",
-   "quote": "\\\"I can't afford it. Obviously.\\",
-   "detail_quote": "That sounds like a beautiful dress.",
-   "support": [
-    "A275",
-    "B343",
-    "C217",
-    "D101"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 10,
-   "text": "Pace says the dress sounds beautiful.",
-   "quote": "\\\"That sounds like a beautiful dress.\\",
-   "detail_quote": "\\\"That sounds like a beautiful dress.\\",
-   "support": [
-    "A276",
-    "B344",
-    "C219",
-    "D101"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 10,
-   "text": "Pace decides they should descend before rain begins.",
-   "quote": "We should head back",
-   "detail_quote": "It's going to come down.",
-   "support": [
-    "B345",
-    "C220"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 10,
-   "text": "Heavy rain catches them on the way down.",
+   "text": "Rain catches them on the way down.",
    "quote": "It came down hard. It came down the way mountain rain comes",
-   "detail_quote": "He drew it out from under the rest and held it out to her and didn't say anything.",
+   "detail_quote": "It came down hard. It came down the way mountain rain comes",
    "support": [
-    "A277",
-    "B346",
-    "C221",
-    "D102"
+    "A300",
+    "B310",
+    "C314",
+    "D141"
    ]
   },
   {
-   "section": "REL",
+   "section": "STORY",
    "ch": 10,
-   "text": "Pace gives Vee his only dry shirt.",
-   "quote": "His only dry shirt.",
-   "detail_quote": "He drew it out from under the rest and held it out to her and didn't say anything.",
+   "text": "Pace stands outside in the rain to give Vee privacy.",
+   "quote": "stood with his back to the truck",
+   "detail_quote": "he walked a few steps off and stood with his back to the truck",
    "support": [
-    "A260",
+    "A301",
     "B313",
-    "C222",
-    "D102"
+    "C317"
    ]
   },
   {
    "section": "STORY",
    "ch": 10,
-   "text": "Pace stands outside in the rain so Vee can change.",
-   "quote": "he walked a few steps off and stood with his back to the truck, hands in his pockets",
-   "detail_quote": "he walked a few steps off and stood with his back to the truck, hands in his pockets",
-   "support": [
-    "A278",
-    "B349",
-    "C223",
-    "D102"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 10,
-   "text": "Vee calls Pace back into the cab.",
-   "quote": "She rapped on the driver's window with her knuckles",
-   "detail_quote": "She rapped on the driver's window with her knuckles, three quick",
-   "support": [
-    "A279",
-    "B351",
-    "D103"
-   ]
-  },
-  {
-   "section": "REL",
-   "ch": 10,
-   "text": "Vee removes her wet shirt.",
-   "quote": "the shirt dropped forward into her lap",
-   "detail_quote": "The shirt came open the whole way and her hands went up to her shoulders and pushed it back.",
-   "support": [
-    "A261",
-    "B353",
-    "C231",
-    "D103"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 10,
-   "text": "Vee unbuttons her wet shirt while holding Pace's gaze.",
-   "quote": "Then her hands went to the top button of her shirt.",
-   "detail_quote": "Then her hands went to the top button of her shirt.",
-   "support": [
-    "B352",
-    "D103"
-   ]
-  },
-  {
-   "section": "REL",
-   "ch": 10,
-   "text": "Pace looks at Vee without touching her.",
-   "quote": "He didn't lean in. He didn't lift a hand.",
-   "detail_quote": "Then her hands went to the top button of her shirt.",
-   "support": [
-    "A262",
-    "B317",
-    "C225",
-    "D103"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 10,
-   "text": "Vee realizes she wants Pace to see her.",
-   "quote": "I want him to see me.",
-   "detail_quote": "I want him to see me.",
-   "support": [
-    "B350",
-    "C224"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 10,
-   "text": "Vee discovers that Pace is shivering.",
-   "quote": "He was shivering. He'd been shivering.",
-   "detail_quote": "\\\"Pace.\\\" It came out small. \\\"You're freezing.\\",
-   "support": [
-    "A280",
-    "B355"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 10,
-   "text": "A campus police vehicle interrupts their goodbye.",
-   "quote": "The campus cop, pulled up behind, lights going.",
+   "text": "A campus cop's siren cuts off Vee at the dorm.",
+   "quote": "The siren squawked — one short electronic bark, loud over the rain",
    "detail_quote": "The siren squawked — one short electronic bark, loud over the rain",
    "support": [
-    "A281",
-    "B357",
-    "C227",
-    "D104"
+    "A302",
+    "C328",
+    "D145"
    ]
   },
   {
    "section": "STORY",
    "ch": 10,
-   "text": "The police vehicle follows Pace away.",
-   "quote": "the cop pulled out after him",
-   "detail_quote": "The siren squawked — one short electronic bark",
+   "text": "Pace drives off with the cop following.",
+   "quote": "the two sets of taillights went down the drive and onto the road and were gone",
+   "detail_quote": "the two sets of taillights went down the drive and onto the road and were gone",
    "support": [
-    "B359",
-    "D104"
-   ]
-  },
-  {
-   "section": "REL",
-   "ch": 10,
-   "text": "Vee keeps Pace's flannel shirt.",
-   "quote": "\\\"I kept the shirt. I didn't ask. He didn't ask for it back.\\",
-   "detail_quote": "\\\"I kept the shirt. I didn't ask. He didn't ask for it back.\\",
-   "support": [
-    "A263",
-    "B319",
-    "C233",
-    "D105"
+    "A303",
+    "C330"
    ]
   },
   {
    "section": "STORY",
    "ch": 10,
-   "text": "Vee enters the dormitory wearing Pace's flannel.",
-   "quote": "She turned and went in.",
-   "detail_quote": "She turned and went in.",
+   "text": "Vee tells Cassie about the hike and the truck.",
+   "quote": "And I took my wet shirt off in front of him. On purpose. Me.",
+   "detail_quote": "He got soaked on purpose so I wouldn't have anybody looking at me.",
    "support": [
-    "B360",
-    "C228"
-   ]
-  },
-  {
-   "section": "STORY",
-   "ch": 10,
-   "text": "Vee tells Cassie about the hike in the flannel.",
-   "quote": "\\\"This was in his bag. He got soaked on purpose so I wouldn't have anybody looking at me.\\",
-   "detail_quote": "\\\"This was in his bag. He got soaked on purpose so I wouldn't have anybody looking at me.\\",
-   "support": [
-    "A282",
-    "B363",
-    "C229"
+    "A304",
+    "C331"
    ]
   },
   {
    "section": "STORY",
    "ch": 10,
    "text": "Cassie tells Vee to keep the shirt.",
-   "quote": "\\\"I'm keeping the shirt.\\\" \\\"Keep the shirt.\\",
-   "detail_quote": "\\\"I'm keeping the shirt.\\\" \\\"Keep the shirt.\\",
+   "quote": "I'm keeping the shirt.\" \"Keep the shirt.",
+   "detail_quote": "I'm keeping the shirt.\" \"Keep the shirt.",
    "support": [
-    "A283",
-    "B364",
-    "C230",
-    "D105"
+    "A305",
+    "B328",
+    "C334",
+    "D147"
+   ]
+  },
+  {
+   "section": "KNOW",
+   "ch": 10,
+   "text": "Cassie knows Vee removed her wet shirt in front of Pace.",
+   "quote": "I took my wet shirt off in front of him.",
+   "detail_quote": "I took my wet shirt off in front of him.",
+   "support": [
+    "B287",
+    "C332"
    ]
   },
   {
    "section": "MOTIF",
    "ch": 10,
-   "text": "Vee's mother's voice calls her a floozie.",
-   "quote": "The voice said *floozie* in her mother's exact word",
-   "detail_quote": "The voice said *floozie* in her mother's exact word",
+   "text": "Pace feeds Vee a homemade sandwich after the climb.",
+   "quote": "Made them this morning",
+   "detail_quote": "The hike had made her hungry first.",
    "support": [
-    "A265",
-    "C235"
+    "B288",
+    "C339"
+   ]
+  },
+  {
+   "section": "MOTIF",
+   "ch": 10,
+   "text": "Pace teaches Vee without making her feel small.",
+   "quote": "he hadn't made her small to give it to her",
+   "detail_quote": "the pace he set was slower than she'd braced for",
+   "support": [
+    "B289",
+    "D134"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 10,
+   "text": "Vee arrives at a steep mountain trail with Pace.",
+   "quote": "The trail came out of the gravel lot and went straight up",
+   "detail_quote": "It looked like a wall of woods with a path scratched up the front of it",
+   "support": [
+    "B293",
+    "C289"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 10,
+   "text": "Vee steps onto the trail despite her apprehension.",
+   "quote": "She stepped onto the trail.",
+   "detail_quote": "She stepped onto the trail.",
+   "support": [
+    "B294",
+    "C291"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 10,
+   "text": "Vee’s right boot rubs a raw place on her heel.",
+   "quote": "the spot was hot now",
+   "detail_quote": "The right one. It's rubbing.",
+   "support": [
+    "B296",
+    "C296"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 10,
+   "text": "Pace removes Vee’s boot and sock.",
+   "quote": "Then the sock, peeled down off her heel",
+   "detail_quote": "Then the sock, peeled down off her heel",
+   "support": [
+    "B297",
+    "C297"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 10,
+   "text": "Pace covers the blister with moleskin.",
+   "quote": "pressed it to her heel with his thumb",
+   "detail_quote": "cut a square of moleskin, pressed it to her heel",
+   "support": [
+    "B298",
+    "C298"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 10,
+   "text": "Vee eats horseradish for the first time in the scene.",
+   "quote": "It's the horseradish. It does that.",
+   "detail_quote": "It's the horseradish. It does that.",
+   "support": [
+    "B302",
+    "C303"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 10,
+   "text": "Pace calls the dress beautiful without offering to buy it.",
+   "quote": "That sounds like a beautiful dress.",
+   "detail_quote": "That sounds like a beautiful dress.",
+   "support": [
+    "B308",
+    "C312"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 10,
+   "text": "Pace decides they should descend before the rain.",
+   "quote": "We should head back",
+   "detail_quote": "It's going to come down.",
+   "support": [
+    "B309",
+    "C313"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 10,
+   "text": "Vee and Pace reach his white pickup truck.",
+   "quote": "the old white pickup",
+   "detail_quote": "It came down hard. It came down the way mountain rain comes",
+   "support": [
+    "B311",
+    "D141"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 10,
+   "text": "Vee realizes she wants Pace to watch her change.",
+   "quote": "I want him to see me.",
+   "detail_quote": "I want him to see me.",
+   "support": [
+    "B314",
+    "C318"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 10,
+   "text": "Vee puts on Pace’s flannel without buttoning it.",
+   "quote": "She didn't button it.",
+   "detail_quote": "She pulled it on over her wet skin and her wet bra",
+   "support": [
+    "B318",
+    "C322"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 10,
+   "text": "Vee discovers Pace’s hand is shaking from cold.",
+   "quote": "her fingers closed around it and it was shaking",
+   "detail_quote": "her fingers closed around it and it was shaking",
+   "support": [
+    "B319",
+    "C323"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 10,
+   "text": "A campus police vehicle signals Pace to move from the fire lane.",
+   "quote": "The campus cop, pulled up behind, lights going.",
+   "detail_quote": "The campus cop, pulled up behind, lights going.",
+   "support": [
+    "B322",
+    "C327"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 10,
+   "text": "Vee enters the dorm wearing Pace’s flannel.",
+   "quote": "She turned and went in.",
+   "detail_quote": "She turned and went in.",
+   "support": [
+    "B324",
+    "C329"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 10,
+   "text": "Vee tells Cassie about undressing in front of Pace.",
+   "quote": "I took my wet shirt off in front of him.",
+   "detail_quote": "I took my wet shirt off in front of him.",
+   "support": [
+    "B327",
+    "C332"
+   ]
+  },
+  {
+   "section": "STORY",
+   "ch": 10,
+   "text": "Pace drives Vee back to her dorm.",
+   "quote": "pulled them out of the lot",
+   "detail_quote": "Somewhere in the second mile he reached over and put the fan on",
+   "support": [
+    "B321",
+    "C326"
    ]
   }
  ],
@@ -3686,5 +4032,5 @@
    "Vee"
   ]
  },
- "groups_raw": "A9 B5 C7\nA10 B7 C7\nA11 B6 C7\nA12 B8 C8\nA14 C9\nA17 B9 C6\nA19 B10\nA6 B11 C5\nA7 C5 D6\nA20 B12 C10\nA21 D3\nA22 B18 D8\nA23 B43 C21\nA24 B30 C25\nA25 B21 C28 D14\nA26 C10 D13\nA28 B21\nA29 B25 C31 D15\nA30 B13 B26 C12 D3\nA32 B15 C14 D5\nA33 B34 C15 D5\nA34 B29 D11\nA35 B31\nA36 B28 D16\nA38 B32 C11 D4\nA39 B14 C13\nA40 B35 C15 D5\nA41 B16 C16 D6\nA42 C17 D6\nA43 B38 C18 D7\nA44 B39 D8\nA44 B41 C19 D9\nA45 B42 C20 D9\nA46 B44 C23 D10\nA47 B45 C24 D11\nA49 D12\nA50 B46\nA51 B47 C27\nA53 B23\nB20 D12\nB19 C22 D10\nB33 A39\nB48 C31\nC26 D13\nA55 B51 C36\nA56 B52 C37\nA57 B53 C39\nA58 B54 C40\nA59 B59 D20\nA60 B55 C38 D22\nA63 B57 C43 D19\nA64 B67 C45 D20\nA65 B65\nA67 B72\nA68 B63 C41 D18\nA69 B65 D19\nA70 C44\nA73 B69 C46 D21\nA74 B71 C48 D22\nA75 B73 C49 D22\nB56 D19\nB58 D19\nB60 C50\nC47 D23\nA69 D18\nB64 D18\nA77 C55\nA78 C55\nA79 C54\nA80 B104 C64 D32\nA81 B86 C70\nA84 B91\nA93 B77 C59 D27\nA85 B101 C67 D31\nA86 B84 D33\nA89 B83 C65\nA90 B75 C56 D25\nB88 D25\nA91 B76 C57 D26\nA92 B89 C58 D26\nA93 B90\nA94 B92 C60 D28\nA95 B94 D29\nA96 B79 C61 D28\nB93 C61\nA97 B95 D29\nA98 B96\nA99 B98 D30\nB80 C63\nA100 B99 D30\nB81 C66\nA101 B82 D31\nA103 B105\nC62 D29\nB103 C64 D32\nB78 C66\nA105 B112\nA106 B113 C74\nA111 B119 D40\nA115 B122\nA117 B124\nA119 B125 C75\nA120 B114 C77 D36\nA121 B128 D37\nA112 B129 D37\nA123 B115 B131 C79\nA124 B116\nA126 B117 C83 D38\nA127 B118 C84 D40\nA128 B136 C86 D40\nA118 B133 D38\nB134 C85 D38\nB135 C86 D40\nB126 C77\nB127 D36\nB137 C87\nA116 C82\nA110 C90\nA114 B120\nC76 D35\nA130 B143 C92 D43\nA131 B140 C94\nA132 B141 C94\nA133 B142 C94\nA136 B139 C93 B166\nA138 B147 C105 D47 B167\nA139 B148 D47\nA140 B149 C108 D48\nA141 B151 C113 B171 C109 D49\nA142 B154\nA143 D44\nA144 C114 D47\nA146 C111 D50\nA148 B158 C96 D42\nA149 B160 C98\nA150 B145 C99 D42\nA151 C100 D43\nA152 B163 C102 D45\nA154 B165 C104 D46\nA155 B168 C105 D47\nA156 B150 C107 B169\nA157 D49\nA158 B173 C112 D51\nB144 C99 D42\nB146 D45\nB152 C110 D49\nB153 D52\nB155 C103 D45\nB159 C97\nB164 C103\nB172 C111 D50\nB170 C108 D48\nB157 C115\nA161 B187\nA174 B188 C118 D55\nB183 C132\nA162 D56\nA175 C119 D56\nA164 B190 C121\nA165 B178 C124 D58\nA166 B180 D60\nB196 D60\nA167 B179 C129 D59\nA168 C130\nA169 B185\nA170 C131\nA171 C123 D57\nA172 B184\nA176 B177 C122 D57\nB192 D57\nA177 B186 C123 D61\nA181 D61\nA179 B195 C127\nA180 B197 C128\nB193 C125\nB189 D55\nB176 C120 D55\nA183 C135 D63\nA184 B201 C134 D63\nA187 B205 B206\nA187 C143 D67\nB218 B219\nA188 B203 D64\nB212 D64\nA189 C145 D68\nA190 B210 C136 D63\nA191 B211 C137 D64\nA192 B213 C139 D65\nA193 B215 C140 D66\nB216 C141 D66\nB204 C140 D66\nA194 B217 C142\nA195 C144 D68\nA196 B220 C146\nB221 C146\nA198 B223 C150 D75\nB247 C150\nA199 B224 C153 D76\nA200 B225 C153\nA201 B226 C151 D76\nA202 B252 C152 D76\nB253 D76\nA203 C159\nA205 B227 C154 D71\nB242 D71\nA206 B244 C156 D72\nA207 B231 B249 D74\nB230 C162\nA208 C171 D79\nA211 B245 D73\nB228 C155 D71\nA213 B246 C158 D73\nA214 C160\nA215 D74\nA216 B240 C163 D74\nB251 C173\nA217 B254 C165\nA218 B232 C166\nB256 C166\nA219 B233 C167 D78\nB257 C167\nB234 C168\nB258 C168\nB259 C169\nA220 B260 C170 D78\nB236 C170 D79\nB237 C170\nB262 C170\nB261 C172\nA210 D77\nC164 D75\nC157 D73\nB248 C161\nB250 C163\nA228 B264 C175 D82\nA229 B267 C180 D83\nA222 B289 D84\nA241 B265 C177\nA242 B286 C179 D82\nA244 B290 D85\nA230 B273 C190\nA231 B274 C198 D90\nA232 B275 D90\nA251 B276\nA237 B281\nA245 B293 C187 D86\nA246 B297 C192\nA247 B298 C193\nA249 B299 D89\nA250 B302 C196\nA252 B303\nA234 C194 D89\nA240 B284 C175\nB285 C176\nB287 C180\nB268 C181 D84\nB288 D84\nB271 C184\nA244 B292 C185 D85\nB272 B294\nC188 B294 D87\nB304 C197 D91\nB301 C195 D90\nA232 C195\nB270 D85\nC189 D87\nB279 A235\nA269 B306 C206 D95\nA270 C208 D96\nB307 C207 D96\nB330 C209 D97\nA271 B331 C210 D97\nB332 C210 D97\nB308 D97\nB309 C211\nB328 D95\nB329 C205\nA272 B334 C212 D98\nB335 C213 D98\nB336 C214 D99\nA273 B337 D99\nB338 D99\nB323 C234\nA274 B340\nB311 C215 D100\nA257 C203\nB342 C216 D101\nA258 C204\nA259 C218\nA275 B343 C217 D101\nA276 B344 C219 D101\nB345 C220\nA277 B346 C221 D102\nA260 B313 C222 D102\nA278 B349 C223 D102\nA279 B351 D103\nA261 B353 C231 D103\nB352 D103\nA262 B317 C225 D103\nB350 C224\nA280 B355\nA281 B357 C227 D104\nB359 D104\nA263 B319 C233 D105\nB360 C228\nA282 B363 C229\nA283 B364 C230 D105\nA265 C235"
+ "groups_raw": "A4 B10 C6\nA5 D5\nA43 C18\nA8 B5 C2\nA9 B6 C2\nA10 B7 C2\nA11 B8 C4\nA17 B9 C3\nA18 B15 C7 D16\nA39 B12 C11\nA39 B25\nA22 B38\nA51 B38 C29 D13\nA23 C42\nA24 B32 C20 D9\nA25 B39 D14\nA26 B23 C33 D14\nA27 B41 C36 D4\nA28 B44 D17\nA29 B16 C44\nA31 B18 C9 D7\nA32 B19 C47 D8\nA33 B13 C13 D6\nB20 C15\nB22 C28\nA38 B24 C8\nB21 D5\nA40 B26 C15\nA40 B27\nA41 B28 C17 D10\nA44 B29\nA45 B30 C19 D11\nA46 B31 D12\nB33 C21\nA47 B34 C24 D12\nA49 B35 C25\nA49 B36 C26\nA50 B37 C27 D13\nA52 C31\nA53 B42 C37 D15\nC34 D16\nC41 D18\nA57 B46 C50\nA59 B47 C54\nA60 C52\nA61 C53\nA62 C61 D24\nA63 B60\nA64 C55 D27\nA66 B53 C71 D20\nA67 B51 C70 D21\nB58 C59\nA68 B59 D25\nA69 B56 C68 D28\nA70 B57 C56 D22\nA71 B50 C58 D23\nA72 C60 D23\nA73 B61 C62\nA74 C63 D26\nA75 B64 C67 D27\nA76 B65 C69 D27\nB48 C57\nB49 C57\nB55 C72\nB62 C64\nB63 C66\nA78 B68 C77 D34\nA79 B80 C78 D34\nA80 B69 B82 C80 D35\nA81 D30\nA83 C94 D40\nA84 C94\nA85 C94\nA86 C95\nA87 B93 C90 D43\nA88 B91 C88 D42\nA89 B72\nA90 B84 C82 C100\nA91 C98\nA93 B67 C75 D33\nA94 B81 C79 D35\nA95 B83 C81 D36\nA97 B70 B85 C83 D37\nA98 C85\nA99 B86 D38\nA100 B87 D38\nA101 B88 C86 D40\nA101 B76 B89 C87\nA102 B90 D41\nA103 B71 D43\nA104 B92 C90 D43\nA105 B94 C92 D44\nB73 C97\nB74 D31\nB75 C99 D32\nB77 C93\nB78 C75\nB79 C76\nC84 D38\nC91 D44\nA107 B97 C103\nA110 B98 C104\nB99 C104\nA111 D48 C121\nC121 D54\nA112 C120\nA113 B100\nB105 C130 D46\nA115 B101 C110\nA126 B111 D49\nB112 C110\nA116 B103 C124 D56\nB123 C124\nA117 B124 C127\nA119 B102 C116 D52\nA120 B113 C112 D50\nA123 B120 C123 D55\nA124 B108 C127 D57\nA125 B110 C105 D49\nA127 B114 D50\nA129 B118 D53\nA130 B119 C122 D55\nA131 B121 C125 D56\nA132 B104 C127 D57\nA133 B125 C128 D58\nB109 C133\nB116 C115 D52\nB122 C126\nB115 C114\nC118 D53\nC119 D54\nA135 B147 C136\nA141 B127 C137 D67\nA141 B128 C137\nA137 B129 C138\nA138 B130 C138\nA139 B131\nA139 C138\nA140 C139\nA144 B137 C169\nA147 C170\nA148 B132 D65\nA149 B133 B152 C156 D68\nA150 B134 C156 D68\nA151 B154\nA152 B153 C158 D69\nA153 B157 C162 D71\nA154 C145 D63\nA157 C172\nA158 C141\nA159 B145 D61\nA160 B146 C144 D62\nA161 B148 C148 D65\nA162 C151\nA163 B150 C154 D66\nA164 C157 D68\nA165 B135 B155 C160 D70\nA166 B156 C161 D70\nA167 B158 C164 D71\nA168 C165\nA169 B159 C166\nB136 C168\nB140 C149 D65\nB143 C140 D60\nB144 C142\nB149 C150 D65\nB142 C165\nB150 C152 D66\nB151 C155 D67\nC171 A156 B133\nA172 C174\nA173 C178\nA174 C178\nA175 C181\nA178 B173 C180 D78\nA179 B163 B177 D79\nA180 B180 C187\nA181 C189 D83\nA182 B168 C175 C194 D77\nA183 C176\nA184 B169 D75\nA185 B170 C193\nA186 B175 C185 D80\nA188 B172 C174 D77\nA189 C177\nA190 B174 C183 D79\nA191 B176 C184\nA192 B171 C195 D76\nA193 B178 C186 D81\nA194 B181 C190 D84\nB162 C174\nB164 C192 D74\nB179 D82\nB182 C190 D84\nA187 C188\nA196 B184 C199\nA196 C198\nA197 B185 C197 D86\nA206 B186 C200 D88\nA207 B194 C201 D88\nA200 B195 C202 D89\nB187 C202 D89\nA202 B188 C210 D92\nA202 B189 C210 D92\nB201 C210 D92\nA203 B190 C204 C215\nA201 B191 C207 C214 D91\nB198 C207 D91\nB199 C208 D91\nA208 B197 C203 D90\nB196 C204 D90\nA209 C206 D90\nA210 B200 C209\nA211 B202 C211 D93\nA205 B203 C212 C216 D93\nA212 B192 B204 C213 D94\nA215 B206 B225 C228 C244\nA216 C235 D105\nA217 C235 D105\nA218 B207 B208 C236 D105\nA220 C226\nA221 B209 B220 C218 D99\nA222 B222 C222 D101\nA223 B212 C230 D103\nA224 B214 B233 C238 D107\nA225 B234 C239 D108\nA226 B213 B238 C242 D95\nA227 B240 C243\nA228 D98\nA229 B218 B229 C232 C248 D104\nA230 B210 B223 D102\nA231 C227\nA233 B224 C224 D102\nA234 B228 C232\nA235 C227\nA236 B232 C237 D106\nA237 D95\nB211 B227 C230 D103\nB215 C220\nB216 C221 D101\nB221 C219 D100\nB226 C229 D103\nB230 C236 D105\nB235 C240\nB236 C241\nB237 C241\nB245 C245\nC247 D97\nB217 C246\nA239 B247 C257 D115\nA242 B261 D116\nB246 C260 D116\nA243 C264 D118\nA244 C280\nA246 C258\nA260 C258\nA248 D123\nC275 D123\nA249 B257 C253 D113\nA250 B243 C255 D114\nA252 B260 C260 D116\nA253 B244 C277 D124\nA253 B245 C277 D124\nB252 C283 D112\nA256 C287 D111\nA257 C286\nA258 B267 C271 D122\nB268 C273 D122\nA259 B258 C254 D114\nA259 B254 C250 D113\nA261 B262\nA262 C265 D118\nA263 B263 C267 D119\nA264 B264 C268 D120\nA265 C270 D121\nA268 B269 C274 D123\nA269 B273 C278\nA270 B275 C281 D125\nB274 D125\nB255 C251 D113\nB256 C252\nB265 D120\nB266 C269\nB271 C276\nC256 D115\nC261 D117\nA272 C294 D129\nA276 B278 C336 B306 C308\nA277 C309\nA278 C311\nA279\nA280 B280 D135\nA282 B307 C310 B286\nA283 B281 C316 D142 B312 D132\nA284 B315 C319 B291 D143\nA285 B282 B317 C320 B316\nA286 B283 C321 D144\nA287 B320 C324\nA288 B284 C333 C338 D127 B292\nA289 C295\nA290 C340 D131\nA291 B285 C306 D130\nA294 B277 C292 C335 D133\nA295 B279 C293 D134\nA296 B299 C300 D136\nA297 B300 C301 D137\nA298 B301 C302 D138\nA299 C305 D139 B303\nB304 C307\nA300 B310 C314 D141\nA301 B313 C317\nA302 C328 D145\nA303 C330\nA304 C331\nA305 B328 C334 D147\nB287 C332\nB288 C339\nB289 D134\nB293 C289\nB294 C291\nB296 C296\nB297 C297\nB298 C298\nB302 C303\nB308 C312\nB309 C313\nB311 D141\nB314 C318\nB318 C322\nB319 C323\nB322 C327\nB324 C329\nB327 C332\nB321 C326"
 }

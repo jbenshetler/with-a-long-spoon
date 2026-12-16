@@ -1,28 +1,28 @@
-*capture-dag-v3-grounded · gate ch033 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 3ab79a1d9c35 · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch032 · history ch001..ch032 · ledger no seed b1ad47d6e33c · 2026-12-14*
+*capture-dag-v3-grounded · gate ch033 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 3eea7ea4d934 · dated · memory grounded: facts ck-ch030@consensus (audited, 3 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch032 · history ch001..ch032 · ledger no seed e7a41ee2bd44 · 2026-12-16*
 
 REACTION
 
-This is the fun one, and it's the first time in a few chapters the book has let Vee be a person instead of a wound. The "Thunderstruck" air guitar through the siding is perfect. Her at the window like a thief, hand over her mouth. Pace is allowed to be silly and unguarded, and she gets to see it. I grinned.
+Cassie got wings and a straight answer, and I clapped. Vee turned down Randi's "come here a second" in front of her and chose the friend who doesn't like her sauce. It's small, it's earned, and it's the first time Vee has pushed back against Randi's pull. I'll take it, even though "Sunday, babe. I want everything" shows she's only postponing the pull.
 
-The chase is charming and then it gets properly hot. She's faster than him in heels, she flashes him on a dare to herself, and she notices the wall flinch when she hits his thigh. She's the aggressor for once, and I liked that. Then the spank turns the game, and the bet is a clean piece of consent architecture: "Either you admit you lost, or we find out." Her "Don't" and his hand leaving instantly, then her wanting it back, is the best beat in the chapter. The denial running on a loop while her hips lift is exactly what Randi has been trying to coax for a book, and Randi isn't there. I keep noticing that. "No Randi to be told" is the line, and I know she'll be told anyway.
+Then the book goes back to the thing it does best, which is play. Vee at the window watching Pace do terrible air guitar to "Thunderstruck" is the most lovable he's been. The chase through the den, shorts as a flag, her finding out she's faster than he is, flashing him on a dare to her own nerve: this is funny, and it reads as heat. "It was like slapping the workbench" is great.
 
-Gripes: the narration walks me through the shame twice ("the old shame doubled," "her body had decided without her"), and I got it the first time. The Saturday bathroom monologue about Victorian LARPing is cute but a little cutesy, and the curry paragraph runs out of steam into a catalogue. Chapter title promises something and the ending is a bowl of curry, so the "we find out" payoff is mostly the spank. Fine.
+The bet is the engine, and it's a good one. "Either you admit you lost, or we find out." And "Don't," then his hand leaving completely, and her wanting it back. That's consent made into foreplay, and it's the same ask-and-hand-it-back he's done since the pencil. "We find out" is the title, and it's a good one. The wet finger held up and him looking at it like it's true and fine is the best beat. It rewrites the fitting shame. The spanking itself is gentler than I expected, the tap that's a question, and I liked that Randi's loud theatre story turns out to be nothing like it. Her mind keeps going to Randi, and Randi's version is the thing he's undoing.
 
-Still, it's hot, it's tender, and the juice after is a lovely small thing. Vee is happy and I'm bracing for the cost. Cassie is absent, the Randi report is waiting, and the dread is just sitting there.
+Complaints: a few passages explain what the moment means ("the place where the debt would be paid," "Shame wants a witness"), and I don't need that. And the fake text is still absent. I've given up expecting it; I'll note the book is clearly on a different plan. The Saturday bathroom monologue, with its Victorian LARPing and the antiperspirant, is cute, and it runs long. The ending on the curry is a soft landing after a peak, fine, but I want the Sunday brunch collision now.
 
 GATE 33 — We Find Out
 DECISION: CONTINUE
 CAPTURE: 8
-NEXT: 8
+NEXT: 9
 HEAT: 3
 ROMANCE: 3
-ALMOST-STOPPED: none. The nearest was the curry catalogue at the end: "He diced peppers, green and red and yellow, carrots a hard bright orange..."
-WHY: The bet, the "Don't" and the hand leaving, then "We find out" is the hottest consent beat so far, and the silly air-guitar opening makes Pace human. Vee finds her hunger without Randi in the room. The curry ending is soft, but I want to see the fallout.
+ALMOST-STOPPED: none. The nearest was the bathroom-mirror monologue, "My Victorian LARPing does me no good at all."
+WHY: Vee choosing wings over Randi's pull, then the playful bet where "Don't" gets heard and she says "We find out," is the best consent-as-heat in the book. The narration over-explains a couple of beats, but I'm racing to Sunday with Randi.
 
 LEDGER
-+ LOVE: Pace's air guitar to "Thunderstruck", and Vee watching through the window with her hand over her mouth.
-+ LOVE: The bet, "Don't" and his hand leaving at once, then her "Yes. We find out." Consent as foreplay.
-+ LOVE: Juice held to her mouth after, and "wonderful" said like a fact for the record.
-+ FEAR: Vee is now carrying a second spanking Randi hasn't heard about, and the gap between what she tells Randi and what is real keeps growing.
-+ SUSPICION: The scrunchies in bulk mean Pace plans her staying for good, and he still hasn't told her the truth.
-~ F32.3 DEEPENED: Vee is happy in Pace's bed while Cassie goes unmentioned, so the one who warned her is drifting out of frame.
++ LOVE: Vee turning down Randi's "come here a second" for wings with Cassie, and Cassie's ten-and-ten split.
++ LOVE: Pace's terrible air guitar to "Thunderstruck," and the chase around the den.
++ LOVE: The bet, "Don't" making his hand leave, and her saying "We find out."
++ WAITING: Sunday with Randi, "I want everything," and what Vee tells her about the bet and the weekend.
+~ F9.1 SHIFTED: Vee chose Cassie over Randi's pull this time, so the shedding stalled for a chapter.
+~ F31.1 DEEPENED: Pace spanks her on a bet and she half-denies it, which gives Randi's "did you deserve it" frame more to work on.

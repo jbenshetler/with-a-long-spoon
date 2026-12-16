@@ -1,39 +1,31 @@
-*capture-dag-v3-grounded · gate ch049 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 4d34092e7e04 · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch046 · history ch001..ch046 · ledger no seed 3f19c4037130 · 2026-12-14*
+*capture-dag-v3-grounded · gate ch049 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 282248fe5e2e · dated · memory grounded: facts ck-ch040@consensus (audited, 9 non-fact sentence(s) dropped, 4 trimmed) + raw ch041..ch048 · history ch001..ch048 · ledger no seed bd7f61b907e0 · 2026-12-16*
 
 REACTION
 
 *“Words are cheap, and you still won’t spend them on me.”*
 
-God. *God.* That line hit like a clean bullet straight between the ribs. I had to put my phone down flat on my desk and just press both palms into my eyes.
+My God. That line hit like an open palm across the face. I actually felt the breath leave my lungs.
 
-For forty-six chapters we have watched this man construct the most suffocating, immaculate, velvet-lined fortress of domestic and physical care around this woman. We watched him turn up the thermostat before she arrives so she never feels a chill; we watched him square off his life into a lower drawer to give her the top one; we watched him cook sauce for hours and slide warm wine across the counter. He built an entire paradise out of actions because actions are controllable, actions are neat, actions don't force him to look at the lie rotting beneath the foundation of his house.
+This entire confrontation was agonizingly, breathtakingly exact. Everything the back cover promised—the core question that has been ticking under every single meal, every folded piece of silk, every night on his sheets—finally detonated right on his welcome mat. And the sheer, brutal restraint of how Rivers staged it! Vee leaving the overnight bag in the car, keeping her coat buttoned to the chin, refusing the threshold kiss. She didn’t let the sensory trap close on her this time. She didn’t take the glass of wine, she didn’t sit by the fire, she didn’t let him dismantle her with his hands before she could speak. She planted her boots on the mat and demanded the truth.
 
-And Vee—standing on that doormat, keeping her coat buttoned to her throat, refusing to put her bag down, refusing to step into the warmth—finally shattered the illusion.
+And Peter’s answers. God, Peter. He was so completely, horrifyingly *himself*. He wasn’t trying to be cruel; he was genuinely reaching into his hyper-rational, compartmentalized mind for the truest tools he possesses, and he just handed her stones. *“Do any of your friends have a relationship you’d rather have than this one?”* What an arrogant, courtly, breathtaking deflection. It’s the mathematician’s argument: look at the empirical data, look at the quality of care, look at the absence of vulgarity. But she saw right through it. She knew instantly that he was weaponizing the truth of how good they are to avoid giving her a public reality.
 
-It was so breathtakingly mature of her. She didn't come in screaming, she didn't throw an immature tantrum, and she didn't let him distract her with dinner or his hands. She explicitly gave him credit for the miracle he worked on her body and her soul: *“You want me and there's never anything dirty in it. Like my body comes with me attached.”* She laid out how profoundly he healed her shame, how much she treasures every single meal and every touch. And then she held up the cold, hard mirror to the cowardice behind it: *Inside this house, with the door shut.*
+And then: *“Believe what I do.”*
 
-And his answers! His answers were so classic, hyper-rational, evasive Pace that I wanted to shake him by his broad shoulders. *"Do any of your friends have a relationship you'd rather have than this one?"* That is such a brilliant, manipulative deflection. It sounds so wise, so philosophical, so above the petty performative nonsense of college dating. But it completely sidesteps the human need to be claimed out in the sun. He is basically telling her: *I give you luxury in private, so don't ask me for daylight.*
+Right there. The jacket copy brought to life, and it tasted like ash. Because what he *does* is build an airtight, bespoke paradise inside his property line, while actively hiding the fact that his other lover chose her off a lawn and engineered her entire life. He wants her to believe what he does because what he does feels like worship, while the word he refuses to say would bind him to an honesty he cannot afford.
 
-And then the thesis statement of the entire book dropped right out of his mouth: *"Words are cheap. Believe what I do."*
+When his face shut down and he crossed his arms, my chest physically ached. That is the hard, unyielding man who severed his family at fifteen and locked Daphne out. And the moment she broke—when he stepped forward to soothe her with those big, capable, healing hands that have solved every single panic attack she’s ever had—her instinct to flee was pure survival. *Not the hand in place of the word.* She walked out into the freezing night, leaving him standing there in his warm, empty house with two poured glasses of wine and a pot of chicken, and she didn’t look back. It is the first time she has ever chosen the cold over his shelter.
 
-The jacket copy told us from page one that this was coming, but feeling it land in real time was devastating. Because words *aren't* cheap to a woman who has to explain her life to her family. Words aren't cheap when you're lying awake in a freezing dorm room feeling like a dirty secret. Words cost something—they cost vulnerability, they cost accountability, they cost choosing one person over everyone else. Pace can spend hours kneading dough, can spend entire paychecks on wine and charmeuse silk, can spend all his physical energy bringing her to climax three times a night—but he will not spend a single syllable of commitment. Because saying *you are my girlfriend* means he can't have Randi. It means the threesome fantasy dies. It means he has to dismantle the neat little compartmentalized universe he’s built where both women orbit him in secret.
-
-When he folded his arms and shut down, holding that line at cost, the tragedy was absolute. And then, the moment he saw her tears, his immediate instinct wasn't to speak—it was to reach out with his hands. To soothe her somatically. To use touch to drown out the doubt, the exact way he's done all autumn.
-
-Vee walking out that door into the freezing night, leaving him standing there with only her name in his mouth, was the bravest, most agonizing thing she has ever done. She chose the cold over the warm trap. I am in absolute pieces.
-
-GATE 47 — Believe Me
+GATE 49 — Believe Me
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
 HEAT: 0
 ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: Vee confronting Pace on the threshold and refusing to let his physical comfort replace an actual commitment was an emotional masterpiece. Her cutting through his philosophical deflection with *"words are cheap, and you still won't spend them on me"* delivered the jacket copy's core promise with devastating psychological power.
+WHY: The central conflict of the novel detonated with breathtaking psychological precision, delivering the exact confrontation promised on the book jacket. Vee refusing to let his physical care substitute for an honest public commitment was an astonishing, gut-wrenching moment of emotional maturity.
 
 LEDGER
-+ LOVE: Vee finding the spine to walk out into the cold rather than let Pace's hands substitute for being claimed in the daylight
-+ GRUDGE: Pace using philosophical deflection ("do any of your friends have a relationship you'd rather have") to avoid giving Vee the commitment she deserves
-~ [F1.3] DEEPENED: Pace watching Vee walk out into the cold because he refused to spend a single word of commitment proves his hyper-rational stoicism is actively destroying their bond.
-~ [F14.2] SHIFTED: Vee isn't completely defenseless anymore; by walking out on his physical comfort to demand daylight clarity, she is starting to build real emotional armor before the secret crashes down.
-~ [G44.2] DEEPENED: Pace's refusal to define what they are out in the world solidifies his evasion as a deep, defensive selfishness.
++ LOVE: Vee’s fierce emotional clarity on the mat—refusing his food, his wine, and his physical comfort until he gives her an honest name
+~ F46.1 CONFIRMED: Vee’s desperation for a public name forced the confrontation, walking out on Pace before ever discovering Randi’s involvement
+~ F45.1 DEEPENED: Pace’s refusal to spend even cheap words on her confirms his hyper-controlled compartmentalization will utterly destroy her trust

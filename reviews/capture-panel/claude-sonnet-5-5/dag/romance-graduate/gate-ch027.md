@@ -1,14 +1,12 @@
-*capture-dag-v3-grounded · gate ch027 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha b3b510094f17 · dated · memory grounded: facts ck-ch020@consensus (audited, 6 non-fact sentence(s) dropped, 1 trimmed) + raw ch021..ch026 · history ch001..ch026 · ledger no seed 4262867f6b9b · 2026-12-14*
+*capture-dag-v3-grounded · gate ch027 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha b3b510094f17 · dated · memory grounded: facts ck-ch020@consensus (audited, 8 non-fact sentence(s) dropped, 3 trimmed) + raw ch021..ch026 · history ch001..ch026 · ledger no seed 4262867f6b9b · 2026-12-16*
 
-Oh, that hurt, and I liked it. After a run of Vee winning, she finally does something ugly, and it's *her* ugly. It's her mother's voice, the floozie word turned on the girls on the floor and then on herself ("spread her legs like a slut"). Pace never did anything wrong. He answered straight, "Yes. Sometimes. When it's required," and she punished him for being exactly the man she wanted. Her own 3 a.m. verdict is the sharpest line in the chapter: "She'd punished him for being the man she wanted him to be." I didn't need the narration to spell it out. The scenes had already done it.
+Okay, the dancing lesson works, and the best thing in it is the physics of the lead. "Give me something to push back against," then the moment her hand on his shoulder turns into actual information. That's the same Pace-teaches-by-handing-it-back trick from the pencil in ch5, and it's sexier than the chapter admits. The *don't think, just feel the lead* part is a dance and also a seduction manual. Her "I wonder how many of them he's taught" is the tiny crack, and it's good that she catches herself having the thought mid-turn.
 
-The dance lesson is the heat here, and it's real. His hand on her shoulder blade, "Give me something to push back against," and the lead arriving before her feet know it. It's a lesson in consent and trust dressed as footwork, and it echoes the pencil handoff in chapter 5. It ran a bit long on step-counting, but the "something gave" moment pays it off. It's a simmer, not a burn, and I'll take it.
+Then she blows it up, and I'm of two minds. The blonde with the "gets a girl home safe" line is a nicely nasty little knife. The bartender's "Wasn't him they were jealous of, honey" is the best sentence in the chapter. And Vee's mother's voice, "a man like that has girls, and you'd be one of them," plus the "slut" and "floozies" words, makes the jealousy feel like it's coming from inside her and not from the plot. But the "he's one of those men" fight is a trope I know cold, and it's hanging on a pretty thin wire. I buy that she lashes out. I mostly buy that Pace just walks, because he's the man who leaves her the choice. The cab money was a gentle touch, and her refusing it, then spending money she doesn't have on the cab, stung.
 
-I'm suspicious of the blonde. "He's so good about getting a girl home safe" is a very tidy dagger, aimed at exactly Vee's sore spot. Was she planted? Is it Randi's reach? I can't tell, and I don't think it matters yet. The bartender is the grown-up in the room: "Wasn't him they were jealous of, honey." And Vee is *still* reading it as proof she's "just next." The book keeps her blind in a way that's maddening and works.
+What's really bugging me is that the chapter acts like last night never happened. I'm still holding that Randi, as Pace, texted *makes me wish I was a dress*, and Vee has it on her phone with her delighted replies. Now she's got a fresh guilt about Pace and she's going to run to Randi at dawn, to the one person who has knowingly been in both rooms. That's the dread. Randi gets to be the comforter, and she'll be good at it. Also: Pace only found out about this at the bar, and Randi was with him last night. If the text comes up now, Vee's going to be confused about which Pace she's sorry to.
 
-Pace walking out, leaving the beer, and sending a cab bill through a stranger is painful and very him. He withdraws politely instead of fighting. Then Vee chooses *not* to call Cassie, because Cassie would ask. I'm sad about that. And the closing line has her going to Randi's to "fix it."
-
-That's the dread. Randi has a stolen phone and a faked text sitting in Vee's thread, and she's the person Vee is running to with a wound. I can see Randi using the fight, or being tempted to. I also noticed the chapter never mentioned the "wish I was a dress" text, so Vee hasn't connected anything yet. Short, sectioned chapter, and it moves.
+It's a no-heat, no-Randi chapter, a lot of instructions, and a short-section rhythm that reads like a stack of beats. But the end is a good hook.
 
 GATE 27 — Lesson
 DECISION: CONTINUE
@@ -16,14 +14,14 @@ CAPTURE: 7
 NEXT: 9
 HEAT: 1
 ROMANCE: 2
-ALMOST-STOPPED: none. The nearest was the long step-by-step three-step instruction: "The basic step is back on the right, back on the right, then back on the left."
-WHY: Vee's jealous blow-up, in her mother's floozie voice, is a real flaw on a heroine who was only being wronged. Pace leaving the cab money and the beer untouched hurts. "I'll go to Randi's" has me racing.
+ALMOST-STOPPED: the step-by-step dance instruction on the concrete pad ("The basic step is back on the right, back on the right, then back on the left").
+WHY: The lead-and-push-back teaching is lovely, the bartender's line lands, and Vee's mother's voice drives the jealousy. A fight built on the old "he's got girls" misread tests me a bit, and I've got zero patience for a quiet chapter with no heat. But "go to Randi's" in the last line has me racing to see what that does with the phone text.
 
 LEDGER
-+ FEAR: Vee is carrying this fight straight to Randi, who is holding Pace's phone secret and may steer the wound, or enjoy it.
-+ SUSPICION: The blonde's "gets a girl home safe" speech was too neat, so Randi or the plan may have had a hand in it.
-+ LOVE: The bartender's "Wasn't him they were jealous of, honey," and the lead-and-push-back dance lesson.
-+ GRUDGE: Vee turned her mother's floozie voice on the dancers and on herself, and then punished Pace for being good.
-+ WAITING: What Randi says when Vee turns up, and whether Pace forgives or goes quiet.
-~ F26.1 SHIFTED: Vee hasn't mentioned the dress text yet, but the fight may bring it out.
-~ F12.1 DEEPENED: Vee chose not to call Cassie, even as Cassie slept three feet away.
++ FEAR: Vee running to Randi to confess and be comforted hands Randi the chance to be the soft landing, with Vee's guilt now one more thing she's holding.
++ SUSPICION: Pace's Thursdays, the dancing, and "when it's required" probably come from the same wounded caretaker place as his "luck" with Daphne.
++ LOVE: The bartender: "Wasn't him they were jealous of, honey."
++ GRUDGE: The chapter acts like last night's fake text never happened, and I'm owed it to land somewhere soon.
+~ F26.1 DEEPENED: Vee's phone still holds the fake text, and she's about to see Randi first, not Pace.
+~ W26.5 SHIFTED: The text is still unmentioned, but now Randi is the first person Vee is going to see.
+~ F9.1 SHIFTED: Cassie sleeps three feet away and Vee deliberately doesn't wake her, so Randi gets the confession.

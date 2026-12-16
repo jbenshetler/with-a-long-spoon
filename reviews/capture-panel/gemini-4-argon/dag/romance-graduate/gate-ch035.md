@@ -1,54 +1,29 @@
-*capture-dag-v3-grounded · gate ch035 · gemini-4-argon · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 91b5e0fb413a · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch034 · history ch001..ch034 · ledger no seed 350ef5533dc7 · 2026-12-14*
+*capture-dag-v3-grounded · gate ch035 · gemini-4-argon · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 91b5e0fb413a · dated · memory grounded: facts ck-ch030@consensus (audited, 3 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch034 · history ch001..ch034 · ledger no seed d3761dded56a · 2026-12-16*
 
 REACTION
 
-OH MY GOD. That last sentence!
-> *And on her lower lip, when her tongue went to it without being told, there was a thread of sweetness, sugar and butter and something warm under it, the glaze of a pastry she had never once touched.*
+*"Sticky fingers?"*
+AND THE GLAZED PASTRY ALIBI! AND THE THREAD OF SUGAR AND BUTTER LEFT ON VEE'S LOWER LIP FROM RANDI'S ONE BITE!
 
-Wait a second—look at the chapter title: **One Bite**!
-Why did Randi—who NEVER eats sweets, who refused the cheeseburger in Chapter 3, who only ate thin apple slices in Chapter 1, who pushed her stew around the bowl in Chapter 19—order sticky glazed pastries while Vee was in the bathroom and take *one neat bite* of a pastry right before the check came?!
-Because she wanted the sugar-and-butter glaze on her mouth so that when she kissed Vee on the sidewalk, she would leave her taste on Vee's lower lip for Vee's tongue to find after the car drove away! Just like she fed Pace the red wine from her mouth in Chapter 6!
+Hold on, let me catch my breath because Randi is an actual demon-goddess and I am on the floor. Look at the escalation from Chapter 31 (Monday in the music practice room) to today (Sunday morning brunch):
+On Monday, Randi talked Vee through a spanking story until Vee bolted to the bathroom soaked, where Vee caught her own hand and pinned it flat to her knee (*"Not here. Not over a story"*), and came back to find Randi gone and a note saying *P.S. All better?*
+Today, Randi takes her to a sun-drenched glass porch (the exact opposite of the dark green-velvet Prices Fork restaurant in Chapter 15, AND notice Randi orders the cheap mimosa too without opening the wine list so Vee feels completely equal!), baits her by calling Pace "vanilla," and walks Vee step-by-step through Friday's spanking scene (*"He checked"* / *"Close call?"* / *"Not at all"*)!
 
-Hold on, I need to go back through this whole brunch because every single beat in this sun-porch bistro is a psychological high-wire act that had my stomach doing flips.
-First of all: Look at how Randi baits Vee into confessing Friday night! Vee comes in floating on a cloud from Halloween night, talking about how "romantic" Pace is, and Randi—who knows Vee stayed over Friday AND Saturday night—coolly turns her mimosa flute a quarter turn and drops the ultimate provocation:
-> *"Only that after your last couple of stories I had him filed under spicy. And this is all very." She let the pause carry it. "Vanilla."*
-And Vee falls for it in HALF A SECOND! *"He is not vanilla... He spanked me... After I pantsed him."*
+And pause right there on what Vee tells Randi about how Pace spanked her:
+*"And then he spanked me. It wasn't quite like you said... He rubbed first. Before each one. And after, mostly, he kissed the spot."*
+WAIT A SECOND. Did Randi's heart just stop inside her chest when Vee said that, even though Randi didn't let it show?! Because remember: "how Randi said" was *Pace spanking Randi on the bench in Chapter 1!* With Randi, Pace made her count out loud, brought her to the edge and stopped over and over until she broke and begged in her real voice. With Vee, Pace gentled her skin first and kissed her bare bottom after almost every stroke!
 
-And then watch Randi walk Vee step-by-step through the "We find out" bet, right in the middle of a crowded, glass-walled Sunday brunch porch!
-Wait: when Vee says *"It wasn't quite like you said... He rubbed first. Before each one. And after, mostly, he kissed the spot,"* my heart actually clenched for a second! Because remember: in Chapter 31, Randi told Vee her "mouse that roars" spanking story (which was really Chapter 1 with Pace!) as something humiliating, counted out loud, where he turned her as red as he wanted. And now Randi is sitting across the brunch table hearing that when Pace spanked Vee for real, he didn't put her on the bench or make her count—he rubbed her skin first and *kissed the spot after each one*! Did that sting Randi, or turn her on even more, or both?!
+And look at the fake story Randi tells Vee right after (*"the thing she'd been saving for you all week"* from Friday, or a brand-new invention!): a "young Robert Redford" at a Radford mixer who could actually dance (hi, Pace's Thursday dance lesson!), who kissed forcefully "but he knew when to ease off and leave you the room to come after him" (literally Pace's signature move from Chapter 1 and Chapter 8!), who got called away to look after a friend in trouble (Pace getting girls home safe at the Rusty Nail!), leaving Randi alone in a strange dark bedroom to masturbate (*"Dress up, panties to the side, knees wide, doing a private dance"*) — WHICH IS ACTUALLY RANDI MASTURBATING ON VEE'S PEDESTAL IN PACE'S DARK SUNPORCH IN CHAPTER 20!
+Every single "boy" story Randi tells Vee is actually a mosaic of Pace and Randi's own desire for Vee!
 
-Look at what Randi does immediately after hearing that Pace kissed Vee's skin between spanks:
-She launches into another fake cover story! And look at all the pieces she builds this "blond Robert Redford at a Radford mixer" story out of:
-1) *"And he could dance, actually dance, you have no idea how rare"* — she's borrowing Pace's Thursday country-dancing from Chapter 27!
-2) *"Forceful, but he knew when to ease off and leave you the room to come after him, which is the entire art and almost nobody has it"* — that's literally Pace's signature move from Chapter 1 and Chapter 8!
-3) *"An emergency, a friend in some trouble. He had to leave. And part of me respected it, honestly, a man who looks after his people"* — that's Pace getting drunk girls home safe from The Rusty Nail!
-4) AND THEN THE PAYOFF: *"The other part of me is sitting on a stranger's bed with the engine running and nobody left to drive it... And I am perfectly willing to take care of myself... Dress up, panties to the side, knees wide, doing a private dance."*
-Wait—that's not a Radford fraternity bedroom! That's Randi on Pace's cold sun-porch in Chapter 20 while Pace was asleep in the next room, hiking her houndstooth skirt up and masturbating on Vee's riser! AND at the exact same time, Randi is giving Vee a direct, explicit instruction manual—*"Dress up, panties to the side, knees wide"*—to send Vee back into the bathroom for Round Two after Vee stopped herself from touching herself in the music-building bathroom on Monday!
-Look at what Randi says as Vee bolts from the table: *"Do what you need to."*
+And this time, when Vee bolts for the bathroom (*"Do what you need to"* — Randi literally gives her permission as she leaves!), Vee doesn't stop her hand at her knee! She pulls her panties down, circles her clit, starts to slide her own fingers inside herself — and the instant her body opens to her own hand, *Randi's face arrives behind her eyes*! Not Pace's face! *Randi's*! And she's so terrified and cowed by the image of Randi looking at her while her fingers are inside herself that she stops one inch from coming!
 
-AND IN THE BATHROOM STALL:
-On Monday in Chapter 31, Vee caught her own hand and pinned it flat to her knee (*"Not here. Not over a story. To do that would be to say yes to it"*).
-Today, six days later, she can't stop her hand anymore! She pulls her panties down to her knees in the clinical blue light of the restaurant stall, circles her clit, and is so turned on from an hour of talking across the tablecloth with Randi that a fingertip isn't enough—she slides her hand back to press her own fingers inside herself—and at the exact instant her body opens to her own hand:
-> *Randi's face arrived behind her eyes. Clear, and fond, and near, as though Vee were the best thing in the room.*
-> *What would Randi think? But it was not the thinking, it was the looking. She could not be looked at like that and keep her hand where it was, and the two would not hold in one body.*
-> *She stopped. She held there with herself barely breached and the peak one unfair inch off, and the bright wanting curdled into something low and ashamed and obedient. Frustrated and cowed in the same breath.*
+AND THEN SHE WALKS BACK TO THE TABLE AND RANDI LOOKS UP AND SAYS: *"Sticky fingers?"*
+My soul left my body right alongside Vee's! And the way Randialready ordered a plate of two sticky glazed pastries *while Vee was in the bathroom* specifically so she could drop *"Sticky fingers?"* and then tilt her head at the plate as plausible deniability (*"she could not tell whether her friend had just handed her a door or shown her there had never been one"*) is the most diabolical, thrilling power move in the entire book.
 
-OH MY GOD. Stop and read that twice!
-Vee is one inch away from coming on her own fingers in a restaurant bathroom stall—and she involuntarily pictures *Randi's face* looking at her while her fingers go inside her! And because her brain still has Randi filed under "best friend / straight sorority girl," the shock and shame of seeing Randi's face while she's fingering herself makes her freeze one inch below the peak, leaving her "low and ashamed and obedient. Frustrated and cowed in the same breath"!
-Wait—Randi literally just *edged* Vee from across a restaurant!
+And that ending! First, Randi takes *one neat bite* of the glazed pastry and sets it down (classic Randi food control — *One Bite*!), then hits Vee right in the chest with *"You're my best friend in the whole world, you know that?"*, and then gives her the double-beat kiss on the mouth at the curb (the exact kiss with the small drawing-off and the held half-breath that Randi described the "Robert Redford" boy doing!) — leaving the glaze of the pastry Vee never touched on Vee's lower lip so Vee tastes Randi's *one bite* on her own mouth!
 
-AND THEN VEE WALKS BACK TO THE TABLE WITH HER PULSE IN HER EARS AND HER PANTIES SOAKED AND UNFINISHED, AND RANDI LOOKS UP AND SAYS:
-> *"Sticky fingers?"*
-
-I almost dropped my Kindle!
-The sheer sadistic, playful brilliance of Randi ordering a plate of sticky glazed pastries while Vee was in the bathroom specifically so she could look up when Vee walked back from masturbating in the stall and say *"Sticky fingers?"* with complete plausible deniability!
-> *And Vee could not tell. That was the whole of it, standing there with her pulse in her ears and her face on fire: she could not tell whether her friend had just handed her a door or shown her there had never been one.*
-
-And while Vee sits through the rest of brunch completely dazed, cowed, and throbbing with an unfinished orgasm, Randi takes her one neat bite of the glazed pastry, drinks her black coffee with one corner of her painted mouth turned up, and then out on the cold sidewalk drops the emotional hammer right on top of the erotic one:
-> *"I couldn't bear it if there was something between us. You're my best friend in the whole world, you know that?"*
-Look at what that sentence does to Vee after what just happened in the bathroom stall! First, it gutted Cassie's place (calling Vee her "best friend in the whole world" six days after Vee and Cassie fought over Randi!). Second, in the bathroom stall Vee panicked over *"What would Randi think?"*—and now Randi takes her by both arms and says *"You're my best friend in the whole world"* right before pulling her in, kissing her on the mouth, drawing off a half-breath, and kissing her a second time *"with a little more in them"* (Pace's exact Chapter 8 two-part kiss!), leaving the sugar-and-butter glaze of her one bite on Vee's lower lip!
-
-Randi just gave back the goodbye kiss she withheld on Monday—and left her literal taste on Vee's mouth while Vee's body is still aching and unfinished from the bathroom stall! I am completely breathless. And meanwhile, Pace is still back at his house having heard Vee quote Randi's deleted midnight text last night! When are Pace and Randi going to collide over that text—and what is going to happen to Vee next?!
+Wait: it is Sunday afternoon, November 1. Randi has now heard the entire Friday spanking story from Vee, AND Pace is waiting at home knowing Randi broke into his phone on Wednesday night to send the *"wish I was a dress"* text! What happens when Randi goes to Pace's house tonight?!
 
 GATE 35 — One Bite
 DECISION: CONTINUE
@@ -57,13 +32,16 @@ NEXT: 10
 HEAT: 3
 ROMANCE: 2
 ALMOST-STOPPED: none
-WHY: From Randi baiting Vee with *"Vanilla"* to extract the whole spanking bet, to sending Vee to the bathroom stall with a disguised masturbation story where Vee freezes one inch from coming because *Randi's face* pops into her head, to the lethal plausible deniability of *"Sticky fingers?"* over the glazed pastries and that final sugar-and-butter kiss on the sidewalk—this chapter is an absolute tour de force.
+WHY: From Vee confessing *"He checked"* and *"after, mostly, he kissed the spot"* across the sunlit brunch table, to Randi's thinly disguised masturbation story driving Vee into the bathroom stall where *Randi's* face appears behind her eyes, to that lethal *"Sticky fingers?"* over the glazed pastries and the taste of sugar and butter left on Vee's lip from Randi's kiss — this chapter is an absolute clinic in erotic tension.
 
 LEDGER
-+ LOVE: Randi baiting Vee into confessing the Friday spanking with a single quarter-turn of her mimosa glass and the word *"Vanilla."*
-+ LOVE: Randi's fake "Radford Robert Redford" story cobbled together out of Pace's dancing, Pace's kissing, Pace's Rusty Nail chivalry, and her own sun-porch masturbation scene from Ch 20 (*"Dress up, panties to the side, knees wide"*).
-+ LOVE: The bathroom stall escalation from Ch 31 — Vee actually sliding her fingers into herself this time until Randi's face arrives behind her eyes and freezes her one inch from the peak, leaving her "low and ashamed and obedient."
-+ LOVE: *"Sticky fingers?"* — Randi ordering glazed pastries while Vee is in the bathroom just so she can detonate that double entendre when Vee walks back to the table.
-+ LOVE: The title payoff of *One Bite* — Randi taking a single calculated bite of a glazed pastry she doesn't even want so that her two-stage goodbye kiss leaves the taste of sugar and butter on Vee's lower lip after the Mercedes drives away.
-~ W31.6 ANSWERED: At Sunday brunch, Randi uses her knowledge of the kitchen swat to bait Vee into confessing Friday's full bare-bottom spanking, talks her all the way into masturbating in the restaurant bathroom stall until Randi's own face stops her an inch from coming, ambushes her with *"Sticky fingers?"*, claims her as *"my best friend in the whole world,"* and leaves the taste of pastry glaze on her mouth in a two-part kiss.
-~ L18.5 DEEPENED: After withholding the kiss in Ch 31, Randi gives Vee a two-part kiss on the sidewalk (soft, drawing off a held half-breath, then pressing back in with "a little more in them") that leaves the sugar-and-butter glaze of her single bite of pastry on Vee's lower lip.
++ LOVE: Randi ordering the cheap mimosa without opening the wine list so she and broke Vee have the exact same drink and easy footing at brunch.
++ LOVE: The hidden gut-punch of Vee telling Randi *"It wasn't quite like you said... He rubbed first. Before each one. And after, mostly, he kissed the spot"* — unknowingly telling Randi that Pace spanked her with tenderness instead of the Chapter 1 bench treatment.
++ LOVE: Randi's "Robert Redford at a Radford mixer" cover story stitching together Pace's dancing, Pace's signature kiss, Pace rescuing a friend, and Randi's own Chapter 20 sunporch masturbation (*"Dress up, panties to the side, knees wide"*).
++ LOVE: Vee actually putting her fingers inside herself in the restaurant bathroom stall this time — and freezing one inch from climax because *Randi's* face arrives behind her eyes.
++ LOVE: Randi ordering glazed pastries while Vee is in the bathroom just so she can look up when Vee returns and say *"Sticky fingers?"* with total plausible deniability.
++ LOVE: The chapter title *One Bite* — Randi taking a single neat bite of the glazed pastry before setting it down forever, and then transferring the sugar-and-butter glaze onto Vee's lower lip during their goodbye kiss so Vee tastes the pastry she never touched.
+~ L15.3 DEEPENED: Randi adds a third fake "boy" story at brunch — a composite of Pace's dance lead, Pace's signature kiss, and her own Chapter 20 secret masturbation on Vee's pedestal — specifically to push Vee over the edge into masturbating in the restaurant bathroom.
+~ L18.5 DEEPENED: After withholding the kiss in Ch 31, Randi gives Vee the two-beat kiss at the curb ("the small drawing-off, the held half-breath, then her lips once more with a little more in them" — the exact kiss she just attributed to the boy at the mixer!) and leaves the sweet glaze of her "one bite" of pastry on Vee's lower lip.
+~ W31.6 SHIFTED: Randi now has both the practice-room confession AND the full Friday night bare-bottom spanking story ("He checked" / "he kissed the spot") in hand; I'm waiting for her to bring all of this to Pace tonight!
+~ W33.7 ANSWERED: We got the Sunday brunch with Randi ("One Bite"), though Vee was so swept up in confessing Friday's spanking that the green scrunchies and Saturday night's dress viewing never even came up!

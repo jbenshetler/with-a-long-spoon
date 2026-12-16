@@ -1,36 +1,29 @@
-*capture-dag-v3-grounded · gate ch052 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha bb4cd7863344 · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch049 · history ch001..ch049 · ledger no seed 097647494a91 · 2026-12-14*
+*capture-dag-v3-grounded · gate ch052 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha bb4cd7863344 · dated · memory grounded: facts ck-ch050@consensus (audited, 8 non-fact sentence(s) dropped, 6 trimmed) + raw ch051..ch051 · history ch001..ch051 · ledger no seed 1a738aa81e1f · 2026-12-16*
 
 REACTION
 
-Oh. This is the one. A Pace chapter, finally, and it's the first time in a long while the book hurt me in the place I actually care about.
+That's the chapter I've been asking for since 49, and the book gave it to me in a way I didn't expect: not the collision, but the man alone. Pace finally gets his head back after Vee walks out, and it's the best he's been written in a while. The diner with Sheri is warm and funny. "The philosophy of your food. Lord almighty. Get over yourself" made me laugh. And Sheri's "Then not saying it matters more to you than having her" is the line the book has needed someone to say to his face. The brick-on-brick speech, with every brick true and none of them the word, is exactly the Pace I know.
 
-The diner is lovely and specific, the amber table under glass, the kid who gives Sheri a single and Pace a double. Sheri is the honest outside voice again, and "Then not saying it matters more to you than having her" is the line I've wanted somebody to say to him since chapter 44. It's the whole book in one sentence, said over fries. And "I can't." Then he goes home and drinks alone for the first time in his life.
+Then the whiskey, and the quiet turn: Randi has been gone since the green panties morning, six weeks, and he's letting her stay gone because the choosing is hers. He lets the lie stand again. And he builds the three-in-the-kitchen picture, Vee in his sheet, Randi with her feet up, nobody hurrying. That's the most chilling thing in it. He's drunk and heartbroken and still furnishing the plan.
 
-The crack I've been waiting for is here. He knows he loves her. He says it to himself, plainly, and the Daphne explanation finally makes the silence make sense: he said it once, lost everything, and decided the words were the danger. That's the first reason for his withholding that isn't the secret. I'd suspected the secret was cover, and it may be both, but this is a wound, not a strategy. It makes him more sympathetic and worse at once. He had the true answer ready on the porch and picked the smaller one out of fear. "He had hurt her because he was afraid of how much she could hurt him." Fine, I believe it.
+The morning after is plain and sad in a way I liked. The mop, the freight-train chicken and broccoli, the engine that isn't hers. He sobs over a fork. It works because it's flat. And I finally learn it: he knows he loves her, he said it once to Daphne, and he's treated the word as the thing that makes loss unsurvivable. That explains everything. It also explains it a bit too fully. The Daphne paragraph is the book telling me the diagnosis I'd already guessed ("He had taught himself that the words were the difference"). A step ahead of me, I could have used less.
 
-The morning after is the best writing in the chapter. Freezer chicken and broccoli, the shaking hands, the engine on the highway that isn't her, and then he sobs. It's raw and unshowy. The narration does explain a lot ("He had hurt her because..."), and Daphne gets told rather than shown, but I forgive it because I wanted that explanation.
+Heat is nil, but I wasn't skimming. My real frustration is that he knows exactly what to say and still doesn't, and he's alone with it while Vee builds a blonde out of spite in Ohio. Both of them are crying at the same date for the same wall. Now somebody has to break it.
 
-The Randi paragraph jabbed me too. Six weeks without her, "let it be hormones," and he's decided she has to be the one who comes. Neither of them will reach. That's the book's real engine now.
-
-And the picture he builds, the three of them at the kitchen table after, Vee in his sheet, Randi with her feet on the seat, is lovely and terrible. He still believes it can be that.
-
-Gripes: the date puzzles me, since this is Dec 31 and Jan 1 again, a third pass at the same night. No heat. But it's good, and it moves him.
-
-GATE 50 — The Usual
+GATE 52 — The Usual
 DECISION: CONTINUE
 CAPTURE: 8
-NEXT: 8
+NEXT: 9
 HEAT: 0
-ROMANCE: 3
-ALMOST-STOPPED: none. The nearest was the diner-decor and burger-bite inventory: "The kaiser gave under his teeth; the pickle came through sharp, then the cold crunch of the lettuce..."
-WHY: Sheri's "Then not saying it matters more to you than having her" and Pace's morning-after sobbing at the wrong engine are the rawest beats in a while. Daphne finally explains why he can't say it. No heat, but I'm in, and I want term to start and all three back.
+ROMANCE: 2
+ALMOST-STOPPED: none. The nearest was the diner-arrival scenery, "The place was a double-wide that had stopped being a trailer sometime around the Carter administration."
+WHY: Sheri telling him straight that silence matters more to him than Vee, then the drunk night and the sobbing over the wrong engine, is the best Pace chapter in a while. The Daphne explanation is a bit too tidy, but I'm hooked on what he does now that he knows.
 
 LEDGER
-+ LOVE: Sheri's "Then not saying it matters more to you than having her. From this seat, that feels pretty shitty." The honest outside voice.
-+ LOVE: Pace sobbing over the wrong engine, then eating the chicken anyway.
-+ SUSPICION: Pace's silence is a Daphne wound, not just cover for Randi. He may say it eventually, and the secret will be what stops him.
-+ WAITING: Whether Pace finally says it to Vee, or whether Randi reaches out first.
-~ S47.3 SHIFTED: Daphne gives a second reason for his silence; it's fear of the words, not only the secret.
-~ F47.2 DEEPENED: He stood on the stoop and let her taillights go, and he's said nothing across the whole break.
-~ S24.3 CONFIRMED: Daphne was his first love, the one he told, and losing her is why he withholds.
-~ G49.4 SHIFTED: The loop breaks by giving Pace's side, so I'll stop grumbling.
++ LOVE: Sheri's "Then not saying it matters more to you than having her," and the "philosophy of your food" laugh.
++ LOVE: Pace sobbing over a fork when the engine isn't hers.
++ FEAR: Pace knows he loves Vee and knows why he can't say it, so he's choosing the silence with open eyes, and the plan will break it for him.
++ SUSPICION: Randi hasn't come out in six weeks, and Pace is letting her stay gone, so the three-in-the-kitchen picture is his, not hers anymore.
+~ W49.4 ANSWERED: What Pace does after Vee left: he drinks, cries, and does nothing, but now I know why.
+~ W51.4 SHIFTED: Still waiting on term starting, but Pace is the one I now most want to see move.
+~ S39.4 DEEPENED: Sheri's "ironic" about not talking to her people shows the estrangement is shared with Pace, grief and not choice.

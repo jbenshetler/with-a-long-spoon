@@ -1,35 +1,25 @@
-*capture-dag-v3-grounded · gate ch046 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 82fcb0be4c34 · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch044 · history ch001..ch044 · ledger no seed 18294e9d8d8d · 2026-12-14*
+*capture-dag-v3-grounded · gate ch046 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 82fcb0be4c34 · dated · memory grounded: facts ck-ch040@consensus (audited, 9 non-fact sentence(s) dropped, 4 trimmed) + raw ch041..ch045 · history ch001..ch045 · ledger no seed 542ad3a528ba · 2026-12-16*
 
 REACTION
 
-My chest hurts. That was so painful, so profoundly perceptive about how intimacy curdles when words are withheld, and so completely devastating to read.
+The sheer, agonizing psychological claustrophobia of this chapter is suffocating.
 
-First of all, the sensory nightmare of that restaurant booth. Dragging him to Chili’s out of pure, defensive spite—demanding the neon glare, the blaring TVs, the soggy industrial skillet—was such an ugly, gorgeous, deeply human move. She picked the exact opposite of his hand-rolled pasta and sun porch stillness because she wanted to force him into the real world. She wanted to test if their bond could survive fluorescence and noise, or if it only functions as a hothouse flower behind his drawn blinds.
+First of all, the brilliance of the restaurant sequence. Vee throwing a tantrum for "normalcy"—demanding Chili's, demanding a crowded room, demanding the vulgar, bright, processed reality of being a twenty-one-year-old on a Friday night—and then watching it curdle in real time. That is such a devastating, acute piece of writing. The nachos tasting like salty cardboard, the TV overhead pulling his focus, the overwhelming auditory overload of the room—it shows that Peter hasn't just given her love and kink; he has permanently ruined the shallow, easy world she came from. She can't go back to ordinary, unexamined college life. He re-calibrated her palate, her nervous system, and her body, but he hasn't given her a legitimate place in the public world to anchor it.
 
-And the tragedy is, they were both right and both completely missing each other. Pace wasn’t disgusted by her; his hyper-observant, hyper-calibrated brain literally shorts out in rooms with four simultaneous screens and muddy ceiling speakers. He was genuinely overstimulated, squirming, turning his silverware just to keep an anchor, fighting to focus on her face. But to Vee—who is already drowning in the suspicion that she’s just a secret body he services in the woods—watching his eyes flick away to the television felt like public execution. It confirmed her absolute worst terror: that out in daylight, she isn't enough to hold him.
+And his explanation back at the house broke me. The fact that he isn't hiding her out of shame, but genuinely struggles with sensory overload in noisy commercial spaces—it's so profoundly *him*, grounded and authentic. He dismantled her accusation with utter gentleness and radical attention.
 
-And then the contrast of that meal! That broke my heart. Realizing that the processed food she used to consider a solid Friday night now tastes like salt and paste because he has quietly, thoroughly educated her palate. He ruined cheap comfort for her, just like he ruined careless sex. He has expanded her entire capacity for sensation, and now she is trapped in that expansion without any structural reassurance.
+Yet underneath all that worship, the wound remains wide open. When they were in bed and she desperately wanted him to break his control, she was begging for the emotional wall to come down with it. And even when he finally unraveled—when he took her with that raw, frantic urgency and spilled into her—the silence stayed right where it was. No label. No commitment. Just the heavy, physical proof of what they do to each other, which she can't hold up in the daylight or take to her parents. She's trapped in paradise, entirely his, but possessing none of him that can survive outside his property line.
 
-When they got back to the house and she lashed out, accusing him of freezing her out to punish her, the tension was suffocating. His quiet answer—that in a loud room he listens with everything he has and still can't hear her, but that he's listening now—was so devastatingly tender that it knocked the breath right out of her. It’s why she can’t walk away. How do you leave a man who gives you that caliber of presence?
-
-So she manufactures forgiveness. She builds a clean, heroic little mental narrative where she is the gracious one letting it go, just so she has permission to climb into his bed.
-
-And then that sex scene. God. The erotic brilliance of her begging for his control to shatter, of needing him to drop the saintly, surgical pacing and just take her out of raw, desperate hunger—and then finally getting it. Feeling him completely lose his stoic footing, driving into her undone, coming undone together.
-
-Only to wake up in the quiet, sticky dark and realize that even at his most helpless, even with his walls pulverized, he *still didn't name her*.
-
-The physical release didn't fix a damn thing. It never does. Sweating together in the dark, full of his spend, realizing that she has given over her entire soul and body to something she can't even describe to her parents without feeling like a fraud. She has no word for what they are. The jacket copy has been sitting there warning us since page one, and watching her finally hit that stone wall with her bare hands is sheer, agonizing perfection.
-
-GATE 45 — Under the Rug
+GATE 46 — Under the Rug
 DECISION: CONTINUE
-CAPTURE: 10
+CAPTURE: 9
 NEXT: 10
 HEAT: 3
 ROMANCE: 2
 ALMOST-STOPPED: none
-WHY: The excruciating realism of their dinner date exposed the core wound of their relationship—he offers total physical presence and domestic reverence, but refuses to exist with her out in the daylight. Watching her break his legendary physical control in bed only to end up right back in the cold, nameless void is peak psychological romance.
+WHY: The contrast between the sterile misery of Chili's and the ferocious intimacy back at the house was breathtaking. Vee realizing that she has traded away ordinary life for an all-consuming devotion that has no name or public reality ratchets the emotional ache to an absolute fever pitch.
 
 LEDGER
-+ FEAR: That Vee will continue using physical climax to drown out her doubts until her self-respect completely erodes
-~ [F44.1] DEEPENED: Vee actively used intense sex to bury her panic over his silence, proving she is leaning entirely on physical intimacy to avoid confronting the emptiness
-~ [F1.3] DEEPENED: Pace genuinely believes explaining his sensory overload at the restaurant fixes the issue, remaining totally blind to the fact that his refusal to name what they are is suffocating her
++ FEAR: That Vee's growing desperation for a public name will force a confrontation that blows up the entire arrangement before she discovers Randi's involvement
++ LOVE: Vee realizing how permanently Peter's bespoke care has ruined the shallow, processed outside world for her
+~ F45.1 DEEPENED: Vee's mounting resentment over the lack of a name and public standing is eroding her ability to take comfort in his physical devotion

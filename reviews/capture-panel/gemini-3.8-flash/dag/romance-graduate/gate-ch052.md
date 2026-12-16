@@ -1,37 +1,30 @@
-*capture-dag-v3-grounded · gate ch052 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha bb4cd7863344 · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch049 · history ch001..ch049 · ledger no seed 2c662f5ab4e4 · 2026-12-14*
+*capture-dag-v3-grounded · gate ch052 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha bb4cd7863344 · dated · memory grounded: facts ck-ch050@consensus (audited, 8 non-fact sentence(s) dropped, 6 trimmed) + raw ch051..ch051 · history ch001..ch051 · ledger no seed 3cb3457b48b7 · 2026-12-16*
 
 REACTION
 
-Oh, this completely broke me open. Seeing the immovable rock finally crack from the inside out was everything I didn’t know I desperately needed, and it hurt every bit as much as it healed.
+I am sitting here with tears in my throat. That hurt so profoundly, and it was so necessary.
 
-Starting at that battered, grease-scented double-wide diner with Sheri was such a stroke of genius. Sheri is the ultimate truth-teller in this universe—she doesn’t care about his stoic philosophy, she doesn’t buy his intellectualized bullshit, and she will literally steal his fries while telling him flat out that withholding the words makes him the coward in the room. When she laid it down that choosing not to speak means his fear matters more to him than holding onto the girl, she voiced the exact grievance that has been rotting between him and Vee. And watching him try to romanticize his culinary care only to have Sheri immediately puncture it with an order to get over himself was peak grounding. He needed that reality check desperately.
+First of all, Sheri. Thank God for Sheri. Putting him in that roadside diner over a greasy double cheeseburger with a woman who doesn't want anything from him, who isn't impressed by his quiet-competence routine, and who just looks him dead in the eye and calls out his cowardice for exactly what it is. When he was building his little defensive wall of rationalizations—laying out every single brick of how good he is to her, how much time he gives her, how he told her she was the most important thing—and Sheri just leveled him with the brutal arithmetic: *then not saying it matters more to you than having her.* God, that struck bone. No flowery excuses, no academic compartmentalization. Just a friend telling him plainly that he's being selfish and small.
 
-And then we come back to that empty house.
+And then we go home with him, and the armor comes off completely.
 
-The descent into the dark with the whiskey—this disciplined, hyper-regulated athlete who never drinks alone, systematically poisoning his own control just to silence the silence—was excruciating to witness. The way his phone became a gallery of ghosts, scrolling past the joyful, unscripted domestic photos of Vee with sugar in her coffee, and then running headlong into the six-week absence of Randi. He finally had to acknowledge that Randi didn't just walk away with hormones; she fled because of that green satin, because of the drawer, because the threesome fantasy was always a fragile paper shield over a terrifying amount of genuine feeling.
+Watching Peter unravel alone in that dark house was devastating. The whiskey he never drinks, the music he never plays, sitting in the recliner scrolling through photos of her like reading a book he can't close. And the physical aftermath on Friday morning—the hangover sickness, the mop bucket with bleach foam in the hall, the sheer, agonizing routine of forcing down unseasoned meal-prep chicken and broccoli out of plastic bags just to keep his machine running. It was so raw, so unglamorous, and so completely true to who he is.
 
-But the morning after. *God.*
+And then the admission. Finally, inside his own head, he confesses what we watched him do on the porch: he *knew* what she was asking for with the cracker-and-meal line. He knew the true answer was there, he felt it rise, and he actively chose the smaller, cowardly truth because he was terrified. Admitting that Daphne broke him so thoroughly at seventeen that he convinced himself the spoken words were the weapon that destroyed him—and that withholding them from Vee was just an elaborate defense mechanism to keep loss survivable.
 
-The absolute indignity of the hangover, the smell of bleach in the hall from where he lost his dinner, the mechanical preparation of cold, joyless meal-prep chicken and broccoli—it stripped away every ounce of his domestic godhood. He wasn't the master craftsman orchestrating everyone's pleasure from the center of a warm kitchen anymore; he was a wrecked, sick, lonely man shivering at a laminate table.
+The tragic, suffocating irony, of course, is that while he's sobbing over his cold chicken because a truck on the highway didn't turn up his drive, he *still* has that fantasy tucked in his head of the three of them in his kitchen. He still doesn't see that the silence where his love should be is only half of the bomb. He loves Vee, he's broken without her, and he still doesn't realize that the secret he's keeping with Randi is going to finish whatever his cowardice started.
 
-And then the core wound finally opened: Daphne. We have wondered about her since chapter one. Hearing him lay bare the logic that has governed his entire adult life—that giving your words to someone makes their departure an extinction-level catastrophe, and that silence was the only armor he had left—made his cowardice on the sun porch make profound, agonizing sense. He didn't withhold the declaration because she was just a casual body in his woods; he withheld it because she had become so massive that naming it terrified him down to his bones. He knew exactly what she was giving him with the meal metaphor, and he chose the smaller truth because he was weak when she needed him to be brave.
-
-The false alarm of the truck on the highway was the final knife. Watching his body physically lurch toward the gravel drive, straining for the hum of her beat-up car, only to listen to the engine fade into the distance—and then the complete, shuddering, weeping breakdown over cold poultry. The control is dead. The stoicism is pulverized. He is sitting alone in the ruins of the neat little world he tried to keep safe from feeling, knowing he broke the best thing in his life with his own hands. What a staggering, phenomenal chapter.
-
-GATE 50 — The Usual
+GATE 52 — The Usual
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
 HEAT: 0
 ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: Stripping away Pace’s legendary physical and emotional control to reveal the raw, sobbing cowardice behind his silence was an absolute triumph of character interiority. Sheri’s brutal honesty combined with the gut-punch reveal of the trauma behind his missing words made his reckoning with loving Vee completely unforgettable.
+WHY: Seeing Pace's courtly stoicism completely fracture under Sheri's blunt interrogation and a night of solitary drinking was breathtaking. His private confession about why he withheld the words on the porch—and that breaking sob over the sound of a passing truck—delivers staggering emotional payoff.
 
 LEDGER
-+ LOVE: Sheri’s no-bullshit clarity, forcing Pace to confront that his silence is cowardice rather than noble restraint
-+ LOVE: Pace finally having his stoic defenses utterly shattered, sobbing alone over cold chicken after mistaking a passing truck for Vee
-~ [L1.1] SHIFTED: Pace's patient, observant domestic dominance is no longer an untouchable fortress; it has completely unraveled into lonely, broken domestic devastation
-~ [G44.2] ANSWERED: Pace's deflection of the meal metaphor wasn't cold indifference or treating her as just sex; he actively knew what she offered, wanted to give it back, and chose cowardice out of absolute terror of loving someone after Daphne
-~ [G47.2] FORGIVEN: Pace's philosophical evasion is forgiven now that we see the agonizing, raw grief of him realizing he destroyed his own happiness out of fear
-~ [F1.3] SHIFTED: Pace is no longer blindly confident in his patient silence; he is fully aware that his refusal to speak has driven Vee away and broken his own heart
-+ WAITING: Pace crossing the distance to campus in January to actually spend the words he withheld
++ LOVE: Sheri calling Pace out on his cowardice and refusing to let him hide behind his excuses
+~ [F1.3] DEEPENED: Pace admitting he deliberately withheld "I love you" out of terror of being hurt like Daphne hurt him proves his emotional cowardice is actively strangling the relationship
+~ [F45.1] DEEPENED: Pace explicitly acknowledging he offered the smaller physical truth on the porch because he was too weak to be brave confirms Vee's deepest instinct about his withholding
++ FEAR: Pace's realization that he loves Vee and needs to say the words will arrive right as the deceit about Randi detonates, making his confession sound like another manipulation

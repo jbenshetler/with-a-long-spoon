@@ -1,22 +1,16 @@
-*capture-dag-v3-grounded · gate ch030 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 66849f307f53 · dated · memory grounded: facts ck-ch020@consensus (audited, 6 non-fact sentence(s) dropped, 1 trimmed) + raw ch021..ch029 · history ch001..ch029 · ledger no seed 9ce9c496eaa9 · 2026-12-14*
+*capture-dag-v3-grounded · gate ch030 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 66849f307f53 · dated · memory grounded: facts ck-ch020@consensus (audited, 8 non-fact sentence(s) dropped, 3 trimmed) + raw ch021..ch029 · history ch001..ch029 · ledger no seed f3d2c01dde92 · 2026-12-16*
 
-REACTION:
+REACTION
 
-I am sitting here with my jaw entirely unhinged. The sheer, suffocating psychological weight of this chapter is unbelievable.
+I am clutching my Kindle to my chest in complete silence because that was one of the most astonishingly written, emotionally devastating, and unbearably hot chapters of anything I have ever read.
 
-First of all, the entrance. The comedic, agonizing, painfully human realism of Vee trying to be this poised, bulletproof adult in Randi’s borrowed heels, carrying a supermarket apple pie labeled "HUMBLE PIE," only to step up to his door and immediately realize *she is taller than him*. That tiny, brilliant detail completely unraveled her carefully rehearsed little defense mechanism. But Pace—god, Pace—doesn’t flinch. He doesn't puff his chest out or get weirdly emasculated like ninety percent of standard romance heroes; he just lifts the slipping pie out of her hands, straightens the silk scarf, and tells her looking up at her is a privilege. He dismantles her armor before she can even get a full sentence out of her mouth.
+First of all, the entrance. The sheer, suffocating comedy and tragedy of Vee arriving with a store-bought apple pie labeled with serif print from a stats computer lab, standing on Randi's borrowed high-end heels, only to realize the terrible arithmetic: *she is taller than him.* That sickening jolt of insecurity—thinking she has disrespected this courtly, powerful man all over again by standing over him in the doorway—and Pace just effortlessly reaching out, disarming her, handling the slipping pie, and delivering that breathtaking line about beauty loaned out from the gods. He makes me want to weep. And then the apology itself! Vee trying to perform a clean, rehearsed script, and Pace refusing to let the wound scab over without understanding it. Hearing Vee have to drag the ugly truth into the daylight, confessing not just that the blonde rattled her, but that she *wanted* an excuse to believe the worst of him because of her own lifelong terror—it was raw, unsparing adult interiority.
 
-And the confession! She actually told him about the blonde at the bar. She stripped away the joke and laid out the raw, humiliating truth: that someone handed her a lie, and she picked it up because she was conditioned to believe she wasn't worthy of him. And Pace thanking her for saying it out loud? It’s so profoundly tender, so emotionally intelligent, that it makes the dark, predatory web surrounding them ten times more terrifying.
+And then Sunday in the kitchen. My god. The transition from playful domesticity—the whole ridiculous banter about soaking dishes being a legitimate method—to that sudden, accidental smack on the backside. Rivers captured that exact, terrifying split-second when an accidental touch bypasses the brain and lights a fuse straight down the spine. The way Vee’s body betrayed her instantly—the physical shock, the sudden ache in her chest, the involuntary reaction that Pace caught in real time.
 
-Because while they are falling genuinely, deeply in love, the trap is springing shut.
+Watching Vee try to cover her shock with sheer kinetic chatter, dragging him backward to the bed while frantically talking about dish pans just to drown out the silence, was brilliant. And Pace—sweet, observant, terrifying Pace—didn't let her hide. He just tracked her. And when she was riding him, using the friction to mask the sting until his hand came up, flat and heavy over the warm mark on her skin, and pressed down... I felt that in my marrow. That broken, unmoored *"Please"* torn out of her throat. It wasn't planned. It wasn't an engineered scene like Randi's calculated games; it was an authentic, terrifying awakening of an appetite Vee didn't even know she possessed. Pace saw the door open, stepped right up to the threshold, and held her through it without forcing a single step further.
 
-The scene at the kitchen sink made my heart leap into my throat. The domestic playfulness—arguing over soaking dishes, teasing each other—suddenly tipping on a dime when he swats her ass. The instant, involuntary shockwave of heat that tears through her body, the immediate hardening of her nipples against the thin cotton, and Pace’s eyes catching every single microsecond of it.
-
-*He knows.* Pace built a spanking bench in his bedroom. He knows impact play inside and out, and he just watched Vee’s nervous system involuntarily light up like a flare from a single swat. Watching her scramble in sheer panic, trying to babble over the silence, frantically dragging him to bed to bury the kink under frantic vanilla movement—only for the sore skin to reignite with every single thrust—was erotic tension written at the highest possible level. And then, when she’s completely spent and defenseless, Pace simply puts his warm, wide palm right over the sting and presses down.
-
-That broken, unanchored *"Please"* out of her mouth? Full-body chills.
-
-She doesn't even know what she's asking for yet. But Pace does. And the devastating dramatic irony is that the bench in the other room is already waiting for her—built by him, broken in by Randi, and now waiting for Vee to finally surrender to it. The tragedy of how pure and safe Vee feels in his house, completely unaware that her own awakening is playing directly into the script they wrote for her, is almost too much to bear.
+The tragedy, of course, is that the bench is sitting right there in the other room, waiting. The shadow of Randi hangs over every single inch of this house—the scarf, the heels, the very clothes Vee is borrowing. Vee is falling so completely, irrevocably in love with Peter, and finding her own hidden depths with him, while walking blindfolded across a minefield.
 
 GATE 30 — A Recognized Method
 DECISION: CONTINUE
@@ -25,11 +19,10 @@ NEXT: 10
 HEAT: 3
 ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: The transition from the painful, beautiful emotional honesty of her apology into that accidental, shocking threshold of pain-meets-pleasure at the kitchen sink was a masterpiece of erotic psychology. Watching Vee's body betray an appetite for impact that Pace recognizes all too well makes the looming shadow of the bench completely suffocating.
+WHY: The sheer psychological authenticity of Vee's kitchen awakening and the heartbreaking vulnerability of her apology made this a masterpiece. Watching an accidental spank crack open a completely genuine, unscripted submissive hunger in Vee—while the tragic dramatic irony of Randi's setup looms overhead—makes putting this book down impossible.
 
 LEDGER
-+ LOVE: Pace disarming Vee's height anxiety at the door with effortless, reverent grace
-+ SUSPICION: Pace now realizes Vee has a latent appetite for impact play and will begin gently, deliberately steering her toward the bench
-~ [L1.1] DEEPENED: Pace's observant care—lifting the pie, acknowledging her confession, and reading her somatic arousal at the sink—is at an all-time high
-~ [F14.2] DEEPENED: Vee feeling so profoundly healed, seen, and sexually awakened in Pace's home ensures the eventual discovery of the setup will completely destroy her
-~ [F29.2] RESOLVED: Pace didn't look at Vee and see Randi; he saw Vee's genuine heart and dismantled the heels and scarf with pure reverence
++ LOVE: Vee’s involuntary, shocked submission at the sink and Pace’s intuitive, reverent response to it
++ SUSPICION: Pace realizes Vee has a natural inclination toward kink/impact play and is going to gently test her boundaries toward the bench
+~ [L1.1] DEEPENED: Pace's observant, grounded care—thanking her for the ugly truth and handling her post-spank panic with quiet palm pressure
+~ [F14.2] DEEPENED: Vee falling completely in love, borrowing his clothes, and awakening to her own deep physical needs makes the inevitable revelation of the setup an absolute extinction-level betrayal

@@ -1,12 +1,14 @@
-*capture-dag-v3-grounded · gate ch030 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 66849f307f53 · dated · memory grounded: facts ck-ch020@consensus (audited, 6 non-fact sentence(s) dropped, 1 trimmed) + raw ch021..ch029 · history ch001..ch029 · ledger no seed 7be1f0dfa321 · 2026-12-14*
+*capture-dag-v3-grounded · gate ch030 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 66849f307f53 · dated · memory grounded: facts ck-ch020@consensus (audited, 8 non-fact sentence(s) dropped, 3 trimmed) + raw ch021..ch029 · history ch001..ch029 · ledger no seed eae3d988dae7 · 2026-12-16*
 
-Randi built this whole apology, and it fell apart at the door. Vee stood over Pace in Randi's heels and fell into the old shame reflex, bending to get the buckles off. Then Pace took the pie out of her hands and said "I'm not going to insult the loan by complaining I have to look up." I liked that a lot. The clean-machine speech Randi helped her build was useless the second he asked "But what happened?" He wanted the why, and Vee had to give it in her own broken order. That's the best thing she's done in the book. Randi's script got her to the door, and it was Vee who got through it.
+The apology scene is the best Vee-and-Pace scene since the fitting, and it works because her machine breaks. She builds a clean speech on Randi's "go in sure" script. Then Pace asks the one question the script has no line for: "But what happened?" He isn't cornering her, he really wants to know, and that wrecked me. She ends up quoting the blonde's exact words and admitting "some part of me was just standing there waiting for one." That's the real Vee, and the real Vee beats the version Randi stage-managed. Randi's whole plan, from the shoes to the scarf to the "give her a day," got Vee to the door. It didn't get her one honest sentence, and Pace got those without any coaching. I loved that.
 
-The kitchen scene is the real event. The tickle, the swat, his wet hand landing by accident, and her body answering before her mind could object. She has no joke or doctrine for it, and he saw her face. What got me is that he didn't ask, and she buried it in talk about soaking. Then the sex is both of them circling a thing neither will name, her hips stoking the sting, and his palm settling back on the spot. "Please," and then his "This?" That is hot, and it's exactly the private hunger Randi has been trying to coax out of her for weeks. Now it's Vee's, found without Randi in the room. I'm giddy and sick about it. Randi has spent a book plotting to be Vee's first, and Vee found this with Pace by accident.
+The heels gag is funny and tender. She's taller than him, she panics, he says the loan line, and the scarf is "working." Pace, who doesn't know the outfit was dressed by Randi, still compliments the thing Randi picked. That's the irony the jacket promised. It stings every time.
 
-"You're always beautiful" lands on me. It's the word that made Randi flinch in chapter 1. He says it to Vee in a bathroom doorway, and Vee takes it as plain comfort. Randi would take it as a knife. Randi is also nowhere in this chapter, which feels deliberate and a little ominous. Her shoes and scarf carried the evening, but she wasn't there for it. I think I should expect her to hear about all of it at brunch, and to hear very little of the kitchen.
+The kitchen scene is properly hot. Soaking is a recognized method, the tickle, the swat, and then his hand lands once and her body says things she didn't sign off on. Her mother's voice isn't there for once, and I noticed. Then comes "Please," attached to nothing, and she can't file the second orgasm. The best part is that both of them watch it happen and neither names it. It's a lovely small secret in a book full of big ones. I do think the reader is one step ahead here too. Vee gets spanked into a discovery about herself while Randi's bench waits in the next room.
 
-Gripes: "clean machine" runs too long, and the narration keeps explaining her shame to me. The Monday hair panic is sweet but a bit padded. I'd also like the two nights to have cost her something with Cassie, who isn't mentioned.
+The Monday-hair ending is sweet, "You're always beautiful," and it's in her smell-of-him nesting. It runs a bit long, though. The second half is a lot of domestic logistics after the peak.
+
+What's bugging me, and I'm now openly annoyed, is the "wish I was a dress" text. Vee spent a weekend in his bed and it never came up. Neither did the fake sexting, nor the delighted replies. I'm either meant to believe she's too shamed to mention it or the book is dragging out the detonation. Either way, I want it to go off. Nobody has said the word Randi or the plan for chapters, and I can feel it building under the warm sheets.
 
 GATE 30 — A Recognized Method
 DECISION: CONTINUE
@@ -14,14 +16,15 @@ CAPTURE: 8
 NEXT: 9
 HEAT: 3
 ROMANCE: 3
-ALMOST-STOPPED: none. The nearest was the car and heels interior at the start: "Randi had told her to go in sure."
-WHY: The apology breaks open honestly, and the accidental spank that wakes something Vee won't name is hot and loaded. I want to see what she tells Randi, and what Randi does when Vee has found her own hunger without her.
+ALMOST-STOPPED: none. The nearest was the long Sunday-and-Monday coda, "She hadn't meant to stay two nights."
+WHY: The apology falls apart into the truth, and that's the best thing in the chapter. The accidental spank and the "Please" are hot and a bit scary because neither of them names it. I'm impatient for the fake text to land.
 
 LEDGER
-+ LOVE: Pace taking the pie and saying he won't insult the loan by complaining he has to look up, then "Thank you for saying it out loud."
-+ LOVE: Vee shaking her head over the soaking argument, the swat and the ticklish kitchen, all of it very real. Their play is the best thing between them.
-+ SUSPICION: Vee will hide the kitchen moment from Randi, as she hid the middle of Friday night, and the real hunger will stay outside the reports.
-+ FEAR: Pace saw her face at the spank and didn't ask, so he's carrying a conclusion Randi would give anything to have, and she doesn't know it exists.
-+ WAITING: The next brunch with Randi. What Vee leaves out, and whether the cognac shoes come back.
-~ F29.2 SHIFTED: Randi's prediction held and the apology went through as she scripted it. But the script didn't survive Pace's "what happened?", so Vee improvised the truth and it worked better.
-~ W29.5 ANSWERED: Vee arrived in the black dress, cognac shoes and scarf, apologized, and stayed two nights.
++ LOVE: Pace asking "But what happened?" and Vee's scripted apology collapsing into the blonde's real words. "Thank you for saying it out loud."
++ LOVE: "Soaking is a recognized method," and then the swat, the "Please," and the thing they both saw and left unnamed.
++ SUSPICION: The unnamed spank-and-"please" is Vee discovering her own want. When Randi hears about it, she'll try to turn it into her own script.
++ GRUDGE: The "wish I was a dress" text still hasn't come up, even after two nights in Pace's bed. The delay now feels more like the book stalling than like Vee's shame.
+~ F28.1 DEEPENED: Vee walked in wearing Randi's shoes and scarf, and Pace praised the scarf without knowing it was Randi's. He never learned the staging.
+~ W29.5 ANSWERED: Saturday night happened, with Vee at his door in Randi's clothes. The apology worked. The fake text did not come up.
+~ F26.1 DEEPENED: Vee's phone still holds the fake text and Pace's phone doesn't, and the weekend passed with neither of them mentioning it.
+~ G27.4 DEEPENED: The text is still unmentioned after a whole weekend together, and it's getting hard to forgive.

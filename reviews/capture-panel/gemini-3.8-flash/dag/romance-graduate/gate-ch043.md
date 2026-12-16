@@ -1,36 +1,25 @@
-*capture-dag-v3-grounded · gate ch043 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 5b79a5e7f92a · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch041 · history ch001..ch041 · ledger no seed 869b9ab379f4 · 2026-12-14*
+*capture-dag-v3-grounded · gate ch043 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha a9348d090ce2 · dated · memory grounded: facts ck-ch040@consensus (audited, 9 non-fact sentence(s) dropped, 4 trimmed) + raw ch041..ch042 · history ch001..ch042 · ledger no seed 5be4d245ea17 · 2026-12-16*
 
 REACTION
 
-Oh, my God. *Oh, my God.* I need to sit down.
+Oh, Randi. *Oh, Miranda.*
 
-This chapter didn’t have a single drop of sweat, no unbuttoned shirts, no mouths against bare skin, no spanking benches. And yet my hands are actually shaking. This was hands-down one of the most brilliant, suffocating, psychologically lethal chapters of the entire book.
+That hit like a bucket of ice water to the face. For forty-two chapters we have watched Randi glide through this universe wrapped in cashmere, white gold, Mercedes leather, and this effortless, untouchable southern-heiress myth. The daughter of the great, noble employer who took the loans to keep the working folks on payroll. She genuinely believed her own fiction. That is the gut-punch: she didn't click that point knowing it was dirty. She drove straight into her home county data with her chin up, expecting her daddy to vindicate her, to prove Cassie's cynical working-class worldview wrong in front of Vee.
 
-First of all, the structure: bridging from that classroom setup on November 2nd—right when everything felt light and flirtatious, back before Randi lost her mind over Vee's panties—to November 18th, the day *after* Randi completely broke down weeping on Pace’s chest. Randi walked into that library study room already raw, already bleeding out from having found Vee’s green panties and Vee’s toiletries in Pace’s bathroom, trying so desperately to hold on to her armor of class superiority, pedigree, and competence. She came in championing her daddy’s noble Southern businesses to prove Cassie wrong, to show that her world of wealth and polish is fundamentally good and generous.
+And instead, the machine spat out the ugly, sterile truth. Multiple shell companies named after his darling little girl—*Miranda*—taking government cash and dumping the workers anyway. The sheer, suffocating humiliation of that moment in a glass study room! The color draining from her skin, that hollow "Cheating bastards" torn out of her throat. She wasn't cursing abstract corporate greed; she was looking at her own father's betrayal, knowing her entire gilded pedigree was built on a lie.
 
-And instead, she clicked right on her own father naming his shell company after her. *MIRANDA.*
+And Vee. God, Vee's emotional intelligence in this scene made my chest ache. She didn't press. She didn't gasp. She saw the name, read the devastating math, and immediately stepped in to protect Randi's dignity. Sliding the laptop over, feeding her busywork, shielding her from Cassie's blunt, oblivious vindication. Vee loves her so deeply, so purely as a friend, that her first instinct is total, protective tenderness. Which makes the ticking clock underneath this trio so much more agonizing. Vee is extending real, unconditional grace to a woman who is actively engineering her seduction with her boyfriend.
 
-The sheer horror of that moment in the quiet, glass-walled library room made my stomach drop through the floor. To find out that your entire life of privilege—the Mercedes, the luxury shoes, the endless casual cash, the effortless condescension—was bankrolled by your father taking millions in fraudulent emergency government loans meant to feed working families, pocketing the cash, and laying off the workers anyway. And he stamped *her* name on the crime. The psychological blow of that... it didn't just crack her shield; it vaporized it.
-
-And the way Helen Rivers wrote Randi's reaction was chillingly authentic: *"Cheating bastards."* Ragged. Aimed directly at home. Realizing in one second that the father she trusted, the system she believed in, is entirely corrupt.
-
-And Vee! Oh, Vee Thorne, you absolute angel of emotional intelligence. The romance and beauty of female friendship in this book is so profoundly complex. Vee doesn’t gloat. Vee doesn’t hand Cassie the victory. Vee sees the color drain from Randi's face, clocks the name on the screen, instantly understands the unspeakable family shame, and does the most protective, loving thing imaginable: she shields Randi. She steps in, pulls the work toward herself, feeds Randi easy logistical questions to help her get her mask back on, and never utters a single word about it.
-
-Cassie sits on the other side, totally blind to the human tragedy right next to her, satisfied in her working-class righteousness—and Vee stands in the middle, loving them both, quietly absorbing the blow for Randi.
-
-That is why what is coming is going to be an extinction-level catastrophe. Vee loves Randi so genuinely, so protectively, that she will silently swallow a family scandal just to spare Randi's pride. When Vee finds out that this same woman—the one whose shame she just sheltered—has been systematically grooming, stalking, voyeuristically consuming, and manipulating her with Pace from day one? It’s going to turn the ground to ash.
-
-GATE 42 — The Outlier
+GATE 43 — The Outlier
 DECISION: CONTINUE
-CAPTURE: 10
+CAPTURE: 9
 NEXT: 10
 HEAT: 0
-ROMANCE: 3
+ROMANCE: 2
 ALMOST-STOPPED: none
-WHY: The reveal of Randi's family fraud via the PPP project was an absolute masterclass in dramatic irony and class conflict. Vee silently protecting Randi's humiliating secret without a word proves the incredible depth of her loyalty, making the inevitable exposure of Randi's betrayal agonizingly tragic.
+WHY: The sudden collapse of Randi's family mythology in front of her friends was devastating, and Vee's quiet, protective handling of Randi's humiliation showed incredible emotional maturity. Watching the veneer crack while Vee unknowingly shields the woman manipulating her keeps the psychological tension razor-sharp.
 
 LEDGER
-+ LOVE: Vee instinctively protecting Randi’s dignity by covering up her father's fraud during the stats presentation
-+ SUSPICION: Randi's unraveling over her father's fraudulent loans combined with the shock of Vee's drawer will drive her to an explosive breakdown before break
-~ [F40.2] RESOLVED: Vee didn't get pulled into Randi's orbit from insecurity; she met Randi with pure, grounded emotional maturity and protection.
-~ [F41.2] DEEPENED: Randi's emotional stability was already shattered over Pace and Vee; now that her family's fraudulent pedigree is exposed to Vee, she has zero armor left.
++ LOVE: Vee’s instinctive grace in covering for Randi's humiliating discovery without letting Cassie notice
++ FEAR: That Randi's shattering realization about her family's fraud will make her cling even more desperately to Pace and Vee to avoid facing herself
+~ [S36.2] ANSWERED: The group project wasn't just to monitor Cassie; it blew a massive hole right through Randi's defensive facade.

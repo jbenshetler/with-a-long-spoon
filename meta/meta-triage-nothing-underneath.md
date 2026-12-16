@@ -432,3 +432,32 @@ Stage P4: agency — she carries her body to him because the words failed.
 - `:131`: the praised "no room in her for wanting anything he hadn't given" (6 readers;
   three caught the irony) kept; added "She had wanted him back more than anything, and
   now she had him." before the hand in his hair. The section's last line now means him.
+
+## Shower recall — 2026-12-16
+
+`:9`: "Randi came and went under the noise of it, take this into your own hands, you've
+got the goods, gorgeous girl" → "*I'd rather have him*, and Randi under the noise of it,
+*you've got the goods, gorgeous girl*." Vee's own decision from {{My Friend Randi}}
+(`my-friend-randi.md`, "I'd rather have him without a name. Without my pride.") comes
+back where the plan firms; Randi's line, now "Then I know what to do", no longer says
+"take this into your own hands." See `meta-triage-my-friend-randi.md`, "Vee owns the
+decision".
+
+## Close — 2026-12-16 (trial)
+
+`:131` "She had everything she had driven out through the cold to get." → "She had gotten
+what she came for." Author ruling "(a) to try", made over praise: two capture lanes read
+the old line's irony (deepseek: "She drove out through the cold to get the word and came
+home with a coat…"; glm: "carrying the hunger for the name… got the body's whole language
+instead"). The new line keeps both readings, him and the word she came for in
+{{Believe Me}}. Re-read to judge; revert if the uptake drops.
+
+## Door — 2026-12-16 (Vee owns the decision)
+
+`:59` now: "…she held on to what she had decided on Randi's bed. *I'd rather have him.* Not
+one question, then. Not one word he could fold his arms against. *Words are the whole
+war.* She wanted him back more than anything. More than her pride." Supersedes the earlier
+door wording above (two Randi quotes, "what Randi had told her"), which four of five
+capture lanes read as Vee acting on Randi's orders. One Randi line stays as the method, so
+the irony of cutting off "Vee, I l—" holds. See `meta-triage-my-friend-randi.md`, "Vee owns
+the decision".

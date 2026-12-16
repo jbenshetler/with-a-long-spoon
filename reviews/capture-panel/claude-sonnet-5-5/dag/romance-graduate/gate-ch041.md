@@ -1,30 +1,26 @@
-*capture-dag-v3-grounded · gate ch041 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha a7767854789e · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch039 · history ch001..ch039 · ledger no seed 976ba0dfc532 · 2026-12-14*
+*capture-dag-v3-grounded · gate ch041 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha a7767854789e · dated · memory grounded: facts ck-ch040@consensus (audited, 9 non-fact sentence(s) dropped, 4 trimmed) · history ch001..ch040 · ledger no seed 2f8b5b854f10 · 2026-12-16*
 
 REACTION
 
-This is the soft, aching little chapter after Randi's dark bedroom, and it's a deliberate step down into Vee's ordinary world. I liked it more than I expected, though it's another quiet one. That makes the third or fourth in a row without a Randi-and-Pace collision, and my patience is a finite resource.
+A short, soft, dorm-room chapter, and I'll admit the book earned it after Randi's section last time. It's the first time in a while I've seen Vee among friends, and it's warm. Kayla sniffing the shirt, "kinda generic," and Meg's flat "She just washed it" are funny, and the way Vee watches the shirt settle under Kayla's hand is the small ache. Her joking "we'd have to get out of bed" and then "he reads to me, with voices" is her building the version of him she can show. Everyone's telling edited stories again, including her.
 
-The best thing is Meg's end-of-chapter whisper: "He hasn't said it?" and then "Do you want him to?" Vee can't answer. That's the book's whole premise, surfacing in the mouth of a girl who knows nothing. Meg is the one who sees, the way Cassie does. Cassie is asleep with her face to the wall, and I'm uneasy about how few words she gets.
+Meg is the real find. "Each time Kayla said *boyfriend*, you didn't look happy" is the sharpest anyone's been about Vee since Cassie. "Do you want him to?" and then not making her answer. Vee can't say yes out loud, and I hold that against nobody. It's the ch37 "he never said" wound, surfaced to someone who isn't Randi, and not told to Randi at all. I like that.
 
-The shirt scene is quietly cruel. Kayla sniffs it and says "kinda generic... to me," and Vee watches Meg fix it with "She just washed it." Vee has been scrubbing Pace out of his own flannel, and wears it to bed smelling of fabric softener. The line "we're not to the point of carrying my dirty undies out there" is a nice tell. Pace's house has a drawer for her, and still not a laundry basket.
+Then the shirt on bare skin, nipples tightening, his arm over her ribs, and the sniff that gives her only softener. The smell of him is gone, and she's holding a washed ghost. Quiet, lovely, a little sad.
 
-The cover story is the dramatic irony I was waiting for. "He reads to me. He even does voices." It's sweet and plausible, and it's nothing like what she told Randi. She edits the two audiences differently, and neither one gets the whole man. "That's your Pace face" and "Randi" in the same breath is how I'd like to see her get caught.
+No Randi, no Pace, no heat to speak of beyond the shirt. Pace-and-Randi's collision is still ahead and I'm impatient. This is a breather, and one I'd accept, but another one would test me. The *Titanic* old couple drowning in bed is the book underlining things again, a little.
 
-Gripes: no heat at all, just the flannel against bare skin. The popcorn-and-Titanic stretch is long for what it does. I also want Randi walking up that gravel road, because the book has put off Randi-meets-Pace for about eight chapters.
-
-GATE 40 — Kernel
+GATE 41 — Kernel
 DECISION: CONTINUE
-CAPTURE: 6
-NEXT: 7
+CAPTURE: 7
+NEXT: 8
 HEAT: 1
 ROMANCE: 2
-ALMOST-STOPPED: none. The nearest was the Titanic watching stretch: "By the time Jack slid away into the black water all three of them were crying, Kayla loudest, Meg with her jaw set hard."
-WHY: Meg's "He hasn't said it? Do you want him to?" and the fabric-softener flannel are small, precise hurts. It's a quiet, heat-free chapter, and I'm owed Randi and Pace in one room soon.
+ALMOST-STOPPED: none. The nearest was the hallway-and-basket opening, "the hall had the whole building's heat in it."
+WHY: Meg's "Do you want him to?" is a real, gentle knife, and the washed shirt that no longer smells of him is a small perfect ache. It's a low-heat bridge, so I want Pace and Randi's night back soon.
 
 LEDGER
-+ LOVE: Meg's "He hasn't said it?... Do you want him to?" She's the new person who sees Vee clearly.
-+ LOVE: Vee in the washed flannel, bare under it, smelling only of fabric softener.
-+ SUSPICION: Vee tells each audience a different Pace (reads Alice with voices to the girls, spankings to Randi), so the stories will collide.
-+ GRUDGE: Randi and Pace still haven't shared a scene since the kiss, and the book keeps stepping around the collision.
-~ F32.3 DEEPENED: Cassie is asleep face-to-wall and says nothing, while Meg takes over her role as the friend who sees.
-~ L36.2 DEEPENED: Meg asks outright whether he has said it, and Vee can't say she wants him to.
++ LOVE: Meg noticing Vee's face each time "boyfriend" came up, and asking "Do you want him to?" without making her answer.
++ LOVE: The washed flannel smelling only of fabric softener, Vee holding a ghost of him.
+~ S37.3 DEEPENED: Vee is now visibly hurt by the unsaid word, and others can see it too.
++ SUSPICION: Vee's cheerful edited stories to Kayla and Meg (reading in his lap, voices) are a polished front over the missing word.

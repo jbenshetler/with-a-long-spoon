@@ -4337,6 +4337,13 @@ text = "She reached for the word after it and didn't have one, and laughed at he
 note = "author kept: 'the whole of himself turned on her' — climactic totality-as-content use, panel-praised paragraph"
 
 [[ok]]
+fp   = "a89945c4e50d"
+rule = "began-to"
+file = "scenes/nothing-underneath.md"
+text = "The lock began to turn, and she held on to what she had decided on Randi's bed."
+note = "Re-armed by the author-approved door edit 2026-12-16; previously acked, sentence unchanged in substance (the lock turning)."
+
+[[ok]]
 fp   = "b42b61547994"
 rule = "began-to"
 file = "scenes/nothing-underneath.md"

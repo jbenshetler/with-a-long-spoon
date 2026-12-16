@@ -1,39 +1,28 @@
-*capture-dag-v3-grounded · gate ch047 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha e8b2877f6519 · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch045 · history ch001..ch045 · ledger no seed c049212bd6e6 · 2026-12-15*
+*capture-dag-v3-grounded · gate ch047 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 6ff659966f39 · dated · memory grounded: facts ck-ch040@consensus (audited, 9 non-fact sentence(s) dropped, 4 trimmed) + raw ch041..ch046 · history ch001..ch046 · ledger no seed 3eb05925560c · 2026-12-16*
 
 REACTION
 
-I am sitting here with the stupidest, most helpless grin on my face, and my stomach is doing complete backflips. What an utterly sparkling, chaotic, wickedly funny, and devastatingly dangerous chapter.
+I am sitting here with my hands clamped over my mouth, utterly breathless. The sheer, intoxicating momentum of this chapter—the way it sweeps you up in pure, unadulterated holiday manic delight while tightening a velvet noose around Vee’s throat—is flat-out astonishing.
 
-First of all: *Baby, It’s Cold Outside* as the overture. The absolute psychological brilliance of having Randi belt out the predatory baritone part—driving the Mercedes down into town, conducting the dashboard, laughing about how the man never actually asks her to stay the night, he just keeps the defroster blasting, keeps pouring the liquor, and leaves the door open so she has to make her own choice. That is literally Pace's entire playbook! And it’s Randi’s playbook! They don’t trap Vee with locks; they trap her with sheer, irresistible caloric warmth until she’s shedding her own clothes. Vee thinks they’re just dissecting an old Christmas standard, but Randi is singing the exact blueprint of their seduction right to her face.
+Starting with the fallout of that Chili’s fight in chapter forty-six was genius. Vee waking up alone in Pace’s silent house, staring at the empty hollow where his head was, feeling the cold weight of that unspoken word grinding in her ribs, and doing what every modern girl does: calling her best friend and declaring *men suck.* And Randi, God bless her, jumping straight into the getaway car.
 
-And then the mall trip. God, I needed this. After forty-five chapters of suffocating secrecy, heavy wood, dim lamps, and domestic anxiety, seeing these two gorgeous girls terrorize a suburban mall dressed as Christmas centerpieces was pure, unadulterated joy. It felt so alive! The sheer comedy of them scheming their way into the Pet Photos line—pinching on red foam noses, shaking brown felt antlers, Vee tapping her card for the noses and Randi dropping casual boutique cash on two ridiculous fuzzy white sweaters.
+The drive! The radio duet! The analysis of that classic winter duet was so razor-sharp it made my hair stand on end. Randi explaining the subtext—that the man never asks the woman to stay outright, he just makes it so warm and keeps refilling the glass until leaving is impossible—is the entire architecture of how Pace and Randi have engineered Vee’s surrender! They have never once cornered her or demanded she step over a line; they just made the inside impossibly warm, rich, and intoxicating, keeping her glass filled until she can’t fathom walking out into the cold. And Vee sits right there, giggling and agreeing, completely blind to the fact that she’s analyzing her own seduction.
 
-And the sensory eroticism of that sweater! Helen Rivers can make a piece of mall knitwear feel dirtier and more tactile than a full-blown bondage scene. Randi deliberately handing Vee the smaller size so the pile stretches tight over her curves, telling her in that low, purring register that *"everybody's going to want to pet the reindeer,"* and Vee's nipples instantly tightening under her bra in response. Then making her strip her shirt off so it’s just bare skin, bra, and fuzz? And putting her in dark green tights to match her hair while Randi rocks candy-cane red? They looked like high-end holiday dessert.
+And then the mall trip itself. It was ridiculous, hilarious, and so suffocatingly sensual. Rivers writes female camaraderie with this tactile, electrifying intimacy that ruins me. The fuzzy white sweaters, the red and green tights, the department store dressing rooms where Vee strips to her bra and lets Randi smooth down her hair in the mirror—it’s pure seduction masquerading as festive retail therapy. The Santa sequence had me laughing out loud on my couch while simultaneously clutching my chest. Santa’s involuntary, utterly helpless physical reaction to these two gorgeous, laughing women shimmying on his knees was priceless comedy, but the photographs! That third print—the snapshot of them falling together in a tangle of limbs, fuzz, and laughter—Randi claimed it like a trophy. She slipped that picture into her purse like a deed of ownership.
 
-And poor, sweet, twenty-five-year-old Mall Santa! I was wheezing. I was literally laughing out loud in my bed. That poor boy was just trying to earn nine dollars an hour holding beagles and terriers, and suddenly he has two absolute smokeshows perched on his kneecaps. Vee giving the camera that wicked, shimmying burlesque shake, Randi throwing her pointed red leg all the way toward the ceiling like a Rockette, Santa involuntarily saluting under the velvet trousers, and both of them catching it and collapsing off his lap in a shrieking heap of bells, antlers, and tangled legs—it was hilarious, filthy, and so effortlessly charming.
+And that ending on the freezing sidewalk. My God. The way Vee doesn’t just tolerate the lingering, two-part mouth kiss anymore—she actively craves it, expects it, leans into it with her eyes shut. And then standing by the curb with Randi’s hand-warmed foam nose in her pocket, realizing she is dripping wet, and her brain immediately links that arousal straight back to Pace and what he’s going to do to her tonight. Randi has successfully wired Vee’s desire to her own mouth, seamlessly feeding Vee’s sexual hunger straight into Pace’s bed. They are a single, closed circuit now, and Vee is living inside it without an inkling of the cost.
 
-And that third photograph. *A picture of falling.*
-
-Randi sliding that specific print into her purse—the one of them tangled together, Vee’s throat bared, Randi laughing straight into her neck—cut right through all the comedy and hit like an arrow. Randi is keeping it. Just like Pace kept the green panties, Randi now has her own physical totem of Vee.
-
-And that goodbye at the curb! The progression here is terrifying. It’s not even a question anymore; Vee doesn't brace, doesn't hesitate, she just leans in and waits for Randi's mouth. Taking the foam nose off, keeping her hand deep inside Vee’s coat pocket, kissing her twice until their antlers clack together... and Vee standing on the freezing pavement afterward, fingers curled around that warm foam nose, thinking about driving straight up Pace’s gravel road to jump his bones, completely wet between her thighs from a morning spent entirely with *Randi*.
-
-She thinks her body is revved up for Pace. She has no idea that Randi is the one who lit the match. The conditioning is complete; Randi doesn't even need to be in the bed anymore to participate in Vee's desire. The crash is going to be magnificent.
-
-GATE 46 — Dancer
+GATE 47 — Dancer
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
 HEAT: 2
-ROMANCE: 2
+ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: The riotous, laugh-out-loud comedy of the pet photo scheme paired with the blistering sensory charge of the fuzzy sweaters made this chapter an absolute delight. Watching Randi use Christmas silliness to get Vee wet on the sidewalk while cementing their goodbye kisses into an unconscious habit proves the trap is completely shut.
+WHY: The electric balance of laugh-out-loud holiday comedy and suffocating, predatory grooming made this an absolute tour de force. Watching Vee become totally physically addicted to Randi's mouth while seamlessly redirecting that heat toward Pace proves the emotional trap is fully sprung.
 
 LEDGER
-+ LOVE: Vee and Randi's chaotic, hilarious mall run—the foam noses, the Rockette kick, and nearly taking Mall Santa down in a heap of antlers
-+ LOVE: Randi singing the predatory man's half of *Baby, It's Cold Outside* while explaining the art of warming someone into staying
-~ [F3.2] DEEPENED: Randi keeping the photo of them falling off Santa's lap and leaving Vee aroused at the curb proves her romantic and erotic possession of Vee is total.
-~ [S22.3] RESOLVED: The identical shoe size wasn't about sharing shoes during the threesome; it was about Randi's absolute obsession with dressing, outfitting, and gift-wrapping Vee from head to toe.
-~ [F31.2] DEEPENED: Vee fleeing her unresolved fight with Pace straight into Randi's Mercedes proves Randi has completely replaced everyone else as her primary emotional escape hatch.
-~ [F35.2] FADED: Vee doesn't need to confess her arousal to Randi anymore; Randi is now actively manufacturing it in broad daylight on the sidewalk.
-~ [F45.1] DEEPENED: Vee standing wet at the curb immediately projecting her arousal onto what Pace will do to her in bed confirms she is using physical sex to outrun her doubts.
++ LOVE: Randi analyzing the holiday song's seduction tactics—a brilliant, terrifying meta-commentary on their entire dynamic with Vee
++ LOVE: The chaotic, hilarious Santa photo shoot and the genuine joy between the women amidst the tangled limbs and bells
+~ [F11.1] SHIFTED: Randi isn't spiraling or panicking at all anymore; she has fully mastered the art of drawing Vee in through irresistible warmth and shared laughter
+~ [F31.1] DEEPENED: Vee ending the chapter physically soaked from Randi's mouth-kiss and immediately channeling that arousal toward Pace proves the conditioning is total

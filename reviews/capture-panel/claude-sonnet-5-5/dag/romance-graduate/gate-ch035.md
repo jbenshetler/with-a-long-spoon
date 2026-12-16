@@ -1,28 +1,30 @@
-*capture-dag-v3-grounded · gate ch035 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 91b5e0fb413a · dated · memory grounded: facts ck-ch030@consensus (audited, 10 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch034 · history ch001..ch034 · ledger no seed d06f94cbc2af · 2026-12-14*
+*capture-dag-v3-grounded · gate ch035 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 91b5e0fb413a · dated · memory grounded: facts ck-ch030@consensus (audited, 3 non-fact sentence(s) dropped, 1 trimmed) + raw ch031..ch034 · history ch001..ch034 · ledger no seed be2d096c3f30 · 2026-12-16*
 
 REACTION
 
-Oh, this is the one where the book finally let me sit inside the report itself, and it's so much hotter and nastier than the closet, because it's out loud in daylight with a mimosa. Vee tells the whole spanking. "He checked." "Inside?" And Randi gets every degree of it, slowly, while Vee's body answers in a chair on a glass porch. The pantsing is a real laugh. The scandalized-and-thrilled "The cheeky devil" is Randi doing her job, and I could feel what it costs her to do it so brightly.
+Well, that's the chapter I'd have written if I wanted to be mean to everyone, and I mean that as praise. Vee retells the bet, the checking, the strip, the heels, the bed, all of it, across a tablecloth to the woman who has been in the room's mirror the whole time. The telling is the sex scene here, and it works. Her body keeps pace with each sentence. The "confession to a priest" line is almost too apt, but the thighs pressed together under the cloth are the real thing.
 
-The bathroom is the best part. Vee gets as far as one finger and then Randi's face arrives behind her eyes and she stops, frustrated and cowed at once. That's the hinge. The thing she wants and the person she wants it in front of have merged, and she doesn't know it. "Sticky fingers?" is the cruelest line in the book. I physically winced. And then the pastry: a door or a wall, and Vee *can't tell*. I can tell. Randi knew exactly. She said it on purpose or she couldn't stop herself, and either one is chilling.
+Randi, meanwhile, is a sniper. "Vanilla" is a perfect little bait. Vee spends "he is not vanilla" like money, and Randi gets the whole weekend out of her for the price of a dig. Then the Radford story, built to tip Vee over the top, and it does. I noticed Randi is working off a script of Pace's own habits. The "spanked, then he kissed the spot" Vee gave her is information Randi already knew from the inside, and she asks "what was it like?" anyway. That's the ugliest, best thing here.
 
-Then the one-bite pastry, the unfinished sweetness on Vee's lip from a glaze she never touched. That's the kiss, and it's the third or fourth time the goodbye has grown. "Best friend in the whole world" sung over the knife is perfect. Randi's vanilla jab and the invented Redford mixer story are plainly cover, and she's masturbating-in-a-stranger's-bed again, handed over as bait. She's feeding Vee the exact picture.
+The bathroom is where it hurts. Vee stops herself because Randi's face shows up behind her eyes. That is the wrong face for that moment, and she stays cowed and obedient and can't tell why. Then "Sticky fingers?" and I laughed out loud, appalled. I'm not sure if Randi means it as a knife or a wink, and Vee can't tell either. The pastry glaze on her lip at the end is a wonderful closing image. Vee tastes a kiss from a pastry Randi bit, and Vee never touched it. It's intimate and a little sinister.
 
-Gripes: the narration over-explains Vee's body a lot ("the shame and the heat were not two things"), and the porch-light stuff runs long. Still no Cassie, and the reunion stays in Randi's report-mill. Also I'm itching for the Pace side of that forged text.
+What bugs me: the narration is explaining feelings again ("the shame of it and the heat of it were not two things"), and the setup is a repeat of the brunch pattern I've read several times. Randi's "best friend in the world" is classic sweetness-as-leash. And the forged text still hasn't touched Randi's table at all. Pace is surely about to ask what text, and this chapter ignored it. But the heat is real, and I want Pace's answer.
 
 GATE 35 — One Bite
 DECISION: CONTINUE
-CAPTURE: 9
+CAPTURE: 8
 NEXT: 9
 HEAT: 3
 ROMANCE: 2
-ALMOST-STOPPED: none. The nearest was the long porch-and-menu arrival: "There was no velvet here, nothing to drink the noise."
-WHY: Vee telling the whole spanking over mimosas, stopping herself in the bathroom with Randi's face behind her eyes, and "Sticky fingers?" is the hottest, meanest beat in a while. The unfinished pastry glaze on her lip is a great small last image.
+ALMOST-STOPPED: none. The nearest was the opening room-and-menu inventory, "The whole south side was glass, a long bright sun porch of it."
+WHY: Vee retelling the spanking across the table while her body follows every line is properly hot, and Randi's "Sticky fingers?" is a terrific unreadable knife. The brunch pattern is familiar and the narration over-explains, but the pastry glaze ending got me.
 
 LEDGER
-+ SUSPICION: "Sticky fingers?" was deliberate. Randi knows exactly what Vee did in the bathroom and wanted her to know it.
-+ FEAR: Vee's arousal and shame are now fused to Randi's gaze, so Randi has become the audience for Vee's body whether either of them says so.
-+ SUSPICION: Randi's Redford story is another invented cover, built to seed the picture of her touching herself.
-~ W31.6 SHIFTED: Still no Pace–Randi scene. Randi got the full spanking from Vee, so what she tells him next is the open question.
-~ F30.4 DEEPENED: Vee now told Randi that Pace "checked," so Randi holds the whole kitchen and bedroom account.
-+ WAITING: Pace's reaction to the forged "dress" line, and Randi at his house after this brunch.
++ LOVE: "Sticky fingers?", and Vee unable to tell whether Randi handed her a door or showed her there never was one.
++ LOVE: The pastry glaze on Vee's lip at the end, a kiss that tastes of something she never ate.
++ SUSPICION: Randi stopped Vee's story short of nothing this time. She took everything, so the "vanilla" jab was a pry to get the weekend out of her.
++ FEAR: Vee stopped her own hand because Randi's face was in her head, so Randi is now inside her private pleasure.
++ GRUDGE: Another brunch retelling of a scene I just read, with the narration spelling out that shame and heat are one thing.
+~ F34.3 DEEPENED: This chapter skipped Pace's reaction to the forged line, so the blindside is still pending and I'm impatient.
+~ W33.4 ANSWERED: Sunday with Randi happened, and Vee told her everything about the bet and the spanking.
+~ F31.1 DEEPENED: Vee volunteered the bet and the check to Randi, and the "deserve it" framing is now just erotic.

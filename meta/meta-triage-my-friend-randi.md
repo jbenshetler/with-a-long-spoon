@@ -285,3 +285,20 @@ reason is also a reason you kiss someone you love; never stated. The door dialog
 unchanged (author: no verbal extension to Randi — overexplaining is the tell, and she is
 lying to herself). "She didn't kiss her friends like that" was drafted and replaced (too
 on the nose).
+
+## Vee owns the decision — 2026-12-16 (second pass)
+
+Capture re-read of Vol 2 (2026-12-16): four of five lanes credited the forgone word to
+Randi at `nothing-underneath.md` ("on Randi's orders", sonnet; "Randi's instruction
+stopped Vee from hearing him", sol); no reader quoted Vee's "I want him back more than
+anything." Vee wanted, but never said what she'd give up; Randi's "Don't use them" was
+the first renunciation on the page. Author ruling: **Vee makes the decision; Randi
+authors the mechanism, not the decision.** `:95–101` now: "I don't care anymore" cut;
+"You're sure?" Randi wasn't smiling. "Really sure, gorgeous?" / "I've seen what my life
+is like without him. I can't live that way." It came out steadier than anything she'd
+said since the plane. "I'd rather have him without a name. Without my pride. I'd rather
+have him." / "Okay." Randi let out a breath. "Then I know what to do. Words are the whole
+war…" "Without my pride" sets up the coat beat (`:109`), where the pride comes back as
+her mother's voice. "Then you take this into your own hands" is gone, so its recall at
+`nothing-underneath.md:9` now recalls Vee's own line: "*I'd rather have him*, and Randi
+under the noise of it, *you've got the goods, gorgeous girl*."

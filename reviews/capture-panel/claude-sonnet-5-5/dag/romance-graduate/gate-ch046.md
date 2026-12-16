@@ -1,32 +1,28 @@
-*capture-dag-v3-grounded · gate ch046 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 82fcb0be4c34 · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) + raw ch041..ch044 · history ch001..ch044 · ledger no seed 5b15c62f0802 · 2026-12-14*
+*capture-dag-v3-grounded · gate ch046 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 82fcb0be4c34 · dated · memory grounded: facts ck-ch040@consensus (audited, 9 non-fact sentence(s) dropped, 4 trimmed) + raw ch041..ch045 · history ch001..ch045 · ledger no seed 582917ca727f · 2026-12-16*
 
 REACTION
 
-Okay, this is the one I wanted. Vee finally says something out loud, too loud, in the dark, and it's ugly and true. "I'd just like to know if we'll ever be seen in public again." That's the question under all of Randi's brunches, and Vee puts it to the one person who can't answer it. I winced at "if we're just sex," because she's half right and wrong about the half that matters.
+Okay, this is the chapter the book has been circling since ch37, and it finally lets Vee say the thing out loud. She asks "Is this what we are now?" at the wrong volume, and I felt it in my teeth. The ugliness is good. She's loud, she picks a fight, she lies that he went cold after the Rusty Nail when she knows she was the one who did. That's a real woman misfiring, and I love her for it. I'm also glad it's a different shape from the porch. The porch was her sentence handed over politely. This is the sentence coming out as a bark.
 
-The Chili's scene is the best thing here, and the book is smart to run it from inside her misreading. I know what she can't: the television above her head, his eyes sliding up, the fork squared to the table edge, the flicker of irritation he hides. That isn't coldness. It's noise and sensory overload, and he tells her so, "I listen as hard as I know how and I still can't hear you." She reads it as shame at being seen with her. It's the jacket premise as a lovely, awful misunderstanding, and he answers with "I'm listening now" instead of the word. Her taking it as nearly enough, and calling it forgiveness, made my chest hurt.
+Pace's answer is the best thing in it. "Where do you want to go tonight?" He doesn't answer the question and she can't tell. I know what he's dodging, and the book lets me watch him be kind and evasive in one move. Then Chili's, and the part that got me: she reads his flicker of irritation and his eyes sliding past her as not wanting to be seen with her. I read it as the TV and the noise. He says so in the front room, "too loud, I can't hear you," and it's a true thing that also happens to be convenient. She takes it as nearly the word, and I'm cringing in the good way. She forgives him for something he didn't do, and then lies awake knowing it wasn't enough.
 
-The nachos are good. "To food what a billboard is to a painting." She's been ruined for her old life, and she says it to herself as a grudge: "He had ruined it for her."
+The nacho paragraph is great. "A billboard to a painting" is a little pleased with itself, but the idea is right: he's ruined her palate for ordinary things, and "Not just this" is the real sentence in it.
 
-The sex is hot and has a new turn. She wants him rough and he's careful, then he breaks, and she has "the control she'd been begging him to lose." But the ending is the point: she lies awake, marked all over, and she doesn't have a name. "He'd given her all of it and not the name." I'm sick about it.
+The sex is hot and does its job. The chest-and-mouth stretch is long, and I liked her wanting him to lose control and then getting it. But the heat is in service of the ache. "She came with his name in her mouth and not the other thing." And the closing, where she's marked all over and has no name for the best thing in her life, is a restatement of ch45 and ch37. I've now had this exact ending three times. I know the jacket says it's the engine, but the narration is spelling it out again, and it does go on. Still no Randi, no Cassie, no plan moving. I'm fine for one more of these, not two.
 
-Gripes: it's the third chapter in a row of Vee wondering about the name. I've now had this beat in 43, 44 and 45, and the narration says it twice more here (the "belonged to him, but did he belong to her" stretch). I got it. Pace has also withheld again, the fourth or fifth time. Randi, MIRA and the photo are all still offstage, and my patience is thinning. The heat saves it.
-
-GATE 45 — Under the Rug
+GATE 46 — Under the Rug
 DECISION: CONTINUE
-CAPTURE: 7
-NEXT: 7
+CAPTURE: 8
+NEXT: 8
 HEAT: 3
 ROMANCE: 3
-ALMOST-STOPPED: none. The nearest was the closing lie-awake paragraph: "She had no name for the best thing in her life, not the big one he wouldn't give her and not the small one she couldn't find."
-WHY: The Chili's misreading, with his overload read as shame, is a sharp, painful use of dramatic irony, and the sex is properly hot. But it's the third "he won't say the name" chapter in a row, and I need Randi and the collision back.
+ALMOST-STOPPED: none. The nearest was the closing paragraphs, "She had no name for the best thing in her life, not the big one he wouldn't give her and not the small one she couldn't find."
+WHY: Vee finally barks the question and gets a kind non-answer, and the Chili's misreading of his noise-sensitivity as shame is the best dramatic irony in a while. The sex is hot, but the ending restates the missing-word ache a third time, and I want Randi or the plan to move.
 
 LEDGER
-+ LOVE: Chili's: the TV over her head, his eyes sliding up, the fork squared to the table. Vee reads overload as shame, and I read it as him.
-+ LOVE: "I'm listening now." It's the nearest he gets to the word, and it's true.
-+ FEAR: Vee has decided "forgiven" is enough for tonight, but she's counting what he hasn't given her, and the count will break something.
-+ GRUDGE: Third chapter in a row on "he won't say the name"; the lying-awake paragraphs repeat the beat from 43 and 44.
-+ SUSPICION: Pace's sound trouble at loud rooms is why he stays home, not shame, and he hasn't told her. It's another thing he absorbs and withholds.
-~ F44.3 DEEPENED: She finally said the fear aloud, "if we're just sex," and got a reasonable answer instead of the name.
-~ L44.1 DEEPENED: She wanted the name again and got "listening."
-~ F36.4 DEEPENED: He again answers with an act and explains the noise, but not what they are.
++ LOVE: Vee blurting "Is this what we are now?" at the wrong volume, and Pace answering with "Where do you want to go tonight?"
++ SUSPICION: Pace's eye-slide at Chili's and the irritation he hid are about the noise, and the book is letting Vee misread it as shame about her.
++ FEAR: Vee has now forgiven him for a coldness she invented, so she's learning to take his silence as her own fault.
+~ F45.3 DEEPENED: She asked outright this time and got a deflection, so the asking is hardening into something she can't risk again.
+~ G45.5 DEEPENED: The closing paragraph restates the nameless-ache a third time, and I'm tired of it.
++ WAITING: Randi or the plan moving again, because three Vee-and-Pace chapters of the missing word are enough.

@@ -1,20 +1,16 @@
-*capture-dag-v3-grounded · gate ch028 · glm-5.3 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 60e2e95b415a · dated · memory grounded: facts ck-ch020@consensus (audited, 6 non-fact sentence(s) dropped, 1 trimmed) + raw ch021..ch027 · history ch001..ch027 · ledger no seed ddf138c4631e · 2026-12-14*
+*capture-dag-v3-grounded · gate ch028 · glm-5.3 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 60e2e95b415a · dated · memory grounded: facts ck-ch020@consensus (audited, 8 non-fact sentence(s) dropped, 3 trimmed) + raw ch021..ch027 · history ch001..ch027 · ledger no seed 656231019d1b · 2026-12-16*
 
-**REACTION:**
+REACTION:
 
-There it is. The chapter I've been white-knuckling toward since the end of Lesson, and it's worse and better than I pictured, which is this book's whole trick.
+Randi got exactly what I was afraid she'd get — a broken Vee delivered to her at nine in the morning — and what she did with it was the most fascinating thing in the chapter, because I genuinely can't tell if it was love or strategy, and I'm starting to suspect the book's answer is that there's no difference left to find.
 
-Randi taking Vee's confession in her tiny ordered room with no makeup on — that was the tender, and I fell for it completely while watching myself fall. "You don't get that jealous over a man you don't care about" is genuinely good friendship advice, that's the horror of it. Every word of comfort Randi gave was true and useful and generous, AND she's the woman who staged the blonde's whole backdrop, and I sat there with my stomach in my shoes the entire time because the intimacy is real and the frame is a lie and neither cancels the other. That's the book. That's always the book.
+Because look at what she actually did. Vee arrived needing one thing: to be told the night was survivable. Randi gave her that, generously, truly — "you'd have been bored" is the exact right thing to say to a jealous girl, and it worked, I felt the clench let go along with Vee. And then, in the same breath, she took complete custody of the repair: *not today*, tomorrow night, on her schedule; this dress, these shoes, my scarf at your throat; you go in sure, not sorry. She's costuming the apology. She's directing the reconciliation like she directed the collision, and Vee walked out of there with marching orders and never once noticed she'd been handed a script — "you've already got the dress, you just don't know it yet" is a woman who has already imagined her in it. She gets to dress Vee for Pace. She gets to be the author of the moment where Pace and Vee come back together. I sat there with my heart in two places the entire scene, and I don't think the book wants me to choose, and that's exactly the trap the blurb promised me: *everything she confides travels farther than she knows.*
 
-And then the fitting scene and I had to put my down my coffee. Randi circling her in her bra, the skirt hiding everything so Vee is just *stood there being tended to*, the hand braced high on the back of her thigh, the thumb in the hollow behind her knee — the book gave me the shoe-store thumb from chapter 22 and escalated it exactly one deliberate degree at a time, so that when Vee's breath "did something she hoped wasn't out loud" I felt caught right along with her. And the Edna Mode laugh in the middle of it! The heat and the joy in the same breath again, that's this series' fingerprint, and I'm never immune to it no matter how many times I watch it work on me.
+And the shoe-fitting. The shoe-fitting under the long skirt, where Vee can't see anything, only feel it — cool hands past the hem, the strap closing, the thumb in the hollow behind her knee. That is the most charged thing the two of them have done on the page and nobody touched anything that couldn't appear in a church newsletter. Randi on her knees *tending* to her, and Vee left to stand there and be tended to — Vee felt it, named it "skin came up singing," and then filed it across the ocean with the Swiss school. The filing system is doing so much work. And the "shoe whore" laugh, the Edna Mode bit — the joy between these two is completely real, which is what makes every other layer of it so dangerous. The kiss goodbye where Vee noticed she didn't brace — "it was only what they did" — that little half-beat of catching up is the whole book in one line.
 
-What I cannot stop chewing on: Vee caught up to something. "She hadn't braced." That half-beat-late noticing is the first crack in the compartment she's built — she's now *feeling* the Randi-kiss instead of filing it under European custom. And Randi heard herself — the arched a, the long sleep, the accent climbing, exactly like it did at brunch over the panties — the girl is losing the war against her own mouth and I don't think she knows it.
+Brooke knowing her on sight as "the stats friend" — the house has a folder, and the folder got its update this morning. And Randi's "bath," "sleep" — the Kentucky's coming up in the goodbye kisses now, in her own doorway, with nobody from home to hear it. The most domestic hour she's had on the page.
 
-Also: Randi just planted *more* of herself on Vee. First the shoes for the induction (debt on paper in a drawer), and now another pair of shoes — a semester of books — plus the scarf at her throat. Tomorrow night Vee walks into Pace's house wearing Randi's silk at her throat and Randi's shoes on her feet and Randi's coaching in her ears, to apologize for jealousy Randi's ecosystem produced. The co-author is dressing the girl for the scene she wrote. And the "Not today" instruction — that's not friendship, that's direction, that's Randi setting the timing of the next scene in Pace's house. The plan is directing traffic and Vee calls it love and the worst part is that some of it IS.
-
-Brooke opening the door — "the stats friend" — the folder. Cold down my back. The house knows her name.
-
-Also filed: tomorrow night is a Saturday at Pace's house, where the bench lives, and Vee is walking in "sure" instead of sorry, in heels, with her neckline down and a plan. This book does not load a gun like that for nothing.
+Tomorrow night is loaded: the black dress, the neckline down, the shoes, the scarf, "sure, not sorry" — and Pace on the other side of a door that hasn't opened since he set the beer down and walked out slow. I need it like air.
 
 GATE 28 — broken-in
 DECISION: CONTINUE
@@ -22,20 +18,17 @@ CAPTURE: 9
 NEXT: 10
 HEAT: 2
 ROMANCE: 3
-ALMOST-STOPPED: none
-WHY: The Randi/Vee scene I've dreaded for chapters, and the book held both truths at once — real comfort inside a designed frame — while the dressing scene turned tenderness into charge one degree at a time and Vee not bracing for the kiss marked the first crack in the compartment. Tomorrow night at Pace's door, in Randi's shoes, is the most loaded setup of the series.
+ALMOST-STOPPED: none — the Randi-is-dressing-her-for-Pace section pulled taut, but taut is where this book lives
+WHY: The confession went into the extractor's ear exactly as feared, and she used it to direct the repair — love and strategy completely indistinguishable — while the shoe-fitting under the skirt was the most charged non-contact scene in the volume. Tomorrow night at his door is everything.
 
 LEDGER
-+ FEAR: that Randi's marching orders — the black dress, the delay, the "walk in sure" — is the plan authoring Vee's apology as its next scene, and Vee is carrying it out as love
-+ LOVE: "you'd be my very own shoe whore" — the worst words as endearments; the two of them laughing in the cold bright room is the friendship at its realest and I hate loving it
-+ SUSPICION: the "Swiss school with a lake" story is now load-bearing architecture — Vee keeps building Randi a Europe so the kisses and the accent have somewhere to live, and the chapter showed the architecture working on autopilot
-+ WAITING: tomorrow night — Vee at Pace's door in the black dress, Randi's shoes and scarf, the bench somewhere behind him, and what "sure" walks into
-~ F27.1 DEEPENED: it happened exactly as feared — the emotional opening was received, converted into coaching, wardrobe, and a schedule, and Vee handed over the fight, the shame, and the bartender's whole lesson
-~ F14.1 DEEPENED: Vee's rawest night is now fully in the co-conspirator's hands, converted into a script for the reconciliation
-~ S4.2 SHIFTED: the fake Europe cracked — Vee heard the arching accent and *noticed herself not bracing* for the kiss; the compartment has its first loose board
-~ F2.1 DEEPENED: Brooke answered the door already knowing "the stats friend" — the house has a file on Vee and Randi is being watched from inside her own home
-~ F22.1 DEEPENED: the debt has doubled — a second pair of shoes plus the scarf, and Randi is now literally dressing Vee for Pace
-~ L14.2 SHIFTED: Vee's power keeps growing, but tomorrow night's "sure" was Randi's idea — her agency is starting to run on rails someone else laid
-~ W27.4 RESOLVED: the door happened — she confessed, Randi held her, coached her, dressed her, and kissed her goodbye
-~ S27.3 Faded: the blonde went unmentioned as a possible plant, but Randi's instant "that BITCH" on Vee's behalf settled nothing and I'm keeping it warm
-~ L27.5 Faded: no bartender tonight, but her verdict is now doing all the load-bearing work in Vee's apology
++ FEAR: that tomorrow night is Randi's production as much as Pace's and Vee's — Vee will walk in wearing Randi's costume, carrying Randi's script ("sure, not sorry"), and the reconciliation will belong to all three of them without Pace or Vee ever knowing it
++ LOVE: the shoe-fitting under the skirt — Vee standing to be tended to, the strap closing, the thumb behind her knee; and Randi rising off the bed at nine with no makeup on because Vee needed her
++ GRUDGE: none
++ SUSPICION: Randi's "That bitch" came out before Vee finished the sentence — she either knew the blonde or recognized her own work; and either way her instant possession of the repair ("not today") is the choreographer re-taking the tempo the night cost her
+~ F1.1 DEEPENED: the want is no longer sabotage (if the blonde was even hers) — it's directorship; she can't stop being found, so she'll author the finding
+~ F2.1 DEEPENED: Brooke opened the door already knowing "the stats friend" by face — the folder is real and updated in real time
+~ S4.2 DEEPENED: Kentucky came up in her own doorway at the goodbye kiss — "bath," "sleep" — with no house audience to perform for
+~ F27.1 SHIFTED: Randi's read on the blonde was fury, not recognition she let show — but "tell me she did not" came too fast to be hearing it for the first time; still open
+~ W27.4 RESOLVED: Randi got the broken confession and used it — softened it, reframed it, and converted it into tomorrow night's production
++ WAITING: tomorrow night at Pace's door — the black dress, the neckline down, Randi's shoes and scarf, "sure, not sorry," and whatever Pace does with a whole day of silence behind him

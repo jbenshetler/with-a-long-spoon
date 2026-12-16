@@ -1,527 +1,481 @@
 # Checkpoint — through Chapter 20 (consensus facts + readings)
 
-*source: fact-consensus ck-ch020 (audited, 6 non-fact sentence(s) dropped, 1 trimmed) + ck-ch020.readings · bundle-sha256: a0eb474d872f35022d51d3425ebc8081889c516f2b740aa299d867b300866888 · facts-sha256: d54dd329622b · readings-sha256: 30f8b1c7366d*
+*source: fact-consensus ck-ch020 (audited, 8 non-fact sentence(s) dropped, 3 trimmed) + ck-ch020.readings · bundle-sha256: 31f13281d83aaa787d3294cbb4a04b2b814d71876dd2c40e5ef8c98995048572 · facts-sha256: 9f134f2d23c6 · readings-sha256: 846101b63fdc*
 
 ---
 
 ### Who's who
 
+- Pace built the furniture in his small house. (ch1)
+  > "a working kitchen in a small house, the white laminate counters plain and cheap"
+- Pace built the furniture in his house. (ch1)
+  > "He had told her, when she toured the house, that he had built the furniture."
 - Randi is petite. (ch1)
-  > "She was petite, and her face tilted up to him with the slight perpetual surprise"
-- Randi is petite with black hair and blue eyes. (ch1)
-  > "They were the first thing anyone noticed about her, and she had built her whole adult life around being looked at for them."
+  > "She was petite, and her face tilted up to him with the slight perpetual surprise that her resting expression carried"
+- Randi has blue eyes. (ch1)
+  > "The blue eyes, which were her best feature, which were the feature she had used."
 - Randi has black hair. (ch1)
   > "She was petite, and her face tilted up to him with the slight perpetual surprise"
-- Randi lived in Kentucky until she was nine. (ch1)
-  > "Kentucky, until she was nine"
 - Randi is twenty-one. (ch1)
   > "past everything she had spent twenty-one years making sure was all there was to find"
-- Randi did a decade of dance and cheer. (ch1)
-  > "a decade of dance and cheer had trained the line of her"
+- Randi lived in Kentucky until age nine. (ch1)
+  > "Kentucky, until she was nine — one more of the things she let him see that nobody else did."
 - Randi's mother lives on egg whites and tofu. (ch1)
   > "Her mother lived on egg whites and tofu, a thing she had told him with a knife in it"
-- Pace built his own furniture. (ch1)
-  > "He lifted the top off the heavy, awkward table that stood there, revealing the bench it hid."
-- Daphne had a past relationship with Pace. (ch1)
+- Randi did dance and cheer for a decade. (ch1)
+  > "the line of her doing what a decade of dance and cheer had trained the line of her to do under pressure"
+- Randi wears a white-gold band on her wrist. (ch1)
+  > "held one wrist in the other, by the white-gold band"
+- Randi brings a monogrammed leather overnight bag. (ch1)
+  > "the overnight bag, leather, monogrammed in a sorority hand"
+- Randi wears a citrus perfume. (ch1)
+  > "He smelled her perfume, sharp citrus and something colder underneath."
+- Daphne is a woman from Pace's past. (ch1)
   > "Daphne had built a door, once, and he had not respected it."
-- Pace once intruded on Daphne's feelings and regards that mistake as costly. (ch1)
-  > "he had gone in where he had not been asked, and it had cost him"
-- Brooke is someone Randi told she had a paper. (ch1)
-  > "I told Brooke I had a paper."
-- Brooke is the sorority chapter president. (ch2)
-  > "Brooke was the chapter president and did not need to stand to stop someone in her own common room."
-- Randi sits on the sorority's Standards board. (ch2)
-  > "Standards rated a single — one of the few tangible perquisites of a seat on the board"
-- Randi has a single room because of her board seat. (ch2)
-  > "Standards rated a single — one of the few tangible perquisites of a seat on the board"
+- Brooke is president of the chapter. (ch2)
+  > "Brooke was the chapter president and did not need to stand to stop someone in her own common room"
+- Randi sits on the sorority board in Standards. (ch2)
+  > "she sat on the board herself, Standards"
 - Sloane is a sorority sister. (ch2)
-  > "Sloane laughed her laugh, the laugh that meant nothing on its own and was therefore available for anything."
+  > "Sloane laughed her laugh, the laugh that meant nothing on its own"
 - Kinsey is a sorority sister. (ch2)
-  > "Kinsey cross-legged on the rug with a bowl of cereal."
-- Brooke is well kept and done up even early on a Saturday. (ch2)
-  > "Brooke was the chapter president and did not need to stand to stop someone in her own common room."
-- Brooke is the sorority chapter president and performs Saturday morning administrative work. (ch2)
-  > "Brooke was the chapter president and did not need to stand to stop someone in her own common room."
-- Cassie is Vee’s friend and classmate. (ch4)
-  > "with Cassie beside her unpacking a granola bar"
-- Meg lives on Vee’s floor. (ch4)
-  > "She'd been coming out of the dining hall with Meg from her floor, dark-haired, easygoing Meg"
-- Cassie says little. (ch4)
-  > "'Cassie says about four words a day,' she said"
-- Randi does not have a roommate. (ch4)
-  > "Randi didn't room with anyone; she had her own room"
-- Vivienne Thorne is called Vee. (ch4)
-  > "all those red curls came whipping around"
-- Vee is short for Vivienne and has long red hair, green eyes, freckles, and a tall, full figure. (ch4)
+  > "Kinsey, who had been waiting for the room to warm to her, leaned forward over her cereal bowl."
+- Brooke performs chapter administration every Saturday morning. (ch2)
+  > "the morning admin she did at this hour every Saturday in this seat"
+- Vee is tall. (ch3)
+  > "Tall, and built on a lavish scale"
+- Vee moves like an athlete. (ch3)
+  > "Tall, and built on a lavish scale"
+- Vee has dark red hair. (ch3)
   > "a warm dark red that sparked to copper wherever the wind lifted it into the sun"
-- Vee's full name is Vivienne Thorne. (ch5)
-  > "Vivienne Thorne. V.T. Yes, like the university."
+- Vee has a snub nose with freckles. (ch3)
+  > "A snub nose, tipped up at the end, and cinnamon freckles thrown across it and the tops of her cheeks"
+- Vee sits with Cassie. (ch4)
+  > "with Cassie beside her unpacking a granola bar and the wrong textbook"
+- Meg lives on Vee's floor and has dark hair. (ch4)
+  > "Meg from her floor, dark-haired, easygoing Meg"
+- Randi has her own room. (ch4)
+  > "she had her own room, and said it like it was nothing"
+- Vee wears a cardigan to cover herself. (ch4)
+  > "She had worn the cardigan over the better shirt on purpose this morning"
+- Meg lives on Vee's floor. (ch4)
+  > "Meg from her floor, dark-haired, easygoing Meg"
 - Vivienne goes by Vee. (ch5)
-  > "Vivienne Thorne. V.T. Yes, like the university."
-- Pace's face is ordinary, round-cheeked, with close-cut brown hair. (ch5)
+  > "Vee," she added, quickly, suddenly wanting her own name back. "People call me Vee."
+- Pace has brown hair cut close. (ch5)
   > "a pleasant, ordinary face, round through the cheeks, a high forehead under brown hair cut close"
+- Pace has a birthmark near his ear. (ch5)
+  > "a thin pale nick through the eyebrow, and a mark by his ear, pink, uneven at its edges — a birthmark"
 - Pace has a cleft chin. (ch5)
-  > "a pleasant, ordinary face, round through the cheeks, a high forehead under brown hair cut close"
-- Pace has a pink birthmark by his ear. (ch5)
-  > "a thin pale nick through the eyebrow, and a mark by his ear, pink, uneven at its edges"
-- Vee studies economics. (ch5)
-  > "I like that it's about how people actually behave when they think they're being rational"
-- Pace is a math grad student finishing a PhD. (ch5)
-  > "a pleasant, ordinary face, round through the cheeks, a high forehead under brown hair cut close"
-- Vee has green eyes. (ch6)
-  > "Tall and lush, clear green eyes, the gold in their depths visible only on close inspection."
-- Vee did synchronized swimming at sixteen. (ch7)
-  > "already in her green-and-white one-piece — the one she'd worn at sixteen, for synchronized swimming"
+  > "round through the cheeks, a high forehead under brown hair cut close"
 - Cassie has a boxy frame. (ch7)
-  > "she'd sooner put her boxy frame in a t-shirt and cut-offs"
-- Cassie's swimsuit is navy, plain, and old. (ch7)
-  > "The suit was navy and plain and older than their friendship"
-- Christine is an older woman who runs a Middle Eastern restaurant and knows Pace. (ch8)
+  > "she'd sooner put her boxy frame in a t-shirt and cut-offs."
+- Vee formerly practiced synchronized swimming. (ch7)
+  > "the one she'd worn at sixteen, for synchronized swimming"
+- Christine runs the restaurant and is older. (ch8)
   > "The woman who came around the counter to seat them was older, gray coming in"
-- Pace has lived in town four years. (ch8)
-  > "Four years he'd been in town."
-- Pace writes six hours a day. (ch8)
-  > "He wrote six hours a day and then stopped, because after six it was no good."
-- Pace is a competitive powerlifter. (ch8)
+- Pace's best finish in powerlifting competition is third place. (ch8)
   > "\"I'm a powerlifter. I compete.\"
-- Pace's best finish is third. (ch8)
-  > "Best I've ever done is third."
-- Pace lives west of town off Route 614 beyond the gravel. (ch9)
-  > "'He lives out west of town, off six-fourteen, past where it goes to gravel.'"
-- Vee is to be inducted into an honor society. (ch10)
-  > "The honor society, the one with the certificate and the dinner"
+- Vee has never been hiking. (ch9)
+  > "I've never hiked in my life."
+- Randi orders a beet, wheatgrass, egg-white, and oat-milk smoothie. (ch9)
+  > "beet and wheatgrass and egg white and oat milk"
+- Brooke is the sorority president. (ch9)
+  > "That was Brooke," Randi said, as if Vee had asked. "Our president."
 - Vee's mother will come to the induction and her father will not. (ch10)
   > "her mother yes and her father no for work"
-- Meg is calm and dark-haired. (ch12)
+- Meg is dark-haired and calm. (ch12)
   > "Meg was the calm one, dark-haired and level"
-- Kayla is round-faced and blonde with curls. (ch12)
-  > "Kayla let nothing finish. She was round-faced and blonde, a head of curls that moved when she did"
+- Kayla is round-faced and blonde. (ch12)
+  > "She was round-faced and blonde, a head of curls that moved when she did"
+- Kayla has curly hair. (ch12)
+  > "She was round-faced and blonde, a head of curls that moved when she did"
 - Theo asked Vee to a fall event. (ch12)
-  > "Theo asked you to the fall thing. In September."
-- Pace's house is small, postwar, and vinyl-sided. (ch13)
-  > "It was small. Older than she'd built it in her head — post-war, vinyl-sided, a composite roof."
-- Pace licenses a patent. (ch13)
-  > "\"I license a patent.\"
-- Pace's patent makes MRI image reconstruction faster. (ch13)
-  > "\"Mine does that part faster.\"
-- Pace mixes his own stain and shellac. (ch13)
-  > "'I made them.' She looked up at him. 'You made *furniture*.'"
-- Vee realizes Pace made his own shirt. (ch13)
-  > "'I'd like to make it for you,' he said. 'The dress. If you'll let me.'"
-- Vee's body grew too curvy for her sport. (ch14)
-  > "too much woman for the sport"
+  > "In September. And I said let's be friends, and now we're friends, and he waves."
+- Danny is Meg's boyfriend. (ch12)
+  > "Everybody's different at the start. I said it about Danny."
+- Theo is Vee's friend. (ch12)
+  > "He took it like a gentleman. He's nice."
+- Pace also makes clothing. (ch13)
+  > "I couldn't find a shirt I liked, so I made one,"
+- Pace mixes his own stain. (ch13)
+  > "I mixed the stain myself. The shellac too."
+- Pace makes furniture. (ch13)
+  > "all of it in a pale white oak she could name on sight"
 - Vee has never worn a bikini. (ch14)
   > "She had never worn a bikini: her mother had made sure of it when she was small"
 - Pace's fingertips are calloused. (ch14)
   > "Calloused in specific places, the pads worn from the bar at the gym"
-- Randi drives a dark green Mercedes convertible. (ch15)
-  > "The car was long and low and a green so dark it read as black"
-- Randi always wears a white-gold bangle. (ch15)
-  > "the band at her wrist — white gold, plain and heavy, no stone"
 - Vee drives a Corolla. (ch15)
   > "She thought of the Corolla, the cloth seats she kept clean"
-- Vee owns one nice pair of shoes. (ch15)
-  > "They were her good black pumps, the only nice pair she owned"
-- Pace is going to give a talk in Illinois. (ch16)
+- Pace packs for a one-day mathematics talk in Chicago. (ch16)
   > "Fifty minutes on a bound he had proved in June"
-- Pace has a large scar on his inner thigh. (ch17)
-  > "a scar, large, high on the inside of his thigh."
-- Pace has a pink birthmark from ribs to hip. (ch17)
-  > "the same uneven pink from his ribs down over his hip, a match for the one by his ear."
-- Cassie has a game. (ch18)
-  > "I've got a game. Don't wait up, lover."
+- Vee sees a pink birthmark extending along Pace's ribs and hip. (ch17)
+  > "the same uneven pink from his ribs down over his hip, a match for the one by his ear"
 - Stephen is a second-year postdoc. (ch20)
-  > "'I'm a postdoc, second year, so whatever it is I've probably been stuck on it myself, man, groups, geometry'"
-- Stephen wears big black frames. (ch20)
-  > "'I'm a postdoc, second year, so whatever it is I've probably been stuck on it myself, man, groups, geometry'"
-- Randi’s beret is deep blue. (ch20)
-  > "a skirt of houndstooth, a dark blue checked with ice"
+  > "I'm a postdoc, second year"
+- Stephen wears big black glasses. (ch20)
+  > "his hair swinging forward over the big black frames"
+- Stephen calls Pace the wunderkind. (ch20)
+  > "\"I can see why they call you the wunderkind.\"
 
 ### Relationships
 
-- Pace gives Randi the cashmere blanket she brought to his house. (ch1)
-  > "the cashmere one she had brought after the second week"
-- Pace calls Randi beautiful and she flinches. (ch1)
-  > "She flinched. Involuntary, the kind of flinch a body makes when something lands somewhere it was not braced for."
-- Randi agrees to stay overnight with Pace. (ch1)
-  > "she was going to have to figure out what to do about this."
-- Randi and Pace have been together four weeks. (ch3)
-  > "Four weeks in she'd learned he did things"
-- Pace asks to call Vee. (ch5)
-  > "He gave up his place in line to come to you, spent the whole time on you, and walked out of a coffee shop empty-handed."
-- Pace invites Vee for frozen yogurt. (ch5)
-  > "a stranger's string of digits with a sentence under it, asking whether she liked frozen yogurt."
-- Vee gives Pace her telephone number. (ch5)
-  > "He gave up his place in line to come to you, spent the whole time on you, and walked out of a coffee shop empty-handed."
-- Randi goes to Pace’s house to hear about his time with Vee. (ch6)
-  > "he had known she would come"
-- Cassie is Vee's best friend. (ch7)
-  > "You can't grieve and fight your best friend for a mouthful of pool at the same time"
-- Pace asks Vee to have dinner with him on Saturday. (ch7)
-  > "Who asked a girl out and then told her not to answer?"
-- Pace asks Vee to dinner Saturday and tells her not to answer that night. (ch7)
-  > "Who asked a girl out and then told her not to answer?"
-- Pace takes Vee to Christine’s restaurant. (ch8)
-  > "she knew him — something in her eased at who'd walked in"
-- Vee kisses Pace for the first time. (ch8)
-  > "'But,' she said, and let the thread go, and closed the distance he'd already given up, 'I'm making an exception.'"
-- Vee gives Pace permission to choose her meal. (ch8)
-  > "was there anything she wouldn't eat"
-- Randi publicly calls Vee her dear friend. (ch9)
-  > "\"Vee's my dear friend,\" Randi said."
-- Vee undresses her top half in front of Pace in his truck. (ch10)
+- Pace is Randi's lover. (ch1)
+  > "the face of a woman who had just had an extraordinary evening with her boyfriend"
+- Randi brought Pace a cashmere blanket in their second week together. (ch1)
+  > "the cashmere one she had brought after the second week when she had registered that she got cold after sex"
+- Randi selects Vee after Pace points her out. (ch3)
+  > "Yes," she said. The word came out alone"
+- Randi chooses to sit next to Vee. (ch4)
+  > "But it was Vee she kept coming back to, Vee she'd picked the seat beside."
+- Randi tells Vee she loves her at their first coffee. (ch4)
+  > "See you later, okay?"
+- Vee gives Pace her number. (ch5)
+  > "She gave it to him."
+- Pace asked Vee to Saturday dinner. (ch7)
+  > "Saturday, he'd said — would she have dinner with him."
+- Cassie initiates a water fight with Vee. (ch7)
+  > "a low sheet of water leaping the whole gap"
+- Vee and Pace kiss for the first time. (ch8)
+  > "She kept it small — her mouth to his, light, hardly there, and held."
+- Vee lets Pace order for her. (ch8)
+  > "Yes," she said. "Please."
+- Randi calls Pace Vee's man. (ch9)
+  > "\"May I. Not can I. Who even says that.\"
+- Pace treats Vee's blister. (ch10)
+  > "cut a square of moleskin, pressed it to her heel with his thumb"
+- Vee takes her shirt off in front of Pace. (ch10)
   > "The shirt came open the whole way and her hands went up to her shoulders and pushed it back."
-- Pace gives Vee his only dry shirt. (ch10)
-  > "He drew it out from under the rest and held it out to her and didn't say anything."
-- Pace tends Vee’s blistered heel. (ch10)
-  > "cut a square of moleskin, pressed it to her heel"
-- Vee turned Theo down for friendship. (ch12)
-  > "Theo asked you to the fall thing. In September."
-- Pace invites Vee to his house. (ch12)
-  > "It says, would you come to my house Saturday. Two o'clock."
-- Pace offers to make Vee the dress. (ch13)
-  > "'I'd like to make it for you,' he said. 'The dress. If you'll let me.'"
-- Vee accepts the dress. (ch13)
-  > "\"Yes,\" she said. \"Yes — of course, yes.\"
-- Vee visits Pace's house for the first time. (ch13)
-  > "She took it slow, stone loud under the tires"
-- Vee deliberately presses her breast to Pace's cheek. (ch14)
-  > "So the third time she did it on purpose."
-- Pace kisses the pinprick on Vee's ribs. (ch14)
-  > "He bent and kissed it."
-- Randi kisses Vee on the mouth goodbye. (ch15)
-  > "Randi's hand came up and found the hinge of her jaw, light, just resting there, just steadying, and kissed her on the mouth."
-- Randi and Pace discussed Vee before Vee knew them. (ch16)
-  > "We talked about you before you knew either of us."
-- Pace stops Randi biting his shoulder, harshly. (ch16)
-  > "'Don't.' It came out of him harder than anything he had ever said to her."
-- Vee and Pace have sex for the first time. (ch17)
-  > "Then he held there, his kisses stealing the sounds her mouth made."
-- Vee gives Pace her panties. (ch17)
-  > "She kissed him, briefly, and held the folded panties out toward him."
-- Randi's goodbye kiss lingers longer. (ch18)
-  > "Randi's mouth eased back without leaving hers, and then she took a little more before she let her go."
+- Vee keeps Pace's flannel. (ch10)
+  > "I kept the shirt. I didn't ask. He didn't ask for it back."
+- Pace sets a hiking speed suitable for Vee. (ch10)
+  > "He walked at the speed of her not knowing how."
+- Vee warms Pace's hand under his flannel. (ch10)
+  > "She brought his hand in against her belly"
+- Randi leaves Pace immediately after sex for the first time. (ch11)
+  > "She had never left after. Not once, since the first night"
+- Randi's abrupt departure unsettles Pace. (ch11)
+  > "that she had not wanted to stay."
+- Vee declined Theo romantically. (ch12)
+  > "He took it like a gentleman. He's nice."
+- Pace offers Vee a handmade dress. (ch13)
+  > "he could hand her back the thing she'd thrown away, made real."
+- Pace buys burgundy silk for Vee's induction dress. (ch13)
+  > "A bolt of cloth was on the long table"
+- Vee is not found wanting while seen at her most ashamed. (ch14)
+  > "had not, once, been found wanting."
+- Randi kisses Vee on the mouth for the first time. (ch15)
+  > "Not the dry tight press Vee gave her grandmother, and not the air beside a cheek"
+- Vee describes Pace's gaze as asking permission to look. (ch15)
+  > "It was like his eyes asked, May I look."
+- Cassie laughs with Vee about the fitting. (ch15)
+  > "but she was laughing too"
+- Pace and Randi have been lovers since August. (ch16)
+  > "Randi and I have been together since August. We talked about you before you knew either of us."
+- Vee trades her panties.
+  > "\"Trade,\" she said."
 - Randi is the friend Vee wanted at fifteen. (ch18)
   > "Randi was the friend she'd wanted at fifteen and stopped expecting to get."
-- Vee keeps the sex out of what she tells Cassie. (ch18)
-  > "What she kept was the middle."
-- Vee tells Randi more about the night but still abbreviates the sexual details. (ch18)
-  > "'You bought them.' Randi pressed a hand to her chest like she'd been handed something."
-- Randi calls Pace selfish. (ch19)
-  > "He felt it land, and it hurt."
-- Randi confronts Pace about delaying the plan with Vee. (ch19)
-  > "\"How long are you going to take?\"
-- Randi undresses and pulls Pace onto the bed. (ch19)
-  > "She put him inside her in one motion"
-- Randi has never come to Pace's office. (ch20)
-  > "Her days went on among women who had never heard his name, and she kept it so."
-- Pace tells Randi she has beautiful feet. (ch20)
-  > "You have beautiful feet"
+- Randi and Pace fight about Vee. (ch19)
+  > "How long are you going to take?"
+- Randi accuses Pace of taking too long with Vee. (ch19)
+  > "How long are you going to take?"
+- Stephen is Pace's colleague and shares his office. (ch20)
+  > "Stephen went back to his desk."
+- Randi and Pace flirt through a fictional plot discussion. (ch20)
+  > "\"I suggest you bear down on it tonight.\"
+- Randi admits the sorority girl is not acting. (ch20)
+  > "The sorority girl isn't acting."
+- Pace prepares cuffs and candle wax for Randi. (ch20)
+  > "He let them burn until they had made their pools"
+- Pace fastens Randi's wrists behind her back. (ch20)
+  > "set her hands together at the base of her spine"
+- Pace praises Randi's courage during aftercare. (ch20)
+  > "he admired it more than he knew how to say."
+- Randi masturbates while imagining Vee in the dress. (ch20)
+  > "Pace on the couch to watch."
 
 ### What I know that they don't
 
-- Randi decides privately to hide the self Pace found. (ch1)
-- Pace has not told Randi he likes her feet. (ch1)
-- Vee does not know that Pace and Randi selected her together. (ch3)
-- The redhead and her friend do not know the collision was staged. (ch3)
-- Vee thinks Randi's accent comes from abroad. (ch4)
-- Vee does not know Pace and Randi are lovers. (ch5)
-- Pace keeps from Randi what Vee confessed on the walk. (ch6)
-- Vee knows nothing of the sorority's Thursday. (ch9)
-- Pace keeps the truck undressing from Randi. (ch11)
-- Vee explains the kiss to herself as a European custom. (ch15)
-- Randi and Pace have been together since August. (ch16)
-- Pace keeps the fitting from Randi. (ch16)
-- Cassie wrongly thinks Vee forgot something. (ch18)
-- Pace cannot identify what he did wrong. (ch19)
-- Pace does not know Randi hid a silk strip in Vee's bodice. (ch20)
-- Stephen does not know that Randi and Pace are lovers enacting a coded seduction conversation. (ch20)
+- Pace does not know Randi has decided to hide herself from him. (ch1)
+- Pace believes Randi showed him more of herself that night. (ch1)
+- Randi does not yet know what to do about the experience. (ch1)
+- Randi lies to Brooke about where she spent the previous night. (ch2)
+- Brooke does not know Randi spent the night at Pace's house. (ch2)
+- Vee does not know the collision with Randi was arranged. (ch3)
+- Vee does not know that Randi staged their collision. (ch4)
+- Vee does not know the plan involving Pace. (ch4)
+- Vee does not know Randi is romantically involved with Pace while encouraging their date. (ch5)
+- Vee does not know that Randi summoned Pace. (ch5)
+- Pace does not tell Randi about the truck. (ch11)
+- Vee has never been to Pace's house. (ch12)
+- Vee learns the patent helps people spend less time inside MRI machines. (ch13)
+- Pace does not ask what else Vee told Randi. (ch16)
+- Vee does not know Pace and Randi decide to conceal their relationship. (ch16)
+- Vee does not know Pace and Randi are lovers planning this. (ch17)
+- Cassie does not get the middle of Friday night. (ch18)
+- Cassie does not know Vee gave her panties to Pace. (ch18)
+- Vee does not know why Randi's accent has grown stronger. (ch18)
+- Vee assumes the table was Pace's first design. (ch18)
+- Vee does not know Randi already knows the bedroom table is a bench. (ch18)
+- Randi learns that Vee and Pace had sex. (ch18)
+- Pace does not know what he has done wrong. (ch19)
+- Pace does not know Randi hid the silk strip in the bodice. (ch20)
 
 ### Motifs & images
 
-- Randi always locks the deadbolt behind her first thing. (ch1)
+- Randi locks the deadbolt as soon as she comes in. (ch1)
   > "she always locked it behind her, first thing, before anything else"
-- Steely Dan plays low in Pace's house. (ch1)
-  > "Steely Dan was going low under it all — that smooth sound, cool and unhurried"
-- Pace serves Randi thin slices of apple. (ch1)
-  > "He had sliced it thin because she would eat thin slices and would not eat thick ones"
-- Randi's white-gold band. (ch1)
-  > "held one wrist in the other, by the white-gold band"
-- Randi presses a sharp edge under her thumbnail. (ch1)
+- Steely Dan plays in Pace's house. (ch1)
+  > "Steely Dan was going low under it all"
+- Randi presses something hard under her thumbnail. (ch1)
   > "set the sharp inner edge of the cap under her thumbnail and pressed"
-- The bench is hidden under a table top. (ch1)
-  > "In his bedroom he lifted the top off the heavy, awkward table that stood there, revealing the bench it hid."
-- Randi repeats the phrase that Pace is hard to refuse. (ch2)
-  > "she had said, in the kitchen, when the girls had asked why she had agreed to go on a date with him"
-- The bench sits under its table top again. (ch3)
-  > "On her way into the bedroom she had slowed at the heavy table, ungainly with its top back on."
+- The bench, disguised as a table, waiting. (ch1)
+  > "full of what it was, doing what it would continue to do, waiting for the next time"
+- Randi's immediate locking of the deadbolt is an established arrival ritual. (ch1)
+  > "she always locked it behind her, first thing, before anything else"
+- "He's hard to say no to.". (ch2)
+  > "*He's hard to say no to,* she heard, in her room, in a different key."
 - Randi's Kentucky accent comes out. (ch3)
-  > "Kentucky, coming on."
-- Pace tells Randi to close her eyes. (ch3)
-  > "\"Close your eyes.\"
-- Vee keeps her cardigan on in public. (ch4)
+  > "*very* had lost its edges: Kentucky, coming on"
+- A sugar maple has turned orange. (ch3)
+  > "a single tree burning orange in a field of things that had not yet decided to change"
+- The concealed bench remains a subject neither lover has discussed. (ch3)
+  > "had not spoken of it since, and neither had he"
+- Randi smells of citrus. (ch4)
+  > "a warm wave of her came with it, citrus, not sweet"
+- Her mother's word "floozies" comes into Vee's head. (ch4)
   > "*Floozies,* Vee thought, the word arriving whole and in her mother's voice"
-- Vee's mother's voice judges other girls' clothes. (ch4)
-  > "the word arriving whole and in her mother's voice before she had finished forming the picture"
-- Vee and Randi sit at the high table by the window. (ch4)
-  > "The high table was by the window"
-- Vee hears her mother about portions. (ch5)
-  > "Usually she heard her mother before she'd finished"
-- The deadbolt goes over as Randi arrives. (ch6)
+- Pace says "May.". (ch5)
+  > "She heard the *may.*"
+- The deadbolt goes over. (ch6)
   > "The deadbolt went over before he had got up off the couch."
-- Steely Dan plays. (ch6)
-  > "Steely Dan was going low in the front rooms."
-- Water gives Vee relief from being watched. (ch7)
-  > "Nobody up there could see her."
-- Pace asks permission to choose. (ch8)
-  > "Three words, and the relief of handing the choice across the table went through her"
-- Pace eats only with his right hand. (ch8)
-  > "It was the right hand again, a pattern now"
-- Randi holds Vee’s hand in public. (ch9)
-  > "She had taken Vee's hand somewhere in the saying of it"
-- Vee keeps Pace's flannel. (ch10)
-  > "The flannel was warm on her."
-- Blondie plays. (ch11)
-  > "Blondie was going low in the front rooms, the disco one"
-- Randi demands that Pace tell her about Vee during sex. (ch11)
-  > "'Her hair smells shampoo-clean, and subtly, underneath it, a hint of chlorine.'"
-- Two towels in the bathroom. (ch13)
+- Randi kisses wine from her mouth into Pace's. (ch6)
+  > "the tannin catching at the inside of his lips"
+- Randi's white-gold wristband remains visible. (ch9)
+  > "Her fingers had found the band at her wrist somewhere in the telling"
+- Her mother's word "floozie" comes into Vee's head. (ch10)
+  > "The voice said *floozie* in her mother's exact word"
+- Randi gets a chill after sex. (ch11)
+  > "The chill took her fast, as it always did after."
+- Randi asks Pace to tell her about Vee during sex. (ch11)
+  > "He knew what she was asking for, and it was not the trail"
+- Vee keeps the flannel shirt on her pillow. (ch12)
+  > "She'd had the shirt, folded on her pillow at this exact hour."
+- Two towels hang in Pace's bathroom. (ch13)
   > "a bathroom, plain, clean, two towels on the rod"
-- Vee does not know the heavy table in Pace's bedroom is a bench. (ch13)
-  > "It must have been the first thing he ever designed himself."
-- Vee's mother's voice supplies the word "stripper.". (ch14)
+- Pace has built another long white-oak table. (ch13)
+  > "A bolt of cloth was on the long table under the windows"
+- Her mother's word, "stripper.". (ch14)
   > "A small ugly word arrived from the back of her mind, in her mother's register: stripper."
-- Pace withdraws after each measurement to write the number down. (ch14)
-  > "the rhythm of it had worked on her like a slow tide"
-- Randi presses a glass rim under her thumbnail while Vee talks. (ch15)
-  > "her thumb had found the rim of her water glass and set the edge of it in under the nail, bearing down"
-- Eurythmics plays. (ch16)
-  > "Eurythmics was playing out in the front rooms, the drum machine and a woman's voice over it"
-- No bag goes on the chair. (ch16)
-  > "no pause at the door, no bag going down into the chair"
-- Randi asks Pace for details during sex. (ch16)
-  > "'She said yes to the dress,' he said."
-- Vee's mother's word, "floozie.". (ch17)
-  > "the word came: *floozie*, light, her mother's, quick and flat."
-- Vee sleeps in the flannel. (ch17)
-  > "the word came: *floozie*, light, her mother's, quick and flat."
-- Fleetwood Mac plays. (ch17)
-  > "the house smelled of garlic and red pepper and nothing else."
-- Pace serves Randi in her apple bowl. (ch19)
-  > "He had set out two bowls. Hers was the small one, the one he sliced her apples into."
-- Randi's thumbnail on the glass rim. (ch19)
+- The house is kept warm for her. (ch14)
+  > "The whole house cranked up so a woman could stand half-bare in it and not be cold."
+- The fitted dress is built from burgundy silk. (ch14)
+  > "the deep purple-under-red of the cloth lying against her bare skin"
+- Randi wears the same white-gold band. (ch15)
+  > "And the band at her wrist — white gold, plain and heavy, no stone"
+- Her mother's word "floozie.". (ch17)
+  > "the voice came immediately: *floozie*, quick and flat, her mother's word exactly"
+- Pace's smell on the flannel. (ch17)
+  > "the smell of him gone thin after a week of her wearing it"
+- The small apple bowl. (ch19)
+  > "Hers was the small one, the one he sliced her apples into."
+- Randi presses glass under her thumbnail. (ch19)
   > "She had the rim of her glass in under her thumbnail, pressing"
-- Randi does not say "tell me.". (ch19)
-  > "Every night in this house she had said it"
-- Randi repeats "He's hard to say no to.". (ch20)
-  > "\"He's hard to say no to.\"
-- The toy box in the closet. (ch20)
-  > "slid the box back under the bottom shelf of the closet, where it lived"
-- Randi's blue toenails. (ch20)
-  > "Through the black of the stocking the blue of her toenails showed"
-- Randi's panties land on the bench. (ch20)
-  > "She took her bra and her panties off the top of the bench"
-- Randi gets cold after sex. (ch20)
-  > "The chill took her before he had finished."
+- Randi wears deep blue clothing.
+  > "Under all that dark blue her eyes had gone pale as ice"
+- Randi's cold hand wakes Pace. (ch20)
+  > "The fingers were cold"
 
 ### Story so far
 
-**Ch1 The Bench.** (Pace then Randi POV.) Randi's safeword with Pace is "Red.". Randi decides to conceal what the scene revealed about her. Pace uncovers the bench before Randi arrives. Randi arrives early, having left a sorority event with an excuse. Randi straddles Pace while eating apple slices. Pace shows Randi the uncovered bench in his bedroom. Randi learns Pace made the bench for her. Pace undresses Randi in the bedroom. Pace places Randi facedown on the bench. Pace spanks Randi. Pace edges Randi and refuses her first pleading. Randi begs Pace to make her come. Pace brings Randi to orgasm on the bench. Randi cries after she comes. Pace says Randi's name to her. Pace wraps Randi in a cashmere blanket. Randi locks herself in Pace’s bathroom. Pace does not knock on the bathroom door. Randi returns to Pace with her usual smile arranged. Pace is still hard and chooses not to act on it. Randi remains awake against Pace, knowing she must decide what to do about the experience.
+**Ch1 The Bench.** (Pace then Randi POV.) Pace reveals the hidden bench to Randi. Pace leaves his front door unlocked for Randi. Randi leaves a sorority event early to visit Pace. Thin-sliced apples Pace prepares for Randi. Randi straddles Pace at the kitchen table. Randi eats apple slices while sitting on Pace. Pace leads Randi into his bedroom. Pace built the bench. Randi had thought the bench was a table. Pace undresses Randi in the bedroom. Pace puts Randi face down on the bench. Randi's safeword is Red. Pace spanks Randi on the bench. Pace removes Randi's heels during a pause. Pace repeatedly edges Randi. Randi begs in a voice Pace has not heard from her before. Randi cries quietly after her orgasm. Pace brings Randi to orgasm on the bench. Pace wraps Randi in her cashmere blanket. Pace holds Randi after she returns. Randi presses a bottle cap into her thumbnail bed. Pace tells Randi she is beautiful. Randi locks herself in Pace's bathroom. In the bathroom Randi decides to hide the self Pace found. Randi arranges her face before returning to Pace. Randi agrees to stay the night. Pace uncovers the bench before Randi arrives.
 
-**Ch2 Standards.** (Randi POV.) Sloane identifies Pace’s white pickup. Randi lies to Brooke about where she spent the night. Randi tells Brooke that Pace does not teach anywhere near her course. Randi returns to the sorority house before ten on Saturday morning. Brooke asks Randi how the paper is going. Brooke checks Pace's name. Randi lies on her bed fully dressed. Randi does not cry. Randi puts her phone face down without reading her notifications. Brooke learns that Pace is a mathematics PhD student. Randi goes upstairs to her single room. Brooke ends the questioning by telling Randi to shower. Brooke asks where Randi worked the previous night.
+**Ch2 Standards.** (Randi POV.) Randi returns to the sorority house before ten on Saturday. Brooke stops Randi to ask about her paper. Randi lies that she worked at a place on Wilson. Brooke checks that Pace's name really is Pace. Sloane identifies Pace's white pickup. Randi tells them Pace is a math PhD student. Randi tells Brooke she is not in Pace's section. Kinsey asks whether Pace is cute. Randi lies on her bed in her clothes and shoes. Randi does not cry. Randi goes alone to her single room. Brooke dismisses Randi to shower.
 
-**Ch3 The Pointing Game.** (Pace POV.) Pace asks Randi whether she wants to taste another woman. The question makes Randi come at once. Pace asks again afterward. Randi answers that she wants it only as a threesome with Pace. Randi asks Pace for something different. Pace takes Randi for a walk across campus. Randi refuses a cheeseburger. Pace points at women on campus and Randi judges them. Randi turns down a matched pair of girls from the rec center. Randi gives a girl on the library steps her longest look so far. Pace points at Vee outside the dining hall. Randi answers yes when she sees Vee. Pace tells Randi to go get her. Randi stages a bump into the redhead. Randi reports the redhead's name. Randi and Vee share a stats class. Randi asks if Vee will like the bench. Pace says they should go eat. Randi rejects the confident blonde woman. Randi says maybe to the woman wearing a green knit beanie.
+**Ch3 The Pointing Game.** (Pace POV.) Randi asks Pace to do something different. Pace asks Randi whether she wants to taste another woman. Randi comes at once when he asks the question. Randi says she wants another woman only in a threesome with Pace. Pace suggests they walk on campus. Randi turns down a cheeseburger. Pace points out several women for Randi to assess. Pace sets the rules of the game. Randi gives a woman on the library steps a maybe. Pace points to Vee outside the dining hall. Randi says yes to the redhead. Pace sends Randi to get her. Randi engineers a collision with Vee. Randi learns Vee's name by approaching her. Randi learns that she and Vee share a statistics class. Randi returns delighted after meeting Vee. Randi asks whether Vee will like the bench. Pace brings Randi to orgasm with his mouth. Pace asks the question again after sex. Pace responds by taking Randi to eat.
 
-**Ch4 See You Later.** (Vee POV.) Randi introduces herself with a set joke about her name. Randi sits beside Vee in statistics class. Randi invites Vee and Cassie to Chi Latte. Cassie turns down coffee. Vee says she will see Cassie at home. Randi buys Vee an oat-milk latte. Randi calls Vee a fox. Vee cannot remember what they said afterward. Randi hugs Vee and says goodbye. Vee walks home the long way. The stats lecture meets in a tiered room in the math building. Vee pays more attention to Randi than to the lecture on residuals. Vee goes to Chi Latte with Randi. Vee met Randi the day before. Vee waits for Randi in the statistics lecture hall.
+**Ch4 See You Later.** (Vee POV.) Cassie notices Vee keeps looking at the door. Randi enters from the rear of the lecture hall. Randi warmly introduces herself to Cassie. Cassie gives only her name. Randi invites Vee and Cassie to Chi Latte. Cassie says no. Randi and Vee sit at the high table. Randi calls Vee a fox. Vee cannot remember the words of their conversation afterward. Randi hugs Vee goodbye. Randi says "See you later.". Randi had suggested they sit together. Vee met Randi the day before. Vee arrives early for statistics class. Vee enters Chi Latte with Randi. Randi orders Vee an oat-milk latte. Vee considers the hour with Randi her best in months. Vee walks home feeling chosen. The Χ ΛΑΤΕ sign Vee finally reads herself into. Randi distracts Vee throughout the lecture.
 
-**Ch5 Substitution.** (Vee POV.) Vee borrows Randi's name joke. Vee, Randi and Cassie study at the place on Wilson. Vee cannot solve a challenge-problem integral. Cassie points Pace out to Vee. Pace offers to help. Randi gives Pace only her first name. Pace shows Vee how Euler’s formula solves her problem. Randi asks Pace about Bessel's correction. Pace leaves the café without buying coffee. Pace texts Vee twenty minutes later. Randi urges Vee to date Pace. Pace pays for both frozen yogurts. Vee tells Pace that his kindness feels exceptional. Pace notes her tart froyo is holding up. Pace approaches Vee’s table after Cassie points him out. Vee completes the problem herself. Pace listens while Vee describes her economics interests. Pace asks for Vee’s number. Vee accepts Pace’s frozen-yogurt invitation. Pace explains his system for layering tart frozen yogurt beneath heavier flavors. Vee builds an oversized cup without hearing her mother's usual internal warning.
+**Ch5 Substitution.** (Vee POV.) Vee is stuck on an integral in a challenge problem. Cassie alerts Vee that Pace is looking at her. Pace approaches Vee's table. Vee introduces herself as Vivienne Thorne. Pace helps Vee solve a calculus problem. Vee solves the problem herself. Randi asks Pace why sample standard deviation uses n-minus-one. Pace asks Vee what draws her to economics. Pace tells Vee he is finishing a PhD in math. Pace asks permission to call Vee. Pace leaves without his coffee. Pace asks Vee to get frozen yogurt. Randi tells Vee to go. Vee and Pace get frozen yogurt. Pace pays for both cups. Pace listens to Vee describe her research interests. Vee accepts Pace's invitation without waiting a day. Vee builds an excessively large cup without hearing her mother's usual restraint.
 
-**Ch6 Tannin.** (Randi then Pace POV.) Randi relives the bench while driving to Pace's house. Randi arrives wet. Pace has poured one glass of red wine and none for himself. Randi feeds Pace wine from her mouth. Pace tells Randi they got frozen yogurt. Pace describes Vee's cup. Pace says he made Vee laugh. Pace says Vee is easy to listen to. Pace says Vee is easy to listen to and Randi goes quiet. Randi leads Pace away by the hand. Randi demands details about Pace’s outing with Vee. Randi enters Pace’s house and immediately kisses him. Randi straddles Pace on the couch. Randi says that she already likes Vee. Pace tells Randi that she will like Vee. Randi imagines Vee being undressed in Pace’s bedroom.
+**Ch6 Tannin.** (Randi then Pace POV.) Randi drives to Pace's house with the top down. While driving, Randi remembers the bench. Randi arrives aroused. Pace has poured a single glass of red wine. Randi asks Pace to recount his date with Vee. Randi straddles Pace on the couch. Pace describes the frozen-yogurt date. Randi says she already likes Vee. Randi finishes the wine and leads Pace off. Pace keeps Vee's admission about his kindness private. Randi imagines Vee undressed in Pace's bedroom. Randi asks whether Vee ate the entire cup. Pace says Vee is easy to listen to.
 
-**Ch7 Water Wings.** (Vee POV.) Vee and Cassie go to the rec pool. Men in the bleachers catcall Vee. Cassie insults the catcallers quietly for Vee. Cassie stays at rib depth. Vee grieves underwater for the swimming she once loved. Cassie splashes Vee after she resurfaces. Vee splashes Cassie back. Cassie dresses quickly and leaves. Vee thinks about Pace in the shower. At the crosswalk Vee opens Pace's text thread. Vee swims beneath the surface into quiet. Vee thinks about Pace’s hands while sitting in a towel. Vee acknowledges to herself that she likes Pace's oddness.
+**Ch7 Water Wings.** (Vee POV.) Vee and Cassie go to the rec pool. Vee wears her old green-and-white synchronized swimming suit. Men in the bleachers catcall Vee. Cassie insults the men under her breath. Vee dives underwater and grieves a little. Cassie splashes Vee from the shallow water. Vee retaliates in a water fight. Vee showers alone after Cassie leaves. Pace asks Vee to dinner on Saturday. Pace instructs Vee not to answer his invitation that night. Vee opens Pace's text thread at a crosswalk. Vee swims into the deep water alone. Vee experiences quiet beneath the water. Cassie leaves the locker room before Vee. Vee admits privately that she likes Pace's oddness.
 
-**Ch8 May I Choose.** (Vee POV.) Vee makes an exception and kisses Pace. Vee accepts the dinner by text. Cassie calls Pace a man. Pace waits in the dorm lobby, freshly showered and in a pressed shirt. Pace meets Vee in her dormitory lobby. Vee has not eaten since breakfast. Vee recognizes only hummus on the menu. Pace says Christine once fed him free. Mint tea comes in brass-caged glasses. Pace takes Vee's hand on the walk home. Under a tree, Vee says she does not kiss men she just met. Pace promises to meet Vee in her dormitory lobby at seven. Pace walks Vee to a small restaurant near campus. Pace chooses the meal after asking about foods Vee will not eat. Vee eats without monitoring herself. Pace accepts Vee’s rule without pressuring her. Vee stops Pace from walking away. Christine greets Pace familiarly and seats the couple by the wall. Vee follows Pace's example in tearing bread and eating the bright salad and smoky dip. Pace leaves the final inch to Vee before she initiates their first kiss.
+**Ch8 May I Choose.** (Vee POV.) Vee accepts Pace's dinner invitation. Pace meets Vee in her dorm lobby at seven. Cassie calls Pace a man, not a boy. Pace waits in Vee's lobby dressed for the date. They walk to a small restaurant. Vee tells Pace she likes Carole King. Pace asks if he may choose what Vee eats. Pace orders Middle Eastern dishes. Vee eats without watching herself. Pace tells Vee he is a powerlifter. Mint tea comes in glasses held in brass holders. Pace and Vee hold hands after dinner. Vee states her rule against kissing a recent acquaintance. Vee kisses Pace anyway. Vee chooses to deepen the kiss. Pace has lived in town four years. Christine knows Pace and once fed him for free. Vee tells Cassie that Pace asked her to dinner. Pace accepts Vee's refusal without argument. Pace leaves Vee the choice to continue. The always-right-hand pattern of Pace. Pace writes for six hours a day before stopping.
 
-**Ch9 Dear.** (Vee POV.) Vee tells Cassie she kissed Pace. Cassie asks if he got Vee drunk. Vee spins and falls into the bean bag chair. Pace has asked Vee hiking. Six days later Randi takes Vee to the Smoothie Bird. They go to the Smoothie Bird in Blacksburg. Randi orders a beet and wheatgrass smoothie. Randi tells of a self-absorbed date at a French place. Vee tells Randi about the dinner. Vee says she kissed him after two days. Randi imagines Vee ravished on the hike. Vee refuses to go braless. Vee says Pace would ask first. Brooke and a taller woman approach and size Vee up. Vee says they only share stats. Brooke vaguely suggests dinner. Vee walks home feeling chosen. Cassie has practice. Vee recounts her date with Pace to Cassie. Vee says she kissed Pace because she wanted to. Vee tells Randi that Pace asked permission to choose her meal.
+**Ch9 Dear.** (Vee POV.) Vee tells Cassie about the kiss. Cassie asks whether Pace got Vee drunk. Pace invites Vee hiking. Cassie asks whether Pace is rich. Randi takes Vee to the Smoothie Bird. Randi tells a story about a bad date at a French restaurant. Vee tells Randi that Pace asked "May I choose?". Vee tells Randi she kissed Pace. Vee says Pace would ask before ravishing her. Brooke approaches Randi and Vee. Brooke tells Randi she was missed Thursday. Randi publicly calls Vee her dear friend. Randi holds Vee's hand while naming her a dear friend. Brooke suggests dinner sometime. Vee tells Cassie Pace lives west of town. Vee tells Randi about her dinner with Pace. Vee returns to the dorm excited after her first date. Vee spins with happiness in the room. Cassie leaves for practice while Randi asks Vee for a full report. Vee describes letting Pace choose her meal. Vee walks home feeling picked. Randi answers that Pace will ask and then ravish. Vee tells Randi about Sunday's hike.
 
-**Ch10 Leave No Trace.** (Vee POV.) Vee unbuttons her wet shirt while holding his eyes. Pace looks but does not touch her. Pace gives Vee a dry flannel in the truck. Vee tells Cassie she kept the shirt. Cassie tells Vee to keep the flannel. Vee wears Meg's boots, which are too big. Pace wears a bright blue shirt on the hike. Pace treats Vee’s heel with moleskin. Pace apologizes for not asking about the boots. From the summit they see a lake below. Pace gives Vee a homemade sandwich. Pace keeps cherry pits on wax paper. Vee spits a cherry pit onto the rock. Pace teaches Vee to leave no trace. Pace picks up Vee’s discarded cherry pit. Vee tells Pace about the silk dress from the magazine. Pace says only that the dress sounds beautiful. Pace says rain is coming. Rain begins during the descent. Pace stands out in the rain. Vee calls Pace back into the truck. Vee finds Pace shivering. A campus cop's siren moves them out of the fire lane. Vee recounts the hike and truck scene to Cassie. Vee begins her first hike with Pace. Pace sets a pace suited to Vee’s inexperience. Vee tells Pace that her right boot is rubbing. Pace watches Vee's face rather than the valley and lets her catch him. Pace drives away with the police car following him.
+**Ch10 Leave No Trace.** (Vee POV.) Vee begins climbing behind Pace. Vee is wearing Meg's boots, which are too big. Pace wears a bright blue shirt. Pace applies moleskin to Vee's heel. Vee reaches the summit. Pace feeds Vee a homemade sandwich. Pace tells Vee to carry out the cherry pits. Vee tells Pace about her honor society induction. Vee describes the russet silk dress she wants. Vee says she will wear her old black dress. Pace says the dress sounds beautiful. It rains hard on the way down. Pace gives Vee his only dry shirt. Pace stands outside to give Vee privacy to change. Vee invites Pace back inside before changing. Vee undresses to her wet bra while Pace watches. Pace does not touch her. Vee notices Pace is shivering. Pace pulls into the fire lane at Vee's dorm. A campus police siren interrupts them. Cassie tells Vee to keep the shirt. Vee hesitates at the steep trailhead. Vee's borrowed boot rubs her heel raw. Pace watches Vee see the summit view. Vee says she cannot afford the dress she wants. Pace and Vee shelter in his truck. Vee tells Cassie about the hike. Pace relaces the boot differently around her ankle. Vee follows Pace's example without being mocked.
 
-**Ch11 Swim Lanes.** (Pace POV.) No bag on the chair by the door. Randi kisses Pace and walks him backward into the bedroom. Randi mounts Pace and controls their pace. Pace describes Vee's perfume. Pace says Vee's hair smells of chlorine. Pace tells Randi Vee's stomach is soft. Randi clenches hard at that. Randi leaves immediately after sex. It is the first time Randi has left after sex. Pace eats alone. Randi takes Pace directly to the bedroom. Pace returns home soaked after the hike. Randi arrives while Pace is hungry. Randi and Pace rapidly undress each other. Randi skips her usual quiet time lying on Pace's chest.
+**Ch11 Swim Lanes.** (Pace POV.) Randi texts that she is on her way. Blondie is playing in Pace's house. Randi's bag is not on the chair. Randi asks how the hike went without allowing Pace to answer. Randi takes Pace to bed. Pace tells Randi that Vee wears gardenia. Pace says Vee's hair smells faintly of chlorine. Pace says Vee's stomach is soft. Randi says "I want us.". Pace eats alone. Randi undresses Pace and herself rapidly. Randi rides Pace while demanding details about Vee. Randi lowers herself onto Pace slowly while making him watch her face. Randi climaxes before Pace. Pace returns home soaked after the hike.
 
-**Ch12 What to Wear.** (Vee POV.) Vee, Meg and Kayla eat at the athletic dorm dining hall. Theo waves at Vee. Vee says Pace is a powerlifter. Pace’s text arrives during dinner. Kayla calls the text a ransom note. Vee says the kiss was twelve days ago. Vee says Pace asks her first. Kayla plans to do Vee's hair Saturday. Kayla tells Vee to pack a change of clothes. Vee recounts the rainy hike and flannel to Meg and Kayla. Vee says she has kissed Pace only once. Vee tells them that Pace is a mathematics doctoral student and powerlifter. Kayla concludes that Pace wants Vee for the afternoon rather than a meal.
+**Ch12 What to Wear.** (Vee POV.) Vee eats with Meg and Kayla in the athletic dorm. Theo waves at Vee. Vee describes Pace's routine of lifting and writing. Pace texts Vee an invitation to his house. The text asks her for Saturday at two o'clock. Vee tells her friends the story of the shirt. Vee says she and Pace have kissed only once. Kayla schedules a hair session for Saturday. Vee tells them Pace is a math doctoral student. Vee tells them Pace is a powerlifter. Kayla asks what Vee should wear to Pace's house. Vee recounts the rain and flannel shirt. Vee says Pace's habit of asking what she wants overwhelms her. Kayla concludes Pace wants Vee for the afternoon. Pace's message gives no reason or dress guidance. Vee tells her friends she kept Pace's shirt. Vee calls Pace different despite knowing how it sounds. Kayla tells Vee to bring a change of clothes. Vee describes the campus officer interrupting another possible kiss.
 
-**Ch13 Two Towels.** (Vee POV.) Pace says he is not rich. Pace stops the kiss and invites Vee inside. Vee misses the driveway on the gravel road. The house is too warm. Pace's office is covered in math papers. Vee jokes that his math is Sanskrit. Pace leaves his bedroom door shut. Pace says he made most of the den's furniture. Pace explains error-correcting codes. Vee asks if his parents are rich and he reacts. Pace's garage is a woodshop. A half-finished chair sits in the shop. Burgundy silk waits on the sun porch table. Vee realizes Pace made the shirt. Pace explains he must measure her in her underwear. Pace says the dress will be ready before the induction. Vee kisses Pace at his front door. Vee realizes that Pace selected the color to suit her. Pace shows Vee his kitchen and office. Vee sees Pace's orderly row of activity-specific footwear. Pace briefly closes down at the mention of his parents before discussing his patent. Vee visits Pace's exceptionally orderly garage workshop. Pace shows Vee the glassed-in sun porch overlooking the woods and mountains. Vee crouches to examine the joinery in Pace's handmade furniture.
+**Ch13 Two Towels.** (Vee POV.) Vee initially drives past Pace's narrow driveway. Pace's house is small and old. Vee kisses Pace at the door. Pace stops their doorway kiss. Pace's closet holds one pair of shoes for each activity. Vee inspects Pace's mathematical papers. Vee jokes about the math. Pace leaves his bedroom door closed during the tour. Vee wore satin underwear in hope. Pace shows Vee the den furniture he built. Pace explains a book on error-correcting codes. Vee asks whether Pace's parents are rich. Pace licenses a patent. The patent speeds up MRI imaging. The garage is a woodshop. Pace has bought burgundy silk. Vee learns Pace made the shirt she kept. Pace offers to make Vee the dress. Vee agrees. The house is very warm. The sun porch looks out on the mountains. Pace opens the door before Vee reaches it. Pace tours Vee through the kitchen and office. Pace explains how he affords his house. Vee realizes the color was chosen for her complexion. Pace says he must measure Vee in her undergarments. Vee agrees to begin the dress. Pace's kitchen is worn, clean, and equipped for regular cooking. Pace compares linguistic redundancy to error correction.
 
-**Ch14 A Round.** (Vee POV.) Pace touches Vee's backside for the first time. Vee strips to her bra and panties for the measuring. Pace asks her to remove the bra too. Vee is wearing pale satin panties. Vee stands on a riser Pace built. Vee flinches when his hands tickle her waist. Vee asks whether aroused nipples alter the bust measurement. Vee jokes about coming over pre-aroused. Pace gives Vee tea and a blanket while he cuts. Vee finds a wet spot on her panties. The spot grows as he pins the dress on her. Vee shuts her eyes as he comes around to her front. Vee opens her eyes and finds Pace smiling up at her. Vee rises on her toes. Pace blushes when she presses against him. A pin pricks Vee. Pace tells her to keep still. Pace finishes the hem. Vee removes her jeans and shirt for the fitting. Pace tells Vee that her bra will distort the dress's line. Pace begins pinning the cut silk onto Vee. Pace works around Vee’s hips while kneeling. Pace measures Vee’s outer and inner seams. Vee stops stooping apologetically and rises onto her toes. Pace measures across Vee’s bust. Vee deliberately presses her breast against Pace’s cheek. Pace laughs and admits he has never considered the question.
+**Ch14 A Round.** (Vee POV.) Vee removes her jeans and shirt. Pace asks Vee to take off her bra. Vee removes her bra. Vee stands on a purpose-built riser. Pace repeats a pattern of touch followed by withdrawal. Vee flinches when touched above her hip. Vee asks whether aroused nipples alter the bust measurement. Pace laughs at Vee's joke. Vee jokes about arriving pre-aroused for future wearings. Pace gives Vee tea and a blanket while he cuts. Vee notices a wet spot on her panties. The spot grows. Pace touches Vee's ass for the first time. Vee shuts her eyes when Pace reaches the front of her. When Vee opens her eyes, Pace is smiling up at her. Pace had waited without looking down until Vee met his eyes. Vee presses her breast against Pace's face on purpose. Vee says "Oops. Sorry.". Pace blushes. Pace kisses the pinprick before thinking. Pace tells Vee to keep still. Pace begins with neck and shoulder measurements. Pace measures around Vee's waist. Pace measures beneath and across Vee's breasts. Pace measures Vee's outside and inside seams. Pace pins the dress panels directly on Vee. Vee straightens her posture after seeing his expression. Vee rises onto her toes before Pace signals her back down. Vee begins deliberately testing Pace's composure. Pace completes the hem despite his desire.
 
-**Ch15 How It's Done.** (Vee POV.) Randi stops Vee by saying she need not disclose it. Vee tells Cassie Pace is making her dress. Cassie notes Vee wore the shirt to breakfast. Vee says Pace warmed the house for her. Vee describes Pace leaving the choice to her. Cassie asks whether Pace is gay. Vee admits she pushed back against Pace. Randi picks Vee up in the Mercedes. Girls on the steps of Hahn see Vee in the car. Randi takes Vee to a dim restaurant off Prices Fork. Randi orders salmon and a glass of Rombauer. Vee orders tomato soup and water. Randi tells a story about being tied up and tickled. Randi talks about letting go. Vee says Pace had her take her top off. Randi tells Vee that no one is measured over a bra. Randi compliments Vee's chest. Vee claims the house was cold. Randi leads Vee step by step through the hem fitting. Vee pays her own check. Vee worries that someone saw the kiss. Vee says the fitting felt like she was supposed to be there. Vee describes Pace’s gaze as an unspoken request to look. Vee describes undressing on Pace’s riser. Vee tells Randi about the dress fitting. Vee admits that she removed her bra. Vee immediately breaks down laughing and admits that the fitting was hot.
+**Ch15 How It's Done.** (Vee POV.) Vee tells Cassie that Pace is making her a dress. Vee has been sleeping in Pace's flannel shirt. Vee tells Cassie she took her bra off. Cassie asks whether Pace is gay. Vee confesses she ground against Pace. The next day Randi picks Vee up in a Mercedes. Randi takes Vee to an expensive restaurant. Randi orders a glass of Rombauer. Vee orders tomato soup and water. Randi tells a story about being tied to a headboard with a scarf. Vee asks whether Randi was scared. Randi presses her water-glass rim beneath her thumbnail while Vee talks. Randi tells Vee nobody gets measured over a bra. Randi draws out the detail that Vee removed her bra. Vee says it was cold in the house. Vee admits it was hot. Randi stops Vee from completing the disclosure. Vee pays her own bill. Randi kisses Vee on the mouth at the dorm. Vee explains the kiss to herself as a French custom. Vee checks whether anyone saw the kiss. Randi's Mercedes is a dark green convertible. Cassie learns that Pace made the flannel shirt. Vee tells Cassie that Pace heated the house for her. Vee agrees that Pace left her a choice. Two girls notice Vee riding with Randi past Hahn. Randi explains the appeal of surrendering control. Vee answers by describing Pace's arousal. Vee begins recounting the dress fitting.
 
-**Ch16 Remembrance.** (Pace POV.) Pace decides not to tell Vee about Randi. Pace has been sewing Vee's dress past one every night. Pace has not called Vee. Randi arrives and lies on his packed shirts. Randi guesses Vee is on Pace's mind. Randi came with nothing under her dress. Randi asks him to be rough. Randi says Vee became wet while describing the fitting. Randi asks how Pace will tell Vee about them. Pace suggests telling Vee directly. Randi argues against telling Vee over dinner. Randi wants Pace to make Vee want it first. Pace hopes Vee will come to want Randi. Randi notes Vee has never been with a woman. Randi says that she wants to be Vee’s first woman. Pace imagines Vee with Randi and wants to be there. Randi stays on his chest after sex this time. Randi bites Pace's shoulder. Randi kisses the bite and leaves. Randi asks for a text when he lands. Pace's shoulder is unmarked in the morning. Pace writes a dinner invitation to Vee and leaves it unsent. Pace repeatedly thinks about Vee’s fitting. Randi arrives while Pace is packing. Pace inspects Vee's bodice and secret oyster-colored yardage before leaving.
+**Ch16 Remembrance.** (Pace POV.) Pace packs for a talk in Chicago. Pace has been sewing the dress every night past one. Eurythmics is playing. Randi recognizes that Pace is preoccupied with Vee. Randi has nothing on under her slip. Randi asks Pace to have rough sex with her. Pace keeps the details of the fitting to himself. Pace tells Randi that Vee accepted the dress. Randi says Vee told her and got wet telling it. Randi asks how Pace will tell Vee about them. Pace suggests just telling Vee. Randi argues that Vee should be made to want it. Pace decides not to tell Vee. Randi says she wants to be Vee's first woman. Randi bites Pace's shoulder and he stops her. Randi leaves so that Pace can sleep. Oyster fabric waits as a hidden part of Vee's dress. Pace drafts "Dinner Friday?" and leaves it unsent. Randi remains with Pace after sex. Pace and Randi have sex across his packed bag. Pace inspects Vee's dress before leaving. Randi arrives without Pace hearing her car.
 
-**Ch17 Famished.** (Vee POV.) Frosted plum polish. Pace's text arrives the morning he flies to Chicago. Vee buys a green satin lingerie set. Vee paints her toenails Friday. Vee wears a cream blouse, black skirt and ballet flats. Pace answers the door in an apron. A Chianti is breathing. Vee thanks him for the shirt and kisses him. Vee asks to see his bedroom. Pace asks Vee if she would mind him being hard. Vee comes standing up from Pace's mouth. Pace and Vee have sex on his bed. Afterward Vee wraps herself in the top sheet. Pace finishes cooking fra diavolo. Vee folds her panties in thirds. Vee accepts Pace’s Friday dinner invitation. Vee arrives while Pace is preparing fra diavolo. Pace undresses Vee. Vee says yes to Pace during sex. Pace and Vee eat together quietly. Vee presents Pace with her folded green panties. Pace encounters Vee's wetness through her satin panties before removing them. Pace watches Vee's face throughout intercourse.
+**Ch17 Famished.** (Vee POV.) Pace texts Vee to ask about Friday dinner. Vee smells the flannel at night. Vee buys a green satin lingerie set. Vee buys frosted plum nail polish. Vee paints her toenails on Friday. Vee dresses carefully for Friday dinner. Pace opens the door wearing an apron. Fleetwood Mac's "Dreams" is playing. A Chianti Classico is open and breathing. Vee says she is famished. Vee kisses Pace before dinner. Vee asks to see his bedroom. Pace asks whether Vee would object to his hardness. Pace performs oral sex on Vee. Vee climaxes while standing. Vee and Pace have sex. Afterward Pace cooks fra diavolo. Vee wears the top sheet into the kitchen. Vee gives Pace her green panties. Vee notices a large scar on Pace's thigh. Vee and Pace climax together. Vee folds her panties with the wet spot centered. Pace accepts the panties. Pace and Vee eat fra diavolo with Chianti.
 
-**Ch18 Fed.** (Vee POV.) Vee is a Leo. Vee thinks the bench is an awkward early table. Vee comes home without a bag. Cassie asks about the toenails. Vee stops unzipping because she has no underwear on. Cassie leaves for a game. Vee is happy. Vee attends brunch with Randi. Vee orders a mimosa. Randi tells of a hurried old boyfriend. Vee tells Randi about sitting in Pace's sheet while he cooked. Randi praises the image. Randi reassures Vee. Vee admits she bought new underwear. Vee says she took what she wanted. Randi leaves the table abruptly after hearing about the table. Vee invites Randi to her induction. Randi says a Brooke meeting keeps her away. Randi tells a story of baking cookies as sorority penance. Randi calls Pace lucky. Randi presses Vee to describe how she prepared for Pace. Vee admits painting both her fingernails and toenails. Vee invites Randi to the economics honor-society induction. Randi says she cannot attend. Randi kisses Vee at the curb. Vee does not check whether anyone saw the second kiss. Vee tells herself that withholding the middle of the night is a kindness.
+**Ch18 Fed.** (Vee POV.) Cassie asks about the toenails. Vee leaves the sex out of what she tells Cassie. Vee stops undressing because she has no panties. Cassie leaves for a game. Vee is happier than she has ever been. Vee meets Randi for Sunday brunch. Both order mimosas. Randi reads Vee's ID and sees she is a Leo. Randi tells a story about sleeping with an old boyfriend. Vee recounts sitting in Pace's sheet while he cooked. Randi presses Vee about the sex. Vee admits she bought new underwear. Vee tells Randi about the bedroom table. Randi leaves the table abruptly. Vee invites Randi to her induction. Randi says a sorority meeting prevents her attendance. Randi distracts Vee with a story about ruined cookies. Randi kisses Vee more deeply at the curb. Randi says Pace doesn't know how lucky he is. Vee does not check for witnesses this time. Randi reassures Vee that being deeply attached is fortunate. Vee describes Pace as sweet and a good kisser. Vee admits painting her fingernails and toenails.
 
-**Ch19 Portion.** (Pace POV.) Randi pours her own wine for the first time at Pace's. Pace cooks chicken stew. Randi is an hour late. Randi watches Pace shower. Randi tastes only the surface of the stew. Randi tells Pace Vee told her about Friday. Pace is glad. Randi eats cheese and leaves the stew. Randi asks how long he will take with Vee. Pace says Vee is not ready. Randi says he has Vee every weekend. Pace insists Vee must choose. Randi has quick sex with her eyes shut. Randi turns her back afterward. Pace puts her bowl in the fridge. Pace says Vee must reach the relationship on her own. Pace does not ask Randi what is wrong. Randi suggests that Pace rather than Vee may be unready.
+**Ch19 Portion.** (Pace POV.) Pace cooks a chicken stew. Pace serves Randi the small bowl. Randi is an hour late. Randi watches Pace in the shower. Randi's bag is on the chair. Randi tastes only the sauce. Randi says Vee told her about Friday night. Randi presses her glass under her thumbnail. Randi requests cheese instead. Randi asks how long Pace will take with Vee. Pace says Vee is not ready. Randi calls Pace selfish. Pace insists that Vee must choose. Randi pours her own wine for the first time. Randi has sex with Pace without saying "tell me.". Randi turns her back to Pace afterward. Pace refrigerates Randi's uneaten bowl. Randi says Pace has Vee every weekend. Pace challenges Randi's proposed schedule. Randi eats cheese while leaving the stew untouched. Randi initiates hurried sex. Pace chooses not to ask what is wrong. The uneaten meal and the one line drawn through the sauce.
 
-**Ch20 Colors.** (Pace then Randi POV.) Randi appears at Pace's office door. Randi identifies yellow as slow and Brooke as stop. Stephen explains a problem at the board. Pace is stuck on a proof. Randi pretends to seek help with a story. Pace answers in double meanings. Randi describes a sorority girl seducing a redhead. Randi flashes her stocking top. Pace suggests pain. Pace tells Randi to work on it that night. Pace tests candle wax on his wrist. Randi says the sorority girl is doing it for a friend. Randi says Pace is taking too long. Randi says the sorority girl is not acting. Randi describes Vee's tongue when she concentrates. Randi edges Pace orally and stops before he climaxes. Pace takes out the toy box. Pace made microsuede cuffs. Pace asks her consent. Pace shows her how to free herself. Pace drips wax on Randi as she tells the story. Pace says in his version Vee would ask. Randi slips into first person. Randi imagines Vee's pubic hair. Pace has sex with her instead of the last drop. Pace wraps her in a blanket that is not the cashmere. Randi thanks him for the plot help. Randi goes alone to the sun porch at night. Randi sees the bodice is lined in oyster. Randi takes a silk offcut. Randi masturbates while imagining Vee. Randi bites the towel to muffle her orgasm. Randi wakes Pace to leave. Pace offers coffee. Pace walks Randi to her car. The bed is cool when Pace returns. Randi arrives in Pace’s bedroom before he hears her car. Pace shows Randi the new cuffs. Pace cuffs Randi’s wrists behind her back. Randi imagines cuffing Vee without asking. Pace and Randi have sex while her hands remain cuffed. Pace releases Randi from the cuffs after sex. Pace praises Randi’s courage during aftercare. Pace removes the cooled wax from Randi’s skin. Pace and Randi fall asleep together. Randi uncovers Vee’s unfinished dress. Randi stains a burgundy silk offcut with her wet fingers. Stephen praises the encounter as beautiful creative writing after Randi leaves. Randi announces that she has given Pace blue balls. Randi kisses Pace through the car window with her cold hand on his face.
+**Ch20 Colors.** (Pace then Randi POV.) Pace works with Stephen on a mathematical problem. Randi has never visited Pace's office before. Randi wears a navy beret and a houndstooth skirt. Randi says she needs help with a story. Randi says the story is about a sorority girl seducing a redhead. Randi lays her little finger along Pace's. Pace suggests pain before the climax. Stephen types loudly on a dark screen. Pace tests candle wax on his wrist. *Songs from the Big Chair* is playing. Randi says her heroine is seducing the redhead for a male friend. Randi says the friend is taking too long. Randi goes down on Pace and stops at the edge. Pace takes out the toy box. Pace made microsuede cuffs. Pace asks for consent before using the cuffs. They set Yellow for slow and Brooke for stop. Pace tells Randi she has beautiful feet. Pace tells Randi how to free herself. Pace drips candle wax on Randi. Randi says the sorority girl has reached only a peck on the cheek. Randi slips from "she" to "I.". Pace removes the cuffs and wax. Randi goes to the sun porch while Pace sleeps. Randi looks at the dress, which Pace has lined. Randi masturbates while imagining Vee. Randi hides a marked silk strip inside Vee's dress. Randi describes undressing Vee while Pace applies wax. Pace penetrates Randi after extinguishing the candle. Pace releases Randi from the cuffs after sex. Randi enters Pace's office dressed in coordinated blue. Pace advises giving the heroine a path she wants. Randi exposes the lace top of her stocking. Pace flusters Randi. Randi touches her nipple through her sweater. Randi promises to work on the story that night. Stephen returns to the mathematical problem after Randi leaves. Pace prepares the bed with a towel. Randi says the redhead's pubic hair matches her head. Randi says the redhead is trimmed to a narrow strip. Pace stops applying wax before the final threatened drop. Pace and Randi fall asleep together. Randi uncovers Vee's unfinished dress. Randi takes a burgundy silk offcut. Randi marks the silk strip with her bodily fluid. Randi says the sorority house expects her. Pace walks Randi to her car. Pace returns to a bed that has cooled. Pace tells Randi to bear down on the story that night. Randi thanks Stephen before leaving. Randi prevents Pace from undressing her at first and undresses him herself. Randi announces that she has given Pace blue balls. The toy box of black walnut with rosewood strips. Pace reveals handmade black microsuede cuffs. Pace shows Randi she can free herself with the buckle. Pace covers Randi with a blanket and slowly rubs her arms and shoulders. Randi muffles her orgasm by biting the towel.
 
 ### Impression
 
-**Pace.**
-- Read as: He seems shaped by an old failure to respect someone's privacy, and now holds back on principle. (4 readers)
-  > "A closed door was hers, not his; you did not open it just because you could hear through it."
-- Read as: His plan to "let it prove" reads as both tender and quietly manipulative toward Vee. (4 readers)
-  > "So you helped it along a little, and kept quiet, and let it prove in its own time or not at all."
-- Read as: He keeps Vee's private moments from Randi, which reads as loyalty to Vee inside a deception. (4 readers)
-  > "He kept every piece of it. It was not his to hand across."
-- Read as: He reads as sincere about distinguishing bodily response from consent. (3 readers)
-  > "He knew her body's answer. He did not take it for her answer."
-- Read as: His decision to conceal the plan reads as self-serving rationalization dressed up as giving Vee an unspoiled gift. (3 readers)
-  > "So you helped it along a little, and kept quiet, and let it prove in its own time or not at all."
-- Read as: He reads as honest with himself while still misreading Randi's grief as appetite. (3 readers)
-  > "It moved him — a want too big for her face, and keeping the face over it anyway."
-- Read as: Pace reads as deriving deep pleasure from discovering and shaping another person's hidden appetites. (2 readers)
-  > "The hunger had been in her all along. All he had done was find it, and answer it."
-- Read as: Pace seems to express love through exact acts of provision: food, warmth, clothing, craft, and patient attention. (2 readers)
-  > "He had sliced it thin because she would eat thin slices and would not eat thick ones"
-- Read as: His attention to Vee reads as very generous: he matches her, not the thing she asked for. (2 readers)
-  > "This one looked like it had been mixed for exactly her, and she understood"
-- Read as: His limited understanding of Randi leaves him wounded and confused when she withdraws. (2 readers)
-  > "He did not know what he had done. He looked for it, back through the evening"
+**Randi.**
+- Read as: Randi seems terrified of tenderness that reaches beneath her polished social face. (4 readers)
+  > "He could have the face. The face was very good. The one he had found was going back behind it, and she was not coming out again."
+- Read as: reads as hungry for Vee specifically, not just as an extension of Pace's desire. (4 readers)
+  > "The word came out alone, with nothing around it — the bare arrival of a thing already true before she got to it."
+- Read as: Randi reads as increasingly unwilling to wait for Pace's timetable or share control of the plan. (3 readers)
+  > "The seduction. The sorority girl isn't acting."
+- Read as: Randi reads as able to extract Vee's secrets by alternating warmth, teasing, normalization, and strategic withdrawal. (3 readers)
+  > "and Vee felt warmed and confirmed and led, one small yeah at a time, down and down."
+- Read as: She seems to handle jealousy and want through small pains she gives herself in secret. (3 readers)
+  > "set the sharp inner edge of the cap under her thumbnail and pressed — slow and steady, down into the nail bed, where it would hurt."
+- Read as: Randi reads as converting her desire for women into gifts for men because that framing feels survivable. (2 readers)
+  > "She had made herself not a woman who hungered for another woman, which he could see was unsurvivable, but a girlfriend offering her man a gift, which was merely sexy."
+- Read as: Her stories about herself read as polished cover, painful things turned into funny ones. (2 readers)
+  > "the way she made everything that had cost her into a story that had cost her nothing."
+- Read as: Randi reads as envious of the patient intimacy Pace gives Vee, even while helping create it. (2 readers)
+  > "You've got her all weekend, every weekend, and you're in no hurry, and I can't think why you would be."
 
 **Vee.**
-- Read as: She reads as long-starved, and the hunger is about more than food. (4 readers)
-  > "It kept going down and down into something that had been empty a lot longer than since noon."
-- Read as: Her mother's judgment seems to live inside her own voice and fuel both shame and arousal. (4 readers)
-  > "Then her nipples tightened against the cloth, the heat arriving a beat behind the shame."
-- Read as: She seems to want Randi without being able to admit it to herself. (4 readers)
-  > "the want had nowhere to put itself except *here, this, with her,* and it sat there in Vee's chest, warm, unexamined, glad."
-- Read as: Being chosen by Randi seems to mean almost too much to her. (3 readers)
-  > "She had been chosen, plainly, for reasons she didn't need to understand"
-- Read as: She has begun hiding the heart of her experience even from Cassie. (3 readers)
-  > "What she kept was the middle. She lifted it out clean as she went"
-- Read as: She reads Randi's pain generously and wrongly, choosing the kinder story. (2 readers)
-  > "Randi was smiling the *go on, this is nice* smile of a friend watching a friend be charmed."
-- Read as: She is proud about money and refuses to be kept, even at real cost to herself. (2 readers)
-  > "the one thing she would not do at this table was let Randi buy her seat at it."
-- Read as: Under Pace's gaze she seems to be finding a new and bold sense of belonging in her own body. (2 readers)
+- Read as: Her shame and her arousal seem tied together, and the scolding voice itself excites her. (4 readers)
+  > "she could not find the seam between the heat and the shame because there was no seam, they ran on the same wire"
+- Read as: Her desire for Randi seems present and kept carefully unnamed. (4 readers)
+  > "It's a French thing, she does the kiss-kiss, she's been everywhere, that's all it is, that's just how women like her say goodbye."
+- Read as: She seems starved for being picked out, and she feels plain attention as being chosen. (3 readers)
+  > "and that she had been chosen, plainly, for reasons she didn't need to understand, by exactly the person she'd have chosen to be chosen by."
+- Read as: She seems to be growing into her own wanting and claiming it as hers. (3 readers)
+  > "I wasn't talked into it. I did it because I wanted to and I did it on purpose."
+- Read as: She reads as proud and aware of class, guarding her dignity at Randi's expensive tables. (2 readers)
+  > "because the one thing she would not do at this table was let Randi buy her seat at it."
+- Read as: She seems to be healing through Pace's attention, finding she can be seen without being judged. (2 readers)
   > "she had spent the entire afternoon being seen at her most ashamed and had not, once, been found wanting."
-- Read as: Vee seems newly capable of letting desire survive shame instead of allowing shame to close her down. (2 readers)
-  > "the shame ran the whole length of it and never closed her."
+- Read as: She is starting to keep things back from Cassie, which hints at a quiet drift away from her oldest friend. (2 readers)
+  > "Underneath it something turned over, small, and she let it lie, and walked out into the day beside Randi."
+- Read as: reads as perilously open, falling in love with two people at once, one of whom is lying to her by omission. (2 readers)
+  > "she had wanted, the whole drive over, maybe for days, to tell someone. To tell *her*."
 
-**Randi.**
-- Read as: She seems to have decided, at the moment she was most exposed, never to let Pace see her unguarded again. (4 readers)
-  > "He could have the face. The face was very good. The one he had found was going back behind it, and she was not coming out again."
-- Read as: Randi reads as intensely hungry for Vee in her own right, not merely as a gift for Pace. (4 readers)
-  > "The word came out alone, with nothing around it — the bare arrival of a thing already true before she got to it."
-- Read as: Her hunger seems rationed and policed, and Pace reads it as something tender in her. (3 readers)
-  > "He thought about the apple, the thin slices, the appetite she kept trimmed to almost nothing, and it moved him"
-- Read as: Her kindness toward Vee reads as an instrument for extracting confidences she can later use. (3 readers)
-  > "You don't have to tell me. It was gentle. It was kind. It was a door closing softly."
-- Read as: Under the bright interest she seems to be in pain as she listens to Vee talk about Pace. (3 readers)
-  > "her thumb had found the rim of her water glass and set the edge of it in under the nail, bearing down."
-- Read as: She reads as capable of converting pain into small, concealed acts of self-punishment. (2 readers)
-  > "set the sharp inner edge of the cap under her thumbnail and pressed — slow and steady, down into the nail bed, where it would hurt."
-- Read as: By chapter 20 she seems openly impatient and ready to act without Pace's slow method. (2 readers)
-  > "He's taking too long." She looked at the towel again. "And the sorority girl can't wait."
-- Read as: Randi reads as aroused by being made memorable, especially by becoming Vee's first woman. (2 readers)
-  > "She'll be eighty years old and she'll remember the first one."
+**Pace.**
+- Read as: Pace seems to mistake his patience for moral safety, underestimating how secrecy itself compromises Vee's choices. (4 readers)
+  > "He did not begin the edging until her ass was beautifully red and she was trembling continuously."
+- Read as: He reads as patient and serious about consent, and he refuses to hurry Vee. (3 readers)
+  > "She chooses it, Randi. Every step of it. Or it isn't anything."
+- Read as: carries an old wound around a closed door, a woman named Daphne, that he has converted into a rule. (3 readers)
+  > "He had wanted to be inside her feelings — he had been young, and had thought that loving someone was a kind of permission"
+- Read as: He keeps misreading Randi, taking her distress for desire, and that makes him seem blind for all his attentiveness. (3 readers)
+  > "He took it for the want — too big for her, come down on him with nowhere else to go."
+- Read as: He seems loyal to Vee's privacy and keeps what she gives him even from Randi. (2 readers)
+  > "He did not say how he knew. That she had given him herself, in the truck with the rain coming down, and he kept it."
+- Read as: Under the gentleness there is a real appetite to break down a woman's composure and watch it go. (2 readers)
+  > "He wanted, before the night was out, to take the gloss well past itself."
+- Read as: Pace seems genuinely in love with making useful, fitted things that answer a person rather than display himself. (2 readers)
+  > "He hadn't matched the dress she'd described. He'd matched her."
 
 **Cassie.**
-- Read as: She is fiercely and quietly protective of Vee. (4 readers)
-  > "Cassie could have pitched it up into the bleachers; she had the lungs, used them all rec season. She'd kept it for Vee."
-- Read as: She seems to sense something wrong in Randi from the very first day. (2 readers)
-  > "the whole word, flat and finished, the word for a longer parting than a Wednesday."
-- Read as: Her warmth is real but the gap Vee's new life opens is already growing, and she sees it. (2 readers)
-  > "whatever had been in them was folded away."
-
-**Brooke.**
-- Read as: She reads as a quietly dangerous authority who notices and files away everything. (4 readers)
-  > "The not-standing was the move; Brooke was the chapter president and did not need to stand to stop someone in her own common room."
-- Read as: Her friendliness reads as surveillance because she decides when questioning begins and when the subject is released. (2 readers)
-  > "The conversation was over because Brooke had decided it was over."
+- Read as: Her flat "goodbye" seems to foresee losing Vee to Randi's world. (4 readers)
+  > "by the time Cassie's eyes came back to Vee's, whatever had been in them was folded away."
+- Read as: Cassie reads as Vee's least performative and most reliably protective friend. (3 readers)
+  > "Cassie could have pitched it up into the bleachers; she had the lungs, used them all rec season."
+- Read as: Cassie seems suspicious of Randi before Vee can bear to be. (2 readers)
+  > "Cassie was watching Randi thumb at her phone, her own pencil stopped in her hand."
 
 **Stephen.**
-- Read as: He reads as a guileless enthusiast who is easily dazzled. (2 readers)
-  ⟷ competes with: A harmless witness whose typing on a dark screen reads as the sound of a man pretending not to see
-  > "He stood back from it, delighted, his hair swinging forward over the big black frames"
-- Read as: A harmless witness whose typing on a dark screen reads as the sound of a man pretending not to see. (2 readers)
-  ⟷ competes with: He reads as a guileless enthusiast who is easily dazzled
-  > "Stephen began to type, fast and loud, on a screen that had gone dark ten minutes ago."
-
-**Meg.**
-- Read as: She seems steady and unhurried, the calm friend. (4 readers)
-  > "Everybody's different at the start. I said it about Danny. Word for word, I think. He's different."
-
-**Kayla.**
-- Read as: She seems a bright, unstoppable talker. (4 readers)
-  > "You bought them hoping he'd give you no reason to keep them on."
+- Read as: reads as a comic innocent abroad, a witness who saw everything and understood exactly none of it. (3 readers)
+  ⟷ competes with: He reads as a cheerful, enthusiastic colleague who still catches more than he lets on
+  > "Any time." He had swung right round in his chair. "I mean—any time. Sure."
+- Read as: He reads as a cheerful, enthusiastic colleague who still catches more than he lets on. (2 readers)
+  ⟷ competes with: reads as a comic innocent abroad, a witness who saw everything and understood exactly none of it
+  > "His chair had stopped a few degrees short of square."
 
 **Daphne.**
-- Read as: Daphne reads as the absent figure whose violated boundary still governs Pace's ideal of restraint. (3 readers)
+- Read as: Daphne reads as the absent person whose boundary taught Pace the ethic he now believes governs him. (2 readers)
   > "Daphne had built a door, once, and he had not respected it."
 
-**Sloane.**
-- Read as: Sloane reads as disguising class judgment toward Pace as praise for Randi's supposed indifference to status. (2 readers)
-  > "Anyway," Sloane said, "I love that you don't get pulled in by that stuff. It's so refreshing."
+**Brooke.**
+- Read as: Her warmth reads as appraisal, measuring Vee while she smiles. (4 readers)
+  > "Brooke was the chapter president and did not need to stand to stop someone in her own common room."
 
-**Kinsey.**
-- Read as: Reads mostly as an echo of the room, a laugh pitched to match whatever is loudest. (3 readers)
-  > "Kinsey laughed. The laugh came in slightly above pitch."
+**Meg.**
+- Read as: She reads as level and gently sceptical, a quiet note of caution about new love. (3 readers)
+  > "Everybody's different at the start. I said it about Danny."
+
+**Kayla.**
+- Read as: She reads as giddy and loyal, the friend who turns Vee's romance into a group project. (2 readers)
+  > "We're doing hair Saturday. I'm coming to your room."
+
+**Christine.**
+- Read as: Christine reads as an early source of uncalculated care in Pace's life. (4 readers)
+  > "Christine fed me twice what I ordered and wouldn't put it on the bill."
 
 ### Symbolism
 
-- Read as (ch1): the disguised bench: hidden appetite and hidden purpose waiting beneath an ordinary social surface. (3 readers)
-  > "it would sit there in the middle of the room, full of what it was, doing what it would continue to do, waiting for the next time."
-- Read as (ch1): The deadbolt: it reads as Randi's reflex to lock herself in and keep control. (4 readers)
-  > "she always locked it behind her, first thing, before anything else"
-- Read as (ch1): The thin apple slices: care tailored to a hunger permitted only in tiny portions. (4 readers)
+- Read as (ch1): the disguised bench: hidden appetite and hidden purpose waiting beneath respectable surfaces. (4 readers)
+  > "Tomorrow he would put the top back on and the bench would be an ungainly table again"
+- Read as (ch1): the thin apple slices: desire portioned into an acceptable form by care and control. (4 readers)
   > "a girl who had been portioning herself, weighing every want before she let herself have it"
-- Read as (ch4): the high table: social belonging displayed as elevation while also making Vee feel exhibited. (3 readers)
-  > "Up there, she was a thing the room could turn and look at."
-- Read as (ch5): Euler's crossed mark: it reads as two things that resist on their own becoming one when put together, like a three-way bond. (2 readers)
+- Read as (ch1): The lock turning: it reads as Randi shutting her real self away after being seen. (4 readers)
+  > "She went in. She shut the door behind her, gently, and he heard the small click of the lock turning over"
+- Read as (ch3): the burning maple: Randi's emerging desire made vivid before the rest of her life has admitted change. (2 readers)
+  > "a single tree burning orange in a field of things that had not yet decided to change"
+- Read as (ch4): The Chi Latte sign: it reads as Vee's place outside Randi's world, now let in on the joke. (3 readers)
+  > "She had stood outside this exact joke. Now she was walking under it with Randi holding the door"
+- Read as (ch5): the crossed mark: two separate forces becoming solvable only when joined at right angles. (2 readers)
   > "Put them together, at right angles, and they're one thing."
-- Read as (ch7): The pool: it reads as the one place where Vee's body was never a problem. (4 readers)
+- Read as (ch7): the pool: Vee's remembered self beyond scrutiny, appetite, and the social problem of her body. (3 readers)
   > "Nobody up there could see her. Nobody down here wanted anything."
-- Read as (ch10): The cherry pits: "leave no trace" reads as Pace's ethic of care, in ironic contrast to what is being hidden. (3 readers)
-  > "She had it and he hadn't made her small to give it to her."
-- Read as (ch10): The flannel shirt: it reads as Vee's longing kept going on a fading trace of Pace. (4 readers)
-  > "the smell of him gone thin after a week of her wearing it, fainter than the night before, so that she had to chase it."
-- Read as (ch13): Error-correcting codes: they read as Pace's belief that meaning survives through redundancy and patience. (2 readers)
+- Read as (ch10): Pace's dry flannel: protection that becomes an intimate proxy for his body and care. (4 readers)
+  > "I kept the shirt. I didn't ask. He didn't ask for it back."
+- Read as (ch13): error-correcting codes: repeated signals that survive noise, echoing how desire keeps declaring itself through denial. (2 readers)
   > "Say it more than once so the noise can't kill it."
-- Read as (ch13): The burgundy silk: not the color she asked for but the color she is, want made material by his hands. (3 readers)
+- Read as (ch13): The burgundy silk: it reads as Pace seeing Vee herself rather than what she said she wanted. (4 readers)
   > "He hadn't matched the dress she'd described. He'd matched *her*."
-- Read as (ch17): The green panties traded: they read as Vee giving away her shame as a gift. (3 readers)
+- Read as (ch14): the riser: exposure transformed from humiliation into elevation and erotic authority. (2 readers)
+  > "The apologetic stoop she'd been holding since she stepped up came undone."
+- Read as (ch17): the green underwear: Vee's deliberate appetite, chosen privately and then offered as a token. (3 readers)
   > "She kissed him, briefly, and held the folded panties out toward him."
-- Read as (ch19): Randi's untouched bowl: care she cannot accept while feeling starved of the person she actually wants. (3 readers)
-  > "her bowl sat where he had put it with the one line drawn through the top of the sauce"
-- Read as (ch20): The wax coins: they read as pain made into a keepsake, carrying the imprint of the skin. (3 readers)
-  > "Each one lifted whole, a white coin with the grain of her skin printed on its underside"
-- Read as (ch20): The strip of offcut silk Randi hides in the bodice: her desire folded inside the gift, a secret touch inside Vee's dress. (2 readers)
-  > "slid the strip up inside it, between the burgundy and the pale lining"
+- Read as (ch19): the untouched small bowl: Randi's refusal of Pace's portioned care and the emotional need he cannot diagnose. (3 readers)
+  > "the one line she had drawn through it still there."
+- Read as (ch20): the strip of silk hidden in the bodice: Randi's desire physically planted inside Pace's gift to Vee. (3 readers)
+  > "Nothing showed. She laid the bodice down where it had lain and brought the sheet back over it"
 
 ### Open questions
 
-- Open (ch1): What happened with Daphne, and what did it cost Pace? (2 readers)
-  > "and he had gone in where he had not been asked, and it had cost him more than he had known"
-- Open (ch1): How, and when, will Vee learn that Randi and Pace are together? (4 readers)
+- Open (ch1): What did Randi decide to do about having been seen, and is the redhead plan part of the answer? (2 readers)
+  > "that she was going to have to figure out what to do about this."
+- Open (ch1): What happened with Daphne, and what did it cost Pace? (4 readers)
+  > "Daphne had built a door, once, and he had not respected it."
+- Open (ch1): Why does Randi hide that she grew up in Kentucky? (2 readers)
+  > "Kentucky, until she was nine — one more of the things she let him see that nobody else did."
+- Open (ch1): What does the white-gold band Randi never removes mean to her? (3 readers)
+  > "white gold, plain and heavy, no stone, nothing to it but the weight"
+- Open (ch3): How and when will Vee find out about Randi and Pace, and how will she take it? (4 readers)
   > "Randi and I have been together since August. We talked about you before you knew either of us."
-- Open (ch1): What will Randi do with what Pace uncovered in her on the bench? (2 readers)
-  > "she was going to have to figure out what to do about this."
-- Open (ch2): What will Brooke do with everything she has filed about Pace? (2 readers)
-  > "Pace," said Brooke, like she was filing it."
-- Open (ch3): Can any yes Vee eventually gives still feel freely chosen once the concealed orchestration is known? (2 readers)
-  > "Every yes was freely given. That was the problem."
-- Open (ch13): What is behind Pace's silence about his parents? (2 readers)
-  > "a small closing, there and gone, a door easing shut two rooms away."
-- Open (ch16): What is the oyster yardage for, which Vee does not know about? (3 readers)
-  > "the oyster yardage lay folded, not yet cut: the part she did not know about, waiting on him."
-- Open (ch17): What caused Pace's scars and pink marks? (2 readers)
+- Open (ch9): Will Vee's absorption in Randi cost her the friendship with Cassie? (2 readers)
+  > "Cassie was already up, cap on, bag on one shoulder, with the readiness of a person who has somewhere to be"
+- Open (ch13): Why does Pace close down when Vee asks about his parents? (4 readers)
+  > "Something crossed him at parents — a small closing, there and gone, a door easing shut two rooms away."
+- Open (ch15): Are Randi's lunch confessions real, or disguised versions of her nights with Pace? (2 readers)
+  > "Tied to a man's headboard with a Hermès scarf."
+- Open (ch16): What is Pace making from the oyster silk that Vee doesn't know about? (2 readers)
+  > "At the end of the table the oyster yardage lay folded, not yet cut: the part she did not know about, waiting on him."
+- Open (ch17): What caused the large scar high on Pace's inner thigh? (3 readers)
   > "the same uneven pink from his ribs down over his hip, a match for the one by his ear."
-- Open (ch18): Why did Randi leave the table so suddenly when Vee described the bench? (2 readers)
-  > "Brooke has the officers in a meeting at the house that afternoon."
-- Open (ch19): What is wrong with Randi beyond being left out of Friday? (3 readers)
+- Open (ch19): What is really wrong with Randi, beyond jealousy about Friday? (2 readers)
   > "Something was wrong, more than Friday; he could see that much, and not the rest."
-- Open (ch20): What does Randi mean by the silk strip she hid in Vee's bodice, and will anyone find it? (2 readers)
-  > "worked it up with her fingertips from outside until it lay flat under the cross of the neckline."
+- Open (ch20): Will Vee wear the dress with Randi's hidden strip inside it, and will anyone find it? (2 readers)
+  > "and slid the strip up inside it, between the burgundy and the pale lining"
+- Open (ch20): How will Randi's admitted impatience change the plan before Vee can choose with full knowledge? (2 readers)
+  > "He's taking too long." She looked at the towel again. "And the sorority girl can't wait."

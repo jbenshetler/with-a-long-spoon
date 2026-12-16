@@ -1,20 +1,16 @@
-*capture-dag-v3-grounded · gate ch028 · gpt-5.6-sol · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 60e2e95b415a · dated · memory grounded: facts ck-ch020@consensus (audited, 6 non-fact sentence(s) dropped, 1 trimmed) + raw ch021..ch027 · history ch001..ch027 · ledger no seed 7af53c26c335 · 2026-12-14*
+*capture-dag-v3-grounded · gate ch028 · gpt-5.6-sol · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 60e2e95b415a · dated · memory grounded: facts ck-ch020@consensus (audited, 8 non-fact sentence(s) dropped, 3 trimmed) + raw ch021..ch027 · history ch001..ch027 · ledger no seed 0e9368287ef9 · 2026-12-16*
 
-REACTION — Oh, this is worse than I was afraid of, because Randi was perfect. She knew exactly how to receive Vee’s confession: no judgment, no cheap reassurance that she had done nothing wrong, just enough truth to let her breathe again. Jealousy did mean Vee was in it. Pace did take her into that room as the exception. Randi turned the whole ugly night until Vee could see love on its underside—and because that interpretation was real, Vee handed her the repair.
+REACTION — Oh, this is exactly what I was afraid Randi would do, and it was so seductive I nearly let her do it to me too.
 
-And then: “Not today.”
+Vee came to her wanting help making an honest repair, and Randi took control of the timing, the apology, the clothes, the shoes, the emotional meaning of the fight—everything. “Tomorrow night” made my stomach turn because Vee’s first instinct was the grown-up one: go today, own what she did, tell Pace the truth. Randi stopped her. Not because Pace needs time, not because Vee needs sleep, but because tomorrow lets Randi turn remorse into an entrance. She is scripting the reconciliation as another seduction and using her secret knowledge of Pace to make the script sound like extraordinary insight. Of course she knows he will leave Vee room. Of course she knows what he will read in what Vee wears. She is his lover. Vee hears wisdom where Randi is spending stolen information.
 
-I actually went cold. Vee had reached the clean adult decision by herself: I hurt him, I was wrong, I will go tell him. Randi stopped her. Not because Pace needed space, not because Vee needed to understand anything further, but because the apology had to be staged correctly. Face fixed. One day’s suspense. The right dress, the right shoes, the right scarf, the right entrance. Randi knows Pace won’t text because she knows him as a lover, and Vee experiences that impossible knowledge as proof that her friend understands men. She is now choreographing both sides of a rupture inside a relationship whose existence she is still hiding.
+And God help me, the dressing was hot. Randi kneeling invisibly under the long skirt, fastening Vee into her own shoes, bracing her high on the thigh, pressing behind her knee—I felt every inch of that. The detail that Vee was steadier because the shoe told her where to put her foot was practically the whole dangerous relationship in miniature. Randi gives her structure so exquisitely that Vee experiences being directed as becoming more herself. That can be true and still be manipulation. That is why this works.
 
-And God, the chapter made that control feel good. I felt why Vee obeyed. The shoe fitting under the long skirt was intensely erotic: Randi unseen at her feet, cool hands guiding and fastening, the hand high on her thigh, the thumb behind her knee, the architecture of the shoe deciding where her foot belonged and making her feel steadier for it. That is the entire trap in miniature. Vee experiences being given less say as greater solidity because Randi’s choices fit her so exquisitely.
+The laughter made it worse in the best way. Vee throwing her head back over Edna Mode, the shoe-whore joke, Randi laughing for real—this is not counterfeit chemistry. They genuinely delight each other. Randi genuinely sees Vee’s beauty and knows how to hand it back to her. If this were only predation, I could detach. Instead it is love behaving terribly because it refuses to risk being named.
 
-The laughter nearly undid me too. Edna Mode, the scarf for room inspection, “my very own shoe whore”—they genuinely delight each other. This is not counterfeit chemistry pasted over manipulation. Randi wants Vee in her room, in her closet, in her shoes, under her hands. Vee standing half-dressed while Randi circles and appraises her felt far more intimate than Vee understands, and “He doesn’t stand a chance” went through her because it was Randi saying it. She noticed that herself and still had nowhere to put the knowledge.
+And then the kiss. Vee did not brace, did not explain it away in the moment, did not search for witnesses. Her mouth simply met Randi’s because this is “only what they did” now. That is a real turn, and it scared me more than a consciously sexual kiss might have. Randi has normalized intimacy faster than Vee can recognize it. Even Randi’s Kentucky vowels get filed into an imaginary Swiss childhood rather than allowed to contradict the glamorous woman Vee thinks she knows. Vee is building an entire invented Randi while the real one stands there kissing her.
 
-Then the kiss. Vee did not merely return it this time; she realized she no longer braces because kissing Randi is simply “what they did.” That is a turn. Her body has normalized a romantic relationship her mind still files under friendship, while her invented Swiss Randi grows more elaborate because the real Randi has told her almost nothing. The imaginary lake, grandmother, tram, espresso—Vee has built an entire emotional homeland to explain an accent that is actually Kentucky leaking through. She thinks she knows Randi intimately and is filling the blank spaces with a woman who does not exist.
-
-Also: another pair of shoes. Randi has now dressed Vee for the induction and for reconciliation with Pace, placing her own taste and money under Vee’s body at both major thresholds. “Maybe you just haven’t met your Evil Queen yet” was playful, hot, and so nakedly true I wanted to shake Vee.
-
-I need tomorrow night immediately. Vee is going to Pace’s door believing she took a day and chose her apology, when Randi chose the delay, the presentation, and almost every object touching her body. Pace is going to see exactly the woman Randi designed for him. If that succeeds—and of course it will—Randi will have repaired their relationship while making herself even more indispensable and even less visible.
+“Marching orders” is the line I cannot get past. Vee arrived determined to take responsibility and left feeling rescued, beautiful, and obedient, carrying Randi’s shoes and scarf toward Pace’s door. She thinks she is going to repair her relationship with him. In reality, she is going dressed by his concealed lover, following that lover’s timetable and instructions, carrying Randi physically into another intimate encounter again. I need tomorrow night immediately, and I am dreading how perfectly it may work.
 
 GATE 28 — broken-in
 DECISION: CONTINUE
@@ -22,18 +18,19 @@ CAPTURE: 10
 NEXT: 10
 HEAT: 3
 ROMANCE: 3
-ALMOST-STOPPED: “Not today.”
-WHY: Randi gave Vee a truthful, loving interpretation of the rupture and then used the trust it earned to delay and choreograph her apology down to the shoes and scarf. Vee’s unbraced kiss and the unseen fitting made their bond unmistakably intimate, while Vee still believes this is simply what extraordinary friendship feels like.
+ALMOST-STOPPED: none
+WHY: Randi turned Vee’s honest impulse to apologize into a seduction she can secretly choreograph using intimate knowledge of Pace, and Vee experienced that control as relief. The shoe fitting and unbraced kiss were blisteringly charged, but “marching orders” made the chapter’s tenderness feel like another beautiful trap.
 
 LEDGER
-~ F27.3 DEEPENED: Randi becomes exactly the indispensable interpreter I feared—she explains Pace’s silence before it happens, stops Vee’s immediate repair, and choreographs when and how she will return to him.
-~ W27.4 ANSWERED: Randi comforts Vee perfectly, uses genuine insight to relieve her guilt, and then takes control of the repair without letting any truth about her own place with Pace escape.
-~ W4.5 SHIFTED: Vee finally recognizes that she no longer braces before Randi’s mouth and simply kisses her back because this is “what they did,” but she still cannot name the normalized intimacy as desire.
-~ F4.2 DEEPENED: Randi’s impossible knowledge of Pace now reads to Vee as emotional wisdom, allowing her to direct Vee’s relationship with him from inside a friendship whose hidden authority Vee cannot evaluate.
-~ G22.2 DEEPENED: Randi gives Vee another unaffordable pair of shoes, declares the matter settled, and again turns being beautifully equipped into an obligation Vee is not permitted to refuse.
-~ G16.2 DEEPENED: Pace’s concealed relationship now lets Randi determine the timing and presentation of Vee’s apology to him, while Pace will experience the result without knowing his lover engineered it.
-~ F3.2 DEEPENED: Vee believes she independently chose to wait, dress, and approach Pace with certainty, but Randi has privately designed the entire next step and sent her toward him wearing the design.
-~ L4.1 DEEPENED: Cassie sees Vee wound into Pace’s shirt, offers only her small questioning sound, and leaves her sleeping rather than claiming the confession Vee is not ready to give.
-+ GRUDGE: Randi stopped Vee from making the immediate, honest apology she had chosen for herself because she wanted the reconciliation staged for maximum effect.
-+ SUSPICION: Randi is dressing Vee not merely for Pace but as her own creation, putting her taste under Vee’s body so Pace receives a woman both lovers have fashioned without knowing it.
-+ WAITING: Vee at Pace’s door tomorrow night in Randi’s shoes and scarf, and whether he recognizes Randi anywhere in the woman coming to repair what she broke.
+~ F27.2 CONFIRMED: Randi uses Vee’s remorse to delay and script the apology, dictate her entrance, and predict Pace’s response from inside the relationship she is pretending merely to understand.
+~ W27.3 DEEPENED: Vee intends to repair the harm, but Randi has already edited the timing and presentation before Pace hears a word of the apology.
+~ F3.2 DEEPENED: Vee will approach Pace in Randi’s shoes and scarf, following Randi’s private instructions, while believing the reconciliation is wholly her own.
+~ F4.2 DEEPENED: Randi takes Vee’s worst shame, gives it a meaning that releases her instantly, and converts the resulting trust into obedience without Vee noticing the handoff.
+~ W4.5 DEEPENED: Vee now kisses Randi back without bracing and recognizes it only as “what they did,” accepting the intimacy before she can name the desire inside it.
+~ F26.2 DEEPENED: Invited into Vee’s confidence, Randi no longer needs to impersonate Pace; she can use her concealed knowledge of him to direct Vee toward his door from inside Vee’s own choices.
+~ G22.2 DEEPENED: Randi again solves Vee’s clothing problem by settling the expensive shoes before Vee can consent, though lending rather than gifting them leaves Vee one small route back out.
+~ G20.1 DEEPENED: After hiding herself inside Vee’s induction dress, Randi now sends Vee toward Pace wearing her shoes and scarf—another concealed erotic presence, this time disguised as friendly styling.
+~ F8.2 DEEPENED: The expensive shoe steadies Vee by deciding exactly where her foot belongs, making Randi’s direction feel physically like greater freedom and security.
+~ S9.4 DEEPENED: The lingering mouth kiss and second press have become ordinary friendship in Vee’s mind while functioning as an increasingly confident erotic claim.
++ GRUDGE: Randi tells Vee to postpone an honest apology so it can be staged as a composed, sexually persuasive entrance, prioritizing the concealed plan over immediate repair.
++ SUSPICION: The title “broken-in” is not only about shoes; Randi is teaching Vee to accept her commands, kisses, clothes, and intimate handling as the natural shape of friendship.

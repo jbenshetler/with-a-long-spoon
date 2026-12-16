@@ -1,34 +1,32 @@
-*capture-dag-v3-grounded · gate ch042 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 54c493772d6c · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) · history ch001..ch040 · ledger no seed bf9b4fb567d4 · 2026-12-14*
+*capture-dag-v3-grounded · gate ch042 · claude-sonnet-5-5 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 0883218b861a · dated · memory grounded: facts ck-ch040@consensus (audited, 9 non-fact sentence(s) dropped, 4 trimmed) + raw ch041..ch041 · history ch001..ch041 · ledger no seed 1be8c3787ddf · 2026-12-16*
 
 REACTION
 
-Finally, Randi and Pace in one room, and it's the chapter I've been begging for since ch 37. It delivered, and it's nasty in the best way.
+Well. That's the chapter the jacket was built for, and it's the first one in a while where the dramatic irony turned physical. Randi is in Pace's bed telling him about the kiss while he's inside her, and for the first time Pace asks the right question: "Do you like it?" He doesn't ask whether Vee wants it. He asks about Randi. Her "I'm doing it for *you*... it's *work*" is the most transparent lie in the book, and he answers "You don't have to do it for me" so kindly that it breaks her. She comes on "I'm doing the work." That's the best line of the chapter, and it's filthy and sad together. Then "God, I want her," slipping out into the wood, and her walking it back with "for us."
 
-The couch scene is the hottest the book has been in ages. Randi is bent over the rail, face turned away, narrating the kiss while he's inside her. The mirror she forgot is the detail. He gets her face the whole time. When he asks "Do you like it?" and she snaps "I'm doing it for *you*... it's *work*," I nearly cheered. "Oh, but I'm *doing the work,*" and she comes. That's a woman lying so hard her body calls her on it. And "God, I want her," then "For us. When she's ready." She heard herself.
+The heat is real and sustained. The mirror she forgot, giving him her face the whole time, is a lovely trap. He sees what she thinks she's hiding, and she doesn't know it. The fourth time, drawn thin until it hurts, is a good detail and not just a count.
 
-The dramatic irony is thick, and the book runs it on both sides. Randi tells him the kiss as if it's news. He plays along, because he already knows. She hasn't realized he's been holding it for weeks. The reader's one step ahead, and I love it. His "You don't have to do it for me" is kind and also the cruelest thing he could say, because it takes away her excuse.
+The morning is where it lands. She finds Vee's green panties in his drawer, and she's been in his drawer, which tells me she's now going through his things the way she went through his phone. She rides him in silence with Vee's satin pressed between her palm and his chest, and cries. "Hormones" is the lie that asks to be left alone, and he knows it, and he does what he did to Daphne in reverse: he lets it be. That's the same courtesy that keeps the whole machine running, and it's why I want to shake him. He thinks the grief is that he keeps something of Vee's and she has nothing of his. It's partly that. The real grief is that she wants Vee, and wants him, and has no word for either that isn't work.
 
-The morning is the gut punch. She walks in holding Vee's green panties, silent, shaking, and she cries on his chest. "It's hormones." And he lets it be hormones. Damn him. He even sees the grief and decides it's about HIS keeping a token, not that she's in love with the girl. He misreads her again, with perfect tenderness. Folding the panties in thirds, putting them back, and pushing Vee's drawer shut was a lovely, quiet ending.
+Gripes: "Saturday she wouldn't let it end, Pace," then repeating the goodbye kiss in detail, is the third telling of that kiss. The narration also explains Pace's motives a bit ("He meant it kindly"). And the forged text never came up, even though he's clearly holding it. He has now sat on it for two chapters, and Randi didn't bring it up either. I'm done being patient but I'll hold on.
 
-Gripes: the first scene runs long on Vee-in-class retelling, and the narration spells out "she had carried it for two days, waiting to share it with him." I got it. Also Vee is only in secondhand, and it's still no one saying the true thing aloud. But this is the payoff chapter, and it's good.
+The ending is small and good: the bathroom drawer an inch open, and he pushes it shut with two fingers and blames the house. He's lying to himself too.
 
-GATE 41 — Four
+GATE 42 — Four
 DECISION: CONTINUE
 CAPTURE: 9
 NEXT: 9
 HEAT: 3
-ROMANCE: 2
-ALMOST-STOPPED: none. The nearest was the opening class-retelling stretch: "She put her hands down in her lap like she was hiding something, and she went the most beautiful color."
-WHY: Finally Randi and Pace together, and the "it's work" lie with her body calling it, plus the wordless crying with the green panties, are the best, saddest beats in ages. He keeps misreading her with love.
+ROMANCE: 3
+ALMOST-STOPPED: none. The nearest was the third full retelling of the goodbye kiss, "On the mouth. Not the cheek, not the air beside it."
+WHY: "I'm doing the work" and "God, I want her," into the wood, with the mirror giving him her face, is the best sex-as-confession scene since ch29. The silent morning with Vee's green panties and "hormones" breaks my heart. The forged text is still parked, but I'm in.
 
 LEDGER
-~ G40.4 RESOLVED: Randi and Pace finally share a scene, and it was worth the wait.
-~ W37.5 ANSWERED: Randi came to the house. Neither named the kiss outright, though both are holding it.
-~ W35.4 ANSWERED: Randi at Pace's house after brunch is finally on the page, with her retelling the kiss.
-~ S37.3 CONFIRMED: Pace let Randi tell him the kiss as news while he already knew, and she still doesn't know he knows.
-~ F30.4 SHIFTED: Randi now carries Vee's shape into Pace's bed, but she still has no idea he saw Vee's face.
-+ LOVE: "It's work" and "Oh, but I'm doing the work," her body outing her lie, and "God, I want her."
-+ LOVE: Randi crying on his chest with the green panties in her fist, and "It's hormones."
-+ FEAR: Pace reads her grief as being about his keeping Vee's panties, so he'll keep misreading it until it breaks.
-+ SUSPICION: Randi's "twenty-one and she found out a person can sleep" and "you see me, I feel real" mean she's closer to confessing, and the next push will break her.
-+ WAITING: The first real three-way, or the moment one of them says the true thing out loud.
++ LOVE: "I'm doing the work," and Pace's "You don't have to do it for me," with the mirror giving him her face the whole time.
++ LOVE: Randi riding him in silence with Vee's green panties under her palm, then crying and calling it hormones.
++ FEAR: Pace now lets every lie that asks to be left alone stand, so Randi's real want will keep going unsaid until it breaks all three.
++ SUSPICION: Randi went through his second drawer for the panties, the way she went through his phone, so she knows more of his secrets than he thinks.
++ GRUDGE: The goodbye kiss gets a third full retelling, and the forged text is still unmentioned by Pace or Randi.
+~ W38.5 ANSWERED: Randi's visit happened, with the kiss told in bed and the panties found, but the text didn't come up.
+~ S38.3 DEEPENED: Randi brought the mouth kiss to him herself, and he clocked what she was hiding underneath it.
+~ W39.5 SHIFTED: Randi was in the house all night, but nothing about the phone was shown.
