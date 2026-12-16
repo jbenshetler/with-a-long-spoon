@@ -8131,6 +8131,13 @@ text = "\"You're no fun,\" she pouted, and hit him in the thigh with the side of
 note = "Cold-reader feedback pass 2026-07-28: remaining hits reviewed with author and accepted — filter verbs/the-way here are load-bearing (body-betrayal dissociation register, First Night rhyme, decided-to-keep line); 'undid her' is emotional not climactic; hinge-sentence 'there was' is canonical."
 
 [[ok]]
+fp   = "9621c7c8e777"
+rule = "the-way"
+file = "scenes/we-find-out.md"
+text = "The hour broke up the way it always did."
+note = "Deliberate echo of practice-room.md:21; author ack 2026-12-16"
+
+[[ok]]
 fp   = "9f481e11e2b8"
 rule = "the-way"
 file = "scenes/we-find-out.md"

@@ -1,10 +1,28 @@
 # We Find Out
 
-*Vee POV. An afternoon into evening: she comes by early, and loses a bet she didn't know she was making.*
+*Vee POV. Midday into evening: she comes by early, and loses a bet she didn't know she was making.*
 
 ---
 
-She texted him after stats — she had never once been the one to reach first. *I miss you. Can I come by early?* It sat there long enough that she felt it, the nakedness of having asked. Then, fifteen minutes on: *At the gym. Shower when I'm back. Come by at four.* She came at three. She told herself she would sit in the car if she had to.
+The hour broke up the way it always did. Cassie was saying something about the problem set, whether he'd meant the odd ones again or all of them, and Randi's hand had already found Vee's elbow from the other side.
+
+"Come here a second," Randi said, low. "I've been saving something for you all week."
+
+Vee turned her head. Then she turned back.
+
+"All of them," she said to Cassie. "I checked. Want to get wings?"
+
+Cassie held the eyebrow a beat. "You don't like wings."
+
+"You do."
+
+Cassie looked at her a second longer, and then she smiled, and reached for her cap. "Yeah."
+
+Randi's hand gave Vee's elbow a squeeze and let it go. "Go. Eat something with sauce on it." She was already standing, smiling down at them both. "Sunday, babe. I want everything." Then she was up the aisle in a wave of citrus, lifting her fingers over her shoulder without looking back.
+
+They went to the place on Main with the TVs, and Cassie took the corner booth where she could see three games at once. She ordered for both of them, twenty hot and extra blue cheese, and when the basket came she split it down the middle, ten and ten, and pushed the celery to Vee's side because Vee was the one who ate it. Vee got sauce to the wrist. Cassie passed her a stack of napkins and didn't say a word about the heels.
+
+She texted him after wings — she had never once been the one to reach first. *I miss you. Can I come by early?* It sat there long enough that she felt it, the nakedness of having asked. Then, fifteen minutes on: *At the gym. Shower when I'm back. Come by at four.* She came at three. She told herself she would sit in the car if she had to.
 
 She heard it from the gravel, before she had the car door shut. The treble stayed in the house; the bass came out through the walls to meet her, thunderous, the bottom of the song without the top of it — and she had it inside two bars anyway. "Thunderstruck." She had sat through an entire superhero movie once on the strength of that song, and here it was coming through the siding of his house, turned up past anything she had ever heard in there.
 

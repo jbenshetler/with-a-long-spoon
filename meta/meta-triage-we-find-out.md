@@ -526,3 +526,15 @@ downstream, catching any interaction. Tracked with the professor Phase-2.
 
 ### Fixed
 - **:129** cut "It had settled the matter hours ago and was only waiting for her to stop asking." — the watch item's end-of-pass re-read. Complaint now cross-family (opus; gpt-5.6-sol authorship audit; gpt-5.6-sol queer-woman), no praise. The run now progresses: decided *without her* (`:87`) → "without a word of argument" (`:129`) → *she let* it (`:131`).
+
+## Wings opener — 2026-12-16
+
+Added before `:7` (author-approved, workshopped): the Cassie reconciliation after
+{{Forward and Backward}}, answering the structural editors' Cassie-truce item and
+keeping it in reading order before {{Not in Your Bed}}. Vee declines Randi's peel-away
+and asks Cassie to get wings; Cassie's *"You don't like wings."* / Vee's *"You do."* is
+the whole apology (Cassie wouldn't want a big one), and Cassie's smile is her
+recognition. No goodbye kiss from Randi (no kiss rung in front of Cassie). `:7` now
+reads "after wings"; the protected half ("never once been the one to reach first")
+unchanged. Header italic → "Midday into evening". `the-way` on "The hour broke up the
+way it always did" acked: deliberate echo of `practice-room.md:21`.
