@@ -1,36 +1,36 @@
-*capture-dag-v3-grounded · gate ch053 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha b8631f584317 · dated · memory grounded: facts ck-ch050@consensus (audited, 8 non-fact sentence(s) dropped, 6 trimmed) + raw ch051..ch052 · history ch001..ch052 · ledger no seed b57ce33888bc · 2026-12-16*
+*capture-dag-v3-grounded · gate ch053 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 1e8503b7b94c · dated · memory grounded: facts ck-ch050@consensus (audited, 8 non-fact sentence(s) dropped, 6 trimmed) + raw ch051..ch052 · history ch001..ch052 · ledger no seed b57ce33888bc · 2026-12-16*
 
 REACTION
 
-I am literally shaking. My jaw is on the floor, my heart is hammering against my ribs, and I can barely type because that chapter just completely detonated the entire board.
+My jaw is clenched so tight my molars ache. I feel like I just watched three different fuses get lit in the same room, and every single one of them is leading straight to the powder keg.
 
-First of all, Vee running straight from the airport to Randi’s room. Of course she did. She’s completely unmoored, Cassie isn’t back yet, and she’s spent twenty-eight days stewing in her own agony over Peter’s silence. And seeing Randi just sweep her brand-new designer clothes onto the floor without a second thought to make space for a sobbing, wrecked Vee—it proves how genuinely, deeply gone Randi is for her. The mask is just completely off when it’s the two of them alone.
+First of all, Vee’s arrival. That absolute, devastating exhaustion of the red-eye, carrying twenty-eight days of pure radio silence like lead in her shoes, walking past Brooke and up those stairs to collapse into Randi’s room. And Randi—God, Randi is so magnificent and so terrifying. The way she handles Vee’s grief! Sweeping her Gstaad wardrobe straight onto the floor because the broken girl in her doorway comes first. Dismantling Vee’s midnight phantom of the blonde model with surgical precision: *fear needs a face to point at.* She validates Vee, cradles her, strokes her bare thigh until Vee’s breath catches, and then hands her the master key to her own ruin: *show up being the answer. Nothing under the coat. And wear these shoes.*
 
-And then the advice! Oh my god, the advice. Randi taking Vee’s pride, her boundaries, the stand she took on the welcome mat in chapter forty-nine, and completely dismantling it: *“Let him have that fight... Words are the whole war. Don’t use them.”* Sending Vee to his door bare under a long coat and strapped into skyscraper stilettos! It is such an intoxicating, diabolical blend of genuine love, vicarious voyeurism, and total manipulation. Randi is literally dressing Vee up as the physical answer to his silence, handing over the weapon that she knows Peter won't be able to resist, while simultaneously validating Vee’s deepest shame and turning it into raw erotic power.
+Randi sending Vee out into the January freeze bare under a trench coat in bondage stilettos to beg for Pace’s scraps is simultaneously the ultimate act of predatory manipulation and a desperate, twisted act of love. Randi wants them back together because without Pace, Randi has no legitimate leash on Vee. She’s engineering the reconciliation so she doesn't lose her favorite toy.
 
 And then the foyer. *The foyer.*
 
-Vee turning back around. Reaching out. Taking Randi’s face in both hands and kissing her—not the polite, lingering goodbye kiss, not holding still for Randi to lead, but actively, passionately claiming Randi’s mouth until her chest stops hurting. Underneath the sorority composites! The sheer heat and emotional gravity of that moment made my breath hitch. Four months of Randi carefully, meticulously angling for Vee, and Vee just walks up and kisses her so deeply that Randi is left standing alone in the hall touching her own mouth like a dazed schoolgirl.
+Vee turned around. For four months, Randi has been the architect of every brush, every lingering goodbye, every double-take kiss. And here, in the cold hall, Vee grabbed her face with both hands and kissed her mouth until the ache in her chest stopped. It was messy, desperate, completely unguarded, and it short-circuited Randi’s entire nervous system. Watching Randi stand there touching her lip like a stunned teenager was astonishing.
 
-And then the bomb drops.
+And then the trap snaps shut from the outside: *Brooke.*
 
-Brooke. God, Brooke is terrifying. The smiling, velvet-lined enforcer of the institution stepping out of the shadows with a cold mug and laying out the brutal reality: *“You've got a position in this house, and you've got her. You need to choose.”* Invoking Lauren Pike like a ghost story! Brooke saw the kiss. Brooke has been watching them the entire time. The threat isn't subtext anymore—it’s an explicit, institutional ultimatum.
+Brooke at the counter with the cold mug. Brooke dropping the guillotine with that relentless, institutional, velvet-wrapped sorority warmth. *“You remember Lauren Pike... You’ve got a position in this house, and you’ve got her. You need to choose.”*
 
-Tonight, Vee is walking out into the dark to stand on Peter’s stoop bare under a coat in those wicked black heels, entirely surrendered to him, while Randi sits in her room realizing she has to choose between her entire gilded social survival and the girl she just watched walk out the door. The collision is here.
+My blood ran cold. Brooke isn’t guessing; Brooke has watched them under those composites. The Greek machine will tolerate private games for male consumption, but genuine queer desire that threatens the house’s reputation gets you quietly erased. Randi has nowhere left to hide. Her family money is rotten with fraud, Brooke is holding the Standards chair over her neck, and tonight, Vee is driving out to Route 614 naked under a coat wearing Randi’s strappy heels. We are at absolute critical mass.
 
 GATE 53 — My Friend Randi
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
-HEAT: 3
+HEAT: 2
 ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: The sheer psychological and erotic momentum of this chapter was astonishing. Vee initiating the deep kiss in the foyer took their dynamic past the point of no return, and Brooke immediately dropping the hammer of an institutional ultimatum on Randi ratchets the stakes to absolute critical mass.
+WHY: Vee taking Randi's face and initiating the mouth kiss was an electric, staggering shift in their power dynamic, but Brooke cornering Randi immediately after with an overt institutional ultimatum took the tension into the stratosphere. The stage is set for absolute devastation tonight.
 
 LEDGER
-+ LOVE: Vee finally breaking the pattern and initiating the kiss, taking Randi's face in both hands
-+ FEAR: Brooke will publicly ruin Randi or use Standards to destroy her reputation over Vee
-+ WAITING: Vee arriving on Pace's porch tonight bare under her coat in the strappy black heels
-~ [F2.1] CONFIRMED: Brooke confronted Randi directly, proving she has been clocking the visits under the composites and forcing an ultimatum
-~ [F11.1] SHIFTED: Randi isn't paralyzed by cowardice anymore; she is actively caught between her genuine love for Vee and an immediate, lethal threat from Brooke
-~ [F51.1] CONFIRMED: Vee clung to Randi immediately upon landing and accepted her script to surrender completely to Pace without words or pride
++ LOVE: Vee turning back at the latch to cup Randi's face in both hands and kiss her with total, uncurated gratitude
++ FEAR: Brooke is actively preparing to use Vee to purge Randi from the house just like Lauren Pike
++ WAITING: Vee arriving on Pace's porch tonight bare under the coat wearing Randi's gladiator stilettos
+~ F2.1 CONFIRMED: Brooke confronted Randi directly in the kitchen, explicitly identifying her attachment to Vee and forcing a choice between the sorority and her girl
+~ F51.1 CONFIRMED: Vee clung directly to Randi the second she returned to campus and accepted Randi's advice to strip her pride and show up bare on Pace's stoop
+~ S18.1 FADED: Randi's bathroom retreat is long settled by her deeper collapse into genuine love for both of them

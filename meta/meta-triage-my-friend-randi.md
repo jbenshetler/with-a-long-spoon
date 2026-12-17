@@ -337,3 +337,21 @@ at their knees, touching on the coverlet, and kept looking. Then she let out a b
 "Okay," she said. "Then I know what to do. Let him have that fight. You don't need to
 win it to get what you want. Words are the whole war. Don't use them."
 Open: "laughed, and it came out wet" now at `:69` and `:105`.
+
+## Cyrano pass — 2026-12-16 (author)
+
+Randi helps Vee win the man Vee wants while loving Vee herself (author: "This is Cyrano
+de Bergerac"). Her love lines read as a friend's encouragement and as want; each move is
+plausibly explained, and Vee explains her own body away by escalating steps toward the
+foyer. Readers know since ch50 that Randi loves her; the double reading is the pleasure.
+- `:75` "Oh, honey." Randi reached over and put her hand on Vee's thigh, where the skirt
+  had fallen open, and rubbed it, slow… "there isn't anything I wouldn't do to keep her."
+  She held Vee's eyes… and her hand didn't stop. Vee's breath went short, and she put it
+  down to the crying.
+- `:103` "You deserve more than being kissed well, gorgeous." Randi's eyes went to her
+  mouth and stayed there a second, and Vee wet her lips before she knew she'd done it.
+  (At knee-to-knee range Vee can tell the glance is on her mouth; author 2026-12-16.)
+- `:111` Her hand had gone still on Vee's thigh… Then she took it back, and the place on
+  Vee's thigh went cool where it had been, and Vee missed the comfort of it before she
+  could stop herself. (The cost: "I'd rather have him" stops the hand.)
+- `:125` "…there's not a man alive who survives it." She laughed, short. "I sure wouldn't."

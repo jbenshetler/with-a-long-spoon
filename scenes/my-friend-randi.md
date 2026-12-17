@@ -72,7 +72,7 @@ Vee laughed, and it came out wet. "He's a genius."
 
 "He doesn't think I'm that special." It was out before she could stop it. "He never even said he was my boyfriend."
 
-"If I had somebody as funny and sexy and sweet as you," Randi said, "there isn't anything I wouldn't do to keep her." She held Vee's eyes the whole time she said it.
+"Oh, honey." Randi reached over and put her hand on Vee's thigh, where the skirt had fallen open, and rubbed it, slow. "If I had somebody as funny and sexy and sweet as you," she said, "there isn't anything I wouldn't do to keep her." She held Vee's eyes the whole time she said it, and her hand didn't stop. Vee's breath went short, and she put it down to the crying.
 
 "Then why didn't he call?"
 
@@ -100,7 +100,7 @@ Randi's voice went all warmth. "Of course you did. You were alone and scared for
 
 Vee was crying again, quieter, a different kind.
 
-"You deserve more than being kissed well, gorgeous," Randi said. "You deserve to be somebody's girlfriend. You deserve to be told *I love you*."
+"You deserve more than being kissed well, gorgeous." Randi's eyes went to her mouth and stayed there a second, and Vee wet her lips before she knew she'd done it. "You deserve to be somebody's girlfriend. You deserve to be told *I love you*."
 
 "I tried that." Vee wiped her face with the heel of her hand. "I asked for what I thought I wanted. No. I demanded it. A place outside his home. A name for the world. It didn't work." Her voice went, and she let it. "I thought I'd cry it out. I've broken up before. A month, I thought. A month would do it." She laughed, and it came out wet. "I won't lie, I've counted every one of the twenty-eight days. It's not even close. I can't miss him like this. I need him. That's what matters. I want him back more than anything."
 
@@ -108,7 +108,7 @@ Vee was crying again, quieter, a different kind.
 
 "I've seen what my life is like without him. I can't live that way." It came out steadier than anything she'd said since the plane. "I'd rather have him without a name. Without my pride. I'd rather have him."
 
-Randi didn't answer right away. She looked down at their knees, touching on the coverlet, and kept looking. Then she let out a breath. "Okay," she said. "Then I know what to do. Let him have that fight. You don't need to win it to get what you want. Words are the whole war. Don't use them." Her voice dropped, certain, and Vee felt it settle over her like a thing being decided for her and by her at once. "You've got that good long coat." A beat. She stopped there, and let the rest hang in the room, and waited for Vee to find it.
+Randi didn't answer right away. Her hand had gone still on Vee's thigh. She looked down at it, and at their knees touching on the coverlet, and kept looking. Then she took it back, and the place on Vee's thigh went cool where it had been, and Vee missed the comfort of it before she could stop herself. Randi let out a breath. "Okay," she said. "Then I know what to do. Let him have that fight. You don't need to win it to get what you want. You tried words, and they didn't work. Words are the whole war. Don't use them." Her voice dropped, certain, and Vee felt it settle over her like a thing being decided for her and by her at once. "You've got that good long coat." A beat. She stopped there, and let the rest hang in the room, and waited for Vee to find it.
 
 "You mean…?"
 
@@ -122,7 +122,7 @@ Then she heard what she'd said. The old voice came up in her fast and hot, her m
 
 "It's such a slutty thing to do." The word cost her; she'd made herself say it and it left her flushed to the ears.
 
-"Okay. And who's going to see you do it?" Randi's voice stayed warm and level and walked her down off the ledge a word at a time. "One man. Who's had you every way there is, who knows that body by heart, who heats his whole house so you won't be cold in it. You wouldn't be showing him a thing he hasn't asked you for on his knees. You'd be walking through the cold to hand him everything, no words, no fight, nothing kept back. That's not a slut, gorgeous. That's the bravest thing a woman can do, and there's not a man alive who survives it."
+"Okay. And who's going to see you do it?" Randi's voice stayed warm and level and walked her down off the ledge a word at a time. "One man. Who's had you every way there is, who knows that body by heart, who heats his whole house so you won't be cold in it. You wouldn't be showing him a thing he hasn't asked you for on his knees. You'd be walking through the cold to hand him everything, no words, no fight, nothing kept back. That's not a slut, gorgeous. That's the bravest thing a woman can do, and there's not a man alive who survives it." She laughed, short. "I sure wouldn't."
 
 And Vee, hot-faced, felt the other thing turn over under the burn, as it always did once the shame was lit, the wanting coming up hand in hand with the mortification and sharper for it. She was going to do it. She'd known it since the coat, maybe. She only needed walking past the part of her that would rather die.
 
