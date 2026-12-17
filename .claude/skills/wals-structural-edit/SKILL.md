@@ -30,6 +30,41 @@ for this run;** roster membership is not authorization.
    the total and the variance (reasoning-heavy models swing most). **Price every step you
    will run, including the cold reads.**
 
+## Unfinished volume — planned-chapter synopses (author 2026-12-17)
+
+A volume can be run before every chapter is drafted, to catch a structural problem
+while it is still cheap. By default the bundle holds only the drafted chapters and tells
+the editors not to count the gap. When the gap matters (it sits before a climax, or a
+planned chapter's place or worth is undecided), give the editors a **synopsis** of each
+missing chapter:
+
+1. **Check where the gap falls**: `volume_scenes.volume_slugs(N, drafted_only=False)`
+   against `drafted_only=True`. Say which chapters are missing and what the letters
+   can't judge without them.
+2. **Draft the synopses** in `audits/structural/synopses/vol<N>.md`: one `## <slug>`
+   section per undrafted chapter, first line `Title: <display title>`, then a short
+   synopsis of **what happens on the page**: the date as a reader would see it, who is
+   present, what they do and say. Never intent, design, reread charge, thread names,
+   or anything from a planning note's *why*. Source the events from the chronology entry
+   and condensed brief, then strip them. The tool refuses planning vocabulary
+   (`SYNOPSIS_BANNED` in `tools/structural_edit.py`: `{{`, backticks, reread, seed,
+   payoff, plant, thread, undertow, …), but the screen is the author's.
+3. **The author approves the file before any letter runs.** It goes to blind editors.
+   Show each synopsis in a text fence; record the approval date in an HTML comment at
+   the top of the file.
+4. **Run as usual.** `diagnose` and `consensus` pick the file up automatically; each
+   synopsis is slotted in place as `PLANNED CHAPTER, not yet written (after chapter n)`,
+   and the editors are told to judge it for placement and function only, never prose,
+   and to leave it out of the CHAPTER MAP. Quotes verify against the prose only, so a
+   quote from a synopsis is marked unverified. `--no-synopses` leaves them out; use the
+   same choice for `diagnose` and `consensus` (synopses change the bundle hash).
+5. **Triage**: a synopsis reads thinner than prose. A finding that a planned chapter is
+   slight, rushed or summary-like is an artifact of the synopsis, not a finding. What
+   the letters can test is order, placement, whether the chapter does a job no drafted
+   chapter does, and whether the approach to what follows holds.
+6. When a chapter is drafted, delete its synopsis (the tool refuses a synopsis for a
+   drafted chapter).
+
 ## Step 1 — fact memory (only if stale facts are reported)
 
 Edits that add a plot event later chapters refer to make the consensus fact checkpoints

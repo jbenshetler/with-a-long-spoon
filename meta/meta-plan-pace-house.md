@@ -26,6 +26,8 @@ utilitarian truck in the drive; a hybrid bike.
 than a stipend." (`two-towels.md`). Pace is not rich; the patent's income is
 modest.
 
+**A cheap post-WWII house with low ceilings** (author 2026-12-17) — no room to lift anyone overhead indoors.
+
 **The grounds are large and private — enough for an outdoor scene.** Canon never
 states acreage directly but implies it: rural Virginia, far outside town, cheap
 wooded land bought for privacy — an older plat from before the land was subdivided

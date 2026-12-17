@@ -38,6 +38,12 @@ Usage:
   tools/structural_edit.py diagnose --volume 1 --models gpt-5.6-sol claude-opus-5-5
   tools/structural_edit.py diagnose --volume 3 --through --models gpt-5.6-sol
   tools/structural_edit.py diagnose --volume 1 --dry-run     # sizes only, no calls
+Unfinished volumes: planned chapters are absent unless
+audits/structural/synopses/vol<N>.md gives an author-approved synopsis for them,
+which is slotted in place and marked PLANNED (judged for placement and function,
+never prose; quotes from it do not verify). Synopses change the bundle hash, so
+`consensus` must be run with the same --no-synopses choice as `diagnose`.
+
 Outputs: audits/structural/<target>/<model>.md (existing outputs are skipped
 unless --fresh).
 
@@ -72,33 +78,118 @@ def sha(text: str) -> str:
     return hashlib.sha256(text.encode("utf-8")).hexdigest()
 
 
-def bundle(volume: int, through: bool) -> tuple[str, int, int]:
-    """(text, first chapter no., last chapter no.) of the volume under review."""
+SYNOPSES = ROOT / "synopses"
+# Planning vocabulary that must never reach a blind editor through a synopsis.
+SYNOPSIS_BANNED = re.compile(
+    r"\{\{|`|\bmeta-|\bre-?read|\bthesis\b|\bseeds?\b|\bseeded\b|\bundertow\b|"
+    r"\bforeshadow|\bpays? off\b|\bpayoff\b|\bplant(?:s|ed)?\b|\bthread\b|\bruling\b|"
+    r"\bdramatic irony\b|\breader\b", re.I)
+
+
+def load_synopses(volume: int) -> dict[str, tuple[str, str]]:
+    """slug -> (title, synopsis) from audits/structural/synopses/vol<N>.md.
+
+    Format: one `## <slug>` section per planned (undrafted) chapter, its first line
+    `Title: <display title>`, then the synopsis. Text before the first section and
+    HTML comments are ignored. A synopsis states what happens on the page (who is
+    there, what they do and say), never intent or design: anything matching
+    SYNOPSIS_BANNED is refused, because these go to blind editors."""
+    path = SYNOPSES / f"vol{volume}.md"
+    if not path.exists():
+        return {}
+    raw = re.sub(r"<!--.*?-->", "", path.read_text(encoding="utf-8"), flags=re.S)
+    planned = set(volume_scenes.volume_slugs(volume, drafted_only=False))
+    drafted = set(volume_scenes.volume_slugs(volume, drafted_only=True))
+    out, errs = {}, []
+    for m in re.finditer(r"^##\s+(\S+)\s*$(.*?)(?=^##\s|\Z)", raw, re.M | re.S):
+        slug, body = m.group(1), m.group(2).strip()
+        tm = re.match(r"Title:\s*(.+)", body)
+        if slug not in planned:
+            errs.append(f"{slug}: not a planned chapter of volume {volume}")
+        elif slug in drafted:
+            errs.append(f"{slug}: is drafted; its prose is used, remove the synopsis")
+        elif not tm:
+            errs.append(f"{slug}: first line must be 'Title: <display title>'")
+        else:
+            text = body[tm.end():].strip()
+            bad = sorted({x.group(0) for x in SYNOPSIS_BANNED.finditer(tm.group(1) + " " + text)})
+            if bad:
+                errs.append(f"{slug}: planning vocabulary {bad}")
+            elif not text:
+                errs.append(f"{slug}: empty synopsis")
+            else:
+                out[slug] = (tm.group(1).strip(), text)
+    if errs:
+        raise SystemExit(f"{path.relative_to(REPO)}:\n  " + "\n  ".join(errs))
+    return out
+
+
+def bundle(volume: int, through: bool, synopses: bool = True) -> tuple[str, int, int, str]:
+    """(text, first chapter no., last chapter no., prose-only text) of the volume under
+    review. Planned chapters with an approved synopsis (audits/structural/synopses/
+    vol<N>.md) are slotted in place, marked PLANNED, unless synopses=False; the
+    prose-only text (no synopses) is what quotes are verified against."""
     slugs = checkpoint_bundle.reader_slugs()
     vols = range(1, volume + 1) if through else [volume]
-    out = []
+    out, prose = [], []
+    n_syn: dict[int, int] = {}
     for v in vols:
         _, packet = checkpoint_bundle.volume_packet(v)
         title = volume_scenes.volume_title(v)
-        out.append(f"\n\n######## VOLUME {v}: {title} ########\n")
+        head = f"\n\n######## VOLUME {v}: {title} ########\n"
+        out.append(head)
+        prose.append(head)
         if packet:
-            out.append("===== JACKET / COVER COPY (marketing, not story) =====\n")
-            out.append(packet)
-        for s in volume_scenes.volume_slugs(v, drafted_only=True):
-            n = slugs.index(s) + 1
-            out.append(f"\n\n===== CHAPTER {n}: {checkpoint_bundle.display_title(s)} =====\n")
-            # The chapter as the book ships it, date lines included — the same text
-            # the cold and capture readers see (checkpoint_bundle.reader_chapter_text).
-            out.append(checkpoint_bundle.reader_chapter_text(s))
+            for part in ("===== JACKET / COVER COPY (marketing, not story) =====\n", packet):
+                out.append(part)
+                prose.append(part)
+        syn = load_synopses(v) if synopses else {}
+        drafted = set(volume_scenes.volume_slugs(v, drafted_only=True))
+        last_n = None
+        for s in volume_scenes.volume_slugs(v, drafted_only=False):
+            if s in drafted:
+                n = slugs.index(s) + 1
+                last_n = n
+                # The chapter as the book ships it, date lines included — the same text
+                # the cold and capture readers see (checkpoint_bundle.reader_chapter_text).
+                for part in (f"\n\n===== CHAPTER {n}: {checkpoint_bundle.display_title(s)} =====\n",
+                             checkpoint_bundle.reader_chapter_text(s)):
+                    out.append(part)
+                    prose.append(part)
+            elif s in syn:
+                t, body = syn[s]
+                where = f"after chapter {last_n}" if last_n else "at the start of the volume"
+                out.append(f"\n\n===== PLANNED CHAPTER, not yet written ({where}): {t} "
+                           f"— SYNOPSIS, not prose =====\n{body}\n")
+                n_syn[v] = n_syn.get(v, 0) + 1
     own = volume_scenes.volume_slugs(volume, drafted_only=True)
     first, last = slugs.index(own[0]) + 1, slugs.index(own[-1]) + 1
     planned = len(volume_scenes.volume_slugs(volume, drafted_only=False))
+    k = n_syn.get(volume, 0)
+    absent = planned - len(own) - k
     note = ""
-    if planned > len(own):
+    if planned > len(own) and not k:
+        # Wording unchanged from the pre-synopsis tool, so older letters keep their hash.
         note = (f"\nNote: volume {volume} is not finished; {planned - len(own)} of its "
                 f"{planned} planned chapters are not written yet and are absent here. "
                 "Judge what is present; do not count the gap itself as a finding.\n")
-    return "\n".join(out).strip() + "\n" + note, first, last
+    elif planned > len(own):
+        note = (f"\nNote: volume {volume} is not finished; {planned - len(own)} of its "
+                f"{planned} planned chapters are not written yet. {k} of them "
+                f"{'appears as a PLANNED CHAPTER synopsis' if k == 1 else 'appear as PLANNED CHAPTER synopses'}"
+                ": the author's plan, not prose. Judge them for "
+                "placement and structural function only, never for prose, length or "
+                "texture; do not quote them as evidence; leave them out of the CHAPTER MAP.")
+        if absent:
+            note += (f" {absent} {'is' if absent == 1 else 'are'} absent entirely; judge what "
+                     "is present and do not count the gap itself as a finding.")
+        note += "\n"
+    earlier = sum(n for v, n in n_syn.items() if v != volume)
+    if earlier:
+        note += (f"Note: {earlier} PLANNED CHAPTER synopses appear in earlier volumes; the same "
+                 "rules apply to them.\n")
+    return ("\n".join(out).strip() + "\n" + note, first, last,
+            "\n".join(prose).strip() + "\n")
 
 
 def user_prompt(volume: int, through: bool, text: str, first: int, last: int) -> str:
@@ -172,9 +263,10 @@ def run_model(model: str, system: str, user: str, label: str, effort: str) -> st
 
 def diagnose(args) -> None:
     system = PROMPT.read_text(encoding="utf-8")
-    text, first, last = bundle(args.volume, args.through)
+    text, first, last, prose = bundle(args.volume, args.through, not args.no_synopses)
     user = user_prompt(args.volume, args.through, text, first, last)
-    page_norm = checkpoint_audit.words(text)
+    # Quotes verify against the prose only: a quote from a synopsis is not evidence.
+    page_norm = checkpoint_audit.words(prose)
     d = target_dir(args.volume, args.through)
     print(f"[structural] {d.relative_to(REPO)} · chapters {first}-{last} · "
           f"~{len(user) // 4:,} tokens in · bundle {sha(text)[:12]} · prompt {sha(system)[:12]}",
@@ -662,7 +754,7 @@ def consensus(args) -> None:
     # Editor letters only (never consensus, reconcile or other notes), and only those
     # diagnosed from the current bundle: a letter on an older text is stale and is left
     # out rather than mixed in. --letters-bundle names an older bundle explicitly.
-    current = sha(bundle(args.volume, args.through)[0])[:12]
+    current = sha(bundle(args.volume, args.through, not args.no_synopses)[0])[:12]
     use = current
     if args.letters_bundle:
         use = args.letters_bundle[:12]
@@ -874,9 +966,13 @@ def main() -> None:
     d.add_argument("--paid", action="store_true",
                    help="allow OpenRouter lanes (author-authorized runs only)")
     d.add_argument("--dry-run", action="store_true")
+    d.add_argument("--no-synopses", action="store_true",
+                   help="leave out planned-chapter synopses (audits/structural/synopses/)")
     c = sub.add_parser("consensus")
     c.add_argument("--volume", type=int, required=True)
     c.add_argument("--through", action="store_true")
+    c.add_argument("--no-synopses", action="store_true",
+                   help="match letters diagnosed without synopses")
     c.add_argument("--matchers", nargs="+", default=DEFAULT_MATCHERS,
                    help="pairwise matchers that vote (subscription lanes only)")
     c.add_argument("--matcher", default=None,

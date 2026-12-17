@@ -1,8 +1,14 @@
 # Condensed — Held Loosely
 
-*SCENE · Unwritten · SATC · the first dinner after the post-{{Gesso}} zero-week · within a few days of {{Safely Held}} · whether it earns a full chapter is decided after the dance chapter is drafted (author ruling 2026-11-18)*
+*SCENE · Unwritten · SATC · the first dinner after the post-{{Gesso}} zero-week · within a few days of {{Safely Held}} · full chapter (author 2026-12-17)*
 
 The relay, and the dance as the funny story.
+
+## The chapter as planned (author 2026-12-17)
+
+The "Next week, then!" dinner from {{The Bricklayers Game}}, Tue after class. Vee feels guilty for the two dodged Tuesdays and for "inadvertently" sexualizing her best friend; she is struggling with it. Randi relays the crackdown (below). Vee tells only the funny dance story from {{Safely Held}} (Keith, the backflip, the Superman) and redirects each time Randi tries to pry sexually: for the first time Vee holds the line, giving Randi only the dancing. The conflict: Randi is paying the price for choosing Vee at {{On Her Floor}} and {{Inversion}}, and wants Vee more than ever; her interior stays off the page, Vee sees the surface only. Randi is saddened by the short goodbye hug, struggling to stay bright. After, Vee feels loss: a hollowness unlike anything she has felt after seeing Randi before.
+
+**Superseded:** the cold open re-filing the {{On Her Floor}} kiss (below) is dropped; the dinner opens on the relay.
 
 ## Key Craft Notes
 
