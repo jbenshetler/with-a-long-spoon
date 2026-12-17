@@ -302,3 +302,21 @@ war…" "Without my pride" sets up the coat beat (`:109`), where the pride comes
 her mother's voice. "Then you take this into your own hands" is gone, so its recall at
 `nothing-underneath.md:9` now recalls Vee's own line: "*I'd rather have him*, and Randi
 under the noise of it, *you've got the goods, gorgeous girl*."
+
+## Randi on Vee's side — 2026-12-16 (third pass)
+
+Author ruling: Randi's advice must not land as manipulating Pace; she is aligned with
+Vee, and loves her, and knows it. The it's-your-fault beats are cut (`:65–69`: "You
+backed him into a corner in his own house. Name it or lose me… How do you think that
+felt, from where he was standing?" / "Cornered." / "He goes behind a wall…"; glm had read
+it as "expertise"). Now: Vee, "I was so stupid…" / "You're smarter than him." / "He's a
+genius." / "He's a damn fool… He lost a special lady." / "He doesn't think I'm that
+special… He never said *I love you*. He never even said I was his girlfriend." (true
+through ch54; first "Vee's boyfriend" is `among-friends.md:19`) / "If I had somebody as
+funny and sexy and sweet as you, there isn't anything I wouldn't do to keep her." She
+held Vee's eyes the whole time (against `:53`'s "warm and easy and it passed") / "Then
+why didn't he call?" / "Because he's proud…" and the kept "boy holding himself still".
+The "behind" concealment echo (item at :151) drops to two. The advice reframed as how
+he sees it: "In his head he won that fight. Let him think it, and you get what you want.
+Words are the whole war. Don't use them." ("Don't get drawn back into a battle you just
+lost" cut; no longer recalled at the door.)

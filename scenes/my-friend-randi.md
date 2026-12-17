@@ -62,11 +62,21 @@ And Vee, because Randi asked, told it. The truck in the drive. The house already
 
 Vee made herself go back. He'd gone still. The arms coming up and folding, the voice going flat and careful. Words are cheap. "I thought he was going to fight me. I was ready for that. And then he just — went away. Behind his face. And when I left he didn't come after me."
 
-"You backed him into a corner in his own house. Name it or lose me — the one thing he can't do." Randi said it evenly and didn't let her off it. "How do you think that felt, from where he was standing?"
+"I was so stupid," Vee said. "I should have known better than to push him."
 
-Vee hadn't once thought of it as his. "…Cornered," she said slowly. "Like there was no answer that would make me stay."
+"You're smarter than him."
 
-"Cornered." Randi nodded. "So what does a man do with that, the kind who can't say the thing? He doesn't fight you for it. He goes behind a wall so you can't get another word out of him. And then he waits. A month of it, and he didn't call you and you didn't call him — the both of you dug in, each waiting on the other to break first. That's not a man who's done with you, honey. That's a boy holding himself still so it won't show how much you got him."
+Vee laughed, and it came out wet. "He's a genius."
+
+"He's a damn fool." Randi didn't smile. "He lost a special lady."
+
+"He doesn't think I'm that special." It was out before she could stop it. "He never said *I love you*. He never even said I was his girlfriend."
+
+"If I had somebody as funny and sexy and sweet as you," Randi said, "there isn't anything I wouldn't do to keep her." She held Vee's eyes the whole time she said it.
+
+"Then why didn't he call?"
+
+"Because he's proud, and he thinks if he holds still long enough you'll be the one to break." Randi shook her head. "A month of nothing isn't a man who's done with you, honey. That's a boy holding himself still so it won't show how much you got him."
 
 "Do you think so?" Vee said.
 
@@ -98,7 +108,7 @@ Vee was crying again, quieter, a different kind.
 
 "I've seen what my life is like without him. I can't live that way." It came out steadier than anything she'd said since the plane. "I'd rather have him without a name. Without my pride. I'd rather have him."
 
-"Okay." Randi let out a breath. "Then I know what to do. Words are the whole war. Don't use them. Don't get drawn back into a battle you just lost." Her voice dropped, certain, and Vee felt it settle over her like a thing being decided for her and by her at once. "You've got that good long coat." A beat. She stopped there, and let the rest hang in the room, and waited for Vee to find it.
+"Okay." Randi let out a breath. "Then I know what to do. In his head he won that fight. Let him think it, and you get what you want. Words are the whole war. Don't use them." Her voice dropped, certain, and Vee felt it settle over her like a thing being decided for her and by her at once. "You've got that good long coat." A beat. She stopped there, and let the rest hang in the room, and waited for Vee to find it.
 
 "You mean…?"
 
