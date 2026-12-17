@@ -451,6 +451,7 @@ the old line's irony (deepseek: "She drove out through the cold to get the word 
 home with a coat…"; glm: "carrying the hunger for the name… got the body's whole language
 instead"). The new line keeps both readings, him and the word she came for in
 {{Believe Me}}. Re-read to judge; revert if the uptake drops.
+**Kept** (author 2026-12-16): the ch54 re-read has three lanes reading both senses (sol: "she taught herself to come for less"; glm: "She came for a man without a name and got him"; sonnet: "it costs her exactly what she came for").
 
 ## Door — 2026-12-16 (Vee owns the decision)
 
