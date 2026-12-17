@@ -31,6 +31,8 @@ schema = 1
 # written reader-ahead — never jacket copy. It replaces the old one-line `arc`
 # tags, which predated the 2026-10-09 split. Blurbs in meta-blurb.md must stay
 # inside their volume's summary.
+# Per-volume plot, subplots and conflicts (the plan, not the summary) live in
+# meta/meta-plan-volume-arcs.md (author 2026-12-17).
 
 # ---------------------------------------------------------------------------
 # Decided 2026-10-09: the fall splits in two and the dinner runs to five phases.
