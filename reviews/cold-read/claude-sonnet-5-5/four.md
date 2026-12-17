@@ -1,40 +1,43 @@
 # Cold read (grounded) — Four
 
-*scene: scenes/four.md · model: claude-sonnet-5-5 · memory: consensus ck-ch040@d6dc12de7d29 (no window) · reader-protocol: v3-grounded-checkpoint*
+*scene: scenes/four.md · model: claude-sonnet-5-5 · memory: consensus ck-ch040@36c055d0962c + raw ch041..ch041 · reader-protocol: v3-grounded-checkpoint*
 
 ## Reader reaction
 
-Randi is the one I feel most for, and that has moved. The morning scene hit me hardest. She comes out of the bedroom with Vee's green satin balled in her fist, with "her eyes very bright, gone liquid." She doesn't speak. She puts his hand between her legs and refuses to give him anything to do. She rides him with her eyes on the wall and keeps the shirt on, because "to get it off she would have had to open her hand." Then she makes a sound he's never heard from her, "high and thin," and cries. "It's hormones." That ached. She's holding Vee's underwear in a body that wants Vee, and she tells him it's hormones. I believed the grief completely. I don't think it's the grief Pace guesses, which is that he keeps something of Vee's and she keeps nothing of his. I only half buy that reading, and he accepts it too easily. "He let it be hormones" is a tender line and a blind one.
+**The felt read**
 
-Pace is still generous and still not seeing her. His consent check is sincere: "She consents — every time — or I'm done." But he says "You don't have to do it for me" so kindly that it undoes her. His kindness keeps cornering her, and he calls it care. He keeps the panties in the second drawer and squares them under the undershirts. He also keeps leading her toward saying the thing, "Do you like it?", while treating "I'm doing it for you" as an answer. And then "God, I want her" slips out, and "For us. When she's ready." I felt the slip land. He heard it too and let it ride. I don't trust his composure at the end, with the little house-settling excuse for Vee's drawer: "doors that had shut true in August stood off their latches now." He's explaining things away as gently as she is.
+This chapter hit me hard, and mostly through Randi. Pace's POV gives me her stories about Vee as foreplay, and I enjoyed that on the surface. The scene on the couch ran hot for me. She's kneeling at the rail, narrating the goodbye kiss while he's inside her, and the mirror gives him her face the whole time. I felt the heat. But the heat sits on top of something that's breaking. "God, I want her" slips out into the wood, and she has to patch it with "For us. When she's ready." Pace gives her the exit twice: "You don't have to do it for me," and "I didn't ask who it was for." Each time she answers with "I'm doing the work" and comes. It reads as an alibi she cannot put down, and I couldn't stop watching her hold it up.
 
-The heat is real and it peaks on the couch. Randi kneeling at the rail, telling him about hugging Vee, "her hair in my face, she runs so warm," while he moves in her and asks "Does she want it?" It works because her voice breaks on the confession: "And then I kiss her mouth," and the clench comes on the word. "It looks good wet" made me grin. It goes a bit slack for me in the middle, with the pinch-and-pinch rhythm and the tally of three, then four. The morning scene burns hotter for me because nothing is said in it.
+The morning scene is the best thing in it. She comes back from the bathroom holding Vee's green panties. She kisses him hard, wordlessly, and puts his hand between her legs. She rides him with her eyes on the wall, and her cry is "high and thin... nothing like the low one he knew." Then she shakes and cries. "It's hormones" was a lie I recognized at once. I ached for her. The panties are the one thing Pace has of Vee, and she has never been offered anything of his to keep. Pace nearly sees this ("a fair grief, and it was his"). Then he repeats his old mistake of letting it be hormones, even while thinking about Daphne and how pushing cost him her. I want to shake him gently. He is kind, but he keeps reading her pain as a gauge to check rather than a person to ask. His line "It isn't you I'm checking on" is sweet and also a little blind.
 
-Friction. "He did not add that he had taken his own time over every one of them" and the long lawn fantasy explain Pace's wanting a little more than I needed. The mirror that gives him her face "the entire time" is a bit convenient, though it's a lovely idea. I'm unsure about the shift from the checkpoint. I'd thought Randi had kept the kisses from Pace, and here she tells him about them in full detail. That makes me wonder how much she's performing for him, and it makes the Saturday detail ("The last half inch. She *took* it.") feel both true and delivered.
+Trust and suspicion: I don't distrust Pace's intentions. He is careful about consent. But he's now carrying two women's feelings and has half-named only one of them. Randi's "I have always known what I'm doing" convinced me of the opposite. The last beat unsettled me most. Vee's drawer stands open an inch, and he pushes it shut and explains it away as the house settling. I read that as him choosing not to ask again. It could also mean Randi was in Vee's things, since she was in the bathroom a long time. The page leaves that open and I'll leave it too.
 
-The title "Four" is oblique but it paid off quietly. It's the fourth climax he has "to work for," the fourth round in a day, and the day count of "more than three." It also sits under the breakdown, since three rounds were the plan and the morning one wasn't. It doesn't give anything away. The volume title "A Warm Reception" and the series title "With a Long Spoon" fit this house kept warm and these two people feeding on each other. The warmth now has something sour in it. There's no tagline in my packet. I take the long spoon as the distance Randi keeps and can't hold.
+Friction: "Daphne had lied to him like that once" arrives a bit neatly. Randi's long run of narration about Vee sometimes felt like it was being delivered to me as much as to Pace. I never lost the scene, though.
 
-Next I'm braced for Randi's tears to come out, or for Vee to find out something. I guess Randi will keep deflecting until a night she can't. I want her to say it plainly to someone, and I dread it going wrong for Vee.
+Titles: "Four" first read as a count. The fourth time Pace comes is the one that hurts, and he makes a sound "he did not recognize." After the morning, it also reads as four people: Pace, Randi, Vee, and the one who isn't in the room. I think Pace's four-way household is what the title points at. "With a Long Spoon · A Warm Reception" now reads sharper. The reception is warm, but the long spoon implies you shouldn't get too close to what you're serving with. The packet shows no tagline.
 
-**Cast present (in person):** Randi, Pace. Mentioned only: Vee, and at the edges Daphne's absence (none), plus the professor.
+Next: I dread the moment Vee finds out, and I'm afraid Randi gets there first by accident. I guess Randi pulls Vee closer this weekend. I'll keep reading.
 
-**Heat:** 3 — The couch scene sustains it, with the confession breaking through her body and the kiss-tale as foreplay. The wordless morning ride adds charge through grief.
+**Cast present (in person):** Pace, Randi.
+**Mentioned only:** Vee, Daphne, Stephen (no), the professor, Brooke (no) — in practice Vee and Daphne.
 
-**Romance:** 2 — "Say something nice to me," her holding his arm, and "Then I'll be careful with you." These are real intimacy with an unnamed ache under them.
+**Heat:** 3 — The couch scene with narrated kissing and the morning's wordless, grief-fueled ride are both charged by wanting that can't be said.
+
+**Romance:** 2 — Pace's tenderness ("Then I'll be careful with you") and Randi's fragile "Say something nice to me."
 
 **Motifs & images:**
-- Repeat: the deadbolt; the white-gold band on her wrist, here sounding against the wood.
-- Repeat: Vee's green satin, from ch17, folded in thirds and kept in the second drawer.
-- Repeat: "She took it" and the last half-inch kiss, from ch39. The tug of Vee's bathroom drawer, from ch38.
-- Repeat: she pulls his arm tighter, "then tighter again."
-- Repeat: the blanket against the chill.
-- Repeat: Pace's eggs ruined while he's led off.
-- First: the framed mirror giving him her face. The tea-coloured silk of Randi's dark red slip.
+- Repeat: Vee's green panties (ch17 trade), now folded in thirds in the second drawer.
+- Repeat: Randi's chill after sex and the blanket (ch1). Repeat: her pulling his arm tighter, then tighter again.
+- Repeat: Randi's white-gold band, the lamp, the white oak, the mirror, "Hormones" (and in ch1 she hid her face from him).
+- Repeat: Vee's goodbye kiss, now told to Pace.
+- Repeat: Pace's deadbolt, Randi's coffee left untouched.
+- First: Vee's drawer standing open an inch.
+- First: the house "shifting each autumn."
 
-**Symbolism:** The green panties become the thing Randi can't put down or say. The door standing off its latch hints that something won't close. The drawer pushed shut with two fingers reads as Pace smoothing over.
+**Symbolism:** The green panties stand for what Pace keeps of Vee and Randi has no equal of. The drawer left ajar may stand for what's slipping out of its latch.
 
-**Characterization:** Randi deepens most, since the performer's cracks show in her body and not her voice. Pace is consistent: caring, a little complicit. Vee is only reported and so stays vivid but secondhand.
+**Characterization:** Randi deepens most. Her armor visibly fails, and she is still performing even as it does. Pace stays consistent: caring, perceptive about bodies, slow about hurt. Vee is offstage but vivid through Randi's account.
 
-**Pace — within the chapter:** The couch scene is long, but the pace earns it. The morning section is tighter and better.
+**Pace — within the chapter:** The long couch scene earns its length because it keeps turning from heat to confession. The morning is tighter and better.
 
-**Pace — chapter to chapter:** Building. It's a quieter inward turn after the swimming and the friend-talk of ch40.
+**Pace — chapter to chapter:** After Vee's warm dorm-room chapter, this gives the other side of the triangle. Momentum is high, and the dramatic irony is tightening.

@@ -1,34 +1,46 @@
 # Cold read (grounded) — Nothing Underneath
 
-*scene: scenes/nothing-underneath.md · model: claude-sonnet-5-5 · memory: consensus ck-ch050@3cdf1919c77c + raw ch051..ch051 · reader-protocol: v3-grounded-checkpoint*
+*scene: scenes/nothing-underneath.md · model: claude-sonnet-5-5 · memory: consensus ck-ch050@c802ff3dc399 + raw ch051..ch053 · reader-protocol: v3-grounded-checkpoint*
 
 ## Reader reaction
 
-I'm swept up by this one, and I'm also a little worried for her. Vee is the whole chapter and I'm with her, from the shower to the pancakes. Her nerve builds in small steps: the robe, the wrong bra, "Pace was getting neither," the heels going on first and "last thing, only thing." I loved her giggle at her own toes. The mirror scene is the chapter's best work. She takes inventory of the body she spent years hiding, "a stripper's body, if she let the word be said," and uses it on purpose. Stopping herself "unfinished on purpose," and feeling "powerful," is hot and also true to her. I like her more here than I have in a while.
+**Felt read**
 
-Pace is the pull and the problem. The doorstep scene works on me. His face goes pain, then wall, then "so plainly glad and so plainly wrecked," and then the wall is simply gone. Then there's the cold air on wet nipples, him going down on his knees on the boards, the door banging in the wind, and the three hobbling steps toward a bed that is "a country away." It's graceless and urgent, and I believe the missing in it. The tenderness afterward is what gets me. "Those stay on" is his control, and then he makes pancakes. The line "I'm sorry. I never meant to hurt you. I missed you so much" is the most open he's been with her. But "Vee, I l—" is the sentence he starts on the step, and she runs over it. I noticed that and I don't think she did. She had "brought something he could not refuse," so she never hears what he was going to say. She drives home with everything except the words she wanted. At the table she doesn't even want them: "no room in her for wanting anything he hadn't given." That reads as bliss, and it sits uneasily next to December's question, which is still unanswered. I hold that open. I can't tell whether he was about to say love or something else.
+I'm swept up, and a little unsettled underneath. Vee is the warmest she's been in a while. She's a woman rehearsing her own courage in a mirror, and I feel for her. The line "last thing, only thing" about the shoes made me smile. So did the drawer she shuts on the pretty bras, and so did the laundry report from Kayla. The shame and the wanting still run as one thing in her, as they did in ch30 and ch46. Here the shame is named and walked through, and I trust that part. "Her mother's word came up out of old habit and found nothing to hold to."
 
-I feel the Randi irony almost physically. Every beat of the plan is Randi's: the coat, the nothing under it, the shoes. Vee thanks her with a kiss under the composites, and Randi stood there with her hand to her mouth. Vee will never know what Randi's face did, or what Brooke said to her. The cost to Randi is on the page right before this chapter, and Vee walks out here carrying the gift. The "blonde laughing in his kitchen" panic is nicely wrong, and the horn music, which was only Pace alone, is wrong in the same way. Kayla's "Don't do anything I wouldn't do" got a laugh from me, as did Cassie's single "Hmm" at the end. Cassie still reads everything and says four words.
+The heat is high. The mirror scene is slow, specific and self-directed. The county-road scene, with the siren and the purse left behind, is reckless and funny and a little scary. The doorstep is the peak: the open coat, his mouth on her in the cold, the door banging in the wind, then the graceless couch. It works on me. The best beat is Pace's "Vee—" arriving and the tears coming through the laugh. The pancakes and his cracked voice ("I missed you so much") are the tender payoff. I want them to have this, and I believe he means it.
 
-Erotic charge: high. The mirror is slow and sensory and works. The drive masturbation climbs well, and the siren is a great jolt because "license and registration with these hands" is both funny and awful. The doorstep peaks it. It dips a little in places. Phrases like "the bright wire that ran from the tug of it straight down" and "his damnable patience" tip toward stock romance. The long self-touch runs a beat past what it needs. The coat's wet bloom, shame turned into proof that she means it, is the moment I felt most.
+My unease is about what the page does with the reunion. She interrupts him: "Vee, I l—". He was about to say something, probably the word she's been asking for. She doesn't let him finish, because "Not one word he could fold his arms against." Randi's advice ("Words are the whole war. Don't use them") has been obeyed to the letter. By the end Vee has what she came for, and she reasons it out herself: "no room in her for wanting anything he hadn't given." She has also said she'd rather have him "without a name. Without my pride." That reads to me as a trade she's making, not a victory. The page lets her be happy and doesn't cheat. I hold it open, and I notice it. I also know something she doesn't: he sobbed over a bowl of chicken and was ready to say it. The irony is aching, and she silenced it herself.
 
-Titles: "Nothing Underneath" is literal, since she wears nothing under the coat. It also pokes at Pace's wall, "what stood under it," and at the unanswered question underneath everything. It gave the premise away before I read it, but the chapter still earned it. The book is "With a Long Spoon," Book Two, "A Warm Reception," and I don't see a tagline in my packet. The warm reception is literal: the heated house, the pancakes, the tucked-in blanket. The long spoon, as I half-remember the proverb, is for supping with something dangerous. That makes the warmth feel like something to be careful of. Both Pace's warmth and Randi's coaching feel like that.
+Randi comes through the previous chapter more than this one. The advice that sent Vee out bare under a coat was warm and steering, and Randi's own want of Vee is nearly visible there. I hold that lightly. Here Randi is only the shoes, "trust Randi." Vee's gratitude to her is total, and she doesn't know she's being steered. Cassie's raised eyebrow and "Hmm" is a good small coda. That "Hmm" feels like a fond warning.
 
-Next, I want to see whether Vee's sealed happiness holds, or whether the unsaid sentence returns. A guess from here: the "I l—" will matter later. I also dread that Randi is alone behind a door while this plays out.
+Friction: the mirror scene runs long, and the language gets a bit stock ("greedy," "cruel to herself"). The hand-on-the-wheel stretch is a touch contrived. The blonde-in-the-kitchen spiral at the door repeats ch1–2 of this arc a little. The sentence "She had gotten what she came for" closes things too neatly, and I distrust it on purpose.
 
-**Cast present (in person):** Vee, Pace, Kayla, Cassie (final beat). Randi and Brooke appear only in the prior chapter's coda, not here.
-**Mentioned only:** Randi, Sheri (the imagined blonde), Vee's mother.
+**Titles.** "Nothing Underneath" is literal and sly at once: the coat, no bra, and the stripped-down plan of no words. It also recolors on reflection to mean no name and nothing said underneath the sex. Nothing in the title gave anything away. The book title "With a Long Spoon · Book Two — A Warm Reception" makes the warm reception here feel ironic and doubled. She is received warmly, with the heat and the pancakes, and the long spoon feels like what nobody is wielding. The packet shows no tagline.
 
-**Heat:** 3 — The mirror build, the denial, the drive, and the doorstep with the coat open carry sustained, unashamed charge. Shame turns into wanting throughout.
+**Next.** I dread the cost of the unspoken. I guess (from here) that Randi's hand will show, and that Pace's unsaid "I l—" will matter later. I want the next chapter.
 
-**Romance:** 2 — His crack-voiced "I missed you so much" and the pancakes are real tenderness, but the declaration is cut off and still unsaid.
+**Cast present (in person):** Vee, Pace, Kayla, Cassie (brief, end).
+Mentioned only: Randi, Brooke, Sheri (blonde imagined), Vee's mother.
 
-**Motifs & images:** Repeats: the olive coat and the church coat, the black cognac heels from Randi (ch22, ch28), the frosted plum toenails (ch17), the heated house, Pace cooking for her (ch17 fra diavolo), the "mother's voice" shame word, Steely Dan-style low music. The "I l—" is a first sighting. The blonde Sheri fantasy is a repeat from the previous chapter. The cop siren is new.
+**Heat:** 3 — a sustained build from mirror to doorstep to couch, with real risk and a real yes. The wanting carries it.
 
-**Symbolism:** The coat opened over nothing stands for Vee's "no words" offering. The wall coming down at the sight of her stands for Pace's guardedness. The stain on the lining marks the body "telling on her," now read as proof she means it.
+**Romance:** 2 — reunion tenderness, his cracked apology, her relief. The unsaid word holds it back from 3.
 
-**Characterization:** Vee deepens and is vivid. Pace is warm but still evasive. Kayla and Cassie are small, accurate touches. Randi is absent but felt.
+**Motifs & images:**
+- Repeat: the black heels (Randi's, ch22/28).
+- Repeat: frosted plum toenails.
+- Repeat: Pace cooking as love (pancakes).
+- Repeat: "I'd rather have him" and "words" (ch49).
+- Repeat: the shame-and-heat fusion, and her mother's word.
+- Repeat: the cold window and the hungry-then-fed cycle.
+- Repeat: Pace's low horn music (ch "The Usual").
+- First: the olive coat as an opened door; the purse left behind.
 
-**Pace — within the chapter:** Slow, indulgent build. The mirror and car stretch is long but earns it. The doorstep and kitchen resolve well. The Cassie coda is crisp.
+**Symbolism:** The coat opened on nothing stands for a body offered in place of language. The unfinished orgasm is wound-up desire carried like a gift.
 
-**Pace — chapter to chapter:** Strong payoff after the sad break and Randi's coaching. It's a release after the Vee–Pace distance. A reconciliation reset, with some risk of letting the open questions go quiet.
+**Characterization:** Vee deepens, with a bright, self-aware nerve and a self-bargain. Pace is deliberately held to a half-line here, though he reads as sincere. Kayla stays a light comic foil. Cassie stays minimal and pointed.
+
+**Pace — within the chapter:** The long mirror and drive build earns its length for the doorstep payoff. It runs slightly long in places. The coda is brisk and good.
+
+**Pace — chapter to chapter:** Strong momentum. It pays off two chapters of ache with heat and relief, then sets a quiet question underneath. It's a satisfying turn after the sadder run.
