@@ -462,3 +462,7 @@ door wording above (two Randi quotes, "what Randi had told her"), which four of 
 capture lanes read as Vee acting on Randi's orders. One Randi line stays as the method, so
 the irony of cutting off "Vee, I l—" holds. See `meta-triage-my-friend-randi.md`, "Vee owns
 the decision".
+Landed (capture re-read 2026-12-16, after the {{My Friend Randi}} Cyrano pass): four of
+five lanes credit Vee with the choice and Randi with the shaping (sonnet: "she cut him off
+herself. She'd decided words were the war, and Randi told her to"; glm: "She chose the one
+language he's never once failed her in"); argon alone, "because Randi told her."
