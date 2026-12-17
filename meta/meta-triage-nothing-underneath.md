@@ -466,3 +466,31 @@ Landed (capture re-read 2026-12-16, after the {{My Friend Randi}} Cyrano pass): 
 five lanes credit Vee with the choice and Randi with the shaping (sonnet: "she cut him off
 herself. She'd decided words were the war, and Randi told her to"; glm: "She chose the one
 language he's never once failed her in"); argon alone, "because Randi told her."
+
+`:21` cut "she had decided this, in her right mind, and" (author 2026-12-16): restated
+"stood up on purpose… knowing she'd made herself one"; sonnet ch54: "the narration
+over-explains again". Now "…but that she was going to carry it to him."
+
+## Explain-after-show pass — 2026-12-16
+
+Batch: `audits/close-third/nothing-underneath.md`. Verdict: light; almost all Vee's.
+Cut (author): `:21` "she had decided this, in her right mind, and" (restated "stood up on
+purpose… knowing she'd made herself one"; sonnet: "over-explains again"); `:9` ", and Randi
+under the noise of it, *you've got the goods, gorgeous girl*" (`:11` "The line she kept
+was Randi's" says it); `:53` ", every part of her, that nothing had hung back to be argued
+out of this later" (after the protected "Tonight it only told her she meant it"); `:135`
+", and because there was nothing to say the outfit hadn't already said" (the paragraph
+opens "the outfit told the entire story"; one deepseek quote set against it). The chapter
+now ends on "because she was too happy to."
+
+### Left standing — do not re-litigate
+- `:43` "because the words had failed her and this would not" — want-arc design, hers.
+- `:105` "because nothing needed saying now" — her wrong belief; three readers quote it as
+  the irony.
+- `:63` "the wall, coming up"; `:83` "the mouth that had spent no word she needed"; `:57`
+  "no man put on music like that for a woman"; `:67` "She had brought something he could
+  not refuse" — hers.
+- Borderline, not walked: `:35` "The decision was worn now, on her body." (glm: "I'm
+  keeping that line"); `:37` "The walk out was the first test of the nerve"; `:71` "For
+  once she was not the one being shown"; `:23` "because the imagining was half of getting
+  there"; `:17` "the nerves loosening…" (settled 2026-08-14).

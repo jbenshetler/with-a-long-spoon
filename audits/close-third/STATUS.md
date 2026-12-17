@@ -70,7 +70,7 @@ complete.
 44. old-acquaintances — pending
 45. the-usual — pending
 46. my-friend-randi — pending
-47. nothing-underneath — pending
+47. nothing-underneath — reviewed 2026-12-16 (4 proposed: 4 applied, 0 declined, 6 left alone; commit pending)
 
 ### Volume 3 — *A Proper Serving* (24 chapters)
 
