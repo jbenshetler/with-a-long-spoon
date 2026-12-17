@@ -1,177 +1,204 @@
 # Structural consensus — vol1-2
 
-*Letters: A = muse-wonder, B = claude-opus-5-5, C = gpt-5.6-sol, D = gemini-4-neon (order shuffled per bundle; no model is fixed as A); letters diagnosed from bundle 14aacba08098 (current text bundle 517cf965ebb9). Matchers: claude-opus-5-5, gpt-5.6-sol, judging pairs of findings from different editors on the full finding (claim, evidence, question); a pair counts when both matchers call it the same complaint, or one says same and the other part-of. Groups are maximal cliques (every member judged the same complaint as every other), never chains; a pair only one matcher called the same, or both called part-of in the same direction, is put to the sign-off rather than dropped. Sign-off (claude-opus-5-5): the heading is a neutral statement of the shared complaint, and an editor is counted only if its finding signs it with a verbatim quote from its own claim or evidence, checked by code. Signed groups that share a member get one more sign-off on their union: they merge only if every member signs one shared statement, else they stay separate, marked "overlaps". Votes are shown as opus/sol. Single-editor findings are in the letters, not here. 2026-12-14.*
+*Letters: A = gpt-5.6-sol, B = gemini-4-neon, C = muse-wonder, D = claude-opus-5-5 (order shuffled per bundle; no model is fixed as A); letters diagnosed from the current bundle 00387ff58548. Matchers: claude-opus-5-5, gpt-5.6-sol, judging pairs of findings from different editors on the full finding (claim, evidence, question); a pair counts when both matchers call it the same complaint, or one says same and the other part-of. Groups are maximal cliques (every member judged the same complaint as every other), never chains; a pair only one matcher called the same, or both called part-of in the same direction, is put to the sign-off rather than dropped. Sign-off (claude-opus-5-5): the heading is a neutral statement of the shared complaint, and an editor is counted only if its finding signs it with a verbatim quote from its own claim or evidence, checked by code. Signed groups that share a member get one more sign-off on their union: they merge only if every member signs one shared statement, else they stay separate, marked "overlaps". Votes are shown as opus/sol. Single-editor findings are in the letters, not here. 2026-12-17.*
 
 ## Findings raised by two or more editors
 
-### C1. The climax sidesteps the question of what Vee and Pace are to each other: the interruption and reunion take the place of an on-page choice that answers it.
-*4 editors name this (A muse-wonder, B claude-opus-5-5, C gpt-5.6-sol, D gemini-4-neon) · severity major/moderate · chapters 44, 45, 46, 47, 50, 51, 52 · votes: A1–B1 related/same; A1–C1 same/same; A1–D1 related/same; B1–C1 related/same; B1–D1 same/same; C1–D1 related/same*
+### C1. Across the middle chapters (roughly 30–44), the same pattern of an erotic encounter followed by telling someone about it repeats, so the story stops escalating and flattens out.
+*4 editors name this (A gpt-5.6-sol, B gemini-4-neon, C muse-wonder, D claude-opus-5-5) · severity moderate · chapters 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44 · votes: A3–B6 part-of (B6 narrower)/same; A3–C1 same/related; A3–D1 same/part-of (A3 narrower); B6–C1 related/related; B6–D1 part-of (B6 narrower)/part-of (B6 narrower); C1–D1 same/different · overlaps C2 (shares D1)*
 
-- **A1** (muse-wonder, stakes; ch 44-47, 51-52): The volume's climactic demand for a name is resolved by sexual reunion rather than by changed terms or a conscious choice to accept unnamed terms.  
-  Evidence: In Chapter 47 Vee asks "But what am I?" and Pace answers "Words are cheap," he said. "Believe what I do." In Chapter 52 he begins "Vee, I l—" and she interrupts him; the remaining chapters contain apology, sex, pancakes and restored domestic warmth, but no resumed conversation about what they are.  
-  Question: Do you intend Vee's return to be a knowing acceptance of ambiguity, a defeat, or a postponement — and how can the final scene make that distinction legible?  
-  Signs with: “resolved by sexual reunion rather than by changed terms or a conscious choice”
-- **B1** (claude-opus-5-5, opening-ending; ch 50, 52): The climax withholds the word through an interruption, and Pace's Chapter 50 change is never carried into a choice he makes on the page.  
-  Evidence: Ch 50: "He had hurt her because he was afraid of how much she could hurt him." Ch 52: "Vee, I l—" / "She did not let him finish." Afterwards he says only "I'm sorry," he said. "I never meant to hurt you." Vee closes the volume with "tonight there was no room in her for wanting anything he hadn't given."  
-  Question: After the doorstep, why doesn't Pace say it? If the silence is fear winning again, can the page show him choose it?  
-  Signs with: “The climax withholds the word through an interruption”
-- **C1** (gpt-5.6-sol, opening-ending; ch 44-47, 51-52): The climax restores Vee and Pace erotically without making sufficiently clear why Vee can now accept the exact nameless arrangement that drove her away.  
-  Evidence: Vee states the conflict precisely: “Words are cheap, and you still won’t spend them on me” (Chapter 47). At the reunion Pace begins, “Vee, I l—” (Chapter 52), but Vee interrupts him with the coat reveal, and afterward “nothing needed saying now” (Chapter 52). Between those moments, Randi supplies the interpretation, plan, and costume.  
-  Question: What new belief or choice allows Vee to accept in Chapter 52 what she could not accept in Chapter 47, and can that change be shown rather than left for the sex to imply?  
-  Signs with: “without making sufficiently clear why Vee can now accept the exact nameless arrangement”
-- **D1** (gemini-4-neon, opening-ending; ch 47, 50, 52): The volume's central dramatic question — whether Pace will name what Vee is to him — is evaded by a contrived mid-word interruption that contradicts Pace's Chapter 50 breakthrough and leaves both his fifteen-day silence and his weekend-long silence unexplained.  
-  Evidence: In Chapter 47 Vee walks out over Pace's refusal to name them ("What am I to you?", "Words are cheap, and you still won't spend them on me."). In Chapter 50 Pace admits, "He knew he loved her. He had known what she offered him on the porch and wanted to answer it," and "He had hurt her because he was afraid of how much she could hurt him." Yet he never contacts her between January 1 and January 15, and when she opens her coat in Chapter 52 to cut off "Vee, I l—", he kneels later to say only "I'm sorry," "I never meant to hurt you," and "I missed you so much," letting Friday night through Sunday evening pass without finishing the confession while Vee concludes, "She had everything she had driven out through the cold to get."  
-  Question: Do you want Chapter 52 to be a tragic surrender in which Vee trades away her demand for words and Pace retreats back behind his wall once he has her, or do you want Pace to keep faith with his Chapter 50 realization — and either way, what makes his silence between January 1 and January 17 psychologically coherent on the page?  
-  Signs with: “is evaded by a contrived mid-word interruption”
-
-  Related, not counted:
-  - **A3** (muse-wonder; ch 47, 50, 52): Pace's explanation for withholding “love” is given to the reader after Vee's departure and never reaches the person who needs it. *Matchers vs B1: related/related; D1: related/related; C1: different/related*
-  - **A9** (muse-wonder; ch 48, 51): Randi's decision not to tell Vee what she feels is clearly dramatised, but her decision to send Vee back to Pace sexually is not examined as a conflict. *Matchers vs C1: different/related*
-  - **A10** (muse-wonder; ch 46-51): The December-to-January silence is emotionally important but temporally diffuse. *Matchers vs D1: different/related*
-  - **B2** (claude-opus-5-5; ch 44–47, 49): Four consecutive chapters run the same unanswered-word cycle, and Chapter 49 re-stages Chapter 46. *Matchers vs A1: different/related; C1: different/related; D1: different/related*
-  - **B14** (claude-opus-5-5; ch 52): The run-up to the door (mirror, Kayla, the drive, the patrol car) delays the climax with three versions of one beat: Vee wound up and denied. *Matchers vs A1: different/related; C1: different/related; D1: different/related*
-  - **D4** (gemini-4-neon; ch 27-40): Volume 2 breaks into two loosely connected halves because its real volume question does not take hold until Chapter 40, leaving the opening thirteen chapters episodic. *Matchers vs A1: different/related; B1: different/related; C1: different/related*
-
-### C2. The recurring Randi–Vee confession scenes in the middle chapters repeat the same structural pattern without changing anything enough to justify each one.
-*3 editors name this (A muse-wonder, B claude-opus-5-5, C gpt-5.6-sol) · severity moderate · chapters 29, 31, 35, 39, 41 · votes: A2–B4 part-of (A2 narrower)/same; A2–C2 same/same; B4–C2 same/same · overlaps C3 (shares A2, C2)*
-
-- **A2** (muse-wonder, repetition; ch 31, 35, 39, 41) (also in C3): The Randi confession scenes repeatedly perform the same dramatic operation without a proportional rise in consequence.  
-  Evidence: These chapters are filled with Vee minimising a sexual experience, Randi prompting her to specify it, Vee becoming aroused while telling it, and Randi converting shame into permission; Chapter 39's absolution, "You're not greedy. You're just finally hungry out loud," restates the function already achieved in Chapters 31 and 35.  
-  Question: Which one of these confessions irreversibly changes what Vee permits Randi to know or do, and can the others be compressed or differentiated?  
-  Signs with: “repeatedly perform the same dramatic operation without a proportional rise in consequence”
-- **B4** (claude-opus-5-5, repetition; ch 29, 35, 39, 41): The Randi-relays-Vee bed scene and the anecdote-then-extraction brunch have hardened into formula; 29 in particular repeats Book One.  
-  Evidence: Ch 29: "I had her standing in my room this morning," she said. "In her bra." Ch 41: "I kiss her," Randi said. Ch 35 and Ch 39 both open with a story about Randi's own date before turning to Vee.  
-  Question: What does each recurrence change that the previous one didn't?  
-  Signs with: “the anecdote-then-extraction brunch have hardened into formula”
-- **C2** (gpt-5.6-sol, repetition; ch 31, 35, 39, 41) (also in C3): Repeated erotic-confession scenes perform the same structural work often enough to flatten escalation through the middle.  
-  Evidence: Randi prompts Vee from “He swatted you back” (Chapter 31), through “He spanked me” (Chapter 35), to the broad confession “We have so much sex, Randi” (Chapter 39); Randi then converts her own access to Vee into material for Pace: “I had her standing in my room this morning. In her bra” (Chapter 41). Each scene contains new detail, but the recurring shape is confession, prompting, arousal, and transmission.  
-  Question: Which of these scenes changes the triangle’s power, and which could be compressed because it only reconfirms desire already established?  
-  Signs with: “Repeated erotic-confession scenes perform the same structural work often enough to flatten escalation”
+- **A3** (gpt-5.6-sol, repetition; ch 30-44): Repeated sex-care-confession cycles reduce the felt escalation of otherwise distinct relationship turns.  
+  Evidence: Chapters 30, 33–35, 37, 39–40, 42, and 44 repeatedly move from erotic discovery with Pace to food or domestic care and then to disclosure or interpretation involving Randi; what fills the run is richly varied intimacy, but several chapters perform the same broad structural job.  
+  Question: Which repetitions contain an irreversible change, and which can be shortened so the consequential ones dominate?  
+  Signs with: “Repeated sex-care-confession cycles reduce the felt escalation”
+- **B6** (gemini-4-neon, repetition; ch 31, 35, 37, 39, 44): Two recurring scene templates—Vee's confession-and-bathroom-retreat with Randi and Vee's arrival-sex-and-gourmet-dinner at Pace's—repeat too closely in structure, causing later iterations to sag.  
+  Evidence: Ch 31 and Ch 35 execute the same four-beat sequence four chapters apart: Vee tells Randi about Pace swatting/spanking her, Randi counters with an explicit story, Vee flees aroused to a single-stall bathroom, and Randi delivers a knowing tease afterward ("P.S. All better?" in Ch 31; "Sticky fingers?" in Ch 35). Likewise, Ch 37, Ch 39, and Ch 44 replay the Vol 1 Ch 17 domestic-erotic template three times in eight chapters—immediate sex, Pace cooking from scratch with detailed wine pairings (salmon/Greek white, piccata/Chilean sauvignon blanc, buffalo-mozzarella pizza/Nebbiolo), Vee in his shirt or robe marveling at tasting food for the first time ("I used to just eat," in Ch 44)—with Ch 44 adding no new narrative turn until its final flannel-shirt beat.  
+  Question: Which of these recurring brunch and dinner scenes can be merged, trimmed, or flipped in structure so each visit changes the stakes rather than repeating the choreography?  
+  Signs with: “repeat too closely in structure, causing later iterations to sag”
+- **C1** (muse-wonder, repetition; ch 34-42): The middle volume repeatedly stages an erotic advance and then one or two retellings of it, so momentum holds rather than escalates for many chapters.  
+  Evidence: Chapters 34-35 replay the dress, text, and spanking already dramatized in Chapters 30-33; Chapters 37-42 fill with brunch confession, photograph-sharing, movie-night summary, and Randi re-reporting Vee to Pace, while the naming question from Chapter 27 waits largely untouched.  
+  Question: Can each retelling be required to change Randi's next action, not only her arousal and the reader's information?  
+  Signs with: “so momentum holds rather than escalates for many chapters”
+- **D1** (claude-opus-5-5, pacing; ch 30-44) (also in C2): For about fifteen chapters the volume repeats one cycle (escalating encounter, meal, confession), and the volume question about the name goes dormant.  
+  Evidence: Encounter plus meal: Chapters 30, 33, 34, 37, 39 and 44. Confession to Randi: Chapters 31, 35 and 40. Vee states the dormancy in Chapter 37: "she could live clear inside the everything-he-did and not go hungry for the saying." The name question doesn't come back with force until Chapters 41 and 45.  
+  Question: Can the hunger for the word press, even faintly, inside the November sex chapters, so the plateau builds toward Chapter 49 instead of waiting for it?  
+  Signs with: “the volume repeats one cycle (escalating encounter, meal, confession)”
 
   Related, not counted:
-  - **D6** (gemini-4-neon; ch 31, 35) (in C3): Chapters 31 and 35 execute nearly the exact same five-beat scene with Vee and Randi only four chapters apart, making Chapter 31 redundant beside the stronger Chapter 35. *Matchers vs A2: part-of (D6 narrower)/part-of (D6 narrower); C2: part-of (D6 narrower)/part-of (D6 narrower); B4: part-of (D6 narrower)/related*
+  - **A1** (gpt-5.6-sol; ch 27-49) (in C2): The opening raises Vee’s public-standing insecurity, but the volume’s true question remains largely dormant until its final third. *Matchers vs D1: same/part-of (A1 narrower); C1: related/different*
+  - **B3** (gemini-4-neon; ch 27–45) (in C2): Volume 2 resolves its opening conflict by Chapter 30 and delays activating its true dramatic question until past the midpoint, leaving a fourteen-chapter middle stretch (Ch 31–44) without a sustained main-plot engine. *Matchers vs A3: related/different; D1: same/same; C1: related/related*
+  - **C7** (muse-wonder; ch 35, 40, 42): Randi's erotic extraction of information is thematically central but is dramatized in the same brunch-and-retelling shape often enough that individual scenes lose surprise. *Matchers vs A3: part-of (C7 narrower)/part-of (C7 narrower); B6: related/related; D1: different/part-of (C7 narrower)*
+  - **C9** (muse-wonder; ch 27, 46, 49): Vee's public-visibility wound recurs in nearly identical form — other women, a loud restaurant, fear that privacy means shame — without an intermediate strategy changing how she fights. *Matchers vs D1: different/related*
+  - **D2** (claude-opus-5-5; ch 27-30, 33, 35): Key events are shown and then retold at length, and some retellings contradict what was shown without telling the reader whether that's intended. *Matchers vs A3: related/different; C1: related/different; B6: different/related*
+  - **D4** (claude-opus-5-5; ch 31, 35): Twice, Vee gets aroused by Randi's story, goes to a bathroom, nearly touches herself, stops, and comes back to find something unsettling. It's essentially the same scene. *Matchers vs A3: part-of (D4 narrower)/part-of (D4 narrower); B6: part-of (D4 narrower)/part-of (D4 narrower); C1: related/different*
 
-### C3. The Vee–Randi sexual-confession scenes repeat the same dramatic pattern, so the escalation flattens and some scenes become redundant.
-*3 editors name this (A muse-wonder, C gpt-5.6-sol, D gemini-4-neon) · severity moderate · chapters 31, 35, 39, 41 · votes: A2–C2 same/same; A2–D6 part-of (D6 narrower)/part-of (D6 narrower); C2–D6 part-of (D6 narrower)/part-of (D6 narrower) · overlaps C2 (shares A2, C2)*
+### C2. In the middle chapters, roughly 31–44, the volume's central question about Vee's standing with Pace goes dormant and only becomes active late in the volume.
+*3 editors name this (A gpt-5.6-sol, B gemini-4-neon, D claude-opus-5-5) · severity major/moderate · chapters 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49 · votes: A1–B3 same/same; A1–D1 same/part-of (A1 narrower); B3–D1 same/same · overlaps C1 (shares D1)*
 
-- **A2** (muse-wonder, repetition; ch 31, 35, 39, 41) (also in C2): The Randi confession scenes repeatedly perform the same dramatic operation without a proportional rise in consequence.  
-  Evidence: These chapters are filled with Vee minimising a sexual experience, Randi prompting her to specify it, Vee becoming aroused while telling it, and Randi converting shame into permission; Chapter 39's absolution, "You're not greedy. You're just finally hungry out loud," restates the function already achieved in Chapters 31 and 35.  
-  Question: Which one of these confessions irreversibly changes what Vee permits Randi to know or do, and can the others be compressed or differentiated?  
-  Signs with: “The Randi confession scenes repeatedly perform the same dramatic operation without a proportional rise in consequence.”
-- **C2** (gpt-5.6-sol, repetition; ch 31, 35, 39, 41) (also in C2): Repeated erotic-confession scenes perform the same structural work often enough to flatten escalation through the middle.  
-  Evidence: Randi prompts Vee from “He swatted you back” (Chapter 31), through “He spanked me” (Chapter 35), to the broad confession “We have so much sex, Randi” (Chapter 39); Randi then converts her own access to Vee into material for Pace: “I had her standing in my room this morning. In her bra” (Chapter 41). Each scene contains new detail, but the recurring shape is confession, prompting, arousal, and transmission.  
-  Question: Which of these scenes changes the triangle’s power, and which could be compressed because it only reconfirms desire already established?  
-  Signs with: “Repeated erotic-confession scenes perform the same structural work often enough to flatten escalation through the middle.”
-- **D6** (gemini-4-neon, repetition; ch 31, 35): Chapters 31 and 35 execute nearly the exact same five-beat scene with Vee and Randi only four chapters apart, making Chapter 31 redundant beside the stronger Chapter 35.  
-  Evidence: In both chapters, Vee confesses a spanking from Pace, Randi answers with an explicit sexual story (her ex's spanking in 31; masturbating in a Radford frat bedroom in 35), Vee becomes soaked in her chair, flees to a bathroom and halts herself ("Her hand knew the way... She caught it" in 31; "Randi's face arrived behind her eyes" in 35), and receives a knowing double-entendre from Randi ("P.S. All better?" in 31; "Sticky fingers?" in 35).  
-  Question: Since Chapter 35 delivers the deeper psychological turn (Randi's face stopping Vee mid-touch and the pastry-glazed kiss), could Chapter 31 either take a fundamentally different dramatic shape or be merged so the escalation hits once with full force?  
-  Signs with: “Chapters 31 and 35 execute nearly the exact same five-beat scene with Vee and Randi only four chapters apart”
-
-  Related, not counted:
-  - **B4** (claude-opus-5-5; ch 29, 35, 39, 41) (in C2): The Randi-relays-Vee bed scene and the anecdote-then-extraction brunch have hardened into formula; 29 in particular repeats Book One. *Matchers vs A2: part-of (A2 narrower)/same; C2: same/same; D6: part-of (D6 narrower)/related*
-
-### C4. Chapter 42 opens on November 2, two weeks before the end of Chapter 41, and this backward jump breaks the book's otherwise forward-moving timeline.
-*3 editors name this (B claude-opus-5-5, C gpt-5.6-sol, D gemini-4-neon) · severity moderate/minor · chapters 41, 42, 43 · votes: B9–C6 same/same; B9–D9 same/same; C6–D9 same/same*
-
-- **B9** (claude-opus-5-5, time; ch 41–42): Chapter 42 opens on a date two weeks earlier than the chapter before it, without any framing as a flashback.  
-  Evidence: Ch 41 "*Monday, November 16 – Tuesday, November 17*", then Ch 42 "*Monday, November 2*".  
-  Question: Should the November 2 scene move, or be framed as memory?  
-  Signs with: “Chapter 42 opens on a date two weeks earlier than the chapter before it”
-- **C6** (gpt-5.6-sol, time; ch 41-43): Chapter 42’s backward opening briefly disrupts an otherwise clear chronology.  
-  Evidence: Chapter 41 spans November 16–17; Chapter 42 then opens on “Monday, November 2” before jumping within the chapter to “Wednesday, November 18”; Chapter 43 advances to November 20.  
-  Question: Would Chapter 42 read more cleanly if the November 2 assignment were summarized inside the November 18 work session or placed earlier?  
-  Signs with: “Chapter 42’s backward opening briefly disrupts an otherwise clear chronology”
-- **D9** (gemini-4-neon, time; ch 42): Chapter 42 breaks the two-volume series's otherwise strict chronological progression with an abrupt two-week flashback to November 2, isolating the PPP-fraud subplot from the surrounding weeks.  
-  Evidence: Chapter 41 ends on Tuesday, November 17; Chapter 42 opens on Monday, November 2 to introduce a 25% statistics project that went unmentioned across Chapters 36 through 41 (which cover November 6 through 17), then leaps forward sixteen days to Wednesday, November 18 for the MIRANDA discovery.  
-  Question: Can the stats project assignment be dropped cleanly into an earlier early-November chapter so Chapter 42 stays on November 18 and preserves the series's chronological spine?  
-  Signs with: “abrupt two-week flashback to November 2”
+- **A1** (gpt-5.6-sol, opening-ending; ch 27-49): The opening raises Vee’s public-standing insecurity, but the volume’s true question remains largely dormant until its final third.  
+  Evidence: Chapter 27 fills its climax with the blonde’s insinuation, Vee’s jealousy, and the bartender’s correction; Chapter 30 repairs that rupture. Chapters 31–44 then emphasize erotic discovery, meals, confessions, gifts, and domestic attachment before Vee begins testing the missing word in Chapters 45–46 and asks directly in Chapter 49.  
+  Question: Can Vee’s need for public standing recur earlier in the middle so the intimacy also tightens the volume question?  
+  Signs with: “the volume’s true question remains largely dormant until its final third”
+- **B3** (gemini-4-neon, pacing; ch 27–45): Volume 2 resolves its opening conflict by Chapter 30 and delays activating its true dramatic question until past the midpoint, leaving a fourteen-chapter middle stretch (Ch 31–44) without a sustained main-plot engine.  
+  Evidence: Ch 27–30 raise and fully resolve the Rusty Nail jealousy fight. Volume 2's actual volume question—what Vee is to Pace outside his house—is only lightly touched in Ch 37 ("She loved him, and he had never once said it to her"), sharpened briefly in Ch 41 ("Each time Kayla said boyfriend, you didn't look happy."), and does not become an active conflict between them until Ch 45–46. Ch 31–44 consist largely of episodic kink milestones (Ch 33, 34), brunch debriefs (Ch 31, 35, 40), domestic sex-and-cooking scenes (Ch 37, 39, 44), and side threads (Ch 32, 36, 43) while Vee and Pace sit on an extended honeymoon plateau.  
+  Question: Can the "what am I to you?" pressure become an active, recurring friction point immediately after the Rusty Nail reconciliation in Ch 30 so the middle of the volume escalates instead of cruising?  
+  Signs with: “delays activating its true dramatic question until past the midpoint”
+- **D1** (claude-opus-5-5, pacing; ch 30-44) (also in C1): For about fifteen chapters the volume repeats one cycle (escalating encounter, meal, confession), and the volume question about the name goes dormant.  
+  Evidence: Encounter plus meal: Chapters 30, 33, 34, 37, 39 and 44. Confession to Randi: Chapters 31, 35 and 40. Vee states the dormancy in Chapter 37: "she could live clear inside the everything-he-did and not go hungry for the saying." The name question doesn't come back with force until Chapters 41 and 45.  
+  Question: Can the hunger for the word press, even faintly, inside the November sex chapters, so the plateau builds toward Chapter 49 instead of waiting for it?  
+  Signs with: “the volume question about the name goes dormant”
 
   Related, not counted:
-  - **A4** (muse-wonder; ch 42): The PPP/Miranda revelation is introduced as a major secret and then has no effect on any later choice in the volume. *Matchers vs B9: different/related; C6: different/related; D9: different/related*
-  - **B7** (claude-opus-5-5; ch 42, 48, 49): The stats project is set up with weight and then abandoned once it reveals Randi's father. *Matchers vs C6: different/related; D9: different/related*
+  - **A3** (gpt-5.6-sol; ch 30-44) (in C1): Repeated sex-care-confession cycles reduce the felt escalation of otherwise distinct relationship turns. *Matchers vs D1: same/part-of (A3 narrower); B3: related/different*
+  - **B6** (gemini-4-neon; ch 31, 35, 37, 39, 44) (in C1): Two recurring scene templates—Vee's confession-and-bathroom-retreat with Randi and Vee's arrival-sex-and-gourmet-dinner at Pace's—repeat too closely in structure, causing later iterations to sag. *Matchers vs D1: part-of (B6 narrower)/part-of (B6 narrower)*
+  - **C1** (muse-wonder; ch 34-42) (in C1): The middle volume repeatedly stages an erotic advance and then one or two retellings of it, so momentum holds rather than escalates for many chapters. *Matchers vs A1: related/different; B3: related/related; D1: same/different*
+  - **C7** (muse-wonder; ch 35, 40, 42): Randi's erotic extraction of information is thematically central but is dramatized in the same brunch-and-retelling shape often enough that individual scenes lose surprise. *Matchers vs D1: different/part-of (C7 narrower)*
+  - **C9** (muse-wonder; ch 27, 46, 49): Vee's public-visibility wound recurs in nearly identical form — other women, a loud restaurant, fear that privacy means shame — without an intermediate strategy changing how she fights. *Matchers vs A1: related/related; B3: related/related; D1: different/related*
 
-### C5. Randi's weeks-long withdrawal from Pace happens off the page and is only reported afterward, so the reader never sees it.
-*2 editors name this (B claude-opus-5-5, D gemini-4-neon) · severity major/moderate · chapters 29, 39, 41, 48, 50, 51 · votes: B5–D2 same/same*
+### C3. The PPP statistics project, set up with real stakes and peaking in the MIRANDA outlier discovery in chapter 43, is then dropped with no follow-through or consequence.
+*3 editors name this (B gemini-4-neon, C muse-wonder, D claude-opus-5-5) · severity moderate · chapters 31, 36, 43 · votes: B9–C4 same/same; B9–D5 same/same; C4–D5 same/same*
 
-- **B5** (claude-opus-5-5, threads; ch 41, 50): Randi's six-week withdrawal from Pace, a major shift, happens off the page and is reported only after the fact.  
-  Evidence: Ch 50: "He had not seen her since the November morning she came down his hall with Vee's green in her hand. She had not come out since, and she had not called." There is no Randi scene of the decision.  
-  Question: Where does Randi choose to stop going, and should the reader see it?  
-  Signs with: “Randi's six-week withdrawal from Pace, a major shift, happens off the page”
-- **D2** (gemini-4-neon, pov; ch 29, 39, 41, 48, 50, 51): Randi's six-week estrangement from Pace happens entirely off-page and without her point of view, stalling the series's core three-way conspiracy engine across the second half of Volume 2.  
-  Evidence: Pace and Randi share only Chapters 29 and 41 in Volume 2 (compared with nine chapters in Volume 1). Chapter 41 stays in Pace's POV as Randi finds Vee's green panties and cries, ending with Pace thinking, "Whatever it had been, she had come through it." Randi then disappears from Pace's house for eleven chapters until Pace notes in Chapter 50, "He had not seen her since the November morning she came down his hall with Vee's green in her hand. She had not come out since, and she had not called. Six weeks of that told him what the morning had not." In Randi's sole standalone chapter (48), she never once reflects on the panties, Vee's bathroom drawer, or why she stopped going to Pace.  
-  Question: What actually happened inside Randi on that Tuesday morning in Chapter 41 and during the six weeks she kept seeing Vee while ghosting Pace, and shouldn't the reader inhabit at least one scene of that rift from her side?  
-  Signs with: “Randi's six-week estrangement from Pace happens entirely off-page”
-
-  Related, not counted:
-  - **C5** (gpt-5.6-sol; ch 48): The extended Gstaad fairytale delays the urgent aftermath of Vee’s departure longer than its character contrast requires. *Matchers vs D2: different/related*
-  - **D11** (gemini-4-neon; ch 37, 51, 52): Chapter 37 sets up a Pace-and-Randi evening that never appears, and placing the volume's sharpest series hook in Chapter 51 leaves Chapter 52's closing beat comparatively soft. *Matchers vs B5: different/related*
-
-### C6. After Vee kisses Randi in Chapter 51, her point of view shows no awareness of it, so her denial is not visible on the page.
-*2 editors name this (B claude-opus-5-5, D gemini-4-neon) · severity moderate · chapters 28, 31, 35, 39, 51, 52 · votes: B6–D8 same/part-of (B6 narrower)*
-
-- **B6** (claude-opus-5-5, characterization; ch 51, 52): Vee initiates a long kiss with Randi, and the next chapter, told in her point of view, never registers it.  
-  Evidence: Ch 51: "kissed her best friend until the thing in her chest had somewhere to go." Ch 52 covers an evening, a night and a Sunday without a thought of it.  
-  Question: Is that silence denial? If so, can the reader see her avoiding the thought?  
-  Signs with: “told in her point of view, never registers it”
-- **D8** (gemini-4-neon, characterization; ch 28, 31, 35, 39, 51): By Chapter 51, Vee's complete lack of self-questioning about her physical response to Randi stretches beyond believable denial into implausibility.  
-  Evidence: Across Volume 2, Randi slides her hands up under Vee's skirt (28), arouses Vee to soaking twice with sexual stories (31, 35), enters Vee's mind mid-masturbation (35), plays bare-toe footsie while viewing Vee's nude photo (39), and is chased for more kiss by Vee on the sidewalk (39). Yet when Vee turns back from the door in Chapter 51, cups Randi's face in both hands, and kisses her on the mouth until Randi's breath stops, Vee moves straight to "Sorry. God. I'm such a mess" with not even a suppressed flicker of awareness that she just initiated an erotic kiss with a woman.  
-  Question: Can Vee register even a split-second jolt of recognition in Chapter 51 — and actively slam a door on it, the way she slams doors on her mother's voice — so her denial reads as psychological defense rather than blindness?  
-  Signs with: “with not even a suppressed flicker of awareness that she just initiated an erotic kiss with a woman”
+- **B9** (gemini-4-neon, threads; ch 31, 36, 43): The PPP statistics project is built up as a major structural and thematic thread—explicitly anchored to the professor's outlier lectures and the class divide between Cassie and Randi—and then dropped without resolution.  
+  Evidence: Ch 31 introduces "Outliers," he said. "Two kinds." Ch 36 assigns a 25%-of-grade semester project pitting Cassie's laid-off father against Randi's defense of her father's loans. Ch 43 delivers the tense discovery of MIRANDA as the massive fraud outlier ("Cheating bastards,"), which Vee hides from Cassie. After Ch 43, the project vanishes completely: the reader never learns whether the group included or scrubbed the outlier in their final submission, how Cassie reacted, or how the class ended.  
+  Question: What did Randi and Vee decide to do with the MIRANDA outlier before turning the project in, and could a brief scene pay off both the academic stakes and the moral compromise Vee just made to protect Randi?  
+  Signs with: “After Ch 43, the project vanishes completely”
+- **C4** (muse-wonder, threads; ch 36, 43): The MIRA outlier is set up as a major factual and moral bomb, then dropped without affecting the project, Randi's behavior, or Vee's trust.  
+  Evidence: Chapter 36 builds the semester project around opposed family stakes in PPP money; Chapter 43 isolates the tag “MIRA” and record name “MIRANDA,” after which the remaining chapters return to romance and finals with no project consequence or later reference.  
+  Question: What changes because Vee knows this, even if she continues to protect Randi from public exposure?  
+  Signs with: “set up as a major factual and moral bomb, then dropped without affecting the project”
+- **D5** (claude-opus-5-5, threads; ch 36, 43): The semester project is set up with real stakes and then disappears after its big reveal, with no presentation, no grade, and no reckoning for Cassie.  
+  Evidence: Chapter 36: "It was worth twenty-five percent, he said." Cassie's thesis and her laid-off father are set against Randi's. After Chapter 43 the project is never mentioned again, and finals in Chapter 48 pass without it.  
+  Question: How did the presentation go, and did Cassie see the record or not?  
+  Signs with: “After Chapter 43 the project is never mentioned again”
 
   Related, not counted:
-  - **A9** (muse-wonder; ch 48, 51): Randi's decision not to tell Vee what she feels is clearly dramatised, but her decision to send Vee back to Pace sexually is not examined as a conflict. *Matchers vs B6: different/related; D8: different/related*
+  - **C10** (muse-wonder; ch 36, 43-45, 48): Academic pressure is invoked to separate the lovers but rarely constrains scenes or produces visible academic consequence. *Matchers vs B9: related/related; D5: related/related*
+  - **D10** (claude-opus-5-5; ch 43): Randi is shocked by a label she supposedly wrote herself. *Matchers vs B9: related/related; C4: related/related*
+
+### C4. Pace, established as exact and highly observant, implausibly fails to follow up on clear evidence that someone has tampered with his things.
+*2 editors name this (A gpt-5.6-sol, B gemini-4-neon) · severity major/moderate · chapters 34, 38, 42 · votes: A4–B2 part-of (A4 narrower)/part-of (A4 narrower)*
+
+- **A4** (gpt-5.6-sol, characterization; ch 34, 38): Pace recognizes evidence that someone used his phone but fails to investigate in a way that contradicts his established exactness.  
+  Evidence: Vee asks, “does it still make you wish you were a dress?” (Chapter 34). Pace later thinks, “He had never said any such thing to her. He had turned it over since and could not find where she had got it” (Chapter 38).  
+  Question: What specific fear, blind spot, or false conclusion prevents Pace from treating this as evidence of intrusion?  
+  Signs with: “fails to investigate in a way that contradicts his established exactness”
+- **B2** (gemini-4-neon, characterization; ch 34, 38, 42): Twice in five chapters, the plot forces Pace—established across both volumes as a hyper-observant mathematical prodigy and master woodworker—to explain away glaring evidence of Randi's tampering with implausible rationalizations.  
+  Evidence: After Randi forged and deleted a text from Pace's phone in Vol 1 Ch 26 ("The way that dress hugs your tits makes me wish I was a dress."), Vee quotes it back in Ch 34 ("The way this dress hugs my tits" ... "does it still make you wish you were a dress?"). In Ch 38, Pace recognizes "He had never said any such thing to her" and "Vee did not say tits; it was not her word, it was nowhere in her", inspects his clean text thread, yet never asks Vee about it or suspects Randi—explaining it away as Vee being "in costume." In Ch 42, right after Randi stays unusually long in his bathroom, raids his bedroom drawer for Vee's panties, and breaks down sobbing, Pace sees Vee's bathroom drawer "stood out from the cabinet an inch" and blames seasonal settling ("The house was old and shifted each autumn as the cold came into it").  
+  Question: How can you preserve the suspense of Randi's secret actions without making Pace willfully oblivious to clues a far less perceptive man would catch immediately?  
+  Signs with: “explain away glaring evidence of Randi's tampering with implausible rationalizations”
+
+### C5. After Pace realizes in Ch 52 that his silence comes from fear, he starts to say the words in Ch 54 but never finishes, even later when nothing is stopping him, so his arc is left without payoff.
+*2 editors name this (B gemini-4-neon, D claude-opus-5-5) · severity major/moderate · chapters 49, 52, 53, 54 · votes: B1–D3 same/part-of (D3 narrower)*
+
+- **B1** (gemini-4-neon, opening-ending; ch 49, 52, 53, 54): The volume's climax aborts Pace's earned breakthrough with a contrived interruption and leaves his subsequent silence over pancakes unmotivated, muddling the ending into a cozy status-quo reset.  
+  Evidence: In Ch 49, Vee walks out when Pace refuses to name what they are ("Words are cheap," he said. "Believe what I do."). In Ch 52, Pace realizes "He had hurt her because he was afraid of how much she could hurt him" and sobs over losing her. Yet in Ch 54, when Vee arrives and Pace begins "Vee, I l—", she interrupts him by opening her coat, and later at the kitchen table—kneeling beside her chair with his voice cracking—he says only "I'm sorry... I never meant to hurt you... I missed you so much" and never finishes what he already started saying at the door. The closing lines ("there was no room in her for wanting anything he hadn't given... She had gotten what she came for") frame Vee's Ch 53 surrender ("I'd rather have him without a name. Without my pride.") as warm relief rather than either an answered question or the costly "walking into fire" the jacket promises.  
+  Question: Once Pace has already crossed his internal threshold in Ch 52 and begun saying the words at the door in Ch 54, what could plausibly stop him from finishing the sentence at the kitchen table—and should this ending feel like romantic comfort or like a tragic concession?  
+  Signs with: “leaves his subsequent silence over pancakes unmotivated”
+- **D3** (claude-opus-5-5, characterization; ch 52, 54): Pace's central change, recognizing that his silence is fear, is stated in Chapter 52, attempted once in Chapter 54, and then left unfinished when nothing is stopping him.  
+  Evidence: Chapter 52: "He had hurt her because he was afraid of how much she could hurt him." Chapter 54: "Vee, I l—" (she cuts him off). Later, on his knee: "I'm sorry," he said. "I never meant to hurt you."  
+  Question: Why doesn't he try again over the pancakes? If he reads her interruption as a refusal, or the fear comes back, can the page show it?  
+  Signs with: “then left unfinished when nothing is stopping him”
+
+  Related, not counted:
+  - **A2** (gpt-5.6-sol; ch 53-54): Randi’s compromised advice controls the form of Vee’s climactic choice so strongly that Vee’s agency risks feeling displaced. *Matchers vs B1: related/related; D3: related/related*
+  - **A7** (gpt-5.6-sol; ch 53-54): The erotic reunion occupies more space than the emotional consequences of Vee accepting the relationship without a name. *Matchers vs B1: related/part-of (A7 narrower); D3: different/related*
+  - **B5** (gemini-4-neon; ch 45, 46, 49, 52): Pace's Ch 52 epiphany explains his inability to name his relationship with Vee exclusively through his past loss of Daphne, ignoring the present-tense reality that he is still secretly involved with Randi. *Matchers vs D3: related/different*
+  - **C2** (muse-wonder; ch 49-54): Vee's final choice to return without a name is acted decisively but is not supported by any new knowledge or concession that would distinguish choice from capitulation. *Matchers vs B1: related/part-of (C2 narrower); D3: related/related*
+  - **C3** (muse-wonder; ch 50-54): Pace's reason for withholding “I love you” is revealed after the rupture and only outside Vee's hearing, so the emotional payoff bypasses the relationship it should transform. *Matchers vs B1: related/part-of (C3 narrower); D3: related/part-of (D3 narrower)*
+  - **C12** (muse-wonder; ch 54): The finale satisfies the volume's erotic reunion but leaves its most active forward hooks — Brooke's demand, Randi's initiated kiss, and Pace's interrupted declaration — competing rather than converging. *Matchers vs B1: related/related; D3: related/different*
+
+### C6. Randi's key decision to break off with Pace is never dramatized on the page, so the reader only learns of it afterward.
+*2 editors name this (A gpt-5.6-sol, B gemini-4-neon) · severity moderate · chapters 29, 38, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54 · votes: A5–B4 part-of (A5 narrower)/part-of (A5 narrower)*
+
+- **A5** (gpt-5.6-sol, characterization; ch 42, 52): Randi’s withdrawal from Pace is a principal-character decision whose decisive moment occurs offstage.  
+  Evidence: Chapter 42 ends their last encounter with Randi crying over Vee’s green panties and calling it “hormones.” Chapter 52 reports the consequence retrospectively: “Six weeks of that told him what the morning had not.”  
+  Question: Does Randi need one brief scene or beat in which she actively decides not to call or return?  
+  Signs with: “Randi’s withdrawal from Pace is a principal-character decision whose decisive moment occurs offstage.”
+- **B4** (gemini-4-neon, threads; ch 29, 38, 42–54): The central series premise—Pace and Randi as secret lovers conspiring over Vee—goes completely dormant for the final twelve chapters of Volume 2, and Randi's pivotal November 17 rupture with Pace is never shown from her point of view.  
+  Evidence: Across all twenty-eight chapters of Volume 2, Pace and Randi share only two on-page scenes (Ch 29 and Ch 42; an expected visit in Ch 38 happens off-page). After Randi finds Vee's green panties and cries in Ch 42 ("I'm fine. It's hormones."), she disappears from Pace's life for eight weeks (Ch 43–54). Because Ch 42 stays in Pace's bewildered POV and Ch 50 (Randi's next POV, six weeks later in Gstaad) never mentions the panties, the bathroom drawer, or why she stopped calling Pace, the emotional logic of their two-month silence remains a blank spot.  
+  Question: What exactly broke for Randi on the morning of November 17, and shouldn't the reader see her interior reaction to that discovery—or a direct collision between Pace and Randi—before Volume 2 closes?  
+  Signs with: “Randi's pivotal November 17 rupture with Pace is never shown from her point of view”
+
+  Related, not counted:
+  - **B7** (gemini-4-neon; ch 27–54): Point of view tilts heavily toward Vee in Volume 2 (roughly 80% of the volume), starving Randi's and Pace's arcs and flattening the three-sided tension that distinguished Volume 1. *Matchers vs A5: related/part-of (A5 narrower)*
+  - **C5** (muse-wonder; ch 53-54): Brooke's ultimatum, the sharpest external threat to the Randi-Vee intimacy, is introduced in the penultimate chapter and receives no behavioral answer before the volume ends. *Matchers vs A5: related/different; B4: related/related*
+  - **C8** (muse-wonder; ch 38, 42, 52): Pace's point-of-view chapters increasingly explain and eroticize the plan while giving him no new decision, which risks making him a spectator to Randi's escalation. *Matchers vs B4: different/related*
+  - **C12** (muse-wonder; ch 54): The finale satisfies the volume's erotic reunion but leaves its most active forward hooks — Brooke's demand, Randi's initiated kiss, and Pace's interrupted declaration — competing rather than converging. *Matchers vs B4: different/related*
+
+### C7. Cassie is set up as the voice that pushes back on Randi but is sidelined later in the volume, so that pushback disappears.
+*2 editors name this (C muse-wonder, D claude-opus-5-5) · severity moderate/minor · chapters 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54 · votes: C6–D8 same/same*
+
+- **C6** (muse-wonder, secondary-cast; ch 32-54): Cassie is established as Vee's independent witness and then reduced to a foil, weakening the pressure against Randi's version of events.  
+  Evidence: Chapter 32 gives Cassie the direct challenge and a full fight; Chapters 33-47 mostly use her to save seats, register glow, or ask what Pace is, and Chapter 54 reduces her response to the reunion outfit to an eyebrow and return to her book.  
+  Question: What does Cassie want for herself in this volume, and what action can she take that Vee must answer?  
+  Signs with: “reduced to a foil, weakening the pressure against Randi's version of events”
+- **D8** (claude-opus-5-5, secondary-cast; ch 32-33, 45-54): Cassie, the one voice warning Vee about Randi, fades out just as Randi's influence peaks.  
+  Evidence: Chapter 32: "She'll use you. I've known girls like her." After Chapter 45 Cassie is asleep (48), gone home (49, 53), or reduced to "Hmm" (54).  
+  Question: Should Cassie touch the Chapter 53 coat plan, or Vee's return in Chapter 54, before the volume ends?  
+  Signs with: “fades out just as Randi's influence peaks”
 
 ## Strengths named by two or more editors
 
-- **CS1. Everyday physical objects and domestic details convey the characters' feelings, so the emotion does not need to be stated outright.** *(3 editors name this)*  
-  - **AS4** (muse-wonder): Domestic details carry emotional exposition more effectively than declarations.
-  - **BS7** (claude-opus-5-5): Objects answer emotional questions without any dialogue.
-  - **DS5** (gemini-4-neon): Recurring physical objects and routines externalize interior shifts with remarkable restraint.
-- **CS2. Vee's sexual self-discovery around spanking builds in deliberate stages, each driven by her own growing agency and choice.** *(2 editors name this)*  
-  - **AS2** (muse-wonder): Vee's discovery of her response to spanking is carefully escalated from accident to denial, wager, experiment and confession.
-  - **BS4** (claude-opus-5-5): Vee's sexual growth moves step by step through her own consent.
-  - *Proposed, did not sign: DS3*
-- **CS3. The book's attention to money and class, especially the contrast between Randi's suspect wealth and Vee's modest life, gives the story weight beyond the romance itself.** *(2 editors name this)*  
-  - **AS5** (muse-wonder): The volume broadens its moral field beyond the erotic triangle.
-  - **DS6** (gemini-4-neon): The series's attention to class and money gives the romance and erotica a grounded social realism that deepens the triangle's stakes.
-- **CS4. Randi's developed inner life turns her into a full central character whose stakes feel earned.** *(2 editors name this)*  
-  - **BS2** (claude-opus-5-5): Randi becomes a full principal with an earned interior.
-  - **DS2** (gemini-4-neon): Randi's interiority turns a potential manipulator into a haunting, tragic protagonist whose stakes feel authentically earned.
+- **CS1. The dance lesson's leading-and-following sets up the book's central treatment of trust and control, which the rest of the story develops.** *(2 editors name this)*  
+  - **AS1** (gpt-5.6-sol): The volume converts the dance’s question of following into a sustained argument about trust, control, and naming.
+  - **CS1** (muse-wonder): The dance lesson embodies the book's central grammar of leading, yielding, and trust before any character can articulate it.
+- **CS2. The repeated Randi-Vee kisses build gradually until Vee reverses the pattern and initiates the kiss herself.** *(2 editors name this)*  
+  - **AS2** (gpt-5.6-sol): The repeated Randi-Vee encounters escalate cleanly from confession to mutual erotic initiative.
+  - **DS4** (claude-opus-5-5): The goodbye kiss escalates slowly and is finally turned around, with Vee kissing first.
+  - *Proposed, did not sign: CS3*
+- **CS3. The ending settles the volume's central question and, in the same stroke, sets up fresh costs and pressures that carry into what comes next.** *(2 editors name this)*  
+  - **AS6** (gpt-5.6-sol): The ending answers the volume question while opening more dangerous series questions.
+  - **DS6** (claude-opus-5-5): The volume question is answered by Vee's choice, and the cost is set right next to it in Brooke's ultimatum.
+- **CS4. Randi's point-of-view chapters turn a seeming schemer into a deeply vulnerable, exposed character.** *(2 editors name this)*  
+  - **BS1** (gemini-4-neon): Randi's POV sections are the volume's sharpest dramatic triumph, transforming a potential mean-girl schemer into a fiercely conflicted, vulnerable protagonist trapped by the life she built.
+  - **DS3** (claude-opus-5-5): Randi's inner chapters turn the schemer into the most exposed person in the book.
+- **CS5. Sheri works well as a blunt outsider who tells Pace truths the central characters cannot.** *(2 editors name this)*  
+  - **BS4** (gemini-4-neon): Sheri is an outstanding secondary-cast addition who gives Pace a blunt, unimpressed peer capable of telling him truths neither Vee nor Randi can.
+  - **DS5** (claude-opus-5-5): Sheri is a valuable truth-teller outside the triangle.
+  - *Proposed, did not sign: AS4*
 
 ## Drag votes (chapter map)
 
 | ch | A | B | C | D | votes |
 |---|---|---|---|---|---|
-| 27 | some | none | none | none | 1 |
-| 28 | some | none | some | none | **2** |
-| 29 | some | some | some | none | **3** |
-| 30 | none | none | none | none | 0 |
-| 31 | some | none | some | some | **3** |
-| 32 | some | none | none | none | 1 |
-| 33 | none | none | some | none | 1 |
-| 34 | some | none | none | some | **2** |
-| 35 | heavy | none | some | none | **2** |
-| 36 | some | some | some | some | **4** |
-| 37 | some | some | heavy | some | **4** |
-| 38 | none | none | some | some | **2** |
-| 39 | heavy | some | some | some | **4** |
-| 40 | some | some | none | none | **2** |
-| 41 | some | some | some | none | **3** |
-| 42 | none | some | some | some | **3** |
-| 43 | some | some | some | heavy | **4** |
-| 44 | none | some | none | none | 1 |
-| 45 | some | some | none | none | **2** |
-| 46 | some | heavy | none | none | **2** |
-| 47 | none | none | none | none | 0 |
-| 48 | some | some | some | none | **3** |
-| 49 | some | heavy | none | none | **2** |
-| 50 | some | some | some | none | **3** |
-| 51 | none | none | none | none | 0 |
-| 52 | none | some | some | some | **3** |
+| 27 | some | none | — | none | 1 |
+| 28 | none | none | — | some | 1 |
+| 29 | some | none | — | some | **2** |
+| 30 | none | none | — | none | 0 |
+| 31 | none | none | — | some | 1 |
+| 32 | none | none | — | none | 0 |
+| 33 | some | none | — | some | **2** |
+| 34 | some | none | — | some | **2** |
+| 35 | some | some | — | heavy | **3** |
+| 36 | none | none | — | none | 0 |
+| 37 | some | some | — | some | **3** |
+| 38 | some | heavy | — | some | **3** |
+| 39 | none | some | — | none | 1 |
+| 40 | some | none | — | some | **2** |
+| 41 | some | none | — | none | 1 |
+| 42 | some | none | — | none | 1 |
+| 43 | none | none | — | none | 0 |
+| 44 | some | heavy | — | some | **3** |
+| 45 | none | none | — | none | 0 |
+| 46 | none | none | — | some | 1 |
+| 47 | some | some | — | some | **3** |
+| 48 | none | none | — | none | 0 |
+| 49 | none | none | — | none | 0 |
+| 50 | heavy | none | — | none | 1 |
+| 51 | some | none | — | some | **2** |
+| 52 | some | none | — | some | **2** |
+| 53 | none | none | — | none | 0 |
+| 54 | none | none | — | none | 0 |
 
 ## Matching log
 
-*14 pairs counted, 11 candidate pairs (one matcher said same, or both said part-of the same way), 11 groups put to sign-off.*
+*17 pairs counted, 14 candidate pairs (one matcher said same, or both said part-of the same way), 18 groups put to sign-off.*
 
-- Dropped at sign-off (fewer than two editors signed): CS2 DS1 — “The build-up to the couple's breakup is escalated gradually and lands with emotional precision.” — DS1: Its main point is that the whole sequence, including Pace's aftermath in ch 50, is the series' peak; Vee's need for the word is just one thread in it.
-- merge sign-off round 1 (groups A2 B4 C2; A2 C2 D6, sharing A2): union A2 B4 C2 D6 not merged — “The scenes where Vee confesses sexual experiences to Randi keep repeating the same structure without escalating, so some could be compressed or differentiated.” — B4: Its main complaint is two different formulas (Randi relaying Vee to Pace in bed, and the brunch anecdote), not Vee's confessions failing to escalate.
+- Dropped at sign-off (fewer than two editors signed): B13 D12 — “The brunches are presented as a Saturday ritual, but the chapter dates put some of them on Sundays.” — D12: quote not found verbatim in its claim/evidence: "The jacket's \"Every Saturday\" doesn't match the text, where some brunches fall on Sundays."
+- Dropped at sign-off (fewer than two editors signed): A3 C7 — “Scenes in which sexual events are retold to Randi over brunch repeat the same shape too often, so each one surprises less.” — A3: Its main complaint is the broader three-beat cycle (sex with Pace, then domestic care, then disclosure) across many chapters; the Randi disclosure is only one beat of that cycle.
+- Dropped at sign-off (fewer than two editors signed): A7 C2 — “The ending does not develop what it means for Vee to accept the relationship without a name.” — C2: Its point is that Vee's decision lacks a cause (no new knowledge or concession), not that the aftermath gives too little room to the consequences.
+- Dropped at sign-off (fewer than two editors signed): AS4 BS3 — “Supporting characters act as honest outside relationships that challenge the leads instead of just serving the plot.” — BS3: Covers only Vee's friends as a realistic social world and mirror for her, one case of AS4's point about every principal.
+- Dropped at sign-off (fewer than two editors signed): BS5 CS2 — “The book's sex scenes are woven into character development and do not read as standalone set pieces.” — CS2: Its point is narrower: how the spanking thread in Ch 30-33 develops naturally, which is only one example in BS5's broader claim about the erotica.
+- alternate clique A3 B6 D4 not kept: D4 is the same editor's less central finding than D1 in A3 B6 D1
+- merge sign-off round 1 (groups A1 B3 D1; A3 B6 D1; A3 C1 D1, sharing D1): union A1 A3 B3 B6 C1 D1 not merged — “Across the middle chapters, the volume's central question of what Vee is to Pace goes dormant and only returns near the end, so the middle does not build toward it.” — A3: Its main complaint is repetitive scene cycles, not the dormant volume question.; B6: Its main complaint is two scene templates repeating, not the dormant volume question.; C1: Its main complaint is retellings that stall momentum; the dormant naming question is only an aside in its evidence.
+- merge sign-off round 1: groups A3 B6 D1; A3 C1 D1 (sharing A3) merged — every member of A3 B6 C1 D1 signs “Across the middle chapters (roughly 30–44), the same pattern of an erotic encounter followed by telling someone about it repeats, so the story stops escalating and flattens out.”

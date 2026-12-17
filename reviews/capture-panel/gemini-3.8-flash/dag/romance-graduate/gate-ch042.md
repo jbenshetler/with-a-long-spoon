@@ -1,20 +1,18 @@
-*capture-dag-v3-grounded · gate ch042 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha 0883218b861a · dated · memory grounded: facts ck-ch040@consensus (audited, 9 non-fact sentence(s) dropped, 4 trimmed) + raw ch041..ch041 · history ch001..ch041 · ledger no seed 771aa085283f · 2026-12-16*
+*capture-dag-v3-grounded · gate ch042 · gemini-3.8-flash · romance-graduate · prompt-sha f302bdd10d12 · prose-sha a5355d7e4b92 · dated · memory grounded: facts ck-ch040@consensus (audited, 9 non-fact sentence(s) dropped, 4 trimmed) + raw ch041..ch041 · history ch001..ch041 · ledger no seed 771aa085283f · 2026-12-17*
 
 REACTION
 
-I feel like I just watched someone casually walk past a bomb with a lit match and blame the heat on the furnace.
+I am sitting here with my hand over my mouth, utterly frozen. That was an absolute masterclass in psychological horror disguised as suffocating erotica.
 
-First of all: four times. *Four times.* The sheer physical velocity of their dynamic on the couch—the psychological voyeurism escalating until Randi is confessing every single millimeter of that Saturday curb kiss—was breathtakingly hot and completely unhinged. The way Randi rationalizes her own desperate, starving attraction to Vee as "work" for the threesome: *"It's not a treat, it's work... Somebody has to get her used to my mouth."* The absolute audacity of that lie! And Pace just gently cutting right through her defenses from behind her: *"You don't have to do it for me."* Watching that line break her clean in half was astonishing. She’s hiding behind his fantasy because admitting she’s in love with Vee herself is too terrifying to speak out loud.
+First of all, the couch. The absolute, perverse genius of Randi sitting there narrating Vee’s Monday morning—picturing Vee in class, hair wet, still carrying him inside her, blushing down into her notebook—and using that voyeurism to get Pace hard enough for a fourth round. But then the conversation shifts, and the cracks in the armor become chasms. Pace gently asking if Vee is happy, holding the line on consent, and Randi snapping back with that razor-wire defensiveness: *"I'm doing the work."* She is trying so desperately to convince herself that she's just a field operative laying groundwork for a threesome, that kissing Vee until Vee's lipstick blurs is just a tactical chore, when every single cell in her body is screaming with ravenous, terrified queer longing. And Pace's quiet, devastating response—*"You don't have to do it for me"*—shattered her completely. It called her bluff. It stripped away the intellectual, swinging-couple pretext and left her staring right at her own all-consuming desire.
 
-And then Tuesday morning happens.
+And then morning comes.
 
-God. My stomach is still in knots. Randi wakes up, walks into that bathroom, and what does she find? The top drawer. She opens it, sees Vee’s foundation, Vee’s pins, Vee’s life actively claiming permanent real estate in Pace’s pristine, hyper-controlled world. And then she goes to his bedroom, opens his second drawer, digs past his undershirts, and finds the green satin panties.
+The bathroom. That quiet stretch after the tap. Randi didn't just go in there to brush her teeth; she opened the drawer. She saw that Vee has moved in. She saw the cosmetics, the pins, the physical proof of domestic displacement right in the top drawer. And what does she do? She goes to the second drawer down, digs under his shirts, and finds the green satin panties.
 
-The sheer emotional violence of what she did next! She didn't scream. She didn't confront him. She used Vee’s underwear as an erotic weapon, dragged him back to bed, and rode him like an exorcism with Vee’s silk pinned directly against his chest. And then she collapsed and sobbed into his neck. That wasn't just physical release—that was absolute, grieving despair. Randi realizing she has never given him anything to keep, realizing she has built an architecture where she is the mistress of secrets while Vee is becoming the wife in the woods.
+That morning sex scene made my blood run cold. Coming back down that hall in his oversized shirt, clutching Vee’s lace in a white-knuckled fist, shoving him onto his back and refusing to let him touch her—she wasn't making love to him. She was having an emotional breakdown on top of his ribs. Riding him with that stolen satin pressed between their chests, pinning his hand away, coming with that thin, unrecognizable sound, and then weeping into his neck... my god. It was an act of raw, desperate territorial panic and furious grief. She feels herself being replaced, she feels herself falling uncontrollably in love with both of them, and she has nowhere to put the agony except back into his body.
 
-And Pace—oh, Pace. The tragic, arrogant blindness of this man! He sees her crying, he knows where she found the green satin, and what does he do? He remembers Daphne. He tells himself that pushing pushed Daphne away, so he backs off and lets Randi lie to his face with "hormones." And worse—at the very end, he sees Vee's bathroom drawer standing open an inch. Randi obviously went through it! And this brilliant mathematician, this genius of error-correcting codes, looks at an opened drawer and tells himself: *The house is old. It shifts in the autumn.*
-
-I want to scream. The house isn't shifting because of the cold, Peter. The house is about to collapse on your head.
+And Pace—blind, brilliant, compartmentalizing Pace. He chalks it up to "hormones" because he's terrified of making the same mistake he made with Daphne, actively rationalizing the warning signs away. And that final beat! Seeing Vee's top drawer hanging open by an inch and telling himself *the house shifts in the autumn.* The sheer psychological denial! The foundation is cracking, the walls are buckling, and he's talking about wood settlement.
 
 GATE 42 — Four
 DECISION: CONTINUE
@@ -23,10 +21,11 @@ NEXT: 10
 HEAT: 3
 ROMANCE: 2
 ALMOST-STOPPED: none
-WHY: The couch scene dissecting the goodbye kiss was suffocatingly hot, but Randi finding Vee's panties and weeping on Pace's chest after riding him took the psychological devastation to an entirely new level. Pace writing off the opened bathroom drawer as the house shifting in the cold is tragic dramatic irony at its absolute peak.
+WHY: The sheer psychological brilliance of Randi weaponizing Vee's green panties to ride Pace through an absolute emotional breakdown was breathtakingly intense. Pace rationalizing away the open top drawer while Randi unravels from sheer grief and longing ratchets the dramatic stakes straight through the roof.
 
 LEDGER
-+ LOVE: Randi's raw, broken grief on Pace's chest after using the green panties, shattering her polished sorority armor
-+ FEAR: Randi went through Vee's top bathroom drawer and now knows Vee has essentially moved in
-~ F1.3 DEEPENED: Pace writing off Randi's opened drawer as the house "shifting in the autumn" proves his hyper-rationality makes him blind to the emotional catastrophe right in front of him
-~ F11.1 DEEPENED: Randi finding Vee's underwear and weeping after manic, wordless sex proves her emotional containment has completely shattered
++ FEAR: Randi's emotional breakdown over Vee's drawer and panties will push her to do something entirely reckless to force the endgame
++ LOVE: Pace catching Randi's rationalization and gently telling her she doesn't have to kiss Vee for him
+~ [F1.3] DEEPENED: Pace rationalizing away Randi's tears as "hormones" and Vee's open drawer as the house shifting proves his fear of repeating Daphne's exit makes him blind to disaster
+~ [F6.2] DEEPENED: Randi insisting her obsession with kissing Vee is just "doing the work" for the threesome shows her voyeuristic rationalization has completely collapsed
+~ [F11.1] DEEPENED: Randi hunting through his bedroom drawers, finding Vee's green panties, and riding him with them against his chest shows her territorial panic is spiraling into open mania

@@ -1,226 +1,195 @@
-*structural-diagnose-v1 · vol1-2 · model claude-opus-5-5 · chapters 27-52 · bundle 14aacba08098 · prompt b8d4e6a8108e · quotes verified 56/61 · 2026-12-14*
+*structural-diagnose-v1 · vol1-2 · model claude-opus-5-5 · chapters 27-54 · bundle 00387ff58548 · prompt b8d4e6a8108e · quotes verified 42/44 · 2026-12-17*
 
 LETTER
 
 Dear Helen,
 
-A Warm Reception does what a second volume has to do. It deepens the dramatic irony that drives the series, it turns Randi into a third principal with real interior weight, and it closes on a hook strong enough to carry a reader into Book Three. Most of what follows is about proportion and about one climactic choice. I am not asking you to rethink the engine.
+Book Two works. It's warmer and more dangerous than Book One, and in its last third it does what a second volume has to do: the series gets heavier, and the reader closes the book needing the third. The notes below are about making the middle earn that ending as well as the ending earns itself.
 
-**The volume question.** Chapter 27 raises it in its last movement: "She'd thought she was special. She was just next." Across the volume that sharpens into the question the jacket makes its headline: what is Vee to Pace, and will he say it? The book commits to it hard. Chapters 44, 45 and 47 each put it to Pace directly. Chapter 50 then gives Pace the volume's most important turn: "He had hurt her because he was afraid of how much she could hurt him." The reader leaves Chapter 50 knowing he loves her and knowing his silence is cowardice. That is a promise, and the climax has to answer it.
+**The volume question.** This volume asks: what is Vee to Pace, and if he won't name it, can she live without a name? It comes up in Chapter 27, where Vee decides "She'd thought she was special. She was just next." The jacket asks it too. The volume answers it with a choice, which is the right way to answer it. In Chapter 53 Vee decides "I'd rather have him without a name. Without my pride." In Chapter 54 she acts on it at his door. Some things here can't be undone: Vee kisses Randi, Brooke tells Randi "You need to choose," and Pace understands what his silence has cost. The volume stands on its own and sets up the next one.
 
-In Chapter 52, Pace begins "Vee, I l—" and Vee cuts him off. I see the design, and much of it is very good. Randi's coaching ("Words are the whole war") sends Vee in to answer with her body. A woman who loves Vee herself has steered her away from the word. The reader knows what was interrupted and Vee does not. Those are real pleasures.
+**1. The middle plateau.** Chapters 30 to 44 mostly do one job. There's an encounter that pushes Vee's appetite a step further, then a meal, then a retelling. The steps are real: the swat, the bet, the costume, the photograph. But the volume's actual question goes quiet for most of that stretch. In Chapter 37 Vee says it outright: she can "live clear inside the everything-he-did and not go hungry for the saying." The question doesn't come back until Meg's doorway in Chapter 41 and the porch in Chapter 45. After that the volume moves fast: Chapters 45, 46, 48 and 49 tighten hard. I'd like the hunger for the word to be felt earlier and more often, even underneath the sex scenes, so the rupture in Chapter 49 doesn't seem to come out of a calm stretch.
 
-The problem is what follows. Pace spends the rest of the night alone with her. He kneels, apologises, says "I missed you so much", and never finishes the sentence. The interruption is a device on the doorstep, but the silence afterwards is his choice. The page gives no reason for him to make it after Chapter 50, and his central change is never acted on. Vee's own answer ("tonight there was no room in her for wanting anything he hadn't given") is a choice. It is also a postponement, and it leans on "tonight". As written, the volume answers "will they come back to each other" and dodges "will he say it."
+**2. Events told twice, or four times.** Showing what Vee confides and then showing it travel is your engine, and it's good. But the Rusty Nail fight is shown in 27, told to Randi in 28, relayed to Pace in 29, and confessed in 30. The bet in Chapter 33 is retold beat by beat at brunch in 35. Each retelling should earn its place by changing something, as Chapter 29 does when Randi bends the story for Pace. Some retellings also contradict what we saw: the glass of water in Chapter 28 and Randi's "She cried" in Chapter 29. Decide whether those are characters slanting the story or slips. Readers will check.
 
-You have two good options. One is to let him say it, so the irreversible change happens on the page. The other is to make his not-saying a visible second choice: a beat where he has the word, she is asleep or sated, and he swallows it again, so that the fear wins in plain sight and costs him. Either keeps the series question open. Only one of them is honest about Chapter 50.
+**3. Pace's change stops one sentence short.** Chapter 52 gives Pace the volume's key self-knowledge: "He had hurt her because he was afraid of how much she could hurt him." In Chapter 54 he gets as far as "Vee, I l—" and Vee cuts him off. That works. But later, on his knee, with nothing in his way, he says only "I'm sorry... I never meant to hurt you." A reader who has just read Chapter 52 will wonder why. If the reason is that he took her interruption as a refusal, or that the old fear came back, give us one beat that shows it. Otherwise the change you dramatized looks undone.
 
-**Proportion in the run-up.** Chapters 44 to 47 do one job four times. Vee lies awake with the unspoken word, rehearses it, says something adjacent, and gets an answer that isn't the word. Each chapter has fine moments: the crackers sentence, the Chili's scene, Pace's arms folding in 47. Together they stall exactly where the volume should be speeding up. Chapter 46 in particular repeats the end of 45, and Chapter 49 repeats 46 almost shot for shot: the cold room, the phone, the thumb over "the little field." Cut or merge one of 45 and 46, and let 49 carry something 46 didn't.
+**4. Smaller structural issues.**
+- The semester project (Chapter 36) is built up and then dropped after its big reveal in Chapter 43. We never see it presented or graded, and Cassie never learns anything from it.
+- In Chapter 46, Pace's trouble with loud rooms arrives with no setup, and it sits awkwardly next to how easy he was at the loud Rusty Nail.
+- Vee nearly touches herself in a bathroom twice, in Chapters 31 and 35. It's nearly the same scene both times.
+- Cassie, the one voice warning Vee about Randi, disappears after Chapter 45 except for a single "Hmm."
 
-**Repeated scene shapes.** Two patterns now carry most of the book. The first is the Randi-and-Pace bed scene in which she feeds him details about Vee mid-act (29, 41, plus the long chain in Book One). The second is the brunch, where Randi opens with an anecdote, draws Vee out, Vee gets flustered, and the goodbye kiss runs longer (35, 39, and the variants in 28 and 31). Chapter 41 earns its version through the green underwear and Randi's crying. Chapter 29 mostly re-runs Book One. The brunches escalate nicely, through the bathroom in 35 and the photograph in 39, but the opening anecdote has become a tic. Similarly, three meals in V2 are written around the same idea, that Vee can now taste each flavour on its own (39, 43, and the contrast in 45). The food-as-love motif needs one new idea in this volume, not a restatement.
-
-**A continuity problem in the reconciliation.** In Chapter 45, Pace's explanation for the bad night out is that "places like it — they're too loud." He is a years-long Thursday regular at the Rusty Nail, which Chapter 27 introduces as "loud and warm". The Chili's scene and its making-up both rest on that explanation, so a reader who remembers the Rusty Nail will stop trusting it. Distinguish the two places, by music versus overlapping noise or dancing versus conversation, or move the trait.
-
-**Threads.**
-- Randi stops visiting Pace after the morning in Chapter 41, and we learn it only in a line of Chapter 50. That withdrawal is one of the volume's biggest relationship events, and it happens entirely off the page.
-- The PPP project arrives with weight: 25% of the grade, Cassie's laid-off father, Randi's family name. It pays off in one superb beat and is then simply dropped. We never see the write-up, the grade, or Cassie learning the truth.
-- Mallory and Sloane's "the ginger" are introduced with care in Chapter 39 and never reappear.
-- Most pressing: Vee kisses Randi in Chapter 51 "until the thing in her chest had somewhere to go," and in Chapter 52 she does not think about it once. One flicker is owed.
-
-**Protect these.** The dramatic irony that works backwards: the dress text Randi sent in Book One coming back to Vee and to Pace, puzzled, in 34 and 37. Randi's interior life in 39, 41, 48 and 51. The New Year's Eve run of three chapters from three points of view. Vee's consent-led steps into her own appetites. Brooke's slow tightening into an ultimatum. And the quiet secondary cast, Cassie above all.
+**What to protect.**
+- Information travelling: the confessions that reach Pace, and the forged text from Book One. It comes back in Vee's own mouth in Chapter 34, and in Chapter 38 Pace can't work out where she got it.
+- The New Year's Eve triptych in Chapters 50 to 52: one night from three rooms, with the same two texts seen from both ends.
+- Randi's inner life. She changes from schemer into the most exposed person in the book. The line "He was the only one she had ever been naked with" is a keystone.
+- The goodbye kiss as a running ritual. It gets a little longer each time, until Vee is the one who kisses first under the composites.
+- Sheri as the one person who tells Pace the truth plainly: "Then not saying it matters more to you than having her."
 
 Warmly,
 Your editor
 
 CHAPTER MAP
-27 | Dance lesson, jealousy, the fight at the Rusty Nail; seeds "just next" | DRAG: none
-28 | Randi coaches the repair; the shoes, her desire glimpsed | DRAG: none
-29 | Pace waits; Randi relays Vee in bed; the ride with Sheri | DRAG: some
-30 | Apology, the height reversal, the spanking discovered in the kitchen | DRAG: none
-31 | Practice room: Vee confesses, Randi's spanking story, the walkout | DRAG: none
-32 | Cassie warns her off Randi; rupture, then repair by the window | DRAG: none
-33 | The bet; Vee admits her appetite through her body | DRAG: none
-34 | Two "costumes"; the dress text echoes back | DRAG: none
-35 | Brunch escalates to the bathroom; Randi's "Sticky fingers?" | DRAG: none
-36 | Vee tells Pace about Randi's kiss; love unspoken; the drawer; the pool | DRAG: some
-37 | Pace learns of the kiss and decides to be present for Vee's first time with a woman | DRAG: some
-38 | The photo; "I don't go back"; the drawer given to Vee | DRAG: none
-39 | "Hungry out loud" brunch; Randi's point of view: Sloane, Mallory, "Damn him" | DRAG: some
-40 | Movie night; Meg names the "boyfriend" wound | DRAG: some
-41 | Randi tells Pace about the kisses; the green underwear and her crying | DRAG: some
-42 | Stats project; Randi's father exposed by the data (dated out of order) | DRAG: some
-43 | Return after Vee's self-imposed break; pizza; the shirt to re-scent | DRAG: some
-44 | Cassie asks "what is he"; the crackers sentence lands short | DRAG: some
-45 | "Is this what we are now?"; Chili's; uneasy forgiveness | DRAG: some
-46 | Finals cancellation; sleepless night with the shirt | DRAG: heavy
-47 | Confrontation: "Believe what I do"; Vee walks out | DRAG: none
-48 | Randi in Gstaad: the perfect man, the hollow night, love for Vee admitted | DRAG: some
-49 | Vee's New Year's Eve: invented rival, nothing from Pace | DRAG: heavy
-50 | Pace: Sheri's verdict, whiskey, Daphne, the reckoning | DRAG: some
-51 | Vee falls apart at Randi's; the coat plan; Vee kisses Randi; Brooke's ultimatum | DRAG: none
-52 | The coat; Pace's interrupted "I l—"; reconciliation | DRAG: some
+27 | Rusty Nail jealousy fight; asks the volume question (is she special or next?) | DRAG: none
+28 | Vee confesses to Randi; Randi coaches her and dresses her; the intimacy deepens | DRAG: some
+29 | Pace POV: Randi relays Vee's morning during sex; bike ride with Sheri | DRAG: some
+30 | Apology at Pace's door; the kitchen swat uncovers a new appetite | DRAG: none
+31 | Practice room: swat confessed, Randi's "mouse" story, bathroom near-miss | DRAG: some
+32 | Cassie confronts Vee about Randi; Vee's high-school reckoning | DRAG: none
+33 | Vee chooses Cassie for wings; spanking bet and payment | DRAG: some
+34 | Halloween: the dress walk and nude reveal; the forged text comes back | DRAG: some
+35 | Brunch retells the bet; Randi's Radford story; second bathroom near-miss | DRAG: heavy
+36 | Semester project set up; Cassie's thesis against Randi's | DRAG: none
+37 | Sex-and-food montage; Vee privately admits love; Cassie asks; pool | DRAG: some
+38 | Pace POV gym chapter; he resolves to be present for Vee's first woman | DRAG: some
+39 | The photograph; "I don't go back"; Pace gives Vee the drawer | DRAG: none
+40 | "Hungry out loud" brunch; photo shared; Randi POV: Brooke, Sloane, longing | DRAG: some
+41 | Titanic night with Meg and Kayla; the "boyfriend" wound surfaces | DRAG: none
+42 | Pace and Randi's "tell me" night; Randi finds the green panties and cries | DRAG: none
+43 | Project outlier exposes Randi's father; Vee keeps the secret | DRAG: none
+44 | Reunion after the study break; the shirt-wearing request | DRAG: some
+45 | Thanksgiving debrief; the cracker/meal sentence and Pace's deflection | DRAG: none
+46 | Public-outing fight at Chili's; she forgives him, uneasily | DRAG: some
+47 | Mall reindeer day with Randi; the kiss grows | DRAG: some
+48 | Vee cancels the weekend; sleepless night with the shirt | DRAG: none
+49 | Rupture: "Words are cheap" | DRAG: none
+50 | Randi POV in Gstaad; John; she admits she loves Vee | DRAG: none
+51 | Vee's New Year's Eve in Ohio; jealousy of an imagined rival | DRAG: some
+52 | Pace with Sheri; hangover; Daphne and the fear behind his silence | DRAG: some
+53 | Vee returns; Randi's coat plan; Vee kisses Randi; Brooke's ultimatum | DRAG: none
+54 | The coat at the door; reunion; pancakes; the declaration cut off | DRAG: none
 
 FINDINGS
 FINDING 1
-CATEGORY: opening-ending
-CHAPTERS: 50, 52
-SEVERITY: major
-CLAIM: The climax withholds the word through an interruption, and Pace's Chapter 50 change is never carried into a choice he makes on the page.
-EVIDENCE: Ch 50: "He had hurt her because he was afraid of how much she could hurt him." Ch 52: "Vee, I l—" / "She did not let him finish." Afterwards he says only "I'm sorry," he said. "I never meant to hurt you." Vee closes the volume with "tonight there was no room in her for wanting anything he hadn't given."
-QUESTION: After the doorstep, why doesn't Pace say it? If the silence is fear winning again, can the page show him choose it?
+CATEGORY: pacing
+CHAPTERS: 30-44
+SEVERITY: moderate
+CLAIM: For about fifteen chapters the volume repeats one cycle (escalating encounter, meal, confession), and the volume question about the name goes dormant.
+EVIDENCE: Encounter plus meal: Chapters 30, 33, 34, 37, 39 and 44. Confession to Randi: Chapters 31, 35 and 40. Vee states the dormancy in Chapter 37: "she could live clear inside the everything-he-did and not go hungry for the saying." The name question doesn't come back with force until Chapters 41 and 45.
+QUESTION: Can the hunger for the word press, even faintly, inside the November sex chapters, so the plateau builds toward Chapter 49 instead of waiting for it?
 
 FINDING 2
 CATEGORY: repetition
-CHAPTERS: 44–47, 49
+CHAPTERS: 27-30, 33, 35
 SEVERITY: moderate
-CLAIM: Four consecutive chapters run the same unanswered-word cycle, and Chapter 49 re-stages Chapter 46.
-EVIDENCE: Ch 44 Cassie: "So what is he?"; Ch 45: "Is this what we are now?"; Ch 47: "Pace," she said. "What are we doing?" Ch 46: "She held her thumb over the little field where the words would go"; Ch 49: "and got as far as the little field and held her thumb over it."
-QUESTION: Which of 45 and 46 could be merged, and what does 49 give us that 46 doesn't?
+CLAIM: Key events are shown and then retold at length, and some retellings contradict what was shown without telling the reader whether that's intended.
+EVIDENCE: Chapter 27: "Does your *service* include getting the girls home safe from here, too?" Chapter 28, retold: "whether his *services* ended at the door, or carried on inside." Chapter 28 adds "She set a glass of water in front of me like I was the last drunk of the night," which doesn't happen in Chapter 27. Chapter 29: Randi tells Pace "She was a wreck. She cried." Chapter 28 shows no crying. Chapter 35 retells the Chapter 33 bet step by step.
+QUESTION: Are these discrepancies characters slanting the story (Randi especially), and if so, can one of them be made visibly deliberate?
 
 FINDING 3
 CATEGORY: characterization
-CHAPTERS: 27, 45, 50
+CHAPTERS: 52, 54
 SEVERITY: moderate
-CLAIM: Pace's explanation that loud places overwhelm him contradicts his years as a regular in a loud dance hall.
-EVIDENCE: Ch 27: "The Rusty Nail was loud and warm when they walked in"; "Did he tell you he's been coming Thursdays longer than most of us?" Ch 45: "places like it — they're too loud."
-QUESTION: What makes Chili's unbearable to him when the Rusty Nail isn't?
+CLAIM: Pace's central change, recognizing that his silence is fear, is stated in Chapter 52, attempted once in Chapter 54, and then left unfinished when nothing is stopping him.
+EVIDENCE: Chapter 52: "He had hurt her because he was afraid of how much she could hurt him." Chapter 54: "Vee, I l—" (she cuts him off). Later, on his knee: "I'm sorry," he said. "I never meant to hurt you."
+QUESTION: Why doesn't he try again over the pancakes? If he reads her interruption as a refusal, or the fear comes back, can the page show it?
 
 FINDING 4
 CATEGORY: repetition
-CHAPTERS: 29, 35, 39, 41
+CHAPTERS: 31, 35
 SEVERITY: moderate
-CLAIM: The Randi-relays-Vee bed scene and the anecdote-then-extraction brunch have hardened into formula; 29 in particular repeats Book One.
-EVIDENCE: Ch 29: "I had her standing in my room this morning," she said. "In her bra." Ch 41: "I kiss her," Randi said. Ch 35 and Ch 39 both open with a story about Randi's own date before turning to Vee.
-QUESTION: What does each recurrence change that the previous one didn't?
+CLAIM: Twice, Vee gets aroused by Randi's story, goes to a bathroom, nearly touches herself, stops, and comes back to find something unsettling. It's essentially the same scene.
+EVIDENCE: Chapter 31: "Her hand knew the way. It moved before she did. She caught it and put it flat against her own knee and held it there." Chapter 35: "She stopped. She held there with herself barely breached and the peak one unfair inch off."
+QUESTION: Should one of these go, or be pushed further, so that the Chapter 35 version clearly escalates past Chapter 31?
 
 FINDING 5
 CATEGORY: threads
-CHAPTERS: 41, 50
+CHAPTERS: 36, 43
 SEVERITY: moderate
-CLAIM: Randi's six-week withdrawal from Pace, a major shift, happens off the page and is reported only after the fact.
-EVIDENCE: Ch 50: "He had not seen her since the November morning she came down his hall with Vee's green in her hand. She had not come out since, and she had not called." There is no Randi scene of the decision.
-QUESTION: Where does Randi choose to stop going, and should the reader see it?
+CLAIM: The semester project is set up with real stakes and then disappears after its big reveal, with no presentation, no grade, and no reckoning for Cassie.
+EVIDENCE: Chapter 36: "It was worth twenty-five percent, he said." Cassie's thesis and her laid-off father are set against Randi's. After Chapter 43 the project is never mentioned again, and finals in Chapter 48 pass without it.
+QUESTION: How did the presentation go, and did Cassie see the record or not?
 
 FINDING 6
 CATEGORY: characterization
-CHAPTERS: 51, 52
+CHAPTERS: 27, 46
 SEVERITY: moderate
-CLAIM: Vee initiates a long kiss with Randi, and the next chapter, told in her point of view, never registers it.
-EVIDENCE: Ch 51: "kissed her best friend until the thing in her chest had somewhere to go." Ch 52 covers an evening, a night and a Sunday without a thought of it.
-QUESTION: Is that silence denial? If so, can the reader see her avoiding the thought?
+CLAIM: Pace's trouble hearing in loud rooms is introduced in Chapter 46 with no setup, and it conflicts with how comfortable he was in the loud bar in Chapter 27.
+EVIDENCE: Chapter 46: "In a room like that I listen as hard as I know how and I still can't hear you." Chapter 27: "The Rusty Nail was loud and warm when they walked in," and later "He came back with two longnecks, loose and easy, still up from the floor."
+QUESTION: What makes the dance hall bearable and Chili's not, and can that be seeded earlier?
 
 FINDING 7
-CATEGORY: threads
-CHAPTERS: 42, 48, 49
+CATEGORY: pov
+CHAPTERS: 52
 SEVERITY: moderate
-CLAIM: The stats project is set up with weight and then abandoned once it reveals Randi's father.
-EVIDENCE: Ch 42: "It was worth twenty-five percent"; "My dad got laid off in 2020." After "the point went back to being one among a hundred thousand", there is no write-up, no grade and no Cassie reaction. The only later echoes are "eating her revulsion" (Ch 48) and "she knew whose money it was" (Ch 49).
-QUESTION: Does the project end anywhere, and does Cassie ever learn the truth?
+CLAIM: The volume's key internal revelation is delivered as summary that explains the character, and it repeats Daphne material from Book One.
+EVIDENCE: "He had taught himself that the words were the difference." The surrounding passage summarizes Daphne's history, which Book One covers in Chapters 1 and 24.
+QUESTION: Could this land through one dramatized memory instead of an explanatory summary?
 
 FINDING 8
 CATEGORY: secondary-cast
-CHAPTERS: 39
-SEVERITY: moderate
-CLAIM: Mallory and Sloane's grudge are introduced in detail and then dropped, which makes the second half of Chapter 39 feel like a digression.
-EVIDENCE: Ch 39: "Mallory had waited for her."; "Are you still hanging out with the ginger?" Neither returns.
-QUESTION: Is Mallory meant for later? If not, could Sloane's jab work without her?
+CHAPTERS: 32-33, 45-54
+SEVERITY: minor
+CLAIM: Cassie, the one voice warning Vee about Randi, fades out just as Randi's influence peaks.
+EVIDENCE: Chapter 32: "She'll use you. I've known girls like her." After Chapter 45 Cassie is asleep (48), gone home (49, 53), or reduced to "Hmm" (54).
+QUESTION: Should Cassie touch the Chapter 53 coat plan, or Vee's return in Chapter 54, before the volume ends?
 
 FINDING 9
-CATEGORY: time
-CHAPTERS: 41–42
+CATEGORY: secondary-cast
+CHAPTERS: 40
 SEVERITY: minor
-CLAIM: Chapter 42 opens on a date two weeks earlier than the chapter before it, without any framing as a flashback.
-EVIDENCE: Ch 41 "*Monday, November 16 – Tuesday, November 17*", then Ch 42 "*Monday, November 2*".
-QUESTION: Should the November 2 scene move, or be framed as memory?
+CLAIM: Mallory gets a scene of real weight, including her worry about being cut and Randi's mentoring, and then never appears again.
+EVIDENCE: Chapter 40: "Mallory had waited for her." She doesn't appear again in Book Two.
+QUESTION: Is Mallory being kept for later, or could Sloane or Kinsey carry this scene?
 
 FINDING 10
 CATEGORY: other
-CHAPTERS: 32, 42
+CHAPTERS: 43
 SEVERITY: minor
-CLAIM: Chapter 42's settled trio contradicts the Cassie–Randi distance set up in Chapter 32.
-EVIDENCE: Ch 32: "You've never said ten words to her." Ch 42: "They'd been a three since September".
-QUESTION: Which version is true?
+CLAIM: Randi is shocked by a label she supposedly wrote herself.
+EVIDENCE: "four letters, her own shorthand — and the tag on this one read MIRA."
+QUESTION: Were the tags generated automatically from company names?
 
 FINDING 11
-CATEGORY: other
-CHAPTERS: 39, 41
+CATEGORY: time
+CHAPTERS: 53
 SEVERITY: minor
-CLAIM: Randi's account of who pays at brunch ignores Vee paying for both of them two days earlier.
-EVIDENCE: Ch 39: "When the folders came Vee took both". Ch 41: "She pays her own and tips too much and never says one word about the number."
-QUESTION: Is Randi deliberately leaving this out? If so, can the page signal it?
+CLAIM: An all-night flight from Ohio to Roanoke isn't plausible for that route.
+EVIDENCE: "The cabin had been dark for hours and the drone had gotten down into her bones" and "They came down into Roanoke a little after six."
+QUESTION: Is there a connection or a delay that accounts for the hours in the air?
 
 FINDING 12
-CATEGORY: repetition
-CHAPTERS: 27, 39, 40, 43, 52
+CATEGORY: other
+CHAPTERS: 35, 40
 SEVERITY: minor
-CLAIM: Several beats recur almost word for word: the shirt washed until it smells of nothing, the taste of every flavour on its own, and the patrol car interrupting (which also echoes Book One, Ch 10).
-EVIDENCE: Ch 27: "run it through the machine"; Ch 40: "She just washed it."; Ch 43: "I had to wash it." Ch 39: "I can taste every single thing in it. Separately."; Ch 43: "every flavor laid out separately".
-QUESTION: Can each motif appear once per volume?
-
-FINDING 13
-CATEGORY: secondary-cast
-CHAPTERS: 27, 29, 50
-SEVERITY: minor
-CLAIM: The blonde who starts the volume's first fight is never identified, and Sheri's presence that night leaves her identity ambiguous.
-EVIDENCE: Ch 27: "a blonde come off the end of the rail". Ch 50, Sheri: "bleached pale"; "I got maybe four seconds of her at the bar".
-QUESTION: Is Sheri the blonde? If not, should the reader be able to tell?
-
-FINDING 14
-CATEGORY: pacing
-CHAPTERS: 52
-SEVERITY: minor
-CLAIM: The run-up to the door (mirror, Kayla, the drive, the patrol car) delays the climax with three versions of one beat: Vee wound up and denied.
-EVIDENCE: Ch 52 sets up the doorstep with the mirror ("she stopped"), Kayla's laundry talk, and the patrol car ("caught").
-QUESTION: Which single obstacle carries the most?
-
-FINDING 15
-CATEGORY: world
-CHAPTERS: 43, 46
-SEVERITY: minor
-CLAIM: Vee's academic stakes, grades slipping and finals, are stated but never shown.
-EVIDENCE: Ch 43 summarises the decision to cut back on nights at Pace's; Ch 46 skips the finals themselves.
-QUESTION: Should one scene show what the nights at Pace's cost her academically?
+CLAIM: The jacket's "Every Saturday" doesn't match the text, where some brunches fall on Sundays.
+EVIDENCE: Jacket: "Every Saturday she brings all of it to Randi." Chapter 35 is dated "Sunday, November 1."
+QUESTION: Should the jacket copy or the chapter dates change?
 
 STRENGTHS
 STRENGTH 1
-CHAPTERS: 34, 37 (from Book One, Ch 26)
-CLAIM: Dramatic irony pays off across volumes.
-EVIDENCE: Ch 34: "does it still make you wish you were a dress?" Ch 37: Pace "could not find where she had got it". Both pay off Randi's secret text and deletions in Book One.
+CHAPTERS: 29, 34, 38, 42
+CLAIM: The dramatic irony of what Vee confides travelling to others is the series' engine, and objects carry it well.
+EVIDENCE: The forged text comes back through Vee in Chapter 34: "does it still make you wish you were a dress?" In Chapter 38 Pace notes that "Vee did not say *tits*; it was not her word." The green panties from Book One come back in Chapter 42: "Its edges dangled from her clenched hand."
 
 STRENGTH 2
-CHAPTERS: 39, 41, 48, 51
-CLAIM: Randi becomes a full principal with an earned interior.
-EVIDENCE: Ch 39 ends "Damn him."; Ch 41, the green underwear and the crying; Ch 48, "She was not brave enough to lose her."
+CHAPTERS: 50-52
+CLAIM: New Year's Eve told from three rooms is the volume's best structural move.
+EVIDENCE: The same two texts appear in Chapters 50 and 51, "you ANGEL 😇 it's honestly a fairytale out here," and Chapter 52 shows the third, isolated corner of the triangle.
 
 STRENGTH 3
-CHAPTERS: 48–50
-CLAIM: The New Year's Eve triptych sets three lonelinesses side by side.
-EVIDENCE: Randi's "fairytale" text and Vee's reply in 48 and 49, followed by Pace's whiskey and Daphne in 50.
+CHAPTERS: 40, 50, 53
+CLAIM: Randi's inner chapters turn the schemer into the most exposed person in the book.
+EVIDENCE: Chapter 40: "He was the only one she had ever been naked with." Chapter 50: "Vee was her gorgeous."
 
 STRENGTH 4
-CHAPTERS: 30, 33, 34
-CLAIM: Vee's sexual growth moves step by step through her own consent.
-EVIDENCE: Ch 33: "Either you admit you lost, or we find out." / "We find out."
+CHAPTERS: 35, 40, 47, 53
+CLAIM: The goodbye kiss escalates slowly and is finally turned around, with Vee kissing first.
+EVIDENCE: Chapter 53: "fifty years of sisters went on looking to the left while Vee kissed her best friend."
 
 STRENGTH 5
-CHAPTERS: 28, 39, 51
-CLAIM: Brooke escalates from social pressure to an explicit ultimatum, giving the series a concrete stake.
-EVIDENCE: Ch 51: "You need to choose."
+CHAPTERS: 29, 52
+CLAIM: Sheri is a valuable truth-teller outside the triangle.
+EVIDENCE: Chapter 52: "Then not saying it matters more to you than having her."
 
 STRENGTH 6
-CHAPTERS: 32, 44, 52
-CLAIM: Cassie is drawn economically and earns every appearance.
-EVIDENCE: Ch 32: "Two inches. The cold came in under it". Ch 52: "Hmm," she said, and went back to her book.
-
-STRENGTH 7
-CHAPTERS: 36, 38
-CLAIM: Objects answer emotional questions without any dialogue.
-EVIDENCE: Vee's worry about her clutter on the counter in Ch 36 is answered by the cleared drawer in Ch 38: "He'd gone and made her a place instead."
+CHAPTERS: 49, 53-54
+CLAIM: The volume question is answered by Vee's choice, and the cost is set right next to it in Brooke's ultimatum.
+EVIDENCE: Chapter 53: "I'd rather have him without a name. Without my pride." Brooke: "You need to choose."
 
 
 ## Unverified quotes
 
-- “ and Vee cuts him off. I see the design, and much of it is very good. Randi's coaching (”
-- “. As written, the volume answers ”
-- “ and dodges ”
-- “), Kayla's laundry talk, and the patrol car (”
-- “; Ch 41, the green underwear and the crying; Ch 48, ”
+- “ and Vee cuts him off. That works. But later, on his knee, with nothing in his way, he says only ”
+- “ (she cuts him off). Later, on his knee: ”

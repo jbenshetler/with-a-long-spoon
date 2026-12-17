@@ -1,72 +1,86 @@
 #chunk F ABCD
-A1 B1 same | Both say the ending has Vee accept the relationship without the word, and the book neither earns that choice nor has her truly own it.
-A1 C2 same | Both say the Ch52 doorstep, where Vee cuts off "Vee, I l—", sidesteps the volume's question instead of answering it, and her limited contentment goes unexamined.
-A1 D1 same | Both say the climax presents the unsaid word as settled when it was only cut off and put aside.
-C2 D1 same | Both: Pace's Ch50 resolve stops after one syllable, he never tries again over the apology, and the reader is not made to feel what Vee gives up.
-B1 C2 related | Same climax, but B1 says Vee's change of heart isn't earned; C2 says Pace drops the word and Vee's compromise carries no weight.
-B1 D1 related | Same climax, but B1 says Vee's change of heart isn't earned; D1 says Pace drops the word and the ending reads as full satisfaction.
-A6 B1 related | Both are about Vee's return, but A6 says Randi scripts it; B1 says Vee's change of mind isn't earned.
-A6 C3 related | Both look at Randi sending Vee back in Ch51: A6 says it takes away Vee's agency, C3 says Randi's own reason for doing it is missing.
-A2 B2 same | Both say the middle chapters keep re-proving Pace's devotion and the couple's happiness through sex, food and keepsake scenes, so the naming conflict stalls.
-A2 D2 same | Both say the run of contented weekend chapters before Ch44 stalls the naming question.
-B2 D2 same | Both say the middle repeats the sex-and-care scenes and delays pressure on the naming conflict.
-A2 C4 part-of A2<C4 | A2's repeated weekend chapters are one of the two scene patterns C4 names; C4 adds the bathroom-retreat loop.
-D2 C4 part-of D2<C4 | D2's run of contented chapters is C4's weekend pattern; C4 also covers the Vee-Randi bathroom loop.
-B2 C4 same | Both say the middle repeats the weekend sex-and-care pattern and the brunch confession that turns to arousal.
-A3 C4 part-of A3<C4 | A3's repeated confession-and-flight shape is C4's second pattern; C4 also covers the weekend pattern.
-A3 B2 part-of A3<B2 | B2's repeated material includes the brunch confessions that turn to arousal, which is all of A3's complaint.
-A3 D3 part-of A3<D3 | A3's confession, arousal and bathroom-flight loop is D3's first repeated shape; D3 adds Randi describing Vee to Pace during sex.
-D3 C4 related | They overlap only on the bathroom-retreat loop; D3's second pattern (Randi describing Vee to Pace during sex) and C4's weekend pattern don't match.
-D3 B2 related | Both complain about repeated scene shapes in the middle, but they pick partly different shapes.
-A5 B5 same | Both say the Cassie rift from Ch32 is never repaired or renegotiated before she goes back to hearing Vee's confidences.
-A5 D11 related | Both mention Cassie asking "Do you love him?", but A5's complaint is her abandoned grievance and D11's is the question being repeated by three friends.
-A5 D5 related | Both are about Cassie and Randi; D5 is about Ch42's friendly trio contradicting Cassie's hostility, not about the friendship going unrepaired.
-B5 D5 related | Both are about Cassie and Randi; D5 is about Ch42's friendly trio contradicting Cassie's hostility, not about the friendship going unrepaired.
-A4 D10 same | Both say the PPP fraud project is opened with stakes and then dropped without consequence for the characters.
-A4 C5 part-of A4<C5 | C5 includes the fraud reveal sitting isolated and not changing Vee's choices, and adds the out-of-order chronology.
-D10 C5 part-of D10<C5 | C5 includes the dropped project, and adds the out-of-order chronology.
-B4 C5 part-of B4<C5 | B4's November 2 flashback complaint is C5's first half; C5 adds that the revelation sits isolated from the plot.
-B4 D5 part-of B4<D5 | B4's out-of-order Ch42 is part of D5, which adds the Cassie contradiction.
-C5 D5 related | They share the Ch42 date-order complaint, but C5 adds the isolated reveal and D5 adds the Cassie contradiction.
-A4 B4 related | Same Ch42 project; A4 says the reveal is dropped, B4 says the scenes are out of order.
-B4 D10 related | Same Ch42 project; B4 is about the out-of-order dates, D10 about the project being dropped.
-A4 D5 related | Same Ch42 chapter; the dropped reveal and the out-of-order dates/Cassie contradiction are separate problems.
-B3 C6 same | Both say Daphne's backstory explains Pace's refusal only in Ch50, with no earlier setup.
-B3 D7 same | Both say the Daphne explanation arrives late, with no earlier seed.
-C6 D7 same | Both say Daphne arrives late as compressed summary without setup, and both ask for a trace in an earlier Pace chapter.
-A8 B6 same | Both say the three Ch48-50 chapters go over the same post-rupture night and delay the reunion.
-A7 D14 related | Both are about Pace's Ch37; A7 says his chapters are about the threesome and not the word, D14 says the gym sequence is too long.
-A10 C8 related | Both say a world is thin and tie it to who he is "out there", but A10 means the couple's public life and C8 means Pace's academic life.
-A9 B7 related | Same Ch45 Chili's aftermath; A9 says Vee's forgiveness costs her nothing, B7 says Pace's overload isn't set up earlier.
-C1 D4 same | Both say the "wish I was a dress" text exists in Vee's thread in Ch34 but Pace's same thread in Ch37 says he never sent it.
-D6 C1 related | Same induction-dress material in Ch34/37; D6 says the induction is offstage and the timeline unclear, not the text contradiction.
-D6 D4 related | Same editor — ignore.
+A1 C4 same | Both say the ch 27–30 conflict resolves early and the missing-name question doesn't drive the story until about ch 41–45, and both ask for it to be planted earlier.
+A1 D7 related | Same middle stretch; D7 complains that nothing Vee values is at risk, not about when the governing question is planted.
+A1 B1 related | Both cover the stretch before ch 45; B1 is about chapters restating contentment, A1 about the late central question.
+A2 B1 same | Both say ch 37–44 repeat the sex/cooking/contentment cycle without change and should be compressed.
+A2 D1 part-of A2<D1 | A2's repeated weekend cycle is one half of D1's cycle, which also includes the brunch confessions.
+B1 D1 part-of B1<D1 | B1's repeated weekends at Pace's are one strand of D1's broader weekend-plus-brunch cycle.
+A2 C4 related | Same middle plateau; C4 is about the central question being activated late, A2 about repetitive cycles.
+A2 C6 related | They overlap on ch 44 repeating the ch 37/39 template, but C6 is about recycled scene blueprints more broadly.
+A2 D7 related | Same stretch; D7 is about absent stakes, A2 about repetition.
+B1 C4 related | Both describe a plateau before ch 45, but B1 asks for compression and C4 asks for earlier seeding.
+B1 D7 related | Same plateau; D7 is about nothing being at risk, B1 about restated contentment.
+B1 C6 related | Both note ch 44 echoing earlier meal-and-sex chapters, but they frame different problems.
+C4 D7 same | Both say relational stakes stay inactive in the middle until Vee's ch 45 speech and should be activated earlier.
+C4 D1 related | Same middle third; D1 is about a repeated cycle, C4 about the late central question.
+A3 B6 part-of A3<B6 | A3's confession-arousal-retreat pattern is one of the two recurring shapes B6 names.
+A3 C6 part-of A3<C6 | The ch 31/35 confession-and-bathroom pattern is one of the several recycled blueprints C6 lists.
+A3 D6 same | Both say Vee's confession scenes with Randi follow a fixed ritual and ask for one to break pattern.
+A3 D1 related | D1 includes the brunch confessions, but as part of a pacing cycle rather than a scene-shape repeat.
+A3 D2 related | Same confession scenes; D2 is about events being retold, A3 about the scenes sharing one shape.
+A3 B11 related | Both involve Vee's arousal around Randi; B11 is about her explaining it away, A3 about the scene pattern.
+B6 C6 related | They overlap on the ch 31/35 bathroom pattern, but each includes repeats the other doesn't.
+B6 D6 related | They overlap on the confession scenes; B6 adds Randi narrating Vee to Pace, D6 adds absolution and the kiss.
+B6 D2 related | Both involve Randi retelling Vee to Pace in ch 42; D2 is about recap, B6 about repeated scene shape.
+C6 D6 related | They overlap on the brunch/confession repeats, but each covers different additional material.
+C6 D1 related | Both are about middle-chapter repetition, cut differently.
+A4 C2 related | Both are about Pace's self-deception over concealment, but about different contradictions (consent vs. naming).
+A4 B4 related | Both are about Pace's ethics contradicting how the book presents him, but they cite different acts.
+B4 C2 related | Both say Pace's claimed honesty is undercut by hiding things, but they cite different instances.
+A4 D8 related | Both look at Pace's ch 38 interior: A4 at his concealment, D8 at fantasy delaying his decisions.
+C2 D8 related | Both treat ch 52's imagined three-person domesticity, but C2 is about hypocrisy and D8 about inaction.
+C2 D3 related | Both are about Pace's ch 52 reckoning; D3 is about Vee never learning it, C2 about Daphne being presented as the full explanation.
+A5 D9 related | Ch 50 is part of D9's three-night stall; A5 is about that chapter's internal length.
+A5 B3 related | Both are about ch 50; B3 wants it to carry Randi's withdrawal from Pace, not to be compressed.
+A5 C3 related | Both are about ch 50; C3 wants Randi's reckoning added there.
+C12 D9 related | Ch 51's replayed texts are part of the New Year's replay; C12 targets repetition inside one chapter.
+B10 C12 related | Both are about ch 51 going back over material already covered; B10 is about sleepless nights repeating interior work.
+A7 B7 part-of A7<B7 | The unfinished academic project is part of B7, which also covers Randi's compressed reaction.
+A7 C7 part-of A7<C7 | The unfinished project is part of C7, which also covers the missing link to ch 50.
+B7 C7 same | Both say the PPP project is dropped and Randi's ch 50 revulsion isn't tied to the fraud discovery.
+A7 D4 related | Same discovery thread; D4 is about the moral consequences of the discovery, A7 about the academic completion.
+B7 D4 related | They overlap on the dropped discovery, but D4 focuses on Vee's silence having no cost.
+C7 D4 related | Same MIRANDA thread; C7 is about integration with ch 50 and coursework, D4 about Vee's consequences.
+B2 C1 same | Both flag the "makes me wish I was a dress" text that ch 38 says Pace never sent.
+B3 C3 same | Both say Randi's six-week withdrawal after ch 42 is never shown from her side and ch 50 ignores it.
+B5 C5 same | Both say Pace's interrupted "Vee, I l—" is never retried when he kneels in the kitchen.
+B5 D3 related | Same ch 54 interruption; D3 is about Vee choosing without knowing his reasons.
+C5 D3 related | Same ch 54 interruption; D3 is about Vee's uninformed choice, C5 about Pace's inconsistency.
+C10 D3 related | Both are about the Daphne explanation in ch 52; C10 says it's seeded too thinly, D3 says Vee never hears it.
+B9 D5 same | Both say Cassie, set up as the doubter, fades out of the back third, so her pressure goes nowhere.
+B11 C8 same | Both say Vee's repeated dismissal of her arousal at Randi (ch 31, 47, 53) feels mechanical or obtuse and should read as costly self-protection.
+B12 C9 part-of B12<C9 | B12's drifting retellings of the bar fight are a subset of the discrepancies C9 lists across ch 27–29.
 
 #chunk S ABCD
-AS1 BS1 same | Both praise the Chapter 27 dance lesson for turning lead and frame into the structure of the relationship.
-AS1 BS8 related | The dance as governing metaphor is one strand of BS8's wider symbolic system of food, clothing, dance and touch.
-AS1 CS6 related | CS6 cites the same concrete-pad lesson, but praises physical grounding rather than metaphor.
-AS2 BS4 same | Both praise objects (the shirt, the drawer, the scent) carrying relationship meaning without dialogue.
-AS2 DS6 same | Both praise objects such as the shirt and the drawer carrying characterization.
-BS4 DS6 same | Both praise objects and domestic items carrying the story.
-AS2 BS8 related | Objects as characterization overlaps with BS8's symbolic system of material care and visibility.
-BS4 BS8 related | Domestic objects as relationship markers overlaps with the broader symbolic system.
-AS3 BS7 related | Both praise the reframing scenes in Chapters 48–50, but AS3 credits one scene per principal and BS7 a New Year's triptych comparison.
-AS3 CS5 related | Both cite Randi's Chapters 39 and 48 scenes, but CS5 is about her growth and the series hook.
-AS3 DS5 related | Both draw on Pace's Chapter 50 scene, but DS5 praises his grief, not the reframing of the triangle.
-AS5 CS3 same | Both praise the patient escalation over the unsaid word from Chapter 44 to the Chapter 47 confrontation.
-AS5 DS3 same | Both praise the tightly built escalation from Chapter 44 to Chapter 47.
-CS3 DS3 same | Both praise the escalation of the naming crisis through Chapters 44–47.
-BS2 CS1 same | Both praise sustained dramatic irony around the concealed Randi–Pace relationship across Chapters 29, 37 and 41.
-BS2 DS1 same | Both praise withheld knowledge across rotating POVs keeping the reader ahead.
-CS1 DS1 same | Both praise dramatic irony from the rotating perspectives.
-BS2 DS7 related | BS2 notes the thread stays a series question, while DS7 praises the closing hook.
-BS2 CS5 related | Both touch the series hook through Brooke's ultimatum, but CS5 is about Randi's growth.
-BS3 CS2 same | Both praise the sex scenes as integral to character and stakes rather than detachable spectacle.
-BS3 DS2 related | Both cite Chapters 33 and 52, but DS2 praises the arc from body shame to choosing to show herself.
-CS2 DS2 related | CS2 mentions shame being dismantled, but praises sex scenes in general rather than the body-shame arc.
-BS5 DS7 related | Both involve the Chapter 51 kiss, but BS5 praises the gradual build and DS7 the hook.
-BS6 CS4 part-of CS4<BS6 | Cassie as counterweight is one case of BS6's praise for the secondary cast.
-BS7 DS4 part-of DS4<BS7 | DS4's two-chapter New Year's counterpoint (48–49) sits inside BS7's three-chapter triptych (48–50).
-BS7 CS1 related | CS1 cites Vee's New Year's spiral, but as dramatic irony rather than thematic comparison.
-CS5 DS7 related | Both praise the series hook, but CS5 is mainly about Randi's elevation as a character.
+AS1 BS7 part-of AS1<BS7 | AS1 praises the chapter 27 arc alone; BS7 praises the full rupture-and-repair arc across chapters 27–30.
+AS1 BS5 related | Both draw on the chapter 27 dance lesson, but AS1 praises the opening's dramatic rise, while BS5 praises the dancing lead as a measure of character across the volume.
+AS1 DS2 related | Both draw on the chapter 27 dance lesson, but AS1 praises the opening's dramatic arc, while DS2 praises the dance as a physical grammar the erotic scenes reuse.
+AS1 CS6 related | Both draw on the chapter 27 lesson, but AS1 praises the opening's emotional arc, while CS6 praises Vee's non-erotic embodiment.
+AS2 DS4 same | Both praise Vee resolving the central question through her own action in the closing chapters rather than through a declaration.
+AS2 DS1 related | Both cover the chapter 45–49 crackers-and-meal sequence, but DS1 praises it as the turning point, while AS2 praises the whole choice arc through chapter 54.
+AS2 BS6 related | Both praise payoffs in chapter 54, but AS2 is about Vee's choice and BS6 is about her body arc.
+AS3 CS2 same | Both praise sustained dramatic irony across the volume that comes from the reader knowing more than Vee.
+AS3 BS2 part-of BS2<AS3 | BS2 praises the New Year's Eve triptych's crossed irony, which is one instance of the alternating-POV irony AS3 praises.
+BS2 CS2 part-of BS2<CS2 | The triptych irony is one case of the volume-wide dramatic irony CS2 praises.
+BS2 CS4 part-of BS2<CS4 | CS4 praises the final third's escalation and includes the triptych that BS2 praises.
+AS3 CS4 related | Both point to the parallel New Year's Eve chapters, but AS3 praises the POV irony, while CS4 praises the escalation of the final third.
+AS4 CS5 same | Both praise a secondary cast that puts real pressure on the principals, with overlapping examples (Cassie, Meg, Brooke).
+AS4 DS5 part-of DS5<AS4 | Brooke's social-cost warning is one of the secondary-cast examples AS4 praises.
+CS5 DS5 part-of DS5<CS5 | Brooke's ultimatum giving Randi external stakes is one part of CS5's praise for the secondary cast.
+BS3 DS5 part-of DS5<BS3 | BS3 praises Randi's change and also cites Brooke's ultimatum as giving her a real stake; DS5 praises only the ultimatum.
+AS4 BS3 related | Both cite Brooke's ultimatum, but AS4 praises the secondary cast as a whole, while BS3 praises Randi's interiority.
+BS3 DS3 same | Both praise Randi's interiority developing from scheming or self-deception into self-awareness (chapters 40/42, 50, 53).
+BS3 CS4 related | Both note Randi's coldness with John in chapter 50, but CS4's praise is for the escalation of the final third.
+DS3 CS4 related | Both touch on Randi's coldness with John in chapter 50, but DS3 praises her self-awareness, while CS4 praises structural escalation.
+AS5 CS3 part-of CS3<AS5 | The recurring flannel and drawer motifs CS3 praises fall inside AS5's broader praise for objects and rooms carrying relationship meaning.
+AS6 DS1 related | Both cite the crackers-and-meal speech, but AS6 praises the hunger motif, while DS1 praises the speech as the volume's turning point.
+AS7 DS4 part-of DS4<AS7 | DS4 praises the ending answering the volume question by action; AS7 praises that resolution and also the sharpened hook into the next book.
+AS7 CS2 related | Both praise the reader knowing more than Vee, but AS7 is about the ending's hook and CS2 is about irony across the whole volume.
+BS5 DS2 same | Both praise the dancing-lead motif from chapter 27 being carried forward to measure trust and character in later scenes.
+BS6 CS1 related | Both cover the sexual chapters, but BS6 praises Vee's body-hiding-to-offering arc, while CS1 praises explicit scenes advancing psychology in general.
+BS6 CS6 related | Both are about Vee's embodiment, but BS6 praises her erotic arc and CS6 praises her non-erotic physical self.
+BS6 DS4 related | Both cite Vee's doorstep offering in chapter 54, but BS6 praises the body arc, while DS4 praises the volume question being resolved by action.
+CS1 DS2 related | Both are about the erotic scenes, but DS2 praises the dance grammar they reuse, while CS1 praises the psychological shift each one marks.
+CS6 DS2 related | Both use the chapter 27 lesson, but CS6 praises Vee's independent embodiment, while DS2 praises the lead-and-trust grammar.
+CS4 DS1 related | Both cite chapter 45, but CS4 praises escalation across the final third, while DS1 praises that one speech as the turning point.
+AS2 CS4 related | Both cover chapters 45–54, but AS2 praises Vee's choice, while CS4 praises escalation and the triptych.
