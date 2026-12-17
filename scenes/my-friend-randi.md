@@ -64,19 +64,19 @@ Vee made herself go back. He'd gone still. The arms coming up and folding, the v
 
 "I was so stupid," Vee said. "I should have known better than to push him."
 
-"You're smarter than him."
+"You weren't stupid. You were right to ask." Randi didn't let her look away from it. "And you're smarter than him."
 
 Vee laughed, and it came out wet. "He's a genius."
 
 "He's a damn fool." Randi didn't smile. "He lost a special lady."
 
-"He doesn't think I'm that special." It was out before she could stop it. "He never said *I love you*. He never even said I was his girlfriend."
+"He doesn't think I'm that special." It was out before she could stop it. "He never even said he was my boyfriend."
 
 "If I had somebody as funny and sexy and sweet as you," Randi said, "there isn't anything I wouldn't do to keep her." She held Vee's eyes the whole time she said it.
 
 "Then why didn't he call?"
 
-"Because he's proud, and he thinks if he holds still long enough you'll be the one to break." Randi shook her head. "A month of nothing isn't a man who's done with you, honey. That's a boy holding himself still so it won't show how much you got him."
+"Because he's scared, and holding still is all he knows how to do." Randi shook her head. "A month of nothing isn't a man who's done with you, honey. That's a boy holding himself still so it won't show how much you got him."
 
 "Do you think so?" Vee said.
 
@@ -100,15 +100,15 @@ Randi's voice went all warmth. "Of course you did. You were alone and scared for
 
 Vee was crying again, quieter, a different kind.
 
-"So what do you actually want?" Randi said. "Underneath all of it."
+"You deserve more than being kissed well, gorgeous," Randi said. "You deserve to be somebody's girlfriend. You deserve to be told *I love you*."
 
-"I tried that." Vee wiped her face with the heel of her hand. "I asked for what I thought I wanted. No. I demanded it. A place outside his home. A name for the world." Her voice went, and she let it. "I thought I'd cry it out. I've broken up before. A month, I thought. A month would do it." She laughed, and it came out wet. "I won't lie, I've counted every one of the twenty-eight days. It's not even close. I can't miss him like this. I want him back more than anything."
+"I tried that." Vee wiped her face with the heel of her hand. "I asked for what I thought I wanted. No. I demanded it. A place outside his home. A name for the world. It didn't work." Her voice went, and she let it. "I thought I'd cry it out. I've broken up before. A month, I thought. A month would do it." She laughed, and it came out wet. "I won't lie, I've counted every one of the twenty-eight days. It's not even close. I can't miss him like this. I need him. That's what matters. I want him back more than anything."
 
 "You're sure?" Randi wasn't smiling. "Really sure, gorgeous?"
 
 "I've seen what my life is like without him. I can't live that way." It came out steadier than anything she'd said since the plane. "I'd rather have him without a name. Without my pride. I'd rather have him."
 
-"Okay." Randi let out a breath. "Then I know what to do. In his head he won that fight. Let him think it, and you get what you want. Words are the whole war. Don't use them." Her voice dropped, certain, and Vee felt it settle over her like a thing being decided for her and by her at once. "You've got that good long coat." A beat. She stopped there, and let the rest hang in the room, and waited for Vee to find it.
+Randi didn't answer right away. She looked down at their knees, touching on the coverlet, and kept looking. Then she let out a breath. "Okay," she said. "Then I know what to do. Let him have that fight. You don't need to win it to get what you want. Words are the whole war. Don't use them." Her voice dropped, certain, and Vee felt it settle over her like a thing being decided for her and by her at once. "You've got that good long coat." A beat. She stopped there, and let the rest hang in the room, and waited for Vee to find it.
 
 "You mean…?"
 

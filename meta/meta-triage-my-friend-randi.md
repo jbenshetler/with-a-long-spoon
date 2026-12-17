@@ -320,3 +320,20 @@ The "behind" concealment echo (item at :151) drops to two. The advice reframed a
 he sees it: "In his head he won that fight. Let him think it, and you get what you want.
 Words are the whole war. Don't use them." ("Don't get drawn back into a battle you just
 lost" cut; no longer recalled at the door.)
+
+Fourth pass, same day (after the ch53–54 re-read: sol's ALMOST-STOPPED on "In his head
+he won that fight"; argon: "We know Pace does NOT think he won"; ch54 slid back to
+"Randi's script"). Randi makes no claims about Pace's mind the reader knows are false
+from ch52. Author's frame: **Randi on Vee's side, affirms the request was right, praises
+her in lines that read two ways, then helps, a little reluctantly, because Vee deserves
+more.** Now: "You weren't stupid. You were right to ask." Randi didn't let her look away
+from it. "And you're smarter than him." / Vee: "He never even said he was my boyfriend."
+/ "Because he's scared, and holding still is all he knows how to do." / Randi, in place
+of "So what do you actually want? Underneath all of it.": "You deserve more than being
+kissed well, gorgeous… You deserve to be somebody's girlfriend. You deserve to be told
+*I love you*." (Vee says boyfriend; Randi says girlfriend.) / Vee adds "It didn't work."
+and "I need him. That's what matters." / Randi didn't answer right away. She looked down
+at their knees, touching on the coverlet, and kept looking. Then she let out a breath.
+"Okay," she said. "Then I know what to do. Let him have that fight. You don't need to
+win it to get what you want. Words are the whole war. Don't use them."
+Open: "laughed, and it came out wet" now at `:69` and `:105`.
