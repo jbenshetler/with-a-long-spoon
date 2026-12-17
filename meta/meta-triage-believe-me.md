@@ -338,3 +338,9 @@ at Thanksgiving, over the dishes; "Her whole world turned around him now, and sh
 not say what they were." The car is never said: the walkout leaves her nowhere, and Pace
 never knows. `:21` gains "Our last night together." after the protected "That's what I
 thought we'd do" (he means the year; the reader hears ever). `:15–29` otherwise unchanged.
+
+`:9` cut "Somewhere on the highway it had stopped being enough." (author 2026-12-17): the
+narrator's summary of a turn the mother's question and "she could not say what they were"
+already show; it also doubled `:13` "somewhere back on the highway". sonnet, cold read
+2026-12-16: "states her motives twice… the over-explained 'Somewhere on the highway it had
+stopped being enough'". No praise.
