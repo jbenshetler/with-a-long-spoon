@@ -1,5 +1,7 @@
 # Condensed — The Drawer, First Visit (off-page event)
 
+> **Timing moved (author 2026-12-17):** the taking happens on Randi's {{For You}} visit (Mar 3–4), days after she learns at {{Cabin Debrief Brunch}} that Vee has a key — the final charge, after {{Inversion}}. Text below that places it "within days of {{Inversion}}" (mid-to-late February) is superseded in timing; grains follow in Volume Four.
+
 *EVENT · NOT A SCENE · never rendered · ~mid-to-late February, a weekday afternoon · no POV*
 
 What happens (in the docs only, never on the page): Randi takes ~6 scrunchies from the form in **Vee's top drawer** (~38 → ~32) during one of her weekday-afternoon visits. She keeps them.

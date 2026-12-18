@@ -161,7 +161,7 @@ Decided 2026-12-17 (author). Planned and unwritten: {{The Bricklayers Game}}, {{
 
 ### Plan strand (C) — the plan turns on its makers
 
-- **Spine:** {{My Pleasure}} ("She's not the only one in love") → {{Boyfriend}} (Pace's threesome plant; Vee fails the container and lies) → {{Inversion}} (Randi pays the house's price for choosing Vee) → the forged-message reveal: Randi forges a second message the night of {{The Bricklayers Game}}; Vee uses *tits* again with Pace; Randi says *tits* to Pace; he checks his deleted messages (the untitled chapter) → the drawer, off-page (the plan escaping Randi) → {{Grace}} (he gives Vee the key knowing; Randi, who throws the deadbolt, has never had one).
+- **Spine:** {{My Pleasure}} ("She's not the only one in love") → {{Boyfriend}} (Pace's threesome plant; Vee fails the container and lies) → {{Inversion}} (Randi pays the house's price for choosing Vee) → the forged-message reveal: Randi forges a second message the night of {{The Bricklayers Game}}; Vee uses *tits* again with Pace; Randi says *tits* to Pace; he checks his deleted messages (the untitled chapter) → {{Grace}} (he gives Vee the key knowing; Randi, who throws the deadbolt, has never had one).
 - **Randi's forgeries drive Vee across thresholds with Pace** (author 2026-12-17): {{Made-Up}} (she quotes the first in costume), then the Valentine's pearl necklace (she answers the second); her words also set up the Telling in {{Grace}}, which Vee reads as reciprocal play. Randi "produces with words what Pace produces with his body" (`meta-orientation.md:46`), made literal; the ghost in the machine.
 - **Outcome in Vol 3: turned** — the plan now costs the people who made it; Pace knows what Randi did.
 
@@ -173,7 +173,7 @@ Decided 2026-12-17 (author). Planned and unwritten: {{The Bricklayers Game}}, {{
 
 1. **The Pace romance, deepening** (the summary's "tender romance, run on his games of control and her nerve"): {{Back}}, {{Among Friends}}, {{Another Round}} (Sheri), {{Hangover}} ("There isn't anyone else"), {{Still Life}}, {{Safely Held}}, {{Grace}} (the key, "house," not "home"). **Outcome: turned** — the key; the word withheld to Volume Four.
 2. **Brooke and the house:** {{On Her Floor}} → {{Inversion}} → the relay in {{Held Loosely}} ("too loose and sloppy"). **Outcome: turned** — Randi punished for Vee; the pattern settles to one dinner a week. Brooke embodies the institution (Volume 2 note).
-3. **MIRA:** **open** — a new beat where Vee uses or nearly uses it; the author to decide (the proposed beats did not sound like Vee).
+3. **MIRA:** carried to Volume Four's {{Known}} (author 2026-12-17): Vee uses it in a kindness.
 
 ### Barometers and world
 
@@ -187,8 +187,11 @@ To fill after the planned chapters are drafted and the Volume 3 structural run.
 
 - **A (working):** Vee trying to save her friendship with Randi. **Body strand:** tasting herself fully — the whiskey-and-wine chapter; the full self-taste near the end, which sets up peaches in Volume Five.
 - **C (working):** Randi learns Vee has a key to Pace's house → the grains, which put Vee's self-doubt close to the threesome and turn the desire she thought she read in Randi into projection.
+- **The drawer, off-page** (the plan escaping Randi): moved to Randi's {{For You}} visit, after she learns of the key (author 2026-12-17).
+- **Opening run (author 2026-12-17):** {{Cabin Debrief Brunch}} — Vee tells Randi about the key (Randi learns of it) → {{Known}} (Tue Mar 2: Randi drunk, disgusted with her father; Vee's *"I know"* — MIRA used in a kindness; temporarily closer) → {{For You}} (the taking) → {{Claim}} (Grain #1) → {{Postcard}} (Randi's photo answers the key and Vee pulling away, which Randi has felt).
+- **MIRA resolved here** (moved from Volume Three's open list): kindness, never leverage.
 - **Close:** *"Vee, I love you"* (moved from {{Grace}}, author 2026-12-17): it makes Vee feel safe enough to ask him into the threesome in Volume Five.
-- **Needs replanning:** {{Cabin Debrief Brunch}}'s "he said it" opener; consequences written for the word at {{Grace}} (`meta-plan-spring.md`, `meta-arch-eros-ladder.md`).
+- **Needs replanning:** consequences written for the word at {{Grace}} (`meta-plan-spring.md`, `meta-arch-eros-ladder.md`). ({{Cabin Debrief Brunch}}'s opener is now the key.)
 
 ## Volume 5 — *A Hot Meal* — working, to refine
 

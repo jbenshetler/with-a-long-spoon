@@ -1,5 +1,7 @@
 # Notes — The Scrunchie Gaslight
 
+> **Timing moved (author 2026-12-17):** the taking happens on Randi's {{For You}} visit (Mar 3–4), days after she learns at {{Cabin Debrief Brunch}} that Vee has a key — the final charge, after {{Inversion}}. Text below that places it "within days of {{Inversion}}" (mid-to-late February) is superseded in timing; grains follow in Volume Four.
+
 *Development note. The scrunchie sub-thread — the planted-clue mechanism that corrodes Vee's own perception. Decoupled from the dress cluster: the form-plant sits in {{We Find Out}} and the domestic riser in {{Above Him}} (early November), and the grains run in spring. See `meta-plan-chronology.md` (the Grain entries) and `meta-condensed-we-find-out.md` (the form's introduction) / `-above-him.md` / `-randi-takes-scrunchies.md`. To be developed into scenes later.*
 
 ---
