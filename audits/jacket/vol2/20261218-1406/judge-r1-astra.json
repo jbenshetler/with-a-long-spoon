@@ -1,0 +1,139 @@
+{
+  "promise_checks": {
+    "C1": {
+      "kept": ["Vee is a college junior unaware that Randi and Pace are lovers who chose her together.", "Pace offers food, consensual pleasure and tenderness while withholding a relationship name.", "Vee confides her pleasure and frustration to Randi; listening becomes seduction.", "The women's kisses linger; Vee understands the relationship as friendship while Randi falls in love.", "The game becomes real for all three and brings emotional danger."],
+      "qualification": "The fire metaphor implies a hostile reception more strongly than the arc warrants."
+    },
+    "C2": {
+      "kept": ["Pace offers consensual pleasure, meals and a drawer without naming the relationship.", "Vee confides sexual details and frustration to her glamorous best friend.", "Vee does not know Randi and Pace are lovers who chose her.", "Confiding and goodbye kisses deepen the attraction between the women.", "Randi's feelings exceed the game; Pace's fear underlies his silence.", "Vee's demand for a name and the three characters' growing attachment create costs."],
+      "qualification": "The persistent asking describes the conflict, not its final resolution. That is legitimate jacket withholding."
+    },
+    "C3": {
+      "kept": ["Vee falls for the attentive, consensual lover who withholds a relationship name.", "Randi is Vee's glamorous best friend and Pace's concealed lover; the pair chose Vee.", "Vee's choices increase her desire.", "Vee brings pleasure and frustration to brunch; Randi's listening becomes intimate.", "The women's kisses linger while Vee calls it friendship.", "Randi and Pace fall in love; the game becomes real and costly for everyone."],
+      "qualification": "The arc supports unwanted vulnerability, but does not establish that falling in love violated every intention."
+    },
+    "C4": {
+      "kept": ["Randi and Pace secretly chose Vee together.", "Pace offers food, consensual intimacy and tenderness without a relationship name.", "Vee brings desire and frustration to Randi.", "Confession and lingering kisses deepen their intimacy while Vee calls it friendship.", "Randi falls in love; the game becomes real and costly for all three."],
+      "qualification": "The lifelong appetite claim is broader than the supplied volume evidence; the fire metaphor overstates hostility."
+    },
+    "C5": {
+      "kept": ["Randi and Pace are lovers who chose Vee.", "Pace offers attentive, consensual, explicit pleasure without naming the relationship.", "Vee confides in Randi; their kisses and attraction deepen.", "Vee calls it friendship while Randi falls in love.", "All three develop unplanned feelings with emotional costs."],
+      "unkept": ["The game was supposed to bring Vee closer to Pace."],
+      "qualification": "The plan includes Randi's desire from the outset; making her involvement an accidental departure misstates its premise. 'His silence sends her elsewhere' also suggests a replacement-lover plot."
+    },
+    "C6": {
+      "kept": ["Vee loves Pace without knowing he and her glamorous best friend are lovers who chose her.", "Their attention makes Vee feel chosen.", "Pace offers food, consensual pleasure and tenderness without a relationship name.", "Vee brings pleasure, shame and frustration to Randi's brunch table.", "Randi's receptive listening and lingering kisses deepen their intimacy.", "Vee calls Randi her best friend; Randi and Pace love Vee.", "The game has become real and costly for all three."],
+      "qualification": "The silence-to-brunch transition compresses an ongoing pattern into a single apparent cause."
+    },
+    "C7": {
+      "kept": ["Vee's lover offers explicit, patient pleasure, meals and a drawer without a relationship name.", "Vee confides sexual details to Randi, unaware of the lovers' shared plan.", "Randi's listening becomes intimate; Vee anticipates and initiates kisses.", "Randi's desire exceeds the game; Pace falls in love while remaining silent.", "Vee seeks recognition beyond pleasure and tenderness; all three face emotional costs."],
+      "qualification": "Calling the name something tenderness cannot replace approaches an interpretive verdict that the ending complicates."
+    },
+    "C8": {
+      "kept": ["Vee finds a desired lover in Pace, who asks consent and offers explicit pleasure, meals and a drawer.", "Pace withholds a relationship name.", "Vee confides in Randi, whose listening becomes intimate.", "Randi and Pace are concealed lovers who chose Vee together.", "The game becomes real; Randi wants more, and Vee anticipates and reciprocates kisses.", "Pace's love frightens him and sustains his silence.", "Vee acts through her own choices; all three fall in love at a cost."],
+      "qualification": "'Past every rule' invents a more comprehensive rule structure than the supplied arc establishes."
+    },
+    "C9": {
+      "kept": ["Pace offers explicit, patient pleasure, food and a drawer while withholding a relationship name.", "Vee chooses her steps and seeks public recognition.", "Vee confides sexual details to Randi without knowing the lovers chose her together.", "Listening and goodbye kisses deepen the women's attraction.", "Randi's desire exceeds the game; Pace loves Vee.", "Confessions deepen attachment and costs while Vee seeks a declaration."],
+      "qualification": "'More than his silence can hide' risks implying that Vee recognizes what the main conflict leaves uncertain."
+    },
+    "C10": {
+      "kept": ["Vee's glamorous best friend and the young mathematician she desires are secretly lovers who chose her.", "Pace offers warmth, attention and explicit pleasure through Vee's consent.", "His refusal to name the relationship threatens their intimacy.", "Vee brings sexual pleasure and frustration to Randi's brunch table.", "Listening becomes seduction; kisses linger while Vee calls it friendship.", "Randi falls in love; the game becomes real and costly for everyone."],
+      "qualification": "No substantive unsupported event or later-volume payoff."
+    },
+    "C11": {
+      "kept": ["Pace offers explicit, patient pleasure, meals and a drawer without a relationship name.", "Vee acts freely but cannot describe their public relationship.", "Vee confides sexual details to Randi, unaware of the lovers' shared choice.", "Listening and kisses deepen the women's attraction.", "Randi wants more than the game; Pace's fear sustains his silence.", "Confessions deepen all three attachments and their emotional danger."],
+      "qualification": "'Frightened of her' makes Vee sound threatening; the arc specifies fear of emotional vulnerability."
+    },
+    "C12": {
+      "kept": ["Vee's lover offers explicit pleasure, dinners and a drawer without naming the relationship.", "Pace is a young mathematician out of step with campus life who respects Vee's consent.", "Vee confides sexual details to Randi, unaware that Randi and Pace chose her together.", "Randi wants the intimacy for herself; Vee anticipates and initiates kisses.", "Pace loves Vee but fears naming it; the game becomes real and costly."],
+      "unkept": ["each confession goes home with Randi to Pace's bed"],
+      "qualification": "The universal relay contradicts Randi's first lie and her withdrawal from Pace during this volume."
+    }
+  },
+  "ranking": ["C8", "C6", "C10", "C3", "C2", "C7", "C9", "C1", "C11", "C4", "C5", "C12"],
+  "notes": {
+    "C8": {
+      "strength": "Best acquisition copy: explicit pleasure, care and the central emotional lack arrive immediately. Clear introductions, honest kissing, positive agency and one intelligible cost cue serve the intended readers.",
+      "weakness": "The opening inventories benefits, and 'past every rule' overstates the documented game. The plan arrives below the fold.",
+      "revise": "Replace 'past every rule she and Pace agreed on' with wording about Randi wanting more than she expected.",
+      "unkept": []
+    },
+    "C6": {
+      "strength": "Most emotionally coherent and warmth-first. Shame gives Vee interior stakes; all three relationships are immediately legible. The final tightening avoids both catastrophe and a romance guarantee.",
+      "weakness": "Explicitness exists only in the descriptor; the body could sell comparatively mild erotic fiction. 'Chosen' repeats rather than develops the hook.",
+      "revise": "Replace the second sentence with a concrete indication of the explicit pleasure Vee brings to brunch.",
+      "unkept": []
+    },
+    "C10": {
+      "strength": "Strong plan-first hook, explicit pleasure, active consent and the clearest connection between the missing name and damaged tenderness. Sapphic charge stays proportionate.",
+      "weakness": "Vee appears possessively before receiving her college-junior tag. The fire gloss explains the title and adds a second dark beat after the stated costs.",
+      "revise": "Delete the final two sentences and let the sentence about costs close the body.",
+      "unkept": []
+    },
+    "C3": {
+      "strength": "Excellent first-two-sentence orientation. Balanced attention to Vee's conflict and the shared plan; its close sells emotional cost without hostile intent.",
+      "weakness": "Less sexually specific than the leaders. 'Chin on her hands' and 'asks for more' repeat the previous jacket's staging, while the short declarations become schematic.",
+      "revise": "Replace the recycled listening pose with one concrete sexual confidence from this volume.",
+      "unkept": []
+    },
+    "C2": {
+      "strength": "Concrete sexual details, domestic attention and reciprocal kissing provide substantial buying pull. Vee's unmet need organizes the paragraph movement.",
+      "weakness": "The long opening and brunch sentences strain; the ending markets fire more strongly than tenderness. The consent formula repeats the previous jacket nearly verbatim.",
+      "revise": "Replace the fire coda with a single sentence about the cost of feelings becoming real.",
+      "unkept": []
+    },
+    "C7": {
+      "strength": "Immediate explicitness and strong physical evidence of the women's attraction. The final paragraph distinguishes what each person wants.",
+      "weakness": "It names the hidden appetite instead of performing it, delays Pace's identifying tag, and frames the missing name as irreplaceable just before a volume that complicates that judgment.",
+      "revise": "Replace 'the one thing neither pleasure nor tenderness can replace' with the concrete relationship name Vee wants.",
+      "unkept": []
+    },
+    "C9": {
+      "strength": "Specific heat and confiding-as-seduction promise the right experience; the women's kissing is unmistakable without promising a sapphic resolution.",
+      "weakness": "Pace is initially untagged, the opening explains appetite, and the fire ending is heavy-handed. The claim that his silence cannot hide his love blurs Vee's uncertainty.",
+      "revise": "Replace 'Pace loves her more than his silence can hide' with a clear distinction between his love and his refusal to name it.",
+      "unkept": []
+    },
+    "C1": {
+      "strength": "Clean plan disclosure and a warm, readable friendship paragraph. Randi's love and Vee's friendship label create useful dramatic irony.",
+      "weakness": "Pace's relationship to Vee is initially missing. Heat stays generic, the consent wording is recycled, and the fire explanation overwhelms the subtler emotional tightening.",
+      "revise": "Replace the generic pleasure list with a concrete sexual confidence that also reveals Vee's embarrassment or wanting.",
+      "unkept": []
+    },
+    "C11": {
+      "strength": "The sexual details and kissing deliver honest category and attraction signals. Vee's central dissatisfaction remains visible.",
+      "weakness": "More repetitive and syntactically crowded than C2. 'Frightened of her' misdirects the psychology, and the appetite explanation and fire gloss both overinterpret.",
+      "revise": "Change 'more frightened of her than she knows' to identify Pace's fear of loving her.",
+      "unkept": []
+    },
+    "C4": {
+      "strength": "A brisk shared-plan hook and a recognizable series cadence; the emotional triangle remains understandable.",
+      "weakness": "Every principal's required introduction is delayed. Hidden appetite is explained, explicitness is relegated to the descriptor, and cost plus hostile fire doubles the dark signaling.",
+      "revise": "Rewrite the opening two sentences to identify all three principals and Vee's relationship to each immediately.",
+      "unkept": []
+    },
+    "C5": {
+      "strength": "Compact, bodily and explicit; the confession paragraph has momentum and keeps Vee's desire active.",
+      "weakness": "It recasts the shared seduction as a plan primarily for Pace, making Randi's desire look like a deviation. 'Elsewhere' suggests romantic substitution, and fire draws the pitch toward the wrong readership.",
+      "revise": "Rewrite the final paragraph around both lovers having chosen Vee and both developing feelings beyond their expectations.",
+      "unkept": ["The game was supposed to bring Vee closer to Pace."]
+    },
+    "C12": {
+      "strength": "Strong immediate heat, domestic specificity and clear principal introductions. Randi wanting the telling for herself is a useful emotional distinction.",
+      "weakness": "Its central information-sharing promise contradicts this volume's withdrawal and concealment. It sells the previous volume's mechanism as uninterrupted, then repeats 'welcome' before explaining the title.",
+      "revise": "Replace the universal bedtime relay with Randi beginning to keep parts of Vee's confidence for herself.",
+      "unkept": ["each confession goes home with Randi to Pace's bed"]
+    }
+  },
+  "lines": [
+    {
+      "id": "C3",
+      "line": "So she brings all of it to Randi's brunch table: the pleasure, the wanting, the word he won't say."
+    },
+    {
+      "id": "C2",
+      "line": "Randi listens, asks for every detail, and makes confession feel like another form of touch."
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "ranking": ["C2", "C6", "C3", "C4", "C5", "C1"],
+  "notes": {
+    "C2": {
+      "strength": "Foregrounds the plan and explicitness above the fold, pairs warmth with real erotic pulse ('desire room to become ravenous'), signals the sapphic attraction honestly without over-promising a sapphic romance, and closes on an unmistakable dark cue that warns off HEA-expecting romance readers.",
+      "weakness": "'Pace wants a future in which no one leaves' reaches past Volume 2's arc (and faintly hints at a triad outcome); the closing dark cue uses a negative construction ('never'), and Pace's role isn't grounded for a cold reader.",
+      "revise": "Replace 'Pace wants a future in which no one leaves' with his fear of naming what he feels, and rewrite the closing sentence without the 'never' negation.",
+      "unkept": [
+        "Pace wants a future in which no one leaves."
+      ]
+    },
+    "C6": {
+      "strength": "Best world-grounding and character alignment—identifies Pace as a young mathematician, weaves in the food warmth ('garlic softening on the stove'), hits the shame engine ('safe enough to want without shame'), uses Pace's 'sees her' and Randi's 'chosen', and keeps every promise.",
+      "weakness": "The closing line ('Each one binds them tighter') is too soft as a dark cue and can read as romantic bonding to HEA-expecting readers; 'listens as if each confession matters' wrongly implies Randi is faking her care.",
+      "revise": "Cut 'as if' so Randi's attention reads as genuine, and sharpen the final sentence into an unmistakable cost/trouble cue.",
+      "unkept": []
+    },
+    "C3": {
+      "strength": "By far the finest literary prose and sensory warmth ('makes the exact shape of her body feel like something he has been waiting for'; 'whose taste Vee carries home in her mouth'), with zero unkept promises and the sharpest series-voice closing line.",
+      "weakness": "Opens on a generic romance question above the fold instead of foregrounding the plan, omits both Pace's asking/consent dynamic and any plain explicitness signal in the body copy, and recycles Book 1's exact phrase 'chin on her hands and asks for more.'",
+      "revise": "Bring the plan and an explicit consent beat above the fold, and replace the recycled 'chin on her hands and asks for more' with fresh brunch detail.",
+      "unkept": []
+    },
+    "C4": {
+      "strength": "Strong, concrete opening above the fold that pairs explicitness, domestic warmth, and Volume 2's exact stakes ('a drawer cleared for her things'); cleanly avoids C1's spoiler and lands a clear dark cue at the end.",
+      "weakness": "Waits until paragraph three to foreground the plan, gets muddy on 'a truth Vee is already asking for by another name,' and dilutes Vee's consent agency into a generic plural ('The pleasure is theirs to choose').",
+      "revise": "Move the plan higher so dramatic irony drives the copy from the start, and replace the vague 'truth... by another name' sentence with the concrete cost to all three.",
+      "unkept": []
+    },
+    "C5": {
+      "strength": "Carries strong sensory beats for both Pace and Randi and lands cleanly on the closing consent-and-trouble line without making unkept promises.",
+      "weakness": "Structurally broken: it reveals Randi as Pace's lover choosing Vee in paragraph one, then announces the exact same fact as a hidden reveal in paragraph three; also lifts Book 1's Pace-consent line verbatim and relies on a clunky 'Meanwhile' pivot.",
+      "revise": "Cut the redundant paragraph-three reveal, replace the verbatim Book 1 opening clause with fresh phrasing, and weave explicitness into the body copy.",
+      "unkept": []
+    },
+    "C1": {
+      "strength": "Establishes the explicitness, domestic warmth, and brunch-confession dynamic cleanly in the first two paragraphs.",
+      "weakness": "Spoils and distorts the volume's climax ('shows her how to win him back' turns Randi's costly act into rom-com coaching), inserts a flat catalog-summary paragraph ('A warm, explicit novel about...'), and mangles the premise as 'falling in love with a plan.'",
+      "revise": "Cut the climax spoiler and the meta-summary paragraph entirely, ending instead on the tightening pressure of the game turning real.",
+      "unkept": [
+        "When his silence finally drives Vee away, Randi is the one who shows her how to win him back.",
+        "three people falling in love with a plan that can no longer contain them"
+      ]
+    }
+  },
+  "lines": [
+    {
+      "id": "C4",
+      "line": "Randi listens, asks for every detail, and makes confession feel like another form of touch."
+    },
+    {
+      "id": "C4",
+      "line": "Vee can have everything Pace offers except a name for what they are: explicit, patient pleasure, dinners cooked for her appetite, a drawer cleared for her things."
+    }
+  ]
+}

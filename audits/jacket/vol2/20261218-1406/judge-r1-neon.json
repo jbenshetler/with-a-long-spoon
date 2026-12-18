@@ -1,0 +1,89 @@
+```json
+{
+  "ranking": ["C11", "C6", "C4", "C3", "C12", "C1", "C10", "C7", "C2", "C8", "C9", "C5"],
+  "notes": {
+    "C11": {
+      "strength": "Best above-the-fold hook with all three principals tagged cleanly in sentence one, zero unkept promises, the only candidate to signal shame as a psychological engine, and a resonant closing line that avoids explaining the title pun.",
+      "weakness": "The word 'explicit' appears only in the series line, and the body copy's erotic charge is slightly restrained ('every tenderness', 'the pleasure') for target readers who want unmistakable heat.",
+      "revise": "Add explicit sensual texture and a positive-agency consent beat ('every step is hers') to paragraph two so the heat matches the emotional weight.",
+      "unkept": []
+    },
+    "C6": {
+      "strength": "Clean legibility above the fold, zero unkept promises, strong series-voice continuity, a sharp turn on Pace ('So, against every intention, is Pace'), and a warmth-and-cost closing that avoids explaining the title.",
+      "weakness": "Understates the explicitness in the body copy and recycles 'chin on her hands' and 'asks before he takes' directly from Volume 1's jacket.",
+      "revise": "Replace the recycled Volume 1 phrasing with fresh, explicitly sensual detail in paragraphs two and three.",
+      "unkept": []
+    },
+    "C4": {
+      "strength": "Strong dramatic-irony hook above the fold, explicitness and positive-agency consent ('making every yes feel wholly hers') right in the body, vivid prose ('until telling feels like touch'), and zero unkept promises.",
+      "weakness": "Ends by literally explaining the title's double meaning ('A warm reception is also what you call walking into fire'), which reads didactic and tells the reader the subtext.",
+      "revise": "Cut the final title-explaining sentence and end on the tightening cost already set up in the previous line.",
+      "unkept": []
+    },
+    "C3": {
+      "strength": "Vivid, literary prose, explicitness and agency in the body, honest sapphic signaling ('Vee’s body admits what her mind will not'), and a strong dark cue that avoids the title-explainer trap.",
+      "weakness": "Opens with bare names for Randi and Pace (leaving Randi untagged until paragraph three) and slightly misstates the plan by framing it as meant only to bring Vee closer to Pace rather than to both of them.",
+      "revise": "Tag Randi and Pace at first mention in paragraph one and reframe the closing paragraph so the game reflects their shared desire for Vee.",
+      "unkept": ["The game was supposed to bring Vee closer to Pace."]
+    },
+    "C12": {
+      "strength": "Zero unkept promises, explicitness and positive agency in the body, clean first-mention legibility, and a crisp closing line ('All three are falling now, and the fall will cost them') with no title-explainer.",
+      "weakness": "Buries the dramatic-irony hook—that Randi and Pace are lovers who chose Vee—at the end of paragraph two, well below the store's 'read more' fold.",
+      "revise": "Move the reveal that Randi and Pace are lovers who chose Vee into the opening two sentences so the hook sits above the fold.",
+      "unkept": []
+    },
+    "C1": {
+      "strength": "Immediately legible above the fold with the plan front and center, warmth-first tone, and zero unkept promises.",
+      "weakness": "Recycles Volume 1's consent line verbatim, lacks explicit sensual texture in the body copy, and ends with the clunky literal explanation of the title pun.",
+      "revise": "Sharpen the erotic heat in paragraph two with fresh phrasing and replace the final title-explaining sentence with a tightening dark cue.",
+      "unkept": []
+    },
+    "C10": {
+      "strength": "Foregrounds the plan above the fold and stays honest to Volume 2's plot beats.",
+      "weakness": "Uses bare names in sentence one (leaving Randi untagged until paragraph three), names the appetite and reaches back before college ('an appetite she has always hidden'), keeps the body heat muted, and ends with the literal title-explainer.",
+      "revise": "Tag all three principals in the opening two sentences, cut 'an appetite she has always hidden', and replace the final sentence with a non-didactic dark cue.",
+      "unkept": []
+    },
+    "C7": {
+      "strength": "Explicit and warm in the body, clean pacing, and avoids the literal title-explainer with a stronger closing ('Now the fire is closing around all three').",
+      "weakness": "Promises specific acts ('the spanking, the photographs') not delivered in Volume 2's arc, buries the plan below the fold, and names 'her appetite' with a pre-college 'always'.",
+      "revise": "Move the plan into the first two sentences, remove 'who has always hidden her appetite', and cut 'the spanking, the photographs' in favor of Volume 2's actual beats.",
+      "unkept": ["the spanking, the photographs"]
+    },
+    "C2": {
+      "strength": "Pairs explicit pleasure with positive-agency consent ('Every step is hers') and renders the brunch confession warmly.",
+      "weakness": "Promises 'the spanking, the photographs' (unverified in Volume 2's arc), buries the plan below the fold, leaves Pace untagged in sentence one, names 'her appetite', and explains the title pun at the end.",
+      "revise": "Bring the plan above the fold with all three principals tagged, cut 'always hidden her appetite' and 'the spanking, the photographs', and replace the title-explaining closer.",
+      "unkept": ["the spanking, the photographs"]
+    },
+    "C8": {
+      "strength": "Tags all three principals cleanly at first mention and avoids naming 'appetite'.",
+      "weakness": "Promises 'the spanking, the photographs' (not in Volume 2's arc), buries the plan below the fold, omits 'explicit' from the body copy, and ends with the literal title-explainer.",
+      "revise": "Move the plan to the opening two sentences, cut 'the spanking, the photographs', add explicit sensual weight to paragraph one, and drop the title-explaining closer.",
+      "unkept": ["the spanking, the photographs"]
+    },
+    "C9": {
+      "strength": "Clear explicitness and agency in the opening paragraph and warm brunch-table phrasing.",
+      "weakness": "Promises 'the spanking, the photographs' (not in Volume 2's arc), buries the plan below the fold, leaves Pace untagged in sentence one, names 'her appetite', softens Pace's silence ('more than his silence can hide'), and explains the title pun at the end.",
+      "revise": "Open above the fold with the plan and all three principals tagged, cut 'the spanking, the photographs' and 'hidden her appetite', and replace the final title-explaining sentence.",
+      "unkept": ["the spanking, the photographs"]
+    },
+    "C5": {
+      "strength": "Good characterization of Pace ('out of step with campus life') and clear explicitness in the body.",
+      "weakness": "Makes two major unkept/contradicted promises—'the spanking, the photographs' and 'each confession goes home with Randi to Pace's bed' (Volume 2 turns on Randi lying to Pace and pulling back from him for six weeks)—while burying the plan below the fold and explaining the title pun.",
+      "revise": "Move the plan above the fold, replace the contradicted 'goes home with Randi to Pace's bed' and unkept 'spanking, photographs' beats with Volume 2's actual turn, and cut the title-explaining closer.",
+      "unkept": ["the spanking, the photographs", "each confession goes home with Randi to Pace's bed"]
+    }
+  },
+  "lines": [
+    {
+      "id": "C3",
+      "line": "She draws out every detail until confession becomes its own seduction, their kisses begin to linger, and Vee’s body admits what her mind will not."
+    },
+    {
+      "id": "C12",
+      "line": "All three are falling now, and the fall will cost them."
+    }
+  ]
+}
+```

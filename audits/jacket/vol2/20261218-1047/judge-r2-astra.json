@@ -1,0 +1,110 @@
+{
+  "ranking": ["C3", "C4", "C5", "C1", "C6", "C2"],
+  "notes": {
+    "C3": {
+      "promises": [
+        {"promise": "Patient, explicit pleasure, meals, and space for Vee's belongings", "check": "Supported by the erotic relationship, food strand, and drawer."},
+        {"promise": "Vee chooses the relationship but cannot name her public standing", "check": "Delivered by A."},
+        {"promise": "Brunch confessions become a second seduction", "check": "Delivered by the central premise."},
+        {"promise": "Spanking and photographs", "check": "Not independently verifiable from the supplied arc; check the manuscript before publication."},
+        {"promise": "Increasing hunger and actively sought goodbye kisses", "check": "Supported by the appetite strand and kissing progression."},
+        {"promise": "Randi and Pace are lovers who chose Vee without her knowledge", "check": "Delivered by C."},
+        {"promise": "Randi's desire exceeds the game; Pace's love makes naming it frightening", "check": "Delivered by C and A."},
+        {"promise": "Confession deepens their involvement, and love costs them", "check": "Delivered by the intersection of A and C without exposing its resolution."}
+      ],
+      "strength": "Best balance of the naming conflict, explicit sexual specificity, chosen pleasure, and costly attachment. Both target readers have a reason to buy; the kisses signal sapphic content without promising a sapphic relationship.",
+      "weakness": "The plan arrives late, Pace's profession disappears, and the penultimate sentence turns an immediate emotional problem into abstract wordplay. No demonstrable signature-line borrowing, although the supplied material cannot establish complete freshness.",
+      "revise": "Replace the abstract final confession sentence with an earlier, concrete introduction of Pace as the mathematician who chose Vee with Randi.",
+      "unkept": []
+    },
+    "C4": {
+      "promises": [
+        {"promise": "Randi and Pace jointly choose Vee; her explicit brunch disclosures further the seduction", "check": "Delivered by C and the premise."},
+        {"promise": "Pace is a young mathematician whose domestic care supports Vee's freely chosen desire", "check": "Supported by the character brief and consent design."},
+        {"promise": "Garlic cooking in Pace's kitchen", "check": "Specific staging is not established by the supplied arc."},
+        {"promise": "Pace provides tenderness while withholding a relationship name", "check": "Delivered by A."},
+        {"promise": "Randi listens, fastens borrowed heels, and shares increasingly charged kisses with Vee", "check": "Listening and kissing are supported; the heel-fitting detail requires manuscript verification."},
+        {"promise": "Vee calls Randi her best friend while Randi recognizes love", "check": "Delivered by the friendship evidence and C."},
+        {"promise": "All three become emotionally involved beyond the plan", "check": "Delivered by C."},
+        {"promise": "Vee wants both people, and her choices bind them more tightly", "check": "Supported as desire, provided this does not imply she consciously accepts the hidden configuration."}
+      ],
+      "strength": "Strongest immediate plan hook and clearest identification of the principals. Domestic care, asking, and choosing distinguish the book from coercive dark romance.",
+      "weakness": "The closing sounds almost reassuring: binding more tightly can promise romantic security. 'Without shame' also smooths away a central psychological engine, while the final inventory of wants explains more than it dramatizes.",
+      "revise": "Replace the closing two sentences with one unmistakable cost cue that preserves Vee's agency.",
+      "unkept": []
+    },
+    "C5": {
+      "promises": [
+        {"promise": "Vee cannot ask what she is to Pace", "check": "Contradicted by A: the naming question becomes an explicit confrontation."},
+        {"promise": "Pace warms his home, cooks, and gives patient, body-specific attention", "check": "Domestic and erotic care are supported; the heating detail requires manuscript verification."},
+        {"promise": "Pace withholds a relationship name", "check": "Delivered by A."},
+        {"promise": "Vee brings her relationship questions to Randi over brunch", "check": "Delivered by the premise and A."},
+        {"promise": "Randi's listening, heel-fitting, and kisses make friendship erotic", "check": "Listening and kissing are supported; heel-fitting and the lingering taste require manuscript verification."},
+        {"promise": "Randi and Pace secretly chose Vee together beginning in September", "check": "The joint plan is delivered; the exact starting month is not established here."},
+        {"promise": "The game becomes real and costly", "check": "Delivered by C without giving away the resolution."},
+        {"promise": "Vee's freely chosen steps produce the tightening", "check": "Supported by A and the consent design."}
+      ],
+      "strength": "The most distinctive domestic intimacy and sentence rhythm. Randi feels physically present, and the attraction is legible without a promise of a sapphic romance.",
+      "weakness": "The first two sentences spend the fold on a generic relationship question; explicitness arrives only in the series line. Repeated Randi fragments become a catalogue. The bodily details need a freshness check against the manuscript, not merely the arc.",
+      "revise": "Rewrite the opening two sentences to establish the joint plan and explicit relationship while retaining Vee's unanswered naming question.",
+      "unkept": ["Vee has one question she can't ask and can't stop asking."]
+    },
+    "C1": {
+      "promises": [
+        {"promise": "Randi and Pace chose Vee; sexual disclosures are part of their seduction", "check": "Delivered by C."},
+        {"promise": "Vee spends nights with Pace and mornings reporting to Randi", "check": "The activities are supported, but the phrasing suggests a regular schedule the brief deliberately avoids."},
+        {"promise": "Pace's consensual tenderness intensifies desire while his silence hurts them both", "check": "Delivered by A and C."},
+        {"promise": "Randi hears otherwise unshared secrets, fastens heels, and shares lengthening kisses", "check": "Confiding and kissing are supported; exclusivity of the secrets and heel-fitting require manuscript verification."},
+        {"promise": "Vee regards Randi as her best friend; Randi loves Vee", "check": "Delivered by the friendship evidence and C."},
+        {"promise": "The game becomes real for all three", "check": "Delivered by C."},
+        {"promise": "Pace wants a future in which nobody leaves", "check": "Not established: knowing he loves Vee does not establish this formulated shared future."},
+        {"promise": "Randi wants Vee for herself as much as for the original pair", "check": "Her independent desire is supported; the exact balance and possessive framing are not established."},
+        {"promise": "Vee remains unaware of the plan and gives increasingly of herself", "check": "Supported, although 'every part' overstates the completeness of her trust."}
+      ],
+      "strength": "An efficient opening makes the configuration and erotic mechanism immediately clear. Consent and emotional warmth should attract both target readers.",
+      "weakness": "Invented precision about the lovers' future wishes weakens honesty. The ending foregrounds the possibility of violated consent through a denial, contrary to the brief, and the prose increasingly summarizes character psychology.",
+      "revise": "Replace the claims about Pace's future and Randi's competing shares of desire with their established fear and newly acknowledged love.",
+      "unkept": ["Pace wants a future in which no one leaves."]
+    },
+    "C6": {
+      "promises": [
+        {"promise": "Pace asks and Vee freely agrees, but he withholds a name", "check": "Delivered by A and the consent design."},
+        {"promise": "Vee takes the naming question to Randi, who is secretly choosing her with Pace", "check": "Delivered, although the opening's syntax can momentarily suggest Vee knows Randi is Pace's lover."},
+        {"promise": "Confiding at brunch seduces Vee", "check": "Delivered by the premise."},
+        {"promise": "Randi fits borrowed heels and exchanges kisses whose taste Vee carries home", "check": "Kissing is delivered; the other specific details require manuscript verification."},
+        {"promise": "Pace provides a warm house, food, patience, and attentive physical intimacy", "check": "Care is supported; exact heating and bodily formulations require manuscript verification."},
+        {"promise": "Vee remains ignorant of the joint plan", "check": "Delivered by C."},
+        {"promise": "The game has become real for all three", "check": "Delivered by C."},
+        {"promise": "Vee's agency contributes to their predicament", "check": "Supported by A and C."}
+      ],
+      "strength": "Warm care and charged kissing give both relationships substance. The naming conflict remains visible throughout.",
+      "weakness": "The opening closely recycles the previous jacket's consent sentence, and the joint plan is explained twice. Explicitness is confined to the series line; the repeated Randi fragments and long Pace inventory feel assembled.",
+      "revise": "Replace the opening with fresh sexual specificity and the joint plan, then delete the repeated explanation of that plan.",
+      "unkept": []
+    },
+    "C2": {
+      "promises": [
+        {"promise": "Pace offers explicit pleasure, meals, and a drawer but no relationship name", "check": "Delivered by A and the domestic strand."},
+        {"promise": "Vee chooses each step but cannot describe her public relationship", "check": "Delivered by A."},
+        {"promise": "Brunch disclosures become intimate contact", "check": "Delivered by the premise."},
+        {"promise": "Spanking, photographs, and increasing appetite", "check": "Appetite is supported; the specific sexual activities require manuscript verification."},
+        {"promise": "Vee anticipates and initiates Randi's kisses", "check": "Supported by the kissing progression."},
+        {"promise": "Randi and Pace secretly chose Vee together", "check": "Delivered by C."},
+        {"promise": "Randi can no longer keep playing, and Pace fears declaring his love", "check": "Pace's fear is delivered; Randi's attachment complicates the game without clearly ending her participation."},
+        {"promise": "Pace's silence drives Vee away", "check": "Delivered by the walkout, but spends a major turn."},
+        {"promise": "Randi teaches Vee how to win Pace back", "check": "Misstates Randi sending Vee back and Vee choosing him without the name; this is not a delivered romantic victory."},
+        {"promise": "Friendship becomes desire and all three fall into costly love", "check": "Delivered by C."}
+      ],
+      "strength": "The concrete opening and sexual details provide strong target-reader pull, with credible consent and clear sapphic signaling.",
+      "weakness": "It spends the walkout and Randi's climactic intervention, then packages Vee's costly choice as winning a man back. That attracts precisely the romance expectation the jacket must unsettle. The promotional summary also interrupts the prose.",
+      "revise": "Remove the walkout-and-reconciliation sentence and end the narrative on the unresolved pressure of Pace's silence.",
+      "unkept": ["Randi is the one who shows her how to win him back."]
+    }
+  },
+  "lines": [
+    {
+      "id": "C1",
+      "line": "But when she wants a name for what they are, Pace offers devotion without the words, and his silence begins to cost them both."
+    }
+  ]
+}

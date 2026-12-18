@@ -254,6 +254,11 @@ effort = "medium"
 timeout = 1800
 max_output_tokens = 16000
 
+[openrouter.policy.jacket-judge]    # jacket_tournament judges: ranking every draft is reasoning-heavy
+effort = "medium"                    # (ergo spent a 16k cap on reasoning and returned nothing, 2026-12-18)
+timeout = 2400
+max_output_tokens = 40000
+
 [openrouter.policy.capture]       # capture_dag / capture_panel
 # Raised 16000 -> 20000 (author ruling 2026-09-24). `max_output_tokens` is
 # shared between reasoning and visible output, so a reader that thinks hard

@@ -1,0 +1,116 @@
+{
+  "promises": {
+    "C1": [
+      {"promise": "Vee is a college junior; Randi is her glamorous best friend; Pace is the young mathematician Vee loves.", "check": "KEPT."},
+      {"promise": "Randi and Pace are lovers who chose Vee together without her knowledge.", "check": "KEPT: the plan strand."},
+      {"promise": "Vee feels exceptionally chosen.", "check": "KEPT: the friendship and seduction serve her emotional needs."},
+      {"promise": "Pace cooks for Vee, seeks consent, and offers tenderness while withholding a relationship name.", "check": "KEPT: domestic care and the main plot."},
+      {"promise": "His silence drives Vee to confide in Randi over brunch.", "check": "KEPT as compression of the recurring relationship between the two strands."},
+      {"promise": "Vee confides pleasure, shame, and increasing desire; Randi's listening becomes seductive.", "check": "KEPT: the volume's central brunch dynamic."},
+      {"promise": "Their kisses linger; Vee understands the relationship as friendship while Randi recognizes love.", "check": "KEPT: the staircase kisses and Randi's recognition."},
+      {"promise": "Pace loves Vee but withholds the name; the game becomes real and costly for all three.", "check": "KEPT: both principal strands turn on this."},
+      {"promise": "Contemporary, explicit erotic fiction with psychological precision.", "check": "KEPT by the supplied account of the volume."}
+    ],
+    "C2": [
+      {"promise": "Randi is Vee's glamorous best friend; Pace is the young mathematician she is falling for; Vee is a college junior.", "check": "KEPT, although Vee's identification arrives after her first mention."},
+      {"promise": "Randi and Pace are lovers who secretly chose Vee.", "check": "KEPT: the plan strand."},
+      {"promise": "Pace offers warmth, attention, explicit pleasure, and freely chosen participation.", "check": "KEPT."},
+      {"promise": "Pace withholds a relationship name, and his silence damages their tenderness.", "check": "KEPT: the main plot's conflict."},
+      {"promise": "Vee brings sexual confidences and her distress about Pace to Randi's brunch table.", "check": "KEPT."},
+      {"promise": "Randi's listening is seductive; kisses linger; Vee resists naming her attraction while Randi falls in love.", "check": "KEPT."},
+      {"promise": "The game becomes real and costs all three.", "check": "KEPT."},
+      {"promise": "The warm welcome exposes Vee to danger, expressed as walking into fire.", "check": "KEPT only as a metaphor for emotional cost; hostile-fire associations misrepresent the intended temperature."},
+      {"promise": "Contemporary, explicit erotic fiction with psychological precision.", "check": "KEPT."}
+    ],
+    "C3": [
+      {"promise": "Vee is a college junior, Randi her glamorous best friend, and Pace the young mathematician she is falling for.", "check": "KEPT; 'thinks' unnecessarily casts doubt on the genuine friendship."},
+      {"promise": "Randi and Pace are lovers with a plan Vee does not know about.", "check": "KEPT."},
+      {"promise": "Pace offers warm, attentive, explicit pleasure with Vee's active consent.", "check": "KEPT."},
+      {"promise": "He withholds a relationship name; his silence strains Vee's trust while she continues choosing him.", "check": "KEPT, but the last clause approaches the main plot's resolution."},
+      {"promise": "Vee confides sexual pleasure, desire, and the missing declaration to Randi over brunch.", "check": "KEPT."},
+      {"promise": "Confiding becomes seductive; goodbye kisses linger; Vee leaves her attraction unnamed while Randi recognizes love.", "check": "KEPT."},
+      {"promise": "The game becomes real and costly for all three.", "check": "KEPT."},
+      {"promise": "Contemporary, explicit erotic fiction with psychological precision.", "check": "KEPT."}
+    ],
+    "C4": [
+      {"promise": "Vee is a college junior; Randi is her glamorous best friend; Pace is the young mathematician she loves.", "check": "KEPT."},
+      {"promise": "Randi and Pace are lovers who secretly chose Vee together.", "check": "KEPT."},
+      {"promise": "Vee experiences unprecedented desire and happiness in wanting.", "check": "KEPT as an emotional description, although its absoluteness smooths over her shame."},
+      {"promise": "Pace cooks, asks what Vee wants, and gives her patient orgasms and tenderness; her participation is freely chosen.", "check": "KEPT; 'worship' is promotional interpretation rather than a separate event."},
+      {"promise": "Pace withholds a relationship name, and Vee takes her distress to Randi's brunch table.", "check": "KEPT."},
+      {"promise": "Vee confides explicit sexual detail, shame, and increasing desire; Randi's listening draws her closer.", "check": "KEPT."},
+      {"promise": "Goodbye kisses linger; Vee calls Randi her best friend while Randi recognizes love.", "check": "KEPT."},
+      {"promise": "Pace also loves Vee; the game becomes love for all three, with mounting costs.", "check": "KEPT."},
+      {"promise": "Contemporary, explicit erotic fiction with psychological precision.", "check": "KEPT."}
+    ],
+    "C5": [
+      {"promise": "Vee is a college junior whose young mathematician lover Pace satisfies previously unmet desire and asks for consent.", "check": "KEPT."},
+      {"promise": "Pace gives explicit pleasure, meals, and a drawer for Vee's things while withholding a relationship name.", "check": "KEPT: domestic intimacy and the main plot."},
+      {"promise": "Randi is Vee's glamorous best friend; brunch confidences become another form of intimacy.", "check": "KEPT."},
+      {"promise": "Randi and Pace are lovers who secretly chose Vee together.", "check": "KEPT, but disclosed late for the required dramatic-irony hook."},
+      {"promise": "The game becomes emotionally real.", "check": "KEPT."},
+      {"promise": "Randi's desire exceeds every rule she and Pace agreed on.", "check": "UNKEPT: the supplied arc establishes unexpected love, not an agreed rule system or its wholesale violation."},
+      {"promise": "Vee anticipates and reciprocates Randi's goodbye kisses.", "check": "KEPT as a rendering of the developing kissing and attraction."},
+      {"promise": "Pace loves Vee, fears his vulnerability, and remains silent; Vee continues seeking a name and choosing greater intimacy.", "check": "KEPT."},
+      {"promise": "All three fall in love and incur emotional costs.", "check": "KEPT."},
+      {"promise": "Contemporary, explicit erotic fiction with psychological precision.", "check": "KEPT."}
+    ],
+    "C6": [
+      {"promise": "Vee is a college junior whose young mathematician lover Pace satisfies previously unmet desire and asks for consent.", "check": "KEPT."},
+      {"promise": "Randi is Vee's glamorous best friend and Pace's lover; they secretly chose Vee together.", "check": "KEPT."},
+      {"promise": "Pace provides patient explicit pleasure, meals, and a drawer while withholding a relationship name.", "check": "KEPT."},
+      {"promise": "Vee brings her intimate experiences to brunch; Randi's eager listening makes confession seductive.", "check": "KEPT."},
+      {"promise": "The game becomes real, and Randi's desire exceeds her expectations.", "check": "KEPT."},
+      {"promise": "Vee anticipates and reciprocates Randi's goodbye kisses.", "check": "KEPT as a rendering of the developing attraction."},
+      {"promise": "Pace loves Vee and fears his vulnerability, sustaining his silence.", "check": "KEPT: the main plot's underlying cause."},
+      {"promise": "Vee continues seeking a relationship name and freely choosing intimacy.", "check": "KEPT without disclosing her final relinquishment of the name."},
+      {"promise": "All three fall in love and incur emotional costs.", "check": "KEPT."},
+      {"promise": "Contemporary, explicit erotic fiction with psychological precision.", "check": "KEPT."}
+    ]
+  },
+  "ranking": ["C6", "C4", "C1", "C3", "C5", "C2"],
+  "notes": {
+    "C6": {
+      "strength": "Best balance of purchase appeal and accuracy. Pleasure, meals, and the drawer make care tangible; fear gives Pace interiority. The opening establishes the configuration within fifty words. Reciprocal kissing signals sapphic attraction without promising a sapphic romance or threesome.",
+      "weakness": "The final paragraph repeats the preceding emotional turn, and 'the fall will cost them' is generic. 'Asks before he takes' repeats the previous jacket's language, though the supplied material does not establish it as a manuscript quotation.",
+      "revise": "Replace the final falling/fall sentence with one concrete tightening of the conflict between growing intimacy and the withheld relationship name.",
+      "unkept": []
+    },
+    "C4": {
+      "strength": "Strongest immediate heat signal, with pleasure and agency presented together. Warmth leads, the brunch seduction is clear, and all three principals are identified on arrival.",
+      "weakness": "'Patience that feels like worship' borrows familiar romance language. The closing repeats Pace's refusal and explains the emotional turn twice. 'Every step is hers' is inherited positioning language rather than fresh characterization.",
+      "revise": "Replace 'a patience that feels like worship' with a specific description of Pace's attentive responsiveness.",
+      "unkept": []
+    },
+    "C1": {
+      "strength": "The most fluid and restrained prose. Randi's listening feels intimate, and the pleasure/shame pairing gives the target readers psychological stakes without making the sex cold.",
+      "weakness": "Less sexually immediate than C4 or C6: explicitness rests largely on the series line. The first sentence is crowded, and the final paragraph repeats the already established refusal.",
+      "revise": "Make the sentence about Pace's care include one direct sexual action alongside his asking and tenderness.",
+      "unkept": []
+    },
+    "C3": {
+      "strength": "Clear configuration, consensual explicit pleasure, credible kissing, and a proportionate cost cue. It protects the ending and promises no later-volume event.",
+      "weakness": "'Thinks Randi is her glamorous best friend' makes genuine friendship sound fraudulent. 'The silence taxes the tenderness she trusts most' is conspicuously worked prose, and 'keeps choosing him anyway' partly preanswers the volume's central question.",
+      "revise": "State Randi's friendship as fact and reserve Vee's mistaken understanding for the concealed relationship between Randi and Pace.",
+      "unkept": []
+    },
+    "C5": {
+      "strength": "A persuasive opening built from sexual care and domestic particulars. Pace's fear gives the refusal emotional substance; Vee's participation in the kisses preserves her agency.",
+      "weakness": "The central plan arrives below the opening hook. The invented rule system suggests a negotiated arrangement and boundary-breaking drama the supplied arc does not establish.",
+      "revise": "Replace the rules claim with Randi's unexpected emotional involvement and move the joint choosing into the first two sentences.",
+      "unkept": ["Randi wants Vee past every rule she and Pace agreed on"]
+    },
+    "C2": {
+      "strength": "An economical configuration hook followed by unmistakably consensual pleasure. The brunch paragraph communicates attraction and emotional complication clearly.",
+      "weakness": "The fire ending turns a warm, mutually costly game toward hostile ambush, attracting the wrong reader after the body has filtered them out. It also explains the title and adds a second dark cue. Vee is not tagged at first mention.",
+      "revise": "Delete the two-sentence fire coda and let the shared emotional cost supply the sole dark cue.",
+      "unkept": []
+    }
+  },
+  "lines": [
+    {
+      "id": "C5",
+      "line": "Pace loves Vee and fears it more than she can guess, so he keeps his silence."
+    }
+  ]
+}

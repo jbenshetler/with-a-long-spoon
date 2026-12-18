@@ -1,0 +1,109 @@
+```json
+{
+  "ranking": [
+    "C3",
+    "C6",
+    "C9",
+    "C2",
+    "C8",
+    "C1",
+    "C4",
+    "C5",
+    "C7",
+    "C10"
+  ],
+  "notes": {
+    "C3": {
+      "strength": "Strongest above-the-fold hook, foregrounding the plan, explicitness, and dramatic irony immediately; balances all three principals and both plots without spoiling the ending, signals the sapphic attraction honestly without over-promising, and closes on a fresh, agency-forward dark cue.",
+      "weakness": "Prose is slightly more summarizing than the richest candidates, Pace's identity as a mathematician is omitted for newcomers, and the closing tagline opens with a negation ('never that her consent could be taken').",
+      "revise": "Ground paragraph two in one concrete sensory detail of Pace's warmth (his house or cooking), name him as a young mathematician, and recast the closing sentence without the opening negation.",
+      "unkept": []
+    },
+    "C6": {
+      "strength": "Best structural cohesion and literary warmth—threading 'word' and 'name' across Pace, Randi, and the closing line—with a memorable sapphic beat ('Vee calls it friendship. She has no other name for that either.') and crisp consent-as-agency phrasing.",
+      "weakness": "Misses the plan and Randi above the fold, repeats the flagged 'every Saturday' brunch error, and overstates Randi's reporting to Pace given her Volume 2 pullback.",
+      "revise": "Cut 'every Saturday' and 'every week,' qualify that Randi has started keeping some confessions to herself, and pull a hint of Randi and the plan into the first two sentences.",
+      "unkept": [
+        "every Saturday she takes it to brunch with Randi",
+        "Randi carries every confession back to Pace's bed"
+      ]
+    },
+    "C9": {
+      "strength": "Smartest Volume 2 hook—the only candidate to capture Randi's pullback right above the fold ('except the parts Randi has started keeping for herself')—with clear newcomer legibility, exact consent phrasing ('until her yes comes before his question does'), and non-spoiler framing of the climax's stakes.",
+      "weakness": "'Readers will know better' breaks the fourth wall and explains the subtext, which alienates the literary/romance-graduate reader; also slips into the flagged 'Saturday brunch' / 'each week' phrasing.",
+      "revise": "Cut 'Readers will know better' and let the lingering kiss carry the irony on its own, and replace 'Saturday brunch' and 'each week' with unscheduled phrasing.",
+      "unkept": [
+        "Vee tells Randi everything over Saturday brunch.",
+        "each week her goodbye kiss on the mouth lasts a little longer."
+      ]
+    },
+    "C2": {
+      "strength": "Richest lived-in prose and warmth in the field ('warms his whole house before she arrives,' 'out in the daytime where other people live,' 'coffee going cold'), with zero spoilers and a clean, resonant dark cue.",
+      "weakness": "The first two sentences read like cozy romance with no conflict or plan above the fold; never states that Randi and Pace are lovers or identifies their roles for newcomers; lacks an explicitness cue in the body.",
+      "revise": "State plainly that Randi and Pace are lovers, bring the tension of Pace's refusal or Randi's table into the opening two sentences, and replace 'Out on the sidewalk' with the actual foyer/staircase goodbye.",
+      "unkept": [
+        "Out on the sidewalk their goodbye has started to last longer than a goodbye"
+      ]
+    },
+    "C8": {
+      "strength": "Lush, charged sensory voice—especially the bodily attention from Pace and the frank sapphic beat ('whose taste Vee carries home in her mouth')—with zero spoilers and a sharp closing line.",
+      "weakness": "The opening two sentences lack heat and the plan above the fold; Pace's asking/consent is too faint for the Fifty Shades refugee; recycles Volume 1's 'chin on her hands and asks for more'; undersells that the game has already turned real in this volume.",
+      "revise": "Replace the recycled Volume 1 brunch line, add an explicit beat of Pace asking before he takes, and sharpen paragraph four so the game's turning real is present fact rather than a question.",
+      "unkept": []
+    },
+    "C1": {
+      "strength": "Clean, legible to newcomers (naming all three principals and their roles), strong above-the-fold contrast, accurate on the sapphic attraction and consent, and spoiler-free.",
+      "weakness": "Reads more like a tidy synopsis than literary prose ('gives Vee pleasure without shame,' 'turning each confidence intimate, each conversation into seduction'), overstates Randi's reporting to Pace, and closes on a long, muted dark cue.",
+      "revise": "Replace the abstract summaries in paragraphs two and four with one concrete detail each, note that Randi is no longer carrying every secret back to Pace, and tighten the final sentence into a sharper standalone cue.",
+      "unkept": [
+        "or that Randi carries every secret back to him."
+      ]
+    },
+    "C4": {
+      "strength": "Strong opening two sentences with clear explicitness and agency, concrete details from the volume, and honest sapphic signaling without over-promising.",
+      "weakness": "Spoils the late-volume walkout and Randi sending Vee back; drops into clunky marketing-summary voice in paragraph four ('A warm, explicit novel about... falling in love with a plan'); echoes Volume 1's closing line too closely.",
+      "revise": "Cut the spoiler sentence about Randi showing Vee how to win Pace back and cut the editorial-summary fourth paragraph, ending instead on the tightening pressure of all three falling in love.",
+      "unkept": [
+        "When his silence finally drives Vee away, Randi is the one who shows her how to win him back."
+      ]
+    },
+    "C5": {
+      "strength": "Punchy opening hook that establishes the naming conflict, warmth, and explicitness cleanly without the 'Saturday' error.",
+      "weakness": "Spends the volume's climactic final image ('wearing a long coat, high heels') on the jacket, leans on a mechanical list of brunch topics and romance-cliché phrasing ('confidences become caresses'), and reuses Volume 1's exact sentence 'Every yes was freely given.'",
+      "revise": "Delete the long-coat/heels climax spoiler and the cliché transition, trim the brunch list to two vivid beats, and write a fresh closing dark cue.",
+      "unkept": [
+        "And Vee, tired of living unnamed, returns to Pace wearing a long coat, high heels, and every freely chosen yes she has."
+      ]
+    },
+    "C7": {
+      "strength": "Clearly introduces Pace the mathematician and Randi the glamorous friend, conveys genuine heat and honest sapphic attraction, and lands on a strong final line.",
+      "weakness": "Spoils the ch52–53 turn in a jarring pop-romance register ('go take her man back'), opens with a muddled metaphor ('two hungriest things in her life, and she feeds them both'), copies Volume 1's 'Randi leans in, chin on her hands, and asks for more' verbatim, and hits the 'Saturday brunch' and 'every confession to Pace's bed' slips.",
+      "revise": "Cut the entire third paragraph's climax spoiler, rewrite the opening sentence around Vee's hunger rather than calling Pace and brunch hungry things, and replace the recycled Volume 1 brunch line and 'Saturday' phrasing.",
+      "unkept": [
+        "a standing Saturday brunch with Randi",
+        "where her confessions go next: home to Pace's bed",
+        "When Vee demands a name for what she is and nearly loses everything, it is Randi who hands her the shoes, the plan, and the nerve to go take her man back."
+      ]
+    },
+    "C10": {
+      "strength": "Good erotic rhythm in paragraph two ('the ways he takes her apart and feeds her after') and a concise opening on the A-plot.",
+      "weakness": "Fails to signal the sapphic attraction clearly enough to warn the f/f-averse (no kisses, only vague 'seduction'); 'trading Vee between them like a meal neither can finish' reads cold, predatory, and dangerously close to a threesome promise; copies both Volume 1's brunch line and its exact closing tagline verbatim; repeats the 'Saturdays' slip.",
+      "revise": "Cut the predatory 'trading Vee' metaphor and both verbatim Volume 1 lines, explicitly state that Randi and Pace are lovers while signaling the lingering goodbye kisses, and replace 'those Saturdays.'",
+      "unkept": [
+        "what those Saturdays have done to Randi",
+        "what Randi does with every detail Pace brings home — the two of them trading Vee between them like a meal neither can finish."
+      ]
+    }
+  },
+  "lines": [
+    {
+      "id": "C2",
+      "line": "Vee wants a word for what she is to him — something she can say to her roommate, to her mother, out in the daytime where other people live — and Pace folds his arms and gives her every proof but that one."
+    },
+    {
+      "id": "C8",
+      "line": "Randi, whose goodbye kiss has stopped being a goodbye kiss, and whose taste Vee carries home in her mouth."
+    }
+  ]
+}
+```

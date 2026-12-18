@@ -1,0 +1,60 @@
+```json
+{
+  "ranking": ["C4", "C6", "C2", "C5", "C3", "C1"],
+  "notes": {
+    "C4": {
+      "strength": "Foregrounds the plan above the fold, names all three roles unambiguously (including Randi and Pace as lovers), and hits warmth, explicitness, shame-as-engine, consent-as-agency, and honest sapphic progression with zero unkept promises.",
+      "weakness": "\"As if each confession matters\" makes Randi sound calculating rather than genuinely drawn in; paragraph four turns schematic and reads a little like brief-checklist language (\"the man who sees her and the woman who makes her feel chosen\").",
+      "revise": "Change \"as if each confession matters\" to \"because every confession matters,\" tighten paragraph four into prose rather than a three-item parallel list, and sharpen the closing dark cue.",
+      "unkept": []
+    },
+    "C6": {
+      "strength": "Strongest retail heat and tactile specificity above the fold; cleanly attracts both the romance graduate and the Fifty Shades refugee while warning off dark-romance readers, and lands a sharp, non-HEA closing beat.",
+      "weakness": "Delays the plan past the fold into paragraph two, omits Randi's role as Vee's friend, and both telegraphs and slightly misstates Pace's late-volume turn.",
+      "revise": "Surface the plan in the opening two sentences and replace \"Pace loves her too much to risk saying so\" with his fear or silence without spending the climax.",
+      "unkept": [
+        "Pace loves her too much to risk saying so"
+      ]
+    },
+    "C2": {
+      "strength": "Best pure prose voice and physical intimacy (\"makes the exact shape of her body feel like something he has been waiting for\"; \"whose taste Vee carries home in her mouth\"), matching Book One's cadence and closing punch.",
+      "weakness": "Buries the plan in paragraph four, recycles Book One's jacket line (\"chin on her hands and asks for more\") and the brief's summary phrase, and omits Pace's explicit asking beat.",
+      "revise": "Bring the plan above the fold, cut the recycled \"chin on her hands\" and \"confiding itself is the seduction\" phrases, and add one concrete beat of Pace asking before he takes.",
+      "unkept": []
+    },
+    "C5": {
+      "strength": "Keeps C4's strong above-the-fold hook and sensory warmth while fixing Randi's sincerity (\"because every confession matters\").",
+      "weakness": "Never actually tells the reader that Randi and Pace are lovers, drops the shame engine, overstates Vee's conscious realization of wanting both of them, and ends on a wordier final beat.",
+      "revise": "State plainly that Randi and Pace are lovers, restore Vee's present-tense shame/freedom beat, and pull back Vee's awareness of wanting Randi to stay honest to Volume Two.",
+      "unkept": [
+        "And Vee is beginning to understand how much she wants them both."
+      ]
+    },
+    "C3": {
+      "strength": "Concrete, appetizing opening and strong explicit cues (\"the spanking, the photographs\") paired with a great line on Randi turning confession into touch.",
+      "weakness": "Holds the plan until paragraph three, misstates Pace's silence, muddies the penultimate sentence into a misleading promise about a truth Vee is asking for, and blurs her consent agency into \"theirs to choose.\"",
+      "revise": "Foreground the plan earlier, cut the \"truth Vee is already asking for\" claim and the Pace spoiler, and anchor the closing consent line in Vee's agency alone.",
+      "unkept": [
+        "Pace loves Vee too much to risk saying so",
+        "Every confession draws the three of them closer to a truth Vee is already asking for by another name."
+      ]
+    },
+    "C1": {
+      "strength": "Honest to the volume, foregrounds the plan in sentence one, and matches the series' understated closing rhythm.",
+      "weakness": "Reads thin and summary-like compared to the field, lifts phrases from both the brief (\"the confiding is the seduction\") and Book One's jacket (\"does not let herself notice how much she wants it to be more\"), omits character roles, and under-sells the emotional stakes and cost.",
+      "revise": "Replace the recycled phrasing and generic summary in paragraph three with concrete sensory heat and the rising cost of the game turning real for all three.",
+      "unkept": []
+    }
+  },
+  "lines": [
+    {
+      "id": "C5",
+      "line": "She listens because every confession matters, fastens borrowed heels around Vee’s ankles, and kisses her until friendship no longer explains what passes between them."
+    },
+    {
+      "id": "C3",
+      "line": "Randi listens, asks for every detail, and makes confession feel like another form of touch."
+    }
+  ]
+}
+```

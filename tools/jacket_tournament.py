@@ -61,9 +61,14 @@ OUT = REPO / "audits" / "jacket"
 LEDGER = OUT / "ledger.json"
 
 DRAFTERS = {"opus": "claude-opus-5-5", "sol": "gpt-5.6-sol", "kimi": "kimi-k3.1-pro",
-            "glm": "glm-5.3", "deepseek": "deepseek-v4.1-flash-1214"}
-JUDGES = {"astra": "gpt-6-astra", "neon": "gemini-4-neon", "ergo": "ergo-1.0"}
-VENDOR = {"claude": "anthropic", "gpt": "openai", "kimi": "moonshot", "glm": "zhipu",
+            "glm": "glm-5.3", "deepseek": "deepseek-v4.1-flash-1214", "muse": "muse-wonder"}
+JUDGES = {"astra": "gpt-6-astra", "neon": "gemini-4-neon", "ergo": "ergo-1.0",
+          "muse": "muse-wonder"}
+# Defaults after the 2026-12-18 Vol 2 run: ergo dropped as a judge (it spent its whole
+# output cap reasoning in two of three rounds); muse judges, and drafts in glm's place.
+DEFAULT_DRAFTERS = ["opus", "sol", "kimi", "muse", "deepseek"]
+DEFAULT_JUDGES = ["astra", "neon", "muse"]
+VENDOR = {"muse": "meta", "seed": "seed", "claude": "anthropic", "gpt": "openai", "kimi": "moonshot", "glm": "zhipu",
           "deepseek": "deepseek", "gemini": "google", "ergo": "amazon"}
 ANGLES = [
     "Lead with the want: what Vee wants this volume, and who wants her.",
@@ -174,6 +179,10 @@ Tournament rules (author 2026-12-18):
 - Retail length: 150-200 words before the series line (hard limits 130-230). The
   first two sentences sit above the store's "read more" fold: the hook lives there.
 - Promise only what the volume delivers (see the arc section's promise table).
+- Legibility (author 2026-12-18): a jacket reader may not have read the earlier volumes.
+  Tag each principal briefly at first mention — who they are, and what they are to Vee:
+  Vee (a college junior), Pace (a young mathematician), Randi (her glamorous best
+  friend). A bare name is not enough.
 - End with the series line used by the previous volume's jacket.
 """
 
@@ -266,7 +275,8 @@ def volume_titles() -> list[str]:
 
 
 # ------------------------------------------------------------------- model calls
-def call(model: str, system: str, user: str, label: str, paid: bool) -> str:
+def call(model: str, system: str, user: str, label: str, paid: bool,
+         policy: str = "jacket") -> str:
     if model.startswith("claude-"):
         import authorship_audit
         return authorship_audit.run_claude(model, system, user, label)
@@ -284,7 +294,7 @@ def call(model: str, system: str, user: str, label: str, paid: bool) -> str:
     if not paid:
         raise SystemExit(f"{model} is a paid OpenRouter lane; pass --paid only with the "
                          "author's authorization for this run")
-    fn = cold_read.make_openrouter_agent_fn(system_prompt=system, policy="jacket",
+    fn = cold_read.make_openrouter_agent_fn(system_prompt=system, policy=policy,
                                             api_key=os.environ["OPENROUTER_API_KEY"])
     return fn(prompt=user, model=provider, label=label).get("output") or ""
 
@@ -309,6 +319,8 @@ RUBRIC = """Judge each candidate on:
 3. Fresh lines: no quoting or near-quoting of the book's own signature lines.
 4. Voice: explicit, warmth-first, never coy; reads as prose, not a list.
 5. Series fit with the previous volume's jacket.
+6. Legibility: could a reader who never read the earlier volumes tell who Vee, Pace and
+   Randi are, and what each is to Vee, from their first mention?
 Before ranking, list every promise each candidate makes (an event, a turn, a feeling,
 a relationship state) and check it against the volume's arc. A promise the volume does
 not deliver, or one spent from a later volume, is UNKEPT.
@@ -353,10 +365,17 @@ def judge(model, cands, brief, paid, label):
     alias = {f"C{i + 1}": cid for i, cid in enumerate(order)}
     body = "\n\n".join(f"### C{i + 1}\n{cands[cid]}" for i, cid in enumerate(order))
     raw = call(model, JUDGE_SYS, f"{brief}\n\n{RUBRIC}\n\n===== CANDIDATES =====\n{body}",
-               label, paid)
+               label, paid, policy="jacket-judge")
     m = re.search(r"\{.*\}", raw, re.S)
-    data = json.loads(m.group(0)) if m else {}
+    try:
+        data = json.loads(m.group(0)) if m else {}
+    except json.JSONDecodeError:
+        data = {}
     rank = [alias[c] for c in data.get("ranking", []) if c in alias]
+    if len(rank) < len(order) // 2:
+        # No usable ranking (e.g. the output cap spent on reasoning): this judge is left
+        # out of the round rather than filled in with an arbitrary order.
+        return [], {}, raw
     rank += [c for c in order if c not in rank]
     notes = {alias[k]: v for k, v in (data.get("notes") or {}).items() if k in alias}
     lines = [(alias[x["id"]], x["line"].strip()) for x in (data.get("lines") or [])
@@ -378,7 +397,7 @@ def run(a) -> None:
     jbrief = (common + "\n\n===== THE VOLUME'S FULL ARC: plot, strands, subplots, outcomes, "
               "and the jacket-promise table (check every promise against it) =====\n"
               f"{arc_section(v)}")
-    prose = volume_text(v)
+    prose = "" if a.seed else volume_text(v)
     page = words(prose_only(v))
     angles = ANGLES[:a.angles]
     paidlanes = [m for m in list(drafters.values()) + list(judges.values())
@@ -391,9 +410,21 @@ def run(a) -> None:
         return
     if paidlanes and not a.paid:
         raise SystemExit("paid lanes present; pass --paid only with the author's authorization")
-    rd = OUT / f"vol{v}" / datetime.now().strftime("%Y%m%d-%H%M")
+    rd = Path(a.resume).resolve() if a.resume else OUT / f"vol{v}" / datetime.now().strftime("%Y%m%d-%H%M")
     rd.mkdir(parents=True, exist_ok=True)
     cands: dict[str, dict] = {}
+    if a.resume:
+        # Reuse the round-1 drafts already paid for; re-gate them; judge from round 1.
+        for f in sorted(rd.glob("r1-*.md")):
+            cid = f.stem
+            _, k, i = cid.split("-")
+            t = re.sub(r"\n*<!-- gate:.*?-->\s*$", "", f.read_text(), flags=re.S).strip()
+            cands[cid] = {"drafter": k, "model": drafters.get(k, DRAFTERS[k]), "text": t,
+                          "gate": gate(t, page), "warn": warnings(t, page),
+                          "angle": angles[int(i) - 1] if int(i) <= len(angles) else ""}
+            print(f"  {cid}: {'PASS' if not cands[cid]['gate'] else 'GATE'} (resumed)", flush=True)
+        for f in list(rd.glob("r[2-9]-*.md")) + list(rd.glob("judge-*.json")):
+            f.rename(f.with_suffix(f.suffix + ".stale"))
 
     def one(job):
         k, m, i, ang = job
@@ -410,7 +441,40 @@ def run(a) -> None:
             return cid, {"drafter": k, "model": m, "text": "", "gate": [f"failed: {e}"],
                          "angle": ang}
 
-    jobs = [(k, m, i, ang) for k, m in drafters.items() for i, ang in enumerate(angles)]
+    if a.seed:
+        # Seeded run (author 2026-12-18): the seeds compete as they are, and every drafter
+        # revises each seed from the brief and the author's direction (no prose read).
+        def seeded(job):
+            k, m, sid, text = job
+            cid = f"r1-{k}-{sid}"
+            try:
+                t, _ = revise(m, text, f"[author] {a.direction}", brief, a.paid, f"jacket-{cid}")
+                errs = gate(t, page)
+                if errs:
+                    t = repair(m, t, errs, brief, a.paid, f"jacket-{cid}-repair")
+                    errs = gate(t, page)
+            except Exception as e:  # noqa: BLE001
+                t, errs = "", [f"failed: {e}"]
+            return cid, {"drafter": k, "model": m, "text": t, "gate": errs,
+                         "angle": f"revision of seed {sid}", "warn": warnings(t, page)}
+        seeds = {}
+        for f in a.seed:
+            sid = Path(f).stem.replace("-", "")
+            seeds[sid] = Path(f).read_text().strip()
+            cid = f"r1-seed-{sid}"
+            cands[cid] = {"drafter": "seed", "model": "seed", "text": seeds[sid],
+                          "gate": gate(seeds[sid], page), "angle": "author seed",
+                          "warn": warnings(seeds[sid], page)}
+            (rd / f"{cid}.md").write_text(seeds[sid] + "\n")
+            print(f"  {cid}: {'PASS' if not cands[cid]['gate'] else 'GATE ' + '; '.join(cands[cid]['gate'])}")
+        with ThreadPoolExecutor(max_workers=6) as pool:
+            for cid, c in pool.map(seeded, [(k, m, sid, t) for k, m in drafters.items()
+                                            for sid, t in seeds.items()]):
+                cands[cid] = c
+                (rd / f"{cid}.md").write_text(c["text"] + "\n")
+                print(f"  {cid}: {'PASS' if not c['gate'] else 'GATE ' + '; '.join(c['gate'])[:120]}")
+    jobs = [] if (a.resume or a.seed) else [(k, m, i, ang) for k, m in drafters.items()
+                                            for i, ang in enumerate(angles)]
     with ThreadPoolExecutor(max_workers=6) as pool:
         for cid, c in pool.map(one, jobs):
             cands[cid] = c
@@ -432,6 +496,9 @@ def run(a) -> None:
         notes_by = {c: [] for c in field}
         for jk, rank, notes, raw in res:
             (rd / f"judge-r{r}-{jk}.json").write_text(raw)
+            if not rank:
+                print(f"  judge {jk}: no usable ranking, left out of round {r}", flush=True)
+                continue
             n = len(rank)
             perjudge[jk] = {c: n - i for i, c in enumerate(rank)}
             for c, p in perjudge[jk].items():
@@ -478,8 +545,9 @@ def run(a) -> None:
                                                              "model": cands[bank[ad][0]]["model"],
                                                              "line": bank[ad][1]}}
 
-        with ThreadPoolExecutor(max_workers=len(top)) as pool:
-            for nid, c in pool.map(rv, top):
+        to_revise = [c for c in top if cands[c]["drafter"] != "seed"]
+        with ThreadPoolExecutor(max_workers=max(1, len(to_revise))) as pool:
+            for nid, c in pool.map(rv, to_revise):
                 cands[nid] = c
                 (rd / f"{nid}.md").write_text(c["text"] + "\n")
                 if not c["gate"]:
@@ -528,7 +596,7 @@ def update_ledger(run_id, v, cands, history, judges):
                 jp[1] += 1
     for c in history[-1]["promoted"]:
         M[cands[c]["model"]]["finalist"] += 1
-    for h in history:
+    for h in history[:-1]:   # the last round's bank is never offered
         for b in h.get("bank", []):
             M[b["model"]]["banked"] = M[b["model"]].get("banked", 0) + 1
     for x in cands.values():
@@ -567,10 +635,16 @@ def pick(run_dir: str, cid: str) -> None:
 
 
 def main() -> None:
+    sys.stdout.reconfigure(line_buffering=True)
     ap = argparse.ArgumentParser(description=(__doc__ or "").split("\n\n")[0])
     ap.add_argument("--volume", type=int)
-    ap.add_argument("--drafters", nargs="+", default=list(DRAFTERS), choices=list(DRAFTERS))
-    ap.add_argument("--judges", nargs="+", default=list(JUDGES), choices=list(JUDGES))
+    ap.add_argument("--drafters", nargs="+", default=DEFAULT_DRAFTERS, choices=list(DRAFTERS))
+    ap.add_argument("--judges", nargs="+", default=DEFAULT_JUDGES, choices=list(JUDGES))
+    ap.add_argument("--seed", nargs="+", metavar="FILE",
+                    help="seeded run: these jackets enter round 1 as candidates, and every "
+                         "drafter revises each one (no full-volume read; cheap)")
+    ap.add_argument("--direction", default="",
+                    help="the author's direction for a seeded run's revisions")
     ap.add_argument("--angles", type=int, default=2)
     ap.add_argument("--rounds", type=int, default=3)
     ap.add_argument("--top", type=int, default=3)
@@ -579,6 +653,8 @@ def main() -> None:
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--pick", nargs=2, metavar=("RUN_DIR", "CANDIDATE"))
     ap.add_argument("--ledger", action="store_true")
+    ap.add_argument("--resume", metavar="RUN_DIR",
+                    help="reuse a run's round-1 drafts; re-gate and judge from round 1")
     a = ap.parse_args()
     if a.ledger:
         return print_ledger()

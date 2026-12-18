@@ -31,6 +31,13 @@ Defaults (author 2026-12-18): drafters **opus, sol, kimi, glm, deepseek**; judge
 2 angles per drafter, 3 rounds, top 3 promoted. Narrow with `--drafters`/`--judges`;
 never add a paid model the author did not name.
 
+**Ergo as a judge (author 2026-12-18):** it reasons past its budget. It runs at medium
+effort under the `jacket-judge` policy (40k output cap); a judge with no usable ranking
+is left out of that round, never filled in. If ergo fails again, drop it from the
+panel. **Substitute: muse-wonder** — a strong drafter but costly on full-volume input
+(~$4.9/M tokens in on the 2026-12-17 structural letters: ~$0.55 per Vol 2 read), and
+cheap as a judge (brief plus candidates, ~15k in, little reasoning: ~$0.08 a call).
+
 **The gate** (before any judge): no 6-word run shared with the prose, no italicized
 quotation (book titles exempt), no age-coded word from the jacket rule, 120–320 words.
 A failing draft gets one repair. 5-word shared runs and the wider retail-screen words

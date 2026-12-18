@@ -1,0 +1,126 @@
+{
+  "promise_checks": {
+    "scope": "Checked against the supplied arc and excerpts. Unverified scene details are distinguished from contradicted promises. Signature-line freshness cannot be fully certified without the manuscript.",
+    "C1": [
+      {"promise": "Patient, explicit pleasure; meals; a drawer for Vee", "check": "Supported by the relationship and drawer strands; the particular meals are not independently documented."},
+      {"promise": "Vee chooses each step but cannot name the relationship publicly", "check": "Kept: agency and the central naming conflict."},
+      {"promise": "Brunch confessions become a second seduction", "check": "Kept: the volume's stated premise."},
+      {"promise": "Randi and Pace are lovers who chose Vee without her knowledge", "check": "Kept: the open plan."},
+      {"promise": "Vee recounts spanking and photographs", "check": "Unverified: these specific disclosures are absent from the supplied arc."},
+      {"promise": "Pleasure increases Vee's desire; she anticipates and initiates kisses with Randi", "check": "Growing desire and two kisses are supported; the precise progression from waiting to reaching is not independently documented."},
+      {"promise": "Randi's desire exceeds the game; Pace's love and fear sustain his silence", "check": "Kept: both turns are explicit in the arc."},
+      {"promise": "Confiding increases entanglement while Vee seeks a name", "check": "Kept."},
+      {"promise": "Chosen pleasure becomes costly love for all three", "check": "Kept, without disclosing the resolution."}
+    ],
+    "C2": [
+      {"promise": "Randi and Pace chose Vee; her explicit brunch disclosures participate in their seduction", "check": "Kept; their existing relationship is insufficiently explicit."},
+      {"promise": "The young mathematician offers pleasure, domestic warmth, attention and consent", "check": "Kept broadly; garlic on the stove is unverified."},
+      {"promise": "Pace offers tenderness but withholds a relationship name", "check": "Kept."},
+      {"promise": "Randi receives secrets Vee cannot tell anyone else", "check": "The confidence is kept; its absolute exclusivity is unverified."},
+      {"promise": "Randi fastens borrowed heels and exchanges kisses with Vee", "check": "Kissing is kept; the heels detail is unverified."},
+      {"promise": "Vee calls Randi her best friend while Randi recognizes love", "check": "Kept."},
+      {"promise": "Pace avoids naming a future; Randi's wanting exceeds the plan", "check": "Randi's turn is kept. Future commitment broadens the documented conflict about naming their present relationship."},
+      {"promise": "Vee begins consciously understanding that she wants both", "check": "UNKEPT as framed: the supplied brief preserves Vee's failure to recognize the sapphic attraction."},
+      {"promise": "Her choices increasingly entangle all three", "check": "Kept."}
+    ],
+    "C3": [
+      {"promise": "Randi and Pace are lovers who chose Vee", "check": "Kept and immediately legible."},
+      {"promise": "Vee asks for a relationship name despite attentive, consensual, explicit intimacy", "check": "Kept."},
+      {"promise": "Pace heats the whole house and cooks for her", "check": "Domestic care fits; these exact actions are unverified."},
+      {"promise": "Vee takes her relationship question to Randi's brunch table", "check": "Kept."},
+      {"promise": "Randi's attention and lingering goodbye kisses seduce Vee", "check": "Kept."},
+      {"promise": "Vee wants more from the kisses while refusing to acknowledge it", "check": "Kept at the level of the brief's reader-visible, unrecognized attraction."},
+      {"promise": "Vee remains unaware of the steering as the game becomes real", "check": "Kept."},
+      {"promise": "Vee's freely chosen involvement creates trouble", "check": "Kept, though the cue is less unmistakable than the brief requests."}
+    ],
+    "C4": [
+      {"promise": "Explicit, patient pleasure; meals; a drawer; freely chosen involvement", "check": "Supported broadly; particular meals remain unverified."},
+      {"promise": "Vee cannot name her relationship with Pace publicly", "check": "Kept."},
+      {"promise": "Randi's attentive reception makes brunch disclosures seductive", "check": "Kept."},
+      {"promise": "Vee recounts spanking and photographs", "check": "Unverified against the supplied arc."},
+      {"promise": "Desire grows; Vee anticipates and reaches for Randi's kisses", "check": "Desire and kissing are supported; the precise progression is unverified."},
+      {"promise": "Randi and Pace are lovers who chose Vee", "check": "Kept, but disclosed late in the copy."},
+      {"promise": "Randi exceeds the game's rules emotionally; Pace fears declaring his love", "check": "Kept."},
+      {"promise": "Confessions deepen their entanglement around a truth Vee seeks", "check": "Kept if the truth means Pace's love; ambiguous if it means conscious recognition of the three-person configuration."},
+      {"promise": "Freely chosen pleasure leads to costly love", "check": "Kept."}
+    ],
+    "C5": [
+      {"promise": "Vee cannot ask what she is to Pace", "check": "UNKEPT literally: she does press the question, and the copy immediately contradicts itself."},
+      {"promise": "Pace supplies domestic care and patient, particular bodily attention but no relationship name", "check": "Kept broadly; heating the whole house is unverified."},
+      {"promise": "Brunch becomes the place for Vee's question and confidences", "check": "Kept."},
+      {"promise": "Randi's listening itself seduces Vee", "check": "Kept."},
+      {"promise": "Randi kneels to fasten someone else's heels on Vee", "check": "Unverified."},
+      {"promise": "Their goodbye kiss becomes erotically charged and leaves a sensory aftereffect", "check": "Charged kissing is kept; carrying Randi's taste home is unverified."},
+      {"promise": "Randi and Pace are lovers who have chosen Vee together since September", "check": "The plan is kept; the date is unverified."},
+      {"promise": "None understands the extent or cost of the game's becoming real", "check": "Compatible as opening uncertainty; the volume supplies increasing recognition."},
+      {"promise": "Vee's agency contributes to the tightening", "check": "Kept."}
+    ],
+    "C6": [
+      {"promise": "The joint choice of Vee extends into seductive explicit brunch disclosures", "check": "Kept."},
+      {"promise": "Pace offers pleasure, domestic care and affirmative consent", "check": "Kept broadly; garlic on the stove is unverified."},
+      {"promise": "Vee becomes safe enough to desire without shame", "check": "UNKEPT as an unqualified state: shame remains an active psychological engine."},
+      {"promise": "Pace withholds a relationship name despite tenderness", "check": "Kept."},
+      {"promise": "Randi receives otherwise untellable secrets, fastens borrowed heels and kisses Vee", "check": "Confiding and kissing are kept; exclusivity and heels are unverified."},
+      {"promise": "Vee names friendship while Randi recognizes love", "check": "Kept."},
+      {"promise": "The lovers' game becomes real for all three", "check": "Kept."},
+      {"promise": "Pace avoids naming the future", "check": "Broadens the present-tense naming conflict into a commitment question."},
+      {"promise": "Vee desires both the attentive man and the woman who makes her feel chosen", "check": "Kept as reader knowledge; the balanced formulation risks implying Vee's conscious understanding."},
+      {"promise": "Freely chosen steps bind all three more tightly", "check": "Kept, but insufficiently dark to reliably defeat romance expectations."}
+    ]
+  },
+  "ranking": ["C1", "C4", "C3", "C2", "C6", "C5"],
+  "notes": {
+    "C1": {
+      "strength": "Best balance of the naming conflict, concrete erotic appeal, brunch intimacy and costly mutual love. Warmth and agency attract both targets; kissing signals the sapphic strand without promising its consummation. The plan arrives early enough to establish complicity.",
+      "weakness": "The opening inventory is crowded, and 'Pace loves her too much' risks romanticizing his withholding. Spanking and photographs require manuscript verification. The closing cadence closely echoes the previous jacket.",
+      "revise": "Replace 'Pace loves her too much to risk saying so' with a formulation that makes his fear, rather than the magnitude of his love, responsible for his silence.",
+      "unkept": []
+    },
+    "C4": {
+      "strength": "Strong physical specificity and fluent movement from bed to brunch to emotional entanglement. The cost cue is clear, and the attraction remains proportionate to this volume.",
+      "weakness": "Withholds the known configuration until the third paragraph and omits Pace's identifying role. 'A truth Vee is already asking for by another name' is polished but obscure, particularly for a cold reader.",
+      "revise": "Move the lovers-and-joint-choice sentence into the opening paragraph and identify Pace there as the young mathematician.",
+      "unkept": []
+    },
+    "C3": {
+      "strength": "Most disciplined about the open plan and Vee's unrecognized attraction. Its restraint protects the landing, preserves agency and avoids selling an accomplished three-person relationship.",
+      "weakness": "The first two sentences establish configuration and conflict but little pleasure. 'In bed he is explicit' describes writing rather than a person. Repeated 'Randi, who' fragments feel composed for effect; the closing trouble cue is faint and derivative of Book One.",
+      "revise": "Replace 'in bed he is explicit and unhurried' with a concrete description of Pace's attentive erotic behavior.",
+      "unkept": []
+    },
+    "C2": {
+      "strength": "Excellent above-the-fold premise, clear consent, domestic warmth and an effective tightening close. Both target readers can identify the pleasure on offer quickly.",
+      "weakness": "Makes Vee more conscious of wanting both people than the brief allows. 'Naming a future' nudges the conflict toward conventional romantic commitment. The lovers' relationship should be stated, not inferred from their joint choice.",
+      "revise": "Replace Vee's stated understanding of wanting both with an observable response to Randi's kisses that Vee still calls friendship.",
+      "unkept": [
+        "And Vee is beginning to understand how much she wants them both."
+      ]
+    },
+    "C6": {
+      "strength": "Clear, accessible and strongly calibrated to consent-seeking readers. Names the original lovers and the mutual emotional turn without suggesting a threesome.",
+      "weakness": "Promises freedom from shame, then ends with binding language that could readily advertise a romance. The final paragraph summarizes character functions instead of performing interiority; 'as if each confession matters' also weakens Randi's sincerity.",
+      "revise": "Replace 'safe enough to want without shame' with language showing that Vee can choose pleasure while still experiencing shame.",
+      "unkept": [
+        "he makes her feel safe enough to want without shame"
+      ]
+    },
+    "C5": {
+      "strength": "The brunch transition has rhythm, and the bodily attention feels particular. The kissing is unmistakable without explicitly promising a sapphic relationship.",
+      "weakness": "The opening contradiction obscures the actual conflict. The plan arrives late, consent is mostly deferred to the closing formula, and the accumulating Randi fragments overemphasize the sapphic strand. 'Chin on her hands and asks for more' conspicuously recycles the previous jacket; manuscript freshness remains unverified.",
+      "revise": "Replace the opening paradox with two sentences establishing Pace's refusal to name the relationship and Randi's participation in their shared plan.",
+      "unkept": [
+        "Vee has one question she can't ask and can't stop asking."
+      ]
+    }
+  },
+  "lines": [
+    {
+      "id": "C2",
+      "line": "Each one leaves all three with less room to escape what their game has become."
+    },
+    {
+      "id": "C5",
+      "line": "So she takes the question where she takes everything now: to brunch."
+    }
+  ]
+}

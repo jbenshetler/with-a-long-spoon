@@ -1,0 +1,58 @@
+```json
+{
+  "ranking": ["C6", "C2", "C5", "C4", "C3", "C1"],
+  "notes": {
+    "C6": {
+      "strength": "Hits every target in one cohesive, warm-first voice: the plan sits above the fold, all three principals are cleanly tagged, the explicitness is concrete rather than coy ('makes her come with a patience that feels like worship'), consent is framed as Vee's agency ('Every step is hers'), and both shame and appetite ('the wanting that only sharpens when fed') are woven in organically. Accurately calibrates the sapphic attraction while keeping Vee's blindness intact, warns off dark-romance readers cleanly, and echoes Volume 1's closing cadence without repeating it.",
+      "weakness": "Overuses 'want/wanting' four times across three paragraphs ('never wanted so much... happy wanting it', 'asks what she wants', 'the wanting that only sharpens'), which slightly dulls an otherwise sharp prose rhythm.",
+      "revise": "Vary two of the four 'want/wanting' instances (for example, replace 'asks what she wants' with 'asks before he takes' or 'asks for each step') to tighten the cadence.",
+      "unkept": []
+    },
+    "C2": {
+      "strength": "Graceful, psychologically exact prose that nails the warmth, the shame-and-hunger texture ('the pleasure, the shame, the wanting that only sharpens when fed'), and the calibrated sapphic tension ('Vee calls Randi her best friend; Randi knows she is falling in love'). Clean legibility and strong hook above the fold.",
+      "weakness": "Too polite on the explicitness—never uses the word 'explicit' outside the series tagline and softens the sex to 'every tenderness' and 'the pleasure'—and omits a positive her-agency consent beat ('asks before he takes' puts the focus on Pace's restraint rather than Vee's choosing).",
+      "revise": "Make the sex concretely explicit in paragraph two and add a positive agency beat ('Every step is hers' or 'every freely given yes') so the anti–Fifty Shades hook lands unmistakably.",
+      "unkept": []
+    },
+    "C5": {
+      "strength": "Strong concrete detail ('dinners cooked for her hunger, a drawer cleared for her things'), puts the plan above the fold, and captures Pace's psychological interiority ('Pace loves Vee and is more afraid of it than she can guess, so he stays silent') better than any other candidate.",
+      "weakness": "Missing the shame engine, 'patient, explicit pleasure' reads a bit stiffly, 'Vee Thorne' is an awkward half-formal name next to Volume 1's 'Vivienne Thorne... Everyone calls her Vee', and having Vee actively 'waiting for Randi's goodbye kisses, then leaning into them' overstates her conscious awareness of her desire for Randi, risking over-promising to queer readers.",
+      "revise": "Keep Vee's blindness to her own wanting ('Vee calls it friendship' rather than consciously waiting for and leaning into the kisses), drop 'Thorne', and thread Vee's shame into what she brings to Randi's brunch table.",
+      "unkept": [
+        "Vee finds herself waiting for Randi's goodbye kisses, then leaning into them"
+      ]
+    },
+    "C4": {
+      "strength": "Puts the plan above the fold, keeps Vee's blindness to her attraction to Randi exact ('Vee calls it friendship and never lets herself name the other wanting'), and lands strong positive-agency consent beats ('making every yes feel wholly hers', 'keeps choosing him anyway').",
+      "weakness": "The opening sentence trips over its own logic ('thinks Randi is her glamorous best friend and Pace... is the man she is falling for'—both of which are true, not illusions); 'warmth, attention, and explicit pleasure' reads like a checklist from a brief; omits shame, hunger, and Pace's love for Vee; and ends on a flat dark cue.",
+      "revise": "Rewrite sentence one so the contrast is between what Vee knows and the hidden plan (not calling her own feelings an illusion), replace 'warmth, attention, and explicit pleasure' with concrete sensory detail, and sharpen the final dark cue.",
+      "unkept": []
+    },
+    "C3": {
+      "strength": "Warm, specific domestic and erotic texture ('dinners cooked for her hunger, a drawer cleared for her things') and a crisp rendering of Pace's fear beneath his silence.",
+      "weakness": "Buries the plan at the end of paragraph two—well below the retail 'read more' fold—so the opening reads like a conventional romance; omits shame; invents agreed-upon 'rules' between Randi and Pace; and overstates Vee's conscious pursuit of Randi's kisses.",
+      "revise": "Move the plan (Randi and Pace as lovers who chose Vee together) into the first two sentences above the fold, cut 'past every rule she and Pace agreed on', and restore Vee's blindness to her attraction to Randi.",
+      "unkept": [
+        "Randi wants Vee past every rule she and Pace agreed on",
+        "Vee finds herself waiting for Randi's goodbye kisses, then leaning into them"
+      ]
+    },
+    "C1": {
+      "strength": "Accurate on Vee's blindness to the sapphic charge ('Vee calls it friendship and never lets herself name the other wanting') and clear on the consent-as-agency beat.",
+      "weakness": "The closing line ('A warm reception is also what you call walking into fire') explains the title's pun aloud—a direct turn-off for the romance-graduate reader—and injects a hostile, sinister note that violates warmth-first positioning. The opening sentence is tangled with double appositives before tagging Vee, 'warmth, attention, and explicit pleasure' reads like a list, and shame and hunger are absent.",
+      "revise": "Cut the title-pun closing line entirely and replace it with an earned, warmth-first dark cue; untangle sentence one by leading with Vee; and replace the abstract list in paragraph two with concrete erotic and emotional detail.",
+      "unkept": []
+    }
+  },
+  "lines": [
+    {
+      "id": "C4",
+      "line": "Vee calls it friendship and never lets herself name the other wanting."
+    },
+    {
+      "id": "C3",
+      "line": "Pace loves Vee and fears it more than she can guess, so he keeps his silence."
+    }
+  ]
+}
+```

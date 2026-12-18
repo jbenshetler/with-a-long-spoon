@@ -1,0 +1,178 @@
+{
+  "promise_checks": {
+    "C1": [
+      {"promise": "Vee confides over brunch; Randi relays every confession except what she withholds.", "status": "UNKEPT as an absolute: Randi's withdrawal from Pace interrupts this circulation."},
+      {"promise": "Pace offers domestic care, attentive sex, and agency while withholding a relationship name.", "status": "KEPT"},
+      {"promise": "Vee cannot explain the relationship to her roommate or mother.", "status": "KEPT in the supplied jacket-promise context"},
+      {"promise": "Randi's friendship becomes physically charged; Vee continues calling it friendship.", "status": "KEPT"},
+      {"promise": "Goodbye kisses lengthen each week.", "status": "UNKEPT as a weekly schedule; the arc supports progression, not that frequency."},
+      {"promise": "All three fall in love, conceal something, and face emotional costs.", "status": "KEPT"}
+    ],
+    "C2": [
+      {"promise": "Randi and Pace jointly choose Vee; her sexual confidences further the seduction.", "status": "KEPT"},
+      {"promise": "Vee experiences growing desire through freely chosen, tender sex.", "status": "KEPT"},
+      {"promise": "Pace's refusal to name their relationship costs them both.", "status": "KEPT"},
+      {"promise": "Randi listens, helps with heels, and shares increasingly wanted kisses with Vee.", "status": "KEPT"},
+      {"promise": "Randi falls in love; the game becomes real for all three.", "status": "KEPT"},
+      {"promise": "Pace wants a shared future in which nobody leaves.", "status": "UNKEPT: the supplied arc establishes love and fear, not this formulated future."},
+      {"promise": "Randi wants Vee both for herself and for the original shared plan.", "status": "PARTLY SUPPORTED: her independent desire is established; the continuing balance with the plan is not."},
+      {"promise": "Vee trusts them completely; her freely given consent carries emotional danger.", "status": "PARTLY SUPPORTED: the danger is delivered, but total trust erases her resistance and knowledge of Randi's secret."}
+    ],
+    "C3": [
+      {"promise": "Pace combines cooking and sexual exploration; Vee recounts sex, spanking, and photography to Randi.", "status": "KEPT"},
+      {"promise": "Brunch is a standing Saturday appointment.", "status": "UNKEPT: the brief explicitly withdraws the fixed weekly promise."},
+      {"promise": "Vee's confessions continue circulating through Randi and Pace's bed.", "status": "UNKEPT as the volume's continuing arrangement; Randi pulls away from Pace."},
+      {"promise": "Both seducers fall in love; Vee reciprocates Randi's kisses.", "status": "KEPT"},
+      {"promise": "Randi remains most deeply dishonest with herself about loving Vee.", "status": "PARTLY SUPPORTED: this omits her eventual private acknowledgment."},
+      {"promise": "Vee's demand precipitates a rupture, and Randi equips her to return.", "status": "KEPT, but spends the closing convergence"},
+      {"promise": "Freely chosen desire produces unforeseen costs.", "status": "KEPT"}
+    ],
+    "C4": [
+      {"promise": "Pace offers explicit pleasure, meals, a drawer, and agency without a relationship name.", "status": "KEPT"},
+      {"promise": "Vee confides sexual experiences over brunch and increasingly seeks Randi's kisses.", "status": "KEPT"},
+      {"promise": "Randi and Pace are lovers who chose Vee together.", "status": "KEPT"},
+      {"promise": "Love destabilizes their plan; Pace's fear keeps him silent.", "status": "KEPT"},
+      {"promise": "Vee leaves, and Randi helps her return to Pace.", "status": "KEPT, but reveals the late-volume mechanism"},
+      {"promise": "Friendship becomes desire, all three fall in love, and freely chosen pleasure becomes dangerous.", "status": "KEPT"}
+    ],
+    "C5": [
+      {"promise": "Vee wants Pace intensely but cannot name their relationship, even to him.", "status": "PARTLY SUPPORTED: wanting a name is central, but 'Not to him' obscures her direct confrontation."},
+      {"promise": "Brunch includes disclosures of dancing, cooking, consensual sexual games, and care.", "status": "KEPT"},
+      {"promise": "Confiding seduces both women.", "status": "KEPT"},
+      {"promise": "Randi and Pace trade every detail of Vee as an ongoing shared indulgence.", "status": "UNKEPT as a continuing arrangement across this volume; their estrangement matters."},
+      {"promise": "The game has become real for all three, and freely given consent carries costs.", "status": "KEPT"}
+    ],
+    "C6": [
+      {"promise": "Pace provides domestic belonging and explicit, patient pleasure while withholding a name.", "status": "KEPT"},
+      {"promise": "Vee confides sexual experiences; Randi welcomes them; Vee initiates further kissing.", "status": "KEPT"},
+      {"promise": "Randi and Pace secretly chose Vee together.", "status": "KEPT"},
+      {"promise": "Pace loves Vee but fears declaration; Randi's desire exceeds the plan.", "status": "KEPT"},
+      {"promise": "Vee returns to Pace in a coat and heels by her own choice.", "status": "KEPT, but spends the climax's visual setup"},
+      {"promise": "All three move into consequential love despite freely given consent.", "status": "KEPT"}
+    ],
+    "C7": [
+      {"promise": "Vee repeatedly wants an answer about her relationship; Pace offers care and pleasure without naming it.", "status": "KEPT"},
+      {"promise": "Brunch confession functions as seduction.", "status": "KEPT"},
+      {"promise": "Randi helps Vee with heels; their kisses become unmistakably charged.", "status": "KEPT"},
+      {"promise": "Randi and Pace are lovers who jointly chose Vee.", "status": "KEPT"},
+      {"promise": "Their plan becomes emotionally real and costly while Vee retains agency.", "status": "KEPT"}
+    ],
+    "C8": [
+      {"promise": "Pace offers warmth, food, sex, and agency while withholding a relationship name.", "status": "KEPT"},
+      {"promise": "This arrangement has lasted two months.", "status": "NOT VERIFIED by the supplied arc"},
+      {"promise": "Vee attends brunch every Saturday and kisses lengthen every week.", "status": "UNKEPT: the brief specifically rejects that scheduling promise."},
+      {"promise": "Vee recounts a playful swat and its involuntary bodily consequences.", "status": "KEPT"},
+      {"promise": "Vee calls her charged relationship with Randi friendship.", "status": "KEPT"},
+      {"promise": "Randi carries every confession back to Pace's bed.", "status": "UNKEPT: the absolute conflicts with withholding and withdrawal."},
+      {"promise": "Pace loves Vee; Randi wants her independently; all three face hurt.", "status": "KEPT, but the final sentence forecasts consequences rather than tightening"}
+    ],
+    "C9": [
+      {"promise": "Pace provides domestic tenderness, attentive consensual sex, and overnight intimacy.", "status": "KEPT"},
+      {"promise": "This kind of man is the one thing Vee never allowed herself to want.", "status": "NOT VERIFIED: this supplies a definitive account of her prior desire."},
+      {"promise": "Vee wants a publicly usable relationship name, which Pace withholds.", "status": "KEPT"},
+      {"promise": "Randi listens with erotic interest; she and Pace chose Vee together.", "status": "KEPT"},
+      {"promise": "Goodbye kisses lengthen while Vee rationalizes them as European custom.", "status": "PARTLY SUPPORTED: kissing and misrecognition are established; this specific rationalization is not supplied."},
+      {"promise": "All three fall in love and incur costs.", "status": "KEPT"}
+    ],
+    "C10": [
+      {"promise": "Vee wants a relationship name; Randi wants sexual confidences and Vee herself.", "status": "KEPT"},
+      {"promise": "Pace gives Vee pleasure without shame.", "status": "UNKEPT as written: shame remains an active psychological engine within her pleasure."},
+      {"promise": "Pace offers tenderness and choice; Vee loves him; he withholds the words she wants.", "status": "KEPT"},
+      {"promise": "Brunch confession becomes seduction, and Vee increasingly wants Randi's kisses.", "status": "KEPT"},
+      {"promise": "Randi and Pace are secret lovers whose plan draws Vee closer.", "status": "KEPT"},
+      {"promise": "Randi carries every secret back to Pace.", "status": "UNKEPT: her withholding and withdrawal are consequential developments."},
+      {"promise": "Pace recognizes his love, Randi's desire becomes independent, and their game becomes consequential.", "status": "KEPT"}
+    ]
+  },
+  "ranking": ["C4", "C7", "C10", "C2", "C6", "C1", "C9", "C8", "C3", "C5"],
+  "notes": {
+    "C4": {
+      "strength": "The strongest combination of volume-specific conflict, explicit pleasure, active consent, and honest sapphic charge. Both target readers have reasons to buy; cruelty-seeking readers receive a clear warmth signal.",
+      "weakness": "Discloses the walkout and Randi's role in the return. The promotional summary interrupts otherwise persuasive prose, and the opening delays the three-person configuration.",
+      "revise": "Replace the walkout-and-return disclosure and promotional summary with an unresolved pressure point involving all three.",
+      "unkept": []
+    },
+    "C7": {
+      "strength": "The most fluid warmth-first voice, with convincing domestic intimacy and unmistakable kissing that does not promise a sapphic romance. Protects the ending.",
+      "weakness": "The first two sentences offer a generic relationship question; explicitness arrives only in the inherited descriptor. The repeated Randi fragments feel composed for effect, and 'can't ask' conflicts with the actual confrontation.",
+      "revise": "Rewrite the first two sentences to connect Pace's unnamed sexual relationship directly to Randi's interested listening.",
+      "unkept": []
+    },
+    "C10": {
+      "strength": "Best above-the-fold compression of the two women's wants. Names Pace's role clearly, gives Vee agency, and closes on entanglement without disclosing the resolution.",
+      "weakness": "Two sweeping assurances flatten the book: shame disappears from pleasure, and every secret reaches Pace. The latter also erases Randi's independent development.",
+      "revise": "Replace both absolutes with language preserving Vee's shame and Randi's selective withholding.",
+      "unkept": [
+        "Pace gives Vee pleasure without shame",
+        "Randi carries every secret back to him"
+      ]
+    },
+    "C2": {
+      "strength": "Strongest immediate statement of the shared plan and confession-as-seduction. Warmth, explicitness, consent, and the women's attraction are readily legible.",
+      "weakness": "Invents a settled future-facing intention for Pace and makes Vee's trust too complete. The final consent formulation begins with a defensive negation; 'ravenous' names the appetite instead of embodying it.",
+      "revise": "Replace the future-and-total-trust passage with the competing present desires established by the arc.",
+      "unkept": [
+        "Pace wants a future in which no one leaves."
+      ]
+    },
+    "C6": {
+      "strength": "Concrete domestic and sexual details support the central naming conflict. The kiss Vee returns for gives her desire useful agency.",
+      "weakness": "Spends the closing costume and return, turning the jacket into a compressed synopsis. 'Design,' 'script,' and 'price' accumulate mechanical or ominous emphasis.",
+      "revise": "Remove the coat-and-heels return and end on the unresolved tension between Vee's demand and Randi's growing desire.",
+      "unkept": []
+    },
+    "C1": {
+      "strength": "Clear characterization and a strong central conflict; Randi's selective secrecy gives her independent stakes. Domestic warmth and mutual love prevent a straightforward predator reading.",
+      "weakness": "'Readers will know better' breaks the fictional spell. Weekly escalation and immediate bedside reporting overstate regularity; the ending broadly accuses all three of dishonesty.",
+      "revise": "Replace the scheduled reporting-and-kissing claims with a selective, unscheduled pattern of confidences and attraction.",
+      "unkept": [
+        "every confession goes straight to Pace's bed, except the parts Randi has started keeping for herself",
+        "each week her goodbye kiss on the mouth lasts a little longer"
+      ]
+    },
+    "C9": {
+      "strength": "Patient, attractive prose makes Pace's care tangible and gives the naming conflict social stakes. The women retain a charged relationship without a promised romantic destination.",
+      "weakness": "The long opening delays names and the distinctive configuration. 'Does not listen as a friend' falsely separates desire from genuine friendship. The European explanation is coy and potentially spends a manuscript-specific rationalization.",
+      "revise": "Introduce Pace and Randi in the opening and frame Randi's erotic listening as part of her real friendship.",
+      "unkept": []
+    },
+    "C8": {
+      "strength": "The parallel difficulty naming two relationships is clear and compelling. Warm domestic detail fits the preceding jacket.",
+      "weakness": "Repeats the expressly withdrawn Saturday promise, ignores Randi's withholding, and announces eventual hurt. 'Here is what Vee doesn't know' makes the exposition conspicuous.",
+      "revise": "Rebuild the confession paragraph around Randi's changing loyalties rather than automatic weekly transmission.",
+      "unkept": [
+        "every Saturday she takes it to brunch",
+        "their goodbye kisses last a little longer every week",
+        "Randi carries every confession back to Pace's bed"
+      ]
+    },
+    "C3": {
+      "strength": "Concrete sexual particulars give the erotica reader a clear purchase signal, and Randi's conflicted love has emotional substance.",
+      "weakness": "The overloaded opening compares a person with an appointment. It repeats the scheduling error, models continued bedside reporting, and spends Randi's late intervention and Vee's return. The hunger conceit explains too much.",
+      "revise": "Replace the climax synopsis with an unresolved question about what Vee can accept from Pace.",
+      "unkept": [
+        "a standing Saturday brunch with Randi",
+        "where her confessions go next: home to Pace's bed"
+      ]
+    },
+    "C5": {
+      "strength": "The brunch transition is economical, and confession becomes an intelligible erotic event.",
+      "weakness": "The meal-trading image objectifies Vee and sells the machinery over the warmth. Omitting kisses weakens the f/f warning. The reused closing tagline and listening gesture provide little fresh identity for Book Two.",
+      "revise": "Replace the meal-trading paragraph with Randi's independent desire and Vee's actively reciprocated kisses.",
+      "unkept": [
+        "what Randi does with every detail Pace brings home — the two of them trading Vee between them like a meal neither can finish"
+      ]
+    }
+  },
+  "freshness_note": "No full manuscript is supplied, so absence of signature-line borrowing cannot be certified. Repeated language from the previous jacket is identifiable recycling, but is not automatically a quotation from the book. C3 and C6 spend closing events even where their wording may be new. All candidates retain the required series line.",
+  "lines": [
+    {
+      "id": "C2",
+      "line": "Randi and Pace chose Vee together."
+    },
+    {
+      "id": "C6",
+      "line": "Randi listens as if each confession is a gift."
+    }
+  ]
+}
