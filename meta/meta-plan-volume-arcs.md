@@ -129,7 +129,7 @@ The floor friends (Meg's "He hasn't said it?", Kayla's "boyfriend"); the food an
 | S4 — Cassie | 32, 33, 36, 45 | 9 (36→45) |
 | S5 — Brooke | 28, 29, 40, 53 | 13 (40→53): thin; see todo |
 
-### Jacket promises (`meta-blurb.md:25–41`) — **copy to revisit** (author 2026-12-17)
+### Jacket promises (`meta-blurb.md:25–41`)
 
 | Promise | Delivered |
 |---|---|
@@ -141,8 +141,8 @@ The floor friends (Meg's "He hasn't said it?", Kayla's "boyfriend"); the food an
 | "how real it has become for all three, and what it has begun to cost" | C's outcome |
 
 **Soft spots.**
-- **"Every Saturday she brings all of it to Randi."** {{The Practice Room}} is a Monday, {{One Bite}} a Sunday. Revise to "She brings it all to Randi" (author 2026-12-17).
-- **"Vee calls it friendship."** Not found as such in Volume 2; "Anybody would have" ({{My Friend Randi}}) may carry it. Check at the revisit.
+- **"Every Saturday"** — fixed: "She brings all of it to Randi" (author 2026-12-18).
+- **"Vee calls it friendship"** — delivered: "Randi is my friend… I *like* her." (`forward-and-backward.md:51`); "Best friend. Hers." and the goodbye kiss "a beat past what a friend'…" (`one-bite.md:153–155`); "She's my friend." (`my-friend-randi.md:231`).
 
 ---
 

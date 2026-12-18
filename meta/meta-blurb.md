@@ -30,7 +30,7 @@ External reader-facing copy for *With a Long Spoon* — marketing and positionin
 >
 > Vivienne "Vee" Thorne has found the best thing in her life, and it has no name. Pace, a young mathematician, courtly and exact, sees her as no one ever has. In his house in the woods, the body she has always hidden becomes the thing he treasures, and every step further is hers. When she asks what she is to him out in the world, he tells her to believe what he does, and says nothing more.
 >
-> Every Saturday she brings all of it to Randi: the new hungers, what her body does now, what she can't make sense of alone, and the silence where his word should be. Across a brunch table where nothing is too intimate to tell, Randi wants every detail, slowly, and hands Vee's greed back to her as a gift: *you're just finally hungry out loud.* The goodbye kisses last a little longer each time. Vee calls it friendship.
+> She brings all of it to Randi: the new hungers, what her body does now, what she can't make sense of alone, and the silence where his word should be. Across a brunch table where nothing is too intimate to tell, Randi wants every detail, slowly, and hands Vee's greed back to her as a gift: *you're just finally hungry out loud.* The goodbye kisses last a little longer each time. Vee calls it friendship.
 >
 > What Vee cannot see is that Randi and Pace are lovers, that they chose her together, and that everything she confides travels farther than she knows. What none of them counted on is how real it has become for all three, and what it has begun to cost.
 >
@@ -151,6 +151,7 @@ External reader-facing copy for *With a Long Spoon* — marketing and positionin
 **Repel the wrong reader (prevent 1-star mismatch reviews)**
 - Filter out pure-stroke seekers via interiority + literary voice, never a disclaimer.
 - Signal the girl-girl attraction reader-side (Vee doesn't see it), to warn the f/f-averse.
+- **Target readers (author 2026-12-18):** the romance graduate and the *Fifty Shades* refugee (`reviews/capture-panel/personas/romance-graduate.md`, `fsog-refugee.md`). **Warn off the dark-romance reader:** the warmth and the freely given yes are on the jacket, so a reader who wants cruelty or dubious consent self-selects out. **Don't over-promise to the queer reader:** signal the sapphic attraction and the kissing honestly, enough to warn the f/f-averse, without selling a sapphic romance the volumes don't deliver.
 - One clear dark cue; no HEA-shaped language. Residual risk is the erotic-romance crossover, handled by the dark cue + the *Beauty* comp — not by darkening the warmth (erotica and literary fiction both license the non-HEA ending; only romance punishes it).
 - Say "explicit" plainly.
 
