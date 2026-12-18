@@ -179,6 +179,10 @@ Tournament rules (author 2026-12-18):
 - Retail length: 150-200 words before the series line (hard limits 130-230). The
   first two sentences sit above the store's "read more" fold: the hook lives there.
 - Promise only what the volume delivers (see the arc section's promise table).
+- Turns are hinted, never revealed (author 2026-12-18): state the premise and setup as
+  fact (the plan is the hook); show later turns only as pressure ("wants her more than
+  she meant to," "it turned real," "getting out of control," "it has begun to cost
+  them"); never name what a turn is.
 - Legibility (author 2026-12-18): a jacket reader may not have read the earlier volumes.
   Tag each principal briefly at first mention — who they are, and what they are to Vee:
   Vee (a college junior), Pace (a young mathematician), Randi (her glamorous best
@@ -321,6 +325,9 @@ RUBRIC = """Judge each candidate on:
 5. Series fit with the previous volume's jacket.
 6. Legibility: could a reader who never read the earlier volumes tell who Vee, Pace and
    Randi are, and what each is to Vee, from their first mention?
+Turns are hinted, never revealed: a candidate that names anything on the volume's
+"Do not spend" list (in the arc section) makes an UNKEPT promise. Pressure-language that
+only hints is fine. Anything under "Safe to promise" is delivered.
 Before ranking, list every promise each candidate makes (an event, a turn, a feeling,
 a relationship state) and check it against the volume's arc. A promise the volume does
 not deliver, or one spent from a later volume, is UNKEPT.

@@ -1,0 +1,1691 @@
+[
+ {
+  "persona": "romance-graduate",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "kimiopus",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 4.0,
+   "kimiopus": 5.0
+  },
+  "why": "B gives me the ache and the danger immediately: Vee feels profoundly chosen while I already know the choice was engineered behind her back. The explicit pleasure, domestic intimacy, and growing charge with Randi promise heat with actual emotional consequences.",
+  "nearly_put_off": "The college setting and generic final line—“the fall will cost them”—almost made this feel younger and more trope-driven than I want."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "kimiopus",
+  "buy_position": 0,
+  "likelihood": {
+   "kimiopus": 5.0,
+   "opus": 4.0
+  },
+  "why": "A gives me Vee’s emotional reality first—the ache of feeling chosen while the reader can see the trap—and that’s far more charged than B’s generic “lover she was starving for” pitch. The explicit pleasure, domestic intimacy, and dangerous pull toward Randi promise both heat and actual interiority.",
+  "nearly_put_off": "Pace staying silent could become manufactured-conflict nonsense, especially since I haven’t read book one."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "gpt-5.6-sol",
+  "rep": 2,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "opus",
+  "buy_position": 0,
+  "likelihood": {
+   "opus": 4.0,
+   "kimiopus": 3.0
+  },
+  "why": "A gets to the charged arrangement faster and makes Pace’s consent, Vee’s hunger, and Randi’s complicity feel like the actual engine rather than a twist being coyly staged. The emotional and erotic triangulation sounds intelligent enough that I’d risk starting with book two.",
+  "nearly_put_off": "The college setting and generic ominous final line almost made this feel younger and more melodramatic than I want."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "gpt-5.6-sol",
+  "rep": 3,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "opus",
+  "buy_position": 0,
+  "likelihood": {
+   "opus": 5.0,
+   "kimiopus": 4.0
+  },
+  "why": "A leads with hunger, consent, and a specific erotic dynamic; B’s repeated language about being chosen feels softer and more generic. The brunch-confession charge and the messy, emotionally asymmetrical triad would make me risk starting at book two.",
+  "nearly_put_off": "The college setting and the vague melodrama of “the fall will cost them.”"
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "gpt-5.6-sol",
+  "rep": 4,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "kimiopus",
+  "buy_position": 0,
+  "likelihood": {
+   "kimiopus": 4.0,
+   "opus": 3.0
+  },
+  "why": "A makes Vee’s ignorance and hunger to feel chosen the hook, which gives the triangle emotional danger beyond the sex. The patient explicitness, charged confidences, and messy three-person fall are exactly promising enough to make me risk starting at book two.",
+  "nearly_put_off": "The college setting and the possibility that Pace’s silence is just manufactured conflict."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "kimiopus",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 3.0,
+   "kimiopus": 4.0
+  },
+  "why": "The premise is the same in both, and it's a good one: a three-way where two of them are deceiving her, with a slow turn from game to real. B's opening line, 'she has never felt so chosen,' gives Vee some feeling to carry the hook. A just reports her as 'starving' and having 'found the lover.' I'd pick up the second book of a series on this setup, since it ends with both of them falling and leaves the story open.",
+  "nearly_put_off": "The blurb ends on 'the fall will cost them,' which is a stock line. I also can't tell whether the prose is any good, since I'm judging from a pitch. And I'd be starting at book two with no first book behind me."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "kimiopus",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 3.0,
+   "kimiopus": 4.0
+  },
+  "why": "These are nearly the same book, but B's opening line, that she has never felt so chosen, gives Vee an inner life and an ache, and I want to read her. A opens with a plain setup line and then tells me the secret in a flat way, so it has less pull.",
+  "nearly_put_off": "The blurb leans on the 'it began as a game' secret-triangle setup and the 'fall will cost them' closer, which is a bit stock. I also haven't read book one, so I'm worried about starting on the second book."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "claude-sonnet-5-5",
+  "rep": 2,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "kimiopus",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 3.0,
+   "kimiopus": 4.0
+  },
+  "why": "Both blurbs promise the same thing: explicit, consent-forward heat and a three-way that began as a game and turned real, with a cost still to come. I'm in for book two either way. B's opening line gives me Vee's perspective ('she has never felt so chosen'), and that makes her feel like a person instead of a setup. A opens on a summary of the premise, which is flatter.",
+  "nearly_put_off": "The secret 'they chose her together' setup could turn into manufactured conflict, and 'the fall will cost them' is a generic closer. Neither blurb gives me a hook of its own to set against that."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "claude-sonnet-5-5",
+  "rep": 3,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "opus",
+  "buy_position": 1,
+  "likelihood": {
+   "kimiopus": 3.0,
+   "opus": 4.0
+  },
+  "why": "The two blurbs are nearly identical, but B gives me the stakes up front: Vee is starving, Pace is a man who \"asks before he takes,\" and the secret is that they chose her together. That's a grown-up, charged hook, and it makes the explicit pleasure feel earned. A's opening is thinner, and \"she has never felt so chosen\" is a line I've read before.",
+  "nearly_put_off": "The setup is a bit \"it began as a game,\" and I'm wary of a manufactured-secret plot. The \"fall will cost them\" ending is also generic. I'm also starting on book two, but the ending hints at a cliffhanger, which I like."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "claude-sonnet-5-5",
+  "rep": 4,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "opus",
+  "buy_position": 1,
+  "likelihood": {
+   "kimiopus": 3.0,
+   "opus": 4.0
+  },
+  "why": "The two blurbs are nearly the same book, but B opens with a hook: Vee 'starving' for a lover who 'asks before he takes.' That gives her a want and a specific, charged man, and I want to know who she is before the triangle gets going. A's opening ('has no idea... she has never felt so chosen') is just as good a setup, but it's more generic and a little more passive.",
+  "nearly_put_off": "The 'it began as a game' secret-triangle setup could slide into manufactured conflict, and 'the fall will cost them' is a stock closing line. Neither blurb says whether the book ends on a hook, and I'd rather not start a series on book two without having read book one."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "kimiopus",
+  "buy_position": 0,
+  "likelihood": {
+   "kimiopus": 4.0,
+   "opus": 3.0
+  },
+  "why": "A gives Vee one real interior beat—'never felt so chosen'—and promises explicit, patient heat without explaining its own subtext. B is the same pitch with a slightly more explain-y opening, and 'asks before he takes' reads a little like a consent slogan instead of character.",
+  "nearly_put_off": "It's book two and both blurbs lean hard on 'what she doesn't know' dramatic irony; I'd bail fast if Pace stays a withholding plot device instead of a man with a pulse."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "opus",
+  "buy_position": 0,
+  "likelihood": {
+   "opus": 4.0,
+   "kimiopus": 3.0
+  },
+  "why": "A's opening has more charge and specificity — 'starving for' and 'asks before he takes' tell me the heat is consensual and on-page, and the brunch-confession line promises the kind of charged talking scene I actually want.",
+  "nearly_put_off": "It's book two with a secret triad setup I'd be walking into cold, and B's 'has no idea' opening read like a summary rather than a hook."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 2,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "kimiopus",
+  "buy_position": 0,
+  "likelihood": {
+   "kimiopus": 4.0,
+   "opus": 3.0
+  },
+  "why": "A drops me straight into Vee’s limited POV and the ache of being chosen without being named, which is exactly the kind of charged interiority I want. B reads like a recap with a slogan attached — 'asks before he takes' — and loses the immediacy.",
+  "nearly_put_off": "The ominous 'the fall will cost them' and 'it began as a game' lines flirt with trailer-copy vagueness, and starting on book two without book one is a risk."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 3,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "kimiopus",
+  "buy_position": 0,
+  "likelihood": {
+   "kimiopus": 4.0,
+   "opus": 3.0
+  },
+  "why": "A gives Vee an actual interior in “never felt so chosen,” and the brunch-confession detail has real charge without spelling out the subtext. The explicit pleasure and the withheld name make me want the fall, even if I’m jumping into a series midstream.",
+  "nearly_put_off": "The “it began as a game” and “the fall will cost them” lines feel a little familiar, and starting on book two with a trio already in motion almost made me hesitate."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 4,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "opus",
+  "buy_position": 0,
+  "likelihood": {
+   "opus": 4.0,
+   "kimiopus": 3.0
+  },
+  "why": "A opens with hunger and charge instead of throat-clearing, and the brunch-confession detail promises the explicit, emotionally loaded dynamic I actually want. B is the same book with a flatter, more explanatory opening that tells me what Vee feels rather than making me feel it.",
+  "nearly_put_off": "The two blurbs being near-identical made me suspicious, and 'asks before he takes' plus 'the fall will cost them' flirts with self-important subtext. The explicit pleasure and 'confessing feels like another kind of touch' kept me in."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "glm-5.3",
+  "rep": 0,
+  "error": "Illegal trailing comma before end of object: line 1 column 570 (char 569)"
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "glm-5.3",
+  "rep": 1,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "kimiopus",
+  "buy_position": 0,
+  "likelihood": {
+   "kimiopus": 4.0,
+   "opus": 3.0
+  },
+  "why": "The premise itself hooks me — a triad where the confession scenes are as charged as the sex scenes, and Vee's the one pushing for the name, which means she has wants and an inner life, not just a body things happen to. A's opening puts me inside Vee's feeling of being chosen before the reveal; B front-loads the 'asks before he takes' consent badge like it's checking a marketing box, and I've been trained to smell that.",
+  "nearly_put_off": "It's book two and I haven't read book one — I'd want to know if it stands alone or I'm walking into the middle of a fall."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "glm-5.3",
+  "rep": 2,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "kimiopus",
+  "buy_position": 0,
+  "likelihood": {
+   "kimiopus": 4.0,
+   "opus": 4.0
+  },
+  "why": "The premise has actual interiority — feelings turning real mid-game, a man scared of his own meaning — plus it promises explicit heat that isn't coy. A edges out B because 'she has never felt so chosen' lands harder than a surname I don't have context for.",
+  "nearly_put_off": "It's book two and I haven't read book one, so I'm gambling on missing setup; and 'the fall will cost them' is the kind of vague doom blurb-speak that usually means a miscommunication plot."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "glm-5.3",
+  "rep": 3,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "opus",
+  "buy_position": 1,
+  "likelihood": {
+   "kimiopus": 2.0,
+   "opus": 2.0
+  },
+  "why": "They're the same book with two different copy edits — the 'asks before he takes' line in B is the only thing that nudges it ahead. It reads like it actually delivers the heat with consent baked in, not coy fade-to-black.",
+  "nearly_put_off": "It's book two and the blurb leans on the first book's setup; if the opening chapter doesn't put me in the middle of the charged stuff fast, I'm out."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "glm-5.3",
+  "rep": 4,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "opus",
+  "buy_position": 1,
+  "likelihood": {
+   "kimiopus": 3.0,
+   "opus": 4.0
+  },
+  "why": "Same book, honestly, but B's version gives Vee an appetite of her own right out of the gate — 'the lover she was starving for' and a man who 'asks before he takes' — instead of just being the girl who doesn't know things. I'm buying heat with stakes and a heroine who wants, so B wins the coin flip.",
+  "nearly_put_off": "Both blurbs tiptoe right up to explaining their own subtext ('confessing felt like another kind of touch' — I get it, you can stop underlining), and starting a series at book two with a secret-menage setup could go either way."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "kimi-k3.1-pro",
+  "rep": 0,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "opus",
+  "buy_position": 1,
+  "likelihood": {
+   "kimiopus": 4.0,
+   "opus": 4.0
+  },
+  "why": "B, by a hair—the added “asks before he takes” promises the consent and attentiveness I want alongside the heat. The triad sounds genuinely charged, and Vee driving the pursuit gives me hope she’ll have an inner life rather than just be passed between two glamorous people.",
+  "nearly_put_off": "The secret shared by Pace and Randi could easily become creepy orchestration or betrayal-as-plot-fuel, and “everything except a name” flirts with exactly the kind of avoidable silence I’m tired of."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "kimi-k3.1-pro",
+  "rep": 1,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "kimiopus",
+  "buy_position": 0,
+  "likelihood": {
+   "kimiopus": 4.0,
+   "opus": 3.0
+  },
+  "why": "A, narrowly: “never felt so chosen” gives the deception an emotional cost before the blurb starts selling me on it, and the rest promises explicit heat with three people whose desires might actually matter. B’s “lover she was starving for” feels more like a standard come-on, though they’re otherwise nearly identical.",
+  "nearly_put_off": "The college-junior setup and “the fall will cost them” made me brace for polished-but-manufactured angst, and I’d normally side-eye starting with book two."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "kimi-k3.1-pro",
+  "rep": 2,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "opus",
+  "buy_position": 0,
+  "likelihood": {
+   "opus": 4.0,
+   "kimiopus": 3.0
+  },
+  "why": "A gives me heat, consent, and emotional appetite in the first sentence, and “confessing feels like another kind of touch” promises the charge isn’t going behind a closed door. B is nearly the same book, but its softer opening makes me wait longer for the pulse.",
+  "nearly_put_off": "The secret-selection game could turn manipulative, and Pace withholding a name risks becoming manufactured conflict; starting with book two also gives me pause."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "kimi-k3.1-pro",
+  "rep": 3,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "kimiopus",
+  "buy_position": 0,
+  "likelihood": {
+   "kimiopus": 4.0,
+   "opus": 3.0
+  },
+  "why": "A gets to the secret and the emotional hook faster; the mutual choosing, erotic confession, and Vee actively pressing for what she wants promise heat with actual interiority and stakes.",
+  "nearly_put_off": "The college-junior/glamorous-best-friend setup and the man withholding a name for the relationship could easily curdle into familiar manufactured angst."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "kimi-k3.1-pro",
+  "rep": 4,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "opus",
+  "buy_position": 1,
+  "likelihood": {
+   "kimiopus": 3.0,
+   "opus": 4.0
+  },
+  "why": "B hooks me faster with the lover she was starving for and a man who asks before he takes, while still promising an emotionally messy triad instead of interchangeable alpha posturing. The agency is Vee's, the desire runs in every direction, and it sounds like the cost will be real.",
+  "nearly_put_off": "The college-junior setup and the withheld 'name for what they are' could slide into familiar manufactured angst."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "opus",
+  "buy_position": 0,
+  "likelihood": {
+   "opus": 4.0,
+   "kimiopus": 3.0
+  },
+  "why": "A gives me the line I need immediately: Pace asks, and Vee’s steps toward both relationships remain hers. The secret arrangement worries me, but the tenderness, hunger, and genuinely complicated feelings are strong enough that I’d buy it.",
+  "nearly_put_off": "Pace and Randi choosing Vee together without her knowledge feels dangerously close to treating her as the object of their game."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "opus",
+  "buy_position": 0,
+  "likelihood": {
+   "opus": 4.0,
+   "kimiopus": 3.0
+  },
+  "why": "A gives me the line I need: Pace asks before he takes, and Vee’s desire and every step closer remain hers. The secret arrangement worries me, but “the fall will cost them” suggests the betrayal will matter rather than be excused as romantic.",
+  "nearly_put_off": "They chose her together without her knowledge—and this is book two, so I’d be entering after the relationship began."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gpt-5.6-sol",
+  "rep": 2,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "opus",
+  "buy_position": 1,
+  "likelihood": {
+   "kimiopus": 4.0,
+   "opus": 5.0
+  },
+  "why": "“Asks before he takes” is the reassurance I need before stepping into this much secrecy, and the combination of patient dominance, care, and Vee choosing every step is exactly my heat. I’d buy it despite starting with book two because the emotional triangle already has its hooks in me.",
+  "nearly_put_off": "Pace and Randi secretly choosing Vee together could still make her consent feel engineered rather than fully informed."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gpt-5.6-sol",
+  "rep": 3,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "opus",
+  "buy_position": 1,
+  "likelihood": {
+   "kimiopus": 3.0,
+   "opus": 4.0
+  },
+  "why": "B tells me immediately that Pace asks before he takes, which is exactly the reassurance I need before trusting this much secrecy and intensity. The care, hunger, and Vee choosing every step make me want to risk the second-book start.",
+  "nearly_put_off": "Pace and Randi secretly choosing Vee together—the deception could still turn the whole setup coercive."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gpt-5.6-sol",
+  "rep": 4,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "opus",
+  "buy_position": 1,
+  "likelihood": {
+   "kimiopus": 3.0,
+   "opus": 5.0
+  },
+  "why": "“Pace asks before he takes” tells me immediately that the intensity I want won’t come at Vee’s expense, and the patient pleasure, domestic care, and her active steps toward Randi make me want in. I’d buy B despite starting mid-series because it promises heat rooted in these particular people.",
+  "nearly_put_off": "Pace and Randi secretly choosing Vee together—the deception could turn her consent into an illusion if the book treats it lightly."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "opus",
+  "buy_position": 0,
+  "likelihood": {
+   "opus": 4.0,
+   "kimiopus": 3.0
+  },
+  "why": "\"Asks before he takes\" tells me the consent is real on the page, and the \"found the lover she was starving for\" line makes her desire hers. That's what I read for. B has the same plot but never says he asks, so I'd be taking the care on faith.",
+  "nearly_put_off": "The \"it began as a game\" setup, where two people picked her and she doesn't know. It could turn into manipulation with a wink, and I'd be watching closely to see whether the book treats that as a problem. \"Every step closer is hers\" and Pace's fear kept me from putting it down."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "opus",
+  "buy_position": 0,
+  "likelihood": {
+   "opus": 4.0,
+   "kimiopus": 3.0
+  },
+  "why": "\"Asks before he takes\" tells me up front that his control makes room for her, and that's what I read for. The slow-burn tenderness, the drawer cleared for her, and a heroine whose steps are \"hers\" keep me interested.",
+  "nearly_put_off": "The two of them picked her together and she doesn't know, so the game started as a deception. I'm trusting that \"it turned real\" and \"the fall will cost them\" mean the book treats that seriously and doesn't wink at it."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "claude-sonnet-5-5",
+  "rep": 2,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "opus",
+  "buy_position": 0,
+  "likelihood": {
+   "opus": 4.0,
+   "kimiopus": 3.0
+  },
+  "why": "\"A young mathematician who asks before he takes\" is the consent promise I look for, and B leaves it out. \"Every step closer is hers\" and the patient, explicit pleasure sound like the intensity with warmth that I want.",
+  "nearly_put_off": "The setup is a bit of a trap. Two people picked her as a game and she doesn't know, so I'd want the book to treat that deception as a real betrayal and not a wink. I'd also want the cost of the fall to be honest."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "claude-sonnet-5-5",
+  "rep": 3,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "opus",
+  "buy_position": 1,
+  "likelihood": {
+   "kimiopus": 3.0,
+   "opus": 4.0
+  },
+  "why": "B tells me up front that Pace \"asks before he takes,\" and that's the consent signal I look for. The rest of the blurb is identical to A's, so I'd pick the one that reassures me. I'm still wary of the secret that Pace and Randi chose her together, but \"every step closer is hers\" suggests she has real agency.",
+  "nearly_put_off": "The hidden-arrangement setup, where two lovers picked her without telling her, could be manipulation played as sexy. B's \"asks before he takes\" and A's \"every step closer is hers\" are what kept me reading."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "claude-sonnet-5-5",
+  "rep": 4,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "opus",
+  "buy_position": 0,
+  "likelihood": {
+   "opus": 3.0,
+   "kimiopus": 2.0
+  },
+  "why": "\"Asks before he takes\" and \"the lover she was starving for\" tell me right away that the consent is real and the desire is hers, which is what I read for. The pull toward Pace and Randi sounds intense and tender.",
+  "nearly_put_off": "The setup is a game the two of them started and hid from her. I'd want the book to treat that deception as a real wrong and not as a wink. I also don't like that B frames her as \"chosen\" and never mentions that Pace asks."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "opus",
+  "buy_position": 0,
+  "likelihood": {
+   "opus": 3.0,
+   "kimiopus": 2.0
+  },
+  "why": "A at least puts Pace asking before he takes and Vee’s own hunger up front, and the rest keeps her desire and her steps central. B leads with the deception and “never felt so chosen,” which reads like the book enjoying the trick instead of earning the heat.",
+  "nearly_put_off": "The hidden triad—Pace and Randi choosing Vee together without telling her—is a real consent problem; I’d need the book to treat that as a betrayal, not a sexy wink."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "opus",
+  "buy_position": 1,
+  "likelihood": {
+   "kimiopus": 3.0,
+   "opus": 4.0
+  },
+  "why": "B gives me the reassurance I need up front: he asks before he takes, she's starving for him, and the steps closer are hers. The heat and care are there, and I'd risk the second book for that.",
+  "nearly_put_off": "The secret setup—Randi and Pace choosing her together and the 'game' turning real—could feel like she's being managed rather than courted. I'd need the consent to extend beyond the bedroom and into the arrangement itself."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 2,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "opus",
+  "buy_position": 1,
+  "likelihood": {
+   "kimiopus": 3.0,
+   "opus": 4.0
+  },
+  "why": "B puts the thing I actually need up front: Pace asks before he takes, Vee’s hunger is hers, and every step closer is hers. The tenderness and control are in the same man, which is exactly the combination I stay for.",
+  "nearly_put_off": "The hidden setup—Randi and Pace are lovers and chose her together without her knowing—is a real consent problem. I’d be wary that the secrecy is being played as sexy rather than handled honestly, and since it’s book two I’d want the first book to know how that deception lands."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 3,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "opus",
+  "buy_position": 0,
+  "likelihood": {
+   "opus": 4.0,
+   "kimiopus": 3.0
+  },
+  "why": "A puts \"asks before he takes\" in the first line, and that's the exact sentence I'm scanning every blurb in this genre for — it tells me the heat comes with consent instead of around it, and Vee's drawing a drawer and asking for the name is her agency, not his disregard. B is the same book with that reassurance hidden, and opening on the secret lovers makes it read like a trick played on her rather than something all three are choosing into.",
+  "nearly_put_off": "The shared setup: \"they chose her together\" without her knowing, and \"it began as a game\" — that's a consent problem waiting in the premise, and Pace's silence about what they are sounds like a stretch of chapters where the care stops being on the page. Also it's book two and I've never met any of them."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 4,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "opus",
+  "buy_position": 1,
+  "likelihood": {
+   "kimiopus": 2.0,
+   "opus": 4.0
+  },
+  "why": "B actually says Pace asks before he takes, and that consent signal matters to me; A gives me the same intensity but leaves the care implied. I'd buy B hoping the secrecy is handled with real weight rather than used as a cheap hot button.",
+  "nearly_put_off": "The hidden lovers and 'we chose her together' setup—Vee not knowing Randi and Pace are involved feels like a consent problem dressed as a twist, so I'd need the book to treat that honestly."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "glm-5.3",
+  "rep": 0,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "kimiopus",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 3.0,
+   "kimiopus": 3.0
+  },
+  "why": "The asks-before-he-takes and 'every step closer is hers' is exactly the heat-with-consent I'm hunting for, and B keeps the secret in her POV so I fall with her instead of watching her get played. Three chapters in bed together won't hurt either.",
+  "nearly_put_off": "The setup itself — two lovers 'choosing' Vee as a game without telling her — is the kind of behind-her-back maneuver I've left series over, and only the promise that she keeps asking and every step is hers keeps me clicking buy."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "glm-5.3",
+  "rep": 1,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "opus",
+  "buy_position": 1,
+  "likelihood": {
+   "kimiopus": 4.0,
+   "opus": 4.0
+  },
+  "why": "The one line about Pace asking before he takes is exactly what I'm shopping for — the heat is all here, but B tells me the consent is on the page. The lying-by-omission thing with Randi and Pace makes me nervous, but Vee owning every step closer keeps me in.",
+  "nearly_put_off": "Two people she trusts conspiring to manage her without telling her — that's a hair away from the dynamic that drove me out of this genre."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "glm-5.3",
+  "rep": 2,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "opus",
+  "buy_position": 0,
+  "likelihood": {
+   "opus": 4.0,
+   "kimiopus": 1.0
+  },
+  "why": "I need a blurb that doesn't lie to me, and A tells me up front the people I'm rooting for are lying to the heroine — Pace asking before he takes is exactly what I'm here for, but a setup where her whole relationship was orchestrated behind her back better be honest about it. B burying the same reveal reads like the book itself would gaslight me the way Randi and Pace gaslight Vee.",
+  "nearly_put_off": "The chosen-for-her plot — Vee being a game between two people who decided her without asking her is the coercion pattern I left the genre over; I'd need her to claw her way into real agency fast, and I'd be reading the first chapter watching for it."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "glm-5.3",
+  "rep": 3,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "opus",
+  "buy_position": 1,
+  "likelihood": {
+   "kimiopus": 4.0,
+   "opus": 5.0
+  },
+  "why": "They're the same book except B comes right out and tells me Pace asks before he takes — that's the exact line I've been hunting since I quit the genre, so I don't have to gamble on it. The triad setup is intriguing and Vee driving every step closer is what I want; the withholding of the name is the kind of door-closing tension I come back for.",
+  "nearly_put_off": "Randi and Pace having a whole hidden relationship they're managing Vee around — chosen 'for' her without telling her reads close to the puppet-heroine thing I left the genre over. I'm betting the brunch-confession structure means it gets dragged into the open fast."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "glm-5.3",
+  "rep": 4,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "opus",
+  "buy_position": 0,
+  "likelihood": {
+   "opus": 4.0,
+   "kimiopus": 3.0
+  },
+  "why": "A front-loads the one thing I'm shopping for — a man who asks before he takes — and tells me Vee keeps her own agency in the fall. Both blurbs hinge on a secret kept from her, but A names the consent out loud, which is the difference between a book I trust and one I've been burned by.",
+  "nearly_put_off": "The 'they chose her together without telling her' setup — being chosen without your knowledge is exactly the disregard I left the genre over; I'm betting the book unpacks that lie rather than romanticizing it."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "kimi-k3.1-pro",
+  "rep": 0,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "opus",
+  "buy_position": 0,
+  "likelihood": {
+   "opus": 5.0,
+   "kimiopus": 4.0
+  },
+  "why": "A gives me the intensity and tenderness I want, and 'asks before he takes' immediately tells me Pace's dominance won't erase Vee's desire. I also love that every step closer is hers, with all three of them emotionally implicated.",
+  "nearly_put_off": "Pace and Randi choosing Vee together behind her back; that deception needs to turn into honest, enthusiastic consent, not be treated as secretly romantic."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "kimi-k3.1-pro",
+  "rep": 1,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "opus",
+  "buy_position": 1,
+  "likelihood": {
+   "kimiopus": 2.0,
+   "opus": 4.0
+  },
+  "why": "B puts what I need right up front: Pace asks before he takes, while the hunger, tenderness, and Vee’s own wanting stay on the page. The secrecy could still wreck it for me, but this version promises intensity with agency rather than a woman simply being chosen.",
+  "nearly_put_off": "Pace and Randi choosing Vee together without her knowledge, and “It began as a game”—I’d need that deception to become honest fast, not be sold as sexy manipulation."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "kimi-k3.1-pro",
+  "rep": 2,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "opus",
+  "buy_position": 0,
+  "likelihood": {
+   "opus": 4.0,
+   "kimiopus": 2.0
+  },
+  "why": "A’s promise that Pace asks before he takes matters, and Vee’s hunger, questions, and movement toward Randi make her desire feel like her own. The patient care and emotional cost sound worth staying for, though I’d be reading warily.",
+  "nearly_put_off": "Pace and Randi choosing Vee together while keeping her ignorant of their relationship nearly stopped me; if the 'game' treats that deception as sexy rather than something they must honestly answer for, the consent would feel hollow."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "kimi-k3.1-pro",
+  "rep": 3,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "opus",
+  "buy_position": 1,
+  "likelihood": {
+   "kimiopus": 3.0,
+   "opus": 4.0
+  },
+  "why": "B’s “asks before he takes” tells me the dominance and explicit heat will make room for Vee’s desire, while her asking, leaning in, and moving closer keep the story rooted in her choices. The dinners, cleared drawer, and withheld name promise the tenderness and emotional ache I want alongside the intensity.",
+  "nearly_put_off": "Pace and Randi choosing Vee together while keeping their relationship secret almost stopped me; the deception could undermine the consent and trust the rest of the description promises."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "kimi-k3.1-pro",
+  "rep": 4,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "opus",
+  "buy_position": 1,
+  "likelihood": {
+   "kimiopus": 2.0,
+   "opus": 3.0
+  },
+  "why": "B’s ‘asks before he takes’ gives me the explicit reassurance I need that Pace’s patience is real, while the hunger, tenderness, and Vee leaning into Randi’s kisses sound genuinely intimate. I’d take a chance on the intensity, though not wholeheartedly.",
+  "nearly_put_off": "Pace and Randi choosing Vee together while keeping their relationship secret nearly put me off—it reads uncomfortably close to manipulation dressed up as being chosen."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "kimiopus": 2.0,
+   "opus": 1.0
+  },
+  "why": "A has a faint pulse of manipulation in “they chose her together,” but both sound far too patient, domestic, and emotionally gentle for me. B kills the danger outright with “asks before he takes.”",
+  "nearly_put_off": "The dinners, cleared drawer, and Vee making every move herself make this feel soft before it ever grows teeth."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 1.0,
+   "kimiopus": 2.0
+  },
+  "why": "B at least opens on the secret conspiracy of two lovers choosing her without her knowledge, but both blurbs immediately drown that delicious wrongness in patient pleasure, cooked dinners, cleared drawers, and Vee making every move herself. This sounds tender and emotionally cautious, not dangerous.",
+  "nearly_put_off": "A lost me almost instantly with “asks before he takes”; B nearly had me with the deception, then went soft."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "gpt-5.6-sol",
+  "rep": 2,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 1.0,
+   "kimiopus": 2.0
+  },
+  "why": "The secret that Randi and Pace chose Vee together has a faintly delicious edge, especially in B, but everything else promises patient pleasure, cooked dinners, and relationship-label angst. I need the conspiracy to feel dangerous, not like a soft triad waiting to communicate.",
+  "nearly_put_off": "Pace asks before he takes, and Vee makes every step closer herself—the teeth are gone before the story starts."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "gpt-5.6-sol",
+  "rep": 3,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 1.0,
+   "kimiopus": 2.0
+  },
+  "why": "The secret arrangement in B has a flicker of delicious manipulation, but both sound far too patient, domestic, and emotionally gentle for me. I want the choice they made for her to feel dangerous, not like a soft path toward a loving triad.",
+  "nearly_put_off": "Pace asking before he takes, cooking dinners, and clearing a drawer—this is wholesome courtship wearing a thin veil of deception."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "gpt-5.6-sol",
+  "rep": 4,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 1.0,
+   "kimiopus": 2.0
+  },
+  "why": "The secret selection and betrayal have a flicker of delicious wrongness, especially in B, but everything else promises patient pleasure, cooked dinners, and hesitant feelings—not danger. I need teeth under the seduction, and this sounds far too soft.",
+  "nearly_put_off": "A lost me immediately with “asks before he takes”; B nearly tempted me by foregrounding the conspiracy instead."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 2.0,
+   "kimiopus": 2.0
+  },
+  "why": "This is a soft, consent-forward triad: Pace 'asks before he takes,' cooks dinners, clears a drawer, and the only threat is 'the fall will cost them.' The game-turned-real setup has a faint whiff of manipulation, but it's framed as tender, and I'd be gone in a chapter or two without any teeth. I'd pass.",
+  "nearly_put_off": "Pace 'asks before he takes,' plus the dinners and the cleared drawer. That's the domestic warmth I skip. The 'chose her together' secret was the only hook, and it's too gentle to make up for it."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "kimiopus",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 2.0,
+   "kimiopus": 3.0
+  },
+  "why": "B keeps the delicious wrongness: Vee has no idea she was chosen together, and she's being fed to a best friend who wants every detail. A's 'asks before he takes' is exactly the permission-asking I bounce off. It's still soft on the danger, with dinners cooked and a drawer cleared, but the secret keeps some teeth.",
+  "nearly_put_off": "The domestic tenderness (cooked dinners, a cleared drawer) and 'every step closer is hers' suggest consent-forward romance with no real threat. A's 'asks before he takes' nearly sank it."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "claude-sonnet-5-5",
+  "rep": 2,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 2.0,
+   "kimiopus": 2.0
+  },
+  "why": "Pace asks before he takes, cooks dinners, clears a drawer, and Vee 'keeps asking for the name' while every step is hers. That's tender, consensual and domestic, with no knife under the silk. The 'game' they played on her is the only edge, and the blurb treats it as a love story.",
+  "nearly_put_off": "The warmth and consent are all up front. Nothing reads as a real threat, so I'd expect to hit the soft off-ramp within a chapter or two."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "claude-sonnet-5-5",
+  "rep": 3,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 2.0,
+   "kimiopus": 2.0
+  },
+  "why": "Pace asks before he takes, cooks dinners, clears a drawer, and the whole thing is a soft, tender polyamorous triangle with no real threat. The 'chose her together' secret is the only thing with teeth, and it plays as a game that 'turned real' rather than as predation. That's too wholesome for me.",
+  "nearly_put_off": "The tenderness and consent-forward framing ('asks before he takes', dinners, a drawer cleared) is exactly what bores me. B opens on the deception, so it's the slightly better hook, but not enough to buy."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "claude-sonnet-5-5",
+  "rep": 4,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 2.0,
+   "kimiopus": 2.0
+  },
+  "why": "This is polyamory-flavored romance with a man who 'asks before he takes,' cooks dinners, and clears drawers, which is exactly the tenderness and domestic warmth that loses me. The 'fall will cost them' line is the only hint of teeth, and nothing here promises a real threat or a villain. The two blurbs are nearly identical, and I'd pass on both.",
+  "nearly_put_off": "'Asks before he takes' and the cooked dinners and cleared drawer. The game-turned-real setup does carry some manipulation, and the secret that they chose her together is a flicker of the deceit I like, but it's played soft."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 1.0,
+   "kimiopus": 2.0
+  },
+  "why": "Both read like soft polyamory with brunch and drawer-clearing, and A literally opens with 'asks before he takes'—that's a hard no. B has a little more deception in the setup, but 'the fall will cost them' isn't a threat I can feel yet, and two calm chapters of feelings-talking would have me closing the app.",
+  "nearly_put_off": "The domestic sweetness—dinners cooked, drawer cleared, brunch confessions—and the complete absence of a man who's actually dangerous."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "kimiopus": 1.0,
+   "opus": 1.0
+  },
+  "why": "Both are the same soft triad book — patient pleasure, dinners cooked for her hunger, a drawer cleared, everyone asking permission. There's no threat under it, no man who'd burn anything down, and the only suspense is whether he'll say a name. That's the off-ramp, not the hook.",
+  "nearly_put_off": "The phrase 'everything except a name for what they are' almost sounded like a withholding hero, but then it turned out to be feelings-talk, not danger — and 'asks before he takes' sealed it."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 2,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 1.0,
+   "kimiopus": 2.0
+  },
+  "why": "This is a consent-forward polyamory book with brunch and a cleared drawer — where's the teeth? 'Dinners cooked for her hunger' and 'asks before he takes' is the exact opposite of the shelf I buy from, and 'the fall will cost them' is a threat so vague it doesn't even register as one. B at least drops the permission line from the pitch, but the blurb is still all tenderness and no blade.",
+  "nearly_put_off": ""
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 3,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "kimiopus": 1.0,
+   "opus": 1.0
+  },
+  "why": "It's the same book twice, and it's a throuple falling in love over brunch and a cleared-out drawer — 'patient, explicit pleasure' and a man who asks before he takes is literally the opposite of the fantasy. Where's the danger? 'The fall will cost them' is a promise, not a threat I can feel on the page.",
+  "nearly_put_off": "Nothing nearly — A and B are near-identical, and 'asks before he takes' ended both for me on the first line. Also I'm jumping into book two of a series I haven't read, which doesn't help."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 4,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 1.0,
+   "kimiopus": 2.0
+  },
+  "why": "Both are the same book with a different opening paragraph, and both are permission-asking, dinner-cooking, drawer-clearing domestic polyamory with feelings as the whole engine — no villain, no threat under the silk, nothing that would make me turn the page instead of checking my phone. B gets the extra point only because the 'they chose her together' reveal has a whisper of hidden agenda to it; A leads with 'asks before he takes,' which is basically a personal DNF trigger.",
+  "nearly_put_off": "The phrase 'asks before he takes' in A is an instant no. In B, it was 'dinners cooked for her hunger' and 'a drawer cleared for her things' — that's two calm, cosy chapters in a row and I'm already gone."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "glm-5.3",
+  "rep": 0,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 1.0,
+   "kimiopus": 1.0
+  },
+  "why": "'He asks before he takes'?? That's the whole sales pitch and it's the exact thing I DNF over. Both blurbs are the same brunch-and-communication story with a plot engine of everyone politely withholding feelings — no knife, no threat, nothing.",
+  "nearly_put_off": "The 'it began as a game' line teased me for half a second — manipulative setup, chosen-together behind her back — but then the blurb reveals the big secret gets resolved through brunch confessions and kisses goodbye. Soft."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "glm-5.3",
+  "rep": 1,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "kimiopus",
+  "buy_position": 0,
+  "likelihood": {
+   "kimiopus": 2.0,
+   "opus": 1.0
+  },
+  "why": "A at least keeps the knife hidden — a secret, a game turning real, a cost promised. B literally advertised 'asks before he takes' and I felt my soul leave my body.",
+  "nearly_put_off": "Both blurbs are brunch-and-cooked-dinners soft; the only thing holding me is 'the fall will cost them' — if that threat isn't real by chapter two, I'm out."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "glm-5.3",
+  "rep": 2,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "kimiopus": 2.0,
+   "opus": 1.0
+  },
+  "why": "This is soft, patient, brunch-and-drawers poly romance — where's the knife? Book B literally advertises 'asks before he takes,' which is my hard off-ramp, and A is the same book minus the warning label.",
+  "nearly_put_off": "In A, the 'fall will cost them' teaser hints at stakes, but cooking dinners and cleared drawers read as destination, not setup."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "glm-5.3",
+  "rep": 3,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "kimiopus",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 1.0,
+   "kimiopus": 3.0
+  },
+  "why": "B at least leaves room for a game-turned-obsession vibe — the manipulation of 'they chose her together' and the confession-as-touch thing has teeth. A literally advertised 'asks before he takes,' which is my kryptonite; a man asking permission is an instant DNF.",
+  "nearly_put_off": "The brunch-and-dinners domestic softness reads like it might be the book's actual destination rather than setup for the fall — if two calm chapters in the only threat left is a naming conversation, I'm out at 60%."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "glm-5.3",
+  "rep": 4,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 2.0,
+   "kimiopus": 2.0
+  },
+  "why": "Soft, consent-forward poly with brunch and feelings — 'asks before he takes' is my literal dealbreaker and the only 'fall' is emotional. There's no knife anywhere in here.",
+  "nearly_put_off": "The whole premise, honestly — betrayal setup that immediately dissolves into wholesome chosen-together love with no threat."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "kimi-k3.1-pro",
+  "rep": 0,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "kimiopus": 1.0,
+   "opus": 1.0
+  },
+  "why": "The secret setup and “game” are the only teeth here; the rest is brunch, dinners, cleared drawers, patient pleasure, and unnamed feelings, with no threat or obsession to keep me hooked. B’s “asks before he takes” is an especially hard no.",
+  "nearly_put_off": "I might have sampled A for the two-lovers-chose-her deception, but the copy never makes it feel dangerous; the domestic softness and B’s explicit permission-taking sealed the pass."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "kimi-k3.1-pro",
+  "rep": 1,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 1.0,
+   "kimiopus": 2.0
+  },
+  "why": "A’s “asks before he takes” is an instant turn-off, and B’s secret-selection game is the only hook in what otherwise reads like brunch, dinners, cleared drawers, and tender feelings. I want obsession with teeth, not three people gently falling.",
+  "nearly_put_off": "The domestic softness and Vee initiating every step closer; there’s no palpable threat beneath either setup."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "kimi-k3.1-pro",
+  "rep": 2,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "kimiopus": 2.0,
+   "opus": 1.0
+  },
+  "why": "Neither blurb gives me danger, obsession, or a man who feels like an actual threat—just secret polyamory, domestic care, and angst over an unnamed relationship. A at least doesn’t announce that Pace 'asks before he takes'; B puts my exit sign right in the first sentence.",
+  "nearly_put_off": "The dinners, cleared drawer, brunch confessions, and withheld label make 'the fall will cost them' sound like emotional fallout rather than the knife under the silk."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "kimi-k3.1-pro",
+  "rep": 3,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 1.0,
+   "kimiopus": 1.0
+  },
+  "why": "Both are brunch, confession, drawers, and unnamed feelings with no knife under the silk. A even spotlights that Pace 'asks before he takes,' which is my cue to close the app; B hides that line but offers the same soft destination.",
+  "nearly_put_off": "The 'fall will cost them' teased consequences, but nothing suggests danger, coercion, obsession, or a genuinely threatening lover."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "kimi-k3.1-pro",
+  "rep": 4,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "kimiopus": 2.0,
+   "opus": 1.0
+  },
+  "why": "A has a little secret-selection intrigue, but the dinners, cleared drawer, and aching over labels read like soft domestic poly romance with no knife under the silk. B adds “asks before he takes,” which is basically my personal exit sign.",
+  "nearly_put_off": "The complete absence of a palpable threat—and B’s permission-forward hero—stopped me."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "opus",
+  "buy_position": 0,
+  "likelihood": {
+   "opus": 4.0,
+   "kimiopus": 3.0
+  },
+  "why": "A leads with Vee’s hunger and Pace’s attention to consent, so she arrives as someone with desire of her own rather than merely the object of their scheme. The growing want between Vee and Randi sounds embodied and reciprocal enough that I’d risk starting with book two.",
+  "nearly_put_off": "Pace and Randi secretly choosing Vee together; that could become a bracing story about compromised consent, or a very pretty excuse for treating her like prey."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "opus",
+  "buy_position": 1,
+  "likelihood": {
+   "kimiopus": 4.0,
+   "opus": 5.0
+  },
+  "why": "B gives Vee an appetite of her own before introducing the deception, which makes me trust her wanting more. The slow turn toward Randi sounds specific, mutual, and genuinely consequential.",
+  "nearly_put_off": "Pace and Randi secretly choosing Vee together; that could turn her into the object of their game rather than a person steering her own desire."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "gpt-5.6-sol",
+  "rep": 2,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "opus",
+  "buy_position": 0,
+  "likelihood": {
+   "opus": 4.0,
+   "kimiopus": 3.0
+  },
+  "why": "A gives me Vee’s hunger before it gives me the scheme, so her desire feels like hers even while Pace and Randi are manipulating her. I’d buy it for the slow bodily turn toward Randi and the promise that all three attachments become real.",
+  "nearly_put_off": "Pace and Randi choosing Vee together risks making her—and especially her desire for Randi—the product of their game."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "gpt-5.6-sol",
+  "rep": 3,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "opus",
+  "buy_position": 0,
+  "likelihood": {
+   "opus": 4.0,
+   "kimiopus": 3.0
+  },
+  "why": "A gives Vee an appetite of her own before revealing the arrangement around her, which matters when the premise is this manipulative. I’d buy it for the slow, bodily turn toward Randi and the possibility that the book understands Vee’s wanting as hers.",
+  "nearly_put_off": "Pace and Randi secretly choosing Vee together—and starting with book two—nearly stopped me."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "gpt-5.6-sol",
+  "rep": 4,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "kimiopus",
+  "buy_position": 0,
+  "likelihood": {
+   "kimiopus": 4.0,
+   "opus": 3.0
+  },
+  "why": "A gives me Vee’s felt experience first—the dangerous sweetness of being chosen—rather than defining her through what Pace does for her. The slow arrival of her wanting Randi sounds specific enough that I’d risk the deception plot.",
+  "nearly_put_off": "The secret scheme and the phrase “they chose her together” make me wary that Vee’s desire—and possibly Vee herself—will become a function of Pace and Randi’s game."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "opus",
+  "buy_position": 1,
+  "likelihood": {
+   "kimiopus": 3.0,
+   "opus": 4.0
+  },
+  "why": "The Randi and Vee thread is actually on the page, with the goodbye kisses and the confessing that turns into a kind of touch. B also gives Vee her own hunger, since she's \"starving\" before anyone chooses her. A has her mostly receiving, and its refrain is \"never felt so chosen.\"",
+  "nearly_put_off": "\"They chose her together\" and \"it began as a game\" make me wary. Randi could be the glamorous one who steers the nice girl, and I'd want Vee's wanting to turn out to be hers. The line that every step is hers keeps me willing to try it."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "opus",
+  "buy_position": 1,
+  "likelihood": {
+   "kimiopus": 3.0,
+   "opus": 4.0
+  },
+  "why": "The two blurbs are nearly identical, but B gives Vee a surname and one real detail about Pace, that he asks before he takes. That makes her feel more like a person than a placeholder. The setup is a three-way where Vee's wanting for Randi is said to be hers ('every step closer is hers'), which I'd want to see proven on the page. I'd buy it on that sample, but I'd be watching whether it earns that claim.",
+  "nearly_put_off": "The 'chosen together' setup, where Vee is picked and steered by a couple, and Randi's game turning real, could be the old shape where a woman's interest in another woman gets put into her from outside. The blurb insists the steps are Vee's own, and that's the only reason I'd stay."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "claude-sonnet-5-5",
+  "rep": 2,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "kimiopus",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 3.0,
+   "kimiopus": 4.0
+  },
+  "why": "The two blurbs are nearly identical, and what I'm responding to is the setup: a woman whose wanting gets room, a slow shift between the friend and the lover, and the line that every step closer is hers. B opens on Vee's own feeling of being chosen, which gives her an inside rather than a label, so I'd go with B. I'm wary of the secret 'they chose her together' setup, but the book seems to know what it's doing and commits to Randi's wanting.",
+  "nearly_put_off": "The 'it began as a game' premise could make Vee a project the other two steer. I'm also wary of the 'fall will cost them' line, which could mean punishment is coming. In A, the 'college junior, found the lover she was starving for' framing reads a bit more like she's just the object of Pace and Randi's plan."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "claude-sonnet-5-5",
+  "rep": 3,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "opus",
+  "buy_position": 1,
+  "likelihood": {
+   "kimiopus": 2.0,
+   "opus": 3.0
+  },
+  "why": "The blurbs are nearly the same, but B gives Vee a hunger of her own before anyone chooses her ('the lover she was starving for'), and that matters to me. A only has her feeling chosen, which makes her sound like something other people act on. I'm still wary of a setup where two people engineer a woman's wanting, but Randi's pull toward Vee is on the page and not just a garnish, and 'every step closer is hers' suggests the book knows what it's doing.",
+  "nearly_put_off": "The 'chose her together' setup, where Randi's interest in Vee starts as a game, made me wonder whether Vee's desire for Randi is really hers or was put there. It's book two, so I'd also be coming in cold."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "claude-sonnet-5-5",
+  "rep": 4,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "opus",
+  "buy_position": 1,
+  "likelihood": {
+   "kimiopus": 3.0,
+   "opus": 4.0
+  },
+  "why": "The two blurbs are nearly identical, but B gives Vee a surname and says Pace \"asks before he takes,\" so she's a specific person and not just a college junior. The brunch confessions turning into a kind of touch and the goodbye kisses she leans into are the sideways, in-the-body attraction I like. I'm wary that Randi and Pace chose her together as a game, but the blurb says every step toward Randi is Vee's, and I want to see whether the book means that.",
+  "nearly_put_off": "The setup of two people secretly choosing a third as a game, with a man at the center holding back the name. If Vee's wanting for Randi turns out to be something they put in her, I'm out."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "opus",
+  "buy_position": 0,
+  "likelihood": {
+   "opus": 3.0,
+   "kimiopus": 2.0
+  },
+  "why": "A at least puts Vee's hunger first—she's starving for Pace, not just being chosen—while B makes her the unaware object of other people's plan. The Randi thread has the sideways, body-first arrival I like, but 'they chose her together' and 'began as a game' are doing a lot of ominous work.",
+  "nearly_put_off": "The setup smells like queerness as an experiment run on Vee—Randi wanting her 'more than she ever planned' and the two of them choosing her together. I'd buy A over B because it gives Vee an appetite of her own, but I'd be watching closely to see whether her wanting Randi becomes hers or stays something that happened to her."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 2.0,
+   "kimiopus": 1.0
+  },
+  "why": "Neither gives me a woman whose desire feels like hers before the couple starts steering it; this is the couple-picks-a-girl shape, with Randi's wanting introduced as a game and Pace holding the actual center. Vee is being chosen at rather than given an inner life I can trust.",
+  "nearly_put_off": "The “it began as a game” and “they chose her together” framing—queer desire arriving as the couple’s project—plus the blurb selling his explicit pleasure before it tells me anything Randi wants on her own terms."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 2,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "opus",
+  "buy_position": 0,
+  "likelihood": {
+   "opus": 4.0,
+   "kimiopus": 3.0
+  },
+  "why": "A at least opens with Vee's hunger as hers—'starving for'—and ends with every step closer being hers; B opens with her not knowing and being chosen, which is the passive frame I'm wary of. The rest is the same couple-engineered setup, so I'd take A but keep my guard up.",
+  "nearly_put_off": "The 'they chose her together' game and Randi mining brunch for details—queer desire arranged by a couple—almost stops me; I'd need Vee's wanting to stay hers on the page."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 3,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "kimiopus",
+  "buy_position": 0,
+  "likelihood": {
+   "kimiopus": 3.0,
+   "opus": 2.0
+  },
+  "why": "I'd buy A over B: its copy keeps Vee's interior in view—'never felt so chosen'—and the brunch/confession detail has real charge, while B's 'starving' and 'asks before he takes' read like romance marketing. The couple-chose-her game still makes me wary, but 'every step closer is hers' and Randi wanting Vee more than she planned are enough to make me want the pages.",
+  "nearly_put_off": "The 'they chose her together' / 'began as a game' setup and Randi as the glamorous best friend with the appetite; that's the unicorn-triangle shape I watch for."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 4,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 2.0,
+   "kimiopus": 1.0
+  },
+  "why": "Neither. Both sell me a woman being chosen and handled by a couple, with the F/F charge arriving as Randi's appetite and a brunch game rather than Vee's own wanting, and the pleasure that's actually specified is mostly what Pace gives her.",
+  "nearly_put_off": "“They chose her together,” and the brunch-confession-as-touch: queerness that reads as administered to Vee from outside. B's “never felt so chosen” makes her sound even more like the couple's project."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "glm-5.3",
+  "rep": 0,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "opus",
+  "buy_position": 0,
+  "likelihood": {
+   "opus": 3.0,
+   "kimiopus": 3.0
+  },
+  "why": "The Randi-Vee thread reads like actual reciprocal wanting — waiting for goodbye kisses, leaning in — not garnish, and Vee's demand for a name suggests a woman with agency in her own fall. I'd grab whichever is cheaper; the blurbs are nearly identical, but A names the deception plainly instead of letting 'so chosen' curdle into a twist later.",
+  "nearly_put_off": "Two lovers conspiring to choose Vee without her knowledge is a manipulation setup, and I've read that book where the queer woman is the scheme's instrument; I'd want to see early that Randi's want is hers and not just the game's engine."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "glm-5.3",
+  "rep": 1,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "opus",
+  "buy_position": 1,
+  "likelihood": {
+   "kimiopus": 3.0,
+   "opus": 3.0
+  },
+  "why": "The Randi/Vee thread reads like it's actually paid for—'Randi wants Vee more than she ever planned to' and Vee leaning into the kisses makes the wanting hers, not garnish—but it's a maybe-cart not a must, since I'd want to know the first book earned it.",
+  "nearly_put_off": "The 'it began as a game' setup—two lovers choosing her without telling her—smells like the corrupting-dyke-with-a-plan shape, and Pace withholding the name reads like the book withholding too."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "glm-5.3",
+  "rep": 2,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "opus",
+  "buy_position": 1,
+  "likelihood": {
+   "kimiopus": 3.0,
+   "opus": 4.0
+  },
+  "why": "Same book underneath, but B sells me on Vee's own hunger — she found the lover she was starving for, and 'every step closer is hers' promises the wanting belongs to her, not just to the couple who chose her. The Randi-as-corrupter shape is right there and I'll be watching for it, but 'Randi wants Vee more than she planned to' hints the feeling went real on her side too, which is what I'd need.",
+  "nearly_put_off": "The setup is literally two people grooming a third into their game — if the book keeps Randi's wanting for Vee as appetite-for-the-plot rather than something that turns genuinely hers, I'm out."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "glm-5.3",
+  "rep": 3,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "opus",
+  "buy_position": 0,
+  "likelihood": {
+   "opus": 3.0,
+   "kimiopus": 2.0
+  },
+  "why": "It's the same book either way, but A at least opens with Vee starving for someone — her want exists before the couple's game does — while B hands me a girl whose whole inner state is being chosen by people she doesn't know are steering her. Randi wanting Vee more than she planned to, and Vee leaning into the goodbye kisses, sounds like the charge might actually be paid for, so I'd gamble on the sample chapters.",
+  "nearly_put_off": "The 'they chose her together' reveal sitting right in the blurb — I've been burned by the couple-with-an-agenda book where the woman's queerness turns out to be something that was done to her, and I'd need the pages to prove Vee's wanting is hers and not the game's."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "glm-5.3",
+  "rep": 4,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "kimiopus",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 2.0,
+   "kimiopus": 3.0
+  },
+  "why": "They're the same book, but B opens inside Vee's experience — 'never felt so chosen' — while A hands me the twist as marketing, which flattens Randi's wanting into a scheme before I've seen a page of it. Randi waiting to want Vee 'more than she ever planned to' is the only thing here I'd actually read for, and B's framing lets that be hers.",
+  "nearly_put_off": "The 'it began as a game' setup is exactly the corrupter shape I keep a weather eye on — two people selecting a girl and steering her desire — and the blurb won't tell me whether Vee's wanting stays hers once the reveal lands, so I'd be reading to find out."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "kimi-k3.1-pro",
+  "rep": 0,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "opus",
+  "buy_position": 0,
+  "likelihood": {
+   "opus": 4.0,
+   "kimiopus": 3.0
+  },
+  "why": "A gives me Vee’s hunger and Pace’s consent upfront, and I like that her leaning into Randi’s kisses is explicitly her own movement, not just something engineered for her. I’m wary of the setup, but the focus on Randi’s unplanned wanting and Vee’s agency makes this feel like a triangle with three inner lives rather than a woman being used as scenery.",
+  "nearly_put_off": "The ‘they chose her together’ game could easily turn Vee into a voyeuristic prize, with Randi’s desire treated as an extra charge rather than something fully hers."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "kimi-k3.1-pro",
+  "rep": 1,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "kimiopus",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 3.0,
+   "kimiopus": 4.0
+  },
+  "why": "B’s opening has the sharper ache: Vee feels chosen precisely where she’s being deceived, and her waiting for Randi’s kisses makes the queer desire feel present and hers rather than decorative. I’d buy it for that tension and the promise that every step toward the truth belongs to Vee.",
+  "nearly_put_off": "The couple ‘choosing her together’ could easily become a story about their game rather than her wanting, and Pace’s unnamed feelings threaten to crowd out the women."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "kimi-k3.1-pro",
+  "rep": 2,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "kimiopus",
+  "buy_position": 0,
+  "likelihood": {
+   "kimiopus": 4.0,
+   "opus": 3.0
+  },
+  "why": "A gets me into Vee’s hunger and the thrill of feeling chosen without repeating the premise, and the goodbye kisses plus “every step closer is hers” make her desire for Randi feel like her own. B is the same lure, just less cleanly told.",
+  "nearly_put_off": "The game and the fact that they chose her behind her back set off my manipulation alarm; I’d need the book to reckon with that rather than treat it as a sexy twist."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "kimi-k3.1-pro",
+  "rep": 3,
+  "order": [
+   "opus",
+   "kimiopus"
+  ],
+  "buy": "opus",
+  "buy_position": 0,
+  "likelihood": {
+   "opus": 4.0,
+   "kimiopus": 3.0
+  },
+  "why": "A gives Vee her hunger from the first line, so the concealed setup reads less like her desire being installed by other people. I’m drawn to Randi’s wanting becoming inconveniently real and to Vee actively pressing for a name, though I’d need the book to make her wanting hers beyond what Pace and Randi engineered.",
+  "nearly_put_off": "The couple choosing her together as a game—it could easily make Vee their toy and charge her for their fallout."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "kimi-k3.1-pro",
+  "rep": 4,
+  "order": [
+   "kimiopus",
+   "opus"
+  ],
+  "buy": "opus",
+  "buy_position": 1,
+  "likelihood": {
+   "kimiopus": 3.0,
+   "opus": 4.0
+  },
+  "why": "B gives Vee's wanting a little more body and history from the outset, and her leaning into Randi's kisses feels like desire genuinely becoming hers. The care, confession-as-touch, and her insistence on naming the relationship make me trust there's more here than a titillating triangle.",
+  "nearly_put_off": "Vee being chosen and deceived before she knows the terms; I'd need the book to reckon with that rather than use it as glamorous foreplay."
+ }
+]

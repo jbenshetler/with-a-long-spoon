@@ -4,7 +4,7 @@
 
 **Terms (author 2026-12-17).** A **plot or subplot** is a line of change: someone wants something, meets resistance, chooses, and things turn irreversibly; it can end or reach an outcome. A subplot is a smaller line of that kind, best when it crosses the main plot. A **theme** is what the changes mean; it is argued, never resolved. **Characterization** is who someone is, revealed by choices. The **world** is the conditions the lines run in. A recurring measure that nobody acts on is a **barometer**, not a subplot.
 
-**Rules (author 2026-12-17).** (1) Each volume's **main plot answers its question** by the last page: a volume is sold on its own. Series strands and subplots must reach an **outcome**, a turn that can't be undone, not necessarily a resolution. (2) Every strand stays **hydrated through the interior**: list its touchpoints, report the longest gap, and check it appears in the middle third; a strand carried across a volume seam must still be touched in the next volume. (3) Every **jacket promise** maps to the chapters that deliver it; soft spots are flagged, not silently accepted (`meta-blurb.md` owns the copy). (4) **Series pattern:** each volume's main plot (A) is **Vee's** — an acceptance she has to make, staged through one relationship, answered every volume so her answers build the series arc. The **plan strand (C)** — the triangle's line, held by the reader, never driven by Vee — runs through every volume, turns in each, and pays off at the end; it is the dramatic-irony strand and the series antagonist.
+**Rules (author 2026-12-17).** (1) Each volume's **main plot answers its question** by the last page: a volume is sold on its own. Series strands and subplots must reach an **outcome**, a turn that can't be undone, not necessarily a resolution. (2) Every strand stays **hydrated through the interior**: list its touchpoints, report the longest gap, and check it appears in the middle third; a strand carried across a volume seam must still be touched in the next volume. (3) Every **jacket promise** maps to the chapters that deliver it; soft spots are flagged, not silently accepted (`meta-blurb.md` owns the copy). **Turns are hinted, never revealed** (author 2026-12-18): a jacket states the premise and setup as fact (the plan is the hook and stays open), hints at turns only through pressure-language ("wants her more than she meant to," "it turned real," "getting out of control," "it has begun to cost them"), and never names a turn's content. Each volume lists its turns under **Do not spend**; a jacket that names one makes an unkept promise. (4) **Series pattern:** each volume's main plot (A) is **Vee's** — an acceptance she has to make, staged through one relationship, answered every volume so her answers build the series arc. The **plan strand (C)** — the triangle's line, held by the reader, never driven by Vee — runs through every volume, turns in each, and pays off at the end; it is the dramatic-irony strand and the series antagonist.
 
 ---
 
@@ -78,6 +78,14 @@ From the chronology entries; Brooke from mentions in the prose.
 - **"The first woman Randi has ever let herself want."** Implied, never stated (`the-pointing-game.md:49`, the want "unsurvivable," wrapped as a gift). Fair for a jacket.
 - **"Every detail."** Randi demands it; Pace gives "two things and no more" ({{Swim Lanes}}). The jacket promises the demand; the book delivers what he withholds. Left standing.
 
+### Do not spend (turns: hint only)
+
+- Pace decides never to tell Vee ({{Remembrance}}).
+- The rupture between Randi and Pace ({{Portion}}).
+- Randi forges the message from his phone ({{Nachtmusik}}).
+- Vee's long step at {{The Induction}}: "she lets herself be seen" is allowed; the act and the stage are not named.
+- Allowed as premise: Randi's want for Vee (open from {{The Pointing Game}}).
+
 ### Ending
 
 The double ending: Vee's chosen step (ch25), then Randi's irreversible one (ch26). The first satisfies the volume's question; the second turns the series question (what Randi and Pace planned before Vee knew either of them, and how far Randi will go).
@@ -143,6 +151,19 @@ The floor friends (Meg's "He hasn't said it?", Kayla's "boyfriend"); the food an
 **Soft spots.**
 - **"Every Saturday"** — fixed: "She brings all of it to Randi" (author 2026-12-18).
 - **"Vee calls it friendship"** — delivered: "Randi is my friend… I *like* her." (`forward-and-backward.md:51`); "Best friend. Hers." and the goodbye kiss "a beat past what a friend'…" (`one-bite.md:153–155`); "She's my friend." (`my-friend-randi.md:231`).
+
+### Do not spend (turns: hint only)
+
+- **Pace loves Vee** — revealed in {{The Usual}} (ch52, third from last); hints only before.
+- **Randi loves Vee** — {{Fairytale}} (ch50). Allowed: "wants her more than she meant to," "more than the plan allows," "getting out of control."
+- Randi pulls back from Pace for six weeks (from {{Four}}).
+- The walkout in {{Believe Me}}, and the weeks apart.
+- Randi sends Vee back to him ({{My Friend Randi}}).
+- Vee chooses him without the word and stops his "I l—" ({{Nothing Underneath}}).
+
+### Safe to promise (delivered)
+
+- **Vee leans into Randi's kisses** — {{Dancer}}; she starts the foyer goodbye kiss in {{My Friend Randi}}. One of the strongest things the volume renders (author 2026-12-18).
 
 ---
 
