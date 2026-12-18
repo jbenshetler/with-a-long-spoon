@@ -146,22 +146,54 @@ The floor friends (Meg's "He hasn't said it?", Kayla's "boyfriend"); the food an
 
 ---
 
-## Volume 3 — *A Place at the Table* — working, to refine
+## Volume 3 — *A Place at the Table* ({{Missed a Spot}} → {{Grace}}, ch55–75 drafted; 4 planned)
 
-- **A (working, author 2026-12-17):** Vee struggling to accept that she has sexual feelings for Randi. **Strand:** accepting her own body.
-- **C:** to name (candidates include {{Inversion}}: Randi pays for choosing Vee).
-- **Carried in:** the forged message (S2; the reveal after {{Gesso}}, chapter unwritten); MIRA needs a consequence (S3).
-- **Fits A:** the rebuilt {{The Bricklayers Game}} dodge, Vee holding the line in {{Held Loosely}}, and the hollowness after.
+Decided 2026-12-17 (author). Planned and unwritten: {{The Bricklayers Game}}, {{Safely Held}}, {{Held Loosely}}, the untitled Pace/Randi reveal chapter.
+
+### Main plot (A) — the feelings for Randi
+
+*Can Vee accept that she has sexual feelings for Randi?* Answer this volume: no, by her own choice, at a cost.
+
+- **Spine:** {{Missed a Spot}} ("gross," "wrong": the judgment she was raised with, turned on herself) → {{Covering}} (the neck) → {{A Clean Plate}} ("I do") → {{The Reach}} → {{On Her Floor}} → {{Boyfriend}} ("I'm not gay"; she lies to Pace) → {{Coming Due}} (the first dodge) → {{Some of Mine}} ("Is this what you want?") → {{Gesso}} (her first feminine taste, wondered at) → {{The Bricklayers Game}} (the second dodge; a light first try with Meg) → {{Held Loosely}} (she holds the line; the hollowness) → {{Grace}}.
+- **Climax:** {{Grace}}, the watched act: "What are you thinking about?" — a dark curtain of hair, a mouth coming up to her slow; she turns from it to "You" (`grace.md:251–253`), and says yes to the Telling. The denial becomes a promise she will have to keep.
+- **Coda (planned):** after the weekend with Pace, Vee feels guilty for thinking about Randi, the key in her hand.
+- **Outcome in Vol 3: resolved** — no, not yet; her choice. Hands Volume Four its plot (saving the friendship).
+
+### Plan strand (C) — the plan turns on its makers
+
+- **Spine:** {{My Pleasure}} ("She's not the only one in love") → {{Boyfriend}} (Pace's threesome plant; Vee fails the container and lies) → {{Inversion}} (Randi pays the house's price for choosing Vee) → the forged-message reveal: Randi forges a second message the night of {{The Bricklayers Game}}; Vee uses *tits* again with Pace; Randi says *tits* to Pace; he checks his deleted messages (the untitled chapter) → the drawer, off-page (the plan escaping Randi) → {{Grace}} (he gives Vee the key knowing; Randi, who throws the deadbolt, has never had one).
+- **Randi's forgeries drive Vee across thresholds with Pace** (author 2026-12-17): {{Made-Up}} (she quotes the first in costume), then the Valentine's pearl necklace (she answers the second); her words also set up the Telling in {{Grace}}, which Vee reads as reciprocal play. Randi "produces with words what Pace produces with his body" (`meta-orientation.md:46`), made literal; the ghost in the machine.
+- **Outcome in Vol 3: turned** — the plan now costs the people who made it; Pace knows what Randi did.
+
+### Body strand — her wetness, accepted
+
+*Distinct from Volume One's being seen wanting:* her body's own wetness, taste and weight stop being disgusting when he takes them. "Gross" ({{Missed a Spot}}) → {{The Reach}} → bare ({{Barely Stings}}) → painted ({{Still Life}}) → the wondered-at taste ({{Gesso}}) → "too heavy," then lifted ({{Safely Held}}) → {{Grace}}: he sucks her fingers clean and she feels power, not disgust. **Lands in Volume 3.**
+
+### Subplots
+
+1. **The Pace romance, deepening** (the summary's "tender romance, run on his games of control and her nerve"): {{Back}}, {{Among Friends}}, {{Another Round}} (Sheri), {{Hangover}} ("There isn't anyone else"), {{Still Life}}, {{Safely Held}}, {{Grace}} (the key, "house," not "home"). **Outcome: turned** — the key; the word withheld to Volume Four.
+2. **Brooke and the house:** {{On Her Floor}} → {{Inversion}} → the relay in {{Held Loosely}} ("too loose and sloppy"). **Outcome: turned** — Randi punished for Vee; the pattern settles to one dinner a week. Brooke embodies the institution (Volume 2 note).
+3. **MIRA:** **open** — a new beat where Vee uses or nearly uses it; the author to decide (the proposed beats did not sound like Vee).
+
+### Barometers and world
+
+Cassie ({{Unpacking}}, {{Some of Mine}}, the game); the floor friends ({{Across}}, {{Among Friends}}, the game).
+
+### Touchpoints and jacket
+
+To fill after the planned chapters are drafted and the Volume 3 structural run.
 
 ## Volume 4 — *A Proper Serving* — working, to refine
 
-- **A (working):** Vee trying to save her friendship with Randi. **Strand:** accepting her own body. (One must be the plot; saving the friendship has the obstacle and outcome.)
-- **C:** to name.
+- **A (working):** Vee trying to save her friendship with Randi. **Body strand:** tasting herself fully — the whiskey-and-wine chapter; the full self-taste near the end, which sets up peaches in Volume Five.
+- **C (working):** Randi learns Vee has a key to Pace's house → the grains, which put Vee's self-doubt close to the threesome and turn the desire she thought she read in Randi into projection.
+- **Close:** *"Vee, I love you"* (moved from {{Grace}}, author 2026-12-17): it makes Vee feel safe enough to ask him into the threesome in Volume Five.
+- **Needs replanning:** {{Cabin Debrief Brunch}}'s "he said it" opener; consequences written for the word at {{Grace}} (`meta-plan-spring.md`, `meta-arch-eros-ladder.md`).
 
 ## Volume 5 — *A Hot Meal* — working, to refine
 
-- **A (working):** Vee decides to have sex with a woman for the first time.
+- **A (working):** Vee decides to have sex with a woman for the first time; she asks Pace into the threesome, safe after the word.
+- **Body strand:** a woman's taste (peaches).
 - **C:** the plan's endgame; to name.
 
-**Open across Volumes 1, 3, 4:** "accepting her own body" recurs (Volume 1's being seen, Volume 3's strand, Volume 4's strand); each needs its own new step.
-
+**The taste ladder across the series (author 2026-12-17):** Volume One, seen wanting → Volume Three, her wetness accepted when he takes it → Volume Four, tasting herself → Volume Five, a woman's taste. Each volume's body step is a new rung.

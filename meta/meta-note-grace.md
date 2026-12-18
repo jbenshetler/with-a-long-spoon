@@ -103,7 +103,8 @@ The front half of the Saturday late-afternoon beat, leading into the reintegrati
 
 ## The word (end of the night — author ruling 2026-11-17)
 
-- **Last thing in the night, after the Telling.** He starts again — *"Vee, I l—"* — and stalls, as at {{Nothing Underneath}}. She starts to let him off the hook, her protective reflex (e.g. *"You don't have to—"*). He interrupts her: *"Vee, I love you."* It inverts {{Nothing Underneath}}, where she cut him off.
+- **Moved (author 2026-12-17):** the word closes Volume Four (chapter to plan); it makes Vee feel safe enough to ask him into the threesome in Volume Five. {{Grace}}'s night ends on his unfinished "I need—" (`grace.md:257`) and the key; the coda is Vee's guilt at thinking of Randi after the weekend, the key in her hand (`meta-plan-volume-arcs.md`, Volume 3).
+- ~~**Last thing in the night, after the Telling.**~~ *(superseded)* He starts again — *"Vee, I l—"* — and stalls, as at {{Nothing Underneath}}. She starts to let him off the hook, her protective reflex (e.g. *"You don't have to—"*). He interrupts her: *"Vee, I love you."* It inverts {{Nothing Underneath}}, where she cut him off.
 - **The morning stays as written.** The key keeps *house*, not *home*; the night answers the morning's near-miss.
 - **The watched act is aimed at him, after one flicker.** The *you, you, you* comes before the word, so the word doesn't motivate it.
 - **Guards:** the word is real and the structure under it is the lie; it closes nothing. Canon and reasons: `meta-arch-pace.md` → The Vow Against Declaration.
@@ -145,3 +146,8 @@ The front half of the Saturday late-afternoon beat, leading into the reintegrati
 - **Blazon light — RESOLVED:** clear, ample **late-afternoon** light, held through the whole lit sequence (Pace's careful seeing needs real light; the day fails *after*, for the confession). Earlier "dusk/fading" and "midday" options dropped.
 - **Daylight-sex (Sat morning):** added as the key's overflow + the blazon's seeing-setup. Keep short so it doesn't compete with the late-afternoon set-piece; render as her overflow, not payment.
 - **To propagate:** the blindfold install belongs in `meta-note-threesome-reveal.md` (add the blindfold to Pace's "taught surrenders" list and to the blindfold-origin note) and in the chronology's cabin entry.
+
+## The Telling and the forged text (author 2026-12-17)
+
+By {{Grace}}, Vee has a text she believes is Pace's — *"Touching myself thinking of your gorgeous tits"* ({{The Bricklayers Game}}) — and Pace has found in Recently Deleted that Randi wrote it. Coupled through Vee's lens only: she reads his "Would you tell me, when you touch yourself thinking of me?" as reciprocal play (he told her first), which is why her yes comes easy and barely attended (`grace.md:285`). One clause of interior; nothing said aloud, so his cover to Vee stays held for later (`meta-plan-forged-message-reveal.md`). He asks knowing; his motive (reclaiming what was forged in his name, covering it, or wanting) is the reader's to work out. Randi is the ghost in the machine.
+

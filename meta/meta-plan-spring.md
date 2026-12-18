@@ -48,7 +48,7 @@ Three parallel climbs run the volume, each with a named engine. Two extract; the
 
 The key makes her resident; the rule's loophole makes her Randi's. Both are given in love; both are the apparatus. The pattern generalizes (author 2026-09-04): **each gift becomes the stage for the transgression it was meant to preclude** — the key is what lets her be alone in his house over break; the bona-fides sheets ({{Claim}}) become the ground of the Randi solo act ({{Postcard}}).
 
-**The word** — at the end of the night he says *"Vee, I love you"* (`meta-arch-pace.md` → The Vow Against Declaration). It creates real tension in Vee as she comes to acknowledge and accept that she sexually wants Randi. She will not tell Randi she wants her, because she doesn't want to ruin a friendship over being horny. That is what makes her decide she wants a woman other than Randi, which sets up the summer pointing game and the threesome she does not know is with Randi (`meta-plan-summer.md`).
+**The word** — **Moved (author 2026-12-17):** the word closes Volume Four (chapter to plan); it makes Vee feel safe enough to ask him into the threesome in Volume Five. {{Grace}}'s night ends on his unfinished "I need—" (`grace.md:257`) and the key; the coda is Vee's guilt at thinking of Randi after the weekend, the key in her hand (`meta-plan-volume-arcs.md`, Volume 3). **Flag for Volume Four planning:** the tension below was written for the word at {{Grace}}. Previously: at the end of the night he says *"Vee, I love you"* (`meta-arch-pace.md` → The Vow Against Declaration). It creates real tension in Vee as she comes to acknowledge and accept that she sexually wants Randi. She will not tell Randi she wants her, because she doesn't want to ruin a friendship over being horny. That is what makes her decide she wants a woman other than Randi, which sets up the summer pointing game and the threesome she does not know is with Randi (`meta-plan-summer.md`).
 
 ## The midpoint and the crisis
 
@@ -81,7 +81,7 @@ The bench itself carries a four-beat object-arc: {{The Bench}} (Randi breaks) �
 ## Seams
 
 - **Vol 2 → Vol 3.** {{Missed a Spot}} opens the volume the day *before* Vol 2's closing image — a deliberate rewind inside the reconciliation weekend (`meta-plan-chronology.md`).
-- **Vol 3 → Vol 4.** {{Grace}} closes Book 3 on the word given — *"Vee, I love you"* — with the key and the Telling rule in her hands and the Randi hook left open under the word (`meta-note-grace.md`). {{Cabin Debrief Brunch}} opens Book 4 with Vee telling Randi he said it, which opens Randi's jaw (above).
+- **Vol 3 → Vol 4.** *(Superseded 2026-12-17: {{Grace}} closes Book 3 on the key and Vee's guilt at thinking of Randi; the word closes Book 4. {{Cabin Debrief Brunch}}'s "he said it" opener needs replanning.)* Previously: {{Grace}} closes Book 3 on the word given — *"Vee, I love you"* — with the key and the Telling rule in her hands and the Randi hook left open under the word (`meta-note-grace.md`). {{Cabin Debrief Brunch}} opens Book 4 with Vee telling Randi he said it, which opens Randi's jaw (above).
 - **Vol 4 → Vol 5.** The curtain hands off **the want named, the deed unframed**; the framing ({{With You}}) and the **Agreement belong to Volume Five**. Cassie's warm departure arms summer's **total isolation** (`meta-plan-summer.md`).
 
 ## Still open (decisions in progress)

@@ -113,7 +113,7 @@ warranted.)
 
 ---
 
-## 5. The Pace baseline — eros acknowledged, declaration withheld until {{Grace}}
+## 5. The Pace baseline — eros acknowledged, declaration withheld until the close of Volume Four
 
 The Pace track is the control case: **mutual eros both parties know**, with the *declaration*
 withheld, gated by who-says-*I-love-you*-first. Its machinery is a complete evasion grammar:
@@ -124,7 +124,7 @@ withheld, gated by who-says-*I-love-you*-first. Its machinery is a complete evas
 - external naming (Cassie) — `not-in-your-bed.md:31`
 - Pace's displacement: "I love how *good we are together*" — `seconds.md:33`
 
-The withholding runs through the fall and winter. At the end of {{Grace}}'s night he says it: *"Vee, I love you."* The {{Nothing Underneath}} stall completes (prose pending; `meta-arch-pace.md` → The Vow Against Declaration). The word is real; the structure under it is the lie.
+The withholding runs through the fall and winter. **Moved (author 2026-12-17):** the word closes Volume Four (chapter to plan); it makes Vee feel safe enough to ask him into the threesome in Volume Five. {{Grace}}'s night ends on his unfinished "I need—" (`grace.md:257`) and the key; the coda is Vee's guilt at thinking of Randi after the weekend, the key in her hand (`meta-plan-volume-arcs.md`, Volume 3). **Flag for Volume Four planning:** consequences written for the word at {{Grace}} need reworking. Previously: at the end of {{Grace}}'s night he says it: *"Vee, I love you."* The {{Nothing Underneath}} stall completes (prose pending; `meta-arch-pace.md` → The Vow Against Declaration). The word is real; the structure under it is the lie.
 
 The category is safe; only the saying is dangerous.
 

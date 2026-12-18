@@ -9,6 +9,18 @@
 - **Pace's side is off the page.** He heard words he never wrote and could not place them. It is Halloween, she has just called the evening's outfits costumes, and he files it as Vee putting words in his mouth as part of the game. When nothing fits, he keeps silent (`meta-craft-pace.md`, Console rules).
 - **Randi's side.** Vee never mentioned it, and Pace behaved as usual, so as far as Randi can tell it worked. That impunity is what causes the second message.
 
+## The reveal sequence, placed in Volume 3 (author 2026-12-17)
+
+Between {{Gesso}} (Sat Feb 6) and {{Grace}} (Fri Feb 26), in this order:
+
+1. **Randi forges a second message from Pace** — the night of {{The Bricklayers Game}} (Tue Feb 9), stung by Vee's second Tuesday dodge, at Pace's while he sleeps: *"Touching myself thinking of your gorgeous tits."* It arrives on Vee's walk home with Meg; she reacts visibly; Meg: "Something good just happened"; Vee volunteers that she got a sexy text from Pace. Her reply, if any, is left to drafting.
+2. **Vee uses the word again with Pace** — Valentine's Sunday morning ({{Safely Held}}, Feb 14): she gives him a "pearl necklace," explaining it by the text's *tits*. A threshold crossed because of Randi's words, as at {{Made-Up}}. Pace never sees the text.
+3. **Randi talks about Vee's *tits* to Pace** — the untitled Pace/Randi chapter (~Feb 17–24, Pace POV).
+4. **Pace checks his sent messages, then his deleted messages** — same chapter; the forgery is fresh, inside the 30-day window. His reaction is decided at chapter planning.
+5. **{{Grace}}:** the Telling, coupled through Vee's lens (she reads it as reciprocal play); he asks knowing; his cover to Vee is held for later.
+
+{{Grace}} follows: he gives Vee the key knowing. In Volume Four, Randi learns Vee has a key, which sets off the grains. This supersedes the post-{{Gesso}} open window below where they differ; the guards stand.
+
 ## The second message and the reveal — Author ruling
 
 1. **It must come after {{Gesso}}** (Sat Feb 6). At Gesso, Vee shows Randi the {{Still Life}} photo. Randi seeing it there needs its full weight, and the scene gives Randi an innocent way to know the photo, so knowing it proves nothing. What exposes her is a message sent **from Pace's phone**.
