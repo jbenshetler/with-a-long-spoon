@@ -4,6 +4,8 @@
 
 **Terms (author 2026-12-17).** A **plot or subplot** is a line of change: someone wants something, meets resistance, chooses, and things turn irreversibly; it can end or reach an outcome. A subplot is a smaller line of that kind, best when it crosses the main plot. A **theme** is what the changes mean; it is argued, never resolved. **Characterization** is who someone is, revealed by choices. The **world** is the conditions the lines run in. A recurring measure that nobody acts on is a **barometer**, not a subplot.
 
+**Rules (author 2026-12-17).** (1) Each volume's **main plot answers its question** by the last page: a volume is sold on its own. Series strands and subplots must reach an **outcome**, a turn that can't be undone, not necessarily a resolution. (2) Every strand stays **hydrated through the interior**: list its touchpoints, report the longest gap, and check it appears in the middle third; a strand carried across a volume seam must still be touched in the next volume. (3) Every **jacket promise** maps to the chapters that deliver it; soft spots are flagged, not silently accepted (`meta-blurb.md` owns the copy). (4) **Series pattern:** each volume's main plot (A) is **Vee's** — an acceptance she has to make, staged through one relationship, answered every volume so her answers build the series arc. The **plan strand (C)** — the triangle's line, held by the reader, never driven by Vee — runs through every volume, turns in each, and pays off at the end; it is the dramatic-irony strand and the series antagonist.
+
 ---
 
 ## Volume 1 — *A Polite Invitation* ({{The Bench}} → {{Nachtmusik}}, ch1–26)
@@ -18,6 +20,7 @@ Decided 2026-12-17 (author): the main plot is Vee's (A), with the plan's first c
 - **Spine:** the truck in {{Leave No Trace}} (she gives him the sight of herself) → {{A Round}} (her body announces its wanting on the riser) → {{Famished}} (the trade, the green satin) → {{Peekaboo}} (she strides to him bare under the gown, her first initiation) → {{The Induction}} (the long second step, the room's gaze taken on purpose).
 - **Climax:** {{The Induction}} (ch25), "She took a breath, and made the second step long." Both orchestrators are offstage by design: it is Vee's own climax (`audits/structural/rulings.md`, vol1 C2).
 - **No reversal in the volume** (vol1 C6): the stakes are the reader's foreknowledge; her first reversal opens Volume 2 at {{Lesson}}.
+- **Outcome in Vol 1: resolved.** Answered yes at {{The Induction}}, chosen, in front of a room; her relationship to shame has changed.
 
 ### Second strand (C) — the plan's first crack
 
@@ -26,12 +29,13 @@ Decided 2026-12-17 (author): the main plot is Vee's (A), with the plan's first c
 - **The plan is the series antagonist, felt only by the reader.** Pace and Randi are **false allies**: in Volume 1 they serve Vee's desires (to be wanted and seen) and work against her interests (choosing with knowledge). Vee's felt experience holds no antagonist; the dread is the reader's.
 - **Spine:** {{The Pointing Game}} ("Go get her." / "For us.") → {{Remembrance}} ("I don't tell her"; "She'll remember me") → {{Portion}} ("How long, Pace?"; "It's selfish") → {{Gone}} (the truce; "She got past me") → {{Nachtmusik}} (Randi alone at Pace's phone, acting for herself: the forged message).
 - **Climax:** {{Nachtmusik}} (ch26), the volume's irreversible triangular event; "for us" has become Randi's private act. The chronology's "through the first crack" (`meta-plan-chronology.md:27`).
+- **Outcome in Vol 1: turned.** Irreversible, and open by design: it is the series question.
 
 ### Subplots
 
-1. **Randi's private want for Vee.** Jealousy ignites at the water glass ({{How It's Done}}); the fantasy staircase {{Tannin}} → {{Colors}} (the offcut in the bodice) → {{Nachtmusik}}, "the top step of Volume 1" (`meta-arch-randi.md:213–220`).
-2. **Pace and Randi under strain.** {{Portion}}'s schedule fight → {{Gone}}'s truce → {{Nachtmusik}}, where sex stops restoring the equilibrium.
-3. **Brooke and the house as a tightening constraint on Randi.** {{Standards}} → the sisters taxing the friendship ({{Dear}}) → the executive-board meeting that keeps Randi from {{The Induction}}. A constraint only, never a reveal; the system, not a person (vol1 C11). The exposure is {{Inversion}} (Volume 3).
+1. **Randi's private want for Vee.** Jealousy ignites at the water glass ({{How It's Done}}); the fantasy staircase {{Tannin}} → {{Colors}} (the offcut in the bodice) → {{Nachtmusik}}, "the top step of Volume 1" (`meta-arch-randi.md:213–220`). **Outcome in Vol 1: turned** — the fantasy reaches its top step and she acts on it (the forged message).
+2. **Pace and Randi under strain.** {{Portion}}'s schedule fight → {{Gone}}'s truce → {{Nachtmusik}}, where sex stops restoring the equilibrium. **Outcome in Vol 1: turned** — rupture, truce, then a hidden breach; Pace does not know the equilibrium is gone.
+3. **Brooke and the house as a tightening constraint on Randi.** {{Standards}} → the sisters taxing the friendship ({{Dear}}) → the executive-board meeting that keeps Randi from {{The Induction}}. A constraint only, never a reveal; the system, not a person (vol1 C11). The exposure is {{Inversion}} (Volume 3). **Outcome in Vol 1: turned** — Randi chooses the house over Vee's {{The Induction}} (the executive-board meeting; "Damn Brooke"), the system over Vee; reversed at {{Inversion}}: "She would give up the house before she gave up Vee" (`inversion.md:227`).
 
 ### Barometers, characterization and world (not subplots)
 
@@ -45,6 +49,119 @@ Decided 2026-12-17 (author): the main plot is Vee's (A), with the plan's first c
 - **Interpersonal.** Randi against Pace over the plan's pace ("on your schedule," {{Portion}}). Randi against the system: the house, Brooke, her parents.
 - **Dramatic irony.** The reader against Vee's ignorance; the engine of the volume.
 
+### Touchpoints (hydration)
+
+From the chronology entries; Brooke from mentions in the prose.
+
+| Strand | Chapters | Longest gap |
+|---|---|---|
+| A — Vee seen wanting | 7, 8, 10, 14, 17, 21, 25 | 4 |
+| C — the plan's crack | 3, 5, 6, 11, 16, 19, 23, 26 | 5 (6→11) |
+| S1 — Randi's want | 3, 6, 11, 15, 16, 20, 23, 26 | 5 |
+| S2 — Pace/Randi strain | 11, 16, 19, 23, 26 | 5 (starts at 11: no strain before Vee) |
+| S3 — Brooke and the house | 1, 2, 9, 15, 18, 20, 23, 25, 26 | 7 (2→9) |
+
+### Jacket promises (`meta-blurb.md:11–19`)
+
+| Promise | Delivered |
+|---|---|
+| Randi and Pace are lovers who want the same woman; Vee doesn't know there's a plan | ch1, ch3, ch6 |
+| Randi steers her toward Pace "as if by accident"; a young mathematician | ch5 (the engineered meet-cute) |
+| "Pace asks before he takes, and takes only what she gives" | ch8, ch14, ch17 |
+| Brunch: Randi leans in, "chin on her hands," and asks for more | `dear.md:109`, `how-its-done.md:263`, ch18 |
+| "Vee never lets herself notice how much she wants Randi too" | the kisses (ch15, ch18); the buckle "where Randi's two fingers had been" at {{The Induction}} |
+| Randi in Pace's lap at night, "making him tell her every detail" | ch6 ("Tell me"), ch11, ch16 |
+| "Every yes was freely given. That was the problem." | the theme, felt through C |
+
+**Soft spots.**
+- **"Quietly starving… Fine has never once been enough."** Delivered in image only (the hollow, `may-i-choose.md:79`; the summit lunch). The jacket's word *fine* first reaches the page in Volume 2 ({{Not in Your Bed}}: "The ones before him had been fine"). **Open:** whether to plant one *fine* in Volume 1, and where.
+- **"The first woman Randi has ever let herself want."** Implied, never stated (`the-pointing-game.md:49`, the want "unsurvivable," wrapped as a gift). Fair for a jacket.
+- **"Every detail."** Randi demands it; Pace gives "two things and no more" ({{Swim Lanes}}). The jacket promises the demand; the book delivers what he withholds. Left standing.
+
 ### Ending
 
 The double ending: Vee's chosen step (ch25), then Randi's irreversible one (ch26). The first satisfies the volume's question; the second turns the series question (what Randi and Pace planned before Vee knew either of them, and how far Randi will go).
+
+---
+
+## Volume 2 — *A Warm Reception* ({{Lesson}} → {{Nothing Underneath}}, ch27–54)
+
+Decided 2026-12-17 (author): A is the main plot (Vee's), C the plan strand. The `meta-volumes.toml` summary ("the game becomes real") describes C, the strand that gives the volume its meaning.
+
+### Main plot (A) — the name
+
+*What is Vee to Pace without a name, and what will she do if he won't give one?*
+
+- **Antagonist:** Pace's silence, with his fear under it ("He had hurt her because he was afraid of how much she could hurt him," {{The Usual}}; Daphne), and her own pride.
+- **Spine:** {{Lesson}} (jealousy; wanting a claim in public) → the pool in {{Not in Your Bed}} → {{Kernel}} ("He hasn't said it?") → {{Cropped}} (the crackers speech) → {{Under the Rug}} → {{Believe Me}} ("Words are cheap. Believe what I do."; the walkout) → {{My Friend Randi}} ("I'd rather have him") → {{Nothing Underneath}} (she stops his "Vee, I l—").
+- **Climax:** {{Nothing Underneath}} (ch54).
+- **Outcome in Vol 2: resolved.** She answers it herself: him, without the name. Bleak, and her own choice.
+
+### Plan strand (C) — the game becomes real
+
+*Can it stay a game?* No: all three fall into a love that costs them.
+
+- **Spine:** {{Space}} ("She cried," Randi's first lie to Pace) → {{The Practice Room}}, {{One Bite}} → {{Four}} ("God, I want her"; the drawer; Pace's willful blindness) → {{Dancer}} (the kiss, the thought broken off) → {{Fairytale}} (the approved man can't compete) → {{The Usual}} (Pace knows he loves her) → {{My Friend Randi}} (Randi sends Vee back to the man Vee loves) → {{Nothing Underneath}}.
+- **Where A and C meet (ch53–54):** Randi sending Vee back is C's cost to Randi; Vee giving up the word is A's cost to Vee. Neither climax works without the other.
+- **Outcome in Vol 2: turned.** Real for all three: Pace knows he loves Vee; Randi has confessed it to herself; Vee has kissed Randi twice.
+
+### Subplots
+
+1. **Randi pulls back from Pace.** {{Four}} → six weeks off the page → "Men suck" in {{Dancer}} → {{The Usual}}. Designed (`audits/structural/rulings.md`, vol1-2 C5). **Outcome: turned** — they do not meet again until {{Among Friends}}.
+2. **The forged message.** {{Made-Up}} (Vee quotes it) → {{Presence}} (Pace misfiles it as costume talk). **Outcome: carried into Volume 3**; the reveal after {{Gesso}} needs its chapter written (`meta-plan-forged-message-reveal.md`).
+3. **The stats project and MIRA.** {{Cluster}} → {{The Outlier}} (the discovery) → {{Fairytale}} (Randi "eating her revulsion") → {{Old Acquaintances}} (Vee knows whose money it is). **Outcome: turned** — Vee holds a secret about Randi. **Open for Volume 3:** MIRA needs a consequence there (author 2026-12-17).
+4. **Cassie pushes back once.** {{Forward and Backward}} ("What does she want from *you*?") → the wings truce in {{We Find Out}} → {{Cluster}}'s unheeded sentence → "So what is he?" in {{Cropped}}. A subplot here (she acts once), a barometer in Volume 1. **Outcome: turned** — truce; her question unheeded.
+5. **Brooke and the house.** {{Broken In}}, {{Space}}, {{All the Time}} → {{My Friend Randi}}: Brooke at the counter after the foyer goodbye ("You always say goodbye under the composites"; "I've seen how that girl looks at you"; "So play… privately, or for the boys… That isn't what I'm talking about"). **Outcome: turned** — the house has seen, and says so; sets up {{Inversion}}. **Brooke embodies the institution** (author 2026-12-17): her pressure is conformity, the house's appearance, delivered warmly; never personal animus, or it stops being institutional (vol1 C11). **Todo:** a possible Volume 2 scene in that spirit to fill her thin middle (gaps ch29→40→53).
+
+### Barometers and world
+
+The floor friends (Meg's "He hasn't said it?", Kayla's "boyfriend"); the food and the house; Vee's drawer.
+
+### Touchpoints (hydration)
+
+| Strand | Chapters | Longest gap |
+|---|---|---|
+| A — the name | 27, 37, 41, 45, 46, 49, 52, 53, 54 | 10 (27→37): known and ruled designed (vol1-2 C2, 2026-12-10: seeded by resonance in {{Lesson}} and the pool; pressing it early spends the build) |
+| C — the game becomes real | 29, 31, 35, 42, 47, 50, 52, 53, 54 | 7 (35→42) |
+| S1 — Randi pulls back | 42, 47, 52 | 5 |
+| S2 — the forged message | 34, 38 | carried |
+| S3 — MIRA | 36, 43, 50, 51 | 7 |
+| S4 — Cassie | 32, 33, 36, 45 | 9 (36→45) |
+| S5 — Brooke | 28, 29, 40, 53 | 13 (40→53): thin; see todo |
+
+### Jacket promises (`meta-blurb.md:25–41`) — **copy to revisit** (author 2026-12-17)
+
+| Promise | Delivered |
+|---|---|
+| "He gives her everything but a word for what they are" | A |
+| He "tells her to believe what he does, and says nothing more" | `believe-me.md:53` |
+| "you're just finally hungry out loud" | `all-the-time.md:49` |
+| "The goodbye kisses last a little longer each time" | the SATC staircase |
+| Randi and Pace "chose her together"; what she confides "travels farther than she knows" | C |
+| "how real it has become for all three, and what it has begun to cost" | C's outcome |
+
+**Soft spots.**
+- **"Every Saturday she brings all of it to Randi."** {{The Practice Room}} is a Monday, {{One Bite}} a Sunday. Revise to "She brings it all to Randi" (author 2026-12-17).
+- **"Vee calls it friendship."** Not found as such in Volume 2; "Anybody would have" ({{My Friend Randi}}) may carry it. Check at the revisit.
+
+---
+
+## Volume 3 — *A Place at the Table* — working, to refine
+
+- **A (working, author 2026-12-17):** Vee struggling to accept that she has sexual feelings for Randi. **Strand:** accepting her own body.
+- **C:** to name (candidates include {{Inversion}}: Randi pays for choosing Vee).
+- **Carried in:** the forged message (S2; the reveal after {{Gesso}}, chapter unwritten); MIRA needs a consequence (S3).
+- **Fits A:** the rebuilt {{The Bricklayers Game}} dodge, Vee holding the line in {{Held Loosely}}, and the hollowness after.
+
+## Volume 4 — *A Proper Serving* — working, to refine
+
+- **A (working):** Vee trying to save her friendship with Randi. **Strand:** accepting her own body. (One must be the plot; saving the friendship has the obstacle and outcome.)
+- **C:** to name.
+
+## Volume 5 — *A Hot Meal* — working, to refine
+
+- **A (working):** Vee decides to have sex with a woman for the first time.
+- **C:** the plan's endgame; to name.
+
+**Open across Volumes 1, 3, 4:** "accepting her own body" recurs (Volume 1's being seen, Volume 3's strand, Volume 4's strand); each needs its own new step.
+
