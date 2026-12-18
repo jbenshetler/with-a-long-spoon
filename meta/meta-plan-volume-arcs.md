@@ -74,7 +74,7 @@ From the chronology entries; Brooke from mentions in the prose.
 | "Every yes was freely given. That was the problem." | the theme, felt through C |
 
 **Soft spots.**
-- **"Quietly starving… Fine has never once been enough."** Delivered in image only (the hollow, `may-i-choose.md:79`; the summit lunch). The jacket's word *fine* first reaches the page in Volume 2 ({{Not in Your Bed}}: "The ones before him had been fine"). **Open:** whether to plant one *fine* in Volume 1, and where.
+- **"Quietly starving… Fine has never once been enough."** Delivered in image only (the hollow, `may-i-choose.md:79`; the summit lunch). **Planted (author 2026-12-18):** {{Substitution}} — "She had gone out with a few of them. They had been fine." (`substitution.md:105`); {{Not in Your Bed}} keeps the realization.
 - **"The first woman Randi has ever let herself want."** Implied, never stated (`the-pointing-game.md:49`, the want "unsurvivable," wrapped as a gift). Fair for a jacket.
 - **"Every detail."** Randi demands it; Pace gives "two things and no more" ({{Swim Lanes}}). The jacket promises the demand; the book delivers what he withholds. Left standing.
 
@@ -148,7 +148,7 @@ The floor friends (Meg's "He hasn't said it?", Kayla's "boyfriend"); the food an
 
 ## Volume 3 — *A Place at the Table* ({{Missed a Spot}} → {{Grace}}, ch55–75 drafted; 4 planned)
 
-Decided 2026-12-17 (author). Planned and unwritten: {{The Bricklayers Game}}, {{Safely Held}}, {{Held Loosely}}, the untitled Pace/Randi reveal chapter.
+Decided 2026-12-17 (author). Planned and unwritten: {{The Bricklayers Game}}, {{Safely Held}}, {{Held Loosely}}, {{Pillows}} (the reveal).
 
 ### Main plot (A) — the feelings for Randi
 
@@ -161,7 +161,7 @@ Decided 2026-12-17 (author). Planned and unwritten: {{The Bricklayers Game}}, {{
 
 ### Plan strand (C) — the plan turns on its makers
 
-- **Spine:** {{My Pleasure}} ("She's not the only one in love") → {{Boyfriend}} (Pace's threesome plant; Vee fails the container and lies) → {{Inversion}} (Randi pays the house's price for choosing Vee) → the forged-message reveal: Randi forges a second message the night of {{The Bricklayers Game}}; Vee uses *tits* again with Pace; Randi says *tits* to Pace; he checks his deleted messages (the untitled chapter) → {{Grace}} (he gives Vee the key knowing; Randi, who throws the deadbolt, has never had one).
+- **Spine:** {{My Pleasure}} ("She's not the only one in love") → {{Boyfriend}} (Pace's threesome plant; Vee fails the container and lies) → {{Inversion}} (Randi pays the house's price for choosing Vee) → the forged-message reveal: Randi forges a second message the night of {{The Bricklayers Game}}; Vee uses *tits* again with Pace; Randi says *tits* to Pace; he checks his deleted messages ({{Pillows}}) → {{Grace}} (he gives Vee the key knowing; Randi, who throws the deadbolt, has never had one).
 - **Randi's forgeries drive Vee across thresholds with Pace** (author 2026-12-17): {{Made-Up}} (she quotes the first in costume), then the Valentine's pearl necklace (she answers the second); her words also set up the Telling in {{Grace}}, which Vee reads as reciprocal play. Randi "produces with words what Pace produces with his body" (`meta-orientation.md:46`), made literal; the ghost in the machine.
 - **Outcome in Vol 3: turned** — the plan now costs the people who made it; Pace knows what Randi did.
 

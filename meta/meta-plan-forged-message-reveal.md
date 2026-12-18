@@ -15,7 +15,7 @@ Between {{Gesso}} (Sat Feb 6) and {{Grace}} (Fri Feb 26), in this order:
 
 1. **Randi forges a second message from Pace** — the night of {{The Bricklayers Game}} (Tue Feb 9), stung by Vee's second Tuesday dodge, at Pace's while he sleeps: *"Touching myself thinking of your gorgeous tits."* It arrives on Vee's walk home with Meg; she reacts visibly; Meg: "Something good just happened"; Vee volunteers that she got a sexy text from Pace. Her reply, if any, is left to drafting.
 2. **Vee uses the word again with Pace** — Valentine's Sunday morning ({{Safely Held}}, Feb 14): she gives him a "pearl necklace," explaining it by the text's *tits*. A threshold crossed because of Randi's words, as at {{Made-Up}}. Pace never sees the text.
-3. **Randi talks about Vee's *tits* to Pace** — the untitled Pace/Randi chapter (~Feb 17–24, Pace POV).
+3. **Randi talks about Vee's *tits* to Pace** — {{Pillows}} (~Feb 17–24, Pace POV).
 4. **Pace checks his sent messages, then his deleted messages** — same chapter; the forgery is fresh, inside the 30-day window. His reaction is decided at chapter planning.
 5. **{{Grace}}:** the Telling, coupled through Vee's lens (she reads it as reciprocal play); he asks knowing; his cover to Vee is held for later.
 

@@ -204,3 +204,7 @@ reader's reaction, not a ruling. Author to rule; then move the item to Fixed or 
 ## Structural C9 slip — 2026-11-29
 
 - **"the day they'd met," cut** (`:85`, author ruling; Vol 1 structural consensus C9, opus). They met on the lawn outside the dining hall the day before the lecture (`see-you-later.md:11–13`), so "the day they'd met, in the lecture hall" contradicted the prose. The line now reads "She had watched Randi do it in the lecture hall, the practiced little swerve". This supersedes the earlier Fixed entry ("On Monday" → "the day they'd met"), which followed the condensed brief rather than the prose.
+
+## The *fine* plant (author 2026-12-18)
+
+`:105` split in two for the Volume 1 jacket's "The men have been fine" (`meta-plan-volume-arcs.md`, Volume 1 soft spots). The first paragraph is the boys she knew — clothes, then cologne — ending "She had gone out with a few of them. They had been fine." The second opens on him, smell then clothes: "With him she'd have had to lean in to know what he smelled of. His clothes weren't talking to anyone either: …" (a chiasmus across the break). The seed only; {{Not in Your Bed}} keeps the realization ("The ones before him had been fine… Pace wasn't fine"). His scent stays unnamed. Praise check: stem-only hits, no reviewer mention of the reordered sentence.
