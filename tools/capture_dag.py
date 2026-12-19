@@ -79,7 +79,7 @@ ALL_PERSONAS = ["romance-graduate", "fsog-refugee", "relationship-first", "conse
                 # merged across models; gates in their own directories, never compared
                 # with era-1 gates (SPEC "Persona era 2").
                 "rom-grad-straight", "rom-grad-bicurious", "hetero-man",
-                "fsog-refugee-buyer", "romance-restless", "sapphic-reader"] + RETIRED_PERSONAS
+                "romance-restless", "sapphic-reader"] + RETIRED_PERSONAS
 DECADE = 10
 
 

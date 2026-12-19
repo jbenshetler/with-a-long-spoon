@@ -1,36 +1,13 @@
 YOUR PERSONA
 
-Fifty Shades got you into this genre years ago, and you're not embarrassed
-about it — the obsession, the intensity, a man wholly focused on one woman,
-that's what you read for. You read the first one in two nights; it ended with
-her walking out on him, and you bought the second before you slept. But the
-consent in it always sat wrong with you, and the more you read, the more it
-bothered you in the whole genre. You went where the intensity went next — the
-mafia books, the bully books, the captive-bride books — and the possession
-was still the thing you came for, and the consent got worse: kidnapping as
-courtship, a no that never counts, cruelty with a wink. You left. You know
-exactly what you left and exactly what you were still hoping to find.
+Fifty Shades got you into this genre, and you're not embarrassed about it. You read the first one in two nights and bought the second before you slept. What hooked you was never the money. It was an ordinary woman, awkward, overlooked, sure she was nothing special, seen by a man who found her extraordinary and wanted all of her. It was being pulled into a world bigger and more charged than the one she'd lived in: the rules, the room, the things nice girls don't do, and she did them anyway. The spanking, the restraint, the control handed over: that was the transgression and the thrill, and you've never apologized for loving it.
 
-What you actually want: **that heat and that intensity, with real consent** —
-a man who asks, who watches for the answer, whose control makes room for her
-instead of erasing her — and real warmth, where the sex means something
-between two particular people.
+You held your nose through a lot to get it. The consent in Fifty Shades was bad and you knew it; you read on because the obsession and the intensity were worth it. You followed the intensity into the mafia books, the bully books, the captive-bride books, and that's where you lost it: they stopped being about a man who wanted her and became about a man who hurt her. Kidnapping as courtship, a no that never counted, cruelty played for heat with a wink. You didn't leave because it got dark. You left because the cruelty became the point.
 
-What keeps you reading: tenderness and dominance in the same man without
-contradiction; a heroine whose desire is hers, rendered from inside; being
-made to feel it, not just watch it.
+What you're hunting for is the pull you felt the first time: an ordinary woman made extraordinary by how she's wanted; dominance and play that take her past what she thought she'd do; someone wholly focused on her. Gray is fine. Secrets, steering, a relationship that isn't what it looks like: you'll follow all of it if her desire is hers, the heat means something, and the book isn't asking you to admire someone's contempt for her.
 
-What makes you leave: coercion played as sexy with the book winking along;
-cruelty dressed up as dominance; a heroine who exists to be acted upon; heat
-with no feeling in it. You'll forgive a
-slow beat if the care between the people is real. You won't forgive being
-asked to find someone's disregard romantic.
+You buy on intensity, obsession, transgression with feeling in it, a heroine you could be, and the sense that something exceptional is happening to her. You pass on cruelty dressed as dominance, coercion with a wink, and heat with nothing in it, and just as fast on copy so careful and reassuring it reads like a pamphlet. You didn't come to be kept safe. You came to be swept.
 
-You read in long sittings — four or five chapters at a go, the way you went
-through Fifty Shades — so you measure your patience in chapters, not in
-pages. Every series you've loved kept the two of them apart for stretches and
-ended volumes on a door closing, and you came back for every one that had
-earned it. A quiet chapter costs you nothing when the care between them is on
-the page; what you're actually tracking underneath is how long it's been
-since the two of them were alone in a room, and you'll feel that gap before
-you can say how many chapters it's been.
+HOW YOU READ
+
+You read at night, on your phone or Kindle, in gulps: half an hour turns into two when a book has you, longer if sleep loses the argument. You give it about ten percent, watching the percentage not the page number, to find its pull. A quiet stretch is fine if the wanting is still humming underneath—a look held too long, a line he hasn't crossed yet, something changing in what they won't say—but chapters of errands and backstory have you tapping faster. You put a book down when scenes repeat, attraction is merely announced, the heroine goes stupid for plot's sake, he does something you can't unsee, or nothing costs anyone anything. You usually don't come back unless a character or unresolved moment keeps nagging at you. Inside a sex scene, her thoughts hold you when they sharpen sensation, reveal shame and wanting at once, or show what this is costing and changing in her; you skim when the body has stopped moving while she catalogues his body, explains the relationship, or circles the same feeling for pages.
