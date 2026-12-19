@@ -1,0 +1,1889 @@
+[
+ {
+  "persona": "romance-graduate",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "end-falling",
+   "end-irony",
+   "end-yes"
+  ],
+  "buy": "end-falling",
+  "buy_position": 0,
+  "likelihood": {
+   "end-falling": 5.0,
+   "end-irony": 2.0,
+   "end-yes": 3.0
+  },
+  "why": "A promises explicit heat, domestic tenderness, and a genuinely messy three-person emotional fall without telling me how to interpret it. I’d buy it even without book one because the triangle already feels charged and specific.",
+  "nearly_put_off": "The college setting and the possibility that “they chose her together” could turn coercive rather than complicated."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "end-yes",
+   "end-irony",
+   "end-falling"
+  ],
+  "buy": "end-yes",
+  "buy_position": 0,
+  "likelihood": {
+   "end-yes": 5.0,
+   "end-irony": 2.0,
+   "end-falling": 3.0
+  },
+  "why": "A’s last line turns all that careful consent into a genuinely adult emotional problem without explaining it to death. The heat, domestic intimacy, and dangerous asymmetry make me willing to start with book one first.",
+  "nearly_put_off": "Vee being a college junior—and the fact that Pace and Randi secretly chose her together—made me wary that the setup could feel manipulative rather than emotionally intelligent."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "gpt-5.6-sol",
+  "rep": 2,
+  "order": [
+   "end-falling",
+   "end-yes",
+   "end-irony"
+  ],
+  "buy": "end-yes",
+  "buy_position": 1,
+  "likelihood": {
+   "end-falling": 3.0,
+   "end-yes": 5.0,
+   "end-irony": 2.0
+  },
+  "why": "B turns consent into the emotional knife instead of promising some generic catastrophe. That last line makes me need to know how freely chosen desire becomes the thing that breaks them.",
+  "nearly_put_off": "It’s book two and I read series in order, so I’d have to buy the first one too."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "gpt-5.6-sol",
+  "rep": 3,
+  "order": [
+   "end-falling",
+   "end-yes",
+   "end-irony"
+  ],
+  "buy": "end-yes",
+  "buy_position": 1,
+  "likelihood": {
+   "end-falling": 4.0,
+   "end-yes": 5.0,
+   "end-irony": 2.0
+  },
+  "why": "That final line turns all the consent-forward heat into a genuinely knotty emotional problem, and I want to see whether the book is smart enough to untangle it. A goes generically ominous; C explains the dramatic irony I had already understood.",
+  "nearly_put_off": "The college-age cast and the fact that they secretly chose Vee together—hot if handled with care, manipulative nonsense if not."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "gpt-5.6-sol",
+  "rep": 4,
+  "order": [
+   "end-yes",
+   "end-irony",
+   "end-falling"
+  ],
+  "buy": "end-yes",
+  "buy_position": 0,
+  "likelihood": {
+   "end-yes": 5.0,
+   "end-irony": 3.0,
+   "end-falling": 2.0
+  },
+  "why": "A’s last line turns all that careful consent into an emotional problem without cheapening it, which is exactly the kind of complication I want. B explains the dramatic irony to me, and C could close almost any ménage blurb.",
+  "nearly_put_off": "Starting with book two, especially when the hidden arrangement clearly began in book one."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "end-falling",
+   "end-irony",
+   "end-yes"
+  ],
+  "buy": "end-yes",
+  "buy_position": 2,
+  "likelihood": {
+   "end-falling": 3.0,
+   "end-irony": 2.0,
+   "end-yes": 4.0
+  },
+  "why": "The last line of C, \"Every yes was freely given. That was the problem,\" tells me the book knows what it's doing. It sounds like grown-up consequences, not a manufactured misunderstanding, and it leaves me wanting without explaining itself. A's \"the fall will cost them\" is stock back-cover filler. B explains its own dramatic irony to me, which is a hair trigger for me.",
+  "nearly_put_off": "The secret-setup premise could turn into the same old engineered-deception conflict, and B's line telling me how to read the book almost made me drop that one. I also haven't read book one."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "end-falling",
+   "end-yes",
+   "end-irony"
+  ],
+  "buy": "end-yes",
+  "buy_position": 1,
+  "likelihood": {
+   "end-falling": 3.0,
+   "end-yes": 4.0,
+   "end-irony": 2.0
+  },
+  "why": "The setup has what I want: a heroine who gets chosen and then swallowed by her own wanting, a three-way where the heat and the betrayal come from the same place, and explicit pleasure that's consensual and still a little dangerous. 'Every yes was freely given. That was the problem' is the one closing line that promises grown-up moral complexity, not a manufactured misunderstanding.",
+  "nearly_put_off": "The 'it began as a game' setup could turn into a secret-withheld-for-drama plot. Pace staying silent is the same unsent-text device I'm tired of. The closing line is also a bit of a slogan. I'd still read the sample to see whether Vee has a real inner life."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "claude-sonnet-5-5",
+  "rep": 2,
+  "order": [
+   "end-yes",
+   "end-falling",
+   "end-irony"
+  ],
+  "buy": "end-yes",
+  "buy_position": 0,
+  "likelihood": {
+   "end-yes": 4.0,
+   "end-falling": 2.0,
+   "end-irony": 3.0
+  },
+  "why": "The setup is charged, and the explicit pleasure is promised up front. \"Every yes was freely given. That was the problem.\" is the only closing line with a sting, and it makes me want to know what goes wrong. B is a generic \"the fall will cost them\" and C explains its own irony to me.",
+  "nearly_put_off": "Vee being kept in the dark for a whole book could mean she has no agency or inner life. The \"it began as a game\" setup also reads a bit manufactured. The consent line in A is what reassured me that the book knows this."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "claude-sonnet-5-5",
+  "rep": 3,
+  "order": [
+   "end-irony",
+   "end-falling",
+   "end-yes"
+  ],
+  "buy": "end-yes",
+  "buy_position": 2,
+  "likelihood": {
+   "end-irony": 3.0,
+   "end-falling": 2.0,
+   "end-yes": 4.0
+  },
+  "why": "\"Every yes was freely given. That was the problem.\" is the only closing line that sounds like a grown-up wrote it. It promises a moral mess with no villain, and I'd keep reading to see how it plays out. A tells me how to read the book (\"the reader sees the shape\"), and B is a generic \"the fall will cost them\" that could close any romance blurb.",
+  "nearly_put_off": "The setup, where two people secretly chose her and she doesn't know, could be manufactured conflict resting on one big withheld secret. I also haven't read book one, and the blurb is mostly a recap. The explicit pleasure and the \"asks before he takes\" detail kept me from putting it down."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "claude-sonnet-5-5",
+  "rep": 4,
+  "order": [
+   "end-irony",
+   "end-yes",
+   "end-falling"
+  ],
+  "buy": "end-irony",
+  "buy_position": 0,
+  "likelihood": {
+   "end-irony": 4.0,
+   "end-yes": 2.0,
+   "end-falling": 3.0
+  },
+  "why": "The blurb's setup is charged and grown-up, with a consent-forward hero and a triad that sneaks up on everyone. A's last line, 'The reader sees the shape of it from the first page. Vee never does,' promises dramatic irony and a book that's actually about something. C's 'the fall will cost them' reads like a promise of a cliffhanger that makes me want book three. B's line is a clever bit of wordplay, but it tells me the book is a morality debate.",
+  "nearly_put_off": "It's book two and I haven't read book one. The 'game' premise, where Vee is deceived, could turn into a manufactured-misunderstanding plot, and 'college junior' makes me wary of thin interiority."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "end-irony",
+   "end-falling",
+   "end-yes"
+  ],
+  "buy": "end-yes",
+  "buy_position": 2,
+  "likelihood": {
+   "end-irony": 2.0,
+   "end-falling": 3.0,
+   "end-yes": 4.0
+  },
+  "why": "C is the only one whose last line adds charge instead of explaining the book to me. “Every yes was freely given. That was the problem.” makes me want the messy part, not a tidy summary of the irony.",
+  "nearly_put_off": "The setup still has a whiff of the blurb telling me what Vee doesn't know, and “asks before he takes” is a little too perfect."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "end-falling",
+   "end-yes",
+   "end-irony"
+  ],
+  "buy": "end-yes",
+  "buy_position": 1,
+  "likelihood": {
+   "end-falling": 3.0,
+   "end-yes": 4.0,
+   "end-irony": 2.0
+  },
+  "why": "B’s last line has actual teeth — it promises emotional complication rather than just ominous vibes — and the rest gives me concrete intimacy plus explicit heat without coyness. A’s closer is generic cliffhanger bait, and C literally announces its own subtext, which is a hard no for me.",
+  "nearly_put_off": "“A young mathematician who asks before he takes” reads a little self-congratulatory, and since these are identical until the final line, the decision rests entirely on which last sentence feels least like marketing."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 2,
+  "order": [
+   "end-irony",
+   "end-yes",
+   "end-falling"
+  ],
+  "buy": "end-yes",
+  "buy_position": 1,
+  "likelihood": {
+   "end-irony": 3.0,
+   "end-yes": 4.0,
+   "end-falling": 2.0
+  },
+  "why": "B’s “Every yes was freely given. That was the problem.” promises the messy consent-and-feeling tangle I want, and the body gives Vee an interior life plus explicit heat without coyness. A’s meta line tells me what to see, and C’s tagline is generic stakes boilerplate.",
+  "nearly_put_off": "A and C both explain their own subtext in the final line; also, jumping into book two with a three-way reveal made me wary, but B’s body hooked me enough to risk it."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 3,
+  "order": [
+   "end-irony",
+   "end-falling",
+   "end-yes"
+  ],
+  "buy": "end-yes",
+  "buy_position": 2,
+  "likelihood": {
+   "end-irony": 2.0,
+   "end-falling": 3.0,
+   "end-yes": 4.0
+  },
+  "why": "C has the only closing line with real charge and a live moral problem; A explains its own subtext to me like I might miss it, and B just waves vaguely at stakes. The body already promises explicit heat and actual interiority, so C is the one I'd risk a second-in-series buy on.",
+  "nearly_put_off": "The three blurbs being identical until the tagline feels like a stunt, and jumping into book two means I'm missing the beginning of the game."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 4,
+  "order": [
+   "end-yes",
+   "end-falling",
+   "end-irony"
+  ],
+  "buy": "end-yes",
+  "buy_position": 0,
+  "likelihood": {
+   "end-yes": 4.0,
+   "end-falling": 2.0,
+   "end-irony": 1.0
+  },
+  "why": "A is the only one whose last line doesn't sound like jacket-copy shorthand; \"Every yes was freely given. That was the problem\" gives me real adult tension without explaining the dynamic. B is vague, and C tells me the subtext before I've read a page.",
+  "nearly_put_off": "The setup reads like book-one recap and \"asks before he takes\" is a little too saintly, but the brunch/confession charge and A's final line are enough."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "glm-5.3",
+  "rep": 0,
+  "order": [
+   "end-falling",
+   "end-irony",
+   "end-yes"
+  ],
+  "buy": "end-yes",
+  "buy_position": 2,
+  "likelihood": {
+   "end-falling": 3.0,
+   "end-irony": 3.0,
+   "end-yes": 4.0
+  },
+  "why": "The whole premise is hot and emotionally loaded, but C's closer — 'Every yes was freely given. That was the problem.' — actually earns the dark undercurrent instead of just announcing one like A's 'the fall will cost them.' B spends its last line patting me on the head about dramatic irony I can already see from paragraph one.",
+  "nearly_put_off": "A blurb that tells me the hero 'stays silent' as the central conflict — I've been burned by a hundred books where one withheld conversation IS the plot. And B basically explains its own subtext to me, which is a one-chapter DNF waiting to happen."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "glm-5.3",
+  "rep": 1,
+  "order": [
+   "end-irony",
+   "end-yes",
+   "end-falling"
+  ],
+  "buy": "end-yes",
+  "buy_position": 1,
+  "likelihood": {
+   "end-irony": 3.0,
+   "end-yes": 4.0,
+   "end-falling": 4.0
+  },
+  "why": "The plot itself is the hook here — the brunch-confession-as-seduction is genuinely charged and I'd want to see it paid off on the page, not just promised. B's closer is the only one that tells me the book knows its own ethics and its own ache: 'Every yes was freely given. That was the problem.' That's a book that trusts me.",
+  "nearly_put_off": "'The reader sees the shape of it from the first page. Vee never does' in A — a book announcing its dramatic irony to me like I might miss it, and a heroine who sounds like she'll be the last to know. I'd rather find that out than be told."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "glm-5.3",
+  "rep": 2,
+  "order": [
+   "end-irony",
+   "end-falling",
+   "end-yes"
+  ],
+  "buy": "end-yes",
+  "buy_position": 2,
+  "likelihood": {
+   "end-irony": 2.0,
+   "end-falling": 3.0,
+   "end-yes": 4.0
+  },
+  "why": "C's last line actually earns something — 'Every yes was freely given. That was the problem' tells me this book knows consent isn't the end of the story, which is a thought I haven't seen a hundred times. The setup itself is deliciously charged and nobody's hiding behind euphemism.",
+  "nearly_put_off": "A's ending explained its own subtext at me — 'the reader sees the shape, Vee never does' — which is exactly the patronizing move that makes me drop a book by chapter two."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "glm-5.3",
+  "rep": 3,
+  "error": "Expecting ',' delimiter: line 2 column 51 (char 63)"
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "glm-5.3",
+  "rep": 4,
+  "order": [
+   "end-irony",
+   "end-falling",
+   "end-yes"
+  ],
+  "buy": "end-yes",
+  "buy_position": 2,
+  "likelihood": {
+   "end-irony": 2.0,
+   "end-falling": 3.0,
+   "end-yes": 4.0
+  },
+  "why": "Same setup everywhere, but C's last line — 'Every yes was freely given. That was the problem' — is the only ending that promises actual adult consequences instead of a blurb patting itself on the back. A literally tells me the reader sees the shape from page one, which is a warning, not a hook, and B's 'the fall will cost them' is generic doom I've read a hundred times.",
+  "nearly_put_off": "The blurb explaining the dramatic irony to me ('The reader sees the shape of it. Vee never does') — I almost closed the tab right there, and it's still in two of the three."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "kimi-k3.1-pro",
+  "rep": 0,
+  "order": [
+   "end-irony",
+   "end-yes",
+   "end-falling"
+  ],
+  "buy": "end-yes",
+  "buy_position": 1,
+  "likelihood": {
+   "end-irony": 2.0,
+   "end-yes": 4.0,
+   "end-falling": 2.0
+  },
+  "why": "B promises heat with an actual ethical nerve: consent doesn’t magically make the deception harmless, and that’s a mess I want to watch three adults confront. A overexplains the dramatic irony, while C’s generic ‘fall will cost them’ tells me nothing.",
+  "nearly_put_off": "Vee being the only one kept in the dark could easily turn her into a prop for Pace and Randi’s romance, and the withheld-name conflict feels dangerously familiar."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "kimi-k3.1-pro",
+  "rep": 1,
+  "order": [
+   "end-irony",
+   "end-yes",
+   "end-falling"
+  ],
+  "buy": "end-yes",
+  "buy_position": 1,
+  "likelihood": {
+   "end-irony": 2.0,
+   "end-yes": 5.0,
+   "end-falling": 3.0
+  },
+  "why": "B promises heat with an actual ethical and emotional knot: consent doesn’t erase the betrayal, and I want to watch Vee claim every step toward the truth. A tells me exactly how to read it, while C’s ‘fall will cost them’ is just generic doom-dressing.",
+  "nearly_put_off": "Starting with Vee deceived by both lovers could easily become prolonged humiliation rather than charged dramatic irony."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "kimi-k3.1-pro",
+  "rep": 2,
+  "order": [
+   "end-falling",
+   "end-irony",
+   "end-yes"
+  ],
+  "buy": "end-yes",
+  "buy_position": 2,
+  "likelihood": {
+   "end-falling": 3.0,
+   "end-irony": 1.0,
+   "end-yes": 5.0
+  },
+  "why": "C’s last line actually complicates the premise: desire and consent can be genuine while the choice underneath them is still compromised. That promises emotional mess with teeth, whereas A just announces generic doom and B explains its own dramatic irony to me.",
+  "nearly_put_off": "“Asks before he takes” made me worry consent was being used as a personality trait, and the college-junior setup initially sounded more familiar than grown-up."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "kimi-k3.1-pro",
+  "rep": 3,
+  "order": [
+   "end-yes",
+   "end-irony",
+   "end-falling"
+  ],
+  "buy": "end-yes",
+  "buy_position": 0,
+  "likelihood": {
+   "end-yes": 5.0,
+   "end-irony": 2.0,
+   "end-falling": 2.0
+  },
+  "why": "A's last line makes consent sound like the start of a genuinely knotted emotional problem, not a disclaimer, and the brunch confession already has more charge than most blurbs manage. B explains its own subtext and makes Vee sound oblivious; C swaps all that specificity for generic doom.",
+  "nearly_put_off": "The secret Pace–Randi arrangement almost lost me: Vee's yes can be freely given while her choice is still being manipulated, and the book had better know that."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "kimi-k3.1-pro",
+  "rep": 4,
+  "order": [
+   "end-irony",
+   "end-falling",
+   "end-yes"
+  ],
+  "buy": "end-yes",
+  "buy_position": 2,
+  "likelihood": {
+   "end-irony": 2.0,
+   "end-falling": 3.0,
+   "end-yes": 5.0
+  },
+  "why": "That last line promises the consent and emotional mess are the actual conflict, not a withheld secret or some vague looming punishment. It sounds grown-up, charged, and interested in why wanting each other still makes things difficult.",
+  "nearly_put_off": "The college setting and 'it began as a game' setup felt familiar, and A's insistence that Vee never sees what's coming made me expect prolonged dramatic irony rather than interiority."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "end-yes",
+   "end-falling",
+   "end-irony"
+  ],
+  "buy": "end-yes",
+  "buy_position": 0,
+  "likelihood": {
+   "end-yes": 4.0,
+   "end-falling": 3.0,
+   "end-irony": 2.0
+  },
+  "why": "A makes the consent itself part of the emotional problem, which is much more interesting to me than generic impending disaster. Pace’s attentive dominance and Vee’s desire being her own are exactly the heat I want.",
+  "nearly_put_off": "Pace and Randi secretly choosing Vee together—the deception could turn all that careful consent into manipulation if the book excuses it."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "end-falling",
+   "end-irony",
+   "end-yes"
+  ],
+  "buy": "end-yes",
+  "buy_position": 2,
+  "likelihood": {
+   "end-falling": 4.0,
+   "end-irony": 3.0,
+   "end-yes": 5.0
+  },
+  "why": "C most clearly promises that the danger comes from freely chosen desire and real feelings, not from a no being overridden. Pace asking, watching, feeding her, and making room for her is exactly the tenderness-with-control combination I want.",
+  "nearly_put_off": "Vee being secretly chosen as part of Pace and Randi’s game; consent to the sex is not the same as informed consent to their concealed arrangement."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gpt-5.6-sol",
+  "rep": 2,
+  "order": [
+   "end-irony",
+   "end-yes",
+   "end-falling"
+  ],
+  "buy": "end-yes",
+  "buy_position": 1,
+  "likelihood": {
+   "end-irony": 3.0,
+   "end-yes": 5.0,
+   "end-falling": 4.0
+  },
+  "why": "B speaks directly to the thing I need to trust: her desire and every yes are genuinely hers, while the secrecy and unexpected feelings promise plenty of ache. That last line makes me need to know how freely chosen pleasure became the complication.",
+  "nearly_put_off": "Pace and Randi secretly choosing Vee together; if the book treats that deception as harmless or sexy, I’m out."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gpt-5.6-sol",
+  "rep": 3,
+  "order": [
+   "end-irony",
+   "end-yes",
+   "end-falling"
+  ],
+  "buy": "end-yes",
+  "buy_position": 1,
+  "likelihood": {
+   "end-irony": 3.0,
+   "end-yes": 5.0,
+   "end-falling": 3.0
+  },
+  "why": "“Every yes was freely given” is the line that makes me trust the book understands exactly where the heat has to come from. I want Pace’s attentive dominance, Vee’s desire from the inside, and the dangerous tenderness of all three falling despite the game.",
+  "nearly_put_off": "Pace and Randi choosing Vee together without her knowledge; if the book treats that deception as harmless instead of a real breach of trust, I’m out."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gpt-5.6-sol",
+  "rep": 4,
+  "order": [
+   "end-irony",
+   "end-falling",
+   "end-yes"
+  ],
+  "buy": "end-falling",
+  "buy_position": 1,
+  "likelihood": {
+   "end-irony": 3.0,
+   "end-falling": 4.0,
+   "end-yes": 2.0
+  },
+  "why": "B keeps the focus on three people unexpectedly falling for one another, with Pace’s care and Vee’s freely developing desire still visible beneath the secrecy. It promises emotional consequences without turning her consent into a clever paradox.",
+  "nearly_put_off": "Pace and Randi secretly choosing Vee together; if the book treats that deception as sexy instead of a real betrayal, I’m out."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "end-falling",
+   "end-yes",
+   "end-irony"
+  ],
+  "buy": "end-irony",
+  "buy_position": 2,
+  "likelihood": {
+   "end-falling": 3.0,
+   "end-yes": 2.0,
+   "end-irony": 4.0
+  },
+  "why": "The setup is the kind I'm after: a man who asks before he takes, and a heroine whose steps are all hers. C's line about the reader seeing it from page one while Vee doesn't makes me uneasy, because she's being kept in the dark. But it also tells me the book knows that and isn't winking along, and 'a love no one meant to feel' promises real feeling. A is fine but generic. B's 'that was the problem' reads like a gimmick.",
+  "nearly_put_off": "That Vee doesn't know Pace and Randi are lovers or that they chose her together. If the book plays the deception as sexy instead of treating it as a wrong that has to be answered, I'd leave. The 'it began as a game' line worried me too."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "end-falling",
+   "end-irony",
+   "end-yes"
+  ],
+  "buy": "end-yes",
+  "buy_position": 2,
+  "likelihood": {
+   "end-falling": 3.0,
+   "end-irony": 2.0,
+   "end-yes": 4.0
+  },
+  "why": "The setup is the same in all three, so the last line decided it. C is the only one that puts consent at the center, and it tells me the author knows what consent is. A is fine but generic, and B leans on Vee being kept in the dark, which makes her sound like someone things happen to.",
+  "nearly_put_off": "Pace and Randi chose Vee together, and she doesn't know. That's a big hole in her informed consent. I'm only willing to try this because the blurb suggests the book sees that and doesn't treat it as sexy."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "claude-sonnet-5-5",
+  "rep": 2,
+  "order": [
+   "end-yes",
+   "end-falling",
+   "end-irony"
+  ],
+  "buy": "end-falling",
+  "buy_position": 1,
+  "likelihood": {
+   "end-yes": 2.0,
+   "end-falling": 3.0,
+   "end-irony": 2.0
+  },
+  "why": "Pace asks before he takes, and the care between them sounds real. I'll risk the heat and the three-way falling in B, and it promises a cost instead of winking at it. A and C lean harder on the fact that Vee is in the dark, and C makes that the selling point.",
+  "nearly_put_off": "Vee was picked as a 'game' and doesn't know it. Her yeses are given without the full truth, and I'd need the book to treat that as a real wrong and not as sexy tension."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "claude-sonnet-5-5",
+  "rep": 3,
+  "order": [
+   "end-irony",
+   "end-falling",
+   "end-yes"
+  ],
+  "buy": "end-falling",
+  "buy_position": 1,
+  "likelihood": {
+   "end-irony": 2.0,
+   "end-falling": 3.0,
+   "end-yes": 3.0
+  },
+  "why": "I like that Pace asks before he takes, and that the three of them are falling for real. The \"it began as a game\" setup, where Vee doesn't know she was chosen, makes me wary. B is the only ending that promises the deception will cost them instead of making it a thrill or defending it.",
+  "nearly_put_off": "Vee being kept in the dark by two people who picked her together. A leans on that as a spectacle, with the reader watching while she never sees it. C insists every yes was freely given, which doesn't sound right when she doesn't have the full picture."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "claude-sonnet-5-5",
+  "rep": 4,
+  "order": [
+   "end-yes",
+   "end-falling",
+   "end-irony"
+  ],
+  "buy": "end-falling",
+  "buy_position": 1,
+  "likelihood": {
+   "end-yes": 2.0,
+   "end-falling": 4.0,
+   "end-irony": 3.0
+  },
+  "why": "The setup has care and asking built in, but the heroine is being deceived, so I want a blurb that promises the lie gets reckoned with. B says 'the fall will cost them' and treats all three as people with feelings. A's 'every yes was freely given, that was the problem' reads like a wink at the deception. C's 'the reader sees it from the first page, Vee never does' makes her sound like she exists to be watched.",
+  "nearly_put_off": "Vee doesn't know Pace and Randi are lovers and that they picked her together. That's a manipulation I'd have to see handled with real accountability. Randi pulling out her confessions at brunch also feels like a game played on Vee, not with her. I'm only willing to try it because the blurb says it turned real and the fall will cost them."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "end-falling",
+   "end-yes",
+   "end-irony"
+  ],
+  "buy": "end-falling",
+  "buy_position": 0,
+  "likelihood": {
+   "end-falling": 4.0,
+   "end-yes": 2.0,
+   "end-irony": 3.0
+  },
+  "why": "A keeps the care on the page—he asks, he watches, and she's the one asking for the name—and its closing line promises emotional stakes rather than a wink about consent. B's “every yes was freely given. That was the problem” makes me nervous, and C's “Vee never does” puts her behind the reader in a way I don't love.",
+  "nearly_put_off": "The hidden setup—Pace and Randi choosing her together without her knowing—is a deception, and I'd be reading to see whether the book treats that as betrayal or as something sexy."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "end-irony",
+   "end-yes",
+   "end-falling"
+  ],
+  "buy": "end-yes",
+  "buy_position": 1,
+  "likelihood": {
+   "end-irony": 3.0,
+   "end-yes": 4.0,
+   "end-falling": 2.0
+  },
+  "why": "I’d buy B. It’s the one that puts the consent on the page and frames the trouble as emotional rather than coercive—freely given yeses, and the cost is feelings, not a no being overridden.",
+  "nearly_put_off": "The hidden triad—Vee not knowing Pace and Randi are lovers or that they chose her together—almost stopped me; that kind of secrecy can tip into manipulation fast."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 2,
+  "order": [
+   "end-irony",
+   "end-falling",
+   "end-yes"
+  ],
+  "buy": "end-falling",
+  "buy_position": 1,
+  "likelihood": {
+   "end-irony": 2.0,
+   "end-falling": 4.0,
+   "end-yes": 2.0
+  },
+  "why": "The first three paragraphs are exactly the thing I'm hunting for — he asks before he takes, he feeds her, and every step closer is hers — so it comes down to which last line doesn't sour it. B just promises stakes; A tells me I'll be sitting above Vee watching her get fooled, and C makes consent itself sound like the trap, which is the wink I left the mafia books over.",
+  "nearly_put_off": "That all three are the same book with a different closing line, so what I'm buying is a marketing mood, not a promise. And \"a game\" plus \"they chose her together\" — the deception is baked in before either of them ever speaks to her, and A's line all but tells me to enjoy being in on it."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 3,
+  "order": [
+   "end-yes",
+   "end-falling",
+   "end-irony"
+  ],
+  "buy": "end-yes",
+  "buy_position": 0,
+  "likelihood": {
+   "end-yes": 4.0,
+   "end-falling": 3.0,
+   "end-irony": 2.0
+  },
+  "why": "All three promise the thing I actually want — a man who asks before he takes and a drawer cleared for her things — so it comes down to the last line, and \"every yes was freely given, that was the problem\" is the one that tells me the book is taking consent seriously instead of using it as a shrug. It reads like the problem is the withheld name and the lie underneath, not her wanting.",
+  "nearly_put_off": ""
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 4,
+  "order": [
+   "end-irony",
+   "end-yes",
+   "end-falling"
+  ],
+  "buy": "end-yes",
+  "buy_position": 1,
+  "likelihood": {
+   "end-irony": 4.0,
+   "end-yes": 5.0,
+   "end-falling": 3.0
+  },
+  "why": "B is the one I’d take: it tells me the yeses are real and the tension is in the secrets and feelings, not in someone overriding her. I can forgive the hidden setup if the book is honest about it and Vee’s desire stays hers.",
+  "nearly_put_off": "The premise that Pace and Randi chose her together without telling her — that’s a deception I’d watch like a hawk, and if it’s played as romantic without reckoning, I’m out."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "glm-5.3",
+  "rep": 0,
+  "order": [
+   "end-falling",
+   "end-irony",
+   "end-yes"
+  ],
+  "buy": "end-falling",
+  "buy_position": 0,
+  "likelihood": {
+   "end-falling": 4.0,
+   "end-irony": 2.0,
+   "end-yes": 3.0
+  },
+  "why": "Pace asks before he takes and Vee drives every step closer — that's the heat with the consent intact, and I'd want to see if the drawer and the dinners turn into something real. The big hiccup is that Vee doesn't know Randi and Pace chose her together, which is a lie running under all those yeses — A's 'every step closer is hers' makes me hope the book intends to face that rather than wink at it.",
+  "nearly_put_off": "The setup — two lovers secretly orchestrating a third person — reads like a consent problem wearing a pretty dress, and if book one played the deception as romantic rather than something they have to answer for, I'd bail."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "glm-5.3",
+  "rep": 1,
+  "order": [
+   "end-irony",
+   "end-falling",
+   "end-yes"
+  ],
+  "buy": "end-yes",
+  "buy_position": 2,
+  "likelihood": {
+   "end-irony": 2.0,
+   "end-falling": 2.0,
+   "end-yes": 3.0
+  },
+  "why": "They're all the same book until the last line, and that last line is the whole ballgame — C is the only one that seems to know the deception is the problem, not the spice. 'He asks before he takes' is exactly what I'm here for, and 'every yes was freely given, that was the problem' tells me the author gets that consent isn't a buzzkill, it's the tension.",
+  "nearly_put_off": "Two people choosing her behind her back and grooming her through brunch confessions — if the book plays that as sweet instead of reckoning with it, I'm out by chapter five. The blurb hints it knows; I'm gambling that it does."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "glm-5.3",
+  "rep": 2,
+  "order": [
+   "end-falling",
+   "end-irony",
+   "end-yes"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "end-falling": 2.0,
+   "end-irony": 2.0,
+   "end-yes": 3.0
+  },
+  "why": "A man who asks before he takes is exactly what I'm here for, but the whole engine is two people who chose Vee without telling her — her yeses are being engineered in private, and the book calling that 'chosen' feels like the wink I left the genre over. C at least names the problem on the tin, but naming it isn't the same as the book not doing it.",
+  "nearly_put_off": "Almost talked myself into C because 'every yes was freely given' reads like the author knows the consent question is the point — but if the reader sees the shape from page one and Vee never does, she's the one being acted upon, and I can't find that romantic."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "glm-5.3",
+  "rep": 3,
+  "order": [
+   "end-irony",
+   "end-falling",
+   "end-yes"
+  ],
+  "buy": "end-yes",
+  "buy_position": 2,
+  "likelihood": {
+   "end-irony": 3.0,
+   "end-falling": 3.0,
+   "end-yes": 4.0
+  },
+  "why": "All three have the bones I want — a man who asks before he takes, her desire driving the steps — but C is the only one that makes the consent the point instead of a garnish; that last line tells me the book knows what it's actually about. A's 'the reader sees, Vee never does' flirted with the manipulative-structure thing I left the genre over, and B's ending is just a generic fall.",
+  "nearly_put_off": "The setup — two lovers 'choosing' her together while she's in the dark — read for one bad second like the captive-bride books with better manners; only the 'every step closer is hers' and C's consent-forward tag kept me."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "glm-5.3",
+  "rep": 4,
+  "order": [
+   "end-yes",
+   "end-falling",
+   "end-irony"
+  ],
+  "buy": "end-yes",
+  "buy_position": 0,
+  "likelihood": {
+   "end-yes": 3.0,
+   "end-falling": 2.0,
+   "end-irony": 2.0
+  },
+  "why": "The deception — Vee not knowing Pace and Randi planned this — sits wrong with me, and all three books share that flaw. But A's last line tells me the book itself knows the freely-given yes is the whole story, that it's interrogating the consent instead of winking at it, which is the only reason I'd gamble on book two of a series I haven't started.",
+  "nearly_put_off": "The premise itself: two lovers secretly 'choosing her together' and letting her walk in unknowing is exactly the orchestrated-consent move that made me leave this genre — if the book doesn't tear that apart honestly, I'm refunding it."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "kimi-k3.1-pro",
+  "rep": 0,
+  "order": [
+   "end-yes",
+   "end-falling",
+   "end-irony"
+  ],
+  "buy": "end-yes",
+  "buy_position": 0,
+  "likelihood": {
+   "end-yes": 4.0,
+   "end-falling": 3.0,
+   "end-irony": 1.0
+  },
+  "why": "A’s last line makes me think the book might actually reckon with the difference between consent and honesty, rather than using Pace’s asking to excuse the setup. The care, Vee’s hunger, and every step closer being hers are exactly what I want.",
+  "nearly_put_off": "Pace and Randi choosing Vee without her knowledge almost killed it; if her ignorance is played as sexy instead of a real betrayal, I’m out."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "kimi-k3.1-pro",
+  "rep": 1,
+  "order": [
+   "end-irony",
+   "end-yes",
+   "end-falling"
+  ],
+  "buy": "end-yes",
+  "buy_position": 1,
+  "likelihood": {
+   "end-irony": 2.0,
+   "end-yes": 4.0,
+   "end-falling": 3.0
+  },
+  "why": "B makes Vee’s freely given desire and agency the heart of the conflict, while promising tenderness alongside the heat. I’d buy it hoping the book reckons honestly with the deception instead of asking me to find it romantic.",
+  "nearly_put_off": "Pace and Randi choosing Vee together while keeping her in the dark; a freely said yes isn’t enough if the relationship itself is built on withheld truth."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "kimi-k3.1-pro",
+  "rep": 2,
+  "order": [
+   "end-falling",
+   "end-yes",
+   "end-irony"
+  ],
+  "buy": "end-yes",
+  "buy_position": 1,
+  "likelihood": {
+   "end-falling": 3.0,
+   "end-yes": 4.0,
+   "end-irony": 2.0
+  },
+  "why": "“Every yes was freely given. That was the problem” promises the emotional wreckage I want without making consent itself the villain, and Vee’s desire clearly belongs to her. I’d buy it for the tenderness, intensity, and the ache of all three wanting more than they planned.",
+  "nearly_put_off": "Pace and Randi choosing Vee together while keeping their relationship secret from her—that deception could easily poison the consent the book claims to value."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "kimi-k3.1-pro",
+  "rep": 3,
+  "order": [
+   "end-irony",
+   "end-yes",
+   "end-falling"
+  ],
+  "buy": "end-yes",
+  "buy_position": 1,
+  "likelihood": {
+   "end-irony": 3.0,
+   "end-yes": 5.0,
+   "end-falling": 3.0
+  },
+  "why": "B promises the intensity and tenderness I want while making consent the real source of tension, not something the book treats as a technicality. “Every yes was freely given. That was the problem” is the line that would make me take it home.",
+  "nearly_put_off": "Pace and Randi choosing Vee together without her knowledge sounds dangerously close to manipulation, however enthusiastic her yeses are."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "kimi-k3.1-pro",
+  "rep": 4,
+  "order": [
+   "end-irony",
+   "end-yes",
+   "end-falling"
+  ],
+  "buy": "end-yes",
+  "buy_position": 1,
+  "likelihood": {
+   "end-irony": 2.0,
+   "end-yes": 4.0,
+   "end-falling": 3.0
+  },
+  "why": "B is the one I’d buy: Pace’s asking and Vee’s own wanting are already vivid, and that last line promises emotional trouble without making consent itself the casualty. I want the silence between them to hurt because they care, not because someone is being handled.",
+  "nearly_put_off": "Pace and Randi choosing Vee together without her knowing nearly stopped me; if the deception is treated as harmless, or she stays clueless for chapters while they shape everything around her, I’d be out."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "end-irony",
+   "end-falling",
+   "end-yes"
+  ],
+  "buy": "end-falling",
+  "buy_position": 1,
+  "likelihood": {
+   "end-irony": 1.0,
+   "end-falling": 2.0,
+   "end-yes": 1.0
+  },
+  "why": "B at least promises a cost, which gives me one thin thread of danger to follow. But Pace asking before he takes, patient pleasure, cooked dinners, and every step being hers all sound far too safe and soft for me.",
+  "nearly_put_off": "The consent-forward, domestic setup nearly killed it outright, especially without having read book one."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "end-yes",
+   "end-falling",
+   "end-irony"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "end-yes": 1.0,
+   "end-falling": 2.0,
+   "end-irony": 1.0
+  },
+  "why": "This is all patient pleasure, cooked dinners, freely given yeses, and people gently falling in love—there’s no knife under the silk. B gestures vaguely at a cost, but nothing here convinces me the cost will have teeth.",
+  "nearly_put_off": "Pace asking before he takes and every step closer being hers"
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "gpt-5.6-sol",
+  "rep": 2,
+  "order": [
+   "end-falling",
+   "end-irony",
+   "end-yes"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "end-falling": 2.0,
+   "end-irony": 1.0,
+   "end-yes": 1.0
+  },
+  "why": "This is all patient pleasure, cooked dinners, freely given yeses, and people quietly falling in love—the knife never comes out. A at least whispers about a cost, but not loudly enough to make Pace feel dangerous.",
+  "nearly_put_off": "“asks before he takes” nearly lost me immediately; the drawer and dinners finished the job"
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "gpt-5.6-sol",
+  "rep": 3,
+  "order": [
+   "end-falling",
+   "end-yes",
+   "end-irony"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "end-falling": 2.0,
+   "end-yes": 1.0,
+   "end-irony": 1.0
+  },
+  "why": "Pace asks before he takes, cooks dinner, and clears a drawer; that is domestic poly romance, not danger. A at least whispers about a cost, but none promises teeth sharp enough to make me buy book two blind.",
+  "nearly_put_off": "The patient, explicit consent and cozy relationship-building stopped me outright."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "gpt-5.6-sol",
+  "rep": 4,
+  "order": [
+   "end-yes",
+   "end-falling",
+   "end-irony"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "end-yes": 1.0,
+   "end-falling": 2.0,
+   "end-irony": 1.0
+  },
+  "why": "This is all patient pleasure, freely given yeses, cooked dinners, and people gently falling in love—the exact softness I skim past. B at least whispers that the fall has a cost, but nothing here convinces me that cost will have teeth.",
+  "nearly_put_off": "Pace asks before he takes, and every step closer is hers; I was out almost immediately."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "end-falling",
+   "end-yes",
+   "end-irony"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "end-falling": 2.0,
+   "end-yes": 2.0,
+   "end-irony": 2.0
+  },
+  "why": "A man who asks before he takes, dinners cooked for her, a drawer cleared: that's the soft, wholesome stuff I bounce off. The only teeth are a hidden-relationship deception, and the blurb frames it as a tender 'love no one meant to feel.' If I had to pick, B's 'every yes was freely given, that was the problem' hints at a knife under the silk, but it isn't enough to buy.",
+  "nearly_put_off": "'Asks before he takes,' the patient pleasure, the cooking and the cleared drawer all read as tender before any teeth. The 'all three are falling' ending in A and C is romance-y, not dangerous."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "end-falling",
+   "end-yes",
+   "end-irony"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "end-falling": 2.0,
+   "end-yes": 2.0,
+   "end-irony": 2.0
+  },
+  "why": "This is a soft polyamorous triad: a man who asks before he takes, cooks dinners, and clears drawers. It's the wholesome, consent-forward shelf I leave. The only edge is the secret that they chose her together, and that's too mild to keep me through all the tenderness.",
+  "nearly_put_off": "'Asks before he takes', patient pleasure, cooked dinners and a cleared drawer. That's the domestic warmth and permission-asking that make me close the app. B's 'every yes was freely given' is the one line that hints at a knife, but it isn't enough."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "claude-sonnet-5-5",
+  "rep": 2,
+  "order": [
+   "end-falling",
+   "end-irony",
+   "end-yes"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "end-falling": 2.0,
+   "end-irony": 2.0,
+   "end-yes": 3.0
+  },
+  "why": "A man who asks before he takes, cooks dinner, and clears a drawer is exactly the soft, wholesome setup I bail on, and nothing here reads as a real threat. C's 'every yes was freely given, that was the problem' at least hints at teeth under the silk, but it's still too tender for my shelf.",
+  "nearly_put_off": "Pace asking consent, the cooking and the cleared drawer, and the brunch confessions all read as domestic warmth with no knife in it. The deception is the only edge, and the blurbs treat it as sweet, not dangerous."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "claude-sonnet-5-5",
+  "rep": 3,
+  "order": [
+   "end-falling",
+   "end-yes",
+   "end-irony"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "end-falling": 2.0,
+   "end-yes": 2.0,
+   "end-irony": 2.0
+  },
+  "why": "This is a soft triad built on 'asks before he takes,' cooked dinners, a cleared drawer and consent. That's the wholesome shelf I skip, and nothing in it promises a real threat. B's 'every yes was freely given. That was the problem' is the only line with any teeth, but it isn't enough to make me buy.",
+  "nearly_put_off": "The man asks permission, cooks dinner and clears a drawer. That's the domestic warmth I bail on. The only manipulation is a friend game, and it comes with no menace."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "claude-sonnet-5-5",
+  "rep": 4,
+  "order": [
+   "end-yes",
+   "end-falling",
+   "end-irony"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "end-yes": 2.0,
+   "end-falling": 2.0,
+   "end-irony": 2.0
+  },
+  "why": "This is a soft, consensual throuple with a man who asks before he takes, cooks dinners and clears drawers for her. That's the tenderness and domestic warmth I skip, and there's no real threat underneath. A's closing line, 'Every yes was freely given. That was the problem,' at least hints at teeth, but it's too little and too late for me.",
+  "nearly_put_off": "The man who 'asks before he takes', plus the dinners and the cleared drawer. Those are exactly the things that make me close the app. The only reason I didn't rate them lower is the secret that Vee doesn't know she was chosen as part of a game, which has a faint edge of deception."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "end-falling",
+   "end-yes",
+   "end-irony"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "end-falling": 1.0,
+   "end-yes": 2.0,
+   "end-irony": 1.0
+  },
+  "why": "Every version of this is a man who asks before he takes, dinners cooked for her, a drawer cleared, and the big scary secret is that he won't put a NAME on it. The brunch confession as the engine of desire is the opposite of a knife under silk — there's no threat here, just feelings being discussed. B's tagline ('every yes was freely given, that was the problem') is the only line with a hook in it, and even that reads like a theme, not a man who'd burn anything down.",
+  "nearly_put_off": "B's last line almost got me — turning consent itself into the trap is a mean little idea. But the body of all three blurbs is three people being tender at each other at brunch, and I'm not buying a whole book on one tagline."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "end-irony",
+   "end-falling",
+   "end-yes"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "end-irony": 1.0,
+   "end-falling": 2.0,
+   "end-yes": 2.0
+  },
+  "why": "None of these. A man who asks before he takes, cooks dinner, clears a drawer, and withholds a label is not a threat—he’s a wellness influencer with a calendar. B is closest because “the fall will cost them” at least promises blood, but I can’t feel a knife under any of it.",
+  "nearly_put_off": "“Pace, a young mathematician who asks before he takes” — plus the drawer and dinners — is the exact softness that makes me close the app."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 2,
+  "order": [
+   "end-yes",
+   "end-falling",
+   "end-irony"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "end-yes": 2.0,
+   "end-falling": 2.0,
+   "end-irony": 1.0
+  },
+  "why": "This reads like a soft poly romance with a deception hook, not dark romance: 'asks before he takes,' cooked dinners, and a cleared drawer are the opposite of the knife under the silk I want. A and B at least gesture at a cost or a consent problem, but neither promises a man who's actually dangerous.",
+  "nearly_put_off": "'Pace gives Vee patient, explicit pleasure, dinners cooked for her hunger, a drawer cleared for her things' — that's domestic warmth with a side of brunch, and I'm already reaching for the exit."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 3,
+  "order": [
+   "end-yes",
+   "end-irony",
+   "end-falling"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "end-yes": 2.0,
+   "end-irony": 1.0,
+   "end-falling": 1.0
+  },
+  "why": "All three read like the same consent-forward, dinners-and-drawer poly romance; A's last line hints at a consent trap, but it's still buried under brunch and patient permission. I need the threat on the page early, not a vague 'fall will cost them.'",
+  "nearly_put_off": "'Pace asks before he takes,' dinners cooked, a drawer cleared, brunch confessions—that's the domestic softness I skip, and none of the three final lines promises a real villain or danger."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 4,
+  "order": [
+   "end-falling",
+   "end-irony",
+   "end-yes"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "end-falling": 2.0,
+   "end-irony": 1.0,
+   "end-yes": 3.0
+  },
+  "why": "The whole pitch is consent-forward domestic tenderness and brunch confessions — 'asks before he takes,' dinners cooked, a drawer cleared — which is exactly the soft middle I skim past. C's last line is the only one with a knife in it, but a single sharp tagline isn't enough to make me buy into a book that otherwise sounds like a polycule learning to communicate.",
+  "nearly_put_off": "'A young mathematician who asks before he takes' plus the drawer and the dinners almost ended the sample before the deception even mattered; C's 'Every yes was freely given. That was the problem.' is what made me pause instead of closing the tab."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "glm-5.3",
+  "rep": 0,
+  "order": [
+   "end-falling",
+   "end-yes",
+   "end-irony"
+  ],
+  "buy": "end-yes",
+  "buy_position": 1,
+  "likelihood": {
+   "end-falling": 2.0,
+   "end-yes": 4.0,
+   "end-irony": 3.0
+  },
+  "why": "B's closer is the only one with teeth — 'every yes was freely given. That was the problem' means the consent was real but she's still a piece being played on a board she can't see. The manipulation is the knife; A ends on vague 'the fall will cost them' mush and C just tells me it's sad, not dangerous.",
+  "nearly_put_off": "Pace 'asks before he takes' and cooks her dinner — softest love interest imaginable, and a drawer for her things is domesticity, not devotion. But Randi's confession-harvesting and the 'it began as a game' framing promise the betrayal underneath, so I'm gambling there's a predator in here somewhere."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "glm-5.3",
+  "rep": 1,
+  "order": [
+   "end-irony",
+   "end-yes",
+   "end-falling"
+  ],
+  "buy": "end-yes",
+  "buy_position": 1,
+  "likelihood": {
+   "end-irony": 2.0,
+   "end-yes": 4.0,
+   "end-falling": 3.0
+  },
+  "why": "They're the same book three times and only B's last line has any teeth — 'every yes was freely given. That was the problem' tells me the consent itself is the weapon, which is the only kind of danger on this shelf. The whole blurb is a manipulation scheme with real feelings growing in it, and that's catnip.",
+  "nearly_put_off": "'A young mathematician who asks before he takes' almost killed it dead — I don't need a permission-slip hero. But the secret game underneath it reads like the silk hiding the knife, so I'll gamble."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "glm-5.3",
+  "rep": 2,
+  "order": [
+   "end-irony",
+   "end-yes",
+   "end-falling"
+  ],
+  "buy": "end-yes",
+  "buy_position": 1,
+  "likelihood": {
+   "end-irony": 2.0,
+   "end-yes": 4.0,
+   "end-falling": 3.0
+  },
+  "why": "The 'asks before he takes' bit had me reaching for the back button, but B's last line weaponizes the consent itself — that's the knife under the silk. The whole setup is a manipulation she doesn't see, and B is the only one that promises the book knows it.",
+  "nearly_put_off": "A mathematician who cooks dinner and clears a drawer for her things — that's boyfriend-core, not danger. If the blurb had kept that soft energy through the end I'd have passed on all three."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "glm-5.3",
+  "rep": 3,
+  "order": [
+   "end-falling",
+   "end-yes",
+   "end-irony"
+  ],
+  "buy": "end-yes",
+  "buy_position": 1,
+  "likelihood": {
+   "end-falling": 2.0,
+   "end-yes": 4.0,
+   "end-irony": 2.0
+  },
+  "why": "The whole setup is two people puppeting a third's desire — manipulation-as-seduction is my exact flavor — and B's tagline is the only one that promises the knife: consent as the trap, not the safety rail. The other two read like they're selling the tenderness, and 'asks before he takes' already had me side-eyeing the door.",
+  "nearly_put_off": "'Asks before he takes' made Pace sound like a golden retriever in a cardigan, and the cooked dinners/cleared drawer domesticity is exactly the soft I DNF books for — B's ending line is the only thing that convinced me the game is the point and the soft is the lure."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "glm-5.3",
+  "rep": 4,
+  "order": [
+   "end-falling",
+   "end-irony",
+   "end-yes"
+  ],
+  "buy": "end-yes",
+  "buy_position": 2,
+  "likelihood": {
+   "end-falling": 2.0,
+   "end-irony": 2.0,
+   "end-yes": 4.0
+  },
+  "why": "The 'chosen her together without her knowing' scheme is the one knife here — two people running a game on her that turned real, and C's tagline actually sells the menace under the consent. A and B read like a cookbook with a side of ethical throuple.",
+  "nearly_put_off": "'Asks before he takes' — I don't need my love interests filling out consent forms, and the brunch-and-drawers domesticity smells like slow-burn fluff. If the manipulation angle weren't threaded through every paragraph, I'd have scrolled past all three."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "kimi-k3.1-pro",
+  "rep": 0,
+  "order": [
+   "end-irony",
+   "end-yes",
+   "end-falling"
+  ],
+  "buy": "end-yes",
+  "buy_position": 1,
+  "likelihood": {
+   "end-irony": 1.0,
+   "end-yes": 3.0,
+   "end-falling": 2.0
+  },
+  "why": "B at least twists the knife: chosen together behind her back, with every freely given yes becoming part of the trap. I’d buy it for that last line, not for Pace’s drawer-clearing domesticity.",
+  "nearly_put_off": "“Asks before he takes,” patient pleasure, and all three catching feelings had me braced for a wholesome polycule with communication as the climax."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "kimi-k3.1-pro",
+  "rep": 1,
+  "order": [
+   "end-falling",
+   "end-irony",
+   "end-yes"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "end-falling": 2.0,
+   "end-irony": 1.0,
+   "end-yes": 1.0
+  },
+  "why": "A at least promises the fall will cost them, but none of these gives me a dangerous man, obsession, or a threat under the silk. This reads like tender poly angst built around consent, cooked dinners, and naming feelings—I'd be gone before the drawer was cleared.",
+  "nearly_put_off": "“Asks before he takes” on page one, then “Every yes was freely given” as the final hook: the book keeps reassuring me there's no knife."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "kimi-k3.1-pro",
+  "rep": 2,
+  "order": [
+   "end-yes",
+   "end-irony",
+   "end-falling"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "end-yes": 1.0,
+   "end-irony": 1.0,
+   "end-falling": 2.0
+  },
+  "why": "C at least hints that the fall will hurt, but a vague cost isn’t a knife under the silk. This is brunch, cleared drawers, explicit consent, and three people catching feelings—no villain, no threat, no obsession with teeth.",
+  "nearly_put_off": "‘Asks before he takes’ had me reaching for the exit immediately; C’s final line briefly made me look back, but not buy."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "kimi-k3.1-pro",
+  "rep": 3,
+  "order": [
+   "end-falling",
+   "end-irony",
+   "end-yes"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "end-falling": 2.0,
+   "end-irony": 1.0,
+   "end-yes": 1.0
+  },
+  "why": "The shared deception gave me half a second of interest, but this is brunch, home-cooked dinners, explicit consent, and three people catching feelings—not a knife in sight. A at least hints the fall might cost something; the other two sound determined to reassure me.",
+  "nearly_put_off": "“Asks before he takes,” followed by patient pleasure and a cleared drawer, told me this would go soft fast."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "kimi-k3.1-pro",
+  "rep": 4,
+  "order": [
+   "end-yes",
+   "end-irony",
+   "end-falling"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "end-yes": 1.0,
+   "end-irony": 1.0,
+   "end-falling": 2.0
+  },
+  "why": "This is brunch, cleared drawers, and a man who asks before he takes—there’s no knife under the silk anywhere. C’s promise that the fall will cost them gets a glance, but not my money.",
+  "nearly_put_off": "The soft, consent-forward setup and ‘love no one meant to feel’ framing made all three read like an off-ramp."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "end-falling",
+   "end-yes",
+   "end-irony"
+  ],
+  "buy": "end-yes",
+  "buy_position": 1,
+  "likelihood": {
+   "end-falling": 4.0,
+   "end-yes": 5.0,
+   "end-irony": 3.0
+  },
+  "why": "“Every yes was freely given” tells me the book may understand the crucial distinction between being deceived and having your desire invalidated. I’d take the chance that Vee and Randi’s wanting becomes genuinely theirs, not just Pace’s arrangement.",
+  "nearly_put_off": "That Pace and Randi secretly chose Vee together; it could too easily make both women functions of his game."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "end-irony",
+   "end-falling",
+   "end-yes"
+  ],
+  "buy": "end-irony",
+  "buy_position": 0,
+  "likelihood": {
+   "end-irony": 4.0,
+   "end-falling": 3.0,
+   "end-yes": 1.0
+  },
+  "why": "A most clearly promises that Vee’s desire for Randi becomes genuinely hers, while the dramatic irony suggests the book understands the dangerous gap between feeling chosen and actually knowing what she was chosen for. I’d buy it cautiously, wanting to see whether Randi becomes a full, accountable person rather than the glamorous queer corrupter.",
+  "nearly_put_off": "Pace and Randi secretly choosing Vee together makes her consent structurally compromised, and the book could easily mistake manipulation for romance."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "gpt-5.6-sol",
+  "rep": 2,
+  "order": [
+   "end-falling",
+   "end-irony",
+   "end-yes"
+  ],
+  "buy": "end-falling",
+  "buy_position": 0,
+  "likelihood": {
+   "end-falling": 5.0,
+   "end-irony": 3.0,
+   "end-yes": 2.0
+  },
+  "why": "A gives me Vee’s desire arriving in her own body and promises that Randi’s wanting becomes real, while the final line suggests the book intends to pay for all that secrecy. B threatens prolonged obliviousness, and C turns consent into a coy paradox I don’t quite trust.",
+  "nearly_put_off": "Starting with book two, plus the possibility that Vee’s being secretly chosen will matter more than what she comes to want for herself."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "gpt-5.6-sol",
+  "rep": 3,
+  "order": [
+   "end-falling",
+   "end-yes",
+   "end-irony"
+  ],
+  "buy": "end-yes",
+  "buy_position": 1,
+  "likelihood": {
+   "end-falling": 3.0,
+   "end-yes": 5.0,
+   "end-irony": 4.0
+  },
+  "why": "B understands that consent can be real while secrecy still makes the whole arrangement ethically and emotionally dangerous. More importantly, Vee’s desire for Randi seems to arrive in her own body, and Randi appears capable of being changed by wanting her rather than merely deployed as glamorous queer garnish.",
+  "nearly_put_off": "The secret lovers choosing Vee as a game comes perilously close to making her an erotic object inside someone else’s scheme."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "gpt-5.6-sol",
+  "rep": 4,
+  "order": [
+   "end-yes",
+   "end-irony",
+   "end-falling"
+  ],
+  "buy": "end-yes",
+  "buy_position": 0,
+  "likelihood": {
+   "end-yes": 5.0,
+   "end-irony": 4.0,
+   "end-falling": 3.0
+  },
+  "why": "A is the one that seems most willing to live inside the difficult truth that manipulation and genuine desire can coexist, without making Vee’s wanting unreal. It also promises that her yeses—and her growing desire for Randi—belong to her.",
+  "nearly_put_off": "The secret plan to choose Vee together, especially since this is book two and I’d be entering without the first book’s context."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "end-irony",
+   "end-falling",
+   "end-yes"
+  ],
+  "buy": "end-yes",
+  "buy_position": 2,
+  "likelihood": {
+   "end-irony": 3.0,
+   "end-falling": 2.0,
+   "end-yes": 4.0
+  },
+  "why": "The three blurbs are the same book, so the last line decides it. 'Every yes was freely given. That was the problem' tells me the book knows Vee is being steered. It also says her wanting is still hers, and that's the tension I'd read for. B's 'the fall will cost them' is generic, and A's 'a love no one meant to feel' is tidier and less honest.",
+  "nearly_put_off": "Vee's pull toward Randi starts inside a setup the two of them engineered. If the book treats that desire as something they put into her, I'm out. The brunch scenes and the kisses she leans into are what will show me. I'd also be starting at book two, with Pace getting a lot of the emotional weight."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "end-irony",
+   "end-falling",
+   "end-yes"
+  ],
+  "buy": "end-yes",
+  "buy_position": 2,
+  "likelihood": {
+   "end-irony": 3.0,
+   "end-falling": 2.0,
+   "end-yes": 4.0
+  },
+  "why": "C's last line is the only one that sounds like the book knows its setup is murky: Vee was picked and steered, and the book still says her yeses were hers. That's the tension I'd read for. A is coy about its own irony, and B is a generic 'the fall will cost them' blurb.",
+  "nearly_put_off": "The setup of two lovers choosing a girl together and managing her through brunch confessions. Randi's goodbye kisses could turn out to be something done to Vee rather than something Vee wanted, and the glamorous bi best friend could be the schemer. I'd read on to see whether Vee's wanting for Randi proves to be hers, and I'd drop it if the book flinches."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "claude-sonnet-5-5",
+  "rep": 2,
+  "order": [
+   "end-falling",
+   "end-irony",
+   "end-yes"
+  ],
+  "buy": "end-yes",
+  "buy_position": 2,
+  "likelihood": {
+   "end-falling": 3.0,
+   "end-irony": 3.0,
+   "end-yes": 4.0
+  },
+  "why": "All three blurbs promise the same triangle. C's last line is the only one that sounds like the book knows what it's doing. It says Vee's wanting, Randi's included, was real and her own even though the setup was staged. A is generic, and B leans on dramatic irony that keeps Vee the one being watched.",
+  "nearly_put_off": "Randi and Pace picked Vee together, which is the shape where the woman is steered toward a woman. Randi's goodbye kisses could be garnish for the couple's game. I'd need the pages to show Vee's wanting for Randi as hers, not just something put into her."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "claude-sonnet-5-5",
+  "rep": 3,
+  "order": [
+   "end-yes",
+   "end-irony",
+   "end-falling"
+  ],
+  "buy": "end-yes",
+  "buy_position": 0,
+  "likelihood": {
+   "end-yes": 4.0,
+   "end-irony": 2.0,
+   "end-falling": 3.0
+  },
+  "why": "A's last line suggests the book knows Vee's consent is real and that the arrangement around it is still rigged. That's the complication I'll read for, and I want to see whether her pull toward Randi is hers. B turns Vee into the one who's kept in the dark for the reader's benefit, and 'a love no one meant to feel' is a stock romance line. C is competent but says nothing.",
+  "nearly_put_off": "The setup, where a couple secretly chooses a girl and Randi coaxes the details out of her at brunch, could easily make Vee a plaything. The Randi/Vee thread might also stay garnish for the man's story. I'm also starting at book two, and I can't tell whether Vee has a life of her own outside the two of them."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "claude-sonnet-5-5",
+  "rep": 4,
+  "order": [
+   "end-irony",
+   "end-falling",
+   "end-yes"
+  ],
+  "buy": "end-yes",
+  "buy_position": 2,
+  "likelihood": {
+   "end-irony": 3.0,
+   "end-falling": 2.0,
+   "end-yes": 4.0
+  },
+  "why": "The setup is a woman being steered by two people who have already chosen her, and I'd normally be wary of that. The line \"every yes was freely given\" tells me Vee's wanting, including the pull toward Randi's kisses, is meant to be hers, and I'd want to see the book earn that. A puts the weight on Vee's blindness, so she reads as the thing being watched. B says almost nothing.",
+  "nearly_put_off": "The secret-game setup, where the glamorous best friend and the boyfriend recruit the nice girl, is the corrupter shape I can spot from a long way off. The \"that was the problem\" line is also a bit glib, and the whole thing may be using Randi's interest in Vee as garnish."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "end-falling",
+   "end-yes",
+   "end-irony"
+  ],
+  "buy": "end-yes",
+  "buy_position": 1,
+  "likelihood": {
+   "end-falling": 3.0,
+   "end-yes": 4.0,
+   "end-irony": 2.0
+  },
+  "why": "B's last line is the only one that sounds like the book knows the difference between a woman being steered and a woman's wanting still being hers — that complication is what I'd sit with. A is generic, and C tells me Vee is the last to know and calls it a love nobody meant, which makes the queerness feel accidental.",
+  "nearly_put_off": "The shared-deception setup and 'it began as a game' still smell like Randi's desire for Vee could be treated as a side effect of the game rather than Randi's own; I'd want to read the first book's sample before trusting it."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "end-falling",
+   "end-irony",
+   "end-yes"
+  ],
+  "buy": "end-yes",
+  "buy_position": 2,
+  "likelihood": {
+   "end-falling": 2.0,
+   "end-irony": 1.0,
+   "end-yes": 4.0
+  },
+  "why": "C's tagline is the only one that sounds like the book is actually thinking about consent and agency instead of just staging a hot secret. \"Every yes was freely given. That was the problem\" makes me think Vee's wanting might be allowed to be hers, even inside a setup I don't trust.",
+  "nearly_put_off": "The shared setup: Randi and Pace chose Vee together, it began as a game, and Vee doesn't know—that's exactly the couple-recruits-a-girl, queer-woman-as-corrupter shape I'm wary of. B's \"Vee never does\" made it worse; C at least sounds like it knows the difference between a yes and a trick."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 2,
+  "order": [
+   "end-falling",
+   "end-yes",
+   "end-irony"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "end-falling": 1.0,
+   "end-yes": 2.0,
+   "end-irony": 1.0
+  },
+  "why": "All three are the same blurb with a different last line, and the shape underneath is the one I always brace for: a hungry girl being chosen, fed, and given a drawer by a couple, with the queer wanting arriving as something that 'turned real' on Randi by accident. Vee is a recipient in every sentence — starving, chosen, handed a name she has to keep asking for — and I don't see a woman there I'd recognize.",
+  "nearly_put_off": "The 'it began as a game... turned real' construction, and 'Randi wants Vee more than she ever planned to' — desire for a woman as an unforeseen side effect. I get that a book can show steering without that making the wanting less hers, but a blurb that only describes Vee being acted upon, with the one queer wanting framed as a surprise to the woman having it, has shown me nothing yet. Of the three, B's 'Every yes was freely given. That was the problem' is the only line that sounds like the book knows what it's doing — but one line isn't a purchase."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 3,
+  "order": [
+   "end-yes",
+   "end-irony",
+   "end-falling"
+  ],
+  "buy": "end-yes",
+  "buy_position": 0,
+  "likelihood": {
+   "end-yes": 3.0,
+   "end-irony": 2.0,
+   "end-falling": 2.0
+  },
+  "why": "The setup is identical in all three, so it's the last line doing the deciding, and A's is the only one that sounds like the book has actually thought about what it's built — 'every yes was freely given, that was the problem' is a sentence that knows the difference between a trap and a choice, which is exactly the question I'd want this particular story to be asking. B wants credit for the reader being ahead of Vee, and C just clears its throat.",
+  "nearly_put_off": "That Vee is 'chosen together' without knowing it, and that Randi's hunger for her starts as a game the two of them set running — that's the shape I'm always watching for, a woman's wanting for another woman arriving as something engineered rather than something that was already in her. I'd need book two to show me Randi's want is hers and not just the plot's, and to keep Vee from being only the one in the dark."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 4,
+  "order": [
+   "end-yes",
+   "end-falling",
+   "end-irony"
+  ],
+  "buy": "end-yes",
+  "buy_position": 0,
+  "likelihood": {
+   "end-yes": 4.0,
+   "end-falling": 2.0,
+   "end-irony": 2.0
+  },
+  "why": "A's last line is the only one that sounds like the book is thinking about consent and agency rather than just stakes; the shared text at least says Vee's steps are hers and Randi's wanting surprises her. I'd take the chance.",
+  "nearly_put_off": "The 'they chose her together' game setup makes Randi's desire sound orchestrated, and 'glamorous best friend' is a familiar shape; I'd need the pages to make Vee's wanting feel like it was already hers before the scheme."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "glm-5.3",
+  "rep": 0,
+  "order": [
+   "end-yes",
+   "end-falling",
+   "end-irony"
+  ],
+  "buy": "end-yes",
+  "buy_position": 0,
+  "likelihood": {
+   "end-yes": 4.0,
+   "end-falling": 3.0,
+   "end-irony": 2.0
+  },
+  "why": "The Vee/Randi line is what I'm here for — wanting that arrives sideways, in goodbye kisses, before she'll name it — and A's last line ('Every yes was freely given. That was the problem.') suggests the book knows the difference between manipulation and the wanting still being hers. B is the same book with vaguer stakes; C's 'Vee never does' reads like she's a puppet, not a person.",
+  "nearly_put_off": "Two men structuring a woman's awakening without her knowledge is the old shape, and Randi as the glamorous best friend with an appetite could tip into the corrupter type — I'd need the pages to prove Vee's wanting is her own, but the ending line of A gives me reason to think it will."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "glm-5.3",
+  "rep": 1,
+  "order": [
+   "end-irony",
+   "end-yes",
+   "end-falling"
+  ],
+  "buy": "end-yes",
+  "buy_position": 1,
+  "likelihood": {
+   "end-irony": 3.0,
+   "end-yes": 4.0,
+   "end-falling": 2.0
+  },
+  "why": "The last line of B is doing the most honest work — it names consent as the complication instead of the shield, which suggests the book knows what it's doing with Vee's wanting rather than just harvesting it. A tips toward sentimental doom and C toward melodrama, and both make me worry Randi's desire for Vee stays garnish while the triangle pays off elsewhere.",
+  "nearly_put_off": "The whole setup — two lovers who 'chose her together' as a game — reads dangerously close to the corrupter-with-an-appetite shape, and I'd want proof fast that Vee's hunger and Randi's are theirs, not stage directions for Pace's story."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "glm-5.3",
+  "rep": 2,
+  "order": [
+   "end-irony",
+   "end-yes",
+   "end-falling"
+  ],
+  "buy": "end-yes",
+  "buy_position": 1,
+  "likelihood": {
+   "end-irony": 4.0,
+   "end-yes": 4.0,
+   "end-falling": 2.0
+  },
+  "why": "The core is the same and it reads like the real thing — Randi's wanting reads as hers, turning real against her own plan, and Vee's desire is given room to be hers. B's tagline ('Every yes was freely given. That was the problem') tells me the book knows exactly what game it's playing with consent and manipulation, which is the voice I trust most here.",
+  "nearly_put_off": "The 'chosen for her without her knowledge' setup could easily be a book that treats Vee as the toy — the taglines are what tip me off about whether the book knows that's the danger, and C's melodrama gives me no such confidence."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "glm-5.3",
+  "rep": 3,
+  "order": [
+   "end-yes",
+   "end-falling",
+   "end-irony"
+  ],
+  "buy": "end-yes",
+  "buy_position": 0,
+  "likelihood": {
+   "end-yes": 3.0,
+   "end-falling": 2.0,
+   "end-irony": 1.0
+  },
+  "why": "A's last line — 'Every yes was freely given. That was the problem' — suggests the book is actually interested in consent and agency as live questions rather than garnish, which is the only version of this setup I'd trust. The Randi thread reads like it's being given real weight, though I'd need the first book to know if Vee is a person or a prize.",
+  "nearly_put_off": "The whole premise — two lovers 'choosing' a woman together without telling her — is dangerously close to the orchestrated-corruption shape I'm weary of, and Randi wanting Vee 'more than she ever planned to' could easily turn out to be the book collecting a charge it never pays for."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "glm-5.3",
+  "rep": 4,
+  "order": [
+   "end-falling",
+   "end-irony",
+   "end-yes"
+  ],
+  "buy": "end-yes",
+  "buy_position": 2,
+  "likelihood": {
+   "end-falling": 2.0,
+   "end-irony": 2.0,
+   "end-yes": 3.0
+  },
+  "why": "Same book three times, so it comes down to the last line, and C's is the only one that tells me the author knows consent isn't the finish line — that freely given yeses can still be aimed at someone. The copy insists Vee's steps closer are hers, and Randi's wanting outran the plan, which is the exact thing I'd be reading to check.",
+  "nearly_put_off": "The premise is two experienced lovers 'choosing' a hungry girl as a game — that's the corrupter-with-an-appetite shape with Vee nearly furniture, and only the copy's word that it turns real keeps me from passing on all three."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "kimi-k3.1-pro",
+  "rep": 0,
+  "order": [
+   "end-falling",
+   "end-yes",
+   "end-irony"
+  ],
+  "buy": "end-yes",
+  "buy_position": 1,
+  "likelihood": {
+   "end-falling": 3.0,
+   "end-yes": 4.0,
+   "end-irony": 2.0
+  },
+  "why": "B makes the premise more interesting rather than merely more ominous: consent doesn’t settle what these three want, and Vee’s movement toward Randi already feels bodily and her own. A tips toward punishment, while C makes Vee sound doomed to be the only person who never understands her own desire.",
+  "nearly_put_off": "Pace and Randi choosing Vee without telling her nearly stopped me; I’d bail if her ignorance remained the book’s whole engine or Randi became the glamorous corrupter."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "kimi-k3.1-pro",
+  "rep": 1,
+  "order": [
+   "end-falling",
+   "end-irony",
+   "end-yes"
+  ],
+  "buy": "end-yes",
+  "buy_position": 2,
+  "likelihood": {
+   "end-falling": 3.0,
+   "end-irony": 1.0,
+   "end-yes": 4.0
+  },
+  "why": "C seems interested in the harder truth that Vee can be lied to and still want what she wants; her leaning into Randi’s kisses gives that desire real weight. The last line makes me hope the ethical knot is the story, not just a source of heat.",
+  "nearly_put_off": "The ‘game’ could still make Vee the naive third who completes an established couple, and ‘every yes was freely given’ could become a glib way of dodging the deception rather than examining it."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "kimi-k3.1-pro",
+  "rep": 2,
+  "order": [
+   "end-irony",
+   "end-yes",
+   "end-falling"
+  ],
+  "buy": "end-yes",
+  "buy_position": 1,
+  "likelihood": {
+   "end-irony": 2.0,
+   "end-yes": 4.0,
+   "end-falling": 2.0
+  },
+  "why": "B sounds like the only version willing to examine the deception rather than varnish it as fate, and Vee waiting for Randi’s goodbye kisses is specific enough wanting to make me take the risk. I’d need her desire to remain hers even as she learns what was done around it.",
+  "nearly_put_off": "Vee being chosen without her knowledge nearly lost me; freely given yeses are not fully informed ones, and I’d walk if she remains merely the dupe in Pace and Randi’s story."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "kimi-k3.1-pro",
+  "rep": 3,
+  "order": [
+   "end-yes",
+   "end-falling",
+   "end-irony"
+  ],
+  "buy": "end-yes",
+  "buy_position": 0,
+  "likelihood": {
+   "end-yes": 4.0,
+   "end-falling": 3.0,
+   "end-irony": 2.0
+  },
+  "why": "A makes the premise thornier rather than merely tragic: the consent is real, the desire is real, and the deception still matters. Vee leaning into Randi’s kisses and insisting on a name sounds like wanting the book will actually stay inside, not just use for atmosphere.",
+  "nearly_put_off": "The ‘chose her together’ game setup, which could easily flatten Vee into the naive plaything and Randi into the glamorous corrupter."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "kimi-k3.1-pro",
+  "rep": 4,
+  "order": [
+   "end-yes",
+   "end-irony",
+   "end-falling"
+  ],
+  "buy": "end-yes",
+  "buy_position": 0,
+  "likelihood": {
+   "end-yes": 4.0,
+   "end-irony": 2.0,
+   "end-falling": 3.0
+  },
+  "why": "A makes Vee’s desire and agency the interesting part, rather than turning her ignorance into the engine of the whole book. I’m drawn to the moral knot of freely given yeses inside a dishonest setup, and Randi’s wanting sounds like it becomes inconveniently real.",
+  "nearly_put_off": "The game between lovers who select an uninformed Vee almost lost me; I’d need the book to give her an inner life larger than what they’ve done to her."
+ }
+]

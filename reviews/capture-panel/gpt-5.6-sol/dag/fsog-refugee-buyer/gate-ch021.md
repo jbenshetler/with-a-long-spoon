@@ -1,72 +1,40 @@
-*capture-dag-v3-grounded · gate ch021 · gpt-5.6-sol · fsog-refugee-buyer · prompt-sha 0dcf24d08837 · prose-sha 674b0685672d · dated · memory grounded: facts ck-ch020@consensus (audited, 8 non-fact sentence(s) dropped, 3 trimmed) (stale) · history ch001..ch020 · ledger no seed e2293c2062c5 · 2026-12-18*
+*capture-dag-v3-grounded · gate ch021 · gpt-5.6-sol · fsog-refugee-buyer · prompt-sha 9df7469f396c · prose-sha 674b0685672d · dated · memory grounded: facts ck-ch020@consensus (audited, 8 non-fact sentence(s) dropped, 3 trimmed) (stale) · history ch001..ch020 · ledger no seed f49dd7166575 · 2026-12-18*
 
-REACTION — Oh my God. She took off her underwear because the dress deserved the whole line of her, strode through the house with the slit opening to her bare hip, climbed onto Pace, and took him standing up in the thing he made for her.
+REACTION — Oh, she saw herself in the dress and chose to remove the one thing interrupting the line.
 
-I am delirious.
+That was the chapter for me. Pace made something around Vee’s actual body, and the first thing she discovered inside it was not how to become elegant or respectable, but how much of herself she wanted to reveal. The underwear showed at the slit. Her first instinct was the old one—walk carefully, keep it hidden, arrange her body around the possibility of judgment—and then the other woman in her simply took the underwear off. Nobody asked. Pace was in another room. She chose what the dress meant before he ever saw her in it.
 
-But Randi’s hidden strip was inside that bodice the entire time.
+And then she strode to him.
 
-That knowledge made the first sight of the dress almost painfully complicated for me. Pace has stayed up through the night turning Vee’s impossible wish into something so beautiful it makes her cry, then arranged the light, built the pedestal, hung the new mirror, and brought her into the room like a child who cannot contain his own joy. This was not merely a garment presented to her. He constructed the exact moment in which she would discover herself inside it.
+God. The slit giving and taking back her bare hip with every step, Vee deliberately walking the way that made it open, Pace’s delighted grin disappearing into something almost too serious to bear—that was the ordinary-woman-made-extraordinary fantasy so exactly I could feel it in my throat. He did not put her in the dress and announce she was transformed. He made it to the dimensions of the woman already there, and she recognized herself.
 
-And Vee does. God, she does.
+Her reflection broke me. Every other garment cut for nobody in particular, and this one cut to her and no one else. That is everything Pace does to her when he is at his best: not flattering her toward some prettier generic woman, but paying such close attention that the shape she already has becomes the only possible answer. The dress gathered all of her up without making any part apologize. Of course she cried. I nearly did when she rose onto her toes and saw the finished line, then understood that the woman in the mirror called for shoes she did not own yet. She is beginning to imagine possessions—and a life—that meet her where she is becoming instead of asking her to shrink back into what she can presently afford.
 
-“It came down her like water finding its level” was how the whole thing felt to me. Every dress she has ever worn contained somebody else’s idea of how much room a woman might need, and this one closes around the actual shape of her without compromise or apology. She can feel that before she even sees it. No slack, no generic allowance, nothing asking her body to become more standard before beauty will agree to hold it. Pace made Vee the standard.
+And Pace’s joy was beautiful. He could not even complete the doorway kiss because he was too excited to show her what he had made. The new mirror. The pedestal moved into place. The dress hung in the afternoon light. He had built the reveal around her seeing herself, not around receiving praise for his work. Then when she cried, he said yes and let the size of the gift remain the size it was. He did not deflect, joke, or make her comfort him for having done too much. He had made it. For her. He could bear her knowing that.
 
-Then she turns to the mirror and sees herself as “a lot of woman who knew exactly how much she was,” and I nearly cried with her. *Floozie* still comes. Of course it does. But this time the word cannot make her fold her arms, cover the neckline, or step away from the glass. She stays and looks until shame becomes recognition. The body she has spent years managing suddenly looks inevitable.
+The sex was wildly, ridiculously hot because Vee authored nearly every turn of it. Her body expected the bedroom when Pace pulled her right, but after seeing the dress she came back and took him herself. Face in her hands. Leg around him. Belt open. Bare against him because she had already chosen to remove her underwear for her own reflection. “Past any asking” caught in me for half a second, but she was so unmistakably the person doing the taking that it did not become Pace assuming anything. She closed the distance and put him inside her while he was still holding her up.
 
-Her rising onto her toes absolutely got me because it returned me to the fitting, when Pace’s delight made her straighten and lift herself without thinking. Now she does it alone in front of the mirror. He is not even in the room to lend her his gaze. She has begun to know what he sees.
+And then the dress nearly becoming collateral damage made the whole thing intimate and funny instead of polished into fantasy perfection. “There’s a lot of you covered in a lot of me” absolutely would have been the text I sent a friend at one in the morning, followed by incoherent punctuation. Vee discovering the phrase affected him and repeating it just to watch his body answer—yes. I loved her delight in her own power. She is no longer merely astonished that Pace wants her. She knows how to work the wanting now, and she likes making this controlled man twitch.
 
-And the shoes! I love that the sensible pumps are not allowed to finish this dress. Vee understands at once that they would read as apology, and she refuses to apologize even provisionally. The woman this dress makes requires something she does not own yet, and instead of shrinking the vision to fit what is already in her closet, she lets that woman wait intact. I am already desperate to see what shoes she chooses and how she enters that induction.
+The fingers in his mouth nearly finished me. He examined them with the same solemn care he gave the hem and then slowly cleaned her own wetness from them while looking at her. That was filthy in precisely the right way: her abundance treated as something to taste, not something to clean away in embarrassment. And “You’re bad” coming out barely audible after she had just been laughing at him felt like the whole balance between them tipping and tipping back. She can torment him; he can still take one tiny act and put her knees out.
 
-Then the slit opened.
+Then the walk down the hall. Both legs around him, Vee putting him back inside herself, laughing when they hit the wall, refusing quiet while every step moved him in her—that was the kind of uncontrolled hunger I want because it grew out of all his earlier restraint. She had spent weeks being asked, waiting, choosing one further inch at a time. Now the accumulated yes was large enough to carry them bodily through the house.
 
-The first thought—keep the steps small—was the old Vee, instantly arranging herself around the possibility of exposure. The second thought took off her underwear.
+But my favorite sexual moment may have been her feet on his chest.
 
-I actually laughed aloud in delight. She did not ask whether Pace intended the slit to reveal that much or whether a respectable woman would wear something underneath it. She saw one pale line interrupting the woman in the mirror, removed it, and tested the stride again. This was not Pace instructing her to undress or even watching her decide. Alone in the room, Vee chose the cleaner line and the greater indecency because both belonged to the version of herself she wanted.
+She stopped him with the length of her own legs, and he stopped. Immediately. He could have moved through the barrier and did not. She held herself entirely open while also controlling exactly how close he was allowed to come, and Pace looked until she asked what he was doing. Then he moved one ankle aside slowly and let the looking itself become an act. That is the control and surrender I came for: Vee fully exposed, Pace wholly focused on her, and her smallest physical instruction still governing the room.
 
-Then she did not creep out to him with her knees together. She strode.
+His slow return was wicked. She wanted all of him and tried to pull him in, and he made her feel what holding back cost him before he finally gave it. She could feel him twitching inside her and know the restraint was not indifference—it was effort spent for the pleasure of making her wait. That is Pace at his most effective for me. Not reassuring, not careful because the book is afraid of heat, but controlled enough to make the eventual loss of control mean something.
 
-That walk may be one of my favorite things she has ever done. Every step gave the bare leg and hip to the room and took them back. She made the dress move the way it was meant to move, carried the secret of her nakedness directly toward Pace, and watched his childish grin turn into something quiet because the sight of her exceeded the surprise he had planned.
+And afterward she stayed awake in the warm house and understood his labor. She knew he had been up the night before finishing the dress while she slept. She watched him without demanding more, let him sleep, and imagined herself entering the induction late on purpose so everyone would turn. Vee, who used to wear a cardigan to keep anyone from looking too closely, is now daydreaming about standing in the center of the light and letting an entire room see her bare shoulder and the slit to her hip. “It just felt like what she was for” should frighten me, perhaps, but here it felt triumphant. Not that she exists to be watched. That she no longer believes visibility is something only thinner, richer, safer women are allowed to survive.
 
-And she took him.
+And underneath every second of that joy was Randi’s strip.
 
-There was no uncertainty about whose desire moved that scene. Vee took his face, kissed him, wrapped the exposed leg around him, opened his clothes, put him against her, and closed the final distance herself. The woman who once feared that wet satin would expose her as wanting too much is now rocking a man against her bare body in a handmade silk gown and laughing because he twitches when she says he is covered in her.
+I could not forget it when the lining slid over Vee’s bare body. Vee felt the oyster silk as a protective softness, a wall placed exactly where the dress did not give her away. She experienced the lining as Pace’s tenderness while Randi’s concealed sexual mark was hidden somewhere inside it. Then Vee took off her underwear and wore the dress bare. The violation I feared is no longer only waiting for the induction. It has happened. Vee stood in the mirror feeling singularly understood while carrying a secret claim she never agreed to.
 
-“Covered in a lot of me” finished me. That is Vee’s whole transformation in five words. She has always been a lot—too visible, too curvy, too hungry, too easily sexualized—and now Pace’s helpless physical answer tells her that abundance is precisely the thing undoing him. She says it again on purpose just to watch his body confess.
+The final phrase made me cold: the dress in the dark, “getting away with something.” Yes. It is. Randi’s hidden act passed through the entire afternoon undiscovered while the dress became more precious to Vee than ever. She cried over it, recognized herself in it, had sex because of how it made her feel, and began building the fantasy of her public entrance around it. Every beautiful thing this chapter added to the dress raises the cost of learning what Randi put inside.
 
-The comedy made it hotter. Both of them desperately trying to save the dress while she is holding him in her wet hands, her leg sliding, Pace warning her not to point him down, the burgundy stuck half over her body while he keeps twitching—it felt wonderfully alive. Nothing was polished except the dress. Vee was laughing too hard to remain elegant, Pace was carrying silk like an emergency, and the whole immaculate reveal became theirs through the ridiculousness of trying not to ruin it.
-
-Then she wiped her hands down his flanks while his arms were trapped above her, and I adored her. That was filthy little Vee fully awake and playing. She is no longer testing Pace under the cover of “Oops. Sorry.” She knows exactly what she is doing to him and enjoys his temporary helplessness.
-
-His mouth on her fingers was almost unbearably hot. He inspected them with the solemn care of checking a seam, then cleaned her own slickness from them while holding her eyes. Pace has always turned the evidence Vee fears into something he receives with pleasure, but this time there was play in it too. She had marked him deliberately; he took the mark back into his mouth and left her barely able to stand.
-
-And then the trip down the hall. Both legs around him, Vee putting him back inside herself, every step moving him while she gives up any attempt at quiet—yes. This was the dress’s careful restraint exploding into appetite the minute they got it safely hung. All those nights Pace spent sewing instead of touching her, all that exactness at the fitting, all the holding still while she tempted him: finished. The work was done. Nothing remained between them.
-
-Except Vee still controlled the looking.
-
-Her feet on his chest brought me straight back to the pedestal, but this time she is entirely naked and he is the one stopped where she puts him. He could physically come through the barrier and does not. She opens herself beneath his gaze, asks “Well?” and makes him admit he is looking. Then she pulls him in and Pace makes even that return an act of restraint—giving her a little, stopping, watching her, making her feel how much holding back costs him.
-
-That is exactly the control I want. She is soaked, openly impatient, using her heels to demand the rest, and he does not hurry merely because he could. He makes her inhabit every increment of being filled while his body betrays how hard the waiting is. Then he gives her everything and lets the carefulness go because they have both spent it.
-
-But God, the strip.
-
-Vee wore the dress exactly as intimately as Randi could have fantasized: bare beneath the lined bodice, bare beneath the slit, the silk warming on her skin. She cried because she believed every hidden bit of work inside it was Pace’s devotion to her. She specifically noticed the oyster lining as the soft wall protecting what the dress withheld. And between that lining and the burgundy was Randi’s secret sexual claim.
-
-That poisoned the tenderness without destroying it. Pace’s work is still real. Vee’s reflection is real. Her choice to remove her underwear is gloriously hers. But Randi has made herself invisibly present inside the garment during Vee and Pace’s sex. Vee believes the dress belongs to the two of them—the body it was cut for and the man who stayed awake making it—and Randi has inserted herself into that intimacy without either person knowing.
-
-The title made me shiver. *Peekaboo.* The slit reveals and conceals Vee’s bare body with every step. The dress makes a game of showing. But Randi is the hidden thing that does not emerge when the cloth opens. She is inside the layers, secretly participating while Vee thinks the only transgression is her own.
-
-And Vee imagining the induction made me fiercely happy despite all of that. She is no longer dreaming only of Pace seeing her. She wants the room to turn. She wants the safe navy dresses to become background while she arrives late on purpose, stands in the light, and lets everybody look. She is not borrowing Randi’s glamour now. She is imagining an entrance only she could make, in a dress no one else could wear, with the slit opening on the body she has finally stopped treating as an offense.
-
-“It just felt like what she was for” could have frightened me, but it didn’t. Not here. She does not mean she exists to be consumed by a room. She means she has stopped believing visibility belongs to thinner, safer, more socially approved women. She is for the middle of the light because she wants to stand there.
-
-Pace’s sleeping arm coming around her finished the romance of it for me. He built the dress through the night, gave her the reveal, let her turn it into sex without mourning the plan he had made for the afternoon, and then reached for her in his sleep. She is lying in the warm house thinking about becoming unforgettable while the dress darkens in the window.
-
-And she thinks she is “getting away with something.”
-
-She is—and so is Randi.
-
-I would text my friend: “Pace stayed up all night finishing Vee’s custom burgundy gown, hung it in the sunset, installed a full-length mirror, and watched her cry because it fit the ACTUAL SHAPE OF HER. Alone, she discovered the slit opened to her hip, TOOK OFF HER UNDERWEAR SO NOTHING BROKE THE LINE, then strode out bare beneath it, wrapped the exposed leg around Pace, opened his pants, and took him standing up. They had to stop mid-sex to rescue the silk while she held him in both wet hands and laughed every time ‘covered in a lot of me’ made him twitch. BUT RANDI’S SEXUAL MARK WAS HIDDEN INSIDE THE BODICE AGAINST THE LINING THE WHOLE TIME.”
+That is why I am both ecstatic and sick. Pace gave Vee something that helped her see herself without apology, and Vee made every erotic choice that followed unmistakably her own. But the object carrying all that freedom has already been sexually altered without her consent. The book absolutely knows the dress is getting away with something. Now I need it to stop getting away.
 
 GATE 21 — Peekaboo
 DECISION: CONTINUE
@@ -74,16 +42,15 @@ CAPTURE: 10
 NEXT: 10
 HEAT: 3
 ROMANCE: 3
-ALMOST-STOPPED: “Under the burgundy there was a second softness, a doubled, quiet weight through the bodice and over the hips, oyster-pale where it showed at all.”
-WHY: Vee seeing a dress made to her actual shape, removing her underwear for the clean line, and striding out to take Pace gave me her most glorious act of unapologetic self-display yet. But Randi’s hidden mark remained inside the lining throughout the reveal and sex, making her secretly present in an intimacy Vee believes belongs only to herself and Pace.
+ALMOST-STOPPED: “hot and hard and past any asking”
+WHY: The phrase briefly frightened me, but Vee had already removed her underwear, strode to Pace, opened his clothes, and closed the distance herself; this was her taking, not his assumption. The dress made her recognize a woman who wants to be seen, and the sex let her wield that visibility—but Randi’s hidden mark has now been carried against Vee’s bare body and made part of one of her happiest afternoons.
 
 LEDGER
-+ LOVE: Vee taking off her underwear alone because the dress called for her whole unapologetic line, then striding out with the slit giving and taking back her bare hip.
-+ WAITING: For Vee’s induction entrance—the shoes worthy of the dress, the room turning, and Vee standing in the middle of the light instead of finding the wall.
-~ L13.1 DEEPENED: Pace did not merely choose silk for Vee; he stayed up finishing a gown cut to no generic body, installed the mirror, arranged the sunset reveal, and let her discover herself as the standard.
-~ L14.1 DEEPENED: Vee rises onto her toes before the mirror without Pace present, showing that his delight has begun to change how she sees and carries herself even when his gaze is not there.
-~ W14.3 ANSWERED: The dress is finished, and once the work no longer requires restraint, Vee wears it bare, takes Pace standing up, saves the silk with him mid-sex, and then carries him straight to bed.
-~ F5.3 DEEPENED: The completed dress now feels like proof that Pace thought about nothing but Vee while she slept, making the concealed plan—and Randi’s secret presence inside the gown—even more capable of contaminating Vee’s trust in what was real.
-~ G20.1 DEEPENED: Randi’s hidden sexual mark remained inside the bodice while Vee wore the gown against her bare body and turned its reveal into sex with Pace, secretly inserting Randi into an intimacy neither of them chose to share with her.
-~ F20.2 DEEPENED: Vee has now worn the marked dress bare, cried over its hidden workmanship, and imagined wearing it at her induction, while the bodily trace remains concealed between the burgundy and oyster lining.
-~ S20.3 DEEPENED: The dress survived its first wearing and was rehung without Pace or Vee finding the strip, so Randi’s act may remain hidden all the way through the induction.
++ LOVE: Vee seeing that the dress called for a woman and shoes she does not own yet, and letting that future woman wait without shrinking the one already in the mirror.
+~ L14.1 DEEPENED: Vee’s straightened posture has become a stride—she removed her underwear for the clean line she wanted, walked to Pace with the slit opening to her hip, and knowingly used the effect she had on him.
+~ W14.2 ANSWERED: Vee finally stepped into the finished silk and carried all the suspended desire back to Pace herself; they nearly ruined the dress trying to undress her before consummating it in the bedroom.
+~ L17.1 DEEPENED: Vee’s inherited shame still flared in the mirror, but she stayed, looked, stripped away the apologetic edge herself, and made being visibly sexual into pleasure rather than evidence against her.
+~ G20.1 DEEPENED: Randi’s concealed sexual mark was inside the dress while it slid over Vee’s naked body, turning what Vee experienced as perfect fit and Pace’s care into an unwitting participation in Randi’s private claim.
+~ F20.2 DEEPENED: Vee has already worn the marked dress bare, cried over it, had sex because of how it made her feel, and now plans her public entrance around it; the eventual discovery can contaminate far more than the induction.
+~ W18.3 DEEPENED: Vee is now imagining entering the induction late on purpose and standing in the center of everyone’s gaze, but Randi still plans not to attend and Pace’s response remains unseen.
+~ W20.3 DEEPENED: The strip passed through Vee’s first wearing undiscovered, and the dress ended the chapter explicitly “getting away with something”; I need that concealment to fail before the induction turns it into a public secret.

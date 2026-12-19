@@ -1,0 +1,47 @@
+*capture-dag-v3-grounded · gate ch032 · deepseek-v4.1-flash-1214 · romance-restless · prompt-sha 64cb121f24e9 · prose-sha 52bfaf14d38d · dated · memory grounded: facts ck-ch030@consensus (audited, 3 non-fact sentence(s) dropped, 1 trimmed) (stale) + raw ch031..ch031 · history ch001..ch031 · ledger no seed 97d827b34cea · 2026-12-18*
+
+## REACTION
+
+No man in it. No sorority girl in it either, not on the page — the woman is a note in a pocket and a rumour in a room, and the whole chapter belongs to Cassie, who has been sitting in the corner of this book since chapter four with her highlighter and her two inches of window, and who finally, finally got a chapter with her name on the door.
+
+And it starts like nothing. The lock sticking, the hip into it, cold meeting her at the door. *"Why does our room always have to be so cold?"* — shrieked, at the room, at a girl who doesn't look at the window, who looks at Vee. "What did Randi want?" And Vee, in a bra, holding a robe in front of her: "Nothing. She didn't *want* anything. I needed her to listen to me." And then Cassie gets up, comes close enough to touch, and bangs that sash down the last inch. Twelve chapters of that window being Cassie's one thing and there it goes: shut, with her hands flat on the frame and her back to the room.
+
+*"She's all sweetness now. She'll use you. I've known girls like her."* I put my phone down. Not because it's a plot twist. Because a girl who spent four years at the edge of every laugh just described the entire architecture of this book in one flat sentence and she has no idea she's right, and Vee doesn't know either, and the only person who does isn't in the room. Then the wrong phone, wrong car, wrong jacket, the joke of somebody's TikTok, "my friends spent four years trying not to be seen. Then those girls graduated and pledged." Then the line I'd pay money to hear in Vee's ears: *"Then why you? Your car didn't get better. Your shoes didn't get sharper. You didn't rush."* The titration, the choosing, the horse sense of this whole arrangement, said to her face by her her best friend. It's the single most accurate sentence spoken aloud in thirty-two chapters, out of the mouth of the one person nobody in this book has ever asked.
+
+And Vee's answer. *"You're just jealous." "Wow. So I'm not good enough for her. That's what you think."* Standing in her underwear and yanking the robe shut and burning, and picking the cheapest thing she can find and throwing it — I don't have to choose between being furious at her and knowing I'd have said it too, and the book doesn't ask me to. But then the line that made the floor go: *"Up here it didn't sound cheap. It sounded true, only not the way she'd meant it."* Not jealous of Randi. Jealous of the seat she got saved. And she did the arithmetic on her own table.
+
+The shower. She doesn't touch. Two chapters running, the hand caught on the flat of her own knee by a bolt in a hall bathroom, and now she runs the water as hot as it goes and stays till her fingers go to prunes and doesn't do anything about anything. Ordinary young woman, and I see all of it, and I'm not going to pretend I don't. But it isn't only that. It's that she has been holding a line since Monday noon and has not broken it, and she needed somewhere to put the whole day and had to go into a daughter-of-Ohio's shower to shake it out.
+
+Then his shirt on its hook and the note out of the jeans with the Lifesaver left behind, and the ladder, and a girl in the middle of the afternoon in his shirt lying on the covers with the sleeves over her fingers, reading *P.S. All better?* over and over. And what she did up there is the best page this book has written since the summit. Senior year, the good table, a seat saved for her every day, Vee in the middle with her head down on her arms laughing so hard. *She had never once looked over.* So she looked. And across the room by the tray return, five or six kids with their phones out, and a girl from chem lab, a lab bench the whole of a semester, a pencil lent and never asked for back, straight brown hair, a purple hoodie she wore every day. *Vee couldn't find her name. Something with a B. That was as close as she got, and it was worse than anything Cassie had said.* I sat with that for a while. It's not a punishment the book hands her. It's just the thing that's only visible from up here on the top bunk, with the afternoon getting long, in his shirt. I re-read that paragraph three times and the third was for me.
+
+Then the rock she turns over. *What could Randi want?* And there's nothing under it. Randi has a Mercedes and a house full of girls and a seat on the board and she comes down the row in stats and her whole face changes, and Vee cannot find one thing she has that Randi couldn't get anywhere else, and she lies there thinking *I don't know what you're supposed to do with that except want more of it.* I had to lie back on my own couch. Everything she's been given, the shoes and the scarf and the knot and the hand behind her knee, and there is no purchase in her, no corner of suspicion, and not because she's stupid, because Randi is *good to her*, every day, in a warm voice, with nothing to hold. I have the photograph, and the strip of damp silk against a girl's breastbone on a stage, and the messages erased from a charger at midnight, and *"P.S. All better?"*, and she is holding a note folded in fourths to her chest and asking herself who could possibly want her. This is the worst chapter in this book and nobody in it is being unkind.
+
+And then — and this is the thing that will keep me up — the end, which is a reconciliation with no words in it at all. She comes in late, the radiator's been going all evening with the window shut, Cassie's on the bottom bunk turned to the wall with the blanket kicked down. She opens the closet door wide so the light won't reach her. She takes his shirt off the hook and she's got her hand on the ladder — and she stops. Feels the sash. Puts both heels of her hands under it and pushes, and it sticks, and then it goes all at once and she catches it and eases it back down. *Two inches.* The cold comes in under it, low along the floor, and finds her bare ankles. She turns around and Cassie's face is toward the room, her eyes open in the dark. Neither of them says anything. Vee climbs the ladder. Down below, after a while, a hand reaching for the blanket and pulling it up.
+
+That's the apology. Not one word about the things they said. She gave Cassie's two inches back at midnight, in the dark, on purpose, and a girl who has been asking for weeks whether she'd be allowed it took it and said nothing.
+
+Text a friend: *she opened the window two inches in the middle of the night and cassie pulled the blanket up and i'm lying on my kitchen floor*
+
+---
+
+**GATE 32 — Forward and Backward**
+DECISION: CONTINUE
+CAPTURE: 8
+NEXT: 9
+HEAT: 1
+ROMANCE: 3
+ALMOST-STOPPED: "'You're just jealous.' — she said it in her underwear and the book didn't flinch for her, and I heard myself in it."
+WHY: Not the man and not the sorority girl — a whole chapter given to the friend who's been the only honest witness in the book, and it earned it: the high school outside of every laugh, the *then why you*, the girl from chem lab whose name wouldn't come. The last three pages are the best thing the book has done — the rock with nothing under it, and two inches of cold finding her ankles in the dark — and I don't want to be told the next thing so much as I want to be in the room when somebody finally answers Cassie's question for her.
+
+---
+
+**LEDGER**
++ LOVE: Cassie's two inches — the sash banged down in the afternoon, opened again at midnight, one girl's eyes open in the dark and a blanket pulled up, and not one word said about any of it.
++ LOVE: the girl from chem lab. Straight brown hair, a purple hoodie she wore every day, a pencil lent a whole semester ago and never asked back, and a name Vee went after and couldn't find.
++ FEAR: that Vee is going to keep saying "Randi is my friend, I like her" all the way to whatever Tuesday is waiting for her, and that the answer to "what does she want from you" is going to arrive as a bill.
++ SUSPICION: that Cassie's question is the only true question asked about Vee in thirty-two chapters, and that the book is holding it for the moment it can hand it back to her.
+~ S4.3 CONFIRMED: she said it out loud at last, louder than she's ever gotten in this book, and the girl she said it about called her a word and went into the bathroom.
+~ S5.3 SHIFTED: the assembly named to the assembled's face — "your car didn't get better, your shoes didn't get sharper, you didn't rush" — and she walked straight past it and defended the woman holding the pattern.
+~ G9.2 SHIFTED: I was holding that thin friendship as a quiet grief. It got said out loud, badly, and then got patched with two inches of window and no language, which is the only language these two have ever had.
+~ F15.6 DEEPENED: she couldn't tell Cassie. Not the kitchen, not his wet hand, not what that did to her — a girl who would have sat up for it, and a girl who chose the woman who leaned in and told her one back.
+~ F31.4 DEEPENED: she carried it up the hill and all afternoon and put it down to Sunday, and hasn't for one second wondered why a woman in a chair could do that to her and a man in a kitchen with a wet hand could only do half.

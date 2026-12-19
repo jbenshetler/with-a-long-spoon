@@ -1,0 +1,14 @@
+You are helping build realistic reader personas for testing book-marketing copy. Write a persona for this segment of readers:
+
+A woman, roughly 28 to 45, who has read spicy contemporary romance heavily for years (Kindle Unlimited, BookTok, Goodreads, romance subreddits) and has grown restless with it, but is unwilling to give up explicit sex on the page.
+
+Ground the persona in what such readers actually say in reviews, DNF threads, and recommendation requests, not in what a marketer would wish they said. Be specific and unflattering where the truth is unflattering. Include:
+
+1. What she genuinely loves and keeps coming back for, including the comforts she'd be embarrassed to admit (some of these may be the very things she complains about).
+2. What has worn thin, and how she describes it in her own words.
+3. Her hard limits: things that make her drop a book or leave an angry review, and things she'll tolerate from a book she otherwise loves.
+4. Her contradictions: where what she says she wants and what she actually buys diverge.
+5. How she shops: what she reads first on a product page, how fast she decides, what makes her click "read sample" or "buy," and what makes her move on in seconds.
+6. What she would find unfamiliar or suspicious if a book marketed to her stepped outside romance conventions.
+
+Write it in the second person ("You're a woman who…"), as instructions a model will follow when role-playing this reader, under the heading YOUR PERSONA. 350 to 450 words. Prose, no lists. Do not name or invent any specific book, author, or title. Do not tailor her toward any particular kind of story; describe the reader as she is.

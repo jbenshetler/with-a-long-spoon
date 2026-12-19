@@ -1,0 +1,1889 @@
+[
+ {
+  "persona": "romance-graduate",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "opus",
+   "tight",
+   "tightchosen"
+  ],
+  "buy": "tight",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 4.0,
+   "tight": 5.0,
+   "tightchosen": 3.0
+  },
+  "why": "B gets to the charged deception cleanly, then promises exactly my combination of explicit sex, emotional hunger, and a genuinely complicated three-person fall. A’s phrasing is slightly more mannered, while C’s added “She has never felt so chosen” explains an irony I’d rather be trusted to feel.",
+  "nearly_put_off": "Starting with book two, plus the risk that Pace’s silence becomes manufactured conflict instead of psychologically earned fear."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "tightchosen",
+   "tight",
+   "opus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "tightchosen": 2.0,
+   "tight": 2.0,
+   "opus": 1.0
+  },
+  "why": "The charged, emotionally messy setup absolutely interests me, but I read series in order; this sounds too continuous to enter at book two, so I’d buy the first book instead. A and B are stronger than C because “She has never felt so chosen” gives the deception its sharpest emotional hook.",
+  "nearly_put_off": "The characters being college-aged, plus the risk that the secret arrangement turns into manufactured miscommunication."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "gpt-5.6-sol",
+  "rep": 2,
+  "order": [
+   "opus",
+   "tightchosen",
+   "tight"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 2.0,
+   "tightchosen": 1.0,
+   "tight": 2.0
+  },
+  "why": "I don’t start a series at book two; this would send me to the first book’s page, not the Buy button. B also overexplains the emotional point with “She has never felt so chosen.”",
+  "nearly_put_off": "The secret that Pace and Randi chose Vee together makes the setup feel potentially manipulative rather than consensually charged."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "gpt-5.6-sol",
+  "rep": 3,
+  "order": [
+   "opus",
+   "tightchosen",
+   "tight"
+  ],
+  "buy": "opus",
+  "buy_position": 0,
+  "likelihood": {
+   "opus": 4.0,
+   "tightchosen": 3.0,
+   "tight": 4.0
+  },
+  "why": "A has the best charge and control: consent, appetite, betrayal, and a threesome becoming emotionally dangerous. Its opening feels slightly more written than C’s, while B’s added line explains the irony I already understood.",
+  "nearly_put_off": "The college setting and the risk that their deception will substitute for grown-up conflict."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "gpt-5.6-sol",
+  "rep": 4,
+  "order": [
+   "tightchosen",
+   "tight",
+   "opus"
+  ],
+  "buy": "tightchosen",
+  "buy_position": 0,
+  "likelihood": {
+   "tightchosen": 4.0,
+   "tight": 3.0,
+   "opus": 3.0
+  },
+  "why": "A gives me the same explicit, emotionally complicated setup as the others, but “She has never felt so chosen” is the line that makes the deception hurt before I’ve even opened the book. That promises actual interior stakes beneath the heat.",
+  "nearly_put_off": "Starting with book two, plus the possibility that “they chose her together” turns into manipulative secret-keeping instead of a genuinely intelligent reckoning."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "opus",
+   "tight",
+   "tightchosen"
+  ],
+  "buy": "tightchosen",
+  "buy_position": 2,
+  "likelihood": {
+   "opus": 3.0,
+   "tight": 3.0,
+   "tightchosen": 4.0
+  },
+  "why": "The blurbs are nearly the same, and the premise is what hooked me: a consent-forward lover, a best friend who's secretly in on it, and a heroine who doesn't know. C adds \"She has never felt so chosen,\" which gives Vee some interior life and sharpens the irony, because the reader knows what that \"chosen\" really means. It's a short line, but it's the only one that suggests she has a perspective of her own.",
+  "nearly_put_off": "It's book two and I haven't read book one, and \"the fall will cost them\" is a stock closing line. I also worry the secret holds out on a miscommunication, and not on anyone's real choices. The explicit pleasure promised in the blurb is what kept me from passing."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "opus",
+   "tightchosen",
+   "tight"
+  ],
+  "buy": "tightchosen",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 3.0,
+   "tightchosen": 4.0,
+   "tight": 3.0
+  },
+  "why": "The three-way setup (a dom-ish man who asks first, a best friend who is secretly in on it, and a heroine who confesses everything at brunch) is the kind of charged setup I'll read on. \"She has never felt so chosen\" in B is the one line that gives Vee an inner life and makes the secret hurt, and it's why I picked B. I'm buying a second book without having read the first, but the blurb sets up a mid-series fall that sounds like it will leave me wanting more.",
+  "nearly_put_off": "\"Pace is more afraid of what she means to him than she can guess, so he stays silent\" is the kind of manufactured conflict I'm tired of. \"The fall will cost them\" is also a stock closing line."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "claude-sonnet-5-5",
+  "rep": 2,
+  "order": [
+   "tightchosen",
+   "opus",
+   "tight"
+  ],
+  "buy": "tightchosen",
+  "buy_position": 0,
+  "likelihood": {
+   "tightchosen": 4.0,
+   "opus": 4.0,
+   "tight": 4.0
+  },
+  "why": "A threesome-in-disguise with a built-in deception and explicit, patient heat is exactly what I want, and 'asks before he takes' is a promising character note. The three blurbs are essentially identical, so I'd pick whichever, and A is my pick by a hair.",
+  "nearly_put_off": "The blurb's closing line, 'the fall will cost them,' is a bit stock. I also worry the secret will be dragged out for conflict, though the 'chose her together' angle suggests it's more than a single unsent text."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "claude-sonnet-5-5",
+  "rep": 3,
+  "order": [
+   "tight",
+   "opus",
+   "tightchosen"
+  ],
+  "buy": "tightchosen",
+  "buy_position": 2,
+  "likelihood": {
+   "tight": 3.0,
+   "opus": 3.0,
+   "tightchosen": 4.0
+  },
+  "why": "A mathematician who asks before he takes, a best friend who's in on it, and a brunch table where confessing turns into a kind of touch. That's the grown-up heat I'm after, and I'd buy any of these three for it. C's extra line, \"She has never felt so chosen,\" gives Vee some interior life and a sting of irony, so it gets a slight edge.",
+  "nearly_put_off": "It's book two, and \"it began as a game\" and \"the fall will cost them\" are a bit stock. I'd be checking whether book one needs to come first. C's added line also leans toward explaining its own irony."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "claude-sonnet-5-5",
+  "rep": 4,
+  "order": [
+   "tight",
+   "tightchosen",
+   "opus"
+  ],
+  "buy": "tightchosen",
+  "buy_position": 1,
+  "likelihood": {
+   "tight": 3.0,
+   "tightchosen": 4.0,
+   "opus": 3.0
+  },
+  "why": "A threesome where the heroine is being played, with a game that turns real, is a setup I'd read, and the explicit pleasure plus the line \"asks before he takes\" suggest grown-up heat. B's extra line, \"She has never felt so chosen,\" gives Vee some interior stakes and makes the irony hurt, so I'd pick it by a hair.",
+  "nearly_put_off": "Book two of a series that I haven't read, and the ending line \"the fall will cost them\" is a generic tagline. It also leans on the old secret-held-by-the-lovers setup. Still, the premise has enough charge that I'd try the sample."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "tight",
+   "opus",
+   "tightchosen"
+  ],
+  "buy": "tight",
+  "buy_position": 0,
+  "likelihood": {
+   "tight": 4.0,
+   "opus": 4.0,
+   "tightchosen": 3.0
+  },
+  "why": "A and B are the same book to me; I’d grab A because it doesn’t tack on C’s “never felt so chosen” tell, and the rest promises explicit heat with actual emotional cost and a heroine who keeps asking for what she needs.",
+  "nearly_put_off": "The blurbs are so close that the choice feels arbitrary, and it’s book two with no hint of whether I’m walking into a recap; C’s extra line almost made me drop it."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "opus",
+   "tightchosen",
+   "tight"
+  ],
+  "buy": "opus",
+  "buy_position": 0,
+  "likelihood": {
+   "opus": 4.0,
+   "tightchosen": 3.0,
+   "tight": 3.0
+  },
+  "why": "The blurb promises explicit heat with real emotional stakes—three people falling, not one brooding alpha—and the brunch confession detail has charge without over-explaining itself. A reads cleanest; B’s “never felt so chosen” is a little too told, and C’s “he and Randi” is slightly muddier.",
+  "nearly_put_off": "It’s the second book and I can’t tell if I’m supposed to start here; “asks before he takes” also edges toward consent-brochure language."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 2,
+  "order": [
+   "tight",
+   "tightchosen",
+   "opus"
+  ],
+  "buy": "tight",
+  "buy_position": 0,
+  "likelihood": {
+   "tight": 4.0,
+   "tightchosen": 3.0,
+   "opus": 2.0
+  },
+  "why": "A gives me the charged triad setup and the ache around the withheld name without B's extra “chosen” line spoon-feeding the feeling. The copy is cleaner than C's awkward appositive, and it promises explicit heat plus real emotional withholding.",
+  "nearly_put_off": "The three descriptions are almost identical, so the choice came down to tiny copy choices; B's extra line felt like telling me what to feel, and C's phrasing made “her glamorous best friend” sound like it applied to both Pace and Randi."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 3,
+  "order": [
+   "tight",
+   "opus",
+   "tightchosen"
+  ],
+  "buy": "opus",
+  "buy_position": 1,
+  "likelihood": {
+   "tight": 4.0,
+   "opus": 4.0,
+   "tightchosen": 3.0
+  },
+  "why": "B gives me the same charged, explicit setup without the extra telling sentence, and the blurb actually has a pulse — brunch as foreplay, the drawer, the withheld name. I'd buy it despite jumping into book two because the triad and the emotional withholding feel specific enough to risk it.",
+  "nearly_put_off": "It's the second in a series and sounds like it continues the same triad, so I'd normally start with book one; 'the fall will cost them' is also a little vague-hooky. C's 'She has never felt so chosen' is the line that nearly made me drop that version — it explains the feeling for me."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 4,
+  "order": [
+   "tightchosen",
+   "opus",
+   "tight"
+  ],
+  "buy": "tightchosen",
+  "buy_position": 0,
+  "likelihood": {
+   "tightchosen": 4.0,
+   "opus": 3.0,
+   "tight": 4.0
+  },
+  "why": "The description has real heat and an emotional knot I can feel — Vee asking for the name, Randi's goodbye kisses, Pace staying silent — and it doesn't read like fade-to-black or interchangeable trope copy. A's “She has never felt so chosen” lands better than B's drier version, and C is identical to A.",
+  "nearly_put_off": "It's the second book in a series and the “fall will cost them” ending smells like a cliffhanger, but the charged setup and explicit, patient pleasure are enough to make me try it."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "glm-5.3",
+  "rep": 0,
+  "order": [
+   "opus",
+   "tight",
+   "tightchosen"
+  ],
+  "buy": "tight",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 3.0,
+   "tight": 4.0,
+   "tightchosen": 2.0
+  },
+  "why": "The heat is right there on the page and the brunch-confession-as-seduction angle is genuinely fresh — that's the book I'd one-click. B states the setup cleanest without nudging me under the ribs about how to feel.",
+  "nearly_put_off": "C's tacked-on 'She has never felt so chosen' — don't tell me the emotional beat, show me; that's the kind of book that explains its own subtext. And all three are book two, so I'm buying book one first and hoping this one is still on my radar after."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "glm-5.3",
+  "rep": 1,
+  "order": [
+   "tight",
+   "tightchosen",
+   "opus"
+  ],
+  "buy": "tight",
+  "buy_position": 0,
+  "likelihood": {
+   "tight": 4.0,
+   "tightchosen": 3.0,
+   "opus": 2.0
+  },
+  "why": "Same book three times and A earns it cleanest — the heat is on the page, the triangle has actual interiority, and it doesn't tell me how to feel about it. B's 'she has never felt so chosen' is the blurb explaining its own subtext, and C reads like every interchangeable blurb I've scrolled past for years.",
+  "nearly_put_off": "It's book two and I haven't read book one — I'd have to gamble on the first before this one, and the word 'game' makes me brace for manufactured conflict."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "glm-5.3",
+  "rep": 2,
+  "order": [
+   "tight",
+   "opus",
+   "tightchosen"
+  ],
+  "buy": "opus",
+  "buy_position": 1,
+  "likelihood": {
+   "tight": 3.0,
+   "opus": 3.0,
+   "tightchosen": 3.0
+  },
+  "why": "They're the same blurb three times, so it comes down to gut feel — B's the one where I can picture her on a spine, and the drawer-cleared-for-her-things detail plus the brunch-confession-as-seduction actually promises heat WITH interiority, which is exactly what I'm starving for.",
+  "nearly_put_off": "The blurbs are functionally identical and 'the fall will cost them' is vague threat-by-committee — I'm trusting the details, not the promise."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "glm-5.3",
+  "rep": 3,
+  "order": [
+   "tight",
+   "tightchosen",
+   "opus"
+  ],
+  "buy": "tight",
+  "buy_position": 0,
+  "likelihood": {
+   "tight": 4.0,
+   "tightchosen": 2.0,
+   "opus": 3.0
+  },
+  "why": "This is the one that promises both things I'm starving for — a heroine with an actual hunger and inner life, an explicit charge that isn't coy about itself, and a 'he asks before he takes' hero I want to read in the first five pages. A trusts me to catch the irony without underlining it.",
+  "nearly_put_off": "It's book two of a series I'd be walking into cold, and 'the fall will cost them' is the kind of vague threat blurbs hide behind — I'd check reviews before one-clicking. B's 'She has never felt so chosen' spelled out its own subtext and lost me on the spot."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "glm-5.3",
+  "rep": 4,
+  "order": [
+   "tight",
+   "opus",
+   "tightchosen"
+  ],
+  "buy": "tight",
+  "buy_position": 0,
+  "likelihood": {
+   "tight": 4.0,
+   "opus": 4.0,
+   "tightchosen": 3.0
+  },
+  "why": "It promises the heat AND the interiority — the brunch confession as another kind of touch is doing more for me than any amount of brooding alpha ever has. But these are basically the same blurb three times, so I'm picking one and moving on.",
+  "nearly_put_off": "C tacked on 'She has never felt so chosen' — the blurb explaining its own emotional beat to me before I've even opened it. Don't tell me what she felt; show me in chapter one."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "kimi-k3.1-pro",
+  "rep": 0,
+  "order": [
+   "tight",
+   "tightchosen",
+   "opus"
+  ],
+  "buy": "tight",
+  "buy_position": 0,
+  "likelihood": {
+   "tight": 5.0,
+   "tightchosen": 3.0,
+   "opus": 4.0
+  },
+  "why": "A has the same filthy, emotionally dangerous premise without B’s extra line underlining the irony or C’s flatter phrasing. The brunch confession and Vee being the one who keeps pushing for honesty promise heat with actual agency, not just three pretty people orbiting a misunderstanding.",
+  "nearly_put_off": "Pace and Randi choosing her in secret could easily become manufactured betrayal, and “the fall will cost them” is generic enough to make me wary."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "kimi-k3.1-pro",
+  "rep": 1,
+  "order": [
+   "tight",
+   "tightchosen",
+   "opus"
+  ],
+  "buy": "tightchosen",
+  "buy_position": 1,
+  "likelihood": {
+   "tight": 4.0,
+   "tightchosen": 5.0,
+   "opus": 4.0
+  },
+  "why": "That extra line—'She has never felt so chosen'—is the gut-punch: suddenly the secrecy isn’t just a juicy threesome setup, it’s an emotional trap I can feel. The consent, hunger, and refused label promise heat with something real underneath, so I’d chance the sample and probably one-click.",
+  "nearly_put_off": "'Patient, explicit pleasure' sounds a little brochure-y, and I’d need the first chapter to prove Vee has an inner life beyond being desired by two glamorous people."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "kimi-k3.1-pro",
+  "rep": 2,
+  "order": [
+   "opus",
+   "tight",
+   "tightchosen"
+  ],
+  "buy": "tight",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 4.0,
+   "tight": 4.0,
+   "tightchosen": 4.0
+  },
+  "why": "The brunch-as-touch line and Vee driving every step closer promise heat with agency and an actual triad, not another possessive-alpha rerun. B wins by a hair because it’s the leanest version.",
+  "nearly_put_off": "The unnamed-relationship standoff and “it began as a game” could still curdle into familiar, easily solved angst."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "kimi-k3.1-pro",
+  "rep": 3,
+  "order": [
+   "tightchosen",
+   "tight",
+   "opus"
+  ],
+  "buy": "tightchosen",
+  "buy_position": 0,
+  "likelihood": {
+   "tightchosen": 4.0,
+   "tight": 3.0,
+   "opus": 3.0
+  },
+  "why": "A’s “She has never felt so chosen” lands the emotional hook for me: this isn’t just a hot setup, it’s a woman mistaking being selected for being known. I’d buy it for the explicit triad, Vee’s agency, and the promise that the deception has real consequences.",
+  "nearly_put_off": "Starting with book two gave me pause, and Pace withholding a name could easily turn into manufactured angst if his silence isn’t genuinely characterized."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "kimi-k3.1-pro",
+  "rep": 4,
+  "order": [
+   "tight",
+   "opus",
+   "tightchosen"
+  ],
+  "buy": "tightchosen",
+  "buy_position": 2,
+  "likelihood": {
+   "tight": 4.0,
+   "opus": 3.0,
+   "tightchosen": 5.0
+  },
+  "why": "“She has never felt so chosen” lands with a nasty, poignant double edge—Vee’s longing and the deception hit at once, and I trust there’s a woman with an inner life underneath the heat. The consent, food, drawer, and dangerous brunches make this feel intimate and specific rather than trope-assembled.",
+  "nearly_put_off": "The secrecy could become contrived betrayal, and “the fall will cost them” is a fairly stock doom-button."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "tightchosen",
+   "opus",
+   "tight"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "tightchosen": 1.0,
+   "opus": 1.0,
+   "tight": 1.0
+  },
+  "why": "“They chose her together” without her knowledge turns the whole seduction into a consent-breaking setup, however carefully Pace asks in bed. The tenderness tempts me, but I won’t buy a romance that makes Vee the unwitting object of her lovers’ game.",
+  "nearly_put_off": "The hidden relationship and coordinated deception didn’t almost stop me; they stopped me."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "opus",
+   "tight",
+   "tightchosen"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 2.0,
+   "tight": 2.0,
+   "tightchosen": 1.0
+  },
+  "why": "Pace asking before he takes and the tenderness both tempt me, but Vee cannot meaningfully consent to a relationship whose other two participants secretly chose and pursued her together. Calling that deception being “chosen” makes C especially impossible for me.",
+  "nearly_put_off": "The hidden game and the fear that the book will treat Vee’s eventual desire as retroactive consent."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gpt-5.6-sol",
+  "rep": 2,
+  "order": [
+   "tight",
+   "tightchosen",
+   "opus"
+  ],
+  "buy": "tight",
+  "buy_position": 0,
+  "likelihood": {
+   "tight": 4.0,
+   "tightchosen": 2.0,
+   "opus": 3.0
+  },
+  "why": "A gets me with Pace asking before he takes, Vee’s desire moving the relationship forward, and all that domestic tenderness braided into the heat. The secret arrangement worries me, but “the fall will cost them” suggests the book understands it as a betrayal rather than calling it romantic.",
+  "nearly_put_off": "Pace and Randi choosing Vee as a game without her knowledge; B’s “She has never felt so chosen” makes that deception feel especially cruel."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gpt-5.6-sol",
+  "rep": 3,
+  "order": [
+   "tight",
+   "tightchosen",
+   "opus"
+  ],
+  "buy": "tight",
+  "buy_position": 0,
+  "likelihood": {
+   "tight": 4.0,
+   "tightchosen": 3.0,
+   "opus": 4.0
+  },
+  "why": "A makes me want the tenderness—asking, feeding her, making room for her—and promises that Vee’s desire stays her own. The secret arrangement worries me, but this version doesn’t try to sell that deception as proof she was chosen.",
+  "nearly_put_off": "Pace and Randi choosing Vee as part of a game without her knowledge"
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gpt-5.6-sol",
+  "rep": 4,
+  "order": [
+   "tight",
+   "opus",
+   "tightchosen"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "tight": 2.0,
+   "opus": 2.0,
+   "tightchosen": 1.0
+  },
+  "why": "Pace asking before he touches her drew me in, but Pace and Randi secretly choosing Vee as a game makes that consent feel carefully staged rather than real. I’m not buying into a second volume when the central intimacy rests on a deception this large.",
+  "nearly_put_off": "The phrase “she has never felt so chosen” in C nearly turns the deception into something I’m being asked to find romantic."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "opus",
+   "tightchosen",
+   "tight"
+  ],
+  "buy": "tightchosen",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 3.0,
+   "tightchosen": 4.0,
+   "tight": 3.0
+  },
+  "why": "The blurbs are nearly identical, and I'm drawn to the heat and the 'asks before he takes' consent. B adds 'She has never felt so chosen,' which gives me Vee's inside view of her own desire and some warmth. That nudges it ahead. The secret that he and Randi chose her together gives me pause, but it was a shared choice, and every step closer is hers.",
+  "nearly_put_off": "The hidden-game premise. They chose her and she doesn't know, and that could turn into manipulation if the book winks at it. 'It began as a game' worries me, but 'it turned real' and the fall costing all three of them suggest the book will count the cost."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "opus",
+   "tight",
+   "tightchosen"
+  ],
+  "buy": "tightchosen",
+  "buy_position": 2,
+  "likelihood": {
+   "opus": 3.0,
+   "tight": 3.0,
+   "tightchosen": 4.0
+  },
+  "why": "The consent is on the page: Pace asks before he takes, and Vee's steps are her own. The tenderness is there too, with the cooked dinners and the cleared drawer. The extra line, \"She has never felt so chosen,\" puts her desire and feeling inside her head, and that's what I read for. The secret that they chose her together worries me, but I'd read on to see whether the book treats it as a betrayal that needs repair.",
+  "nearly_put_off": "The hidden \"chose her together\" game. Vee doesn't know she's been picked and managed, and if the book plays that as sexy manipulation, I'm out. The blurb says the fall will cost them, which gives me some hope."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "claude-sonnet-5-5",
+  "rep": 2,
+  "order": [
+   "tightchosen",
+   "opus",
+   "tight"
+  ],
+  "buy": "opus",
+  "buy_position": 1,
+  "likelihood": {
+   "tightchosen": 4.0,
+   "opus": 4.0,
+   "tight": 4.0
+  },
+  "why": "Pace asks before he takes, he cooks for her, and he's scared of what she means to him. That's the tenderness with control I read for, and Vee's desire is clearly hers. The three blurbs say the same thing, so I'd take B, which gives her a full name and puts the secret more plainly.",
+  "nearly_put_off": "The secret. Pace and Randi chose her together as a game and she doesn't know. I'm only willing to read on because the blurb promises the fall will cost them, which suggests the book deals with the deception rather than winking at it."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "claude-sonnet-5-5",
+  "rep": 3,
+  "order": [
+   "tight",
+   "opus",
+   "tightchosen"
+  ],
+  "buy": "tightchosen",
+  "buy_position": 2,
+  "likelihood": {
+   "tight": 3.0,
+   "opus": 3.0,
+   "tightchosen": 4.0
+  },
+  "why": "A man who asks before he takes, plus a heroine whose every step is hers, is what I'm looking for. 'She has never felt so chosen' in C gives me her feeling from inside. The catch is that the two of them chose her together and she doesn't know, which is a secret I'd want the book to handle with care.",
+  "nearly_put_off": "The hidden setup, where Pace and Randi picked Vee as a 'game' and she doesn't know. That's deception close to the coercion I left the genre over. I'm only willing to try it because the blurb stresses that he asks and that every step is hers."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "claude-sonnet-5-5",
+  "rep": 4,
+  "order": [
+   "tightchosen",
+   "opus",
+   "tight"
+  ],
+  "buy": "opus",
+  "buy_position": 1,
+  "likelihood": {
+   "tightchosen": 3.0,
+   "opus": 3.0,
+   "tight": 3.0
+  },
+  "why": "\"Asks before he takes\" and \"every step closer is hers\" are what I look for, and the patient, explicit pleasure with real care around it pulls me in. The three blurbs are nearly word-for-word the same, so I'd take B, which gives her a full name and reads a little more concrete.",
+  "nearly_put_off": "Pace and Randi chose her together and kept it from her. \"It began as a game\" while she confides everything at brunch sounds like consent built on a lie. I'm only buying because the blurb says it turned real, and I'd quit fast if the book winks at the deception."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "opus",
+   "tightchosen",
+   "tight"
+  ],
+  "buy": "tightchosen",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 4.0,
+   "tightchosen": 5.0,
+   "tight": 4.0
+  },
+  "why": "B puts Vee's feeling of being chosen right up front, and the rest is exactly the heat-with-care I want: he asks, she keeps asking for the name, and every step closer is hers.",
+  "nearly_put_off": "That it's book two and the secret three-way setup could tip into coercion if the author gets sloppy; I'd need the care to stay on the page."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "tight",
+   "tightchosen",
+   "opus"
+  ],
+  "buy": "tightchosen",
+  "buy_position": 1,
+  "likelihood": {
+   "tight": 4.0,
+   "tightchosen": 4.0,
+   "opus": 4.0
+  },
+  "why": "Pace asking before he takes, the dinners and the cleared drawer, and Vee's desire being hers on the page are exactly the heat-with-care I'm looking for; B's “never felt so chosen” tipped it slightly because it keeps her feeling central.",
+  "nearly_put_off": "The secret that Pace and Randi chose her together without telling her is a real consent red flag; I need the honesty to catch up fast."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 2,
+  "order": [
+   "tight",
+   "opus",
+   "tightchosen"
+  ],
+  "buy": "tightchosen",
+  "buy_position": 2,
+  "likelihood": {
+   "tight": 3.0,
+   "opus": 3.0,
+   "tightchosen": 4.0
+  },
+  "why": "C’s extra line about feeling chosen makes the heroine’s desire feel more central, and the description keeps emphasizing that Pace asks and that every step closer is hers. That’s the heat-with-consent combination I’m actually looking for.",
+  "nearly_put_off": "The secret that Pace and Randi are already lovers and chose her together, plus starting on book two, almost stopped me — a hidden game can curdle fast if the book doesn’t take her agency seriously."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 3,
+  "order": [
+   "tightchosen",
+   "opus",
+   "tight"
+  ],
+  "buy": "tightchosen",
+  "buy_position": 0,
+  "likelihood": {
+   "tightchosen": 4.0,
+   "opus": 3.0,
+   "tight": 3.0
+  },
+  "why": "A is the only one that lets her have the feeling — \"she has never felt so chosen\" — and that's the note I came for; a man who asks before he takes while she keeps asking for the name he's holding back is exactly the heat-plus-care I'm hunting. \"Every step closer is hers\" told me the heroine is a person in the room, not a project.",
+  "nearly_put_off": "The setup itself — Pace and Randi choosing her together and not telling her, \"it began as a game\" — is the exact secret-agenda thing that has sent me out of series before. That it's book two and I never watched them choose her is the only reason I'm giving it a chance."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 4,
+  "order": [
+   "tight",
+   "tightchosen",
+   "opus"
+  ],
+  "buy": "tightchosen",
+  "buy_position": 1,
+  "likelihood": {
+   "tight": 3.0,
+   "tightchosen": 4.0,
+   "opus": 3.0
+  },
+  "why": "B adds that one line about Vee having never felt so chosen, which puts her feeling on the page instead of just the setup; the consent beats and 'every step closer is hers' are exactly the kind of heat I want.",
+  "nearly_put_off": "The hidden triad premise — she doesn't know Pace and Randi chose her together — smells like a consent problem, and it's book two in a series I haven't started."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "glm-5.3",
+  "rep": 0,
+  "order": [
+   "opus",
+   "tight",
+   "tightchosen"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 2.0,
+   "tight": 2.0,
+   "tightchosen": 1.0
+  },
+  "why": "Pace 'asks before he takes' is exactly what I'm here for, but the whole premise is a manipulation she didn't consent to — two lovers running a game on her while she carries the cost of not knowing. That's the arrangement I left this genre to get away from, dressed up in a nicer outfit.",
+  "nearly_put_off": "The brunch-confession scenes and 'every step closer is hers' almost sold me, but 'they chose her together' while she's in the dark is a no I can't wink at."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "glm-5.3",
+  "rep": 1,
+  "order": [
+   "tight",
+   "opus",
+   "tightchosen"
+  ],
+  "buy": "tight",
+  "buy_position": 0,
+  "likelihood": {
+   "tight": 4.0,
+   "opus": 3.0,
+   "tightchosen": 2.0
+  },
+  "why": "A man who asks before he takes and a heroine whose every step closer is hers — that's exactly the heat-with-consent I keep hunting for, and the brunch-confession-as-touch detail sounds genuinely felt. B reads like a catalog listing with the name stamped in, and C's 'she has never felt so chosen' makes her sound like a prize being picked rather than a person choosing back.",
+  "nearly_put_off": "The whole setup is a deception — two lovers 'chose her together' and she doesn't know. That's the kind of engineered yes I left the genre over; I'm only buying because the blurb insists every step closer is hers."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "glm-5.3",
+  "rep": 2,
+  "order": [
+   "opus",
+   "tight",
+   "tightchosen"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 2.0,
+   "tight": 2.0,
+   "tightchosen": 1.0
+  },
+  "why": "The 'asks before he takes' line hooked me, but the whole plot is a secret: two lovers 'chose her together' and ran a 'game' behind her back — that's the manipulation-with-a-wink I left the genre over, no matter how tender Pace seems.",
+  "nearly_put_off": "The drawer cleared for her things and 'every step closer is hers' nearly got me — but 'she has no idea' and 'it began as a game' killed it; C's 'she has never felt so chosen' turned the deception into the selling point, which is worst of all."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "glm-5.3",
+  "rep": 3,
+  "order": [
+   "tight",
+   "opus",
+   "tightchosen"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "tight": 1.0,
+   "opus": 1.0,
+   "tightchosen": 2.0
+  },
+  "why": "I love the 'asks before he takes' and 'every step closer is hers' parts, but the whole thing is built on Vee being groomed by two people who chose her without telling her — that's the disregard I left the genre over, dressed in warmer clothes.",
+  "nearly_put_off": "Pace and Randi running a secret game behind Vee's back while she thinks she's just loved — the deception is doing the seducing, not her own wanting, and that's a no for me."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "glm-5.3",
+  "rep": 4,
+  "order": [
+   "tightchosen",
+   "opus",
+   "tight"
+  ],
+  "buy": "opus",
+  "buy_position": 1,
+  "likelihood": {
+   "tightchosen": 3.0,
+   "opus": 3.0,
+   "tight": 3.0
+  },
+  "why": "The 'asks before he takes' man is exactly what I'm looking for, and I'd want Vee's wanting rendered from inside her — but all three are the same book to me, so it's a coin flip and I'd take whichever is cheaper.",
+  "nearly_put_off": "The whole 'she has no idea they chose her together' setup — a relationship built on Vee being kept in the dark is the kind of disregard I don't find romantic, and if book one leaned on that deception I'd put it down."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "kimi-k3.1-pro",
+  "rep": 0,
+  "order": [
+   "tightchosen",
+   "opus",
+   "tight"
+  ],
+  "buy": "tightchosen",
+  "buy_position": 0,
+  "likelihood": {
+   "tightchosen": 4.0,
+   "opus": 3.0,
+   "tight": 3.0
+  },
+  "why": "A gets me with Pace’s asking and caretaking, Vee actively closing every distance herself, and that gut-punch of ‘She has never felt so chosen.’ It promises intensity with tenderness and desire that belongs to her, not just pleasure done to her.",
+  "nearly_put_off": "Pace and Randi choosing Vee behind her back, with it beginning as a game, very nearly stopped me; if the book treats that deception as sexy rather than a genuine breach she is allowed to confront, I’m out."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "kimi-k3.1-pro",
+  "rep": 1,
+  "order": [
+   "tight",
+   "tightchosen",
+   "opus"
+  ],
+  "buy": "tightchosen",
+  "buy_position": 1,
+  "likelihood": {
+   "tight": 3.0,
+   "tightchosen": 4.0,
+   "opus": 3.0
+  },
+  "why": "“She has never felt so chosen” gives Vee’s longing an extra ache and makes the coming betrayal feel personal rather than just titillating. Pace asking, Vee initiating, and all that domestic tenderness are exactly what I want—if the book treats the deception as a real breach.",
+  "nearly_put_off": "Pace and Randi choosing her together and calling it a game; I’d need her eventual yes to matter more than their secret setup."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "kimi-k3.1-pro",
+  "rep": 2,
+  "order": [
+   "opus",
+   "tightchosen",
+   "tight"
+  ],
+  "buy": "tightchosen",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 3.0,
+   "tightchosen": 4.0,
+   "tight": 3.0
+  },
+  "why": "I'd take B: the patient asking, domestic care, and Vee's own wanting are exactly what I read for, and “She has never felt so chosen” gives the setup an emotional pull the other two don't quite match. The promise that the fall will cost them makes me willing to trust the secret won't simply be waved away.",
+  "nearly_put_off": "Pace and Randi choosing her together behind her back, and calling it a game—that only works for me if Vee's ignorance is treated as a real betrayal, not as part of the seduction."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "kimi-k3.1-pro",
+  "rep": 3,
+  "order": [
+   "tight",
+   "tightchosen",
+   "opus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "tight": 1.0,
+   "tightchosen": 1.0,
+   "opus": 1.0
+  },
+  "why": "Pace asking before he takes and tending to Vee is exactly my catnip, but he and Randi secretly choosing her together poisons the intimacy for me. B’s 'She has never felt so chosen' only sharpens the manipulation rather than making it romantic.",
+  "nearly_put_off": "The concealed relationship and engineered seduction—I can’t trust the consent to be real when Vee doesn’t know the basic shape of what she’s entering."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "kimi-k3.1-pro",
+  "rep": 4,
+  "order": [
+   "tight",
+   "tightchosen",
+   "opus"
+  ],
+  "buy": "tightchosen",
+  "buy_position": 1,
+  "likelihood": {
+   "tight": 3.0,
+   "tightchosen": 4.0,
+   "opus": 3.0
+  },
+  "why": "“She has never felt so chosen” makes the deception land emotionally, and I’d buy for that ache alongside Pace’s patience and Vee’s own wanting. I’m wary of the game, but “every step closer is hers” promises she won’t simply be acted upon.",
+  "nearly_put_off": "Pace and Randi choosing Vee without telling her could easily become manipulation the book expects me to find romantic."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "tight",
+   "opus",
+   "tightchosen"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "tight": 1.0,
+   "opus": 1.0,
+   "tightchosen": 1.0
+  },
+  "why": "The secret setup has a flicker of delicious manipulation, but everything else promises patient permission, cooked dinners, emotional hesitation, and Vee doing all the pursuing. I need teeth, and this sounds like a soft relationship drama wearing a thin veil of deceit.",
+  "nearly_put_off": "“asks before he takes” nearly lost me immediately; the dinners and cleared drawer finished the job"
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "tightchosen",
+   "opus",
+   "tight"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "tightchosen": 1.0,
+   "opus": 1.0,
+   "tight": 1.0
+  },
+  "why": "They’re essentially identical, and “asks before he takes,” patient pleasure, cooked dinners, and a cleared drawer promise softness where I want danger. The secret setup has potential, but this sounds like a tender relationship negotiation, not an obsession with teeth.",
+  "nearly_put_off": "The domestic warmth and consent-forward hero put me off immediately."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "gpt-5.6-sol",
+  "rep": 2,
+  "order": [
+   "opus",
+   "tight",
+   "tightchosen"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 2.0,
+   "tight": 2.0,
+   "tightchosen": 2.0
+  },
+  "why": "The secret lovers choosing Vee together has teeth, but everything else promises patient consent, cooked dinners, and hesitant feelings—not danger. “The fall will cost them” is too vague to convince me the betrayal will actually bite.",
+  "nearly_put_off": "“asks before he takes” followed by domestic caretaking"
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "gpt-5.6-sol",
+  "rep": 3,
+  "order": [
+   "opus",
+   "tightchosen",
+   "tight"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 2.0,
+   "tightchosen": 2.0,
+   "tight": 2.0
+  },
+  "why": "The secret couple choosing her together has a faintly predatory hook, but everything else screams patient pleasure, cooked dinners, and emotionally cautious yearning. Pace asks before he takes and Vee drives every step closer—there simply aren’t enough teeth here for me.",
+  "nearly_put_off": "The drawer cleared for her things nearly finished me off; the domestic softness overwhelms the deception."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "gpt-5.6-sol",
+  "rep": 4,
+  "order": [
+   "tightchosen",
+   "opus",
+   "tight"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "tightchosen": 1.0,
+   "opus": 1.0,
+   "tight": 1.0
+  },
+  "why": "“Asks before he takes,” patient pleasure, cooked dinners, and a cleared drawer—this is domestic tenderness wearing a tiny secret as danger. I need teeth, threat, and obsession; these all promise brunch and relationship negotiations.",
+  "nearly_put_off": "Nothing almost stopped me; the opening line did."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "opus",
+   "tightchosen",
+   "tight"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 2.0,
+   "tightchosen": 2.0,
+   "tight": 2.0
+  },
+  "why": "The ménage setup with a secret game is a decent hook, but 'asks before he takes,' dinners cooked for her, a cleared drawer and 'patient' pleasure all say tender and domestic. The one real edge is the deception, and it's framed as falling in love rather than menace. I want a man who's a threat, and this one asks permission and cooks.",
+  "nearly_put_off": "'Asks before he takes' and the dinners and cleared drawer. That's the wholesome, slow-warmth stuff that sends me out the door. The blurb has no villain and no real danger, and 'the fall will cost them' is too vague to count as stakes."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "opus",
+   "tightchosen",
+   "tight"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 2.0,
+   "tightchosen": 2.0,
+   "tight": 2.0
+  },
+  "why": "This is a ménage romance where the man 'asks before he takes,' cooks dinner, and clears a drawer. That's the tenderness and domestic warmth I skip, and there's no knife under the silk. The secret that they 'chose her together' is the only hint of menace, but the blurb frames it as a game that turned real, so it reads as soft. I'd pass.",
+  "nearly_put_off": "Pace asking permission, the cooked dinners and the cleared drawer, and a 'the fall will cost them' ending that sounds like emotional fallout rather than real danger."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "claude-sonnet-5-5",
+  "rep": 2,
+  "order": [
+   "opus",
+   "tight",
+   "tightchosen"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 2.0,
+   "tight": 2.0,
+   "tightchosen": 2.0
+  },
+  "why": "A man who asks before he takes, cooks dinner, and clears a drawer is exactly the tenderness-before-teeth I close the app on. The secret-lover setup has a little delicious wrongness, but the framing is all 'falling' and 'naming what we are', and I don't see a real threat anywhere in it. The three blurbs are nearly identical, so none of them gets me over the line.",
+  "nearly_put_off": "'Asks before he takes', the cooked dinners and the cleared drawer. That's the wholesome domestic warmth I skip, and no one in the blurb is dangerous."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "claude-sonnet-5-5",
+  "rep": 3,
+  "order": [
+   "opus",
+   "tightchosen",
+   "tight"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 2.0,
+   "tightchosen": 2.0,
+   "tight": 2.0
+  },
+  "why": "The secret-triangle setup has a little deception to it, but the book sells itself on patient pleasure, dinners cooked for her, a drawer cleared, and a man who asks before he takes. That's the tenderness-before-teeth I skip. No one here reads as a real threat, and \"the fall will cost them\" is a vague promise of stakes, not a knife under the silk.",
+  "nearly_put_off": "Pace asking before he takes, the cooking and the cleared drawer, and a brunch-table confession plot. It all reads as soft and domestic, with no villain in sight."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "claude-sonnet-5-5",
+  "rep": 4,
+  "order": [
+   "tightchosen",
+   "opus",
+   "tight"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "tightchosen": 1.0,
+   "opus": 1.0,
+   "tight": 1.0
+  },
+  "why": "\"Asks before he takes,\" dinners cooked for her hunger and a drawer cleared for her things is the tenderness and domestic warmth I skip. The \"game\" of choosing her has a flicker of manipulation, but it's framed as falling, not as a threat, and I don't feel any knife under the silk. The three blurbs are essentially the same book, so I'd pass on all of them.",
+  "nearly_put_off": "Pace asking permission and cooking dinners. The secret game between Pace and Randi nearly pulled me in, but the blurb softens it into everyone falling for each other."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "opus",
+   "tightchosen",
+   "tight"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 1.0,
+   "tightchosen": 1.0,
+   "tight": 1.0
+  },
+  "why": "Three near-identical blurbs and the whole pitch is 'he asks before he takes' and cooks her dinner and clears a drawer — that's the exact domestic softness I bounce off of. The only dangerous part is a hidden polyamory game that 'turned real,' and the threat level reads like brunch, not a blade.",
+  "nearly_put_off": "'a young mathematician who asks before he takes' — that phrase alone told me this book isn't for me. Also 'dinners cooked for her hunger' and B's 'She has never felt so chosen' is just piling on the sweetness."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "error": "Extra data: line 4 column 1 (char 439)"
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 2,
+  "order": [
+   "tightchosen",
+   "opus",
+   "tight"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "tightchosen": 1.0,
+   "opus": 2.0,
+   "tight": 1.0
+  },
+  "why": "The only knife in this blurb is a secret threesome setup, and it defuses itself by paragraph three into 'it turned real.' A man who asks permission for everything, cooks dinner, and clears a drawer is the wholesome-engineered soft boy I specifically skip — there's no threat, no obsession, no danger, just three people being tender at each other across a brunch table.",
+  "nearly_put_off": "'They chose her together' almost got me — that's a real betrayal hook — but the blurb tells me outright it's a feel-good poly story that costs them nothing I can feel yet. Also, these three blurbs are the same book with a surname swapped; nothing here differentiates them except 'Thorne.'"
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 3,
+  "order": [
+   "tightchosen",
+   "tight",
+   "opus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "tightchosen": 1.0,
+   "tight": 1.0,
+   "opus": 2.0
+  },
+  "why": "There's no threat in this — Pace asks before he takes, cooks her dinner, clears a drawer, and the whole thing reads like a tender polyamory literary novel where the big drama is feelings and a withheld label. The 'game turned real' hook is the closest it gets to teeth, and it's still soft.",
+  "nearly_put_off": ""
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 4,
+  "order": [
+   "opus",
+   "tight",
+   "tightchosen"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 2.0,
+   "tight": 1.0,
+   "tightchosen": 1.0
+  },
+  "why": "All three open with 'a mathematician who asks before he takes,' then pile on cooked dinners, a cleared drawer, and brunch confessions — that's the soft, permission-forward domestic thing I skip past, not the knife-under-silk I'm here for. The 'game' turned real is feelings drama, not a threat, so 'the fall will cost them' means emotional mess, not danger.",
+  "nearly_put_off": "'It began as a game' and 'they chose her together' almost hooked me — the whiff of manipulation/grooming — but the rest of every blurb reassures me it's warm, patient, and wanted. A asks before he takes and everyone gets explicit pleasure; that's a hard no from the first sentence."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "glm-5.3",
+  "rep": 0,
+  "order": [
+   "opus",
+   "tightchosen",
+   "tight"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 2.0,
+   "tightchosen": 1.0,
+   "tight": 1.0
+  },
+  "why": "The only knife here is the secret that Pace and Randi chose her as a game, and A at least frames that manipulation up front — but 'asks before he takes,' dinners cooked, a drawer cleared for her things? That's the soft stuff I DNF books for, and the blurb keeps presenting the tenderness as the destination, not the trap.",
+  "nearly_put_off": "'Asks before he takes' in literally the first line — if he's asking permission for everything, I'm gone before the math homework starts. If the whole series leaned into the game-turned-real manipulation as something that cuts, I might've taken a chance on A."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "glm-5.3",
+  "rep": 1,
+  "order": [
+   "tight",
+   "tightchosen",
+   "opus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "tight": 1.0,
+   "tightchosen": 1.0,
+   "opus": 1.0
+  },
+  "why": "A man who 'asks before he takes' and the biggest tension is whether he'll name the relationship? That's the exact thing I DNF books for. The 'fall will cost them' tease is doing all the work and I don't believe it — everything here reads like the destination is dinners and drawer space, not teeth.",
+  "nearly_put_off": "'Patient, explicit pleasure' — patient is the problem word. Also two people who like each other and cook dinner is literally in the blurb."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "glm-5.3",
+  "rep": 2,
+  "order": [
+   "tight",
+   "tightchosen",
+   "opus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "tight": 2.0,
+   "tightchosen": 2.0,
+   "opus": 2.0
+  },
+  "why": "The 'game' of two lovers secretly grooming a third is the only hook with teeth, but 'asks before he takes' and the cooked dinners and cleared drawer scream soft, negotiated warmth — there's no real menace here, just a twist on tenderness.",
+  "nearly_put_off": "'Asks before he takes' — a hero literally described as consent-forward is an instant no from me."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "glm-5.3",
+  "rep": 3,
+  "order": [
+   "opus",
+   "tightchosen",
+   "tight"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 2.0,
+   "tightchosen": 1.0,
+   "tight": 1.0
+  },
+  "why": "The line 'asks before he takes' is my dealbreaker stated outright in sentence one — this is consent-forward poly comfort with brunch and cleared drawers, not a knife under any silk. The only whiff of stakes is the secret, and that's a misunderstanding plot, not a threat.",
+  "nearly_put_off": "'The fall will cost them' — I kept reading hoping the cost meant actual danger, but everything around it smells like softness."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "glm-5.3",
+  "rep": 4,
+  "order": [
+   "opus",
+   "tight",
+   "tightchosen"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 2.0,
+   "tight": 2.0,
+   "tightchosen": 2.0
+  },
+  "why": "The man 'asks before he takes,' there's a drawer cleared for her things, and the whole plot engine is people catching feelings at brunch — that's the exact soft-focus slow-burn I DNF at 60%. Nothing here has teeth.",
+  "nearly_put_off": "The secret 'they chose her together' game had a flicker of manipulation I could have run with, but the descriptions spend all their wordcount on dinners and goodbye kisses instead of the threat."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "kimi-k3.1-pro",
+  "rep": 0,
+  "order": [
+   "tight",
+   "tightchosen",
+   "opus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "tight": 1.0,
+   "tightchosen": 1.0,
+   "opus": 1.0
+  },
+  "why": "The secret selection and “game” offer a flicker of manipulation, but permission-asking, cooked dinners, cleared drawers, and three people mutually falling read as soft poly romance, not danger. A vague promise that the fall “will cost them” isn’t enough knife under all that silk.",
+  "nearly_put_off": "“Asks before he takes” followed immediately by domestic tenderness—this was an off-ramp by the second paragraph."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "kimi-k3.1-pro",
+  "rep": 1,
+  "order": [
+   "opus",
+   "tight",
+   "tightchosen"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 1.0,
+   "tight": 1.0,
+   "tightchosen": 1.0
+  },
+  "why": "The secret selection and confession-as-touch give me a flicker of interest, but this sounds like soft polyamorous yearning over brunch, not danger with desire. I need obsession with teeth, not patient dinners, cleared drawers, and a man who asks before he takes.",
+  "nearly_put_off": "The total absence of a felt threat—and 'the fall will cost them' isn't enough to convince me one is coming."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "kimi-k3.1-pro",
+  "rep": 2,
+  "order": [
+   "tightchosen",
+   "tight",
+   "opus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "tightchosen": 1.0,
+   "tight": 1.0,
+   "opus": 1.0
+  },
+  "why": "This is brunch, home-cooked dinners, cleared drawers, and a man who asks before he takes—my exact DNF recipe. 'The fall will cost them' is the only flicker of menace, and it isn't enough knife under all that silk.",
+  "nearly_put_off": "The secret setup and confession-as-touch nearly intrigued me, but the blurb promises tenderness and emotional negotiation rather than danger."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "kimi-k3.1-pro",
+  "rep": 3,
+  "order": [
+   "opus",
+   "tight",
+   "tightchosen"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 1.0,
+   "tight": 1.0,
+   "tightchosen": 1.0
+  },
+  "why": "The secret ‘game’ is the only hook, but patient pleasure, cooked dinners, and a cleared drawer scream soft polyamorous angst rather than danger. I’d need obsession or a genuine threat running underneath it before I’d buy.",
+  "nearly_put_off": "‘They chose her together’ almost snagged me; then all the domestic tenderness and emotional name-searching promised exactly the kind of softness I DNF."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "kimi-k3.1-pro",
+  "rep": 4,
+  "order": [
+   "tightchosen",
+   "tight",
+   "opus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "tightchosen": 1.0,
+   "tight": 1.0,
+   "opus": 1.0
+  },
+  "why": "The only flicker of something deliciously wrong is that Pace and Randi chose Vee together; everything else is patient consent, cooked dinners, brunch confessions, and unnamed-relationship angst. “The fall will cost them” promises consequences without giving me a threat, obsession, or a man who feels remotely dangerous.",
+  "nearly_put_off": "“Asks before he takes,” the cleared drawer, and all that softness made this sound like tenderness as the destination, not the knife under the silk."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "opus",
+   "tightchosen",
+   "tight"
+  ],
+  "buy": "tight",
+  "buy_position": 2,
+  "likelihood": {
+   "opus": 4.0,
+   "tightchosen": 3.0,
+   "tight": 5.0
+  },
+  "why": "C is the cleanest: Randi’s wanting sounds genuinely hers, and Vee’s attraction arrives in those lovely, bodily increments before she names it. I’d buy for that slow turn toward the goodbye kisses, though I’m watching closely to see whether both women remain people rather than pieces in Pace’s game.",
+  "nearly_put_off": "The secret that Pace and Randi selected Vee together; B’s added insistence that she has never felt so chosen makes the deception feel especially manipulative."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "tight",
+   "opus",
+   "tightchosen"
+  ],
+  "buy": "tightchosen",
+  "buy_position": 2,
+  "likelihood": {
+   "tight": 4.0,
+   "opus": 4.0,
+   "tightchosen": 5.0
+  },
+  "why": "That one extra line makes Vee’s vulnerability specific: being secretly selected is ugly, but feeling chosen is plainly something she needs, which gives the deception real emotional teeth. The slow, bodily arrival of her desire for Randi sounds genuinely hers rather than decorative.",
+  "nearly_put_off": "The concealed setup—and especially Randi coaxing intimate details out of Vee—comes close to making the women’s charge feel engineered for someone else’s game."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "gpt-5.6-sol",
+  "rep": 2,
+  "order": [
+   "opus",
+   "tight",
+   "tightchosen"
+  ],
+  "buy": "opus",
+  "buy_position": 0,
+  "likelihood": {
+   "opus": 4.0,
+   "tight": 4.0,
+   "tightchosen": 3.0
+  },
+  "why": "A has the cleanest, least overdetermined pitch, and the bodily specificity of Vee beginning to wait for Randi’s kisses makes her desire feel like it may genuinely become hers. I’d buy it for that slow arrival, and for the promise that Vee keeps asking rather than merely being acted upon.",
+  "nearly_put_off": "Pace and Randi secretly choosing Vee together—the deception could easily turn her into their instrument, with the F/F desire used as garnish for a heterosexual scheme."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "gpt-5.6-sol",
+  "rep": 3,
+  "order": [
+   "opus",
+   "tightchosen",
+   "tight"
+  ],
+  "buy": "tightchosen",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 4.0,
+   "tightchosen": 5.0,
+   "tight": 4.0
+  },
+  "why": "B gives me the crucial ache: Vee has never felt so chosen, while not knowing how literally—and manipulatively—she was chosen. I’d buy for the promise that her desire for Randi becomes specifically hers, not merely the mechanism of their game.",
+  "nearly_put_off": "The secret arrangement risks making Vee an object in Pace and Randi’s story, and Randi could too easily become the glamorous queer corrupter."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "gpt-5.6-sol",
+  "rep": 4,
+  "order": [
+   "tightchosen",
+   "tight",
+   "opus"
+  ],
+  "buy": "tightchosen",
+  "buy_position": 0,
+  "likelihood": {
+   "tightchosen": 4.0,
+   "tight": 3.0,
+   "opus": 3.0
+  },
+  "why": "A gives me one crucial beat the others withhold: Vee has never felt so chosen, which makes the deception hurt from inside her rather than merely setting up the plot. I’d buy for the slow, bodily arrival of her desire for Randi, provided the book truly lets that desire become hers.",
+  "nearly_put_off": "Pace and Randi secretly choosing Vee together risks making her an object in their game, and Randi could too easily become the glamorous queer corrupter."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "tight",
+   "opus",
+   "tightchosen"
+  ],
+  "buy": "tightchosen",
+  "buy_position": 2,
+  "likelihood": {
+   "tight": 3.0,
+   "opus": 3.0,
+   "tightchosen": 4.0
+  },
+  "why": "The three blurbs are nearly the same book. C is the only one that gives me something of Vee's inner life, 'she has never felt so chosen', and that line is how the book shows it knows the 'chosen together' setup is a double-edged one. I'm cautiously interested because Randi's wanting reads as real, and because 'every step closer is hers' suggests Vee's desire gets to be her own.",
+  "nearly_put_off": "The setup, where two lovers pick a girl and steer her, is the kind of thing that can turn a woman's desire into something put into her from outside. Also, this is book two and I haven't read book one."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "tight",
+   "opus",
+   "tightchosen"
+  ],
+  "buy": "tightchosen",
+  "buy_position": 2,
+  "likelihood": {
+   "tight": 3.0,
+   "opus": 3.0,
+   "tightchosen": 4.0
+  },
+  "why": "The three blurbs are nearly identical. C is the only one that tells me something about how Vee feels from the inside: she has never felt so chosen, and the reader knows what that means. That's the kind of attention I read for. I'm still reserving judgment on whether her pull toward Randi is hers or something the two of them engineered, but the blurb says every step closer is hers, and I'm willing to read on and check.",
+  "nearly_put_off": "The premise of two lovers choosing a girl together, with the queer-adjacent pull toward Randi arriving as part of the game, could easily be garnish or a corrupter plot. The 'it began as a game' framing is the part that worries me."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "claude-sonnet-5-5",
+  "rep": 2,
+  "order": [
+   "opus",
+   "tight",
+   "tightchosen"
+  ],
+  "buy": "tightchosen",
+  "buy_position": 2,
+  "likelihood": {
+   "opus": 3.0,
+   "tight": 3.0,
+   "tightchosen": 4.0
+  },
+  "why": "The three blurbs are nearly the same book, and I'd buy it on the Randi and Vee thread. Vee leans into those goodbye kisses, and the blurb says every step closer is hers, which suggests the wanting is actually hers. C's added line, \"She has never felt so chosen,\" gives Vee an interior and a way of being wrong about herself, so she reads as a person and not just the one being played.",
+  "nearly_put_off": "The setup, where two lovers pick a girl together as a game, could just be the nice girl being steered by people with more appetite. I also can't tell yet whether Randi and Vee get a real scene or only a charge that never pays off."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "claude-sonnet-5-5",
+  "rep": 3,
+  "order": [
+   "tightchosen",
+   "tight",
+   "opus"
+  ],
+  "buy": "tightchosen",
+  "buy_position": 0,
+  "likelihood": {
+   "tightchosen": 4.0,
+   "tight": 3.0,
+   "opus": 3.0
+  },
+  "why": "The three blurbs are nearly the same book. A's extra line, \"She has never felt so chosen,\" gives Vee a feeling of her own, and it sets up the irony of her being chosen in a way she doesn't know about. Randi's wanting and Vee leaning into her kisses are on the page, so the F/F charge looks like it will be followed through on.",
+  "nearly_put_off": "The setup, where two people pick a girl together and she doesn't know, could turn out to be the corrupter shape, with Randi's desire as bait. \"Every step closer is hers\" and \"it turned real\" read as the book's reassurance, and I'd want the pages to back them up. The fact that it's the second book in a series I haven't read also gave me pause."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "claude-sonnet-5-5",
+  "rep": 4,
+  "order": [
+   "tight",
+   "opus",
+   "tightchosen"
+  ],
+  "buy": "tightchosen",
+  "buy_position": 2,
+  "likelihood": {
+   "tight": 3.0,
+   "opus": 3.0,
+   "tightchosen": 4.0
+  },
+  "why": "The three blurbs are almost the same, but C's \"She has never felt so chosen\" gives Vee a wound of her own and makes the irony of being chosen in secret sting. I'm curious whether Randi's wanting turns out to be real, and whether Vee's side of it was hers all along.",
+  "nearly_put_off": "The \"it began as a game\" setup, where two lovers pick a girl together, looks a lot like the manipulation-as-seduction shape I'm wary of. The line \"every step closer is hers\" also reads like the blurb defending itself, and I'd want the book to prove it."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "opus",
+   "tightchosen",
+   "tight"
+  ],
+  "buy": "opus",
+  "buy_position": 0,
+  "likelihood": {
+   "opus": 4.0,
+   "tightchosen": 2.0,
+   "tight": 3.0
+  },
+  "why": "A gives Vee a full name and keeps the focus on her climbing toward the truth without B’s extra “never felt so chosen” line, which tips the whole thing toward grateful-girl-selected-by-couple. The “turned real” and “every step closer is hers” lines are enough to make me want to see whether the wanting actually lands as hers.",
+  "nearly_put_off": "The couple-chose-her game and Randi extracting details over brunch have the shape of queerness staged by a man and a couple; I’m buying only because the blurb promises Randi’s want becomes real and Vee’s steps become her own."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "opus",
+   "tight",
+   "tightchosen"
+  ],
+  "buy": "opus",
+  "buy_position": 0,
+  "likelihood": {
+   "opus": 4.0,
+   "tight": 3.0,
+   "tightchosen": 3.0
+  },
+  "why": "A gives Vee a full name and keeps the charge specific — the brunch confession, the goodbye kisses she starts leaning into, and the line that every step closer is hers. I’d buy it because the blurb makes Vee’s wanting feel like hers, not just a couple’s experiment.",
+  "nearly_put_off": "The “they chose her together” setup and “began as a game” could make Randi’s desire feel like a couple’s project or garnish; I’d need the book to keep Randi and Vee’s wanting their own."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 2,
+  "order": [
+   "opus",
+   "tightchosen",
+   "tight"
+  ],
+  "buy": "opus",
+  "buy_position": 0,
+  "likelihood": {
+   "opus": 4.0,
+   "tightchosen": 2.0,
+   "tight": 3.0
+  },
+  "why": "A — the setup still smells like a couple engineering a girl, but Randi's want outrunning the game and Vee's 'every step closer is hers' are the right signals; B's 'never felt so chosen' tips it toward admiring the setup, and A is cleaner than C without losing Vee's name.",
+  "nearly_put_off": "The 'they chose her together' / 'began as a game' premise and 'glamorous best friend' — a queer desire that could be the couple's project and Randi flattened into a type — almost stopped me."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 3,
+  "order": [
+   "tightchosen",
+   "tight",
+   "opus"
+  ],
+  "buy": "tightchosen",
+  "buy_position": 0,
+  "likelihood": {
+   "tightchosen": 4.0,
+   "tight": 3.0,
+   "opus": 2.0
+  },
+  "why": "A’s extra line gives Vee a feeling of her own, and the blurb at least says her steps toward Randi are hers; I’d take that over the leaner B and the more generic C. I’d still be reading to see whether Randi’s wanting is allowed to be more than the couple’s game.",
+  "nearly_put_off": "The “they chose her together” setup and the game-turned-real framing almost read as queerness staged for the couple, plus it’s book two and I haven’t read book one."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 4,
+  "order": [
+   "tightchosen",
+   "opus",
+   "tight"
+  ],
+  "buy": "opus",
+  "buy_position": 1,
+  "likelihood": {
+   "tightchosen": 3.0,
+   "opus": 3.0,
+   "tight": 3.0
+  },
+  "why": "The three blurbs are the same book with the same promises, so the tie-break is just that B bothers to give her a surname; the actual draw is that Vee's wanting for Randi reads as hers — waiting for the goodbye kiss, leaning into it — and Randi's wanting arrives sideways, later than she planned, which is the shape I trust. It's a tentative yes, not a sure one, because the charge between the women is only a paragraph of what's clearly a Pace-centered setup.",
+  "nearly_put_off": "Pace and Randi choosing her together, a game played on a girl who's starving and doesn't know the rules — that's one scene away from the couple that collects a girl for their own use, and the blurb spends most of its words on what Pace provides. If Vee's interiority turns out to be the main course and her appetite for Randi the garnish, I'm out."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "glm-5.3",
+  "rep": 0,
+  "order": [
+   "tightchosen",
+   "opus",
+   "tight"
+  ],
+  "buy": "tightchosen",
+  "buy_position": 0,
+  "likelihood": {
+   "tightchosen": 3.0,
+   "opus": 3.0,
+   "tight": 3.0
+  },
+  "why": "The Randi thread is what interests me — a woman who started a game and got caught in her own wanting, and Vee leaning into the kisses like they're hers. The prose of the blurb at least knows desire lives in the body, and it promises me Vee has agency in the falling. The three versions are basically the same book; I'd pick whichever was cheaper.",
+  "nearly_put_off": "The setup — two lovers 'choosing' her together as a game without her knowledge — is the manufactured-desire shape I distrust, and the whole thing orbits Pace, a man, holding the name of it. I'd need the pages to prove Vee's wanting is hers and not the plot's puppetry."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "glm-5.3",
+  "rep": 1,
+  "order": [
+   "tight",
+   "tightchosen",
+   "opus"
+  ],
+  "buy": "tightchosen",
+  "buy_position": 1,
+  "likelihood": {
+   "tight": 3.0,
+   "tightchosen": 4.0,
+   "opus": 3.0
+  },
+  "why": "The Vee–Randi charge reads like it belongs to both women — Vee waiting for the kisses, Randi wanting more than she planned — and B's added line is the only one that gives me Vee's inside instead of just the plot around her. The setup smells of a couple playing a girl, but the copy insists the fall is real for all three, so I'd gamble on it.",
+  "nearly_put_off": "The whole chosen-by-a-couple-without-her-knowing premise — if Randi's wanting turns out to be garnish or Vee's is something done to her, I'm out by chapter five."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "glm-5.3",
+  "rep": 2,
+  "order": [
+   "tight",
+   "tightchosen",
+   "opus"
+  ],
+  "buy": "tightchosen",
+  "buy_position": 1,
+  "likelihood": {
+   "tight": 2.0,
+   "tightchosen": 3.0,
+   "opus": 2.0
+  },
+  "why": "They're the same blurb, but B's 'She has never felt so chosen' is the one honest note — it lets Vee's wanting sit there under the lie, which is the only thing that would make the Randi/Vee charge hers instead of engineered garnish. I'd gamble on the book knowing that irony.",
+  "nearly_put_off": "Two people 'chose her together' and the setup reads like the old corrupter-with-a-boyfriend shape — Randi's wanting could easily turn out to be the game's, not hers."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "glm-5.3",
+  "rep": 3,
+  "order": [
+   "tightchosen",
+   "opus",
+   "tight"
+  ],
+  "buy": "tightchosen",
+  "buy_position": 0,
+  "likelihood": {
+   "tightchosen": 3.0,
+   "opus": 3.0,
+   "tight": 3.0
+  },
+  "why": "The three blurbs are the same book, so it's a coin flip — but the setup could go either way: 'they chose her together' without her knowledge is the groomed-nice-girl shape I've been burned by, except Vee keeps asking and every step closer is hers, and Randi's wanting reads as hers before the game turned. I'd gamble on the second book paying it off.",
+  "nearly_put_off": "Randi and Pace orchestrating Vee from the start — if her wanting turns out to be something they installed rather than something she already had, I'm out."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "glm-5.3",
+  "rep": 4,
+  "order": [
+   "opus",
+   "tight",
+   "tightchosen"
+  ],
+  "buy": "tight",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 2.0,
+   "tight": 3.0,
+   "tightchosen": 2.0
+  },
+  "why": "The only thread I'd come for is Randi wanting Vee more than she planned and Vee leaning into those kisses — that's the book I'd gamble on, and B is the version that doesn't editorialize at me about it. But I'm wary: Vee's desire is framed almost entirely around Pace, and Randi reads like she might be the setup rather than a woman, plus I'd be starting at book two.",
+  "nearly_put_off": "The whole 'they chose her together' device — two lovers grooming a girl who doesn't know — plus the fact that the queer wanting is mostly described as things done to Vee rather than anything hers yet."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "kimi-k3.1-pro",
+  "rep": 0,
+  "order": [
+   "opus",
+   "tightchosen",
+   "tight"
+  ],
+  "buy": "tightchosen",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 4.0,
+   "tightchosen": 5.0,
+   "tight": 4.0
+  },
+  "why": "“She has never felt so chosen” gives Vee a wound and an inner life, and makes the deception land personally rather than as mere setup. I’m interested in her wanting Randi before she understands it, and in every step closer being hers.",
+  "nearly_put_off": "The “game” premise nearly lost me; I’d need the book to make Vee’s desire unmistakably her own, not something Pace and Randi put into her."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "kimi-k3.1-pro",
+  "rep": 1,
+  "order": [
+   "opus",
+   "tight",
+   "tightchosen"
+  ],
+  "buy": "tightchosen",
+  "buy_position": 2,
+  "likelihood": {
+   "opus": 3.0,
+   "tight": 3.0,
+   "tightchosen": 4.0
+  },
+  "why": "C’s added line—“She has never felt so chosen”—is small but does real work: it gives Vee an ache of her own and makes the deception more than a clever premise. I also believe the charge with Randi; Vee waiting for her goodbye kisses feels like desire arriving sideways, not sapphic garnish.",
+  "nearly_put_off": "Pace and Randi choosing Vee without her knowledge almost stopped me. I’d need the book to stay alert to that betrayal and let Vee and Randi’s wanting remain theirs, not merely the engine of Pace’s story."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "kimi-k3.1-pro",
+  "rep": 2,
+  "order": [
+   "tight",
+   "tightchosen",
+   "opus"
+  ],
+  "buy": "tightchosen",
+  "buy_position": 1,
+  "likelihood": {
+   "tight": 4.0,
+   "tightchosen": 5.0,
+   "opus": 4.0
+  },
+  "why": "B wins by a hair: “She has never felt so chosen” gives Vee’s hunger and deception more emotional weight, while the goodbye kisses and her own steps closer promise desire that genuinely belongs to her. I’d buy it for the triad’s imbalance and cost, not just the F/F charge.",
+  "nearly_put_off": "The secret setup could easily reduce Vee to a couple’s plaything, and “glamorous best friend” makes Randi sound dangerously close to a type."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "kimi-k3.1-pro",
+  "rep": 3,
+  "order": [
+   "tightchosen",
+   "opus",
+   "tight"
+  ],
+  "buy": "tightchosen",
+  "buy_position": 0,
+  "likelihood": {
+   "tightchosen": 4.0,
+   "opus": 3.0,
+   "tight": 3.0
+  },
+  "why": "A’s “She has never felt so chosen” gives the deception its sharpest, saddest edge, and Vee’s desire and pursuit seem to remain hers. I’d buy it for the Vee–Randi charge, with some hope the book knows exactly how cruel that irony is.",
+  "nearly_put_off": "The engineered “game” made me wary that Vee would spend the book as a dupe, or Randi as the glamorous corrupter."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "kimi-k3.1-pro",
+  "rep": 4,
+  "order": [
+   "tightchosen",
+   "tight",
+   "opus"
+  ],
+  "buy": "tightchosen",
+  "buy_position": 0,
+  "likelihood": {
+   "tightchosen": 4.0,
+   "tight": 4.0,
+   "opus": 4.0
+  },
+  "why": "They’re nearly identical, but A’s “She has never felt so chosen” gives Vee’s hunger an emotional history and makes the deception land personally. I’m interested in Randi’s wanting becoming real and Vee leaning toward her by her own steps, rather than the F/F charge staying a game for Pace.",
+  "nearly_put_off": "The lovers choosing Vee together without her knowledge could easily turn her into their plaything, and “glamorous best friend” makes me wary of Randi as the beautiful corrupter; I’d need the book to keep Vee’s desire unmistakably hers."
+ }
+]

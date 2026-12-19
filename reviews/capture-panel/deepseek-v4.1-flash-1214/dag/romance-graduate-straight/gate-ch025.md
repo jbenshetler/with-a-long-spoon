@@ -1,0 +1,50 @@
+*capture-dag-v3-grounded · gate ch025 · deepseek-v4.1-flash-1214 · romance-graduate-straight · prompt-sha 36e5ce2d4f88 · prose-sha f8b09ad2ca91 · dated · memory grounded: facts ck-ch020@consensus (audited, 8 non-fact sentence(s) dropped, 3 trimmed) (stale) + raw ch021..ch024 · history ch001..ch024 · ledger no seed 48703274f8b9 · 2026-12-18*
+
+REACTION —
+
+Small thing first, because the chapter puts it in the first paragraph and I have not stopped thinking about it since: the gift receipt. Folded once, under the tissue, no price anywhere on it. She holds it between two fingers and thinks about January books, and then she puts it in her desk drawer under her class schedule and shuts the drawer. That is not a girl with clean hands. That is a woman filing a debt where she keeps her plans. Randi put her card down and shoved a relief so bright across that counter it lifted a month off her, and this book is not going to let me forget it. She didn't throw the receipt away. She'll open that drawer in six weeks and read a gray name on paper.
+
+The room. There is a whole chapter of doping and preparation laying a picture — coming in late, on purpose, the room turning to find her — and then the picture doesn't happen. The actual room is "warm and dull and kind," the navy girls crossing with their hands full and nobody watched longer than the walking took, and no one was going to turn on their own. I've been holding that rehearsal since chapter twenty-one, and the book dignified its own imagined scene long enough to let the real room turn out to be an afternoon in an older building where somebody's mother coughs. That's the same move as "the moment was too big to spend on a favorite song." The real thing isn't the picture. Whatever the room does when she walks is the part that isn't in the picture.
+
+And then the sentence that gutted me. I have to write it out: *nothing at all under the silk, and nobody in this room who has ever taught her what to be ashamed of.* Twenty-four chapters of a woman with her mother's word running under everything — floozie, the voice in the measuring light, the voice at the mirror that flared up once before she stayed anyway — and the mother couldn't afford the flight and isn't coming, and the woman who put the word in her is not in the room, and the room does not contain anybody with the right to use it. Randi is at a Brooke meeting that does not move. Pace is in a Berkeley hotel. Nobody who loves her is there and nobody who taught her shame is there either. She is, for one afternoon, alone in a room where she is not the girl from the wrong night. And the shame has no anchor.
+
+That is why she takes the long step. Not because a man told her she was beautiful. Because the voice wasn't in the room. She gets up and takes the first step small — the careful one, the slit held shut at the hip, twenty-one years of managing her own stride — then breathes, and makes the second step long, and the slit falls open off her bare leg to the hip and a murmur goes up, *the sound a dull room makes when it wakes up.* I actually put the phone on my chest. I have been reading for this since chapter four. The cardigan over the better shirt. The TJMaxx price arithmetic. The safe department-store navy. The whole lifetime of folding herself smaller — and it is not redeemed by a compliment, it's redeemed by a step she decides to take, that costs her nothing she didn't once believe she had the right to. She has to be the one to take it. That's the right way to pay a bill.
+
+And the heels get their line. *Firm as a hand under her foot, all her weight caught and carried instead of only balanced,* and the ankle buckle where Randi's two fingers had been. And Randi couldn't come. I'll say the thing I've been shouting at my phone since chapter fourteen: the only living person who knows what is sewn into the lining of that dress, against this girl's bare chest, in that room, is at a sorority meeting that does not move. And the man who made the lining — and she sent him the photo, whole and uncropped — does not know it's there. That's the whole architecture in one afternoon. Nobody in that room knows, one of the two people who love her can't come, and the one person who knows what she is wearing against her tits is in a president's living room counting a difference over flowers.
+
+The photograph. She sends it uncropped and says to herself: *he would have no idea what else was in the frame. That part was hers.* She thinks she's keeping something. She's keeping the fact that she walked knowing exactly what she was doing. The proud private hot thing. But she's put it in the hand of the man who built the slit — he held the bias, he measured the hip, he knows what that dress does when a woman takes a long stride, and he is going to look at that photo and understand the whole step. And Randi is going to see it, and Randi signed the inside of it. Both of them are going to look at the same photograph and see two different photographs. I want the brunch.
+
+The last line — whether it was pride or only the same heat still running. Yes. That is the book refusing to pick, after I've complained every time the book has told me the meaning after I'd already lived it. It leaves the two words side by side and doesn't choose. That's the truest thing in the chapter about the girl. She took her leg out of a dress in a good room and couldn't have said afterward whether it was pride or heat, or whether by now the two had come to the same thing.
+
+Cassie. "Honor student," dry, and the bright eyes at the corners she'll deny to the grave. "Somebody had to document it." The photograph. "How did I look?" — the same flat question pattern, and this time it's about herself, and she lets the answer in. And "Careful. You'll get hurt." The chapter ends with Vee walking out the doors, the slit swinging open on her bare leg. "The dread of it was behind her now." I don't believe the dread is behind her. I know what's under the neckline of that dress, and I know the woman who put it there is going to look at the photograph of a bare leg swinging out of a dress she signed.
+
+So: she got the room. Nobody who loves her was in it. She took a long step, all on her own, in a room where the shame had no anchor. And in three days or five, two people who weren't there are going to see the photograph. I'm not going anywhere.
+
+GATE 25 — The Induction
+DECISION: CONTINUE
+CAPTURE: 8
+NEXT: 10
+HEAT: 3
+ROMANCE: 2
+ALMOST-STOPPED: "She held it a moment between two fingers. Then she put it in her desk drawer, under her class schedule, and shut the drawer." — the debt filed where she keeps her plans, no scene, no reckoning, and I had to sit with the book deciding not to hand me that now.
+WHY: The step. She took the first one small and made the second one long, in a room where the woman who taught her shame wasn't there to teach it, and the murmur a dull room makes when it wakes up did more to me than the wax did. But everybody who loves her was somewhere else and the only woman who knows what's inside that lining was at a Brooke meeting, and nobody in that room will ever tell her.
+
+LEDGER
+
+~ W20.6 RESOLVED: Tuesday happened. Burgundy silk in a good room. The mother couldn't afford the flight, Randi was at Brooke's officers' meeting, Pace was in Berkeley. She walked alone and took the long step anyway.
+~ W18.5 RESOLVED: the induction came and went — a scroll tied with a ribbon, a microphone, somebody's mother coughing, and no one in the chairs who loved her.
+~ W15.5 RESOLVED: the dress, the heel, the voice. The mother was NOT in the room, and the word floozie did not once come up.
+~ W22.6 RESOLVED: she wore the shoes. They held her — "firm as a hand under her foot" — and she took the long step in them.
+~ F24.4 CONFIRMED: nobody who loved her was in the room. The dress walked a stage with two empty chairs in her mind and one of them her mother's.
+~ F14.4 SHIFTED: the mother isn't coming. The voice has no anchor in that room, and the floor under her is hers.
+~ F21.3 CONFIRMED: she stood in the middle of the light with a woman's want sewn against her bare chest and no one in the room who knew, and no one will ever tell her.
+~ F20.1 DEEPENED: the strip went down the aisle with her under the cross of the neckline. The one woman who knows what it is was at a sorority meeting that does not move.
+~ L14.2 DEEPENED: the long step. The stoop undone on a stage, on purpose, in front of a room, with nobody there she knew. That's the crack the blurb sold me at page one.
+~ F22.3 DEEPENED: the gift receipt, folded once, no price. She put it in her desk drawer under her class schedule and shut the drawer. She's holding the debt, and she's holding it where she keeps her plans.
+~ W23.4 ANSWERED: Fuck Brooke turned into a Tuesday with Brooke's meeting on it and Vee's chair empty.
+~ F18.6 SHIFTED: she told Cassie she was "a little relieved" her mother wasn't there, and Cassie read her and called it honest. She went looking for the true sentence and came back with the relief.
++ LOVE: the long step on the stage. A woman who has folded herself into the safe navy all her life taking her own leg out of the slit on purpose and letting a dull room wake up. That's the spine I've been waiting on since the cardigan.
++ FEAR: that the photograph reaches both of them and they see two different photographs. He knows the slit from the inside; she knows the lining from the inside, and he does not know it's there. Both of them will look at her leg, and only one of them knows what she's really looking at.
++ SUSPICION: that Vee's "that part was hers" is a piece of herself she thinks she's keeping safe and has now, actually, put in a hand. Randi is going to do the arithmetic on that photo at a brunch and start spending it.
++ GRUDGE: the gift receipt under her class schedule. She doesn't get one clean afternoon. The debt is filed with her plans, and nobody in that room — her, Cassie, the department woman, the navy girls — thinks to tell her she doesn't owe anybody anything.
++ WAITING: what the photo does to Randi by the time the next brunch comes.

@@ -127,6 +127,8 @@ the rest), so the author rules on each line once.
 
 ## Phase 2 — Sentence craft
 
+> **TODO — reconsider a craft rule: "thought must alter the scene" (author 2026-12-18).** Three blind reader personas (`reviews/capture-panel/personas/romance-graduate-straight.md`, `-bicurious.md`, `hetero-man.md`) independently set the same line on interiority inside charged scenes: kept when it sharpens sensation, shifts consent, or exposes what the character lets herself want; skimmed when it freezes the bodies, drifts into backstory, or restates what the body and dialogue already showed. Their HOW YOU READ paragraphs now ask this of every capture read. **Do not alter the craft docs until capture reads with the new personas show whether the signal is useful;** then decide whether it joins the Bible's Global Craft Rules or the line-edit pass.
+
 ### True line edit
 - **Catches:** rhythm, word-level precision, paragraph pacing, pet
   constructions the linter does not know yet, within-chapter and cross-chapter

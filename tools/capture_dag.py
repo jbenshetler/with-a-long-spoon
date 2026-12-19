@@ -74,7 +74,12 @@ PERSONAS = [cold_read_config.capture_default_persona()]
 RETIRED_PERSONAS = ["dark-romance-control"]
 # Every persona but the default runs only as a named --lane.
 ALL_PERSONAS = ["romance-graduate", "fsog-refugee", "relationship-first", "consent-sensitive",
-                "line-editor", "romantasy-refugee", "queer-woman", "literary-erotica"] + RETIRED_PERSONAS
+                "line-editor", "romantasy-refugee", "queer-woman", "literary-erotica",
+                # Persona era 2 (author 2026-12-18): written blind (no book context) and
+                # merged across models; gates in their own directories, never compared
+                # with era-1 gates (SPEC "Persona era 2").
+                "romance-graduate-straight", "romance-graduate-bicurious", "hetero-man",
+                "fsog-refugee-buyer", "romance-restless"] + RETIRED_PERSONAS
 DECADE = 10
 
 

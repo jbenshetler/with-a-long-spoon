@@ -1,16 +1,14 @@
-*capture-dag-v3-grounded · gate ch001 · gpt-5.6-sol · fsog-refugee-buyer · prompt-sha 0dcf24d08837 · prose-sha b441d6f23332 · dated · memory grounded: facts none · history none · ledger no seed f9519cff5c66 · 2026-12-18*
+*capture-dag-v3-grounded · gate ch001 · gpt-5.6-sol · fsog-refugee-buyer · prompt-sha 9df7469f396c · prose-sha b441d6f23332 · dated · memory grounded: facts none · history none · ledger no seed f9519cff5c66 · 2026-12-18*
 
-REACTION — Oh. Oh, this is exactly the thing I keep looking for and almost never get: he takes her apart without being cruel to her. He watches. He notices the apple slices, the way she eats them, the moment her body softens, the difference between her polished please and the real one. The waiting was almost unbearable. And that bench—something built specifically to expose her, hold her, take away the little social tricks she uses to stay in charge—yes. Completely yes. The fact that she climbed onto it herself, gave him her word, begged because she genuinely wanted what he was withholding: that is the line for me. She was not overpowered. She was found.
+REACTION — Oh, this is exactly the dangerous good stuff for me. Not dangerous because he ignored her—he didn’t—but because he paid such ferocious attention that she couldn’t keep being the polished version of herself. The thin apple slices. The Kentucky slipping into her voice. Knowing when she was performing hunger and when she was actually hungry. Building that bench for her body and then waiting until the pretty *please* broke into the real one. I was gone.
 
-“There you are, Randi” absolutely finished me. So did “You are doing so well.” That combination—being pushed past composure and then praised and held there—is the whole reason I read these books. Even him setting aside his own erection because that wasn’t what the night was for made the scene hotter, not safer or tamer. He was wholly focused on what was happening to her. I believed his pleasure in her, and I believed that he wanted the person underneath the beautiful face.
+And God, the bench. The reveal of it under the ordinary table was filthy in precisely the way I want: something transgressive hidden inside the furniture, already present every time she casually laid her underwear on top of it. Then he leaves her in the lights, takes off every piece slowly, folds the expensive clothes, makes her put her hands down because he wants her to feel what she chose. That is control with attention in it. Even the check-ins didn’t cool it down because they belonged to what he was doing, not to some little authorial safety lecture. “The word came out hers” got me. So did him refusing the first polished plea—not because her no didn’t count, but because he could hear that she was still using the face and wanted the woman behind it. That is a razor’s edge, and this chapter walked it for me.
 
-And then the bathroom turned the whole thing inside out. I wanted to shake her and hold her at the same time. She has finally been seen exactly as she secretly needs to be seen, and she experiences the tenderness afterward as the true danger. The scene didn’t frighten her because she hated it. It frightened her because she was more alive than she has ever been, and because he now knows that woman exists. That is devastatingly recognizable.
+Then it hurt me. Pace saying “There you are” while she cried should have been the place she finally got to stop hiding. Instead, being genuinely seen frightened her so badly that she rebuilt herself behind a locked bathroom door. I understood her completely and wanted to shake her. The detail that broke me wasn’t even the begging; it was her flinching when he called her beautiful. Sex she can survive. Tenderness directed at the real her is intolerable.
 
-The bottle cap under her thumbnail scared me. That tiny instinct to hurt herself back into control told me how deep this went before she could admit any of it. And now she has put the face back on while he is sitting there quietly happy, believing she has trusted him. I don’t blame him yet—he checked, waited, respected the locked door, and has no access to what she decided in that bathroom—but the gap between what he thinks happened and what she thinks she must prevent from ever happening again is enormous. I’m already aching over the fact that he plans to answer her hunger again and she has privately sworn never to show it to him.
+And he has no idea. He thinks he fed the starving girl, while she is beside him deciding he can never be allowed to see her eat again. That gap is horrible. Delicious, but horrible. The jacket already told me there’s a plan coming, so now I’m looking at this night as the wound underneath it: Randi can apparently arrange for him to want Vee while insisting the part of herself he wants is unavailable. I am already jealous for her, afraid for Vee, and furious in advance at whatever these two are going to pretend is harmless.
 
-Also: Daphne. One name, one old failure, and suddenly I need to know exactly what he did, whether he has truly learned from it, and whether Randi’s retreat is going to make him repeat any part of that mistake. And Vee hasn’t even arrived yet. Randi is about to help draw another woman into this while locking away the part of herself Pace just found? That can only become exquisitely messy.
-
-I would text a friend at one in the morning: “He built her a spanking bench disguised as furniture, fed her apple slices, made her beg until she sounded like herself, then held her while she cried—and being loved afterward scared her more than the bench. I am DONE FOR.”
+Also: Daphne. Pace learned his restraint by hurting someone once, and I need to know what “it had cost him” means before I give him my whole heart. He was nearly perfect for me here—focused, patient, dominant without contempt—but that name is a blade left on the table.
 
 GATE 1 — The Bench
 DECISION: CONTINUE
@@ -19,14 +17,10 @@ NEXT: 10
 HEAT: 3
 ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: This gave me transgression, control, genuine choice, obsessive attention, and tenderness that actually costs the woman something. Now Randi has hidden herself again, Pace doesn’t know it, Daphne is a warning in the walls, and they still haven’t brought Vee into this—I’m already turning the page.
+WHY: This gave me the control, surrender, obsession, and emotional exposure I came for, then turned the tenderness into the most frightening part. I’m already reading on because Randi hiding herself from a man who thinks he has finally found her is going to wreck all three of them.
 
 LEDGER
-+ FEAR: Randi will punish herself for being seen and turn the part of her that wants Pace into something shameful and secret.
-+ FEAR: Pace’s old failure with Daphne will repeat when Randi’s beautiful face starts lying to him.
-+ LOVE: Pace noticing every small appetite Randi denies herself, then making the whole night about answering her hunger rather than his own release.
-+ LOVE: The raw Randi underneath the blue eyes and perfect smile—the woman who begged, cried, and was terrifyingly alive.
-+ SUSPICION: Randi’s interest in Vee will become a way to displace desires she cannot bear to own herself.
-+ SUSPICION: Daphne is the reason Pace is so disciplined about doors, consent, and not interpreting a woman’s feelings for her, and that history is not finished with him.
-+ WAITING: For Pace to realize the woman curled against him has already locked herself away again.
-+ WAITING: For Vee to enter this dynamic and expose what Randi wants from both of them.
++ FEAR: Randi will use Vee and the plan to put distance between herself and Pace, then discover too late that she handed away the thing she actually wanted.
++ LOVE: Pace noticing every tiny appetite Randi permits herself and answering it without humiliating her for having one.
++ SUSPICION: Whatever happened with Daphne taught Pace something real, but his version of that history may be gentler to himself than the truth.
++ WAITING: I need to see how this private, shattered Randi becomes the glamorous woman who steers Vee toward Pace—and whether Pace notices she has locked herself away.

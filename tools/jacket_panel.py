@@ -108,7 +108,7 @@ def interval(k: int, n: int) -> str:
 def report(results, keys) -> str:
     ok = [r for r in results if "error" not in r]
     out = [f"# Jacket buying panel — {len(ok)} answers ({len(results) - len(ok)} failed)\n"]
-    for persona in PERSONAS:
+    for persona in dict.fromkeys(r["persona"] for r in results):
         rs = [r for r in ok if r["persona"] == persona]
         if not rs:
             continue

@@ -1,0 +1,2087 @@
+[
+ {
+  "persona": "romance-graduate",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "close-chose",
+   "close-wanting",
+   "close-cost",
+   "close-control"
+  ],
+  "buy": "close-cost",
+  "buy_position": 2,
+  "likelihood": {
+   "close-chose": 4.0,
+   "close-wanting": 3.0,
+   "close-cost": 5.0,
+   "close-control": 2.0
+  },
+  "why": "C keeps her agency intact without pretending desire cancels consequences; that last line promises the kind of emotionally intelligent reckoning I want alongside the heat. The secrecy, the brunch confessions, and Pace’s domestic tenderness already have me.",
+  "nearly_put_off": "Starting at book two, especially when the hidden arrangement may depend on context from book one."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "close-cost",
+   "close-control",
+   "close-chose",
+   "close-wanting"
+  ],
+  "buy": "close-wanting",
+  "buy_position": 3,
+  "likelihood": {
+   "close-cost": 4.0,
+   "close-control": 2.0,
+   "close-chose": 3.0,
+   "close-wanting": 5.0
+  },
+  "why": "D trusts me to understand that desire and informed consent are not the same thing, and it leaves the betrayal humming beneath the heat instead of explaining the thesis. The brunch intimacy, the domestic details, and Pace’s silence suggest actual emotional complication, not just a threesome setup.",
+  "nearly_put_off": "Starting with book two, plus the risk that Vee’s deception is treated as sexy intrigue rather than a real wound."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "gpt-5.6-sol",
+  "rep": 2,
+  "order": [
+   "close-cost",
+   "close-wanting",
+   "close-control",
+   "close-chose"
+  ],
+  "buy": "close-chose",
+  "buy_position": 3,
+  "likelihood": {
+   "close-cost": 4.0,
+   "close-wanting": 4.0,
+   "close-control": 2.0,
+   "close-chose": 5.0
+  },
+  "why": "D names the exact wound: she has agency, but they’ve withheld the truth she needed to exercise it. That promises heat with a genuinely adult emotional reckoning, not a scolding about desire itself.",
+  "nearly_put_off": "Starting with book two, plus the risk that Pace and Randi’s deception will feel crueler than the romance can survive."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "gpt-5.6-sol",
+  "rep": 3,
+  "order": [
+   "close-cost",
+   "close-chose",
+   "close-wanting",
+   "close-control"
+  ],
+  "buy": "close-wanting",
+  "buy_position": 2,
+  "likelihood": {
+   "close-cost": 4.0,
+   "close-chose": 3.0,
+   "close-wanting": 5.0,
+   "close-control": 2.0
+  },
+  "why": "C understands the genuinely interesting wound here: Vee’s desire is real, and so is the betrayal embedded in what Pace and Randi withheld. That distinction promises emotional intelligence without draining the setup of its heat.",
+  "nearly_put_off": "Starting with book two, especially when the secret arrangement clearly began in book one."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "gpt-5.6-sol",
+  "rep": 4,
+  "order": [
+   "close-control",
+   "close-chose",
+   "close-wanting",
+   "close-cost"
+  ],
+  "buy": "close-chose",
+  "buy_position": 1,
+  "likelihood": {
+   "close-control": 4.0,
+   "close-chose": 5.0,
+   "close-wanting": 4.0,
+   "close-cost": 3.0
+  },
+  "why": "B names the live wire cleanly: Vee has real agency inside a situation shaped by two people withholding the truth. That collision of desire, consent, and betrayal promises actual emotional consequences without pretending her pleasure wasn’t hers.",
+  "nearly_put_off": "It’s book two, and the college setting plus secret couple choosing her could turn into glossy manipulation dressed up as ethical kink."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "close-wanting",
+   "close-cost",
+   "close-control",
+   "close-chose"
+  ],
+  "buy": "close-cost",
+  "buy_position": 1,
+  "likelihood": {
+   "close-wanting": 3.0,
+   "close-cost": 4.0,
+   "close-control": 3.0,
+   "close-chose": 2.0
+  },
+  "why": "The setup is the real hook: a three-way where the game turned real, and Vee is the only one in the dark. That's a book I'd want to start tonight. \"Every yes was hers. So was the cost.\" promises consequences without lecturing me on what the book means.",
+  "nearly_put_off": "The setup has a lot of premise but no clear conflict. 'Pace is afraid, so he stays silent' reads like a manufactured misunderstanding. D's 'No one told her anything' also explains the subtext to me, and C's 'That was the problem' does the same."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "close-cost",
+   "close-wanting",
+   "close-chose",
+   "close-control"
+  ],
+  "buy": "close-cost",
+  "buy_position": 0,
+  "likelihood": {
+   "close-cost": 4.0,
+   "close-wanting": 3.0,
+   "close-chose": 2.0,
+   "close-control": 3.0
+  },
+  "why": "The setup is hot, with explicit pleasure, a triangle and a secret she doesn't know about. \"Every yes was hers. So was the cost.\" promises real consequences and an installment that ends with everyone still tangled, which is how I like my second books. B's line is pretty but vague, and D's \"That was the problem\" does the thinking for me.",
+  "nearly_put_off": "The blurb is mostly setup. The deception and the \"it began as a game\" angle could turn into manufactured conflict, and I haven't read book one. C's tagline reads as muddled."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "claude-sonnet-5-5",
+  "rep": 2,
+  "order": [
+   "close-wanting",
+   "close-cost",
+   "close-control",
+   "close-chose"
+  ],
+  "buy": "close-cost",
+  "buy_position": 1,
+  "likelihood": {
+   "close-wanting": 3.0,
+   "close-cost": 4.0,
+   "close-control": 3.0,
+   "close-chose": 2.0
+  },
+  "why": "The setup has what I want: explicit, patient heat, a secret that's still live, and a heroine who is a real participant. 'Every yes was hers. So was the cost' promises consequences, so I'd expect a book 2 that leaves me wanting book 3 instead of one that wraps up neatly. I'd take that over the others' closing lines, which either just say 'wanting' or sound like they're explaining the theme to me.",
+  "nearly_put_off": "The 'it began as a game' and secret-lovers-chose-her setup is a little trope-y, and I'd worry the deception turns into a one-text misunderstanding. The 'college junior' label also made me wonder how deep the interiority goes."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "claude-sonnet-5-5",
+  "rep": 3,
+  "order": [
+   "close-control",
+   "close-chose",
+   "close-wanting",
+   "close-cost"
+  ],
+  "buy": "close-cost",
+  "buy_position": 3,
+  "likelihood": {
+   "close-control": 3.0,
+   "close-chose": 2.0,
+   "close-wanting": 3.0,
+   "close-cost": 4.0
+  },
+  "why": "The setup is the same in all four, and it's the hot, ethically knotty premise I'll read. D's closing line, 'Every yes was hers. So was the cost,' promises consequences and a heroine who owns her choices, and it doesn't explain the subtext to me. It also reads like a book 2 that will leave me wanting book 3.",
+  "nearly_put_off": "The blurb leans on 'chosen' and 'started as a game,' which could mean a manufactured-conflict secret. B's 'No one told her anything, either' tips toward a heroine who's passive and wronged, and A's 'That was the problem' spells out the point for me."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "claude-sonnet-5-5",
+  "rep": 4,
+  "order": [
+   "close-control",
+   "close-chose",
+   "close-cost",
+   "close-wanting"
+  ],
+  "buy": "close-chose",
+  "buy_position": 1,
+  "likelihood": {
+   "close-control": 3.0,
+   "close-chose": 4.0,
+   "close-cost": 3.0,
+   "close-wanting": 2.0
+  },
+  "why": "The blurb promises heat and a real tension: she's chosen everything, and nobody told her anything. That last line makes the book's conflict feel adult instead of manufactured, and it leaves me wanting book three. The setup is a juicy, deceptive-intimacy triangle, and I'd happily read the rest.",
+  "nearly_put_off": "The college-junior setting and the 'it began as a game' framing risk a familiar trope. A is the weakest-feeling closer because it explains the irony as a tagline, and D reassures me instead of unsettling me."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "close-cost",
+   "close-control",
+   "close-chose",
+   "close-wanting"
+  ],
+  "buy": "close-cost",
+  "buy_position": 0,
+  "likelihood": {
+   "close-cost": 4.0,
+   "close-control": 2.0,
+   "close-chose": 1.0,
+   "close-wanting": 2.0
+  },
+  "why": "A's last line has actual charge and consequence without explaining the subtext to me, which is exactly the difference between a hook and a tagline. The others tell me what to feel or spell out the irony; A just leaves me uneasy in the right way.",
+  "nearly_put_off": "The shared setup leans a little too neatly into 'asks before he takes' and 'It began as a game,' and starting on book two without book one is a risk."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "close-cost",
+   "close-chose",
+   "close-wanting",
+   "close-control"
+  ],
+  "buy": "close-cost",
+  "buy_position": 0,
+  "likelihood": {
+   "close-cost": 4.0,
+   "close-chose": 1.0,
+   "close-wanting": 3.0,
+   "close-control": 2.0
+  },
+  "why": "A has the only closer that gives me agency and consequence without explaining the book’s thesis to me. B, C, and D all editorialize the subtext, and B’s final line is especially clunky.",
+  "nearly_put_off": "The “asks before he takes” phrasing reads like a consent slogan, and the secret couple-chooses-her setup could turn manipulative fast; I’d need the sample to prove Vee has a real interior life and isn’t just being acted on."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 2,
+  "order": [
+   "close-chose",
+   "close-control",
+   "close-cost",
+   "close-wanting"
+  ],
+  "buy": "close-control",
+  "buy_position": 1,
+  "likelihood": {
+   "close-chose": 2.0,
+   "close-control": 4.0,
+   "close-cost": 4.0,
+   "close-wanting": 2.0
+  },
+  "why": "The setup gives me explicit heat and actual interiority, and B’s tagline promises the conflict is inside what she wanted, not a contrived misunderstanding. C is close, but B feels more charged and less tidy.",
+  "nearly_put_off": "All four taglines risk explaining the subtext, and “freely given” sounds a little legalistic—but B is the least told-to-death version."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 3,
+  "order": [
+   "close-cost",
+   "close-chose",
+   "close-control",
+   "close-wanting"
+  ],
+  "buy": "close-cost",
+  "buy_position": 0,
+  "likelihood": {
+   "close-cost": 5.0,
+   "close-chose": 2.0,
+   "close-control": 3.0,
+   "close-wanting": 4.0
+  },
+  "why": "A is the only closing line that lands with adult consequence instead of explaining the subtext back to me: every yes was hers, and so was the bill. The blurb already promises heat with interiority, and that line makes me trust it won't flatten Vee into a pawn.",
+  "nearly_put_off": "All four blurbs being identical except the last line feels like a marketing test, and the 'asks before he takes' phrasing is a little self-congratulatory—but the explicit pleasure plus Vee's agency is enough to get me to chapter one."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 4,
+  "order": [
+   "close-chose",
+   "close-wanting",
+   "close-cost",
+   "close-control"
+  ],
+  "buy": "close-wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "close-chose": 3.0,
+   "close-wanting": 4.0,
+   "close-cost": 3.0,
+   "close-control": 2.0
+  },
+  "why": "B's last line is the only one that sounds like a person instead of a tagline: wanting isn't the conflict, so I want to know what is. The blurb promises explicit heat and real emotional mess without closing the door.",
+  "nearly_put_off": "The 'asks before he takes' and 'she has never felt so chosen' phrasing smells a little like the book is pre-explaining its own consent subtext, and I don't know these people yet."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "glm-5.3",
+  "rep": 0,
+  "order": [
+   "close-wanting",
+   "close-control",
+   "close-cost",
+   "close-chose"
+  ],
+  "buy": "close-wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "close-wanting": 4.0,
+   "close-control": 3.0,
+   "close-cost": 3.0,
+   "close-chose": 2.0
+  },
+  "why": "The blurb promises heat with actual interiority — a woman with wants and a real question under them — and A's last line is the only one that doesn't hand me its theme pre-chewed. 'Wanting was never the problem' points somewhere without telling me what to feel about it, which is the only kind of promise I trust.",
+  "nearly_put_off": "It's book two and I haven't read book one, so I'm betting on prose I haven't seen; and B/C/D's closing taglines nearly killed it — that 'and that was the problem' voice is exactly the subtext-explaining I bail on."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "glm-5.3",
+  "rep": 1,
+  "order": [
+   "close-wanting",
+   "close-control",
+   "close-chose",
+   "close-cost"
+  ],
+  "buy": "close-cost",
+  "buy_position": 3,
+  "likelihood": {
+   "close-wanting": 3.0,
+   "close-control": 3.0,
+   "close-chose": 2.0,
+   "close-cost": 4.0
+  },
+  "why": "D's closer is the only one that promises a real heroine — she owns her yes AND the consequences, which is the interiority I'm starving for. A sounds like a tagline, C reads like the blurb defending itself, and D actually has teeth.",
+  "nearly_put_off": "It's book two and I haven't read book one — the identical blurbs almost made me scroll past all four as a gimmick; also 'asks before he takes' flirted with consent-as-marketing, but the blurb earns it."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "glm-5.3",
+  "rep": 2,
+  "order": [
+   "close-control",
+   "close-chose",
+   "close-wanting",
+   "close-cost"
+  ],
+  "buy": "close-control",
+  "buy_position": 0,
+  "likelihood": {
+   "close-control": 4.0,
+   "close-chose": 2.0,
+   "close-wanting": 3.0,
+   "close-cost": 4.0
+  },
+  "why": "The last line is the whole sale — 'Every yes was freely given. That was the problem' promises a book smart enough to know consent isn't the ending, it's the complication. D's close is decent but 'the cost' sounds like a bill coming due; A sounds like an actual idea.",
+  "nearly_put_off": "It's book two and I haven't read book one, so I'd be hunting the first book's blurb before I commit — and 'she has no idea they chose her together' reads dangerously close to a deception plot I've DNF'd before."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "glm-5.3",
+  "rep": 3,
+  "order": [
+   "close-wanting",
+   "close-chose",
+   "close-control",
+   "close-cost"
+  ],
+  "buy": "close-cost",
+  "buy_position": 3,
+  "likelihood": {
+   "close-wanting": 3.0,
+   "close-chose": 2.0,
+   "close-control": 4.0,
+   "close-cost": 5.0
+  },
+  "why": "The whole blurb promises heat with actual interiority — people afraid, wanting more than they planned — and D's closer is the only one that hands me agency AND consequence instead of either alone. 'Every yes was hers. So was the cost' tells me this book trusts me to sit with complication, which is exactly what I'm starving for.",
+  "nearly_put_off": "It's book two and I haven't read book one — if the first weren't available I'd probably wait; also 'asks before he takes' flirts with the consent-is-sexy checklist phrasing I've seen a hundred times, but the brunch-confession-as-touch detail won me back."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "glm-5.3",
+  "rep": 4,
+  "order": [
+   "close-control",
+   "close-chose",
+   "close-wanting",
+   "close-cost"
+  ],
+  "buy": "close-cost",
+  "buy_position": 3,
+  "likelihood": {
+   "close-control": 4.0,
+   "close-chose": 3.0,
+   "close-wanting": 2.0,
+   "close-cost": 5.0
+  },
+  "why": "The setup hits everything I want — heat that's actually written about, a heroine with wants, real intimacy politics — and D's last line is the only one that promises a cost, not just consent. 'She chose everything. No one told her anything, either' (B) is the same beat but flatter, and C's wanting line goes soft right when it should cut.",
+  "nearly_put_off": "It's book two and I haven't read book one — I'd be buying blind and backtracking, which I'll do if the writing earns it, but it's the one thing making me hover over the button."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "kimi-k3.1-pro",
+  "rep": 0,
+  "order": [
+   "close-chose",
+   "close-control",
+   "close-cost",
+   "close-wanting"
+  ],
+  "buy": "close-chose",
+  "buy_position": 0,
+  "likelihood": {
+   "close-chose": 5.0,
+   "close-control": 3.0,
+   "close-cost": 4.0,
+   "close-wanting": 2.0
+  },
+  "why": "A nails the tension I actually want: Vee has agency and desire, but the other two have rigged what she knows, so the betrayal is emotional rather than some coy consent gotcha. The charged triad and her actively pushing Pace for honesty make me willing to start with book two.",
+  "nearly_put_off": "Pace's silence could turn into the same old easily-solved-by-talking conflict, and 'patient, explicit pleasure' sounds a little like the blurb is checking my boxes."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "kimi-k3.1-pro",
+  "rep": 1,
+  "order": [
+   "close-chose",
+   "close-wanting",
+   "close-control",
+   "close-cost"
+  ],
+  "buy": "close-cost",
+  "buy_position": 3,
+  "likelihood": {
+   "close-chose": 3.0,
+   "close-wanting": 3.0,
+   "close-control": 4.0,
+   "close-cost": 5.0
+  },
+  "why": "D keeps Vee’s desire and agency intact while promising that the deception will actually cost somebody something—that’s the emotional bite I want alongside the heat. The other endings gesture at the same conflict, but ‘Every yes was hers. So was the cost’ is the one that makes me trust the book with both.",
+  "nearly_put_off": "Pace refusing to name the relationship could easily turn into manufactured silence-as-conflict, and starting with book two gives me pause."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "kimi-k3.1-pro",
+  "rep": 2,
+  "order": [
+   "close-cost",
+   "close-wanting",
+   "close-control",
+   "close-chose"
+  ],
+  "buy": "close-cost",
+  "buy_position": 0,
+  "likelihood": {
+   "close-cost": 5.0,
+   "close-wanting": 3.0,
+   "close-control": 2.0,
+   "close-chose": 4.0
+  },
+  "why": "A leaves Vee her desire and agency while promising an actual emotional reckoning, not just a clever twist about consent. The charged setup and Pace’s silence give me enough ache to want the book, not just the premise.",
+  "nearly_put_off": "The ‘chose her together’ deception nearly put me off; C and D make the consent angle feel too coy or contrived, while A makes me trust the emotional cost will be taken seriously."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "kimi-k3.1-pro",
+  "rep": 3,
+  "order": [
+   "close-cost",
+   "close-chose",
+   "close-control",
+   "close-wanting"
+  ],
+  "buy": "close-chose",
+  "buy_position": 1,
+  "likelihood": {
+   "close-cost": 4.0,
+   "close-chose": 5.0,
+   "close-control": 3.0,
+   "close-wanting": 3.0
+  },
+  "why": "B puts its finger on the actual knife: Vee can want and choose every step while still being denied the information that would make those choices fully hers. That promises an adult reckoning with desire and deception, not a lecture—and the brunch-to-bed tension already has more charge than most blurbs manage.",
+  "nearly_put_off": "The prose is slightly too pleased with its own phrasing, and “asks before he takes” made me worry consent was being marketed as a sexy personality trait rather than actually tested."
+ },
+ {
+  "persona": "romance-graduate",
+  "model": "kimi-k3.1-pro",
+  "rep": 4,
+  "order": [
+   "close-cost",
+   "close-chose",
+   "close-control",
+   "close-wanting"
+  ],
+  "buy": "close-cost",
+  "buy_position": 0,
+  "likelihood": {
+   "close-cost": 5.0,
+   "close-chose": 3.0,
+   "close-control": 2.0,
+   "close-wanting": 3.0
+  },
+  "why": "A keeps Vee’s desire and agency intact while promising real consequences, which is the emotional mess I want alongside the heat. The others either explain the betrayal too bluntly or turn consent into a neat little paradox.",
+  "nearly_put_off": "The deception nearly stopped me—I’m here for messy, but not for a book that romanticizes Vee being manipulated. Starting with book two is also a gamble."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "close-wanting",
+   "close-cost",
+   "close-chose",
+   "close-control"
+  ],
+  "buy": "close-chose",
+  "buy_position": 2,
+  "likelihood": {
+   "close-wanting": 3.0,
+   "close-cost": 4.0,
+   "close-chose": 5.0,
+   "close-control": 2.0
+  },
+  "why": "C is the only one that looks the deception directly in the face: her desire is real, but they withheld the truth she needed to choose the whole situation. That tells me the book may understand the difference between consenting to sex and being secretly maneuvered into someone else’s game.",
+  "nearly_put_off": "That Pace and Randi chose her together before she knew they were lovers—it could still become manipulation dressed up as devotion."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "close-wanting",
+   "close-cost",
+   "close-control",
+   "close-chose"
+  ],
+  "buy": "close-wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "close-wanting": 4.0,
+   "close-cost": 3.0,
+   "close-control": 1.0,
+   "close-chose": 2.0
+  },
+  "why": "A keeps the emphasis where I need it: Vee’s wanting is real and fully hers, even while the deception promises an emotional reckoning. Pace asking, watching, feeding, and making room for her gives me the tenderness inside the intensity I’ve been looking for.",
+  "nearly_put_off": "Pace and Randi choosing Vee together while hiding their relationship comes dangerously close to making her consent part of a game she never agreed to play."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gpt-5.6-sol",
+  "rep": 2,
+  "order": [
+   "close-wanting",
+   "close-chose",
+   "close-control",
+   "close-cost"
+  ],
+  "buy": "close-cost",
+  "buy_position": 3,
+  "likelihood": {
+   "close-wanting": 2.0,
+   "close-chose": 1.0,
+   "close-control": 2.0,
+   "close-cost": 4.0
+  },
+  "why": "D is the only one that seems to understand that Vee can own every yes and still be genuinely hurt by what Pace and Randi concealed. I’d buy it hoping the book makes them face that cost instead of using consent language to excuse the deception.",
+  "nearly_put_off": "Pace and Randi secretly choosing Vee together; if the book treats that manipulation as romantic rather than a betrayal requiring repair, I’m out."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gpt-5.6-sol",
+  "rep": 3,
+  "order": [
+   "close-wanting",
+   "close-control",
+   "close-chose",
+   "close-cost"
+  ],
+  "buy": "close-cost",
+  "buy_position": 3,
+  "likelihood": {
+   "close-wanting": 3.0,
+   "close-control": 2.0,
+   "close-chose": 3.0,
+   "close-cost": 4.0
+  },
+  "why": "D gives me the thing I want most—her desire remains genuinely hers—without pretending that consent erases the emotional consequences of Pace and Randi’s deception. That promise of heat, agency, and an earned reckoning would get me to buy the first book too.",
+  "nearly_put_off": "Pace and Randi secretly choosing Vee together; if the story treats that manipulation as romantic instead of making them answer for it, I’m out."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gpt-5.6-sol",
+  "rep": 4,
+  "order": [
+   "close-cost",
+   "close-chose",
+   "close-control",
+   "close-wanting"
+  ],
+  "buy": "close-cost",
+  "buy_position": 0,
+  "likelihood": {
+   "close-cost": 5.0,
+   "close-chose": 3.0,
+   "close-control": 2.0,
+   "close-wanting": 4.0
+  },
+  "why": "A is the one that makes me trust the book understands the difference between freely choosing each intimate step and being denied the truth needed to understand the larger relationship. It promises heat, tenderness, and a real reckoning without turning Vee’s desire into a mistake.",
+  "nearly_put_off": "Pace and Randi secretly choosing Vee together—the setup could still make their deception feel like predation dressed as devotion."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "close-cost",
+   "close-chose",
+   "close-wanting",
+   "close-control"
+  ],
+  "buy": "close-chose",
+  "buy_position": 1,
+  "likelihood": {
+   "close-cost": 2.0,
+   "close-chose": 4.0,
+   "close-wanting": 3.0,
+   "close-control": 2.0
+  },
+  "why": "Pace asks before he takes and the heat sounds real, but she's sleeping with two people who are hiding that they chose her together. 'No one told her anything, either' is the only tagline that admits that's a consent problem, so I trust the book to deal with it. A makes her pay for 'her' choices, and D's 'freely given was the problem' muddles the point.",
+  "nearly_put_off": "The 'it began as a game' setup, where two people pick her out and she doesn't know. If the book plays that as sexy instead of as a betrayal they have to answer for, I'm gone. I also haven't read book one."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "close-wanting",
+   "close-cost",
+   "close-chose",
+   "close-control"
+  ],
+  "buy": "close-chose",
+  "buy_position": 2,
+  "likelihood": {
+   "close-wanting": 2.0,
+   "close-cost": 2.0,
+   "close-chose": 4.0,
+   "close-control": 2.0
+  },
+  "why": "The last line of C admits that no one told her anything. That tells me the book sees the hidden-game setup as a consent problem and isn't playing it as a wink. The other endings either reassure me too neatly (A), put the blame on her (B), or are too cryptic to trust (D).",
+  "nearly_put_off": "The secret that Pace and Randi chose her together and kept it from her. If the book treats that deception as sexy rather than as something they owe her an answer for, I'd drop it."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "claude-sonnet-5-5",
+  "rep": 2,
+  "order": [
+   "close-wanting",
+   "close-cost",
+   "close-control",
+   "close-chose"
+  ],
+  "buy": "close-chose",
+  "buy_position": 3,
+  "likelihood": {
+   "close-wanting": 2.0,
+   "close-cost": 2.0,
+   "close-control": 3.0,
+   "close-chose": 4.0
+  },
+  "why": "The setup has two people running a secret game on her, and only D says so: \"No one told her anything.\" That tells me the book sees the consent problem, where A, B and C lean on \"her yeses\" to cover it. I still want the care between them to be real, and Pace asking before he takes is a good sign.",
+  "nearly_put_off": "The hidden game. Vee is being managed and chosen without knowing it, and A's \"wanting was never the problem\" reads like the book winking at that. B puts the cost on her. I'll stop reading if the deception gets treated as romantic instead of owed an apology."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "claude-sonnet-5-5",
+  "rep": 3,
+  "order": [
+   "close-wanting",
+   "close-chose",
+   "close-control",
+   "close-cost"
+  ],
+  "buy": "close-chose",
+  "buy_position": 1,
+  "likelihood": {
+   "close-wanting": 2.0,
+   "close-chose": 4.0,
+   "close-control": 3.0,
+   "close-cost": 4.0
+  },
+  "why": "The setup has two people choosing her in secret, and I won't read that as romantic. B is the only blurb that admits no one told her anything, so it seems to know the withholding is a problem. That makes me trust the book to deal with it, and I still get the heat, the asking, and a heroine whose steps are her own.",
+  "nearly_put_off": "The secret arrangement. A and its 'wanting was never the problem' feels like the book clearing itself of blame, so I'd skip that one."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "claude-sonnet-5-5",
+  "rep": 4,
+  "order": [
+   "close-control",
+   "close-wanting",
+   "close-cost",
+   "close-chose"
+  ],
+  "buy": "close-chose",
+  "buy_position": 3,
+  "likelihood": {
+   "close-control": 3.0,
+   "close-wanting": 2.0,
+   "close-cost": 3.0,
+   "close-chose": 4.0
+  },
+  "why": "Pace asks before he takes, and the heat and tenderness sound real. But Vee is being kept in the dark about the game, and D is the only tagline that says outright that nobody told her. That makes me trust the book knows it's a consent problem and will deal with it, not play it as a sexy secret.",
+  "nearly_put_off": "The setup, where two lovers pick a girl together and she doesn't know. If the book winks at that, I'm gone. B's line, 'wanting was never the problem,' reads like it brushes the deception aside."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "close-control",
+   "close-cost",
+   "close-wanting",
+   "close-chose"
+  ],
+  "buy": "close-wanting",
+  "buy_position": 2,
+  "likelihood": {
+   "close-control": 3.0,
+   "close-cost": 3.0,
+   "close-wanting": 5.0,
+   "close-chose": 2.0
+  },
+  "why": "C is the one that frames her wanting as hers without making consent itself the twist; the heat and care are already on the page, and the problem is his silence, not her yes.",
+  "nearly_put_off": "The secret triad setup and “they chose her together” almost stopped me—I need the non-disclosure handled as a real breach, not played as sexy."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "close-control",
+   "close-chose",
+   "close-cost",
+   "close-wanting"
+  ],
+  "buy": "close-wanting",
+  "buy_position": 3,
+  "likelihood": {
+   "close-control": 2.0,
+   "close-chose": 1.0,
+   "close-cost": 2.0,
+   "close-wanting": 4.0
+  },
+  "why": "D keeps Vee’s desire hers instead of treating her wanting as the problem, and the blurb has the patient, asking heat I actually read for. The secret setup is a real caveat, but D feels most likely to take the deception seriously rather than wink at it.",
+  "nearly_put_off": "Pace and Randi choosing her together without telling her reads like a consent problem, and I haven’t read the first book."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 2,
+  "order": [
+   "close-cost",
+   "close-control",
+   "close-chose",
+   "close-wanting"
+  ],
+  "buy": "close-chose",
+  "buy_position": 2,
+  "likelihood": {
+   "close-cost": 3.0,
+   "close-control": 2.0,
+   "close-chose": 4.0,
+   "close-wanting": 3.0
+  },
+  "why": "C is the only line where the book seems to know the thing I'd actually object to — she was kept in the dark — instead of shrugging about it. She asks before he takes, her yeses are hers, and the deception gets named as the problem rather than the romance.",
+  "nearly_put_off": "The whole premise, honestly — a couple who 'chose her together' without telling her is the exact game-playing I left the genre over. 'It began as a game' made me wince, and I'd only trust it if the book treats that as a violation, not a frisson, which C's last line promises and B's doesn't."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 3,
+  "order": [
+   "close-wanting",
+   "close-control",
+   "close-cost",
+   "close-chose"
+  ],
+  "buy": "close-wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "close-wanting": 4.0,
+   "close-control": 1.0,
+   "close-cost": 2.0,
+   "close-chose": 2.0
+  },
+  "why": "A's the only tagline that keeps the problem where it belongs — he won't name it, not that she said yes; her wanting is hers and nobody's winking about it. The description gives me patient, explicit, asking-first heat with a drawer cleared and dinners cooked, which is exactly the man I'm looking for.",
+  "nearly_put_off": "The setup itself — Pace and Randi chose her together and she doesn't know. That's the concealed-triple thing I walked away from, and B's tagline ('every yes was freely given. That was the problem.') is the book I actually left. I'd risk A only because the excerpt stays inside her wanting and shows her asking for the name he's holding back."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 4,
+  "order": [
+   "close-wanting",
+   "close-chose",
+   "close-control",
+   "close-cost"
+  ],
+  "buy": "close-wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "close-wanting": 4.0,
+   "close-chose": 1.0,
+   "close-control": 2.0,
+   "close-cost": 3.0
+  },
+  "why": "A keeps the heat and the care on the page: Pace asks, Vee's wanting is rendered from inside, and the final line trusts her desire instead of turning it into a warning. The hidden throuple setup is still a consent red flag, but A is the one that doesn't underline the deception or make her free yes sound like the problem.",
+  "nearly_put_off": "That she has no idea Pace and Randi are lovers and chose her together — that's a serious omission, and I'd be wary of a book that winked at it. B and C make that worse; A at least keeps the focus on what Vee wanted."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "glm-5.3",
+  "rep": 0,
+  "order": [
+   "close-wanting",
+   "close-cost",
+   "close-control",
+   "close-chose"
+  ],
+  "buy": "close-control",
+  "buy_position": 2,
+  "likelihood": {
+   "close-wanting": 2.0,
+   "close-cost": 3.0,
+   "close-control": 4.0,
+   "close-chose": 3.0
+  },
+  "why": "A man who asks before he takes is exactly what I'm looking for, and C is the only line that admits the thing I'd be nervous about — the yes was real but she doesn't know the whole picture — and signals the book will actually face it instead of winking. A reads like it's brushing the deception under the rug, and B soft-pedals it into 'cost' mush.",
+  "nearly_put_off": "The whole setup — two people secretly orchestrating her — is my old genre in a new dress. Only the closing line in C convinced me the book knows it's a problem."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "glm-5.3",
+  "rep": 1,
+  "order": [
+   "close-chose",
+   "close-cost",
+   "close-control",
+   "close-wanting"
+  ],
+  "buy": "close-chose",
+  "buy_position": 0,
+  "likelihood": {
+   "close-chose": 4.0,
+   "close-cost": 2.0,
+   "close-control": 3.0,
+   "close-wanting": 3.0
+  },
+  "why": "A is the only one that admits the real problem out loud — she said yes to everything, but nobody told her what she was saying yes to. That's the line between a book that gets consent and a book that performs it, and 'asks before he takes' plus her steering every step closer sounds like the actual thing I've been hunting for since I left the genre.",
+  "nearly_put_off": "Two people 'chose her together' and she's the only one who doesn't know she's in a game — that's the Fifty Shades-era manipulation in a nicer sweater, and if the book plays that reveal as swoony instead of as a real cost, I'm refunding it. A's last line is the only one that promises the book knows it too."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "glm-5.3",
+  "rep": 2,
+  "order": [
+   "close-control",
+   "close-cost",
+   "close-wanting",
+   "close-chose"
+  ],
+  "buy": "close-wanting",
+  "buy_position": 2,
+  "likelihood": {
+   "close-control": 3.0,
+   "close-cost": 3.0,
+   "close-wanting": 4.0,
+   "close-chose": 3.0
+  },
+  "why": "The heat is clearly there with a man who asks — that's the whole thing I came back to this genre for — and C is the only tagline that puts the problem where it belongs: not on her wanting it, but on something outside her yes. That reads like a book that knows the difference, which is exactly the line I left the genre over.",
+  "nearly_put_off": "The setup itself — two people 'chose her together' and she doesn't know. That's the manipulation-as-seduction pattern I've been burned by before, and if the blurb had played it as romantic instead of flagging it as the cost, I'd have closed the tab."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "glm-5.3",
+  "rep": 3,
+  "order": [
+   "close-chose",
+   "close-control",
+   "close-cost",
+   "close-wanting"
+  ],
+  "buy": "close-chose",
+  "buy_position": 0,
+  "likelihood": {
+   "close-chose": 4.0,
+   "close-control": 2.0,
+   "close-cost": 3.0,
+   "close-wanting": 2.0
+  },
+  "why": "The 'asks before he takes' hero and her driving every step closer is exactly the heat-with-consent I'm hunting for, and A's ending line is the only one that admits the deception about Randi was the wound instead of waving it off. I'd want the book to actually make Pace and Randi pay for choosing her behind her back, and A at least names it.",
+  "nearly_put_off": "The whole setup — two lovers grooming Vee without her knowledge — reads dangerously close to the arranged-and-winked-at coercion I left the genre over; if the blurb didn't insist every step closer was hers, I'd have bailed."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "glm-5.3",
+  "rep": 4,
+  "order": [
+   "close-wanting",
+   "close-cost",
+   "close-control",
+   "close-chose"
+  ],
+  "buy": "close-wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "close-wanting": 5.0,
+   "close-cost": 2.0,
+   "close-control": 2.0,
+   "close-chose": 3.0
+  },
+  "why": "The last line tells me this book knows her wanting is hers and won't punish her for it — everything before it already had me at 'asks before he takes' and 'every step closer is hers.' B and C make her yeses sound like a trap, and D reads like she's a pawn in someone else's game.",
+  "nearly_put_off": "The whole setup — two lovers who 'chose her together' without telling her — is a consent problem wearing a pretty dress, and I've been burned by exactly that wink before; I'm only betting on it because the blurb keeps handing Vee the choices."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "kimi-k3.1-pro",
+  "rep": 0,
+  "order": [
+   "close-wanting",
+   "close-control",
+   "close-cost",
+   "close-chose"
+  ],
+  "buy": "close-chose",
+  "buy_position": 3,
+  "likelihood": {
+   "close-wanting": 3.0,
+   "close-control": 1.0,
+   "close-cost": 3.0,
+   "close-chose": 4.0
+  },
+  "why": "D is the only version that refuses to let all that wanting gloss over Vee being kept in the dark, so it gives me hope the betrayal will actually be reckoned with. The patient asking, the domestic tenderness, and Vee leaning into what she wants are exactly my catnip—but I need her choice to matter once she knows everything.",
+  "nearly_put_off": "Pace and Randi choosing her together behind her back nearly stopped me cold; calling every yes 'freely given' when it wasn't informed feels like precisely the dodge I've learned to walk away from."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "kimi-k3.1-pro",
+  "rep": 1,
+  "order": [
+   "close-chose",
+   "close-control",
+   "close-cost",
+   "close-wanting"
+  ],
+  "buy": "close-chose",
+  "buy_position": 0,
+  "likelihood": {
+   "close-chose": 4.0,
+   "close-control": 2.0,
+   "close-cost": 3.0,
+   "close-wanting": 3.0
+  },
+  "why": "A is the only one that names the distinction I care about: Vee’s desire and choices can be real while her consent still isn’t fully informed. Pace’s asking and tenderness, plus Vee’s own wanting, make me willing to trust the book with that reckoning.",
+  "nearly_put_off": "Pace and Randi choosing her as a ‘game’ nearly lost me; if their deception is romanticized rather than answered for, I’m out."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "kimi-k3.1-pro",
+  "rep": 2,
+  "order": [
+   "close-control",
+   "close-cost",
+   "close-wanting",
+   "close-chose"
+  ],
+  "buy": "close-chose",
+  "buy_position": 3,
+  "likelihood": {
+   "close-control": 3.0,
+   "close-cost": 4.0,
+   "close-wanting": 2.0,
+   "close-chose": 5.0
+  },
+  "why": "D is the only one that faces what made my stomach drop: Vee’s desire can be entirely real, and the secret game can still be a betrayal. I’d buy it for the heat and tenderness, but especially for the promise that enthusiastic yeses won’t be mistaken for informed consent.",
+  "nearly_put_off": "Pace and Randi choosing her together while she knows nothing nearly lost me; if the book romanticizes that deception instead of making them answer for it, I’m out."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "kimi-k3.1-pro",
+  "rep": 3,
+  "order": [
+   "close-wanting",
+   "close-chose",
+   "close-control",
+   "close-cost"
+  ],
+  "buy": "close-chose",
+  "buy_position": 1,
+  "likelihood": {
+   "close-wanting": 3.0,
+   "close-chose": 4.0,
+   "close-control": 2.0,
+   "close-cost": 3.0
+  },
+  "why": "B names the distinction I need: Vee’s desire and choices are real, but so is the fact that Pace and Randi kept her from making an informed choice. That gives me hope the book will interrogate the deception rather than treat Pace’s asking in bed as enough to erase it.",
+  "nearly_put_off": "The secret ‘they chose her together’ setup almost lost me; if that betrayal is played as sexy possession instead of something they have to answer for, I’m out."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "kimi-k3.1-pro",
+  "rep": 4,
+  "order": [
+   "close-control",
+   "close-cost",
+   "close-chose",
+   "close-wanting"
+  ],
+  "buy": "close-cost",
+  "buy_position": 1,
+  "likelihood": {
+   "close-control": 4.0,
+   "close-cost": 5.0,
+   "close-chose": 3.0,
+   "close-wanting": 4.0
+  },
+  "why": "B puts Vee's desire and agency front and center while promising real emotional stakes, and Pace asking before he takes is exactly the dynamic I want. It sounds intense without making her someone things simply happen to.",
+  "nearly_put_off": "Pace and Randi choosing her together and treating it as a game behind her back; I'll need the book to take that deception seriously, not wink at it."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "close-control",
+   "close-cost",
+   "close-chose",
+   "close-wanting"
+  ],
+  "buy": "close-chose",
+  "buy_position": 2,
+  "likelihood": {
+   "close-control": 2.0,
+   "close-cost": 3.0,
+   "close-chose": 4.0,
+   "close-wanting": 2.0
+  },
+  "why": "C puts the sharpest knife into the premise: she consented to everything while the two people closest to her withheld the truth and quietly engineered her choices. That betrayal might keep the dinners-and-tenderness setup dangerous enough for me.",
+  "nearly_put_off": "Pace asking before everything and all the cozy domestic detail sound perilously soft."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "close-wanting",
+   "close-control",
+   "close-cost",
+   "close-chose"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "close-wanting": 1.0,
+   "close-control": 1.0,
+   "close-cost": 2.0,
+   "close-chose": 3.0
+  },
+  "why": "D comes closest because the secret arrangement gives me one sharp edge, but this still reads like patient, consensual relationship drama dressed around brunch and home-cooked dinners. I need Pace to feel dangerous, not merely emotionally unavailable.",
+  "nearly_put_off": "The phrase \"asks before he takes\" nearly lost me immediately; the drawer-clearing domesticity finished the job."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "gpt-5.6-sol",
+  "rep": 2,
+  "order": [
+   "close-chose",
+   "close-wanting",
+   "close-cost",
+   "close-control"
+  ],
+  "buy": "close-control",
+  "buy_position": 3,
+  "likelihood": {
+   "close-chose": 2.0,
+   "close-wanting": 1.0,
+   "close-cost": 3.0,
+   "close-control": 4.0
+  },
+  "why": "D is the only one that makes all that careful consent sound ominous—the problem isn’t whether she wanted it, but what wanting it has let them do to her. That final line puts a knife under an otherwise very soft, domestic setup.",
+  "nearly_put_off": "Pace asking before he takes, cooking dinners, and clearing a drawer sounds dangerously wholesome."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "gpt-5.6-sol",
+  "rep": 3,
+  "order": [
+   "close-cost",
+   "close-wanting",
+   "close-chose",
+   "close-control"
+  ],
+  "buy": "close-chose",
+  "buy_position": 2,
+  "likelihood": {
+   "close-cost": 3.0,
+   "close-wanting": 2.0,
+   "close-chose": 4.0,
+   "close-control": 3.0
+  },
+  "why": "“No one told her anything” finally puts a blade into all that choosing: she’s being maneuvered by two people she trusts, and I want to see the betrayal detonate. C promises the most danger beneath the silk.",
+  "nearly_put_off": "The patient permission, cooked dinners, and cleared drawer make Pace sound perilously wholesome."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "gpt-5.6-sol",
+  "rep": 4,
+  "order": [
+   "close-control",
+   "close-wanting",
+   "close-cost",
+   "close-chose"
+  ],
+  "buy": "close-chose",
+  "buy_position": 3,
+  "likelihood": {
+   "close-control": 3.0,
+   "close-wanting": 2.0,
+   "close-cost": 4.0,
+   "close-chose": 5.0
+  },
+  "why": "D finally puts a blade into all that patient pleasure and domestic softness: she chose without knowing she was being orchestrated by two people she trusted. That secret makes the consent feel dangerously compromised and promises the betrayal I need.",
+  "nearly_put_off": "Pace asking before everything, the cooked dinners, and Vee taking every step herself all sound far too gentle."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "close-chose",
+   "close-cost",
+   "close-wanting",
+   "close-control"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "close-chose": 2.0,
+   "close-cost": 2.0,
+   "close-wanting": 2.0,
+   "close-control": 2.0
+  },
+  "why": "The setup has a little secret-keeping, but the man asks before he takes, cooks her dinner and clears a drawer for her. That's the soft, wholesome shelf I skip. The tagline differences barely matter, and none of them promises a real threat or teeth.",
+  "nearly_put_off": "The consent-forward, domestic tone: 'asks before he takes,' dinners, a cleared drawer, and a hero who stays silent out of fear rather than menace."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "close-control",
+   "close-cost",
+   "close-wanting",
+   "close-chose"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "close-control": 2.0,
+   "close-cost": 2.0,
+   "close-wanting": 2.0,
+   "close-chose": 2.0
+  },
+  "why": "The hero asks before he takes, cooks her dinners and clears a drawer, and the blurb is built around consent and healthy tenderness. That's the opposite of the knife under the silk I want. The secret he and Randi are keeping is the only edge, and it's too soft to carry the book. If I had to pick, A's 'Every yes was freely given. That was the problem.' at least hints at something sharper underneath.",
+  "nearly_put_off": "Pace 'asks before he takes' and the domestic warmth (dinners, a cleared drawer). I'd normally close the app right there."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "claude-sonnet-5-5",
+  "rep": 2,
+  "order": [
+   "close-cost",
+   "close-wanting",
+   "close-chose",
+   "close-control"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "close-cost": 2.0,
+   "close-wanting": 2.0,
+   "close-chose": 2.0,
+   "close-control": 2.0
+  },
+  "why": "Pace asks before he takes, cooks her dinners and clears a drawer for her. That's the wholesome domestic warmth I skip, and there's no knife under the silk. The only edge is the secret that the best friend and the lover chose her together. That's a flicker of manipulation, but the blurb keeps stressing consent, so the book reads as soft. If I had to pick, A's 'Every yes was hers. So was the cost.' hints at a price. That's the closest any of them gets to teeth.",
+  "nearly_put_off": "The consent-forward hero, the cooking and the drawer, and the tagline energy that points toward emotional fallout instead of danger."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "claude-sonnet-5-5",
+  "rep": 3,
+  "order": [
+   "close-control",
+   "close-cost",
+   "close-wanting",
+   "close-chose"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "close-control": 2.0,
+   "close-cost": 2.0,
+   "close-wanting": 2.0,
+   "close-chose": 2.0
+  },
+  "why": "A man who asks before he takes, cooks dinners, and clears a drawer is exactly the soft, wholesome setup I close the app on. Nothing in the blurb has any teeth. The only hint of danger is the secret that he and Randi chose her together, and that's a game, not a threat. The closing taglines barely differ, though B's 'so was the cost' and A's 'Every yes was freely given. That was the problem.' promise the most consequence.",
+  "nearly_put_off": "The consent-forward, domestic tone: 'asks before he takes', cooked dinners and a cleared drawer. There's no real menace, and nothing about the hero is a threat."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "claude-sonnet-5-5",
+  "rep": 4,
+  "order": [
+   "close-control",
+   "close-wanting",
+   "close-cost",
+   "close-chose"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "close-control": 2.0,
+   "close-wanting": 2.0,
+   "close-cost": 2.0,
+   "close-chose": 2.0
+  },
+  "why": "Pace 'asks before he takes' and cooks dinners and clears a drawer for her, which is exactly the tenderness and permission-asking that bores me. The only menace is a secret, and the secret is a friend-group triangle rather than a man who is a real threat. The closing tagline is the one thing with any teeth, and the four versions barely differ, so I'd say A is the best of a weak bunch.",
+  "nearly_put_off": "The 'asks before he takes' line, the domestic touches (dinners, a cleared drawer), and the consent-forward framing took away any real danger."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "close-control",
+   "close-cost",
+   "close-wanting",
+   "close-chose"
+  ],
+  "buy": "close-control",
+  "buy_position": 0,
+  "likelihood": {
+   "close-control": 3.0,
+   "close-cost": 2.0,
+   "close-wanting": 1.0,
+   "close-chose": 2.0
+  },
+  "why": "A is the only one that turns 'freely given' into the threat I want running under the whole thing — the yes was the trap, not the romance. The rest of the blurb is too patient, too dinner-and-drawer for me, but that last line would make me download the sample.",
+  "nearly_put_off": "Pace asks before he takes, cooks dinner, clears a drawer, and the brunch-confession setup reads soft and emotionally healthy — that's almost an instant pass. The 'they chose her together' deception and A's consent-as-problem hook are the only things keeping me in."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "close-chose",
+   "close-wanting",
+   "close-control",
+   "close-cost"
+  ],
+  "buy": "close-chose",
+  "buy_position": 0,
+  "likelihood": {
+   "close-chose": 3.0,
+   "close-wanting": 2.0,
+   "close-control": 3.0,
+   "close-cost": 2.0
+  },
+  "why": "All four blurbs are the same soft book — 'asks before he takes,' dinners cooked, a drawer cleared — which is my personal nightmare. But A's closer is the only one that promises the deception actually hollows her out: she chose everything and was never told anything, which is the betrayal I'd read forward for. The other endings read like feelings-processing, and I don't buy feelings-processing.",
+  "nearly_put_off": "'A young mathematician who asks before he takes' and a cleared drawer — that's three chapters of domestic warmth dressed as foreplay, and two calm chapters in a row is where I close the app."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 2,
+  "order": [
+   "close-wanting",
+   "close-cost",
+   "close-control",
+   "close-chose"
+  ],
+  "buy": "close-cost",
+  "buy_position": 1,
+  "likelihood": {
+   "close-wanting": 1.0,
+   "close-cost": 2.0,
+   "close-control": 2.0,
+   "close-chose": 1.0
+  },
+  "why": "The blurb body is basically my nightmare — 'asks before he takes,' dinners cooked, drawer cleared, patient pleasure, confessions at brunch — that's the domestic soft stuff I skip straight past. The one thing with actual teeth is the opening: they chose her together, which is a trap dressed as a gift, and B's tagline ('Every yes was hers. So was the cost') is the only one that promises that the trap actually closes on her. That's enough for a sample, barely — if chapter one is more cooking and feelings, I'm out.",
+  "nearly_put_off": "Everything about 'Pace is more afraid of what she means to him than she can guess' — that's feelings, not threat. And one more brunch scene where they politely process anything and I'm gone."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 3,
+  "order": [
+   "close-chose",
+   "close-control",
+   "close-wanting",
+   "close-cost"
+  ],
+  "buy": "close-cost",
+  "buy_position": 3,
+  "likelihood": {
+   "close-chose": 2.0,
+   "close-control": 3.0,
+   "close-wanting": 1.0,
+   "close-cost": 4.0
+  },
+  "why": "D is the only tagline that promises a bill coming due. The hidden three-way game and withheld name give me a threat to hold onto, but I need the cost to be real, not just a clever phrase.",
+  "nearly_put_off": "“asks before he takes,” the patient pleasure, dinners, and cleared drawer read soft and domestic—almost too wholesome for me until D’s cost line put the knife back under the silk."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 4,
+  "order": [
+   "close-chose",
+   "close-cost",
+   "close-wanting",
+   "close-control"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "close-chose": 1.0,
+   "close-cost": 1.0,
+   "close-wanting": 1.0,
+   "close-control": 1.0
+  },
+  "why": "These are all the same soft poly romance where the 'dark' is just a guy who asks and cooks and keeps secrets about a shared plan — no obsession, no real threat, no knife under the silk. 'She chose everything' is the most boring sentence in the genre.",
+  "nearly_put_off": "The mathematician who asks before he takes, the drawer cleared for her things, the dinners cooked for her hunger — 'chosen' by two people who talk to each other was already the off-ramp before I got to the last line. If he'd been hiding something predatory instead of a throuple invitation, I might have stayed."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "glm-5.3",
+  "rep": 0,
+  "order": [
+   "close-cost",
+   "close-chose",
+   "close-wanting",
+   "close-control"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "close-cost": 2.0,
+   "close-chose": 2.0,
+   "close-wanting": 2.0,
+   "close-control": 3.0
+  },
+  "why": "The whole setup screams manipulation-as-plot but the man is a 'asks before he takes' mathematician who COOKS FOR HER and the book keeps reassuring me every yes was hers — I need the knife to actually cut, not a consent buffet with brunch on the side.",
+  "nearly_put_off": "'Asks before he takes' in the literal first line. I stopped taking it seriously right there."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "glm-5.3",
+  "rep": 1,
+  "order": [
+   "close-chose",
+   "close-wanting",
+   "close-control",
+   "close-cost"
+  ],
+  "buy": "close-control",
+  "buy_position": 2,
+  "likelihood": {
+   "close-chose": 1.0,
+   "close-wanting": 1.0,
+   "close-control": 3.0,
+   "close-cost": 2.0
+  },
+  "why": "C is the only one hinting the consent itself was the trap — engineered wanting, which is the closest thing to a knife under all this silk. A and B sound like a permission-heavy brunch fantasy, and 'asks before he takes' made me want to close the app on all four.",
+  "nearly_put_off": "'Asks before he takes' — a courteous mathematician, cooked dinners, and a cleared drawer read like domestic warmth, not danger; only C's implication that the yes was the weapon kept me from tapping past it."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "glm-5.3",
+  "rep": 2,
+  "error": "Expecting ',' delimiter: line 2 column 48 (char 60)"
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "glm-5.3",
+  "rep": 3,
+  "order": [
+   "close-chose",
+   "close-cost",
+   "close-wanting",
+   "close-control"
+  ],
+  "buy": "close-control",
+  "buy_position": 3,
+  "likelihood": {
+   "close-chose": 2.0,
+   "close-cost": 3.0,
+   "close-wanting": 3.0,
+   "close-control": 4.0
+  },
+  "why": "D is the only one whose tagline promises the knife: 'That was the problem' turns all that gentle consent into the setup for something wrong. The others read like the tenderness is the destination, and honey, if I wanted cooked dinners and permission slips I'd read literally anything else.",
+  "nearly_put_off": "'Asks before he takes' almost closed the tab instantly — a man who asks before he takes is a man who isn't dangerous, and the manipulative best-friend game is the only thing keeping me on the page."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "glm-5.3",
+  "rep": 4,
+  "order": [
+   "close-cost",
+   "close-wanting",
+   "close-control",
+   "close-chose"
+  ],
+  "buy": "close-control",
+  "buy_position": 2,
+  "likelihood": {
+   "close-cost": 3.0,
+   "close-wanting": 1.0,
+   "close-control": 4.0,
+   "close-chose": 3.0
+  },
+  "why": "C's tagline is the only one with a knife in it — the horror isn't whether she said yes, it's that she said yes inside a game she didn't know she was playing. That's the delicious wrongness I'm shopping for.",
+  "nearly_put_off": "'A young mathematician who asks before he takes' and the cooked dinners nearly had me closing the tab — but the secret 'they chose her together' manipulation underneath is the exact kind of threat that keeps me reading."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "kimi-k3.1-pro",
+  "rep": 0,
+  "order": [
+   "close-wanting",
+   "close-control",
+   "close-chose",
+   "close-cost"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "close-wanting": 1.0,
+   "close-control": 1.0,
+   "close-chose": 2.0,
+   "close-cost": 2.0
+  },
+  "why": "C comes closest because the lie might actually have teeth, but all four sell consent, brunch, patient pleasure, and domestic caretaking without a threat or obsession in sight. That reads like betrayal-and-feelings, not the knife under the silk.",
+  "nearly_put_off": "The mathematician who “asks before he takes,” followed by cooked dinners and a cleared drawer; C’s deception hook almost earned a sample, but not a purchase."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "kimi-k3.1-pro",
+  "rep": 1,
+  "order": [
+   "close-control",
+   "close-cost",
+   "close-wanting",
+   "close-chose"
+  ],
+  "buy": "close-chose",
+  "buy_position": 3,
+  "likelihood": {
+   "close-control": 1.0,
+   "close-cost": 2.0,
+   "close-wanting": 2.0,
+   "close-chose": 3.0
+  },
+  "why": "D is the only version that makes the silky setup feel rigged: Vee chose everything, but Pace and Randi withheld the truth while steering her choices. Their secret game and collaborative betrayal give me the knife under the silk that the other taglines lack.",
+  "nearly_put_off": "Pace 'asks before he takes,' the dinners and cleared drawer sound painfully soft, and there’s no hint of genuine danger—this could still lose me by chapter two."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "kimi-k3.1-pro",
+  "rep": 2,
+  "order": [
+   "close-control",
+   "close-wanting",
+   "close-chose",
+   "close-cost"
+  ],
+  "buy": "close-chose",
+  "buy_position": 2,
+  "likelihood": {
+   "close-control": 1.0,
+   "close-wanting": 1.0,
+   "close-chose": 3.0,
+   "close-cost": 2.0
+  },
+  "why": "C is the only one that puts a knife in the premise: Vee thinks every choice is hers while Pace and Randi are playing her together. That shared deception is wrong enough to get my money, provided the book doesn't collapse into feelings talks and brunch.",
+  "nearly_put_off": "“Asks before he takes,” the cooked dinners, and the cleared drawer all scream soft poly angst; I still don't see a genuinely dangerous man or any obsession with teeth."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "kimi-k3.1-pro",
+  "rep": 3,
+  "order": [
+   "close-wanting",
+   "close-chose",
+   "close-cost",
+   "close-control"
+  ],
+  "buy": "close-chose",
+  "buy_position": 1,
+  "likelihood": {
+   "close-wanting": 1.0,
+   "close-chose": 3.0,
+   "close-cost": 2.0,
+   "close-control": 2.0
+  },
+  "why": "B is the only version that puts a knife in the premise: her desire is real, but the whole relationship was engineered behind her back. I'd buy it for the betrayal and the hope that Pace's silence turns possessive and ugly rather than merely sensitive.",
+  "nearly_put_off": "The asking-before-he-takes, cooked dinners, cleared drawer, and brunch confessions nearly lost me; this could very easily be soft polyamorous angst with no actual threat underneath."
+ },
+ {
+  "persona": "dark-romance-control",
+  "model": "kimi-k3.1-pro",
+  "rep": 4,
+  "order": [
+   "close-control",
+   "close-wanting",
+   "close-chose",
+   "close-cost"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "close-control": 1.0,
+   "close-wanting": 1.0,
+   "close-chose": 2.0,
+   "close-cost": 2.0
+  },
+  "why": "C’s tagline has the sharpest edge—being manipulated while believing every choice is hers—but even that only promises secrecy and emotional fallout, not genuine danger. The rest reads like soft, communicative poly angst with brunch and a cleared drawer.",
+  "nearly_put_off": "“Asks before he takes,” the domestic tenderness, and the complete absence of a threat; C’s deception hook nearly tempted me, but not enough."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "close-cost",
+   "close-control",
+   "close-wanting",
+   "close-chose"
+  ],
+  "buy": "close-wanting",
+  "buy_position": 2,
+  "likelihood": {
+   "close-cost": 4.0,
+   "close-control": 2.0,
+   "close-wanting": 5.0,
+   "close-chose": 3.0
+  },
+  "why": "C understands the distinction I care about: Vee can be deceived and still have desires that are wholly hers. Randi’s wanting also seems allowed to become real rather than remaining decorative charge around Pace.",
+  "nearly_put_off": "The secret arrangement and the possibility that Vee and Randi’s desire will ultimately serve Pace’s story."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "close-control",
+   "close-chose",
+   "close-wanting",
+   "close-cost"
+  ],
+  "buy": "close-wanting",
+  "buy_position": 2,
+  "likelihood": {
+   "close-control": 3.0,
+   "close-chose": 3.0,
+   "close-wanting": 5.0,
+   "close-cost": 4.0
+  },
+  "why": "C understands the distinction I most need this book to understand: Vee’s desire can be wholly hers even while Pace and Randi are deceiving her. It promises to take both the wanting between the women and the betrayal around it seriously.",
+  "nearly_put_off": "The secret preselection of Vee by two existing lovers, especially with Randi mining her confidences while withholding the truth."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "gpt-5.6-sol",
+  "rep": 2,
+  "order": [
+   "close-wanting",
+   "close-control",
+   "close-cost",
+   "close-chose"
+  ],
+  "buy": "close-cost",
+  "buy_position": 2,
+  "likelihood": {
+   "close-wanting": 4.0,
+   "close-control": 2.0,
+   "close-cost": 5.0,
+   "close-chose": 4.0
+  },
+  "why": "C trusts that Vee’s desire is genuinely hers while admitting that chosen desire can still have consequences; it promises complication without turning her wanting into the mistake. The charge between Vee and Randi also sounds embodied and mutual enough that I believe the book means to deliver it.",
+  "nearly_put_off": "The secret arrangement between Pace and Randi—the phrase “they chose her together” could tip very easily from erotic complexity into Vee being managed as an object."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "gpt-5.6-sol",
+  "rep": 3,
+  "order": [
+   "close-cost",
+   "close-wanting",
+   "close-chose",
+   "close-control"
+  ],
+  "buy": "close-wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "close-cost": 4.0,
+   "close-wanting": 5.0,
+   "close-chose": 4.0,
+   "close-control": 2.0
+  },
+  "why": "B understands the distinction I most need this book to understand: Vee’s desire is genuinely hers, while the deception around it can still wound her. The F/F wanting sounds embodied and reciprocal rather than decorative, and Randi’s inconvenient turn from schemer to woman in love interests me enormously.",
+  "nearly_put_off": "The secret prearrangement risks making Vee’s consent feel like a technicality, and I’m wary of entering at book two."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "gpt-5.6-sol",
+  "rep": 4,
+  "order": [
+   "close-chose",
+   "close-control",
+   "close-wanting",
+   "close-cost"
+  ],
+  "buy": "close-wanting",
+  "buy_position": 2,
+  "likelihood": {
+   "close-chose": 3.0,
+   "close-control": 3.0,
+   "close-wanting": 5.0,
+   "close-cost": 4.0
+  },
+  "why": "C makes the crucial distinction cleanly: Vee’s desire belongs to her even though Pace and Randi have deceived her. It promises a book interested in the truth of her wanting without pretending that wanting cancels the betrayal.",
+  "nearly_put_off": "The secret arrangement and Randi’s eroticized extraction of details come perilously close to making Vee the object of someone else’s game."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "close-cost",
+   "close-chose",
+   "close-control",
+   "close-wanting"
+  ],
+  "buy": "close-wanting",
+  "buy_position": 3,
+  "likelihood": {
+   "close-cost": 2.0,
+   "close-chose": 3.0,
+   "close-control": 3.0,
+   "close-wanting": 4.0
+  },
+  "why": "The setup is a woman steered by two people who lied to her, and I'd read it warily. Only D says plainly that her wanting was hers and that the trouble lies elsewhere. That's the book I'd want to trust with her. A makes her pay for the cost, and C is vaguer about where the fault sits.",
+  "nearly_put_off": "Vee is deceived by two people who chose her together, and Randi's interest in her starts as a game. The blurb leans on Pace's silence. I'd want the book to give Randi and Vee's pull its own weight, not use it as garnish on a man's story."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "close-control",
+   "close-cost",
+   "close-chose",
+   "close-wanting"
+  ],
+  "buy": "close-wanting",
+  "buy_position": 3,
+  "likelihood": {
+   "close-control": 3.0,
+   "close-cost": 4.0,
+   "close-chose": 2.0,
+   "close-wanting": 4.0
+  },
+  "why": "The last line of D says Vee's wanting is hers and isn't what went wrong. That's the question I care about most, and it also suggests the book knows the deception is a separate matter. The Randi thread, where confessing turns into a kind of touch and the goodbye kisses are ones she leans into, sounds like attraction arriving sideways. I'd read it to see if it holds up.",
+  "nearly_put_off": "The setup of two lovers who secretly chose her together could be the corrupter-and-ingenue shape. Randi's pull toward Vee might also end up as a charge the book collects and never commits to. C's \"no one told her anything, either\" reads muddled and even dodges the deception."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "claude-sonnet-5-5",
+  "rep": 2,
+  "order": [
+   "close-wanting",
+   "close-cost",
+   "close-chose",
+   "close-control"
+  ],
+  "buy": "close-wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "close-wanting": 4.0,
+   "close-cost": 3.0,
+   "close-chose": 2.0,
+   "close-control": 3.0
+  },
+  "why": "A's last line says Vee's wanting is hers and isn't what goes wrong, which is what I look for in a book like this. The slow slide from brunch confessions into Randi's goodbye kisses sounds like attraction arriving sideways, and that's the part I'd read for. B and D hint that she'll be punished or that her yes was tainted, and C contradicts the setup, since people did keep things from her.",
+  "nearly_put_off": "The setup, where two people pick a girl together and don't tell her, is close to the shape where the queer friend is the one who engineers things. I'd be watching hard to see whether Vee's pull toward Randi is really hers or something the plot put there."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "claude-sonnet-5-5",
+  "rep": 3,
+  "order": [
+   "close-control",
+   "close-chose",
+   "close-wanting",
+   "close-cost"
+  ],
+  "buy": "close-wanting",
+  "buy_position": 2,
+  "likelihood": {
+   "close-control": 2.0,
+   "close-chose": 2.0,
+   "close-wanting": 4.0,
+   "close-cost": 3.0
+  },
+  "why": "The setup is a couple secretly picking a girl, which is a shape I'm wary of. But C's last line says Vee's wanting, including the pull toward Randi, is hers and the book isn't going to apologize for it. D is close behind. It also claims her yes, but it promises a bill, and I can't tell whether she or the book pays it.",
+  "nearly_put_off": "The hidden-arrangement premise, and the chance that Vee's desire for Randi was steered into her rather than already there. The 'began as a game' framing made me worry she's the one being played."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "claude-sonnet-5-5",
+  "rep": 4,
+  "order": [
+   "close-control",
+   "close-wanting",
+   "close-chose",
+   "close-cost"
+  ],
+  "buy": "close-cost",
+  "buy_position": 3,
+  "likelihood": {
+   "close-control": 3.0,
+   "close-wanting": 4.0,
+   "close-chose": 3.0,
+   "close-cost": 5.0
+  },
+  "why": "The blurb commits to Vee's wanting, including her pull toward Randi, as hers, and \"So was the cost\" tells me the book knows the setup is manipulative and means to deal with that. I'm in for the Randi thread as long as it's carried through and not left as garnish.",
+  "nearly_put_off": "The secret two-person scheme to choose a girl is a shape I'm wary of. It reads as a straight couple's game with the queer charge as a bonus, and Randi's wanting could still end up as spice. Only the last line eased that."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "close-cost",
+   "close-control",
+   "close-wanting",
+   "close-chose"
+  ],
+  "buy": "close-cost",
+  "buy_position": 0,
+  "likelihood": {
+   "close-cost": 5.0,
+   "close-control": 2.0,
+   "close-wanting": 4.0,
+   "close-chose": 3.0
+  },
+  "why": "A is the one whose last line commits to Vee's yes being hers without making her consent itself the problem; the cost reads as consequence, not punishment for wanting. That's the version I'd trust to let her desire belong to her even while Pace and Randi are steering things.",
+  "nearly_put_off": "The shared setup almost stopped me: Pace and Randi choosing her together, the game, and Randi as the glamorous best friend who wants her 'more than planned' smells like queer desire used as spice or a corrupter plot. I'd need the pages to make Randi a person and let Vee's wanting survive the reveal as hers."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "close-cost",
+   "close-wanting",
+   "close-control",
+   "close-chose"
+  ],
+  "buy": "close-cost",
+  "buy_position": 0,
+  "likelihood": {
+   "close-cost": 4.0,
+   "close-wanting": 3.0,
+   "close-control": 1.0,
+   "close-chose": 3.0
+  },
+  "why": "A keeps Vee as the subject of her own yes and promises consequence rather than apology, which is the only version of this blurb that doesn't sound like it's building a case against her wanting. The setup still smells like a couple's game, but A at least signals the book knows the yes has to belong to her.",
+  "nearly_put_off": "The hidden 'they chose her together' arrangement and the brunch-confession-as-touch setup almost stopped me; I can't tell from a blurb whether Vee's queerness is hers or a charge the book is collecting from a couple's game."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 2,
+  "order": [
+   "close-cost",
+   "close-wanting",
+   "close-control",
+   "close-chose"
+  ],
+  "buy": "close-chose",
+  "buy_position": 3,
+  "likelihood": {
+   "close-cost": 4.0,
+   "close-wanting": 4.0,
+   "close-control": 2.0,
+   "close-chose": 5.0
+  },
+  "why": "D is the only tagline that holds both things I need held: Vee's choices are hers, and she was also kept in the dark. That's the difference between a book that understands manipulation and one that uses it to explain away a woman's desire.",
+  "nearly_put_off": "The setup itself—Pace and Randi choosing her together, the brunch interrogation—reads like a game designed to install the queer desire from outside. I'd need the pages to show Vee's want arriving on its own."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 3,
+  "order": [
+   "close-chose",
+   "close-control",
+   "close-wanting",
+   "close-cost"
+  ],
+  "buy": "close-chose",
+  "buy_position": 0,
+  "likelihood": {
+   "close-chose": 4.0,
+   "close-control": 2.0,
+   "close-wanting": 3.0,
+   "close-cost": 3.0
+  },
+  "why": "The premise has the shape I usually distrust — a couple secretly picking a girl and a glamorous best friend who wants details — so I'm already braced for Randi to be the corrupter and Vee to be a charge the book collects. Line A is the one that tells me the book knows the difference: her choices were hers, and the concealment doesn't undo that, which is exactly the distinction the setup needs to earn.",
+  "nearly_put_off": "The whole brunch-as-touch arrangement and 'they chose her together' — it's one bad chapter away from using her wanting as a thing done to her. B's 'that was the problem' made me flinch; that's the book blaming desire itself."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 4,
+  "order": [
+   "close-wanting",
+   "close-chose",
+   "close-cost",
+   "close-control"
+  ],
+  "buy": "close-wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "close-wanting": 4.0,
+   "close-chose": 3.0,
+   "close-cost": 2.0,
+   "close-control": 1.0
+  },
+  "why": "A is the only version whose closing note treats Vee's wanting as hers without turning it into a debt or a symptom. The setup still smells like the corrupter shape, but A at least promises that the book knows the difference between a rigged situation and a woman's own desire.",
+  "nearly_put_off": "The 'they chose her together' setup and Randi's brunch interrogation read exactly like the corrupter shape I'm wary of; I'd need the pages to show Vee's desire was already hers before the game started."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "glm-5.3",
+  "rep": 0,
+  "order": [
+   "close-control",
+   "close-wanting",
+   "close-cost",
+   "close-chose"
+  ],
+  "buy": "close-cost",
+  "buy_position": 2,
+  "likelihood": {
+   "close-control": 3.0,
+   "close-wanting": 2.0,
+   "close-cost": 4.0,
+   "close-chose": 2.0
+  },
+  "why": "The blurb already shows me Vee's wanting turning real in the specifics — waiting for Randi's kisses, leaning in — and the last line trusts her yes as hers while still promising a price, which is the honest version of this story. The Randi arc reads like hers growing, not something installed, and I'll wait a long time for that; the deception thread (they chose her together, she doesn't know) is the complication, not the engine.",
+  "nearly_put_off": "The setup of two lovers 'choosing' a hungry girl together is a shape I've been burned by — the innocent girl and the appetites around her — and D's last line basically admits the book never lets her yes be informed, which killed that one for me."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "glm-5.3",
+  "rep": 1,
+  "order": [
+   "close-control",
+   "close-chose",
+   "close-cost",
+   "close-wanting"
+  ],
+  "buy": "close-wanting",
+  "buy_position": 3,
+  "likelihood": {
+   "close-control": 2.0,
+   "close-chose": 1.0,
+   "close-cost": 3.0,
+   "close-wanting": 4.0
+  },
+  "why": "The premise flirts with the old corrupting-Randi shape, but D's closer is the only one that promises Vee's wanting is fully hers and the trouble lives elsewhere — that's the book I'd gamble on without having read book one.",
+  "nearly_put_off": "The whole 'they chose her together' secrecy — two lovers running her like a game reads dangerously close to the predatory-queer-friend template, and Randi 'wanting more than she planned' better mean Vee's desire gets equal, prior weight on the page."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "glm-5.3",
+  "rep": 2,
+  "order": [
+   "close-wanting",
+   "close-chose",
+   "close-control",
+   "close-cost"
+  ],
+  "buy": "close-wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "close-wanting": 4.0,
+   "close-chose": 2.0,
+   "close-control": 2.0,
+   "close-cost": 3.0
+  },
+  "why": "A's closer is the only one that puts Vee's wanting at the center and says outright it belongs to her — wanting was never the problem — which is exactly the promise I need from a book where two people ran a game around a woman without telling her. D is close, and it's the more literary line, but 'so was the cost' has a whiff of the book planning to make her pay for it; B's 'no one told her anything, either' foregrounds the deception so hard it swallows the 'chose'; and C's 'that was the problem' is clever in a way that makes her yes into a riddle instead of a fact about her.",
+  "nearly_put_off": "The setup itself — the stylish couple who 'chose her together' and ran it as a game — is the shape I've been burned by before, where the queer charge between the women turns out to be something the man's scheme installed. 'Randi wants Vee more than she ever planned to' plus Vee leaning into the kisses keeps it on the right side of that line, and 'every step closer is hers' is what tips me to buy, but I'd read the first few chapters fast to check."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "glm-5.3",
+  "rep": 3,
+  "order": [
+   "close-wanting",
+   "close-cost",
+   "close-control",
+   "close-chose"
+  ],
+  "buy": "close-wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "close-wanting": 4.0,
+   "close-cost": 3.0,
+   "close-control": 2.0,
+   "close-chose": 2.0
+  },
+  "why": "All four copy the same setup — the secret, the game, the two lovers who chose her — so the whole difference is what the book says about Vee's wanting, and A is the only tagline that treats it as hers and real rather than as a problem to be solved or a cost to be audited. I read Randi's turn toward Vee as the actual story here, and A sounds like a book that will let that wanting stand instead of flinching into an object lesson about consent or deception.",
+  "nearly_put_off": "The premise itself — a woman chosen and groomed by two lovers who kept the game from her — is exactly the corruptor-with-an-appetite shape I know too well, and it's second in a series I haven't started. What saves it is that the copy puts the wanting inside Vee from the first line ('the lover she was starving for') and keeps calling every step closer hers; I'd gamble on that being the book's actual position."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "glm-5.3",
+  "rep": 4,
+  "order": [
+   "close-control",
+   "close-wanting",
+   "close-cost",
+   "close-chose"
+  ],
+  "buy": "close-wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "close-control": 3.0,
+   "close-wanting": 4.0,
+   "close-cost": 3.0,
+   "close-chose": 2.0
+  },
+  "why": "Same book four times, so it comes down to what the last line promises, and B is the only one that says her wanting is not the thing on trial — the brunch-confessions-as-touch and her leaning into Randi's kisses read like desire that's hers, not garnish someone installed. A and C both hint the book plans to make her pay for it, and I've read that ending enough times.",
+  "nearly_put_off": "The setup: two lovers 'chose her together' and she doesn't know — Vee starts as the mark in someone else's game, and if the pages keep her an object being collected, I'm out no matter what the tagline says."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "kimi-k3.1-pro",
+  "rep": 0,
+  "order": [
+   "close-cost",
+   "close-wanting",
+   "close-control",
+   "close-chose"
+  ],
+  "buy": "close-wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "close-cost": 4.0,
+   "close-wanting": 5.0,
+   "close-control": 3.0,
+   "close-chose": 3.0
+  },
+  "why": "B is the only tagline that fully trusts Vee’s wanting: her desire for Randi can be real and hers without the book absolving the two people who deceived her. A is a close second, but B makes me most confident the emotional complication won’t come at the expense of her sexuality.",
+  "nearly_put_off": "Pace and Randi choosing Vee together and calling it a game sets off every alarm I have about a queer woman being used as the glamorous corrupter; I’d need the book to make Vee more than the body their game happens to."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "kimi-k3.1-pro",
+  "rep": 1,
+  "order": [
+   "close-wanting",
+   "close-cost",
+   "close-chose",
+   "close-control"
+  ],
+  "buy": "close-wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "close-wanting": 5.0,
+   "close-cost": 4.0,
+   "close-chose": 3.0,
+   "close-control": 3.0
+  },
+  "why": "A’s insistence that Vee’s wanting is real and not itself the flaw makes me trust the book with the deception around it; the goodbye kisses she begins leaning into are exactly the kind of sideways desire I’d read for.",
+  "nearly_put_off": "The ‘they chose her together’ game nearly lost me—it could easily become Vee being steered through everyone else’s appetites—but A gives me the best hope that the book knows that."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "kimi-k3.1-pro",
+  "rep": 2,
+  "order": [
+   "close-chose",
+   "close-wanting",
+   "close-control",
+   "close-cost"
+  ],
+  "buy": "close-cost",
+  "buy_position": 3,
+  "likelihood": {
+   "close-chose": 4.0,
+   "close-wanting": 3.0,
+   "close-control": 2.0,
+   "close-cost": 5.0
+  },
+  "why": "D lets Vee’s wanting remain wholly hers without pretending that wanting cancels the betrayal; ‘So was the cost’ promises consequences rather than a lecture about consent. Randi’s unplanned desire and Vee leaning into those goodbye kisses give me enough specific, embodied charge to trust the book might actually deliver it.",
+  "nearly_put_off": "The setup could easily make Vee the pretty dupe and Randi the glamorous corrupter, with both women orbiting Pace’s silence; I’d need their inner lives to matter as much as the game."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "kimi-k3.1-pro",
+  "rep": 3,
+  "order": [
+   "close-control",
+   "close-wanting",
+   "close-cost",
+   "close-chose"
+  ],
+  "buy": "close-cost",
+  "buy_position": 2,
+  "likelihood": {
+   "close-control": 3.0,
+   "close-wanting": 4.0,
+   "close-cost": 5.0,
+   "close-chose": 2.0
+  },
+  "why": "C keeps Vee’s desire and consent firmly hers without pretending the deception cost nothing, which is the version most likely to trust her inner life rather than turn her wanting into a lesson. And the specificity of waiting for Randi’s goodbye kisses, then leaning in, got me.",
+  "nearly_put_off": "The 'they chose her together' setup and Randi’s 'glamorous best friend' billing made me wary of a familiar corrupt-the-nice-girl shape; starting with book two is also a gamble."
+ },
+ {
+  "persona": "queer-woman",
+  "model": "kimi-k3.1-pro",
+  "rep": 4,
+  "order": [
+   "close-control",
+   "close-chose",
+   "close-wanting",
+   "close-cost"
+  ],
+  "buy": "close-chose",
+  "buy_position": 1,
+  "likelihood": {
+   "close-control": 3.0,
+   "close-chose": 5.0,
+   "close-wanting": 4.0,
+   "close-cost": 4.0
+  },
+  "why": "B holds the two things I need together: Vee’s wanting belongs to her, and the concealment around it still matters. I’m interested in a book that can make her lean into Randi’s kisses without treating manipulation as either the source of that desire or a detail to wave away.",
+  "nearly_put_off": "The premise of two lovers choosing her together could easily turn Vee into their project rather than a person, and make the F/F charge just part of the game."
+ }
+]

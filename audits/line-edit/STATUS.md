@@ -4,6 +4,12 @@ States: pending → edited → reviewed. Reports at `audits/line-edit/<slug>.md`
 Echo rulings ledger: `audits/line-edit/echo-rulings.md` (Stage 0 gate — rule
 the echo shortlist with the author before per-chapter editing starts).
 
+## OUTSTANDING — era-2 capture laps and inventories (opened 2026-12-18, not started)
+
+Eight ALMOST-STOPPED catches from the era-2 persona reads (reflection second laps,
+inventories), each needing a praise tally before any cut. Worklist:
+`audits/line-edit/capture-era2-laps.md`.
+
 ## OUTSTANDING — within-chapter echo pass (opened 2026-09-14, not started)
 
 **Every chapter below reads `reviewed`, but only on one axis.** Stage 0's

@@ -77,3 +77,7 @@ True line-edit pass (`audits/line-edit/old-acquaintances.md`), enriched with the
 ## The ch47 replay (author 2026-12-14)
 
 `:35` cut: "She went back through the last night — the fight, if it was a fight, her mother's question in her own mouth by then, *what am I to you?* … not a word across the whole break." Readers (sonnet cold and capture, almost-stop "the same name-loop I've had for six chapters"; kimi cold) heard it as a replay of {{Believe Me}}. The three "Maybe" sentences keep the designed result: she can't settle where she stands with him (`meta-note-old-acquaintances.md:72`). Praise check clean. `:25` (waiting on Randi's reply) left standing.
+
+## "a stripper's" (author 2026-12-18)
+
+**Left standing — designed.** `:39` "a fashion model's body where Vee's was a stripper's." The word is Vee's internalized shame, the cutting voice turned on her own body, and it is meant to be ugly (author 2026-12-18). Five era-2 capture gates at ch51 name it (deepseek: both graduates, `hetero-man`, `fsog-refugee-buyer`; sol: `romance-graduate-straight`), one a near-quit ("not the prose, the word"); that flinch is the device landing, not a defect. Do not soften or re-flag on reader discomfort alone.

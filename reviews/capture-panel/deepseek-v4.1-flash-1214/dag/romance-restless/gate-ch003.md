@@ -1,0 +1,40 @@
+*capture-dag-v3-grounded · gate ch003 · deepseek-v4.1-flash-1214 · romance-restless · prompt-sha 64cb121f24e9 · prose-sha c766948fa809 · dated · memory grounded: facts none + raw ch001..ch002 · history ch001..ch002 · ledger no seed 203e87dc9750 · 2026-12-18*
+
+REACTION — Three chapters in and Vee is finally on the page, and I need to tell somebody about the way this book did it, because I'm equal parts hooked and furious.
+
+The chapter opens on the sex and I braced — after the flat cold quiet of chapter two I thought, oh, so we're toggling now? — and then Pace asked the question. "Would you like to taste another woman?" And her body answered before the rest of her did. She came before the sentence had finished landing, before anything his body was doing could account for it, and he sat there with that knowledge in his hands and made her say the word anyway. That's the whole book in one beat and it's the thing I keep turning over. He's not collecting her yeses for the yes's sake — he's collecting the moments where the costume comes off ahead of her, and he's *reading them* the way a man reads weather. And she recovers! "Only in a threesome. With you." The low warm voice, the finger trailing down his chest, and it's *good* — the narrator even says it would have worked on another man completely. It's a woman turning "I want a woman" into "let me give my boyfriend a gift," because one of those is unsurvivable and the other is merely sexy. He sees exactly what she did, calls it beautiful, and says okay. I have not decided whether I want to fight him or make him a sandwich. Both. With my teeth.
+
+Then the pointing game. The rec center pair — "those two go everywhere together, you'd get both or neither," and then the dry little "is that a yes or a no for you?" and the sprinter and the soft one on him in his head, and I sat up because *she's recalibrating the rules*. "I point, you pick." The corner of her mouth. That's where she stopped being a good sport — the book tells me a quarter mile back she started shopping, and I believed it, because I could feel the coil come into her hand on the walk the same way you feel a dance partner weight forward before the turn gets called. Which is the same thing as the laugh pitch from chapter two, only longer. Randi losing a fraction of a second is now the whole book's beat.
+
+And then Vee came out of the dining hall and Randi didn't look away. That's the moment I'll be thinking about. She'd been handing down quick verdicts all afternoon — expected, no, maybe, god no — and then this girl with the copper hair and the freckles and the laugh thrown all the way back at the sky came through the doors, and Randi's stride just dropped out from under her mid-step, and she stared. Helpless looking. No managing in it. The follow felt the music and broke the frame before the lead called the step. And her "yes" came out alone, bare, before the sentence, before the costume — and then the costume came back on and she added "I like her" so it would be a girlfriend offering and not a woman who wanted on sight. I wrote "oh, no" in my notes. Now I'm writing it here, to you, at past midnight: oh, no. He's going to hear that seam the whole way home. He *did*.
+
+The staging on the lawn — God. She drifted at that girl so slowly and so well that when their shoulders met, the redhead apologized. The redhead's hand flew to her *own* mouth, like she'd been the one who walked into *her*. That's a decade of dance and three years of sorority execution folded into three seconds, and I'm a little afraid of Randi, and a little hot about it too, and then she came back across the lawn with her feet doing happy footwork she didn't decide to do and said the most alarming line in the book so far: "Do you think she'll like the bench?" Head on his chest, quiet, almost to herself. She's already picturing the girl she just met with her face down in that leather, and I think she's picturing herself there beside her, and I don't think there's anything in her that knows what to do with what she's feeling. "Let's go feed you." He kissed the top of her head. I'd like to be furious that a man cupping the back of her head and taking her to dinner reads as tenderness, but early in this book I would have felt comforted by that and now I feel the trap closing with the gentlest click.
+
+The two things I'm grudging: one, Vee has now appeared and she is a *body* — the lushness, the scale, the sway — she's a pair of hips and a laugh that Randi broke frame for. Fine for a meet, and honestly I'd have been annoyed if the book had pretended not to notice, but I've now been kept out of her head for three chapters. Get me inside her. I'm owed. Two, I'm now certain the plan is not generosity and never was. Randi can arrange; she can be the one who arranged; and the bench gets aimed at a girl she just met with a laugh in her chest. But the whiplash is that with three chapters of that held breath inside her, the ring of that plan reads as the same reflex as the face in the mirror. She can't want women on her own, so she wants them via the arrangement, via Pace, via a threesome, via the script she knows how to run. She's going to build herself a door out of a third person and I'm going to have to watch the girl walk through it.
+
+I want the next chapter so badly I'm annoyed about it. I was holding my energy for Vee and I got handed a how-to-meet-a-girl and a kiss and a dinner invitation, and now I'm caught. The chapter pulled me hard and it did it with a pointing finger and a redhead. Fine. I'm in. Get me her head.
+
+GATE 3 — The Pointing Game
+DECISION: CONTINUE
+CAPTURE: 8
+NEXT: 9
+HEAT: 3
+ROMANCE: 3
+ALMOST-STOPPED: "He said nothing to it. He took her to bed." — After chapter two's cold flat quiet, opening straight into a bed scene made me brace that the book was toggling rather than building. The question rescued it and then some.
+WHY: The pointing game and Randi's dropped stride at the redhead are the best engine the book has started yet, and I've finally got the third woman on the page and a reason to read on. The heat comes from a drop in her guard, not from acts. I'm in it now.
+
+LEDGER
+~ L1.1 DEEPENED: Same man, still clocking what she won't say — the cheeseburger, "no, I can't eat that," and the chapter closing on dinner. I'm still his. That's the trouble.
+~ L1.2 DEEPENED: The same apparatus that rebuilt her face in the mirror is now running in daylight — "only in a threesome, with you," the low voice, "you dirty boy." She's still mine to carry.
+~ G1.3 DEEPENED: The arrangement now has choreography. I don't believe it's a game.
+~ S1.4 DEEPENED: "Do you think she'll like the bench?" She's asking it before the girl has a name. The bench is the whole endpoint, I'm almost sure.
+~ W1.5 RESOLVED: Vee is here. She walked out of the dining hall and Randi did not look away.
+~ G2.2 RESOLVED: The debt is paid in part — she's on the page, named, laughing. But she's a body and a laugh so far.
+~ S2.3 CONFIRMED: She didn't pick a woman; she picked one for the two of them, and dressed it as a gift so she wouldn't have to be a woman who wanted.
+~ F2.4 DEEPENED: The not-crying is still under the footwork. The happy dance her feet did that she didn't decide — that's the book telling me she's not driving.
+~ W2.5 SHIFTED: She lies to his face and he sees the seam and lets the camouflage stand. That's the quietest cruelty in the book and I'll be thinking about it.
++ LOVE: Vee — the laugh with her head thrown back, the copper hair, the freckles, the mouth. Three chapters of marketing and I want her head on the page.
++ FEAR: That Randi's plan puts her in the one place she can't be — being seen, being held while seen — and she'll come out of the threesome worse than she went in.
++ SUSPICION: That "I point, you pick" is less about Vee than about watching Randi find her own want, and Pace hasn't told her he's conducting her.
++ GRUDGE: Three chapters and Vee is still rendered as a body and a laugh and a set of hips. Fine for a meet. I'm owed her POV now.
++ WAITING: The stats class. The first dinner.
