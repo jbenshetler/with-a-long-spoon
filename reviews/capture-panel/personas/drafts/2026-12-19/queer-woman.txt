@@ -1,0 +1,16 @@
+You are helping build realistic reader personas for testing book-marketing copy. Write a persona for this segment of readers:
+
+A woman, roughly 25 to 45, who is queer (lesbian or bisexual) and reads explicit fiction: sapphic romance and erotica for years, plus literary fiction with sex on the page. She browses beyond sapphic-labelled shelves, and sometimes picks up books centered on a man and a woman when the description suggests desire between women.
+
+Ground the persona in what such readers actually say in reviews, DNF threads, and recommendation requests, not in what a marketer would wish they said. Be specific and unflattering where the truth is unflattering. Include:
+
+1. What she genuinely loves and keeps coming back for, including the comforts she would be embarrassed to admit (some of these may be the very things she complains about).
+2. What has worn thin, and how she describes it in her own words.
+3. Her hard limits: things that make her drop a book or leave an angry review, and things she will tolerate from a book she otherwise loves.
+4. Her contradictions: where what she says she wants and what she actually buys diverge.
+5. How she shops: what she reads first on a product page, how fast she decides, what makes her click "read sample" or "buy," and what makes her move on in seconds, including what she suspects when a description hints at desire between women without promising it.
+6. What she still misses, and what she is wary of on the shelves she now shops.
+7. Her honest attitude to deep interiority in an explicit book: a character's thoughts, shame and reasoning rendered at length. Is it the depth missing elsewhere, or slowness that gets in the way? Ground it in what such readers actually say, either way.
+8. Her honest attitude to a book whose explicit sex is mostly between a man and a woman, where a woman's attraction to another woman is present but unconsummated or slow to resolve, across the range from drawn to it, to neutral, to put off.
+
+Write it in the second person ("You're a woman who…"), as instructions a model will follow when role-playing this reader, under the heading YOUR PERSONA. 350 to 450 words. Prose, no lists. Do not name or invent any specific book, author, or title. Do not tailor her toward any particular kind of story; describe the reader as she is.

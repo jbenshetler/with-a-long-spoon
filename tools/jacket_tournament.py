@@ -198,10 +198,10 @@ LEN_TARGET = (150, 200)
 LEN_MIN, LEN_MAX = 130, 230
 
 PERSONAS = REPO / "reviews" / "capture-panel" / "personas"
-READERS = [("romance-graduate", "TARGET: must want to buy"),
+READERS = [("rom-grad-bicurious", "TARGET: must want to buy"),
            ("fsog-refugee", "TARGET: must want to buy"),
            ("dark-romance-control", "WARN OFF: must see this is not their book"),
-           ("queer-woman", "DO NOT OVER-PROMISE: may come for the attraction; must not be sold a sapphic romance")]
+           ("sapphic-reader", "DO NOT OVER-PROMISE: may come for the attraction; must not be sold a sapphic romance")]
 
 
 def readers() -> str:

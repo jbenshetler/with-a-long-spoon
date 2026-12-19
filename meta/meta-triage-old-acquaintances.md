@@ -80,4 +80,4 @@ True line-edit pass (`audits/line-edit/old-acquaintances.md`), enriched with the
 
 ## "a stripper's" (author 2026-12-18)
 
-**Left standing — designed.** `:39` "a fashion model's body where Vee's was a stripper's." The word is Vee's internalized shame, the cutting voice turned on her own body, and it is meant to be ugly (author 2026-12-18). Five era-2 capture gates at ch51 name it (deepseek: both graduates, `hetero-man`, `fsog-refugee-buyer`; sol: `romance-graduate-straight`), one a near-quit ("not the prose, the word"); that flinch is the device landing, not a defect. Do not soften or re-flag on reader discomfort alone.
+**Left standing — designed.** `:39` "a fashion model's body where Vee's was a stripper's." The word is Vee's internalized shame, the cutting voice turned on her own body, and it is meant to be ugly (author 2026-12-18). Five era-2 capture gates at ch51 name it (deepseek: both graduates, `hetero-man`, `fsog-refugee-buyer`; sol: `rom-grad-straight`), one a near-quit ("not the prose, the word"); that flinch is the device landing, not a defect. Do not soften or re-flag on reader discomfort alone.

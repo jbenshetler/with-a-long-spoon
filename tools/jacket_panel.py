@@ -14,9 +14,9 @@ likelihood for each, why, and what nearly put her off. Personas get only their o
 description and the jacket text — never the book or the plan.
 
 Readers and what success means:
-  romance-graduate, fsog-refugee   targets: a high buy rate
+  rom-grad-bicurious, fsog-refugee  targets: a high buy rate
   dark-romance-control             the reader to warn off: success is "none"
-  queer-woman                      interest without being promised a sapphic romance;
+  sapphic-reader                   interest without being promised a sapphic romance;
                                    read her "nearly put off" lines
 
 Report: buy share and mean likelihood per jacket, per persona and per model, with a 90%
@@ -46,7 +46,7 @@ REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO / "tools"))
 import jacket_tournament as jt  # noqa: E402
 
-PERSONAS = ["romance-graduate", "fsog-refugee", "dark-romance-control", "queer-woman"]
+PERSONAS = ["rom-grad-bicurious", "fsog-refugee", "dark-romance-control", "sapphic-reader"]
 MODELS = ["gpt-5.6-sol", "claude-sonnet-5-5", "deepseek-v4.1-flash-1214", "glm-5.3",
           "kimi-k3.1-pro"]
 
