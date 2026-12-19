@@ -1,0 +1,43 @@
+*capture-dag-v3-grounded · gate ch037 · gpt-5.6-sol · sapphic-reader · prompt-sha efc776a68c61 · prose-sha d9faa5ad3f63 · dated · memory grounded: facts ck-ch030@consensus (audited, 3 non-fact sentence(s) dropped, 1 trimmed) (stale) + raw ch031..ch036 · history ch001..ch036 · ledger no seed 4eed178a3af8 · 2026-12-19*
+
+REACTION — Oh, this chapter made the missing word hurt. Vee can lie beside Pace, admit to herself that she loves him, count every act by which he seems to say it back, and decide she can live without hearing it—but the entire chapter quietly demonstrates that she cannot. The uncertainty just migrates. If he will not say what she is to him, then every toothbrush-level domestic fact becomes a referendum: the bag, the empty bed at the dorm, the makeup across his immaculate counter, the extra nights, the bra bands fitting differently. *Did he mind?* is not about clutter. It is the unanswered relationship question compressed into one clean bathroom surface.
+
+And Pace looking at that glorious spill of her things and simply kissing her shoulder was genuinely lovely. I understand why she reads him through acts. He bought dozens of scrunchies, lets her colonize the counter, opens the door before she reaches it, lifts her off the porch, feeds her twice in one night, and knows how to receive every unfinished sentence. I would read love there too. But he has also built this whole book around allowing his actions to communicate only the truths he wants Vee to infer. Silence is not neutral when he knows she is building a future out of it.
+
+The kitchen conversation had me gripping the Kindle because Vee finally brings Randi into Pace’s house by name, and every innocent detail is an accusation neither of them can hear. “I walked right into her outside the dining hall.” Pace knows that collision was staged. “The next morning, she comes and sits right down with me.” He knows why. “Sometimes we even talk about boys.” He knows Randi is his lover and that Vee is discussing him with her. Vee presents the friendship as a miraculous small-world coincidence, and Pace smiles while listening to the origin story he and Randi manufactured become part of Vee’s cherished life.
+
+Then she tells him about the kisses. On the mouth. Twice.
+
+His first little cheek-kiss pantomime was adorable, and then the grin leaving his face was absolutely not nothing. He finally hears that Randi has crossed the line physically and that Vee has normalized it as European friendship. The look underneath is erotic—Vee recognizes it from his bed—but it also has to contain recognition that Randi has been advancing the plan without telling him. He knows these are not foreign customs. He knows exactly who Randi is and what she wants. And Vee, seeing only jealousy or arousal, reassures him, kisses him, touches him, and turns the revelation into sex belonging to the two of them. Once again her tenderness closes the door on the question she does not know to ask.
+
+I am furious that Pace says nothing. Not even after Vee hands him the engineered collision, the coordinated stats friendship, the intimate disclosures, and the repeated mouth kisses in one continuous account. This is no longer him patiently waiting for Vee and Randi to develop something authentic. He is listening to Vee misclassify deliberate seduction as friendship and actively allowing the misclassification because the result excites him. The whole concealed structure is sitting at his kitchen table in one of his shirts, explaining itself, and he feeds it salmon.
+
+The sex and food continuum still works on me because Vee’s appetite is so alive now. She eats everything, including the last tomato, and recognizes that she eats “like a field hand” at his table. But the bra bands riding up stopped me. Her body is changing because she is being fed regularly and abundantly, and she barely registers it except through clothes that no longer fit. I love the possibility that she is filling into a body no longer rationed by money or shame. I am also wary of Pace becoming the sole source of that abundance—the house where she is warm, fed, desired, and fitted into a life while her own bed sits empty.
+
+Cassie asking “You don’t come home school nights” was exactly the intervention I needed. No accusation, no grand warning, just the fact Vee has avoided counting. She has crossed from visiting Pace into living around him more often than she lives in her own room, and she did not know it until Cassie made her look. Then Cassie asks the actual question, and Vee cannot say the answer she spoke effortlessly to a sleeping man. That “maybe” is not uncertainty about loving him. It is dread that she loves him without knowing what he intends to do with that love.
+
+And thank God for the pool. Returning there felt like Vee returning to the only place where neither Pace nor Randi gets to interpret her body for her. No delighted gaze, no expertly chosen meal, no story that tells her what her wetness means. Her body simply works. I loved that swimming does not hand her a tidy answer; it strips the words away until the questions lose their authority for a while. Even the excellent four-stroke doubt—whether Pace is truly this good or whether wanting has made him this good—gets no grand revelation. The wall comes. She turns. She keeps going.
+
+That doubt matters, though. It is the same question she briefly asked after the dance, and it is getting harder to dismiss because the man she loves keeps giving her everything except information. Vee has made him good partly from real evidence: his patience, restraint, food, competence, gentleness, and care are not imaginary. But she has also made his silence mean love, his hidden design mean fate, and his acceptance of her things mean permission to belong. She is building the missing word herself from objects and gestures while Pace knows there are facts that could change its meaning.
+
+The final quiet was beautiful and ominous. Swimming gives Vee a shape she can carry without answering it, but the shape is still there: love, dread, domestic attachment, and the suspicion that she may be in love with both a real man and the man her hunger has constructed around his silences. She can leave it alone for one evening. I cannot.
+
+GATE 37 — Not in Your Bed
+DECISION: CONTINUE
+CAPTURE: 10
+NEXT: 10
+HEAT: 2
+ROMANCE: 3
+ALMOST-STOPPED: none
+WHY: Vee finally admits she loves Pace, then reveals that every domestic gesture has become evidence she must interpret because he still will not give their relationship a name. Hearing her innocently describe Randi’s engineered friendship and repeated mouth kisses, Pace says nothing—and Vee’s return to the pool only clarifies the terrifying question of how much of the man she loves is real and how much she has built from wanting.
+
+LEDGER
++ FEAR: Vee will interpret Pace’s tolerance of her bag, body, and increasing presence as the commitment he refuses to state, building a shared life from gestures whose meaning he alone knows.
++ WAITING: I need Pace to answer the love Vee can say only to his sleeping body—and to define what she is before her own bed becomes merely the place she no longer uses.
+~ F3.1 DEEPENED: Vee tells Pace the supposedly accidental collision, Randi’s deliberate friendship, their intimate talks about him, and the repeated mouth kisses; Pace knows the concealed meaning of every detail and lets Vee continue calling it friendship.
+~ F4.2 DEEPENED: Vee now gives Pace the counterfeit origin story she treasures—walking accidentally into Randi and being chosen the next morning—while he knows he and Randi designed it and still does not correct her.
+~ F5.2 DEEPENED: Pace has become the source not only of sex, warmth, food, and bodily confidence but of Vee’s changing body and emerging domestic life; she sleeps in his house more than her own without noticing the migration.
+~ L7.1 DEEPENED: Vee returns to the pool and finds the one bodily practice that asks no meaning from her, strips away everyone else’s interpretations, and leaves her strong, quiet, and briefly her own.
+~ W34.1 DEEPENED: Pace still has not addressed the forged message, but now Vee has openly told him that Randi kisses her on the mouth and comes back for more; his erotic recognition makes silence an increasingly active choice.
+~ F35.1 DEEPENED: Vee presents Randi’s repeated mouth kisses to Pace as a harmless foreign friendship ritual, preserving the safe name even when Pace’s reaction tells her the kisses can be read sexually.
+~ W36.2 DEEPENED: The PPP project remains waiting while Vee’s own life increasingly demonstrates the same danger: selected loving acts can support a beautiful conclusion while the withheld whole would alter the model.

@@ -15,7 +15,7 @@ description and the jacket text — never the book or the plan.
 
 Readers and what success means:
   rom-grad-bicurious, fsog-refugee  targets: a high buy rate
-  dark-romance-control             the reader to warn off: success is "none"
+  dark-romance                     the reader to warn off: success is "none"
   sapphic-reader                   interest without being promised a sapphic romance;
                                    read her "nearly put off" lines
 
@@ -46,7 +46,7 @@ REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO / "tools"))
 import jacket_tournament as jt  # noqa: E402
 
-PERSONAS = ["rom-grad-bicurious", "fsog-refugee", "dark-romance-control", "sapphic-reader"]
+PERSONAS = ["rom-grad-bicurious", "fsog-refugee", "dark-romance", "sapphic-reader"]
 MODELS = ["gpt-5.6-sol", "claude-sonnet-5-5", "deepseek-v4.1-flash-1214", "glm-5.3",
           "kimi-k3.1-pro"]
 

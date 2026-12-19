@@ -1,0 +1,52 @@
+*capture-dag-v3-grounded · gate ch020 · deepseek-v4.1-flash-1214 · sapphic-reader · prompt-sha efc776a68c61 · prose-sha 4fb04b1b31a6 · dated · memory grounded: facts ck-ch010@consensus (audited, 3 non-fact sentence(s) dropped, 3 trimmed) (stale) + raw ch011..ch019 · history ch001..ch019 · ledger no seed a5c2fd2a838e · 2026-12-19*
+
+**REACTION**
+
+Twenty chapters and I thought I knew where the stakes lived — the closed door, the bench under the table, the dress in the sun porch — and then she walked down the corridor in a beret and the whole book moved its furniture.
+
+Because that's the thing. Randi has never been in that building. Twenty chapters of *her days go among women who had never heard his name, and she kept it so*, and today a pair of heels comes down that hall and he knows them by the second step, and I sat up. She has spent the whole book keeping the perimeter of her life clean around her, and Sunday night she ate cheese instead of dinner and said *it's selfish, Pace* and got an answer that didn't take it back, and by Tuesday afternoon she's arranging her outfit to his exact palette — deep blue, the oatmeal, the ice-check houndstooth, the beret she matched on purpose — and walking into the place where he does his work, in daylight, in front of Stephen, and taking a seat *nearer than a stranger would have*. That's not a visit. That's an escalation dressed as a woman being charming about a plot hole.
+
+And it's the funniest thing in this entire book. The farce. The voice going up and down like a hand on a dial — *it's about a sorority girl and a redhead she's—seducing* — and Stephen's chair creaking and his head coming round on the low words and going back when her voice does, and the man typing furiously on a screen that has been dark for ten minutes, and Pace sitting behind his desk with the heat in him and nowhere to put it. "The heroine's ass is on the line," said at full voice to a room of mathematicians. I laughed the way you laugh through your teeth. And then "I'm certain you've written her beautiful. And clever. And very sexy. That can't be the problem." And "the redhead" said flat — *the redhead*, the way you'd say the name of something you can't have in your mouth — and the fact that she has never once said Vee's name in that building and doesn't say it here.
+
+But here's what got under my ribs and stayed there. *"In mine, she'd ask for it."* And Randi: *"Since when?"* And he has nothing. The taper burning in his hand, the wax running down it, the man who has spent this entire book with his palm out — *tell me your word, may I choose, don't answer tonight, if you want it* — has his one decent line thrown back at him in his own office and cannot answer it. She watched him not say it. Then she said *"Do it."* And she said it as if it had been nothing, and it was not nothing, and I don't think either of them thinks it was nothing. It's the first time the book has made me feel that he might be badly out of his depth, and I don't mean sexually. I mean the man has finally met the thing he cannot arrange, and it's the woman in the beret, and she was in his office before he knew she was coming.
+
+Then the house. God, the chapter's masterpiece is the wax, and I'm going to be honest about what it did to me: I was *in* it. Not the candles for the sake of the candles. The way he let her run the story while he used it — *"her bush is as red as her hair,"* and the taper hovering, and her eyes going wide and staying wide and her fingers on the buckle that would free her and not closing on it. The two-answer price on the mons. The safeword she picks being *Brooke*, the woman who runs her life, and the way she says it: *"Brooke stops everything."* I laughed — again — and under the laugh I went cold, because a woman whose stop-word is her sorority president is a woman who has arranged her whole life around the one thing that can end it. And *"not red, not tonight — your story's too full of it"*: he's not letting her all the way out. The man has just authored her. He gives her the cuffs he sewed himself at the long table, in the evenings, without a word, and she's never seen them, and she says please.
+
+And there's the line I have been sitting with since. *"Do it."* She lifts herself up to it — a woman who went to a sorority house and a math department and a bed and has never once in this book asked for anything out loud — and she asks for it, and he admires her nerve more than he knows how to say. That's the turn. Not the wax. *"Do it."*
+
+And then she goes out to the sun porch alone, and the chapter does the thing that will keep me up for a week, because I have spent twenty chapters waiting for someone in this book to do something without permission. The towel round her shoulders with the wax crumb still in the nap, the cold coming off the glass, the sheet folded back off the dress — the bodice sewn, seams pressed flat, *he had lined it, oyster against the burgundy* — and Randi sitting down on the riser he built so a woman could stand on it, and putting her hand between her legs to a picture of Vee in that dress, Vee's mouth opening, *"the tip of her tongue just showing, as it does when she's concentrating,"* Vee's blush going all the way down under her hands, Vee's sound into her mouth. She gets herself off in his sun porch, in the cold, on the platform, to a made-up version of a girl who doesn't know any of it. And then she gets up and takes the strip of silk off the heap and lays it on the back of her hand and draws one finger down the length of it, and I read that line and then I read it again, and then she lifts the open waist of the bodice and slides it up inside — *between the burgundy and the pale lining* — and works it flat under the cross of the neckline and *"nothing showed."*
+
+*Nothing showed.*
+
+There is a strip of silk, and by now a strip of her, hidden inside the dress. The dress that is going on Vee's body for the induction. The dress her mother is going to look at. The dress he has been making, in the evenings, one seam at a time, out of cloth he matched to Vee's coloring — and Randi has put her own hand inside it, in the cold, after midnight, in secret, and hidden it, and gone back to his bed and woken him with cold fingers and left.
+
+I don't have a category for how I feel about that. It's the first thing in this book that is *hers* and nobody else's. Not a scheme that he authored. She went into the sun porch alone and did a thing and she did not tell him. Not *"You get her to want it and then you give it to her"* — she's past waiting for him to be the one who gives. She has put herself into the lining of the gift.
+
+And the last thing: *"The house expects me."* Not *I have to go.* The house. The other pole of her life, come to fetch her, at half past midnight, in a beret.
+
+I don't like that I'm now the most afraid I've been since chapter three, because the fear has changed shape entirely. It isn't the bench coming for Vee. It's that both of them now have their own set of books, and one of them is written inside a dress. And I want Tuesday to hurry up and I want it to never come.
+
+**GATE 20 — Colors**
+DECISION: CONTINUE
+CAPTURE: 9
+NEXT: 10
+HEAT: 3
+ROMANCE: 2
+ALMOST-STOPPED: "Then she was in the doorway, one hand on the frame." — I had a whole afternoon of two men at a whiteboard and my thumb was already flexing; the beret fixed it before the furniture did.
+WHY: Randi came to his office and made the whole book into a story she's writing, and got him to say *in mine she'd ask for it* and then watched him fail to answer *since when* — and *Do it* is the bravest line she's said. Then she went out to the sun porch alone and put herself in the lining of the dress, and the house came to fetch her, and I have never been so sure that the plan is now hers.
+
+LEDGER
++ SUSPICION: the strip of silk is inside the bodice lining, hidden after midnight without Pace knowing, and whatever it's for, he doesn't know it's there.
++ FEAR: Randi is done waiting to be handed Vee. The office, the plot hole, *Do it*, the sun porch, the dress — she's stopped working on his schedule and started keeping her own.
++ SUSPICION: the induction is the stage. Burgundy, her mother, Brooke's meeting keeping Randi away — and Randi has just put a piece of herself somewhere the dress will carry it into the room.
++ LOVE: Randi in the math corridor — a woman walking the one building she never lets her life touch, matching her outfit to his colors, letting Stephen look, taking a chair nearer than a stranger would. The most alive she's been on the page in six chapters.
++ GRUDGE: "Brooke means stop? *Brooke stops everything.*" She made her stop-word the woman who runs her life, and I laughed at exactly the same moment I understood.
+~ F19.3 SHIFTED: she isn't leaving him — she came to his work, spent the night, and left with the house announced. The leaving has been put back in her pocket as a thing she can do whenever she wants.
+~ F11.1 DEEPENED: she's using the appetite now, and it's aimed at Vee, and she's stopped needing him to approve the aim.
+~ S19.2 SHIFTED: she isn't ending it. She's *writing* it — "that's the part I'm saving for the climax" — and she's the one in the room deciding what the story is.
+~ W15.5 SHIFTED: what she does with not getting it, in her own hands, in the cold, at midnight — she gets herself there under a picture of Vee, and then she edits the dress.
+~ F1.2 SHIFTED: the face is back on for Stephen and off in the corridor, and it was off in the sun porch at midnight with nobody to perform for. She has a door now. It's the dress.
+~ S16.1 SHIFTED: the oyster yardage is going to be a second garment and she's seen the bodice's pale lining. She's been inside it with her fingers.
+~ W17.4 DEEPENED: the induction is a week off and the dress is nearly finished and there is a strip of silk in it, and nobody knows yet, and I want Tuesday the way I've wanted nothing in this book since the pool.
+~ G18.3 DEEPENED: "Your man Pace doesn't know how lucky he is, gorgeous," said on a curb Sunday morning — and by Sunday night she's in his office with a plot hole, and by Tuesday she's in his sun porch doing something he doesn't know about, and the knife's edge is hers now.
+~ S18.2 DEEPENED: Vee has her own set of books — the green, the lace, the fold in thirds. Randi has a second set now, and Pace's is the only open one in the house, and it's about to be the thinnest.

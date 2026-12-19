@@ -200,7 +200,7 @@ LEN_MIN, LEN_MAX = 130, 230
 PERSONAS = REPO / "reviews" / "capture-panel" / "personas"
 READERS = [("rom-grad-bicurious", "TARGET: must want to buy"),
            ("fsog-refugee", "TARGET: must want to buy"),
-           ("dark-romance-control", "WARN OFF: must see this is not their book"),
+           ("dark-romance", "WARN OFF: must see this is not their book"),
            ("sapphic-reader", "DO NOT OVER-PROMISE: may come for the attraction; must not be sold a sapphic romance")]
 
 

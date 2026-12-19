@@ -24,7 +24,7 @@ Harness: `tools/capture_dag.py`. Contract and results history:
 |---|---|---|
 | `romance-graduate` | outgrown spicy romance, won't give up the heat (primary vector) | **yes — the only default** |
 | `fsog-refugee` | era 2 (author 2026-12-19): the chosen-ordinary-woman fantasy, intense play as the draw, nose-holding through bad consent, leaves over cruelty as the point; with a blind HOW YOU READ. Era-1 text archived (`personas/archive/fsog-refugee-v2.md`) — on request, per named model | **no** |
-| `relationship-first` | came up through the friendship and college novel, wants the door open; reads for talk and texture, notices repetition — held the third seat 2026-09-27, **on request** since 2026-10-10 | **no** |
+| `relationship-first` | **retired 2026-12-19** (author): covered by the era-2 HOW YOU READ paragraphs; text at `personas/archive/relationship-first-v2.md` | **never** |
 | `line-editor` | the 2026-09-27 relationship-first text kept whole: the reader who notices a phrase coming back, a feeling explained after it was given, a book deciding for her — on request only, a craft instrument not a tuning target (author ruling 2026-09-28) | **no** |
 | `consent-sensitive` | vigilant about predation-romanticizing; the con-misread instrument — **on request** since 2026-09-27: free-sample runs and any run touching the reveal chapters | **no** |
 | `romantasy-refugee` | series-literate fae/dragon reader who left over the mate bond; calibration lane for the volume-close test only (2026-09-27) | **no** |

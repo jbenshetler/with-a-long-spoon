@@ -1,0 +1,48 @@
+*capture-dag-v3-grounded · gate ch024 · gpt-5.6-sol · sapphic-reader · prompt-sha efc776a68c61 · prose-sha b70ca89dda6a · dated · memory grounded: facts ck-ch020@consensus (audited, 8 non-fact sentence(s) dropped, 3 trimmed) (stale) + raw ch021..ch023 · history ch001..ch023 · ledger no seed b4f8fad03ec0 · 2026-12-19*
+
+REACTION — Oh, no. Vee lying there thinking she “stumbled into” Randi and happened to complain about math within Pace’s hearing, feeling cosmically fortunate because both relationships arrived “for no reason she had done anything to deserve”—that is the cruelest possible understanding of her own happiness. She has assembled every true feeling into a completely false origin story. The collision was engineered. Pace crossed the coffee shop because Randi summoned him. The one-piece miracle was a plan before it was her life. I feel sick for her.
+
+And it hurts precisely because this chapter gave her something so real with Pace. Not the dress, sex, feeding, or exquisitely managed permission—conversation. She tells him about Ohio and beige casseroles and her father hearing engine trouble like music; he receives the affection underneath the food before joining the joke. He tells her why mathematics is beautiful, and the entire world changes slightly because she gets to look through his understanding for a minute. “Most people walk around inside the poem and never get to read a line of it, and I got to read some” absolutely got me. That is the first time Pace’s brilliance has felt less like an intimidating résumé or an instrument of seduction than joy he desperately wants to share.
+
+And Peter. Peter! The strange young mathematical prodigy who seems older because he owns a house, cooks perfectly, builds furniture, controls every encounter, and is finishing a doctorate is twenty-two. Suddenly all that composure looks different. Not false, exactly, but built. Pace is not a worldly older man leading Vee into adult experience. He is one year older than she is and has been arranging himself into competence since he was sent away at fifteen.
+
+The desk in the hall made me furious. A child asks questions because he loves mathematics, and an adult responds by physically excluding him from the room and assigning him punishment work for being beyond her ability to teach. Vee finds the wound instantly: “They took the thing you loved, and made it the punishment.” Pace has spent this book doing something almost inverse with women—finding the punished appetite and making it pleasurable again. No wonder that is the shape his care takes. He knows what it is to have love turned into evidence against you.
+
+That does not absolve him. If anything, it makes the concealed plan sadder and more legible. Pace escaped adults who decided what should happen to an unusual child because they believed they understood the opportunity better than he did, and now he has decided Vee should receive an experience whose truth he withholds because he believes she will eventually be grateful. He learned exactly how transforming it can be when someone recognizes what you need. He has not learned that recognition does not grant authority.
+
+And then Daphne. Fuck.
+
+I am very glad the book knows what the arithmetic means. Vee knows. The clean ugly adult word forms immediately, and Pace’s careful insistence that nobody did anything wrong is not presented as the final moral ruling. He was fifteen. Daphne was nineteen and assigned to help “the child find his feet.” It lasted two years. He calls those years luck because she was the person who made the frightening adult world bearable, and he cannot recognize that her tenderness and the grotesque imbalance can both be true.
+
+“It was the best two years I’d had” hurt horribly. Of course it was. He had been sent away too young, isolated from his peers, and placed in rooms of grown men; then one older person became his guide, companion, and intimate center. The fact that he loved her does not erase her responsibility. The fact that he did not feel young is practically the sentence every predatory older person relies on. Pace defends her before Vee speaks because some part of him already knows what word is coming and has spent years building the case against it.
+
+And Daphne leaving at twenty-one because ordinary adult rooms excluded seventeen-year-old Pace explains something ugly and essential in him. He experienced information and age boundaries not as protection but as the arbitrary architecture that took away the person he loved. No wonder he privileges the emotional truth of wanting over the structural truth surrounding it. No wonder he thinks that if the bond is real and the visible yeses are real, the arrangement must be real enough. His first love taught him that a relationship could feel entirely chosen from inside and still be governed by facts he did not have the power to change.
+
+Vee handles him beautifully. She does not slap a therapeutic label onto him, force him to accept comfort, or pretend the arithmetic is harmless. She says the truest thing he can currently bear—“You were so young”—and stays. When he says he did not feel young, she understands that he is protecting the memory because condemning Daphne might also contaminate the first place he felt wanted and less alone. That restraint felt like love, not avoidance.
+
+The scar being another not-tonight worked on me too. He does not pull her hand away or close himself off. He holds her hand against the ragged place and gives the boundary a future. After a chapter in which he offers her more of himself than he apparently offers anyone, “not tonight” feels trustworthy. But I am now intensely worried about what that scar belongs to. The lifting began because fifteen-year-old Pace lived in a dorm full of men and wanted never to find out whether he could protect himself. Whatever happened—or nearly happened—his body has been constructed as another answer to vulnerability.
+
+And the induction. Pace cannot be there. That hollowed me out with Vee, but narratively it set every alarm ringing. Randi supposedly cannot attend because of a sorority meeting. Pace will be across the country. Vee will enter wearing Pace’s dress, Randi’s shoes, and Randi’s hidden trace, with neither person visibly there to explain why she feels so transformed. I do not believe Randi is going to remain absent. Not after admitting she loves Vee, not after buying the shoes, and certainly not with Pace conveniently in Berkeley. If she appears, Vee will experience it as the grandest possible act of friendship. Randi may experience it as finally having Vee’s important night to herself.
+
+The heat here was quiet but very much alive: Pace’s whole palm simply holding Vee’s breast under the quilt, her hand moving over his thigh to the scar, their palms turned together over it. But the chapter’s real intimacy was Vee saying “Peter” into the dark. Pace is the prodigy, the powerlifter, the man who makes and arranges and knows. Peter is the fifteen-year-old sent away, put in the hall, loved by someone who should have known better, and left behind at seventeen. Vee has been allowed to hold that name without being told what to do with it.
+
+Which makes the ending unbearable. Vee believes she has finally been given two people who are all the way here with her. In reality, Randi and Pace are both withholding the fact that each is present inside the other relationship. Vee calls it one piece because the connections feel miraculously coherent. They are one piece. She is simply the only person who has not been shown the pattern.
+
+GATE 24 — Rock
+DECISION: CONTINUE
+CAPTURE: 10
+NEXT: 10
+HEAT: 1
+ROMANCE: 3
+ALMOST-STOPPED: none
+WHY: Peter, the desk in the hall, and the truth beneath his defense of Daphne opened Pace in a way I was not prepared for. Then Vee called the engineered collision and coordinated coffee-shop meeting a miraculous piece of luck, just as Pace’s absence leaves Randi a terrifyingly clear path into the induction.
+
+LEDGER
++ LOVE: Vee saying “Peter” into the dark without demanding anything from the name, and Pace letting her keep it.
++ FEAR: Randi will appear at the induction while Pace is in Berkeley, turning Vee’s disappointment into a grand romantic act whose real meaning Vee still cannot understand.
++ SUSPICION: Pace’s obsession with beautifully structured choice comes partly from loving Daphne at fifteen and learning that a bond could feel wholly real while adult structures controlled its meaning and ending.
+~ F1.1 DEEPENED: Pace’s history makes his certainty more legible—he was repeatedly managed by adults who believed they knew what his gifts required, yet he now repeats that logic by deciding what transformative experience Vee should receive without giving her the whole truth.
+~ F3.1 DEEPENED: Vee now experiences the engineered collision and coordinated coffee-shop approach as undeserved cosmic fortune, proving that the concealed design has entered the story she tells herself about her own happiness.
+~ S17.2 DEEPENED: Pace lets Vee hold her hand against the full ragged scar but says “not tonight”; its connection to leaving home at fifteen, living among adult men, and building his body for protection feels increasingly ominous.
+~ W21.2 DEEPENED: Pace will miss the induction and Randi supposedly will too, leaving Vee to enter wearing both their gifts—and giving Randi an opening to become the person who unexpectedly shows up.
+~ F23.2 DEEPENED: Pace’s real gift for recognizing punished desire now has a source in his own childhood wounds, making it even easier for him to believe that the good he does for Vee justifies choosing the structure around her.

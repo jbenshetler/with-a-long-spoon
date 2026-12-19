@@ -71,15 +71,16 @@ PERSONAS = [cold_read_config.capture_default_persona()]
 # her again. She stays in ALL_PERSONAS so a run that names her fails loudly.
 # 2026-09-26: her gates, checkpoints and STOPPED markers were erased from the
 # tree (author ruling; git history keeps them), so --assemble no longer applies.
-RETIRED_PERSONAS = ["dark-romance-control"]
+# relationship-first retired 2026-12-19 (author): its job is covered by the era-2 HOW YOU READ paragraphs.
+RETIRED_PERSONAS = ["dark-romance-control", "relationship-first"]
 # Every persona but the default runs only as a named --lane.
-ALL_PERSONAS = ["romance-graduate", "fsog-refugee", "relationship-first", "consent-sensitive",
+ALL_PERSONAS = ["romance-graduate", "fsog-refugee", "consent-sensitive",
                 "line-editor", "romantasy-refugee", "queer-woman", "literary-erotica",
                 # Persona era 2 (author 2026-12-18): written blind (no book context) and
                 # merged across models; gates in their own directories, never compared
                 # with era-1 gates (SPEC "Persona era 2").
                 "rom-grad-straight", "rom-grad-bicurious", "hetero-man",
-                "romance-restless", "sapphic-reader"] + RETIRED_PERSONAS
+                "romance-restless", "sapphic-reader", "romantasy", "dark-romance", "lit-erotica"] + RETIRED_PERSONAS
 DECADE = 10
 
 

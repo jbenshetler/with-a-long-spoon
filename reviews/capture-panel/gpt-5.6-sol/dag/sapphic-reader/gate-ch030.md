@@ -1,0 +1,36 @@
+*capture-dag-v3-grounded · gate ch030 · gpt-5.6-sol · sapphic-reader · prompt-sha efc776a68c61 · prose-sha 66849f307f53 · dated · memory grounded: facts ck-ch020@consensus (audited, 8 non-fact sentence(s) dropped, 3 trimmed) (stale) + raw ch021..ch029 · history ch001..ch029 · ledger no seed 26d760ae1edf · 2026-12-19*
+
+REACTION — The apology got me because Vee arrived dressed in Randi’s certainty, carrying a speech engineered to close the subject neatly, and Pace immediately asked the one question the script could not answer: *what happened?* He did not let her replace truth with flawless contrition. And when she finally admitted that the lie worked because some part of her was waiting for it, he thanked her for saying it aloud. That is the exact quality I love in him and the quality that makes the larger deception so maddening: he understands that an honest why matters more than a polished performance when the truth belongs to him, while still deciding Vee does not need the honest why of how they met.
+
+The doorway nearly killed me. Vee thinking that being taller than Pace was somehow another insult, immediately beginning to fold herself down and remove Randi’s shoes, and Pace physically bringing her upright—yes. “Beauty like yours made for the gods and loaned out” is outrageous, but he says it like a measurement, so of course it works. And the scarf working made me laugh in the middle of wanting to shake the book: Randi is invisibly all over this reconciliation. Pace touches Randi’s silk, admires Vee in Randi’s heels, receives the entrance Randi promised him, and neither of them knows the full meaning of what is standing in the doorway.
+
+Then the kitchen. Oh. The playful smack becoming a bodily revelation before Vee could compose herself was ferociously hot, especially because her first instinct was not fear but concealment. She kissed him, talked about soaking, climbed on top, buried her face—anything to turn the involuntary answer into sex she could claim she had deliberately started. That distinction matters so much for Vee. She has learned to own hunger when she can see herself choosing it; this arrived from behind, in daylight, while she was laughing, and exposed an appetite she had no prepared version of herself ready to contain.
+
+Pace handled the discovery almost perfectly inside the moment. He saw her response, did not name it for her, did not strike her again, and did not use her excitement as blanket permission to escalate. He put his hand over the place and asked, “This?” Only after her second please did he use exactly what she had confirmed. That was scorching. It also made the hidden bench feel suddenly enormous. Vee has just discovered she likes pain—or at least this precise mixture of sting, attention, exposure, and his hand claiming the place afterward—and Pace already owns an object built for taking that appetite much further. Randi asked whether Vee would like the bench in chapter three. Now I know she probably will, and Vee still does not know Randi has been waiting for that answer since before Vee knew either of them.
+
+The unnamed quality afterward worked for me too. I don’t need Vee to deliver a seminar on her spanking kink five minutes after discovering it. She was allowed to keep it bodily and strange for a while. But “unnamed, hers” is also exactly the dangerous comfort this book keeps offering: something can feel privately hers while two other people have already discussed, imagined, and designed its future.
+
+And then the two-night accidental domesticity made me ache. She has migrated into his clothes, his soap, his shampoo, his house, until she smells entirely like him and goes still with pleasure at the fact. It is romantic as hell and also an attachment bomb. She didn’t pack because packing would have admitted hope, so she stays until Monday with none of the ordinary objects required to re-enter her own life. The hair panic was small in exactly the way real intimacy is small, and “You’re always beautiful” went straight through me. Pace is becoming not merely her lover but the place where every practical or bodily crisis gets caught before it can become shame.
+
+I am completely gone for them, which is becoming a problem, because this weekend proves how real the relationship is while Randi’s invisible authorship is woven through the entrance, the clothes, the timing, and Pace’s expectation that Vee would come. The reconciliation belonged emotionally to Vee and Pace. Its staging belonged to Randi. Same facts, combined differently. Simpson’s paradox again.
+
+GATE 30 — A Recognized Method
+DECISION: CONTINUE
+CAPTURE: 10
+NEXT: 10
+HEAT: 3
+ROMANCE: 3
+ALMOST-STOPPED: none
+WHY: Vee’s involuntary response to the playful smack, her frantic attempt to hide it inside sex, and Pace’s quiet “This?” were blisteringly hot and painfully specific to who she is. The apology and accidental two-night domesticity deepened their bond beautifully, while Randi’s shoes, scarf, timing, and instructions remained invisibly embedded in the reconciliation.
+
+LEDGER
+~ W29.2 ANSWERED: Vee makes the Saturday entrance exactly as Randi designed it—in Randi’s heels and scarf, carrying Randi’s certainty—and Pace receives it without knowing Randi has already narrated the moment to him.
+~ F1.1 DEEPENED: Pace reads Vee’s new response with exquisite accuracy and asks for confirmation before using it, another genuine success of attentiveness that may reinforce his belief that he can safely guide appetites whose larger context he still conceals.
+~ F3.1 DEEPENED: Vee freely confirms that she wants Pace’s hand on the stinging place, but neither her discovery nor her consent includes the hidden bench and the fact that Pace and Randi imagined her relationship to pain before she knew them.
+~ F4.2 DEEPENED: Vee’s honest apology becomes a transformative weekend of forgiveness, sex, domestic intimacy, and care, while she remains unaware that Randi dressed, timed, and previewed her reconciliation for Pace.
+~ F5.2 DEEPENED: Pace now attaches himself to Vee’s first discovery of pleasure in pain and to the gentle containment of her shame afterward, then becomes the domestic refuge where she can inhabit his clothes, scent, and routines for an entire weekend.
+~ W12.2 DEEPENED: Vee’s body has now answered the question Randi asked about the hidden bench before Vee knew either lover—she responds intensely to pain under Pace’s attention, making her eventual discovery of the bench terrifyingly likely to feel like recognition.
+~ G28.1 DEEPENED: Randi’s delayed apology becomes the exact reconciliation she staged, with Vee arriving in Randi’s shoes and scarf after Randi privately occupied the intervening night and promised Pace how beautiful Vee would look.
++ FEAR: Vee will experience the hidden bench as Pace perfectly recognizing a desire she has only just discovered, and that pleasure will be used to blur the fact that Randi and Pace chose the destination before she could choose the journey.
++ LOVE: Pace bringing Vee upright when she tries to fold herself smaller in the borrowed heels, then thanking her for telling the humiliating truth instead of merely accepting the polished apology.
++ WAITING: Pace and Randi comparing what each learned from Vee this weekend—especially if Pace tells Randi that Vee likes his hand on the place he struck.

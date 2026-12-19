@@ -1,0 +1,34 @@
+*capture-dag-v3-grounded · gate ch004 · deepseek-v4.1-flash-1214 · romantasy · prompt-sha 82eeee9d05a9 · prose-sha ccc5aa1fe7d4 · dated · memory grounded: facts none + raw ch001..ch003 · history ch001..ch003 · ledger no seed ee42308de52e · 2026-12-19*
+
+REACTION — She's here, and she lives, and chapter four finally gave me the thing the whole book has been building toward from the outside and I got to be inside it. And the thing that got me was not the coffee or the yellow room or the "you're a total fox" — it was Vee writing the date at the top of a clean page so her hand would have somewhere to be. Twenty-one and already keeping that small appointment with herself, already at the desk of her own waiting. I felt that in my throat. And "I have not, in the day since, decided whether *we should sit together* is a thing Randi had meant or a thing Randi said" — the whole chapter, the whole book, that's it. And then the door opens and it's not Randi, it's a guy with a skateboard, and the door opens twice more and it's not Randi. I know that feeling. I've done that feeling.
+
+The coffee shop is the reason I'm reading this book. That room, read all at once the way Vee reads a room she isn't sure of, and she's the most of what the room is selling and the most covered, both at once, and does not look at either fact. The cardigan she wore on purpose "and the room did not know it was a choice, and she let it not know" — that's the whole mother's voice, the whole governing apparatus, in one motion. And then the thing that made me furious and then made me sorry: she keeps almost nothing of the hour. She keeps the *feeling* of being chosen and not one word. I've read that in real friendships that ended badly. It's not just a crush thing, it's a *this woman keeps nothing of herself in her own life* thing, and the prose put it down so gently that I wanted to reach into the page and shake her — the transcript was blank, and the transcript is the point.
+
+And Randi. God. She does everything a predator does and none of it is a lie yet. The little routine for Cassie, "yes like the adjective," the door left open for the other girl to hand a name back into and Cassie flat-refusing it. Randi said her own name like a guest arriving at someone else's party she owns. And then within the hour: "you're a total fox," the lavender latte, "love you, girl," the hand flat between the shoulder blades, the walking away backward to land *see you later* like a decision already in a calendar. That's a woman running a charm offensive, and it's working, and Vee is standing under that gold sign holding an empty cup and spinning about it. I wanted to scream a little. Which means the book is working on me.
+
+Cassie is the only person in this chapter who is awake. "Goodbye, Vee." Not *bye,* not *text me,* the whole word, flat, the word for a longer parting than Wednesday. I was reading a chatty coffee scene and that one word dropped the temperature three degrees. She's the canary and nobody has noticed she's singing. Who is this girl? The wrong textbook and then the right one, the ball cap pulled down, "I've got a thing." She's watching something she can't name yet with a flat, precise, un-anxious loyalty, and I'd take a whole chapter about her over another moment of - wait, no. I'd take a whole chapter about her, full stop. I'd be there.
+
+And the guy isn't even here. Randi was looking at Vee all afternoon with the whole face lit, and the whole face lit was a woman who'd been given a shopping list the day before and is doing her errands well, and she's excited, the little footwork, the squeak, the *yes* in the register she only uses in his bed. The chapter lets me watch that yes from the victim's side and I understand why Pace finds it intoxicating and why I find it repulsive, and I'm reading on with a stomach ache. There's one thing worse than being deceived: being the instrument of someone else's desire aimed at your own friend. And Randi is going to have to sit with Vee over coffee and take notes for Pace and look at her, and her *yes* was a bare fact before she could dress it, and I think she's in trouble.
+
+What didn't work: the lecture drags for me — Vee letting the graphs go by and the professor droning is the one stretch I skimmed, the one place the chapter got a little full of itself in the "the sound a class makes" register. And the style keeps doing the same trick — the em dash, the italic, the "here's what she can't see" — which is gorgeous but at four chapters it's the same chord. I'm not tired of it yet. I'm close.
+
+GATE 4 — See You Later
+DECISION: CONTINUE
+CAPTURE: 8
+NEXT: 9
+HEAT: 1
+ROMANCE: 2
+ALMOST-STOPPED: "and somewhere around the third graph it stopped being words and became the sound a class makes" — I did skim a paragraph of lecture, genuinely, but the door-waiting at the top had me, and Cassie's "Goodbye, Vee" put me back in my body.
+WHY: I came out of this chapter with a bad stomach and a full heart, which is the combination I'm here for. The chapter is slow but it's *aware* — the trap is on the page, Vee can't see it, Cassie can see something, Randi is glowing and lying by omission about being alive. I want the next chapter now, and I want it from Vee's side, and I want to be at that bench when it arrives.
+
+LEDGER
++ LOVE: Vee, wholly — the clean page and the date, the way she reads a room and then apologizes to herself for it, the cardigan worn on purpose and never mentioned. I'd like her to get out of this alive and I don't think she will get out un-cooked.
++ FEAR: that Vee will get everything she's been starving for, exactly as much as she can swallow, and that there will be a transcript her whole life is being kept on that she can't read.
++ SUSPICION: Cassie knows something. Not in a magical way — she's clocked the oddness and she's already handling it. "Goodbye, Vee" was a first act of a thing, and she'll be in the way of it before the book is done.
++ WAITING: for Pace and Vee to share a room. Randi has been shown to be very good at this machine and Pace has too, and I want to see the machine meet someone who doesn't know there's a plan.
+~ W3.1 ANSWERED: Vee has been drawn in — the stats lecture, the coffee, the sign she was finally let in under. It was better than I'd hoped and worse than I feared.
+~ S3.3 ANSWERED: the stats class was the way in, and Randi went home with plenty of something to say for once. And none of it was true.
+~ S1.4 CONFIRMED: Randi's done the courting, and it was for herself, brightly, with the whole hundred-watt face on.
+~ L3.4 SHIFTED: the dropped stride and the bare yes are now as bad as they are good — she's already in it, and it's not just about her own wanting anymore.
+~ F1.1 DEEPENED: the plan didn't use Vee blindly; it's *charmed* her blind. That's worse.
+~ F2.1 DEEPENED: Randi's lying-to-herself gave Vee a lavender latte and a *see you later*, and I don't think there was a single deliberate evil in it.

@@ -16,5 +16,12 @@ Walk one at a time; the author rules.
 | reflection taking a second lap | ch7, ch11, ch14 |
 | inventory (clothes, closet, shoes, landscape) | ch3, ch10, ch17, ch21, ch22 |
 
+**Convergence (2026-12-19, sapphic-reader and romantasy added):**
+- **ch7** — `romantasy` and `sapphic-reader` both quote "He wasn't gorgeous. She'd decided that on the walk, trying to be fair about it." (a second appraisal of Pace after the coffee shop). Strongest entry.
+- **ch2** — low for fsog (6), romantasy (7), sapphic (7): the "not-crying" stretch ("around there I glanced at my to-read pile").
+- **ch17** (outfit deliberation) and **ch22** (shoe montage) — `romantasy` independently.
+- Singletons from `romantasy`: ch12 (new cafeteria, new girls), ch24 (the casserole go-round).
+- ch36/ch41 openings (slides; laundry hall) — every default lane's low, but NEXT stays high: breathers. Trim the opening at most.
+
 Not on this list: ch51 "a stripper's" — left standing, designed
 (`meta-triage-old-acquaintances.md`, 2026-12-18).

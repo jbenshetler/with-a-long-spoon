@@ -36,7 +36,7 @@ import authorship_audit  # noqa: E402  (run_claude, OPENROUTER_MODELS, CLAUDE_PR
 PANEL_ROOT = REPO / "reviews" / "capture-panel"
 PROTOCOL = "capture-panel-v1"
 SAMPLE_SLUGS = ["the-bench", "standards", "the-pointing-game", "see-you-later"]
-PERSONAS = ["romance-graduate", "fsog-refugee", "relationship-first"]
+PERSONAS = ["romance-graduate", "fsog-refugee"]  # relationship-first retired 2026-12-19
 # Standing three (author ruling 2026-09-27, persona calibration drafts-2026-09-27):
 # relationship-first took the third seat; consent-sensitive is ON REQUEST (free-sample
 # runs and any run touching the reveal chapters); romantasy-refugee is selectable for
