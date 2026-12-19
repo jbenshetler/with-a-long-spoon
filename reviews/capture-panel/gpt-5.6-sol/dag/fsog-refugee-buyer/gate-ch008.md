@@ -1,0 +1,41 @@
+*capture-dag-v3-grounded · gate ch008 · gpt-5.6-sol · fsog-refugee-buyer · prompt-sha 0dcf24d08837 · prose-sha b4dea2c4af1e · dated · memory grounded: facts none + raw ch001..ch007 · history ch001..ch007 · ledger no seed e87286910634 · 2026-12-18*
+
+REACTION — Oh, this was seduction by feeding, and I fell for every bite of it.
+
+“May I choose?” went straight through me. Not because she is incapable of ordering dinner, and not because he wants to prove he knows better. She hands him a choice she genuinely does not know how to make, and he receives it as something precious: checks the one boundary that matters, considers what will give her pleasure, then builds an experience she could not have asked for because she did not have the names. That is exactly the surrender I want. Not helplessness. Relief. The extraordinary pleasure of letting somebody attentive carry the evening and discovering he has carried you somewhere better than you could have directed him.
+
+And food is becoming such an intimate language with these people. Pace knows Randi will eat thin apple slices. He remembers Vee’s enormous froyo. Now Vee arrives having accidentally missed a whole day of eating because she was making herself right for him, and he takes her somewhere warm and orders abundance into the hollow. He does not watch her appetite like it is a spectacle. He eats, she follows, and eventually she stops watching herself eat. That nearly made me cry. “It kept going down and down into something that had been empty a lot longer than since noon” is the whole woman. She is hungry for food, attention, novelty, rest, permission, a man who will choose carefully after she says yes—and Pace is answering all of it without making her ashamed of needing any.
+
+I loved the unfamiliar restaurant because it gave me the first real sense of Vee entering Pace’s world rather than simply receiving his concentrated attention in hers. Christine knows him. He has history here, habits here, affection he has earned by returning. He is not performing sophistication for Vee; he is bringing her to a place where he is already known and letting her discover it beside him. The care in his polished old boots got me too. Of course she notices that he maintains things instead of replacing them. I am already wondering whether that is what he believes he can do with people—and whether Daphne is the person who taught him that care is not always repair.
+
+But the thing that undid me was Vee resting. She lets the conversational thread drop. She drifts in his voice. She stops bracing for the bill to come due. She discovers that surrendering the work of the evening does not make her disappear; it lets her be more fully there. Pace’s attention has been intensely erotic to me from the beginning, but this was the first time I felt how profoundly restful it could be for Vee. She is accustomed to managing what people see when they look at her body and managing the social rhythm so nobody notices a beat has gone wrong. With him, she can miss the beat and nothing bad happens. I understand completely why following him takes nothing out of her.
+
+And yes, watching his hand at dinner was hot. The bread, the food caught on the side of it, his mouth, Vee losing the thread because she is imagining that competence turned toward her—I was right there. Then the powerlifting answer quietly explained the forearms and the measured way he inhabits his body without turning it into a display. “I compete. Badly” was so much more attractive than false modesty or swagger. He has this whole physical life she did not expect from the math man, and she is beginning to understand that those hands are not an idle fantasy.
+
+The kiss was perfect for me because her first no counted immediately. Pace did not make a theater of respecting it, did not coax, bargain, hover, or wait with a knowing smile for her to surrender. He accepted the rule and began walking again. That is what made her exception hers. She had to stop him. She had to let the silence become uncomfortable, name the exception, close the distance, and cross the last inch herself. Then, after the first small kiss, he gave the choice back again. He kept making room for Vee’s desire to become active rather than merely responsive, until she was the one who leaned in and took more.
+
+That distinction is everything to me. He controlled the evening beautifully—where they went, what they ate, the pace, the long way home—but at the threshold where control could have become pressure, he stopped completely. She was swept because she wanted to be swept. I could live inside that second kiss, with the mint still in their mouths and both of them smiling.
+
+Which is also why the hidden plan hurts more now. This date is real. His care is real. Her exception is real. She has chosen him outside the glow of their first afternoon, and he has been meticulous about never taking one inch she does not offer. But she still believes this exceptional man independently saw her across a coffee shop and came over because something about her stopped him. She does not know Randi sent him. Pace is protecting the truth of every visible yes while withholding the fact that the entire road to those yeses was designed by him and the glamorous woman Vee also wants without knowing it. The gentler he is, the more devastating that discovery will be.
+
+And Randi is absent from the chapter but not from my mind. She demanded every detail of froyo. What is she going to do with this dinner? With Pace choosing Vee’s food, feeding the appetite she recognized first, holding her hand, kissing her with mint in their mouths? Randi can tell herself she sent Pace to Vee for the sexual plan. She cannot keep doing that once he begins giving Vee the same exquisite attention that found Randi on the bench. I need the report-back immediately, and I am already afraid of the smile Randi will arrange when she hears about the kiss.
+
+I would text my friend: “He took the lonely hungry girl somewhere warm, asked ‘May I choose?,’ ordered a whole table of things she didn’t know how to name, let her stop performing conversation, and when she said she doesn’t kiss men she’s just met HE ACCEPTED IT AND WALKED AWAY—so she physically stopped him and made the exception herself. Then he kissed her exactly as much as she asked for until SHE WENT BACK FOR MORE. I am deceased, but she still doesn’t know his girlfriend sent him.”
+
+GATE 8 — May I Choose
+DECISION: CONTINUE
+CAPTURE: 10
+NEXT: 10
+HEAT: 2
+ROMANCE: 3
+ALMOST-STOPPED: none
+WHY: Pace turned choosing into an act of attentive service, fed Vee past the point where she stopped monitoring herself, and made her first no so completely final that changing it had to become her own unmistakable act. The kiss was wholly hers, which makes the concealed plan more dangerous than ever—and now I urgently need Randi’s reaction to learning that Pace and Vee have crossed this threshold.
+
+LEDGER
++ LOVE: Vee discovering that she can hand Pace a choice, let a conversational thread fall, and rest inside his attention without disappearing or owing him a performance.
++ LOVE: Pace accepting Vee’s rule about kissing without argument or expectation, so that stopping him, making the exception, and returning for the deeper kiss all belong unmistakably to her.
++ WAITING: For Randi to hear about Pace choosing Vee’s dinner, holding her hand, and kissing her—and for the arranged smile that may appear when the tenderness becomes harder to classify as merely their game.
+~ L1.3 DEEPENED: Pace receives “May I choose?” as a responsibility, feeds Vee with careful abundance, and stops at every threshold until her desire actively crosses it.
+~ F4.1 SHIFTED: Vee is no longer merely responding inside the immediate glow of being chosen; she carries her answer home, chooses dinner, gives Pace control where she wants relief, and initiates both kisses, though the larger path remains concealed.
+~ F5.3 DEEPENED: The date and kiss are so genuinely attentive—and Pace guards Vee’s visible choices so scrupulously—that learning he was secretly sent to her may make the false origin feel even more like a betrayal of everything real that followed.
+~ W7.3 ANSWERED: Vee gives Pace the yes after a night apart, then keeps choosing him through dinner and across the final inch of the kiss.
