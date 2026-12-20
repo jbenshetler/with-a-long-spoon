@@ -201,7 +201,7 @@ PERSONAS = REPO / "reviews" / "capture-panel" / "personas"
 READERS = [("rom-grad-bicurious", "TARGET: must want to buy"),
            ("fsog-refugee", "TARGET: must want to buy"),
            ("dark-romance", "WARN OFF: must see this is not their book"),
-           ("sapphic-reader", "DO NOT OVER-PROMISE: may come for the attraction; must not be sold a sapphic romance")]
+           ("sapphic-reader", "SECONDARY TARGET: should want to buy, knowing the romance is Vee and Pace and the women's thread builds slowly; must not be promised more between the women than this volume delivers")]
 
 
 def readers() -> str:
@@ -316,8 +316,9 @@ JUDGE_SYS = ("You judge jacket copy for a literary erotica series, blind. Rank e
              "copy that sells the volume without spending its best lines. Return JSON only.")
 RUBRIC = """Judge each candidate on:
 1. Reader fit: would the two TARGET readers buy on it? Would the dark-romance reader
-   see it is not their book? Does it signal the sapphic attraction honestly (warning
-   the f/f-averse) without selling the queer reader a sapphic romance?
+   see it is not their book? Would the sapphic reader buy it (secondary target) while
+   expecting no more between the women than this volume delivers, with Pace plainly the
+   centre? Is the f/f-averse reader warned?
 2. Honesty: every promise is delivered by this volume (see the brief); nothing past it
    is spent; the plan is foregrounded; no threesome promised before Book Five.
 3. Fresh lines: no quoting or near-quoting of the book's own signature lines.

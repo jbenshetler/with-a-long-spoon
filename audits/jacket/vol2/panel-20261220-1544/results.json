@@ -1,0 +1,312 @@
+[
+ {
+  "persona": "sapphic-reader",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "control"
+  ],
+  "buy": "control",
+  "buy_position": 0,
+  "likelihood": {
+   "control": 4.0
+  },
+  "why": "I’d buy it: the hunger, body specificity, and Randi wanting every detail sound genuinely charged, and “psychologically exact” is catnip. The secret arrangement is appalling, but potentially the good, character-revealing kind of appalling.",
+  "nearly_put_off": "Randi passing Vee’s intimate confidences to the man they secretly selected for her comes perilously close to coercion dressed up as erotic sophistication.",
+  "between_women": "I expect the lingering kisses to become explicit sex by roughly the first third, with Vee only later discovering that her intimacy with Randi was entangled with the scheme."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "control"
+  ],
+  "buy": "control",
+  "buy_position": 0,
+  "likelihood": {
+   "control": 4.0
+  },
+  "why": "I’d buy it for Vee’s hunger, Randi’s charged attention, and the promise that sex will expose everyone’s rationalizations rather than merely decorate the plot. The secret arrangement is appalling, but the blurb seems to understand that instead of selling the violation as uncomplicatedly hot.",
+  "nearly_put_off": "Randi passing on Vee’s intimate confidences—and both lovers secretly choosing her—comes perilously close to coercion dressed as seduction; also, it’s book two.",
+  "between_women": "I expect the lingering kisses to become explicit sex around the middle, with Vee initially believing it is a separate, newly crossed line before discovering Randi and Pace planned her involvement together."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "control"
+  ],
+  "buy": "control",
+  "buy_position": 0,
+  "likelihood": {
+   "control": 4.0
+  },
+  "why": "Two women with a charged brunch-table intimacy, and I'm a step ahead of Vee the whole time. That's the delicious-dread setup I buy by the armful. The explicit, psychologically exact pitch also sounds like it has actual prose behind it, not a checklist.",
+  "nearly_put_off": "It's a man-woman-woman triangle, so it could be queerbait with a man at the center. The secret-sharing setup is also a little manipulative, and being second in a series I'd worry about missing context. The 'Vee calls it friendship' line made me trust it enough to keep reading.",
+  "between_women": "I expect the brunch confessions and longer goodbye kisses to turn into real touch, and Randi and Vee to actually have sex, probably by the middle of the book, with Pace in the picture rather than absent."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "control"
+  ],
+  "buy": "control",
+  "buy_position": 0,
+  "likelihood": {
+   "control": 4.0
+  },
+  "why": "Two women with real heat (brunch confessions, kisses that linger longer each time) and the reader a step ahead of Vee is a delicious setup. Explicit, literary and psychologically exact is what I keep saying I want and then actually buy.",
+  "nearly_put_off": "It's a man-woman book at its core, and the Pace/Randi lovers-who-chose-her-together setup could be Vee as a fantasy for him, or queerbait. The 'I'm a second book' problem and the ambiguity about whether Vee and Randi ever actually touch also gave me pause. The manipulation could read as coercion dressed up as sexy.",
+  "between_women": "I expect Randi and Vee to move from the lingering goodbye kisses to actually sleeping together, probably in the middle or later part of the book, with Randi's real feelings complicating the setup. I'm not certain it happens on the page, and that's the risk."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "control"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "control": 2.0
+  },
+  "why": "It’s explicit and psychologically exact, but the heat is centered on Pace and the Randi thread reads like F/F seasoning around a man-centered arrangement. I’m not buying book two hoping the women finally touch.",
+  "nearly_put_off": "Randi wanting every detail and the goodbye kisses getting longer is catnip, but “they chose her together” with Pace as the axis smells like a triad fantasy built for him.",
+  "between_women": "In A, I’d expect Vee and Randi’s confidences and goodbye kisses to escalate into an actual woman-woman encounter, probably mid-to-late and mediated through Pace, which is too conditional for me."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "control"
+  ],
+  "buy": "control",
+  "buy_position": 0,
+  "likelihood": {
+   "control": 4.0
+  },
+  "why": "The brunch confessions and goodbye kisses that keep lasting longer got me, and literary erotica with a woman's hunger central is exactly the kind of messy heat I'd sample. I'd read the sample to confirm Randi and Vee get real page time and it isn't just M/F with sapphic garnish.",
+  "nearly_put_off": "The first half of the blurb is Pace worshipping Vee's body, and the hidden 'they chose her together' setup could slide into unicorn-hunting or bisexuality-as-seasoning if the women's desire stays a tease.",
+  "between_women": "I expect Randi and Vee's charged brunches and lingering goodbye kisses to escalate into explicit woman-woman sex once Vee learns Randi and Pace are lovers, probably around the midpoint or after the reveal, with Vee's desire for Randi made central rather than decorative."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "gemini-helium",
+  "rep": 0,
+  "order": [
+   "control"
+  ],
+  "buy": "control",
+  "buy_position": 0,
+  "likelihood": {
+   "control": 3.0
+  },
+  "why": "\"Literary erotica: contemporary, explicit, and psychologically exact\" paired with *you're just finally hungry out loud* hits the exact messy, slightly dangerous nerve I'm always chasing. I'm wary of the setup turning into bait, but the heat and dramatic irony here have me curious enough to take the gamble.",
+  "nearly_put_off": "Jumping in at Book Two, plus the distinct whiff of a couple unicorn-hunting behind Vee's back and trading her intimate confidences between themselves—if Randi turns out to be a wingwoman warming Vee up for Pace, I'm DNFing.",
+  "between_women": "I expect the brunch-table tension and lingering kisses between Vee and Randi to escalate into explicit sex somewhere past the halfway mark, though I'm bracing for it to stay stuck in confessionals and longing until the last quarter while Pace gets most of the page time."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "gemini-helium",
+  "rep": 1,
+  "order": [
+   "control"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "control": 2.0
+  },
+  "why": "I'm a sucker for messy ethics and explicit literary erotica, and that 'finally hungry out loud' line almost had me clicking the sample, but this is Book Two of a series I haven't touched and the blurb reads way too much like a couple secretly unicorn-hunting their oblivious friend. It feels less like dangerous queer tension and more like waiting to see if the women are going to be real for each other or just fodder for Pace.",
+  "nearly_put_off": "The fact that Randi and Pace are trading her private confessions behind her back gives me real coercion/male-gaze hives, and the blurb still has Vee mostly talking about him over brunch while calling it friendship.",
+  "between_women": "I expect a long stretch of charged brunch talk and lingering goodbye kisses that finally crosses into an actual explicit hookup between Vee and Randi somewhere past the halfway mark—probably right before or right after the secret blows up and turns into a threesome with Pace."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "ergo-1.0",
+  "rep": 0,
+  "order": [
+   "control"
+  ],
+  "buy": "control",
+  "buy_position": 0,
+  "likelihood": {
+   "control": 4.0
+  },
+  "why": "Randi telling Vee she’s just finally hungry out loud is a genuinely good line, and the confessions plus goodbye kisses that keep lasting longer sound like appetite changing a friendship in real time. Explicit and psychologically exact is exactly my weakness; I’d buy it for Vee and Randi, with the secrecy giving everything a nasty little charge.",
+  "nearly_put_off": "The courtly male mathematician and the couple secretly choosing Vee together could turn into unicorn-hunting, bisexuality-as-seasoning nonsense; if the book treats keeping Vee in the dark as consent rather than a betrayal with consequences, I’m out.",
+  "between_women": "The kissing and intimate confessions sound like they begin almost immediately, and I’d expect Vee and Randi to escalate to explicit sex with each other within roughly the first third, with their attachment becoming emotionally central rather than just a show for Pace."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "ergo-1.0",
+  "rep": 1,
+  "order": [
+   "control"
+  ],
+  "buy": "control",
+  "buy_position": 0,
+  "likelihood": {
+   "control": 4.0
+  },
+  "why": "Randi wanting every detail slowly and those goodbye kisses lasting longer is specific, hungry tension, not “unexpected connection” fog. “You’re just finally hungry out loud” gives me a voice and a Vee I want to follow—greedy, confused, and not being shamed for either.",
+  "nearly_put_off": "The secret “they chose her together” setup could turn into deception sold as sophisticated polyamory, and I’m wary of paying for Randi/Vee tension while most of the explicit pages belong to Vee and Pace.",
+  "between_women": "I expect Randi’s slow questioning and those lengthening kisses to become explicit sex and a real mutual attachment around the first third, with the Pace deception making it messier rather than reducing Randi to one-scene threesome garnish."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "control"
+  ],
+  "buy": "control",
+  "buy_position": 0,
+  "likelihood": {
+   "control": 4.0
+  },
+  "why": "I’d buy it: the secrecy is genuinely messy, the desire sounds specific rather than copy-pasted, and “psychologically exact” plus explicit is basically bait designed for me. I also want to see whether Vee’s hunger for Randi becomes real on its own terms instead of decorative bisexuality.",
+  "nearly_put_off": "Starting with book two, and the possibility that Pace and Randi’s secret arrangement turns Vee’s consent into a sexy technicality."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "control"
+  ],
+  "buy": "control",
+  "buy_position": 0,
+  "likelihood": {
+   "control": 4.0
+  },
+  "why": "I’d buy it: the secret arrangement is genuinely messy, the desire sounds specific rather than copy-pasted, and “psychologically exact” plus explicit is basically bait designed for me. I also want to see whether Vee’s attraction to Randi becomes real on its own terms instead of existing for Pace.",
+  "nearly_put_off": "Randi passing Vee’s intimate confidences to Pace—and both of them secretly choosing her—could turn coercive fast if the book isn’t sharply aware of the betrayal."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "control"
+  ],
+  "buy": "control",
+  "buy_position": 0,
+  "likelihood": {
+   "control": 4.0
+  },
+  "why": "Okay, the dramatic-irony setup is a hook: the reader knows Vee is being played by both lovers while she thinks she's just confiding in a friend. The woman-woman brunch tension with the slow-building kisses is exactly what I'd click a sample for, and \"explicit\" plus \"psychologically exact\" promises the spice will matter. I'd still read the reviews to check the ending.",
+  "nearly_put_off": "Being the second book in a series I haven't read, and the \"literary erotica\" label made me worry it would be sex written as tragedy or staged for the male gaze. The Randi/Pace setup also raised the question of whether the woman-woman part is real or just decorative."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "control"
+  ],
+  "buy": "control",
+  "buy_position": 0,
+  "likelihood": {
+   "control": 4.0
+  },
+  "why": "Okay, the dramatic-irony setup, where the reader knows Pace and Randi are in on it while Vee doesn't, is a hook, and the brunch-table confiding with the 'friendship' kisses is exactly the woman-woman tension I'd pretend not to linger on. 'Warmer and more explicit' means the payoff is promised, and the last line is good enough that I clicked the sample.",
+  "nearly_put_off": "The 'literary erotica... psychologically exact' tag made me wary of sex written as tragedy, and the setup could slide into a manipulation-as-sexy situation. Being book two with a 'chose her together' setup, I'm also a little worried I'd be lost without the first book."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "control"
+  ],
+  "buy": "control",
+  "buy_position": 0,
+  "likelihood": {
+   "control": 5.0
+  },
+  "why": "Distinctive, charged, and explicit, with a heroine actually drawn to Randi instead of that being decorative, plus dramatic irony that makes the dread and payoff feel built in. The secret three-way setup and “psychologically exact” promise are exactly the messy tension I want.",
+  "nearly_put_off": "It’s book two and I haven’t read book one; “literary erotica” can sometimes mean sex written as tragedy, but the explicit promise and the premise won me over."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "control"
+  ],
+  "buy": "control",
+  "buy_position": 0,
+  "likelihood": {
+   "control": 4.0
+  },
+  "why": "Lit erotica that actually promises explicit heat and \"psychologically exact\" — no fade-to-black bait — and the premise is distinctive: the heroine getting her want handed back to her at brunch, the two goodbye kisses getting longer, the dramatic irony that I know what she doesn't. The Randi thread is the thing that would actually make me click buy, not the mathematician. I'd sample and probably buy, because it sounds like tension building toward a payoff instead of suffering elegantly.",
+  "nearly_put_off": "\"Literary erotica\" makes me nervous I'll get gorgeous prose and a woman being humiliated in cool, tasteful ways with nobody actually horny — plus being a step ahead of Vee sounds like watching someone be a fool, and the couple-chose-her-together setup could read as her being a pawn. Two-degrees of wariness, not dealbreakers."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "gemini-helium",
+  "rep": 0,
+  "order": [
+   "control"
+  ],
+  "buy": "control",
+  "buy_position": 0,
+  "likelihood": {
+   "control": 4.0
+  },
+  "why": "Finally a blurb that doesn't read like a trope checklist—it promises actual heat, an exact, possessive guy in the woods, and a woman-to-woman pull that sounds genuinely hungry instead of staged. 'You're just finally hungry out loud' alone buys a sample click from me.",
+  "nearly_put_off": "It's Book Two and I haven't read the first one, and the 'chose her together' setup feels one wrong turn away from cruel coercion or a doormat heroine getting humiliated for a tragic literary ending."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "gemini-helium",
+  "rep": 1,
+  "order": [
+   "control"
+  ],
+  "buy": "control",
+  "buy_position": 0,
+  "likelihood": {
+   "control": 4.0
+  },
+  "why": "The line 'you're just finally hungry out loud' basically sold me by itself, and a manipulative throuple premise that promises to be actually explicit instead of tasteful literary bait is way more interesting than another billionaire trope list. I'm also a total sucker for that lingering-kisses tension between two women when it feels real.",
+  "nearly_put_off": "It's book two so I'd probably annoyedly go check if I have to read book one first, and 'psychologically exact' makes me slightly nervous it'll just be Vee spiraling inside her own head while getting played like a doormat."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "ergo-1.0",
+  "rep": 0,
+  "order": [
+   "control"
+  ],
+  "buy": "control",
+  "buy_position": 0,
+  "likelihood": {
+   "control": 4.0
+  },
+  "why": "The dramatic irony is doing real work: Vee thinks she’s confessing into a safe friendship while I know exactly how exposed she is, and the Randi tension sounds properly charged. Sharp, specific, and not another trope stack in a suit—I’d buy it for the heat and the impending emotional damage.",
+  "nearly_put_off": "The secret-lovers setup could curdle into coercion sold as profundity, and “walking into fire” makes me suspect an elegantly miserable ending. Starting with book two is also annoying."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "ergo-1.0",
+  "rep": 1,
+  "order": [
+   "control"
+  ],
+  "buy": "control",
+  "buy_position": 0,
+  "likelihood": {
+   "control": 4.0
+  },
+  "why": "“Hungry out loud” is a hell of a hook: this sounds explicit, slow-building, and psychologically nasty, with Vee’s appetite at the center rather than some interchangeable rich man. The promise that it becomes real for all three—and costs them—gives the heat an actual plot.",
+  "nearly_put_off": "Randi and Pace secretly choosing Vee could curdle into coercion or a staged threesome, and “literary erotica” sometimes means beautiful circling with no payoff."
+ }
+]

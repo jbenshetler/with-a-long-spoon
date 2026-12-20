@@ -16,8 +16,9 @@ description and the jacket text — never the book or the plan.
 Readers and what success means:
   rom-grad-bicurious, fsog-refugee  targets: a high buy rate
   dark-romance                     the reader to warn off: success is "none"
-  sapphic-reader                   interest without being promised a sapphic romance;
-                                   read her "nearly put off" lines
+  sapphic-reader                   secondary target (author 2026-12-20): a buy rate, and
+                                   no answer expecting more between the women than the
+                                   volume delivers; read her "nearly put off" lines
 
 Report: buy share and mean likelihood per jacket, per persona and per model, with a 90%
 interval on the buy share; and the pick share by POSITION, which measures the models'
@@ -51,8 +52,8 @@ MODELS = ["gpt-5.6-sol", "claude-sonnet-5-5", "deepseek-v4.1-flash-1214", "glm-5
           "kimi-k3.1-pro"]
 
 ASK = """You are browsing an online bookstore for your next read. These are the descriptions
-of a few books, each the second book in a series (you have not read the first). Read
-them as you really would, as the reader described in your instructions.
+of a few books, {which}. Read them as you really would, as the reader described in
+your instructions.
 
 {body}
 
@@ -60,11 +61,26 @@ Which ONE would you actually buy? If none of them, say so. Return JSON only:
 {{"buy": "A" | "B" | ... | "none",
  "likelihood": {{"A": 1-5, ...every label}},
  "why": "one or two sentences, in your own voice",
- "nearly_put_off": "what almost stopped you, or nothing"}}"""
+ "nearly_put_off": "what almost stopped you, or nothing"{extra}}}"""
+
+ORDINAL = {1: "first", 2: "second", 3: "third", 4: "fourth", 5: "fifth"}
+# Asked of the sapphic reader only (author 2026-12-20): what she expects between the
+# women, sorted by hand against the volume's rung (matches / overshoots / undershoots).
+BETWEEN_WOMEN = {"sapphic-reader": (
+    ',\n "between_women": "in one sentence: in the book you chose (or, if none, the one '
+    'that came closest), what do you expect to happen between the women, and roughly '
+    'how far in?"')}
+
+
+def which(volume: int) -> str:
+    if volume == 1:
+        return "each the first book in a series"
+    return (f"each the {ORDINAL.get(volume, str(volume) + 'th')} book in a series "
+            "(you have not read the earlier ones)")
 
 
 def one(job):
-    persona, model, rep, labels_texts, paid = job
+    persona, model, rep, labels_texts, paid, volume = job
     order = list(labels_texts)
     rng = random.Random(f"{persona}|{model}|{rep}")
     rng.shuffle(order)
@@ -73,7 +89,8 @@ def one(job):
     system = (jt.PERSONAS / f"{persona}.md").read_text(encoding="utf-8")
     label = f"panel-{persona}-{model}-{rep}"
     try:
-        raw = jt.call(model, system, ASK.format(body=body), label, paid)
+        raw = jt.call(model, system, ASK.format(body=body, which=which(volume),
+                                                extra=BETWEEN_WOMEN.get(persona, "")), label, paid)
         m = re.search(r"\{.*\}", raw, re.S)
         data = json.loads(m.group(0)) if m else {}
     except Exception as e:  # noqa: BLE001
@@ -91,7 +108,8 @@ def one(job):
     return {"persona": persona, "model": model, "rep": rep, "order": order,
             "buy": to_key.get(buy, "none"), "buy_position": letters.index(buy) if buy in letters else None,
             "likelihood": lik, "why": data.get("why", ""),
-            "nearly_put_off": data.get("nearly_put_off", "")}
+            "nearly_put_off": data.get("nearly_put_off", ""),
+            **({"between_women": data.get("between_women", "")} if persona in BETWEEN_WOMEN else {})}
 
 
 def interval(k: int, n: int) -> str:
@@ -129,6 +147,13 @@ def report(results, keys) -> str:
         for r in rs[:12]:
             if r.get("nearly_put_off") and r["nearly_put_off"].lower() not in ("nothing", "none"):
                 out.append(f"- ({r['model']}, chose {r['buy']}) {r['nearly_put_off']}")
+        bw = [r for r in rs if r.get("between_women")]
+        if bw:
+            out.append("\nExpects between the women (sort by hand against the volume's rung):")
+            for k in keys + ["none"]:
+                for r in bw:
+                    if r["buy"] == k:
+                        out.append(f"- ({r['model']}, chose {k}) {r['between_women']}")
         out.append("")
     pos = defaultdict(int)
     for r in ok:
@@ -152,7 +177,7 @@ def main() -> None:
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
     texts = {Path(f).stem: Path(f).read_text(encoding="utf-8").strip() for f in a.jackets}
-    jobs = [(p, m, r, texts, a.paid) for p in a.personas for m in a.models
+    jobs = [(p, m, r, texts, a.paid, a.volume) for p in a.personas for m in a.models
             for r in range(a.reps)]
     paid = [m for m in a.models if not m.startswith(("claude-", "gpt-"))]
     print(f"[panel] Book {a.volume} · jackets {', '.join(texts)} · {len(jobs)} calls "

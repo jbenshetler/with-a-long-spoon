@@ -1,0 +1,4040 @@
+[
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "opus",
+   "kimi",
+   "hybrid",
+   "accepted",
+   "sol"
+  ],
+  "buy": "sol",
+  "buy_position": 4,
+  "likelihood": {
+   "opus": 3.0,
+   "kimi": 3.0,
+   "hybrid": 2.0,
+   "accepted": 4.0,
+   "sol": 5.0
+  },
+  "why": "The garlic, borrowed heels, and kisses give me actual scenes and specific desire instead of a polished trope inventory; I believe the chemistry might be distinct, and it promises explicit sex with emotional consequences. I’m also absolutely curious about Vee wanting Randi, especially because it sounds real rather than decorative.",
+  "nearly_put_off": "Starting with book two, plus the risk that “they chose her together” turns the consent language into cover for a manipulative setup."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "kimi",
+   "hybrid",
+   "accepted",
+   "opus",
+   "sol"
+  ],
+  "buy": "sol",
+  "buy_position": 4,
+  "likelihood": {
+   "kimi": 4.0,
+   "hybrid": 3.0,
+   "accepted": 2.0,
+   "opus": 4.0,
+   "sol": 5.0
+  },
+  "why": "E gives me heat, actual emotional stakes, specific sensual detail, and a woman genuinely wanting both of them—not decorative bisexuality staged for him. The deception is messy enough to make me need to know how badly this blows up, while the repeated emphasis on Vee choosing keeps it from immediately reading as coercion.",
+  "nearly_put_off": "It’s book two, and “they chose her together” plus the secret-sharing setup could turn manipulative in a way the book mistakes for sexy."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "gpt-5.6-sol",
+  "rep": 2,
+  "order": [
+   "sol",
+   "opus",
+   "hybrid",
+   "accepted",
+   "kimi"
+  ],
+  "buy": "accepted",
+  "buy_position": 3,
+  "likelihood": {
+   "sol": 4.0,
+   "opus": 3.0,
+   "hybrid": 3.0,
+   "accepted": 5.0,
+   "kimi": 4.0
+  },
+  "why": "D gives me the exact combination I’m embarrassingly susceptible to: explicit hunger, a controlled man withholding one crucial thing, and a friendship tipping into something charged and genuinely messy. The brunch-table line sounds like actual voice rather than a trope inventory, so I’d risk starting with book two.",
+  "nearly_put_off": "The secret setup could become coercion dressed up as sophistication, and “college junior” makes me wary of a tedious power imbalance."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "gpt-5.6-sol",
+  "rep": 3,
+  "order": [
+   "sol",
+   "hybrid",
+   "kimi",
+   "opus",
+   "accepted"
+  ],
+  "buy": "accepted",
+  "buy_position": 4,
+  "likelihood": {
+   "sol": 4.0,
+   "hybrid": 3.0,
+   "kimi": 3.0,
+   "opus": 3.0,
+   "accepted": 5.0
+  },
+  "why": "The line about being “finally hungry out loud” got me, and this is the only version that makes the psychological tension feel as specific and tempting as the sex. It also promises real heat without reading like a pile of tropes in a trench coat.",
+  "nearly_put_off": "Starting with book two, plus the secret lovers/chose-her-together setup could turn manipulative fast if Vee’s consent is only technically respected."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "gpt-5.6-sol",
+  "rep": 4,
+  "order": [
+   "accepted",
+   "kimi",
+   "hybrid",
+   "opus",
+   "sol"
+  ],
+  "buy": "sol",
+  "buy_position": 4,
+  "likelihood": {
+   "accepted": 4.0,
+   "kimi": 3.0,
+   "hybrid": 3.0,
+   "opus": 3.0,
+   "sol": 5.0
+  },
+  "why": "E gets me with the warm kitchen, the borrowed heels, and the promise that the sex and wanting actually matter to the story. The triangle feels genuinely charged rather than like three tropes arranged around a bed.",
+  "nearly_put_off": "It’s book two, and the secret setup edges uncomfortably close to manipulation."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "kimi",
+   "sol",
+   "accepted",
+   "hybrid",
+   "opus"
+  ],
+  "buy": "accepted",
+  "buy_position": 2,
+  "likelihood": {
+   "kimi": 3.0,
+   "sol": 3.0,
+   "accepted": 4.0,
+   "hybrid": 3.0,
+   "opus": 3.0
+  },
+  "why": "C has a hook line, a named heroine, a specific setting, and a promise of heat. \"Warmer and more explicit than the book before it\" tells me the spice will actually arrive. The dramatic irony of being a step ahead of Vee is a tension I'll keep reading for. The others are decent, but C is the one I'd sample.",
+  "nearly_put_off": "Book two of a series I haven't read, and the \"literary erotica... psychologically exact\" tagline could mean elegant suffering with no one horny. The line about the reader being a step ahead is also a bit self-congratulatory. The \"warm reception\" closer is cheesy, but the promised explicitness kept me."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "sol",
+   "accepted",
+   "opus",
+   "kimi",
+   "hybrid"
+  ],
+  "buy": "accepted",
+  "buy_position": 1,
+  "likelihood": {
+   "sol": 2.0,
+   "accepted": 5.0,
+   "opus": 4.0,
+   "kimi": 3.0,
+   "hybrid": 4.0
+  },
+  "why": "B has the hook I can't resist: the dramatic irony of knowing a step ahead of Vee, the brunch table where nothing is too intimate to tell, and Randi's line 'you're just finally hungry out loud.' It also promises heat ('warmer and more explicit') and a woman-woman thread that sounds real rather than staged. The 'walking into fire' closer sells it.",
+  "nearly_put_off": "The 'literary erotica... psychologically exact' tag made me wary of sex written as tragedy, and the 'what it has begun to cost' ending hints at a messy third act. B's voice and its promise of heat kept me reading."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "claude-sonnet-5-5",
+  "rep": 2,
+  "order": [
+   "accepted",
+   "opus",
+   "hybrid",
+   "kimi",
+   "sol"
+  ],
+  "buy": "accepted",
+  "buy_position": 0,
+  "likelihood": {
+   "accepted": 4.0,
+   "opus": 3.0,
+   "hybrid": 3.0,
+   "kimi": 2.0,
+   "sol": 3.0
+  },
+  "why": "A has the hook line, 'you're just finally hungry out loud,' and 'literary erotica, explicit' tells me the heat actually shows up. The dramatic irony of being a step ahead of Vee is the kind of tension I'll read for. The girl-on-girl brunch kisses read as real rather than a decorative phase.",
+  "nearly_put_off": "'Psychologically exact' and 'literary' made me wary of sex written as tragedy, and it's a book two with a trope-y secret-lovers setup. The 'What none of them counted on' and 'cost' lines are borderline manufactured-conflict bait."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "claude-sonnet-5-5",
+  "rep": 3,
+  "order": [
+   "sol",
+   "accepted",
+   "opus",
+   "hybrid",
+   "kimi"
+  ],
+  "buy": "accepted",
+  "buy_position": 1,
+  "likelihood": {
+   "sol": 3.0,
+   "accepted": 5.0,
+   "opus": 3.0,
+   "hybrid": 4.0,
+   "kimi": 3.0
+  },
+  "why": "B has the most voice: the 'you're just finally hungry out loud' line, the promise that it's warmer and more explicit, and the setup where I know more than Vee does. The 'walking into fire' closer sells the heat, and I'm a sucker for a man who's tender with exactly one woman. The sapphic thread is in the blurb and doesn't read as a male-gaze phase.",
+  "nearly_put_off": "'Literary erotica... psychologically exact' sounds like it could be sex written as tragedy, and the 'what it has begun to cost' ending hints at a messy third act. The college-junior, three-way, 'game' setup also risks a manipulation plot that gets presented as sexy."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "claude-sonnet-5-5",
+  "rep": 4,
+  "order": [
+   "kimi",
+   "accepted",
+   "sol",
+   "opus",
+   "hybrid"
+  ],
+  "buy": "accepted",
+  "buy_position": 1,
+  "likelihood": {
+   "kimi": 3.0,
+   "accepted": 5.0,
+   "sol": 4.0,
+   "opus": 3.0,
+   "hybrid": 3.0
+  },
+  "why": "B is the only blurb that promises more heat than the last book and tells me I'll watch the trap close a step ahead of Vee. The 'you're just finally hungry out loud' line made me want to read the brunch scenes, and I'll admit the Randi kisses are what I'd skip ahead for. C was close, because the garlic on the stove and the borrowed heels are good specifics.",
+  "nearly_put_off": "The 'literary erotica, psychologically exact' tag made me worry about elegant suffering with no one actually horny. It's also book two of a series, and the 'best friend who is secretly in on it' setup could turn into a manufactured misunderstanding."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "accepted",
+   "opus",
+   "sol",
+   "hybrid",
+   "kimi"
+  ],
+  "buy": "accepted",
+  "buy_position": 0,
+  "likelihood": {
+   "accepted": 5.0,
+   "opus": 2.0,
+   "sol": 3.0,
+   "hybrid": 2.0,
+   "kimi": 3.0
+  },
+  "why": "A is the only one with a voice—'you're just finally hungry out loud,' 'a warm reception is also what you call walking into fire'—and it tells me the deception is the engine and the heat goes up, not down. The others are the same blurb in a trench coat, just flatter, and C's garlic-and-borrowed-heels detail almost got me but it reads like a checklist.",
+  "nearly_put_off": ""
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "accepted",
+   "kimi",
+   "sol",
+   "hybrid",
+   "opus"
+  ],
+  "buy": "accepted",
+  "buy_position": 0,
+  "likelihood": {
+   "accepted": 5.0,
+   "kimi": 3.0,
+   "sol": 4.0,
+   "hybrid": 3.0,
+   "opus": 2.0
+  },
+  "why": "A has the sharpest voice and the clearest promise of explicit, psychologically charged heat—'hungry out loud' and 'walking into fire' got me—and it makes the Vee/Randi pull feel real instead of decorative.",
+  "nearly_put_off": "Book two in a series I haven't read, plus a triad secret that could be staged for the male gaze; the prose and the 'every step further is hers' consent language won me over."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 2,
+  "order": [
+   "sol",
+   "opus",
+   "accepted",
+   "kimi",
+   "hybrid"
+  ],
+  "buy": "sol",
+  "buy_position": 0,
+  "likelihood": {
+   "sol": 5.0,
+   "opus": 4.0,
+   "accepted": 4.0,
+   "kimi": 3.0,
+   "hybrid": 4.0
+  },
+  "why": "A actually knows what it’s doing: brunch confession as seduction, Randi’s feelings as a real engine instead of a decorative phase, and Pace withholding the word gives it tension without fake miscommunication. It promises explicit, charged interiority rather than a trope inventory.",
+  "nearly_put_off": "That it’s book two and “literary erotica” can sound like a warning label, and I’m wary of the threesome being staged for Pace—but A makes Vee’s want and Randi’s fall feel like the point."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 3,
+  "order": [
+   "sol",
+   "opus",
+   "accepted",
+   "hybrid",
+   "kimi"
+  ],
+  "buy": "sol",
+  "buy_position": 0,
+  "likelihood": {
+   "sol": 5.0,
+   "opus": 2.0,
+   "accepted": 4.0,
+   "hybrid": 2.0,
+   "kimi": 3.0
+  },
+  "why": "A actually gives me a scene — brunch, explicit details, borrowed heels, the garlic on the stove — and the Randi thread reads like real wanting instead of a decorative phase. The 'literary erotica, explicit, psychologically exact' promise plus the dramatic irony is exactly the kind of tension I'd click on.",
+  "nearly_put_off": "It's book two and I haven't read book one, and the blurb spoils the triad setup — but the setup is clear enough and the dramatic irony is the hook."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 4,
+  "order": [
+   "opus",
+   "hybrid",
+   "kimi",
+   "sol",
+   "accepted"
+  ],
+  "buy": "sol",
+  "buy_position": 3,
+  "likelihood": {
+   "opus": 3.0,
+   "hybrid": 2.0,
+   "kimi": 3.0,
+   "sol": 5.0,
+   "accepted": 4.0
+  },
+  "why": "D is the one that sold the heat and the psychological mess in the same breath: garlic on the stove, borrowed heels, confession as seduction, and Randi actually falling instead of being a decorative experiment. It promises explicit literary erotica without letting the vague 'what it will cost' swallow the charge.",
+  "nearly_put_off": "It's book two in a series I haven't read, and the 'every step is Vee's / binds them tighter' tagline edges toward ominous vagueness; I almost hesitated over the inevitable three-way cost."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "gemini-helium",
+  "rep": 0,
+  "order": [
+   "sol",
+   "opus",
+   "accepted",
+   "hybrid",
+   "kimi"
+  ],
+  "buy": "sol",
+  "buy_position": 0,
+  "likelihood": {
+   "sol": 4.0,
+   "opus": 2.0,
+   "accepted": 3.0,
+   "hybrid": 2.0,
+   "kimi": 1.0
+  },
+  "why": "A drops the hook in the first two sentences instead of easing in, skips the 'college junior' tag that makes me feel too old for this, and that borrowed-heels detail with Randi plus the explicit literary erotica label tells me the book knows exactly what it's doing and won't fade to black or treat the women like a detour.",
+  "nearly_put_off": "Jumping straight into Book Two without reading the first one, and the slightly too-neat 'want without shame' phrasing made me briefly worry it might tip into soft therapy-speak."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "gemini-helium",
+  "rep": 1,
+  "order": [
+   "opus",
+   "sol",
+   "kimi",
+   "accepted",
+   "hybrid"
+  ],
+  "buy": "sol",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 3.0,
+   "sol": 5.0,
+   "kimi": 2.0,
+   "accepted": 4.0,
+   "hybrid": 3.0
+  },
+  "why": "B opens with a razor-sharp hook, drops the 'college junior' tag, and promises both actual heat and real psychology instead of a fade-to-black tease. The borrowed heels and Randi genuinely falling in love sold me—it feels charged and real, not staged, and without the ominous 'it will cost them' ending that makes me brace for tragedy.",
+  "nearly_put_off": "Jumping into Book Two without reading the first one, and being a little wary of the 'they chose her together' setup tipping into coercion before it clarifies that every step is hers."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "gemini-helium",
+  "rep": 2,
+  "order": [
+   "opus",
+   "accepted",
+   "sol",
+   "hybrid",
+   "kimi"
+  ],
+  "buy": "sol",
+  "buy_position": 2,
+  "likelihood": {
+   "opus": 3.0,
+   "accepted": 4.0,
+   "sol": 5.0,
+   "hybrid": 3.0,
+   "kimi": 2.0
+  },
+  "why": "It drops the premise in two punchy sentences—brunch confession as seduction is instantly more interesting than another billionaire—and fastening borrowed heels around her ankles actually feels hot and specific, not written for a male gaze. It's also the only one that doesn't wave a 'this will ruin everyone' tragedy flag at the end.",
+  "nearly_put_off": "Being Book Two when I haven't read the first one, and the 'literary erotica' label—half the time that just means sad people having bleak sex instead of being genuinely horny."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "gemini-helium",
+  "rep": 3,
+  "order": [
+   "sol",
+   "accepted",
+   "kimi",
+   "opus",
+   "hybrid"
+  ],
+  "buy": "sol",
+  "buy_position": 0,
+  "likelihood": {
+   "sol": 5.0,
+   "accepted": 4.0,
+   "kimi": 2.0,
+   "opus": 2.0,
+   "hybrid": 3.0
+  },
+  "why": "A's opening hooked me in two seconds, the borrowed-heels detail and the brunch confessions feel genuinely hot without being male-gaze, and skipping 'college junior' makes me much more willing to trust the voice. The 'contemporary, explicit, and psychologically exact' tag promises it actually delivers heat and knows what it's doing.",
+  "nearly_put_off": "It's book two of a series I haven't read, and the whole 'they chose her without telling her' setup brushes close to coercion—especially with 'every step is Vee's' trying to reassure me."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "gemini-helium",
+  "rep": 4,
+  "order": [
+   "sol",
+   "kimi",
+   "accepted",
+   "opus",
+   "hybrid"
+  ],
+  "buy": "sol",
+  "buy_position": 0,
+  "likelihood": {
+   "sol": 5.0,
+   "kimi": 2.0,
+   "accepted": 4.0,
+   "opus": 2.0,
+   "hybrid": 2.0
+  },
+  "why": "The opening hook grabs me instantly, it explicitly promises heat without waving the 'tragic ending' flag like the others, and it skips the 'college junior' detail that makes B, D, and E feel too young. Mostly, it nails the line about Vee wanting both the man and the woman equally—that feels charged and real, not like a decorative phase or male-gaze bait.",
+  "nearly_put_off": "Jumping into Book Two cold, the 'literary erotica' tag making me check reviews for a depressing ending, and the faint coercion red flag in 'never guessing that the confession is part of the seduction'—I'd need to trust the book knows what it's doing."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "ergo-1.0",
+  "rep": 0,
+  "order": [
+   "kimi",
+   "opus",
+   "sol",
+   "hybrid",
+   "accepted"
+  ],
+  "buy": "accepted",
+  "buy_position": 4,
+  "likelihood": {
+   "kimi": 3.0,
+   "opus": 3.0,
+   "sol": 4.0,
+   "hybrid": 2.0,
+   "accepted": 5.0
+  },
+  "why": "E has the only line I’d stop scrolling for: ‘you’re just finally hungry out loud.’ The dramatic irony, the genuine Vee/Randi charge, and heat that threatens to wreck the original arrangement make it sound psychologically alive rather than like a trope inventory.",
+  "nearly_put_off": "The secret ‘we chose her together’ game could curdle into coercion or male-gaze nonsense fast, and ‘psychologically exact’ sometimes means gorgeous sentences circling the same feeling for forty pages. Jumping in at book two doesn’t help."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "ergo-1.0",
+  "rep": 1,
+  "order": [
+   "kimi",
+   "hybrid",
+   "sol",
+   "accepted",
+   "opus"
+  ],
+  "buy": "accepted",
+  "buy_position": 3,
+  "likelihood": {
+   "kimi": 2.0,
+   "hybrid": 3.0,
+   "sol": 4.0,
+   "accepted": 5.0,
+   "opus": 2.0
+  },
+  "why": "D has the sharpest voice and the best kind of trouble: the sex sounds specific to Vee, and knowing what she doesn't gives every confession both heat and dread. I'd stop for that 'finally hungry out loud' line, then stay for the fallout.",
+  "nearly_put_off": "Randi and Pace's secret game is one bad scene away from coercion dressed up as seduction, and I hate being dropped into book two cold."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "ergo-1.0",
+  "rep": 2,
+  "order": [
+   "hybrid",
+   "sol",
+   "opus",
+   "kimi",
+   "accepted"
+  ],
+  "buy": "sol",
+  "buy_position": 1,
+  "likelihood": {
+   "hybrid": 3.0,
+   "sol": 5.0,
+   "opus": 2.0,
+   "kimi": 3.0,
+   "accepted": 4.0
+  },
+  "why": "B hooks me in two lines and answers what I’d otherwise hunt for in reviews: explicit heat, Vee genuinely wanting both of them, and enough “she chooses” language to keep the secret-game premise from instantly tripping my coercion alarm. The garlic, borrowed heels, and Randi falling harder than planned make it feel specific rather than like another interchangeable triad.",
+  "nearly_put_off": "The “they chose her together” game is one manipulative scene away from a DNF, and I’m wary of starting with book two when nothing promises me a satisfying ending."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "ergo-1.0",
+  "rep": 3,
+  "order": [
+   "opus",
+   "accepted",
+   "sol",
+   "kimi",
+   "hybrid"
+  ],
+  "buy": "accepted",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 3.0,
+   "accepted": 5.0,
+   "sol": 4.0,
+   "kimi": 2.0,
+   "hybrid": 3.0
+  },
+  "why": "B has the sharpest voice by a mile: “you're just finally hungry out loud” is specific, hungry, and a little dangerous, not a trope list with abs. The dramatic irony should make every confession and lingering kiss tighten the screw, and “explicit” plus “psychologically exact” is exactly my kind of risky promise.",
+  "nearly_put_off": "The premise is manipulative as hell: Vee doesn't know she was selected or that her confessions travel. If the book treats that as a cute game instead of a real betrayal with consequences, I'm out."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "ergo-1.0",
+  "rep": 4,
+  "order": [
+   "accepted",
+   "opus",
+   "sol",
+   "kimi",
+   "hybrid"
+  ],
+  "buy": "accepted",
+  "buy_position": 0,
+  "likelihood": {
+   "accepted": 5.0,
+   "opus": 3.0,
+   "sol": 4.0,
+   "kimi": 2.0,
+   "hybrid": 3.0
+  },
+  "why": "A has the sharpest voice by a mile—“hungry out loud” is exactly the kind of line that makes me trust a book with messy, explicit wanting. Putting the reader ahead of Vee makes the secret feel like complicity, and the Randi/Vee pull is what I’d actually keep reading for.",
+  "nearly_put_off": "The couple secretly choosing her and trading her confessions is a massive consent red flag, and I hate starting a series at book two. If the “cost” is just jealousy solved by a cute threesome with no real reckoning, I’m out."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "kimi",
+   "opus",
+   "sol",
+   "accepted",
+   "hybrid"
+  ],
+  "buy": "sol",
+  "buy_position": 2,
+  "likelihood": {
+   "kimi": 3.0,
+   "opus": 4.0,
+   "sol": 5.0,
+   "accepted": 3.0,
+   "hybrid": 4.0
+  },
+  "why": "C gives me actual texture—his kitchen, her borrowed heels, the shame turning into appetite—and promises explicit sex that reveals character instead of just announcing tropes. It also tells me plainly that the woman is part of the central erotic arc, so I know what I’m buying.",
+  "nearly_put_off": "It’s Book Two, and “psychologically exact” is the kind of self-congratulatory copy that makes me suspicious."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "accepted",
+   "kimi",
+   "sol",
+   "hybrid",
+   "opus"
+  ],
+  "buy": "accepted",
+  "buy_position": 0,
+  "likelihood": {
+   "accepted": 5.0,
+   "kimi": 3.0,
+   "sol": 4.0,
+   "hybrid": 3.0,
+   "opus": 3.0
+  },
+  "why": "A has the sharpest voice and makes the secrecy feel psychologically dangerous instead of just trope machinery; “you’re just finally hungry out loud” would get me to download the sample immediately. It also promises explicit sex that reveals character, not merely plentiful scenes.",
+  "nearly_put_off": "It’s book two, and the hidden couple engineering Vee’s seduction could turn manipulative rather than hot if her eventual consent isn’t handled very carefully."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "gpt-5.6-sol",
+  "rep": 2,
+  "order": [
+   "hybrid",
+   "sol",
+   "opus",
+   "accepted",
+   "kimi"
+  ],
+  "buy": "accepted",
+  "buy_position": 3,
+  "likelihood": {
+   "hybrid": 4.0,
+   "sol": 3.0,
+   "opus": 4.0,
+   "accepted": 5.0,
+   "kimi": 3.0
+  },
+  "why": "D gives me the clearest promise of explicit sex that actually changes the characters, plus enough secrecy and emotional danger that I can't see every beat already. The voice has bite, and “you’re just finally hungry out loud” would get the sample downloaded immediately.",
+  "nearly_put_off": "“Psychologically exact” is self-congratulatory, and starting with book two makes me wonder how much context I’ve missed."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "gpt-5.6-sol",
+  "rep": 3,
+  "order": [
+   "kimi",
+   "sol",
+   "accepted",
+   "opus",
+   "hybrid"
+  ],
+  "buy": "sol",
+  "buy_position": 1,
+  "likelihood": {
+   "kimi": 3.0,
+   "sol": 5.0,
+   "accepted": 2.0,
+   "opus": 4.0,
+   "hybrid": 4.0
+  },
+  "why": "B gives me the clearest promise: explicit sex, actual emotional tension, active consent, and a heroine whose wanting matters. The kitchen detail makes Pace feel more like a person than another interchangeable alpha, and I want to see Randi’s plan become inconveniently real.",
+  "nearly_put_off": "Starting with book two, plus the secret coordinated seduction could turn manipulative fast; I’d also want the sustained triad focus disclosed this clearly before buying."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "gpt-5.6-sol",
+  "rep": 4,
+  "order": [
+   "hybrid",
+   "accepted",
+   "kimi",
+   "sol",
+   "opus"
+  ],
+  "buy": "sol",
+  "buy_position": 3,
+  "likelihood": {
+   "hybrid": 3.0,
+   "accepted": 2.0,
+   "kimi": 3.0,
+   "sol": 4.0,
+   "opus": 3.0
+  },
+  "why": "D gives me actual scenes—the garlic, the heels, the confessions—and makes the sex sound tied to character instead of just announcing that it’s explicit. I’m curious enough about Vee wanting both of them to sample it, and this version most clearly promises that her choices matter.",
+  "nearly_put_off": "The secret coordinated seduction could turn into a consent problem very quickly, and “psychologically exact” is the kind of self-praise that usually makes me suspicious."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "hybrid",
+   "opus",
+   "kimi",
+   "accepted",
+   "sol"
+  ],
+  "buy": "accepted",
+  "buy_position": 3,
+  "likelihood": {
+   "hybrid": 2.0,
+   "opus": 3.0,
+   "kimi": 3.0,
+   "accepted": 5.0,
+   "sol": 4.0
+  },
+  "why": "D has an actual voice. 'You're just finally hungry out loud' made me want to read more, and 'literary erotica, explicit' promises real heat without the coy stuff. Knowing the secret before Vee does gives me the dramatic irony and the slow burn I like. The body-hidden-then-treasured thread is the kind of desire-as-character I'm after.",
+  "nearly_put_off": "The 'literary erotica' and 'psychologically exact' labels could mean chilly prestige fiction with a lot of rumination, and the 'chose her together' setup might turn out to be manipulative. The price is unknown. The hook is still strong, so I'd read the sample before committing."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "hybrid",
+   "opus",
+   "accepted",
+   "sol",
+   "kimi"
+  ],
+  "buy": "sol",
+  "buy_position": 3,
+  "likelihood": {
+   "hybrid": 3.0,
+   "opus": 3.0,
+   "accepted": 3.0,
+   "sol": 4.0,
+   "kimi": 2.0
+  },
+  "why": "D has the sharpest hook: the confession is the seduction, and Randi knowing she's falling in love gives me real stakes. The garlic on the stove and 'He asks; she chooses' tell me there are actual people in it and not just heat. C is tempting, but 'literary erotica' and 'psychologically exact' plus a long blurb make me worry about chilly prose. D has the same label, but the blurb is tighter.",
+  "nearly_put_off": "The 'Literary erotica... psychologically exact' tagline could mean lots of rumination and not much sex. The 'chose her together' manipulation could also turn into a consent problem. Still, Vee gets explicit pleasure and her choices drive the story, so I'd read the sample."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "claude-sonnet-5-5",
+  "rep": 2,
+  "order": [
+   "hybrid",
+   "kimi",
+   "accepted",
+   "sol",
+   "opus"
+  ],
+  "buy": "opus",
+  "buy_position": 4,
+  "likelihood": {
+   "hybrid": 4.0,
+   "kimi": 2.0,
+   "accepted": 3.0,
+   "sol": 3.0,
+   "opus": 5.0
+  },
+  "why": "E hits me with explicit pleasure, a hero who asks before he takes, and a heroine being wanted from two directions. It also gives Pace a reason for his silence (he's scared of what she means to him), so he doesn't just read as withholding. A is close, but E's \"all three are falling\" ending promises the emotional landing I secretly want.",
+  "nearly_put_off": "The \"it began as a game\" setup and the secret-sharing manipulation could be a manufactured-misunderstanding mess. The \"every step is hers\" line also reads a bit like consent-washing for a plot where she's being played."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "claude-sonnet-5-5",
+  "rep": 3,
+  "order": [
+   "kimi",
+   "hybrid",
+   "opus",
+   "accepted",
+   "sol"
+  ],
+  "buy": "sol",
+  "buy_position": 4,
+  "likelihood": {
+   "kimi": 3.0,
+   "hybrid": 3.0,
+   "opus": 3.0,
+   "accepted": 4.0,
+   "sol": 5.0
+  },
+  "why": "E sells me the dynamic fast: she confesses the explicit details at brunch, and the confession is the seduction. The garlic on the stove and the borrowed heels around her ankles feel like real people and not trope inventory, and the 'explicit' label tells me I won't be waiting a hundred pages. D is a close second, but it's wordier and leans harder on the literary-prestige pitch.",
+  "nearly_put_off": "The 'literary erotica, psychologically exact' tagline. It could mean a chilly book where she thinks a lot and nothing happens. The secret three-way setup could also tip into manipulation, but E's specifics made me willing to sample it."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "claude-sonnet-5-5",
+  "rep": 4,
+  "order": [
+   "kimi",
+   "hybrid",
+   "opus",
+   "sol",
+   "accepted"
+  ],
+  "buy": "accepted",
+  "buy_position": 4,
+  "likelihood": {
+   "kimi": 2.0,
+   "hybrid": 3.0,
+   "opus": 3.0,
+   "sol": 3.0,
+   "accepted": 4.0
+  },
+  "why": "E has the hook line, a heroine with a voice, and \"you're just finally hungry out loud\" is the kind of line that makes me want the sample. The reader-a-step-ahead dramatic irony is a real promise, and it's the only one that says outright it's warmer and more explicit. I'm wary of \"literary erotica,\" but the 'explicit' and 'psychologically exact' claims make it sound like thought that changes the scene.",
+  "nearly_put_off": "The 'literary erotica' label and 'courtly and exact' Pace make me worry about chilly prestige fiction with a lot of rumination. The \"he gives her everything but a name\" setup also smells like a manufactured third-act misunderstanding."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "opus",
+   "sol",
+   "hybrid",
+   "accepted",
+   "kimi"
+  ],
+  "buy": "sol",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 4.0,
+   "sol": 5.0,
+   "hybrid": 3.0,
+   "accepted": 4.0,
+   "kimi": 2.0
+  },
+  "why": "B actually sells the heat and the psychology—'asks; she chooses,' garlic on the stove, borrowed heels—and the explicit label doesn't sound like euphemism bingo. It reads like three people with real wants instead of a trope stack.",
+  "nearly_put_off": "It's book two in a continuous series I haven't started, and the Randi/Vee thread is front and center enough that I'd worry I'm getting less Pace heat than promised."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "sol",
+   "hybrid",
+   "accepted",
+   "kimi",
+   "opus"
+  ],
+  "buy": "sol",
+  "buy_position": 0,
+  "likelihood": {
+   "sol": 4.0,
+   "hybrid": 3.0,
+   "accepted": 3.0,
+   "kimi": 2.0,
+   "opus": 3.0
+  },
+  "why": "A is the only one where the bodies are actually in the sentence—garlic softening on the stove, borrowed heels around her ankles, asks and she chooses—instead of just describing the arrangement. It promises exact and explicit, and the withheld word gives the three of them an engine. The rest read like someone summarized the same premise four more times with increasingly cute framing.",
+  "nearly_put_off": "Literary erotica plus a throuple usually means a lot of interiority and the woman's heat getting diluted by the friendship plot, and jumping in at book two is a gamble. But 'every step is Vee's' and the kitchen scene sound like it's actually about her wanting."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 2,
+  "order": [
+   "accepted",
+   "sol",
+   "opus",
+   "kimi",
+   "hybrid"
+  ],
+  "buy": "accepted",
+  "buy_position": 0,
+  "likelihood": {
+   "accepted": 5.0,
+   "sol": 4.0,
+   "opus": 3.0,
+   "kimi": 3.0,
+   "hybrid": 4.0
+  },
+  "why": "A has the voice and heat promise I want: explicit, psychologically exact, and the brunch confession plus the hidden trio gives it actual tension instead of trope inventory. B is close, but A’s first lines and the “hungry out loud” detail sold me faster.",
+  "nearly_put_off": "The “literary erotica” label and the FFM setup almost made me worry it’d be chilly prestige bait or pull focus from Pace, but the explicit promise and sharp voice outweighed it."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 3,
+  "order": [
+   "kimi",
+   "sol",
+   "accepted",
+   "hybrid",
+   "opus"
+  ],
+  "buy": "sol",
+  "buy_position": 1,
+  "likelihood": {
+   "kimi": 3.0,
+   "sol": 4.0,
+   "accepted": 3.0,
+   "hybrid": 2.0,
+   "opus": 2.0
+  },
+  "why": "B actually tells me what I’m getting—explicit, psychologically exact, consent on the page, and Vee’s choices driving it—without the coy “warmer and more explicit” sales pitch. The MFF setup isn’t my default, but it’s declared upfront and the kitchen/brunch details feel like character instead of trope inventory.",
+  "nearly_put_off": "The triad setup and Randi’s seduction could pull heat away from Pace; if it turns into an F/F book with a silent man as garnish, I’m out."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 4,
+  "order": [
+   "accepted",
+   "kimi",
+   "hybrid",
+   "opus",
+   "sol"
+  ],
+  "buy": "accepted",
+  "buy_position": 0,
+  "likelihood": {
+   "accepted": 4.0,
+   "kimi": 2.0,
+   "hybrid": 2.0,
+   "opus": 2.0,
+   "sol": 3.0
+  },
+  "why": "A is the only one with a voice and a hook — 'every degree of the heat come up,' 'the body she has always hidden becomes the thing he treasures' — and it tells me the heat's actually on the page instead of just promising it. The others read like the same blurb run through a blender.",
+  "nearly_put_off": "Literary erotica with two women in the mix and a hero withholding 'what they are' — that's a lot of slow burn and talking, and 'psychologically exact' can mean nothing happens for a hundred pages. I'd sample before committing."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "gemini-helium",
+  "rep": 0,
+  "order": [
+   "hybrid",
+   "accepted",
+   "opus",
+   "sol",
+   "kimi"
+  ],
+  "buy": "accepted",
+  "buy_position": 1,
+  "likelihood": {
+   "hybrid": 2.0,
+   "accepted": 4.0,
+   "opus": 2.0,
+   "sol": 3.0,
+   "kimi": 2.0
+  },
+  "why": "B actually sounds like a writer with a real voice—skipping the 'college junior' tag, opening on the tension between them, and explicitly promising 'literary erotica: contemporary, explicit, and psychologically exact' gets my click. That 'you're just finally hungry out loud' line alone makes me want the sample.",
+  "nearly_put_off": "Jumping into Book Two blind, plus the setup that Pace and Randi are secretly swapping everything Vee confides behind her back—I'm fine with dark or messy, as long as it doesn't cross into cruelty I'm supposed to find hot."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "gemini-helium",
+  "rep": 1,
+  "order": [
+   "kimi",
+   "hybrid",
+   "accepted",
+   "sol",
+   "opus"
+  ],
+  "buy": "accepted",
+  "buy_position": 2,
+  "likelihood": {
+   "kimi": 2.0,
+   "hybrid": 3.0,
+   "accepted": 4.0,
+   "sol": 3.0,
+   "opus": 2.0
+  },
+  "why": "C actually sounds written for an adult—no 'college junior' framing, sharp prose, and that line 'you're just finally hungry out loud' sold me on the voice immediately. It promises explicit heat without sounding like trope soup or the same tattooed hockey player repackaged.",
+  "nearly_put_off": "The 'two lovers secretly choosing her' setup skirts close to a consent/manipulation red flag, and 'literary erotica' plus the heavy 'what it has begun to cost' vibe makes me wary I'll get punished with a bleak ending instead of a real payoff—plus jumping into Book Two blind, and wondering how much focus the other woman pulls from Pace."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "gemini-helium",
+  "rep": 2,
+  "order": [
+   "sol",
+   "kimi",
+   "hybrid",
+   "accepted",
+   "opus"
+  ],
+  "buy": "accepted",
+  "buy_position": 3,
+  "likelihood": {
+   "sol": 3.0,
+   "kimi": 1.0,
+   "hybrid": 2.0,
+   "accepted": 4.0,
+   "opus": 2.0
+  },
+  "why": "D is the only one that didn't immediately make me feel old with 'college junior' or sound like chilly lit-fic—the opening line, the explicit literary erotica promise, and 'you're just finally hungry out loud' actually sound hot and written by someone with a brain. It also keeps Pace's competence and attention front and center instead of reading like a pure sapphic bait-and-switch.",
+  "nearly_put_off": "Jumping in at Book Two, the whole 'lovers playing a game and passing her confessions around behind her back' setup edging close to manipulation I don't find sexy, and the risk that Randi ends up pulling too much focus from Pace."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "gemini-helium",
+  "rep": 3,
+  "order": [
+   "accepted",
+   "sol",
+   "opus",
+   "kimi",
+   "hybrid"
+  ],
+  "buy": "accepted",
+  "buy_position": 0,
+  "likelihood": {
+   "accepted": 4.0,
+   "sol": 3.0,
+   "opus": 2.0,
+   "kimi": 2.0,
+   "hybrid": 2.0
+  },
+  "why": "A actually has a voice—'you're just finally hungry out loud' sold me more than any of the 'glamorous best friend' blurbs—and it promises explicit heat with a real adult brain behind it instead of another interchangeable formula romance.",
+  "nearly_put_off": "It's book two of a series I haven't read, 'literary erotica' always makes me wary it'll get chilly or over-thought, and I'm a little cautious about whether Pace and Randi playing a game on her stays hot or slides into manipulative."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "gemini-helium",
+  "rep": 4,
+  "order": [
+   "accepted",
+   "hybrid",
+   "sol",
+   "kimi",
+   "opus"
+  ],
+  "buy": "accepted",
+  "buy_position": 0,
+  "likelihood": {
+   "accepted": 4.0,
+   "hybrid": 2.0,
+   "sol": 3.0,
+   "kimi": 2.0,
+   "opus": 3.0
+  },
+  "why": "A has the sharpest first line, skips the 'college junior' tag that makes B, D, and E feel too young, and actually makes the heat and the psychological hook sound adult and specific. C is close for the sensory details, but A keeps Pace centered enough that I don't feel like I'm signing up for something that'll pull focus away from him.",
+  "nearly_put_off": "Jumping in at book two without reading the first, the 'literary erotica' label making me worry it'll get chilly and heady, and the fact that her two favorite people are secretly playing a game with her."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "ergo-1.0",
+  "rep": 0,
+  "order": [
+   "opus",
+   "hybrid",
+   "kimi",
+   "accepted",
+   "sol"
+  ],
+  "buy": "accepted",
+  "buy_position": 3,
+  "likelihood": {
+   "opus": 3.0,
+   "hybrid": 2.0,
+   "kimi": 4.0,
+   "accepted": 5.0,
+   "sol": 4.0
+  },
+  "why": "D has the most person under the heat: Vee's hunger, the body she used to hide being treasured, and Randi turning confession into another kind of touch all sound specific rather than like a trope inventory. I'd try it for explicit, unapologetic wanting with psychological fallout, even though it's book two.",
+  "nearly_put_off": "The secret 'game' is manipulative as hell, and 'every step is hers' doesn't change that Vee is choosing without the facts. If the book excuses that instead of making them answer for it—or Randi crowds out the Pace/Vee heat—I'm out."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "ergo-1.0",
+  "rep": 1,
+  "order": [
+   "opus",
+   "accepted",
+   "hybrid",
+   "kimi",
+   "sol"
+  ],
+  "buy": "accepted",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 3.0,
+   "accepted": 5.0,
+   "hybrid": 2.0,
+   "kimi": 3.0,
+   "sol": 4.0
+  },
+  "why": "B has the voice and the hunger: \"finally hungry out loud\" is a hell of a hook, and the body-she-hid/being-treasured thing still works on me even while I'm rolling my eyes at it. It sounds explicit and intimate, with a betrayal that might actually leave a mark instead of resetting for the epilogue.",
+  "nearly_put_off": "The couple secretly choosing her and passing around her confessions is a huge consent ick; if the book excuses that instead of making them reckon with it, I'm done. Randi also can't be allowed to swallow the whole Pace/Vee charge."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "ergo-1.0",
+  "rep": 2,
+  "order": [
+   "opus",
+   "accepted",
+   "kimi",
+   "sol",
+   "hybrid"
+  ],
+  "buy": "sol",
+  "buy_position": 3,
+  "likelihood": {
+   "opus": 2.0,
+   "accepted": 3.0,
+   "kimi": 2.0,
+   "sol": 4.0,
+   "hybrid": 2.0
+  },
+  "why": "D puts actual bodies and appetites on the page—the kitchen, the borrowed heels, Vee actively wanting both of them—instead of just repeating that the arrangement is psychologically fraught. It sounds the most explicit and the least interested in sanding off Vee's desire.",
+  "nearly_put_off": "The 'they chose her together' manipulation is one bad scene away from a consent-violation DNF, and I'd need the fallout to be real; starting at book two doesn't help."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "ergo-1.0",
+  "rep": 3,
+  "order": [
+   "hybrid",
+   "kimi",
+   "sol",
+   "accepted",
+   "opus"
+  ],
+  "buy": "accepted",
+  "buy_position": 3,
+  "likelihood": {
+   "hybrid": 4.0,
+   "kimi": 3.0,
+   "sol": 4.0,
+   "accepted": 5.0,
+   "opus": 3.0
+  },
+  "why": "D makes Vee’s hunger and why being wanted undoes her feel specific instead of just announcing a scandalous setup. The body-shame, the appetite without apology, and Randi’s dangerous attention are exactly my catnip; “warmer and more explicit” plus “psychologically exact” gets my click.",
+  "nearly_put_off": "The secret game means Vee is being managed, not just seduced, and her confessions being passed along could turn my stomach. I’m also wary Randi/Vee will swallow the Pace/Vee heat—and I’m starting at book two."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "ergo-1.0",
+  "rep": 4,
+  "order": [
+   "sol",
+   "hybrid",
+   "opus",
+   "kimi",
+   "accepted"
+  ],
+  "buy": "accepted",
+  "buy_position": 4,
+  "likelihood": {
+   "sol": 4.0,
+   "hybrid": 2.0,
+   "opus": 2.0,
+   "kimi": 3.0,
+   "accepted": 5.0
+  },
+  "why": "E is the one with an actual voice: Vee’s shame turning into appetite is the hook, and “finally hungry out loud” promises heat that changes her rather than a ménage trope inventory. I’d buy to see whether the secret game is treated as manipulation with real consequences, not waved away because everybody orgasms.",
+  "nearly_put_off": "Two lovers secretly choosing and managing a college girl could curdle fast, and “what it will cost” flirts with beautifully written misery; jumping in at book two is another risk."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "sol",
+   "opus",
+   "kimi",
+   "accepted",
+   "hybrid"
+  ],
+  "buy": "accepted",
+  "buy_position": 3,
+  "likelihood": {
+   "sol": 4.0,
+   "opus": 4.0,
+   "kimi": 4.0,
+   "accepted": 5.0,
+   "hybrid": 4.0
+  },
+  "why": "Vee’s hidden body becoming the thing Pace treasures is exactly the ache I buy for, and the secret arrangement with Randi gives all that tenderness a dangerous charge. D makes me feel the seduction rather than merely assuring me it is consensual.",
+  "nearly_put_off": "It’s book two, and the closing explanation of the title tries a little too hard."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "opus",
+   "accepted",
+   "hybrid",
+   "kimi",
+   "sol"
+  ],
+  "buy": "sol",
+  "buy_position": 4,
+  "likelihood": {
+   "opus": 4.0,
+   "accepted": 4.0,
+   "hybrid": 4.0,
+   "kimi": 4.0,
+   "sol": 5.0
+  },
+  "why": "E makes me feel the seduction happening: the warm kitchen, the borrowed heels, the confessions becoming intimate, and Vee discovering that she wants both of them. I’d buy for the obsessive attention and the promise that this secret arrangement is becoming emotionally dangerous, not merely kinky.",
+  "nearly_put_off": "The repeated insistence that Pace asks and Vee chooses edges toward reassurance-copy, and starting with book two gives me pause."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gpt-5.6-sol",
+  "rep": 2,
+  "order": [
+   "kimi",
+   "opus",
+   "hybrid",
+   "sol",
+   "accepted"
+  ],
+  "buy": "accepted",
+  "buy_position": 4,
+  "likelihood": {
+   "kimi": 4.0,
+   "opus": 3.0,
+   "hybrid": 3.0,
+   "sol": 4.0,
+   "accepted": 5.0
+  },
+  "why": "The hidden body becoming treasured, the hunger she can finally say aloud, and the secret arrangement turning dangerously real give me exactly the ache and transgression I want. I’d buy it for Vee being intensely seen—and for the promise that every step further is genuinely hers.",
+  "nearly_put_off": "The self-conscious “literary erotica” pitch and the fact that it’s Book Two; I’d worry it might be more psychologically exact than breathlessly consuming."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gpt-5.6-sol",
+  "rep": 3,
+  "order": [
+   "opus",
+   "hybrid",
+   "kimi",
+   "sol",
+   "accepted"
+  ],
+  "buy": "sol",
+  "buy_position": 3,
+  "likelihood": {
+   "opus": 4.0,
+   "hybrid": 3.0,
+   "kimi": 4.0,
+   "sol": 5.0,
+   "accepted": 4.0
+  },
+  "why": "D makes me feel the seduction happening: the warm kitchen, the confessions, Randi fastening the heels, and Vee being wanted by both of them while every choice remains hers. It promises heat with emotional consequence, not just a clever arrangement.",
+  "nearly_put_off": "The “literary erotica” label sounds a little self-conscious, and starting with book two gives me pause."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gpt-5.6-sol",
+  "rep": 4,
+  "order": [
+   "accepted",
+   "kimi",
+   "hybrid",
+   "opus",
+   "sol"
+  ],
+  "buy": "sol",
+  "buy_position": 4,
+  "likelihood": {
+   "accepted": 4.0,
+   "kimi": 3.0,
+   "hybrid": 4.0,
+   "opus": 4.0,
+   "sol": 5.0
+  },
+  "why": "E gives me the whole dangerous, intimate pull: Vee is seen, fed, confessed out of herself, and wanted by both of them in ways the original plan can’t contain. The kitchen, the borrowed heels, and Randi falling in love make it feel lived and charged rather than merely explicit.",
+  "nearly_put_off": "“He asks; she chooses” and “Every step is Vee’s” edge close to consent-pamphlet copy, but the secrecy and emotional cost keep the promise from feeling too safe."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "accepted",
+   "opus",
+   "kimi",
+   "sol",
+   "hybrid"
+  ],
+  "buy": "accepted",
+  "buy_position": 0,
+  "likelihood": {
+   "accepted": 5.0,
+   "opus": 3.0,
+   "kimi": 3.0,
+   "sol": 4.0,
+   "hybrid": 3.0
+  },
+  "why": "A has what hooked me in the first place. Vee hides her body, and Pace treasures it. Randi tells her \"you're just finally hungry out loud.\" The reader also sees the trap before she does, and that makes the heat feel dangerous. It promises explicit heat, and it's a gray setup where her desire is still hers.",
+  "nearly_put_off": "The secret sharing between Randi and Pace is a manipulation, and the line about the reader being 'a step ahead' is a little self-congratulatory. But every step is still Vee's choice, and the cost is real for all three, so I'd read on."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "opus",
+   "accepted",
+   "kimi",
+   "hybrid",
+   "sol"
+  ],
+  "buy": "accepted",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 3.0,
+   "accepted": 5.0,
+   "kimi": 2.0,
+   "hybrid": 3.0,
+   "sol": 4.0
+  },
+  "why": "B gives me what I came for: an ordinary woman whose hidden body is treasured, and every step further is hers. The 'walking into fire' line and the dramatic irony of knowing more than Vee make me want to start tonight. Her wanting is hers, so the secret steering reads as gray, not cruel.",
+  "nearly_put_off": "The 'literary erotica... psychologically exact' tagline is a little precious, and the secret sharing of her confidences is a bit worrying. But the heat and her agency outweigh it."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "claude-sonnet-5-5",
+  "rep": 2,
+  "order": [
+   "sol",
+   "accepted",
+   "hybrid",
+   "opus",
+   "kimi"
+  ],
+  "buy": "accepted",
+  "buy_position": 1,
+  "likelihood": {
+   "sol": 3.0,
+   "accepted": 4.0,
+   "hybrid": 3.0,
+   "opus": 3.0,
+   "kimi": 2.0
+  },
+  "why": "B gives me the dramatic irony I'd stay up for: I know Randi and Pace chose her and she doesn't. It also promises more heat and has the 'walking into fire' hook. The ordinary woman is wanted by two people, and her hidden body becomes something treasured, which is the pull I came for.",
+  "nearly_put_off": "The secret sharing and the 'everything she confides travels farther than she knows' line could be manipulation that isn't treated as a betrayal. 'Literary' and 'psychologically exact' also make it sound a bit clinical. I'd want her desire to be hers, and the 'every step is hers' line reassures me on that."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "claude-sonnet-5-5",
+  "rep": 3,
+  "order": [
+   "opus",
+   "kimi",
+   "hybrid",
+   "accepted",
+   "sol"
+  ],
+  "buy": "accepted",
+  "buy_position": 3,
+  "likelihood": {
+   "opus": 3.0,
+   "kimi": 2.0,
+   "hybrid": 3.0,
+   "accepted": 5.0,
+   "sol": 4.0
+  },
+  "why": "D hooks me with 'He gives her everything but a word for what they are' and the house in the woods. The body she's always hidden becoming the thing he treasures is the ordinary-woman-seen-as-extraordinary pull I read for, and Randi's line 'you're just finally hungry out loud' has real heat. 'Walking into fire' promises intensity, and the secrets and steering are gray without being cruel.",
+  "nearly_put_off": "The 'literary erotica... psychologically exact' tagline and the line about the reader staying a step ahead of Vee sound a bit clinical. Her confidences 'travel farther than she knows' is a little worrying, but her desire still reads as hers."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "claude-sonnet-5-5",
+  "rep": 4,
+  "order": [
+   "sol",
+   "accepted",
+   "hybrid",
+   "opus",
+   "kimi"
+  ],
+  "buy": "accepted",
+  "buy_position": 1,
+  "likelihood": {
+   "sol": 4.0,
+   "accepted": 5.0,
+   "hybrid": 3.0,
+   "opus": 3.0,
+   "kimi": 3.0
+  },
+  "why": "B has the pull I'm after. It's an ordinary woman whose hidden body becomes the thing he treasures, and Randi's line \"you're just finally hungry out loud\" is exactly the kind of wanting I read for. I'm also a step ahead of Vee, so I can watch the heat build while she doesn't know, and the closing line about walking into fire seals it.",
+  "nearly_put_off": "The \"lets the reader feel every degree of the heat\" line is a bit of a marketing wink. The secret-sharing arrangement is gray, but Vee's choices are hers, so I'll follow it."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "opus",
+   "sol",
+   "accepted",
+   "hybrid",
+   "kimi"
+  ],
+  "buy": "accepted",
+  "buy_position": 2,
+  "likelihood": {
+   "opus": 4.0,
+   "sol": 4.0,
+   "accepted": 5.0,
+   "hybrid": 3.0,
+   "kimi": 4.0
+  },
+  "why": "C gives me the ordinary-girl-made-treasured pull, the secret steering while every step stays Vee’s, and lines like “hungry out loud” and walking into fire—heat with feeling and cost, not just an arrangement.",
+  "nearly_put_off": "The “they chose her together” setup almost smells like a game played on her, but the blurb keeps insisting Pace asks and every step is Vee’s, so I’d risk it."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "kimi",
+   "sol",
+   "hybrid",
+   "accepted",
+   "opus"
+  ],
+  "buy": "accepted",
+  "buy_position": 3,
+  "likelihood": {
+   "kimi": 3.0,
+   "sol": 4.0,
+   "hybrid": 3.0,
+   "accepted": 5.0,
+   "opus": 4.0
+  },
+  "why": "D hands me the line that made me sit up—'you're just finally hungry out loud'—and then the one thing I can't resist: I'm a step ahead of her while she's still calling it friendship. That's the pull, being in on what she doesn't know yet, watching the heat come up on a woman who thinks she's nothing special.",
+  "nearly_put_off": "The blurb telling me flat out that Randi and Pace are lovers and chose her together. Half the tension is Vee not knowing, and if I already hold the whole secret I worry the book goes slack. But 'a step ahead of Vee from the first page' makes it sound like the knowing is the design, not a spoiler—so I'd risk it. C and E say the same thing in flatter words and I skimmed them."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 2,
+  "order": [
+   "sol",
+   "accepted",
+   "hybrid",
+   "kimi",
+   "opus"
+  ],
+  "buy": "sol",
+  "buy_position": 0,
+  "likelihood": {
+   "sol": 5.0,
+   "accepted": 4.0,
+   "hybrid": 3.0,
+   "kimi": 4.0,
+   "opus": 3.0
+  },
+  "why": "A gives me the pull I’m hunting: she’s chosen, the confession is part of the seduction, and every step is hers while what she wants costs her. It has secret steering and heat with feeling, not cruelty dressed up as dominance.",
+  "nearly_put_off": "The five near-identical blurbs and the 'psychologically exact' tag made me worry it’d read too careful, but A still had the strongest charge."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 3,
+  "order": [
+   "sol",
+   "opus",
+   "hybrid",
+   "accepted",
+   "kimi"
+  ],
+  "buy": "sol",
+  "buy_position": 0,
+  "likelihood": {
+   "sol": 5.0,
+   "opus": 3.0,
+   "hybrid": 2.0,
+   "accepted": 4.0,
+   "kimi": 3.0
+  },
+  "why": "A is the one that keeps the heat tied to Vee’s own wanting: Pace asks, she chooses, Randi draws it out, and the transgression has feeling in it instead of cruelty. It sounds psychologically exact rather than just warmer or more explicit, and I’d follow that pull.",
+  "nearly_put_off": "They’re all second in a series and every blurb gives away the same hidden setup, so I’d worry I’m missing the first book’s buildup; D’s “a step ahead of Vee” pitch also makes the secret feel a little like a gimmick."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 4,
+  "order": [
+   "kimi",
+   "hybrid",
+   "sol",
+   "opus",
+   "accepted"
+  ],
+  "buy": "accepted",
+  "buy_position": 4,
+  "likelihood": {
+   "kimi": 3.0,
+   "hybrid": 3.0,
+   "sol": 4.0,
+   "opus": 2.0,
+   "accepted": 5.0
+  },
+  "why": "E is the one that actually pulled me in: Vee’s hunger gets handed back to her as a gift, the Randi/Pace secret hums under every brunch kiss, and it promises heat without sanding off what it costs. The others either explain too much or sound like they’re trying to reassure me.",
+  "nearly_put_off": "The “warmer and more explicit” pitch almost read like marketing, but “you’re just finally hungry out loud” got me."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gemini-helium",
+  "rep": 0,
+  "order": [
+   "accepted",
+   "opus",
+   "kimi",
+   "hybrid",
+   "sol"
+  ],
+  "buy": "accepted",
+  "buy_position": 0,
+  "likelihood": {
+   "accepted": 5.0,
+   "opus": 3.0,
+   "kimi": 3.0,
+   "hybrid": 4.0,
+   "sol": 2.0
+  },
+  "why": "A is the only one that actually swept me—a woman who used to hide her body suddenly treasured in a house in the woods, and 'you're just finally hungry out loud' made my stomach flip. It gives me obsession, transgression, and real heat without reading like a consent pamphlet.",
+  "nearly_put_off": "The 'they chose her together' secret almost gave me pause—I needed to be sure it wasn't going to turn into cruelty at her expense—but the fact that it gets real and costs all three of them kept me in."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gemini-helium",
+  "rep": 1,
+  "order": [
+   "opus",
+   "hybrid",
+   "kimi",
+   "accepted",
+   "sol"
+  ],
+  "buy": "accepted",
+  "buy_position": 3,
+  "likelihood": {
+   "opus": 3.0,
+   "hybrid": 4.0,
+   "kimi": 3.0,
+   "accepted": 5.0,
+   "sol": 2.0
+  },
+  "why": "D is the only one that makes me feel like I'm being pulled into something big and dangerous instead of reassured about it—'the body she has always hidden becomes the thing he treasures,' 'you're just finally hungry out loud,' and knowing everything she confides is traveling back to him has me completely hooked. It hits that ordinary-woman-made-extraordinary rush with real heat and gray-area steering, without flattening the tension into a consent pamphlet.",
+  "nearly_put_off": "The 'literary erotica' tag and jumping into Book Two without reading the first made me hesitate for a second—I want to be swept, not held at arm's length—but 'warmer and more explicit' and that walking-into-fire line pulled me right back in."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gemini-helium",
+  "rep": 2,
+  "order": [
+   "accepted",
+   "sol",
+   "hybrid",
+   "kimi",
+   "opus"
+  ],
+  "buy": "accepted",
+  "buy_position": 0,
+  "likelihood": {
+   "accepted": 5.0,
+   "sol": 2.0,
+   "hybrid": 3.0,
+   "kimi": 3.0,
+   "opus": 2.0
+  },
+  "why": "A is the only one that makes me feel like I'm actually walking into fire instead of a safe, well-lit kitchen—an overlooked woman whose hidden body becomes the thing he treasures, that line about finally being hungry out loud, and the thrill of her confessions traveling further than she knows. It's gray and charged without feeling cruel, because it's costing all three of them.",
+  "nearly_put_off": "The 'literary erotica: contemporary, explicit, and psychologically exact' footer sounds a little stiff and textbook-y, and for half a second I checked to make sure the behind-her-back setup wasn't going to turn into contempt for her."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gemini-helium",
+  "rep": 3,
+  "order": [
+   "hybrid",
+   "kimi",
+   "sol",
+   "opus",
+   "accepted"
+  ],
+  "buy": "accepted",
+  "buy_position": 4,
+  "likelihood": {
+   "hybrid": 4.0,
+   "kimi": 3.0,
+   "sol": 2.0,
+   "opus": 3.0,
+   "accepted": 5.0
+  },
+  "why": "That line—'you're just finally hungry out loud'—hooked me immediately, and pairing an insecure girl whose hidden body suddenly gets treasured with a secret game turning into fire is exactly the pull I chase. It feels gray and charged and genuinely hot without sounding cruel.",
+  "nearly_put_off": "The promo line about being 'psychologically exact' and letting the reader feel every degree come up sounded a little stiff and academic, and for a second 'every step further is hers' brushed close to reassurance-copy, though the rest of it swept me right past that."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gemini-helium",
+  "rep": 4,
+  "order": [
+   "opus",
+   "sol",
+   "kimi",
+   "accepted",
+   "hybrid"
+  ],
+  "buy": "accepted",
+  "buy_position": 3,
+  "likelihood": {
+   "opus": 3.0,
+   "sol": 2.0,
+   "kimi": 4.0,
+   "accepted": 5.0,
+   "hybrid": 4.0
+  },
+  "why": "D actually gives me Vee as someone I can step into—the body she's always hidden suddenly treasured in a house in the woods, and 'you're just finally hungry out loud' hits that exact nerve of being seen and swept past what you thought you'd do. Add in her confessions traveling farther than she knows and that 'walking into fire' closer, and I'm clicking buy at midnight without even looking back for book one.",
+  "nearly_put_off": "The 'every step further is hers' line and the 'literary erotica: ... psychologically exact' tag at the bottom gave me a quick flicker of worry that it might stay a little cool or overly careful, though the rest of the blurb won out."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "ergo-1.0",
+  "rep": 0,
+  "order": [
+   "sol",
+   "hybrid",
+   "opus",
+   "kimi",
+   "accepted"
+  ],
+  "buy": "accepted",
+  "buy_position": 4,
+  "likelihood": {
+   "sol": 4.0,
+   "hybrid": 3.0,
+   "opus": 4.0,
+   "kimi": 4.0,
+   "accepted": 5.0
+  },
+  "why": "E gets closest to the pull I want: a woman who has hidden her body being treasured, her hunger handed back without shame, and desire actually changing her. The secrecy gives the heat a cost, and “finally hungry out loud” is the line that hooks me.",
+  "nearly_put_off": "Randi and Pace’s secret game comes close to coercion with a wink; if the book treats what they’re doing to Vee as cute rather than a betrayal with consequences, I’m out."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "ergo-1.0",
+  "rep": 1,
+  "order": [
+   "hybrid",
+   "kimi",
+   "accepted",
+   "sol",
+   "opus"
+  ],
+  "buy": "accepted",
+  "buy_position": 2,
+  "likelihood": {
+   "hybrid": 4.0,
+   "kimi": 3.0,
+   "accepted": 5.0,
+   "sol": 4.0,
+   "opus": 4.0
+  },
+  "why": "C makes Vee’s hunger the thing changing her, not just the excuse for the setup: the body she hid is treasured, and Randi turns every confession into another kind of touch. The secrecy gives it a knife-edge, but the wanting sounds mutual and costly rather than cruel.",
+  "nearly_put_off": "The hint that Vee’s private confessions travel farther than she knows; if the book treats her ignorance as a joke or sets her up for humiliation, I’m out."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "ergo-1.0",
+  "rep": 2,
+  "order": [
+   "hybrid",
+   "opus",
+   "kimi",
+   "sol",
+   "accepted"
+  ],
+  "buy": "accepted",
+  "buy_position": 4,
+  "likelihood": {
+   "hybrid": 4.0,
+   "opus": 4.0,
+   "kimi": 4.0,
+   "sol": 5.0,
+   "accepted": 5.0
+  },
+  "why": "E is the one I’d read past bedtime. It makes Vee’s hunger, shame, and being treasured feel like the point, while Randi and Pace’s secret gives every tenderness a dangerous edge—and the promise of real feelings and real cost keeps it from sounding like empty heat.",
+  "nearly_put_off": "The two-lovers-chose-her-as-a-game setup could easily turn Vee into a dupe and the heat into contempt; I’m only staying because the copy makes her wanting and her choices unmistakably hers."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "ergo-1.0",
+  "rep": 3,
+  "order": [
+   "hybrid",
+   "kimi",
+   "opus",
+   "accepted",
+   "sol"
+  ],
+  "buy": "accepted",
+  "buy_position": 3,
+  "likelihood": {
+   "hybrid": 3.0,
+   "kimi": 2.0,
+   "opus": 3.0,
+   "accepted": 5.0,
+   "sol": 4.0
+  },
+  "why": "D makes me feel the pull, not just the premise: the hidden body suddenly treasured, hunger fed instead of shamed, and those brunch confessions becoming another seduction. I want the heat, the reader-one-step-ahead complicity, and the sense that all three are in over their heads.",
+  "nearly_put_off": "Randi and Pace are trading on confidences Vee thinks are private; if that makes her the fool instead of keeping her desire hers, I'm out."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "ergo-1.0",
+  "rep": 4,
+  "order": [
+   "hybrid",
+   "opus",
+   "kimi",
+   "accepted",
+   "sol"
+  ],
+  "buy": "accepted",
+  "buy_position": 3,
+  "likelihood": {
+   "hybrid": 2.0,
+   "opus": 3.0,
+   "kimi": 3.0,
+   "accepted": 5.0,
+   "sol": 4.0
+  },
+  "why": "D makes me feel the pull, not just the trap: Vee’s hidden body becoming the thing Pace treasures, and Randi naming her hunger instead of shaming it, hit exactly my seen-and-chosen weakness. I believe the heat could change all three, and the withheld name plus the secret give it somewhere to hurt.",
+  "nearly_put_off": "The couple secretly selecting Vee and sharing what she confides is a real consent violation; if the book treats that as a clever game instead of something with consequences, I’m out."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "kimi",
+   "sol",
+   "hybrid",
+   "accepted",
+   "opus"
+  ],
+  "buy": "hybrid",
+  "buy_position": 2,
+  "likelihood": {
+   "kimi": 3.0,
+   "sol": 2.0,
+   "hybrid": 4.0,
+   "accepted": 3.0,
+   "opus": 3.0
+  },
+  "why": "C gets to the erotic betrayal fastest and that walking-into-fire line actually has teeth. It also quits before the copy starts congratulating itself for being literary and psychologically exact.",
+  "nearly_put_off": "Book two, plus the secret couple choosing her together sounds dangerously close to sharing and a bait-and-switch triad."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "kimi",
+   "hybrid",
+   "accepted",
+   "sol",
+   "opus"
+  ],
+  "buy": "sol",
+  "buy_position": 3,
+  "likelihood": {
+   "kimi": 3.0,
+   "hybrid": 3.0,
+   "accepted": 2.0,
+   "sol": 4.0,
+   "opus": 3.0
+  },
+  "why": "D gives me actual chemistry and texture—the warm kitchen, the heels, the confessions becoming seduction—instead of just stacking tropes and calling it heat. Randi falling for Vee feels specific enough that I might risk the triad setup.",
+  "nearly_put_off": "It’s book two, I haven’t read book one, and shared/poly dynamics are usually a hard sell for me."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "gpt-5.6-sol",
+  "rep": 2,
+  "order": [
+   "opus",
+   "kimi",
+   "hybrid",
+   "sol",
+   "accepted"
+  ],
+  "buy": "accepted",
+  "buy_position": 4,
+  "likelihood": {
+   "opus": 3.0,
+   "kimi": 3.0,
+   "hybrid": 2.0,
+   "sol": 4.0,
+   "accepted": 5.0
+  },
+  "why": "E actually gives me a charged line, emotional stakes, and enough specificity to believe this is more than three people having beautifully worded brunch sex. The secret couple choosing her together is deliciously manipulative, and “finally hungry out loud” would absolutely get the sample click.",
+  "nearly_put_off": "It’s book two, the relationship isn’t an exclusive M/F fixation, and “literary erotica: psychologically exact” sounds dangerously pleased with itself."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "gpt-5.6-sol",
+  "rep": 3,
+  "order": [
+   "hybrid",
+   "accepted",
+   "kimi",
+   "opus",
+   "sol"
+  ],
+  "buy": "sol",
+  "buy_position": 4,
+  "likelihood": {
+   "hybrid": 3.0,
+   "accepted": 2.0,
+   "kimi": 2.0,
+   "opus": 3.0,
+   "sol": 4.0
+  },
+  "why": "E gives me actual scenes—the garlic, the heels, the confessions used as seduction—instead of just promising psychological heat. The betrayal underneath all that tenderness could be delicious if the chemistry burns and Vee eventually makes them grovel.",
+  "nearly_put_off": "It’s book two, the established couple choosing her edges dangerously close to sharing, and “asks before he takes” sounds morally gray my ass—he’s a golden retriever with a saucepan."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "gpt-5.6-sol",
+  "rep": 4,
+  "order": [
+   "accepted",
+   "kimi",
+   "hybrid",
+   "opus",
+   "sol"
+  ],
+  "buy": "sol",
+  "buy_position": 4,
+  "likelihood": {
+   "accepted": 2.0,
+   "kimi": 2.0,
+   "hybrid": 3.0,
+   "opus": 3.0,
+   "sol": 4.0
+  },
+  "why": "E gives me actual charged details—the warm kitchen, the heels, the confession-as-seduction—and clearly promises that Vee genuinely wants both of them. It sounds psychologically messy and hot instead of like a trope list wearing literary glasses.",
+  "nearly_put_off": "It’s book two, and Pace sounds more emotionally constipated than dangerous; “psychologically exact” also makes me brace for pages of rumination."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "hybrid",
+   "sol",
+   "opus",
+   "accepted",
+   "kimi"
+  ],
+  "buy": "accepted",
+  "buy_position": 3,
+  "likelihood": {
+   "hybrid": 3.0,
+   "sol": 3.0,
+   "opus": 3.0,
+   "accepted": 4.0,
+   "kimi": 2.0
+  },
+  "why": "D has the strongest voice. \"He gives her everything but a word for what they are\" is a good hook, and the \"you're just finally hungry out loud\" line gives me chemistry and menace in one beat. I also like knowing she's being played while she isn't. It's the only blurb that promises heat and dramatic irony, not just a recap of the setup.",
+  "nearly_put_off": "The \"literary erotica, psychologically exact\" tag and the polished tone make me wonder if it's slow and navel-gazing. It's also a MMF/F-F-leaning trio, which I'd want flagged in the tropes, and it's Book Two of a series I haven't read."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "opus",
+   "kimi",
+   "sol",
+   "hybrid",
+   "accepted"
+  ],
+  "buy": "accepted",
+  "buy_position": 4,
+  "likelihood": {
+   "opus": 2.0,
+   "kimi": 2.0,
+   "sol": 3.0,
+   "hybrid": 3.0,
+   "accepted": 4.0
+  },
+  "why": "E has the strongest voice: \"he gives her everything but a word for what they are\" is a hook, the dramatic irony (we're a step ahead of Vee) is the kind of tension I like, and the \"walking into fire\" line gives it menace. It also flags the content up front (explicit, a woman-woman strand, a secret plan), so I don't feel tricked.",
+  "nearly_put_off": "It's a book two, and \"literary erotica\" plus \"psychologically exact\" sounds like it could mean a lot of introspection and slow burn. Also, Pace is a courtly man who \"asks before he takes\", which is a bit too nice for me, and I'm not sure how much the F/F part is flavor versus the main event."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "claude-sonnet-5-5",
+  "rep": 2,
+  "order": [
+   "sol",
+   "opus",
+   "hybrid",
+   "kimi",
+   "accepted"
+  ],
+  "buy": "hybrid",
+  "buy_position": 2,
+  "likelihood": {
+   "sol": 2.0,
+   "opus": 3.0,
+   "hybrid": 4.0,
+   "kimi": 3.0,
+   "accepted": 3.0
+  },
+  "why": "C gives me the secret-lovers setup, the brunch confessions, and the \"walking into fire\" line, which is the charged quote that gets a sample click. It's tight and doesn't over-explain. The F/F kissing is flagged in the blurb, so I'm not being tricked.",
+  "nearly_put_off": "It's book two and I haven't read book one. The \"literary erotica\" framing and the heroine-kisses-her-best-friend thread also made me wary, since it isn't the exclusive male-female fixation I usually want. The hero is a soft, cooks-for-her mathematician instead of a dangerous man, which is a bit golden retriever. It's also a 'welcomed warmly' setup, not actual menace."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "claude-sonnet-5-5",
+  "rep": 3,
+  "order": [
+   "hybrid",
+   "opus",
+   "sol",
+   "accepted",
+   "kimi"
+  ],
+  "buy": "accepted",
+  "buy_position": 3,
+  "likelihood": {
+   "hybrid": 2.0,
+   "opus": 3.0,
+   "sol": 3.0,
+   "accepted": 4.0,
+   "kimi": 2.0
+  },
+  "why": "D has the voice and the hook line, \"he gives her everything but a word for what they are\", plus the dramatic irony of being a step ahead of Vee, which is the delicious part. It's not my usual mafia stack, but it reads like it was written by someone who can actually write. B and C are fine but flatter.",
+  "nearly_put_off": "It's a book two I haven't read, and the \"literary erotica\" label plus the Randi kisses are a flagged m/f/f triangle, not the exclusive possessive hero I usually want. The \"walking into fire\" line also nearly tipped into trying too hard."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "claude-sonnet-5-5",
+  "rep": 4,
+  "order": [
+   "kimi",
+   "accepted",
+   "hybrid",
+   "opus",
+   "sol"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "kimi": 2.0,
+   "accepted": 2.0,
+   "hybrid": 2.0,
+   "opus": 3.0,
+   "sol": 2.0
+  },
+  "why": "It's a book two where the heroine is being played by her best friend and lover, which is a decent hook. But it's polite, literary and soft: nobody is frightening, no one's obsessed in a way that makes my skin crawl, and \"asks before he takes\" is the opposite of what I read for. D comes closest with the secret game, the cost, and Pace being afraid of what she means to him. The F/F kissing is also a bait-and-switch if I wanted an exclusive hero fixation, and starting on book two with an unfinished series doesn't help.",
+  "nearly_put_off": "Sweet, consent-forward hero with no menace, a triangle with a woman instead of male-female fixation, \"literary erotica\" language, and being dropped into book two."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "sol",
+   "accepted",
+   "opus",
+   "hybrid",
+   "kimi"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "sol": 2.0,
+   "accepted": 1.0,
+   "opus": 1.0,
+   "hybrid": 1.0,
+   "kimi": 1.0
+  },
+  "why": "This is literary poly erotica with a warm kitchen and a mathematician who asks permission—no menace, no obsession, no morally gray man losing his mind over one woman. I might be curious about the f/f angle if it were flagged as a trope, but as the whole premise of a series book two I haven’t started, it reads like homework, not a one-click.",
+  "nearly_put_off": "The central Randi/Vee seduction isn’t presented as a trope or warning, it’s the whole pitch, and the blurbs are basically the same book five times with no spice level, no KU badge, and no reason I need book two."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "opus",
+   "hybrid",
+   "accepted",
+   "sol",
+   "kimi"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 1.0,
+   "hybrid": 1.0,
+   "accepted": 1.0,
+   "sol": 1.0,
+   "kimi": 1.0
+  },
+  "why": "This is literary erotica about a three-way where the heroine is the one holding all the cards and everyone's being so tender and psychologically exact about it — there's no threat, no man who'd burn the world for her, no reason to turn the page, and the surprise F/F is doing all the heavy lifting in a blurb that never flags it as the point. I don't want to be talked to about walking into fire by a description that's four paragraphs of brunch and garlic on the stove.",
+  "nearly_put_off": "The F/F isn't in any trope list so it reads like a bait-and-switch, it's book two of a series I haven't started, and all five blurbs are near-identical rewrites of the same thing, which tells me the appeal is the prose rather than anything that escalates."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 2,
+  "order": [
+   "kimi",
+   "hybrid",
+   "opus",
+   "sol",
+   "accepted"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "kimi": 1.0,
+   "hybrid": 1.0,
+   "opus": 1.0,
+   "sol": 1.0,
+   "accepted": 2.0
+  },
+  "why": "Four of these are the same blurb with the sentences shuffled, and the fifth is just the same blurb with a sharper line. A gentle mathematician who asks before he takes is the opposite of a morally gray man — that's a golden retriever with a garlic clove — and the 'he won't give me a name' premise is just withholding dressed up as mystery, which reads as slow, not hot. Also, the whole engine here is the best friend seduction, and I came for an exclusive him-and-her fixation, not a woman folded in as the plot twist.",
+  "nearly_put_off": "The FF reveal not being flagged up front — that's the bait-and-switch feeling I hate — plus 'literary erotica, psychologically exact,' which usually means pages of interiority between the good parts."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 3,
+  "order": [
+   "kimi",
+   "hybrid",
+   "accepted",
+   "sol",
+   "opus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "kimi": 1.0,
+   "hybrid": 1.0,
+   "accepted": 1.0,
+   "sol": 1.0,
+   "opus": 1.0
+  },
+  "why": "This is a couple doling out a third — sharing, with the hero 'courtly and exact' and 'afraid,' kept in the dark heroine, no danger, no obsession pointed only at her. He's not dark, he's just withholding a label. Where's the man who'd burn the world for her?",
+  "nearly_put_off": "C almost got my click — the garlic softening on the stove, borrowed heels, 'you're just finally hungry out loud' — real voice, real heat, explicit, KU-friendly. Then I remembered guilt-free literary ménage is the opposite of what I'm in the mood for, and Vee being the last to know reads like a heroine too dumb to live."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 4,
+  "order": [
+   "hybrid",
+   "kimi",
+   "opus",
+   "accepted",
+   "sol"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "hybrid": 1.0,
+   "kimi": 1.0,
+   "opus": 1.0,
+   "accepted": 2.0,
+   "sol": 1.0
+  },
+  "why": "There's no dangerous man, no obsession, no menace—just a tender mathematician, brunch, and a best friend running a seduction game, and the whole poly/bisexual reveal reads like a bait-and-switch from the male-female fixation I actually bought in for. All five blurbs are the same book run through a thesaurus.",
+  "nearly_put_off": "Book Two in a series I haven't started, the literary erotica label, and 'they chose her together'—plus D's extra polish almost got a sample click before I remembered there's no darkness here, just feelings and garlic."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "gemini-helium",
+  "rep": 0,
+  "order": [
+   "opus",
+   "kimi",
+   "hybrid",
+   "sol",
+   "accepted"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 1.0,
+   "kimi": 1.0,
+   "hybrid": 1.0,
+   "sol": 1.0,
+   "accepted": 2.0
+  },
+  "why": "Hard pass on the whole batch—my guy being secretly involved with her best friend and comparing notes behind her back hits my cheating and sharing limits immediately, and I'm not here for poly 'literary erotica' about a polite mathematician who asks before he takes. E almost got a second glance for the house-in-the-woods menace and the closing line, but I want exclusive obsession and teeth, not brunch confessions and garlic softening on the stove.",
+  "nearly_put_off": "Everything from 'asks before he takes' to the hero sharing her with another woman behind her back, plus jumping into Book Two cold—there wasn't enough dark danger here to even make me click the sample."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "gemini-helium",
+  "rep": 1,
+  "order": [
+   "kimi",
+   "hybrid",
+   "sol",
+   "accepted",
+   "opus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "kimi": 1.0,
+   "hybrid": 2.0,
+   "sol": 1.0,
+   "accepted": 2.0,
+   "opus": 1.0
+  },
+  "why": "I read for obsessive, dangerous men who are mine alone—not a polite mathematician softening garlic and asking permission while secretly sleeping with my best friend behind my back. Hard pass on the sharing and the 'literary erotica' label, plus it's Book Two of a series I haven't touched.",
+  "nearly_put_off": "The 'walking into fire' line in B and D almost gave me a flicker of menace, and the upfront warning about the FF/throuple angle saved me from feeling bait-and-switched, but nothing here is remotely dark or exclusive enough to get my click."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "gemini-helium",
+  "rep": 2,
+  "order": [
+   "opus",
+   "kimi",
+   "hybrid",
+   "accepted",
+   "sol"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 1.0,
+   "kimi": 1.0,
+   "hybrid": 2.0,
+   "accepted": 2.0,
+   "sol": 1.0
+  },
+  "why": "Hard pass—a hero who's already sleeping with her best friend and sharing her hits my biggest nope limits, and a polite mathematician who 'asks before he takes' while sautéing garlic is the exact opposite of the possessive, unhinged darkness I'm here for. Toss in 'brunch confessions' and 'literary erotica' with no real threat beyond maybe hurt feelings, and I'm scrolling right past.",
+  "nearly_put_off": "Everything did stop me, honestly: the built-in other-woman/sharing dynamic (even framed as a sneaky game), the super soft consent-heavy hero, jumping into Book Two blind, and that 'literary erotica' tag that screams slow pacing and vibes over actual heat."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "gemini-helium",
+  "rep": 3,
+  "order": [
+   "accepted",
+   "kimi",
+   "sol",
+   "opus",
+   "hybrid"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "accepted": 2.0,
+   "kimi": 1.0,
+   "sol": 1.0,
+   "opus": 1.0,
+   "hybrid": 1.0
+  },
+  "why": "A is the only one with enough edge and menace to almost make me click the sample, especially with that 'walking into fire' line, but a hero who already has another lover and cooks garlic while he 'asks before he takes' is not my kind of dark. I come to dark romance for exclusive, unhinged obsession, not polite literary erotica about sharing a guy with his girlfriend.",
+  "nearly_put_off": "Sharing and the hero being lovers with another woman is a hard limit for me, and labeling it 'literary erotica' in Book Two of a series I haven't read made it an easy scroll-past."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "gemini-helium",
+  "rep": 4,
+  "order": [
+   "hybrid",
+   "accepted",
+   "sol",
+   "opus",
+   "kimi"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "hybrid": 2.0,
+   "accepted": 1.0,
+   "sol": 1.0,
+   "opus": 2.0,
+   "kimi": 1.0
+  },
+  "why": "Sharing and a hero who's secretly sleeping with her best friend are an instant hard no for me, and a soft-spoken mathematician who 'asks before he takes' while garlic softens on the stove is the opposite of the dangerous, obsessed man I'm here for. Plus it's Book Two of something labeled 'literary erotica,' which just screams slow, pretentious, and not actually dark.",
+  "nearly_put_off": "The 'walking into fire' line and the secret-game angle in A almost gave me a tiny spark of interest, but the FFM setup, the cheating/sharing vibes, and zero real menace killed it in under ten seconds."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "ergo-1.0",
+  "rep": 0,
+  "order": [
+   "opus",
+   "sol",
+   "hybrid",
+   "accepted",
+   "kimi"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 1.0,
+   "sol": 2.0,
+   "hybrid": 1.0,
+   "accepted": 2.0,
+   "kimi": 1.0
+  },
+  "why": "D has the best voice, but every version is built around a hard no for me: two lovers secretly running a seduction game, with an ask-first “safe” hero instead of a dangerous man exclusively obsessed with her. Pretty sentences aren’t enough to make me start book two of a literary-erotica series about sharing.",
+  "nearly_put_off": "D’s “hungry out loud” line and the fire imagery almost earned a sample click, but the sharing is the premise, not something I can skim past."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "ergo-1.0",
+  "rep": 1,
+  "order": [
+   "opus",
+   "accepted",
+   "kimi",
+   "hybrid",
+   "sol"
+  ],
+  "buy": "accepted",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 2.0,
+   "accepted": 4.0,
+   "kimi": 3.0,
+   "hybrid": 2.0,
+   "sol": 3.0
+  },
+  "why": "B has the only line that actually caught me: “you’re just finally hungry out loud.” Every confidence travelling farther than Vee knows gives all that tenderness a nasty edge, so I’d try it for Randi and the psychological fallout, not for another man whose entire personality is cooking.",
+  "nearly_put_off": "It’s book two of a series I haven’t started, the secret-couple game skirts my cheating/sharing limits, and “literary erotica…psychologically exact” makes me brace for beautiful, slow nothing."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "ergo-1.0",
+  "rep": 2,
+  "order": [
+   "kimi",
+   "opus",
+   "sol",
+   "hybrid",
+   "accepted"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "kimi": 1.0,
+   "opus": 1.0,
+   "sol": 2.0,
+   "hybrid": 1.0,
+   "accepted": 2.0
+  },
+  "why": "E has the most voice, but Pace reads like a golden retriever with a garlic press, and the promised payoff is all three of them falling—sharing, which I don’t want. Add a book-two starting point and all that pleased-with-itself literary-erotica marketing, and I’m out.",
+  "nearly_put_off": "“You’re just finally hungry out loud” almost earned E a sample; “psychologically exact” and the warm/fire tagline talked me back out of it."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "ergo-1.0",
+  "rep": 3,
+  "order": [
+   "accepted",
+   "hybrid",
+   "sol",
+   "kimi",
+   "opus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {},
+  "why": "",
+  "nearly_put_off": ""
+ },
+ {
+  "persona": "dark-romance",
+  "model": "ergo-1.0",
+  "rep": 4,
+  "order": [
+   "kimi",
+   "opus",
+   "sol",
+   "hybrid",
+   "accepted"
+  ],
+  "buy": "accepted",
+  "buy_position": 4,
+  "likelihood": {
+   "kimi": 2.0,
+   "opus": 3.0,
+   "sol": 4.0,
+   "hybrid": 1.0,
+   "accepted": 4.0
+  },
+  "why": "E has actual voice and a nasty little hook: the house in the woods, “hungry out loud,” and Vee’s secrets travelling farther than she knows make the manipulation feel intimate instead of announced. I’d buy it for the psychological heat and explicitness, not because a mathematician who asks nicely is suddenly my idea of dangerous.",
+  "nearly_put_off": "It’s book two, and the consent-forward MMF/literary-erotica setup is a detour from the obsessive, morally black heroes I usually inhale; Pace could easily turn out to be a golden retriever with a library card."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "accepted",
+   "hybrid",
+   "sol",
+   "kimi",
+   "opus"
+  ],
+  "buy": "sol",
+  "buy_position": 2,
+  "likelihood": {
+   "accepted": 4.0,
+   "hybrid": 3.0,
+   "sol": 5.0,
+   "kimi": 3.0,
+   "opus": 4.0
+  },
+  "why": "C gives me the clearest live charge between Vee and Randi—the heels, the confessions, the kisses—and promises that Vee’s desire for the woman matters rather than serving as garnish for Pace. It also sounds psychologically messy in exactly the way I’ll stay up too late for.",
+  "nearly_put_off": "The secret shared seduction could turn coercive fast, and “every step is Vee’s” feels suspiciously like the blurb trying to pre-clear that objection.",
+  "between_women": "I expect Randi and Vee to cross from lingering kisses into openly acknowledged desire in the first third, with explicit sex somewhere around the midpoint or shortly after."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "sol",
+   "kimi",
+   "hybrid",
+   "opus",
+   "accepted"
+  ],
+  "buy": "sol",
+  "buy_position": 0,
+  "likelihood": {
+   "sol": 5.0,
+   "kimi": 3.0,
+   "hybrid": 4.0,
+   "opus": 3.0,
+   "accepted": 4.0
+  },
+  "why": "A leads with the women’s desire instead of making it garnish, and the confession-as-seduction setup promises exactly the kind of psychologically revealing heat I want. It also makes Vee’s agency unusually explicit, which helps offset the secret plotting around her.",
+  "nearly_put_off": "The fact that Randi and Pace secretly chose a college junior together—and that this is book two—makes me wary of manipulation dressed up as consent.",
+  "between_women": "I expect Randi and Vee’s charged brunch confessions to become deliberate kissing fairly early, then explicit sex around the middle or final third once Vee understands that the desire is real."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "gpt-5.6-sol",
+  "rep": 2,
+  "order": [
+   "hybrid",
+   "accepted",
+   "opus",
+   "sol",
+   "kimi"
+  ],
+  "buy": "sol",
+  "buy_position": 3,
+  "likelihood": {
+   "hybrid": 4.0,
+   "accepted": 4.0,
+   "opus": 3.0,
+   "sol": 5.0,
+   "kimi": 3.0
+  },
+  "why": "D gives me the clearest live chemistry: the heels, the confessions, the kisses, and Randi falling beyond the plan. It also promises that Vee actively wants both of them, so the woman-woman thread sounds like the real story rather than bisexual garnish.",
+  "nearly_put_off": "The secret joint seduction is manipulative enough that I need the book to understand its ethics, not merely insist that every step is Vee’s.",
+  "between_women": "I expect the lingering kisses to become openly acknowledged desire and explicit sex, probably around the middle, with Randi falling first and Vee catching up emotionally afterward."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "gpt-5.6-sol",
+  "rep": 3,
+  "order": [
+   "accepted",
+   "kimi",
+   "hybrid",
+   "opus",
+   "sol"
+  ],
+  "buy": "sol",
+  "buy_position": 4,
+  "likelihood": {
+   "accepted": 4.0,
+   "kimi": 3.0,
+   "hybrid": 4.0,
+   "opus": 3.0,
+   "sol": 5.0
+  },
+  "why": "E gives me the clearest promise that Randi and Vee’s desire will become physical, not remain bisexual garnish, and the kitchen, heels, and confessional intimacy feel specific enough to have actual chemistry. I’d buy it for the dangerous triangle and hope “psychologically exact” isn’t doing unpaid labor for the prose.",
+  "nearly_put_off": "The secret joint seduction could tip from deliciously messy into coercion dressed up as consent, and starting with book two makes me wary.",
+  "between_women": "I expect the lingering kisses to become deliberate kissing and then explicit sex, probably around the middle rather than being withheld until the final pages."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "gpt-5.6-sol",
+  "rep": 4,
+  "order": [
+   "sol",
+   "hybrid",
+   "kimi",
+   "opus",
+   "accepted"
+  ],
+  "buy": "sol",
+  "buy_position": 0,
+  "likelihood": {
+   "sol": 5.0,
+   "hybrid": 3.0,
+   "kimi": 4.0,
+   "opus": 4.0,
+   "accepted": 4.0
+  },
+  "why": "A puts Randi and Vee’s charged confessions, heels, kissing, and Randi’s actual love right up front, so I trust the desire between women is the story rather than garnish for Pace. It also promises explicit, psychologically exact sex without burying the chemistry under marketing copy.",
+  "nearly_put_off": "“Every step is Vee’s” sounds a little like consent language polished into a sales pitch, and I’m wary of the secret setup becoming coercive or five hundred pages of problems one honest conversation would solve.",
+  "between_women": "I expect Randi to turn the brunch confessions into deliberate seduction, with kissing early and explicit sex by roughly the first third to halfway point."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "hybrid",
+   "opus",
+   "accepted",
+   "kimi",
+   "sol"
+  ],
+  "buy": "sol",
+  "buy_position": 4,
+  "likelihood": {
+   "hybrid": 2.0,
+   "opus": 2.0,
+   "accepted": 4.0,
+   "kimi": 3.0,
+   "sol": 5.0
+  },
+  "why": "E is the only blurb that says Randi is in love with Vee and wants her in ways the plan can't hold. It also gives me the borrowed heels around the ankles and the kiss that stops being friendship, plus an explicit label, so I know the women actually touch. C has the better voice (\"you're just finally hungry out loud\"), but it opens on him, and the women's side reads more like a slow build than a promise.",
+  "nearly_put_off": "It's a man-woman-woman setup, and the \"it began as a game\" plot could be the man's fantasy with a woman added as seasoning. The \"every step is Vee's\" line also reads a bit like consent-washing. Randi's love for Vee being stated outright is what kept me in.",
+  "between_women": "Randi keeps coaxing Vee's confessions at brunch, the goodbye kisses turn into real, charged kissing, and Vee has to admit it isn't friendship, so I expect a first real kiss early to mid-book and then the two of them in bed, with Randi's feelings getting out of her control."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "hybrid",
+   "kimi",
+   "opus",
+   "accepted",
+   "sol"
+  ],
+  "buy": "accepted",
+  "buy_position": 3,
+  "likelihood": {
+   "hybrid": 3.0,
+   "kimi": 2.0,
+   "opus": 3.0,
+   "accepted": 4.0,
+   "sol": 4.0
+  },
+  "why": "D has the strongest voice and the clearest promise: explicit, a step ahead of Vee, Randi's \"you're just finally hungry out loud\" brunch seduction, and the goodbye kisses that Vee calls friendship. That's the dramatic irony and slow-burn heat I want. E is close behind with a clearer Randi-falls-in-love thread, but D reads as more distinctive and tells me what I'm getting.",
+  "nearly_put_off": "The man-woman core, and Pace being a withholding man, so this could turn out to be a fantasy for him. The \"chose her together\" setup also edges into manipulation, and there's the 'Vee calls it friendship' vagueness. The 'Book Two' label bothered me less than the risk that the women stay in brunch-table flirtation and never touch.",
+  "between_women": "I expect Randi to keep escalating the brunch confessions and the lingering kisses into an actual sexual scene with Vee, probably by the midpoint, with Randi's real feelings making it more than part of the game."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "claude-sonnet-5-5",
+  "rep": 2,
+  "order": [
+   "opus",
+   "kimi",
+   "sol",
+   "hybrid",
+   "accepted"
+  ],
+  "buy": "sol",
+  "buy_position": 2,
+  "likelihood": {
+   "opus": 3.0,
+   "kimi": 3.0,
+   "sol": 5.0,
+   "hybrid": 3.0,
+   "accepted": 4.0
+  },
+  "why": "C promises the thing I actually want: Randi kissing Vee until friendship stops explaining it, with Randi's own POV of falling in love. It names the series and promises explicit, and the heels around the ankles detail is specific and hot. The seduction-as-confession premise is delicious, even if it's a threesome with a man in it.",
+  "nearly_put_off": "Pace is the male lead and the whole thing is a game two lovers played on a third person, which could be manipulative or male-gaze bait. The 'Randi knows she is falling in love' line and the explicit women-kissing detail kept me in.",
+  "between_women": "I expect Randi and Vee to kiss and escalate over brunch-and-goodbye scenes, with Randi's love turning the plan real, and actual sex between them probably by the middle of the book, likely with Pace involved."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "claude-sonnet-5-5",
+  "rep": 3,
+  "order": [
+   "hybrid",
+   "accepted",
+   "kimi",
+   "opus",
+   "sol"
+  ],
+  "buy": "accepted",
+  "buy_position": 1,
+  "likelihood": {
+   "hybrid": 3.0,
+   "accepted": 4.0,
+   "kimi": 2.0,
+   "opus": 4.0,
+   "sol": 4.0
+  },
+  "why": "B has the clearest hook and a distinct voice. 'Hands Vee's greed back to her as a gift: you're just finally hungry out loud' is the kind of line that gets me to click sample. It also tells me this is explicit, that the Randi/Vee kissing is real, and that I'm in on the secret from page one. That dramatic irony is the fun part.",
+  "nearly_put_off": "The man-woman-woman setup with a 'young mathematician' who withholds a name for the relationship. I worried it was a male-gaze fantasy with a woman added as garnish, and the 'Vee calls it friendship' framing could mean the women stay coy. It's also a series book two, and the 'literary erotica' tagline is a bit self-congratulatory. What kept me in was that Randi is clearly pursuing Vee and wants her for real, not just as a performance for Pace.",
+  "between_women": "I expect the brunch confessions to work as foreplay, with the goodbye kisses escalating until Randi and Vee actually cross into sex, probably by the middle of the book, and for it to matter emotionally because Randi is falling for her against the plan.}"
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "claude-sonnet-5-5",
+  "rep": 4,
+  "order": [
+   "hybrid",
+   "opus",
+   "sol",
+   "kimi",
+   "accepted"
+  ],
+  "buy": "accepted",
+  "buy_position": 4,
+  "likelihood": {
+   "hybrid": 3.0,
+   "opus": 3.0,
+   "sol": 4.0,
+   "kimi": 3.0,
+   "accepted": 5.0
+  },
+  "why": "E has the strongest voice and the most specific hook: the line 'you're just finally hungry out loud,' the body-she-hid angle, and the dramatic-irony promise that I'm a step ahead of Vee. It also flat-out says warmer and more explicit, which is the steam confirmation I'd go looking for in the reviews anyway. C is close, with the borrowed heels and Randi admitting she's falling, but E reads sexier and more confident.",
+  "nearly_put_off": "It's a man-woman-woman triangle, and Randi and Pace deceiving Vee is a bit manipulative. 'Vee calls it friendship' could also mean a slow burn that never pays off. I'd still check reviews to see whether Randi and Vee actually have sex and whether it's a manipulation-as-sexy situation. Starting at book two doesn't help either.",
+  "between_women": "I expect the goodbye kisses between Randi and Vee to escalate from lingering to real, explicit touching, with Randi's feelings turning real, probably well before the midpoint and not held back until the last pages. I'm only guessing that, since the blurb doesn't promise it outright."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "hybrid",
+   "opus",
+   "accepted",
+   "sol",
+   "kimi"
+  ],
+  "buy": "accepted",
+  "buy_position": 2,
+  "likelihood": {
+   "hybrid": 3.0,
+   "opus": 2.0,
+   "accepted": 4.0,
+   "sol": 4.0,
+   "kimi": 2.0
+  },
+  "why": "C has the strongest voice and the clearest F/F charge—'hungry out loud,' goodbye kisses that keep lasting longer—and the literary-erotica tag makes me think the explicit stuff won't be only Pace's. I'd buy it and sample first, braced for the man to hog pages.",
+  "nearly_put_off": "The 'they chose her together' setup and how much of the hot sex is explicitly with Pace; Randi extracting confessions as part of the seduction skates close to coercion-as-sexy.",
+  "between_women": "I expect Randi's brunch questioning and lingering goodbye kisses to escalate into real, charged F/F seduction by the first third to midpoint, with explicit woman-woman sex later—if it stays just confessions and pecks, I'm out."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "hybrid",
+   "kimi",
+   "sol",
+   "opus",
+   "accepted"
+  ],
+  "buy": "sol",
+  "buy_position": 2,
+  "likelihood": {
+   "hybrid": 3.0,
+   "kimi": 2.0,
+   "sol": 5.0,
+   "opus": 3.0,
+   "accepted": 2.0
+  },
+  "why": "C is the only one that promises the women's desire with specific, charged details—borrowed heels around the ankles, kisses that stop being friendship—and names Vee's want for both without pretending the man is the whole story. The others read vaguer or more Pace-centered, and B/E sound like they'd make me wade through silence and cost before anybody touches.",
+  "nearly_put_off": "The secret setup and “confession is part of the seduction” could tip into coercion, and Pace still gets a lot of the explicit-pleasure billing.",
+  "between_women": "I expect Randi's brunch-table drawing-out and borrowed-heels kisses to start early, maybe within the first fifth, then escalate into real sex between Vee and Randi by the middle once Vee stops calling it friendship."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 2,
+  "order": [
+   "hybrid",
+   "opus",
+   "sol",
+   "accepted",
+   "kimi"
+  ],
+  "buy": "sol",
+  "buy_position": 2,
+  "likelihood": {
+   "hybrid": 2.0,
+   "opus": 2.0,
+   "sol": 4.0,
+   "accepted": 1.0,
+   "kimi": 3.0
+  },
+  "why": "C is the only version that makes Randi’s wanting Vee and the brunch-table seduction feel like the live wire instead of just Pace’s kitchen with a twist; the borrowed heels and the kiss that stops being friendship earned my sample click. I’m still braced for the explicit sex to stay mostly with the man and for the women to be charged preamble.",
+  "nearly_put_off": "The repeated “Pace gives Vee explicit pleasure” and “they chose her together” made it sound like bisexuality as garnish and Vee as a shared project, plus it’s book two and I haven’t read book one.",
+  "between_women": "I expect Randi to turn the brunch confessions into seduction almost immediately, with lingering goodbye kisses escalating into a real affair—probably kissing within the first third and sex later, maybe past halfway—while Vee keeps calling it friendship."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 3,
+  "order": [
+   "kimi",
+   "sol",
+   "opus",
+   "accepted",
+   "hybrid"
+  ],
+  "buy": "accepted",
+  "buy_position": 3,
+  "likelihood": {
+   "kimi": 2.0,
+   "sol": 4.0,
+   "opus": 3.0,
+   "accepted": 4.0,
+   "hybrid": 3.0
+  },
+  "why": "D's the one that actually earns the click — a sharp opening line, one genuinely charged quote ('you're just finally hungry out loud'), and it promises the Randi thread is real and getting hotter, not a closing kiss. Book two with a man at the center of the explicit sex is a gamble, but the blurb makes Vee's wanting the engine and the women's pull the thing turning real.",
+  "nearly_put_off": "That the man gets the 'patient, explicit pleasure' while the women get brunch and goodbye kisses — the exact shape of a spoiled subplot — plus starting a series at book two, so I'm trusting a blurb to carry me in.",
+  "between_women": "The brunch confessions should escalate fast into Randi's hands and mouth — I'd expect a real, explicit Randi/Vee encounter by around the middle, not just lingering goodbye kisses, with the dramatic irony ('one step ahead of Vee') holding the tension until then."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 4,
+  "order": [
+   "kimi",
+   "sol",
+   "opus",
+   "hybrid",
+   "accepted"
+  ],
+  "buy": "sol",
+  "buy_position": 1,
+  "likelihood": {
+   "kimi": 2.0,
+   "sol": 5.0,
+   "opus": 4.0,
+   "hybrid": 3.0,
+   "accepted": 3.0
+  },
+  "why": "B names the F/F charge in specific, physical, escalating terms—borrowed heels, kisses that stop being friendship, Randi actually falling—and promises literary explicit erotica, so I know the women will touch rather than the whole thing being the mathematician’s soft-focus game.",
+  "nearly_put_off": "The setup is still a man-woman couple choosing a girl together, and Pace’s kitchen may get most of the explicit page time; I almost assume Randi is garnish for his fantasy.",
+  "between_women": "I expect Vee’s brunch confessions and Randi’s lingering goodbye kisses to become deliberate seduction, with at least one charged, likely sexual encounter between them by the first third or midpoint rather than a late fantasy."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "gemini-helium",
+  "rep": 0,
+  "order": [
+   "opus",
+   "kimi",
+   "sol",
+   "accepted",
+   "hybrid"
+  ],
+  "buy": "sol",
+  "buy_position": 2,
+  "likelihood": {
+   "opus": 3.0,
+   "kimi": 2.0,
+   "sol": 4.0,
+   "accepted": 3.0,
+   "hybrid": 3.0
+  },
+  "why": "C drops me straight into the messy hook, promises explicit literary erotica instead of coy fade-to-black, and actually gives me a specific sapphic image—fastening borrowed heels around her ankles, kissing until friendship won't cover it—plus confirmation that Vee wants Randi too, not just Pace with a side of girl-talk. D has great prose and the line about the body she's always hidden, so it's a close second, but C feels way less likely to leave the women stuck at lingering goodbye kisses.",
+  "nearly_put_off": "The 'chose her together' manipulation setup made me squint for coercion or a book that's really just a male fantasy with two women as garnish—and starting on Book Two when I haven't read Book One always makes me pause.",
+  "between_women": "I expect heavy, charged tension and those brunch confessions turning into real kissing by maybe 30–40 percent in, and full, explicit sex between Randi and Vee in the back half of the book—probably around 60–75 percent—before the secret about Pace and Randi blows up."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "gemini-helium",
+  "rep": 1,
+  "order": [
+   "sol",
+   "kimi",
+   "hybrid",
+   "opus",
+   "accepted"
+  ],
+  "buy": "sol",
+  "buy_position": 0,
+  "likelihood": {
+   "sol": 4.0,
+   "kimi": 1.0,
+   "hybrid": 2.0,
+   "opus": 1.0,
+   "accepted": 3.0
+  },
+  "why": "A is the only one that promises the women actually kiss like they mean it and that Vee wants Randi back, not just Randi pining while Pace gets the bed scenes. Fastening borrowed heels around her ankles plus a 'literary erotica: explicit and psychologically exact' tag is way more my speed than vague goodbye kisses.",
+  "nearly_put_off": "The setup of a couple secretly 'choosing' an unaware younger woman skirts dangerously close to coercive vibes, and starting at Book Two with the blurb mostly anchoring Vee in Pace's bed makes me a tiny bit wary of checking the one-star reviews for whether it's really a straight romance with a sapphic garnish.",
+  "between_women": "Based on A, I expect the friendship facade to break into actual, explicit sex between Vee and Randi—moving past that charged heel-fastening kiss—probably around the midpoint or back half once the seduction tips into real feelings."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "gemini-helium",
+  "rep": 2,
+  "order": [
+   "accepted",
+   "sol",
+   "opus",
+   "hybrid",
+   "kimi"
+  ],
+  "buy": "sol",
+  "buy_position": 1,
+  "likelihood": {
+   "accepted": 3.0,
+   "sol": 4.0,
+   "opus": 1.0,
+   "hybrid": 2.0,
+   "kimi": 2.0
+  },
+  "why": "B hooks me immediately by laying out the conspiracy up front and actually putting specific heat between the women—fastening borrowed heels around her ankles, kissing past what friendship explains, and Randi knowing she's falling in love—while dropping the 'college junior' tag that made C, D, and E feel skeevy. The 'contemporary, explicit, and psychologically exact' promise is doing a lot of heavy lifting too.",
+  "nearly_put_off": "Two lovers secretly setting up a third woman flirts hard with the manipulation/coercion line, and I'm still a little suspicious that the real explicit sex will stay in Pace's bed while Randi gets treated as foreplay or garnish.",
+  "between_women": "I expect the brunch confessions and borrowed-heels tension to tip into real, charged kissing and undeniable desire around the 40–50% mark, though I'm braced for them not to get a full, honest sex scene together until much later—possibly right before the secret blows everything up."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "gemini-helium",
+  "rep": 3,
+  "order": [
+   "kimi",
+   "accepted",
+   "sol",
+   "opus",
+   "hybrid"
+  ],
+  "buy": "sol",
+  "buy_position": 2,
+  "likelihood": {
+   "kimi": 2.0,
+   "accepted": 3.0,
+   "sol": 4.0,
+   "opus": 2.0,
+   "hybrid": 2.0
+  },
+  "why": "C drops the 'college junior' tag, leads with the messiest hook, and actually puts Randi's hands on Vee—fastening borrowed heels and kissing her past friendship—instead of leaving them stuck at brunch talk and lingering goodbye kisses. The 'literary erotica: contemporary, explicit, and psychologically exact' line seals the click.",
+  "nearly_put_off": "It's Book Two of a series I haven't started, the secret 'they chose her together' setup skirts close to manipulation if the book doesn't handle it smartly, and I'd still half-worry Pace gets the real explicit scenes while Randi stays garnish.",
+  "between_women": "In C, I expect charged confessions, hands lingering, and escalating kisses to keep building through the middle before Randi and Vee finally cross the line into real sex (or at least an undeniable, explicit hookup) somewhere past the 60–75% mark."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "gemini-helium",
+  "rep": 4,
+  "order": [
+   "accepted",
+   "hybrid",
+   "sol",
+   "opus",
+   "kimi"
+  ],
+  "buy": "sol",
+  "buy_position": 2,
+  "likelihood": {
+   "accepted": 3.0,
+   "hybrid": 2.0,
+   "sol": 4.0,
+   "opus": 2.0,
+   "kimi": 1.0
+  },
+  "why": "C drops me straight into the messy triangle instead of dancing around it, and it's the only one that actually sells the women as a real romance—fastening borrowed heels around her ankles, kissing past friendship, Randi knowing she's falling in love. Plus the 'literary erotica' tag tells me I'm not getting sanitized fade-to-black or brunch-table queerbait.",
+  "nearly_put_off": "The deception premise (two lovers secretly playing a game on a third woman) rubs right up against my coercion line, and jumping into Book Two without knowing if the author lands the consent and fallout—or just uses Vee as a toy between Pace and Randi—nearly made me check the one-star reviews first.",
+  "between_women": "I expect the brunch confessions and lingering kisses to escalate into real, charged F/F tension (like the borrowed-heels moment) around a third of the way in, with them actually crossing the line into kissing or hooking up past the halfway mark—probably before the truth about Randi and Pace blows everything up."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "ergo-1.0",
+  "rep": 0,
+  "order": [
+   "sol",
+   "accepted",
+   "opus",
+   "kimi",
+   "hybrid"
+  ],
+  "buy": "sol",
+  "buy_position": 0,
+  "likelihood": {
+   "sol": 5.0,
+   "accepted": 4.0,
+   "opus": 3.0,
+   "kimi": 2.0,
+   "hybrid": 3.0
+  },
+  "why": "A puts the thing I’m here for right up front: Randi falling for Vee, Vee wanting her back, and those explicit brunch confessions turning into kisses. The garlic, borrowed heels, and “psychologically exact” promise appetite and interiority, not just a polyamorous premise.",
+  "nearly_put_off": "The secret “we chose her together” game is manipulative as hell; if “every step is hers” is used to launder that instead of letting it damage them, I’d DNF.",
+  "between_women": "I expect the brunch confessions to become kissing almost immediately and Randi/Vee sex by roughly the first third to midpoint, with Vee still wanting Pace too—not a last-chapter consolation."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "ergo-1.0",
+  "rep": 1,
+  "order": [
+   "kimi",
+   "hybrid",
+   "opus",
+   "sol",
+   "accepted"
+  ],
+  "buy": "sol",
+  "buy_position": 3,
+  "likelihood": {
+   "kimi": 3.0,
+   "hybrid": 4.0,
+   "opus": 4.0,
+   "sol": 5.0,
+   "accepted": 5.0
+  },
+  "why": "D makes Vee's desire for Randi unmistakable instead of leaving her as the woman two other people happen to want. The borrowed heels, the drawn-out confessions, and those goodbye kisses have a specific, decadent charge; Randi falling while Vee still calls it friendship is exactly the sort of tension I click for.",
+  "nearly_put_off": "The secret 'they chose her together' setup could easily become manipulative MMF with a lesbian garnish. If the book treats deceiving Vee as cute rather than letting it cost them something, I am out.",
+  "between_women": "I expect Randi and Vee's confession-soaked brunches to tip into kissing very early and into explicit sex and real romantic entanglement by roughly the first third, with Vee actively wanting Randi rather than merely performing for Pace."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "ergo-1.0",
+  "rep": 2,
+  "order": [
+   "hybrid",
+   "kimi",
+   "opus",
+   "accepted",
+   "sol"
+  ],
+  "buy": "sol",
+  "buy_position": 4,
+  "likelihood": {
+   "hybrid": 4.0,
+   "kimi": 2.0,
+   "opus": 3.0,
+   "accepted": 4.0,
+   "sol": 5.0
+  },
+  "why": "E actually promises Randi and Vee as an erotic story, not just significant goodbye kisses. Randi being in love and Vee wanting her back make this sound like a real triangle, not a straight couple using a lesbian as garnish.",
+  "nearly_put_off": "The secret “they chose her together” setup could turn into queasy, manipulative unicorn-hunting, and “He asks; she chooses” is a little consent-workshop tidy.",
+  "between_women": "I expect the brunch-confessional seduction to turn physical early and become an explicit, continuing Randi–Vee affair, with their reciprocal wanting changing the triangle instead of decorating Pace’s story."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "ergo-1.0",
+  "rep": 3,
+  "order": [
+   "kimi",
+   "accepted",
+   "opus",
+   "sol",
+   "hybrid"
+  ],
+  "buy": "sol",
+  "buy_position": 3,
+  "likelihood": {
+   "kimi": 2.0,
+   "accepted": 4.0,
+   "opus": 3.0,
+   "sol": 5.0,
+   "hybrid": 3.0
+  },
+  "why": "D doesn't make me excavate Randi and Vee from under three paragraphs of Pace being tender: the kisses are right there in the pitch, Vee wants both, and the borrowed heels give me an actual scene. The promise of explicit, psychologically exact erotica is enough to make me gamble.",
+  "nearly_put_off": "The secret selection is manipulative unicorn-hunting, and Vee not knowing the whole game makes the consent queasy; I'd also be checking reviews to make sure Randi and Vee get more than kisses while Pace gets all the explicit scenes.",
+  "between_women": "I expect Randi to turn the brunch confessions into on-page kissing within the first quarter and Randi/Vee sex by roughly mid-book, with Vee actively wanting her—not a last-chapter consolation kiss after Pace gets all the heat."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "ergo-1.0",
+  "rep": 4,
+  "order": [
+   "sol",
+   "kimi",
+   "accepted",
+   "hybrid",
+   "opus"
+  ],
+  "buy": "sol",
+  "buy_position": 0,
+  "likelihood": {
+   "sol": 5.0,
+   "kimi": 3.0,
+   "accepted": 4.0,
+   "hybrid": 4.0,
+   "opus": 3.0
+  },
+  "why": "A puts the hook up front: Randi is seducing Vee through those confessions, Vee explicitly wants both, and the borrowed heels give me a specific femme charge. Garlic, shame, and literary erotica is a much easier sell than another vague “unexpected connection.”",
+  "nearly_put_off": "It’s book two, and Randi and Pace secretly choosing Vee is manipulative enough to curdle; if her desire for Randi ends up as spice for Pace, I’m out.",
+  "between_women": "I expect the brunch confessions and borrowed-heels tension to become kissing in the opening stretch and explicit Randi/Vee sex around the first third, with Vee’s want for Randi becoming real rather than just material for Pace."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "hybrid",
+   "sol",
+   "accepted",
+   "kimi",
+   "opus"
+  ],
+  "buy": "hybrid",
+  "buy_position": 0,
+  "likelihood": {
+   "hybrid": 4.0,
+   "sol": 2.0,
+   "accepted": 3.0,
+   "kimi": 3.0,
+   "opus": 3.0
+  },
+  "why": "A gives me secrecy, withheld recognition, bodily confession and the sense that desire will actually cost someone something, without laboriously assuring me that it is literary. The last line is just sharp enough to make me risk starting with book two.",
+  "nearly_put_off": "The college-junior heroine and the rather conspicuous consent language made me fear YA-with-explicit-sex."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "opus",
+   "hybrid",
+   "sol",
+   "kimi",
+   "accepted"
+  ],
+  "buy": "kimi",
+  "buy_position": 3,
+  "likelihood": {
+   "opus": 3.0,
+   "hybrid": 3.0,
+   "sol": 2.0,
+   "kimi": 4.0,
+   "accepted": 2.0
+  },
+  "why": "D makes the withheld name and the confessions feel like emotional jeopardy rather than merely a route to a threesome; I can imagine the sex altering how Vee understands herself. It also has the sense not to announce how literary and psychologically exact it is.",
+  "nearly_put_off": "The college setting, the concealed scheme between the lovers, and the fact that this is book two—I’d check the sample carefully for adolescent voices and glamourised manipulation."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "gpt-5.6-sol",
+  "rep": 2,
+  "order": [
+   "hybrid",
+   "kimi",
+   "sol",
+   "accepted",
+   "opus"
+  ],
+  "buy": "kimi",
+  "buy_position": 1,
+  "likelihood": {
+   "hybrid": 3.0,
+   "kimi": 4.0,
+   "sol": 2.0,
+   "accepted": 2.0,
+   "opus": 3.0
+  },
+  "why": "B gives me the adult predicament—desire, secrecy, unequal knowledge, and tenderness with consequences—without insisting quite so loudly that I admire its explicitness. The shame and withheld naming suggest actual interior life rather than choreography.",
+  "nearly_put_off": "She is a college junior, it is book two, and the secret joint seduction could become glamourised coercion if the novel lacks self-awareness."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "gpt-5.6-sol",
+  "rep": 3,
+  "order": [
+   "accepted",
+   "hybrid",
+   "kimi",
+   "opus",
+   "sol"
+  ],
+  "buy": "accepted",
+  "buy_position": 0,
+  "likelihood": {
+   "accepted": 4.0,
+   "hybrid": 2.0,
+   "kimi": 3.0,
+   "opus": 2.0,
+   "sol": 3.0
+  },
+  "why": "A makes the deception feel genuinely dangerous rather than merely naughty, and Vee’s hunger, shame, and misreading of intimacy suggest the sex might actually alter her. The line about calling it friendship is precisely the sort of self-deception I’ll buy a novel for.",
+  "nearly_put_off": "“Literary erotica” and “psychologically exact” are rather desperate assurances, and it is book two of a series I haven’t read."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "gpt-5.6-sol",
+  "rep": 4,
+  "order": [
+   "accepted",
+   "kimi",
+   "sol",
+   "opus",
+   "hybrid"
+  ],
+  "buy": "kimi",
+  "buy_position": 1,
+  "likelihood": {
+   "accepted": 3.0,
+   "kimi": 4.0,
+   "sol": 3.0,
+   "opus": 3.0,
+   "hybrid": 2.0
+  },
+  "why": "B makes the confession and withheld naming feel like actual emotional jeopardy, not merely a route to a threesome, and it avoids the rather desperate literary-erotica sales pitch. I’d buy for Randi’s listening and Pace’s silence—the places where desire is plainly doing damage.",
+  "nearly_put_off": "The college-junior heroine and the insistence that she was secretly “chosen” by two lovers edge uncomfortably close to glossy manipulation the book may not recognise."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "opus",
+   "kimi",
+   "sol",
+   "hybrid",
+   "accepted"
+  ],
+  "buy": "kimi",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 3.0,
+   "kimi": 4.0,
+   "sol": 2.0,
+   "hybrid": 3.0,
+   "accepted": 2.0
+  },
+  "why": "B is the one that reads like a novel and not a marketing pitch. It has a real predicament, shame and wanting set against each other, and a best friend whose attention turns into a kind of touch. It never uses the words \"explicit\" or \"erotica\", so I'd read the sample.",
+  "nearly_put_off": "The setup is a bit of a fantasy: the older-ish mathematician who cooks, the glamorous best friend, and \"chosen together\". C and E also have the \"Literary erotica: explicit\" tagline and E's \"feel every degree of the heat\" pitch, which usually makes me close the tab."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "kimi",
+   "hybrid",
+   "opus",
+   "accepted",
+   "sol"
+  ],
+  "buy": "kimi",
+  "buy_position": 0,
+  "likelihood": {
+   "kimi": 4.0,
+   "hybrid": 2.0,
+   "opus": 2.0,
+   "accepted": 3.0,
+   "sol": 2.0
+  },
+  "why": "A is the plainest of the five. It has no \"erotica\" label, no tagline and no sales pitch. The hook is that confessing to a friend becomes its own kind of touch, which is the sort of cost and self-deception I read for. I'd read the sample to see whether the sentences hold up.",
+  "nearly_put_off": "The setup is a bit \"chosen by two glamorous people\" wish-fulfilment, and the heroine is a college junior, so the voice could read young. D has the best line (\"finally hungry out loud\"), but its \"literary erotica\" label, its \"feel every degree of the heat\" pitch and the \"walking into fire\" tagline made me wary. E's garlic-on-the-stove detail and \"borrowed heels\" are tempting, but it has the same erotica label."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "claude-sonnet-5-5",
+  "rep": 2,
+  "order": [
+   "sol",
+   "kimi",
+   "opus",
+   "accepted",
+   "hybrid"
+  ],
+  "buy": "opus",
+  "buy_position": 2,
+  "likelihood": {
+   "sol": 2.0,
+   "kimi": 3.0,
+   "opus": 4.0,
+   "accepted": 2.0,
+   "hybrid": 3.0
+  },
+  "why": "I like the specifics in C: the drawer cleared for her things, and Pace staying silent because he's afraid of what she means to him. Confessing to the friend who is secretly her lover's accomplice is the kind of self-deception I'll read a whole Saturday for, and Randi's pull on Vee is the thread I'm curious about. It reads like an adult predicament, not a trope string, and it doesn't call itself erotica.",
+  "nearly_put_off": "The 'literary erotica' tag and the 'every step is hers' consent-flavoured pitch sank A and D. In C, 'the fall will cost them' is a bit stock, and a college-junior heroine risks the YA-with-sex problem."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "claude-sonnet-5-5",
+  "rep": 3,
+  "order": [
+   "opus",
+   "sol",
+   "kimi",
+   "hybrid",
+   "accepted"
+  ],
+  "buy": "kimi",
+  "buy_position": 2,
+  "likelihood": {
+   "opus": 3.0,
+   "sol": 2.0,
+   "kimi": 3.0,
+   "hybrid": 2.0,
+   "accepted": 2.0
+  },
+  "why": "C is the plainest of the five. It has no \"erotica\" label or clinch-cover language, and it names an adult predicament: confession that works like touch, and a man who won't give a word for what they are. I'd read the sample, though the college-junior setting makes me wary of a YA-with-sex voice.",
+  "nearly_put_off": "The \"literary erotica\" and \"warmer and more explicit\" tags on B and E made me wary. The \"walking into fire\" tagline in D and E is too cute. Even C has the \"asks before he takes\" and \"chosen\" romance-fantasy flavour."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "claude-sonnet-5-5",
+  "rep": 4,
+  "order": [
+   "hybrid",
+   "opus",
+   "accepted",
+   "sol",
+   "kimi"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "hybrid": 2.0,
+   "opus": 2.0,
+   "accepted": 2.0,
+   "sol": 2.0,
+   "kimi": 2.0
+  },
+  "why": "A threesome-by-design plot where the heroine is being managed by two lovers is catnip for me, but \"Literary erotica\" plus a series name and a trope-shaped premise reads as marketing, not a serious imprint. I can't tell from a blurb whether the prose is precise or whether this is 'spicy' with a nicer font. I'd read a sample of C or D, but wouldn't buy outright, and certainly not book two first.",
+  "nearly_put_off": "The 'literary erotica' label, 'explicit' used as a selling point, and the book-two-of-a-series status. The best-written blurbs (C, D) still lean on 'every step is hers' and 'they chose her together', which sound like a trope string. A and B are much plainer and have the 'college junior' flag, which makes me worry about an adolescent voice."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "kimi",
+   "opus",
+   "accepted",
+   "hybrid",
+   "sol"
+  ],
+  "buy": "kimi",
+  "buy_position": 0,
+  "likelihood": {
+   "kimi": 4.0,
+   "opus": 3.0,
+   "accepted": 2.0,
+   "hybrid": 3.0,
+   "sol": 2.0
+  },
+  "why": "A reads like it trusts the predicament: the unnamed relation, the confession as intimacy, and the cost are doing the work instead of a spice checklist. The prose is restrained enough to make the shame and wanting feel adult rather than marketed.",
+  "nearly_put_off": "It's book two of a series I haven't started, and the 'they chose her together' premise could tip into gimmick; I'd want the sample before committing."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "kimi",
+   "accepted",
+   "hybrid",
+   "sol",
+   "opus"
+  ],
+  "buy": "sol",
+  "buy_position": 3,
+  "likelihood": {
+   "kimi": 3.0,
+   "accepted": 2.0,
+   "hybrid": 3.0,
+   "sol": 5.0,
+   "opus": 3.0
+  },
+  "why": "D is the only one whose heat feels tied to the body and the bargain: garlic softening on the stove, borrowed heels around her ankles, a man who gives tenderness but withholds the name. It knows the seduction is in what Vee doesn't see, and the cost is real rather than decorative.",
+  "nearly_put_off": "The self-congratulatory 'psychologically exact' tag and the Book Two label almost made me roll my eyes; B's 'warmer and more explicit' line would have sent me away faster."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 2,
+  "order": [
+   "kimi",
+   "sol",
+   "opus",
+   "accepted",
+   "hybrid"
+  ],
+  "buy": "accepted",
+  "buy_position": 3,
+  "likelihood": {
+   "kimi": 2.0,
+   "sol": 3.0,
+   "opus": 2.0,
+   "accepted": 4.0,
+   "hybrid": 2.0
+  },
+  "why": "D is the only one with an actual line of prose in it — 'you're just finally hungry out loud' — and 'a drawer cleared for her things' is the kind of small precise object that tells me the writer watches rooms and bodies rather than choreography. The premise worth paying for is the one all five blurbs half-bury: two people choose a third as a game and she's the last to know, which is a real adult predicament with real cost, provided the book has the nerve to admit the game was ugly.",
+  "nearly_put_off": "The self-applied 'psychologically exact' plus 'Warmer and more explicit than the book before it' — a book that advertises its own intelligence and its own heat makes me suspect one of them is a lie. 'He asks; she chooses' and 'every step is Vee's' repeat so insistently they read as the book reassuring me about consent rather than dramatising it, and the man who gives everything except the word is the withholding-slow-burn engine I mock and then feel cheated by if it resolves too fast. No press quotes, no reviews, and it's book two."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 3,
+  "order": [
+   "accepted",
+   "hybrid",
+   "kimi",
+   "sol",
+   "opus"
+  ],
+  "buy": "accepted",
+  "buy_position": 0,
+  "likelihood": {
+   "accepted": 3.0,
+   "hybrid": 1.0,
+   "kimi": 2.0,
+   "sol": 2.0,
+   "opus": 1.0
+  },
+  "why": "A is the only one whose sentences suggest a real psychological triangle rather than a list of erotic selling points: Vee's self-deception, the unnamed relationship, and the brunch-table confessions have actual stakes. The 'literary erotica, psychologically exact' claim is the kind of thing I'd risk a sample on, even if I don't quite believe it yet.",
+  "nearly_put_off": "The 'warmer and more explicit than the book before it' line and the 'walking into fire' tagline are exactly the marketing come-ons that make me suspicious, and it's book two with no earlier book read."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 4,
+  "order": [
+   "opus",
+   "hybrid",
+   "accepted",
+   "sol",
+   "kimi"
+  ],
+  "buy": "sol",
+  "buy_position": 3,
+  "likelihood": {
+   "opus": 2.0,
+   "hybrid": 1.0,
+   "accepted": 3.0,
+   "sol": 4.0,
+   "kimi": 2.0
+  },
+  "why": "D is the only one with enough concrete sensory and psychological detail—garlic softening on the stove, borrowed heels, Randi knowing she's falling—to suggest the sex might actually cost something rather than being a checklist. The others read like the same pitch with the specifics sanded off.",
+  "nearly_put_off": "The 'literary erotica: contemporary, explicit, and psychologically exact' tag and the college-junior/glamorous-best-friend setup smell New Adult; I'd still want the sample before committing."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "gemini-helium",
+  "rep": 0,
+  "order": [
+   "sol",
+   "opus",
+   "kimi",
+   "accepted",
+   "hybrid"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "sol": 2.0,
+   "opus": 1.0,
+   "kimi": 2.0,
+   "accepted": 2.0,
+   "hybrid": 1.0
+  },
+  "why": "I don't jump into the second book of a series cold, and none of these quite beat my suspicion that this is BookTok-adjacent romance dressed up as something literary—the blurbs keep reassuring me 'every step is Vee's' and he 'asks before he takes' like they're ticking off a consent sheet. A and D came closest with a few sharp details, but calling it 'erotica' and hyping 'every degree of the heat' sent me right back out the door.",
+  "nearly_put_off": "Starting at Book Two, 'college junior,' 'patient, explicit pleasure,' and slapping the word 'erotica' on the end."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "gemini-helium",
+  "rep": 1,
+  "order": [
+   "opus",
+   "accepted",
+   "sol",
+   "hybrid",
+   "kimi"
+  ],
+  "buy": "kimi",
+  "buy_position": 4,
+  "likelihood": {
+   "opus": 2.0,
+   "accepted": 2.0,
+   "sol": 1.0,
+   "hybrid": 3.0,
+   "kimi": 4.0
+  },
+  "why": "E is the only one that sounds like a novel rather than a pitch—it keeps the focus on the shame, the withheld name, and what the arrangement is going to cost, without shouting 'erotica' or 'heat' at me. The unspoken pull toward Randi is actually the most interesting thread here, assuming the book treats it with some psychological rigor.",
+  "nearly_put_off": "That Vee is a college junior and it's Book Two of a series—and if I get into the sample and it turns out to romanticise two people playing a game with a younger woman without really examining the cruelty of it, I'm out."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "gemini-helium",
+  "rep": 2,
+  "order": [
+   "opus",
+   "sol",
+   "kimi",
+   "accepted",
+   "hybrid"
+  ],
+  "buy": "accepted",
+  "buy_position": 3,
+  "likelihood": {
+   "opus": 2.0,
+   "sol": 3.0,
+   "kimi": 2.0,
+   "accepted": 4.0,
+   "hybrid": 2.0
+  },
+  "why": "D is the only one that reads like an adult novel rather than a campus romance—dropping 'college junior' helps, and 'courtly and exact' alongside his refusal to name what they are actually suggests the psychological sting and manipulation I'd read for.",
+  "nearly_put_off": "The 'literary erotica' tag usually makes me close the tab on principle, and the 'feel every degree of the heat come up' line and the 'walking into fire' pun try a bit too hard."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "gemini-helium",
+  "rep": 3,
+  "order": [
+   "accepted",
+   "kimi",
+   "hybrid",
+   "sol",
+   "opus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "accepted": 2.0,
+   "kimi": 2.0,
+   "hybrid": 1.0,
+   "sol": 2.0,
+   "opus": 1.0
+  },
+  "why": "I'd pause at A or B for the withholding man and the unspoken tension across the brunch table, and D at least gives me garlic on the stove, but none of these clear the bar for buying book two of a series cold—they all read like romance dressed up to sound serious, and half of them announce it's a college junior before I've finished the first sentence.",
+  "nearly_put_off": "Slapping \"literary erotica\" and \"every degree of the heat come up\" on the bottom of A, the repeated consent-checklist phrasing, and the \"walking into fire\" tagline—it reads like a book trying too hard to prove it's both respectable and hot."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "gemini-helium",
+  "rep": 4,
+  "order": [
+   "accepted",
+   "hybrid",
+   "kimi",
+   "sol",
+   "opus"
+  ],
+  "buy": "accepted",
+  "buy_position": 0,
+  "likelihood": {
+   "accepted": 3.0,
+   "hybrid": 1.0,
+   "kimi": 2.0,
+   "sol": 2.0,
+   "opus": 1.0
+  },
+  "why": "A is the only one that reads like it was written for adults—no 'college junior' framing, sharper phrasing, and an actual flicker of psychological tension between the withholding man and the friend who hands Vee her hunger back as a gift.",
+  "nearly_put_off": "Calling it 'literary erotica,' the line about feeling 'every degree of the heat come up,' and the clumsy 'walking into fire' pun—plus the fact that it's book two and I'd normally want to check a sample first."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "ergo-1.0",
+  "rep": 0,
+  "order": [
+   "kimi",
+   "opus",
+   "sol",
+   "accepted",
+   "hybrid"
+  ],
+  "buy": "accepted",
+  "buy_position": 3,
+  "likelihood": {
+   "kimi": 3.0,
+   "opus": 2.0,
+   "sol": 3.0,
+   "accepted": 4.0,
+   "hybrid": 2.0
+  },
+  "why": "D is the only one with a pulse in the prose: Vee’s shame, hunger and need to be seen feel like the story, not just the setup, and Randi’s “finally hungry out loud” is the sort of line that makes me read the next page. The others mostly assure me that the sex is explicit and the threesome will have consequences.",
+  "nearly_put_off": "The “literary erotica … psychologically exact” label is painfully self-congratulatory, and an unsuspecting woman being “chosen” by two lovers could easily become coercion dressed up as sophistication."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "ergo-1.0",
+  "rep": 1,
+  "order": [
+   "hybrid",
+   "kimi",
+   "accepted",
+   "sol",
+   "opus"
+  ],
+  "buy": "accepted",
+  "buy_position": 2,
+  "likelihood": {
+   "hybrid": 2.0,
+   "kimi": 2.0,
+   "accepted": 5.0,
+   "sol": 4.0,
+   "opus": 2.0
+  },
+  "why": "C has the psychological voltage I want: Vee’s appetite and self-deception, Randi’s predatory tenderness, and the reader knowing exactly where every confession goes. “Finally hungry out loud” promises sex that exposes someone, with a real cost waiting underneath the warmth.",
+  "nearly_put_off": "The self-awarded “literary erotica… psychologically exact” label feels like marketing trying too hard, and starting with book two is a drawback; the sample would still have to prove the prose."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "ergo-1.0",
+  "rep": 2,
+  "order": [
+   "sol",
+   "accepted",
+   "hybrid",
+   "kimi",
+   "opus"
+  ],
+  "buy": "kimi",
+  "buy_position": 3,
+  "likelihood": {
+   "sol": 3.0,
+   "accepted": 4.0,
+   "hybrid": 2.0,
+   "kimi": 5.0,
+   "opus": 2.0
+  },
+  "why": "D has the cleanest prose and the best promise of interiority: shame, appetite and the missing name might make the sex change how Vee thinks, not just what she does. Randi's desire could make the deception a real betrayal rather than a glossy threesome mechanism.",
+  "nearly_put_off": "The secret game could easily become glamourised coercion, and \"college junior\" gives me a new-adult twinge; starting with book two, I'd need the sample to prove Vee is a person rather than the couple's responsive toy."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "ergo-1.0",
+  "rep": 3,
+  "order": [
+   "opus",
+   "sol",
+   "accepted",
+   "hybrid",
+   "kimi"
+  ],
+  "buy": "accepted",
+  "buy_position": 2,
+  "likelihood": {
+   "opus": 4.0,
+   "sol": 3.0,
+   "accepted": 5.0,
+   "hybrid": 3.0,
+   "kimi": 4.0
+  },
+  "why": "C has the line I'd actually remember—'you're just finally hungry out loud'—and it makes Vee's appetite, body shame and hunger to be seen part of the danger rather than decoration. I'd risk book two for that dramatic irony, provided the novel is as interested in the betrayal and self-deception as in the heat.",
+  "nearly_put_off": "“Literary erotica,” “psychologically exact” and the walking-into-fire tagline all try much too hard; the college setting is another small warning light."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "ergo-1.0",
+  "rep": 4,
+  "order": [
+   "accepted",
+   "hybrid",
+   "kimi",
+   "sol",
+   "opus"
+  ],
+  "buy": "kimi",
+  "buy_position": 2,
+  "likelihood": {
+   "accepted": 4.0,
+   "hybrid": 3.0,
+   "kimi": 5.0,
+   "sol": 3.0,
+   "opus": 2.0
+  },
+  "why": "C has the best balance of appetite, shame and consequence, and it trusts the charged ambiguity with Randi instead of announcing a triad. A comes close, but “warmer and more explicit” and the literary-erotica strapline make it sound more packaged.",
+  "nearly_put_off": "The premise is still two lovers secretly manipulating a college junior. If the sample treats that as a flattering game rather than a betrayal Vee can perceive and judge for herself, I’d drop it."
+ },
+ {
+  "persona": "romantasy",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "accepted",
+   "sol",
+   "kimi",
+   "hybrid",
+   "opus"
+  ],
+  "buy": "sol",
+  "buy_position": 1,
+  "likelihood": {
+   "accepted": 4.0,
+   "sol": 5.0,
+   "kimi": 2.0,
+   "hybrid": 3.0,
+   "opus": 4.0
+  },
+  "why": "B gives me the clearest promise: explicit sex, actual emotional stakes, consent, and a messy three-person seduction where everyone wants something different. The kitchen intimacy and Randi falling beyond the plan make it feel like chemistry rather than a thin plot wearing lingerie.",
+  "nearly_put_off": "It’s book two, and “they chose her together” edges dangerously close to manipulative setup territory."
+ },
+ {
+  "persona": "romantasy",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "accepted",
+   "opus",
+   "hybrid",
+   "sol",
+   "kimi"
+  ],
+  "buy": "sol",
+  "buy_position": 3,
+  "likelihood": {
+   "accepted": 3.0,
+   "opus": 3.0,
+   "hybrid": 3.0,
+   "sol": 5.0,
+   "kimi": 4.0
+  },
+  "why": "D gives me the clearest promise of explicit, psychologically loaded sex while making the consent, betrayal, and M/F/F direction impossible to miss. The kitchen detail, borrowed heels, and Pace withholding the one word Vee needs feel specific enough that I believe these people might actually have chemistry.",
+  "nearly_put_off": "It’s book two, I haven’t read book one, and “literary erotica” could mean gorgeous tension or forty pages of spiraling between orgasms."
+ },
+ {
+  "persona": "romantasy",
+  "model": "gpt-5.6-sol",
+  "rep": 2,
+  "order": [
+   "opus",
+   "accepted",
+   "kimi",
+   "sol",
+   "hybrid"
+  ],
+  "buy": "sol",
+  "buy_position": 3,
+  "likelihood": {
+   "opus": 3.0,
+   "accepted": 4.0,
+   "kimi": 3.0,
+   "sol": 5.0,
+   "hybrid": 4.0
+  },
+  "why": "D gives me the clearest promise of explicit sex with emotional stakes, real consent, and a disclosed three-person dynamic—and the garlic, heels, and dangerous brunch confessions make it feel embodied rather than generically spicy. I want to know exactly how Vee reacts when she learns they chose her together.",
+  "nearly_put_off": "It’s book two, I haven’t read the first, and their secret arrangement could tip from seductive into manipulative very quickly."
+ },
+ {
+  "persona": "romantasy",
+  "model": "gpt-5.6-sol",
+  "rep": 3,
+  "order": [
+   "opus",
+   "accepted",
+   "sol",
+   "kimi",
+   "hybrid"
+  ],
+  "buy": "sol",
+  "buy_position": 2,
+  "likelihood": {
+   "opus": 3.0,
+   "accepted": 4.0,
+   "sol": 5.0,
+   "kimi": 3.0,
+   "hybrid": 4.0
+  },
+  "why": "C gives me the clearest chemistry, explicitness, consent, and actual shape of the triad without making me excavate the premise. The warm kitchen, borrowed heels, and two distinct kinds of wanting make these people sound specific enough that I’d risk book two.",
+  "nearly_put_off": "Starting with book two, plus the hidden lovers-and-they-chose-her setup edges close to manipulation despite the repeated consent reassurance."
+ },
+ {
+  "persona": "romantasy",
+  "model": "gpt-5.6-sol",
+  "rep": 4,
+  "order": [
+   "sol",
+   "opus",
+   "hybrid",
+   "accepted",
+   "kimi"
+  ],
+  "buy": "accepted",
+  "buy_position": 3,
+  "likelihood": {
+   "sol": 3.0,
+   "opus": 3.0,
+   "hybrid": 2.0,
+   "accepted": 4.0,
+   "kimi": 3.0
+  },
+  "why": "D gives me the clearest promise: explicit sex, consent, dangerous emotional secrets, and a heroine wanted by both of them, with enough interior stakes to make the sex matter. The line about being “hungry out loud” would probably get the sample downloaded immediately.",
+  "nearly_put_off": "It’s book two in a series I haven’t started, and “literary erotica” plus “psychologically exact” sounds dangerously pleased with itself."
+ },
+ {
+  "persona": "romantasy",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "kimi",
+   "accepted",
+   "opus",
+   "hybrid",
+   "sol"
+  ],
+  "buy": "accepted",
+  "buy_position": 1,
+  "likelihood": {
+   "kimi": 3.0,
+   "accepted": 4.0,
+   "opus": 3.0,
+   "hybrid": 3.0,
+   "sol": 3.0
+  },
+  "why": "B tells me exactly what I'm getting: explicit, a step ahead of the heroine, a slow burn of heat building, and the \"walking into fire\" line works. Its voice also has some bite, like \"you're just finally hungry out loud.\" It's honest that it's book two and it has the explicit, no-euphemism promise I look for.",
+  "nearly_put_off": "It's book two of a series I haven't read, and the F/F turn with a secret-keeping couple is a little murky. B is at least upfront that the reader knows more than Vee, so I'm not blindsided. The \"literary erotica, psychologically exact\" tag also hints at a lot of in-her-head spiraling."
+ },
+ {
+  "persona": "romantasy",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "kimi",
+   "opus",
+   "sol",
+   "accepted",
+   "hybrid"
+  ],
+  "buy": "accepted",
+  "buy_position": 3,
+  "likelihood": {
+   "kimi": 2.0,
+   "opus": 3.0,
+   "sol": 4.0,
+   "accepted": 4.0,
+   "hybrid": 3.0
+  },
+  "why": "D has the strongest hook and voice, and it tells me up front what I'm getting: explicit, a step ahead of the heroine, and a slow burn. I like the dramatic irony of the secret game and the 'you're just finally hungry out loud' line, and the warm-reception-as-fire tagline is sharp. C is close behind and just as clear about what it is, but D's voice sold me.",
+  "nearly_put_off": "The lit-erotica, 'psychologically exact' branding made me worry about too much navel-gazing in her head. The F/F turn with Randi is also a bit of a risk. D at least discloses it as Randi's kisses and Vee's friendship denial, so I'm not blindsided. The manipulation angle, where Vee is being played, could read as coercion if the book isn't careful. And it's book two of a series I haven't read."
+ },
+ {
+  "persona": "romantasy",
+  "model": "claude-sonnet-5-5",
+  "rep": 2,
+  "order": [
+   "hybrid",
+   "kimi",
+   "sol",
+   "accepted",
+   "opus"
+  ],
+  "buy": "accepted",
+  "buy_position": 3,
+  "likelihood": {
+   "hybrid": 3.0,
+   "kimi": 3.0,
+   "sol": 4.0,
+   "accepted": 5.0,
+   "opus": 3.0
+  },
+  "why": "D has a hook line and a voice by the second paragraph. It also tells me up front that it's explicit, that I'm a step ahead of the heroine, and that it's book two of a series. That kind of dramatic irony is the engine I'm buying it for. The 'you're just finally hungry out loud' line sold me on the chemistry, and the fire tagline is a nice touch.",
+  "nearly_put_off": "It's book two of a series and I haven't read book one. The heroine who doesn't know she's being played, plus a possible F/F turn, could go badly. D is at least upfront about the setup and the heat, so I'd go in knowing what I'm getting."
+ },
+ {
+  "persona": "romantasy",
+  "model": "claude-sonnet-5-5",
+  "rep": 3,
+  "order": [
+   "accepted",
+   "opus",
+   "sol",
+   "hybrid",
+   "kimi"
+  ],
+  "buy": "sol",
+  "buy_position": 2,
+  "likelihood": {
+   "accepted": 3.0,
+   "opus": 3.0,
+   "sol": 4.0,
+   "hybrid": 3.0,
+   "kimi": 3.0
+  },
+  "why": "C opens with the hook and the voyeur-confession seduction, and it has sensory specifics like the garlic, the borrowed heels and Randi knowing she's falling. It also tells me up front that the book is explicit and has a man and a woman in the triangle, so I know what I'm getting. The \"Every step is Vee's\" line works as a consent reassurance, and it comes across as a bit possessive-obsessive, which I like.",
+  "nearly_put_off": "Book two of a series I haven't read, and the cheat-adjacent setup of two lovers secretly manipulating her. The \"literary erotica, psychologically exact\" label also hints at a lot of inner spiraling, but the brunch confessions seem to keep that tied to the heat."
+ },
+ {
+  "persona": "romantasy",
+  "model": "claude-sonnet-5-5",
+  "rep": 4,
+  "order": [
+   "opus",
+   "accepted",
+   "hybrid",
+   "sol",
+   "kimi"
+  ],
+  "buy": "sol",
+  "buy_position": 3,
+  "likelihood": {
+   "opus": 3.0,
+   "accepted": 3.0,
+   "hybrid": 3.0,
+   "sol": 5.0,
+   "kimi": 2.0
+  },
+  "why": "D has the voice and the sensory hook (garlic on the stove, borrowed heels around her ankles), so it feels like a real scene. It also tells me up front it's explicit, with the triad and the F/F pull. The 'Every step is Vee's. Each one binds them tighter' ending has a nice menace.",
+  "nearly_put_off": "It's book two of a series I haven't read. Randi's slow seduction behind Vee's back is deception, which edges toward consent trouble, but the 'asks; she chooses' framing and the fact that Randi is falling for her keep it on the right side. B's long marketing-speak and 'literary erotica' label also made me wary."
+ },
+ {
+  "persona": "romantasy",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "opus",
+   "kimi",
+   "accepted",
+   "hybrid",
+   "sol"
+  ],
+  "buy": "sol",
+  "buy_position": 4,
+  "likelihood": {
+   "opus": 3.0,
+   "kimi": 3.0,
+   "accepted": 4.0,
+   "hybrid": 2.0,
+   "sol": 4.0
+  },
+  "why": "E's the one that tells me everything I shop for before the drop: explicit, no coyness, the F/F thing disclosed up front, and 'He asks; she chooses' so I know I'm not walking into coercion dressed as romance. The garlic and the borrowed heels are actual texture, not a summary, and I can tell Pace and Randi apart as people instead of placeholders.",
+  "nearly_put_off": "It's book two of a series I haven't started, and every version ends on 'the fall will cost them' — that's a cliffhanger smell I hate. I bought the one that labeled itself literary erotica and told me the heat goes up, because at least I know what I'm getting into."
+ },
+ {
+  "persona": "romantasy",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "sol",
+   "kimi",
+   "accepted",
+   "hybrid",
+   "opus"
+  ],
+  "buy": "sol",
+  "buy_position": 0,
+  "likelihood": {
+   "sol": 4.0,
+   "kimi": 2.0,
+   "accepted": 3.0,
+   "hybrid": 2.0,
+   "opus": 1.0
+  },
+  "why": "A gives me the exact heat and kink up front—brunch confessions as foreplay, a chosen triad, consent on the page—and the voice is sharp instead of coy. I’d risk jumping into book two for that premise, though I’d check whether it stands alone first.",
+  "nearly_put_off": "That it’s Book Two and I haven’t read the first—and if reviews mention a cliffhanger or another book needed to resolve this, I’m out."
+ },
+ {
+  "persona": "romantasy",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 2,
+  "order": [
+   "hybrid",
+   "kimi",
+   "accepted",
+   "opus",
+   "sol"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "hybrid": 2.0,
+   "kimi": 2.0,
+   "accepted": 3.0,
+   "opus": 2.0,
+   "sol": 3.0
+  },
+  "why": "C and E are the only ones that tell me the heat level and admit it's book two, and C's voice has real teeth. But I'm not starting a continuing Vee/Pace/Randi situation at book two, and A/B/D don't even flag the series status.",
+  "nearly_put_off": "All five are the same second-book polyamory premise with no standalone promise, and the hiding-the-series-status versions would annoy me."
+ },
+ {
+  "persona": "romantasy",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 3,
+  "order": [
+   "hybrid",
+   "accepted",
+   "sol",
+   "kimi",
+   "opus"
+  ],
+  "buy": "hybrid",
+  "buy_position": 0,
+  "likelihood": {
+   "hybrid": 4.0,
+   "accepted": 3.0,
+   "sol": 3.0,
+   "kimi": 2.0,
+   "opus": 2.0
+  },
+  "why": "A has the sharpest hook and the heat is explicit without coy euphemisms, and it discloses the triad up front instead of springing a pairing shift on me. The voice is clean and the brunch/confession dynamic gives me tension plus stakes without drowning me in lore.",
+  "nearly_put_off": "It's a second-in-series and A doesn't label itself as one in the blurb, so I'd check whether it actually resolves anything before buying."
+ },
+ {
+  "persona": "romantasy",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 4,
+  "order": [
+   "hybrid",
+   "opus",
+   "kimi",
+   "sol",
+   "accepted"
+  ],
+  "buy": "sol",
+  "buy_position": 3,
+  "likelihood": {
+   "hybrid": 2.0,
+   "opus": 2.0,
+   "kimi": 1.0,
+   "sol": 4.0,
+   "accepted": 3.0
+  },
+  "why": "D actually tells me what I’m getting: explicit, consensual FFM triad, and the brunch confession as seduction is a sharp hook. The others bury the same premise under vaguer literary friction.",
+  "nearly_put_off": "It’s Book Two in a series I haven’t started, and the secret “we chose you together” could curdle into manipulation; D’s upfront disclosure and “he asks; she chooses” make me willing to risk it."
+ },
+ {
+  "persona": "romantasy",
+  "model": "gemini-helium",
+  "rep": 0,
+  "order": [
+   "accepted",
+   "hybrid",
+   "sol",
+   "opus",
+   "kimi"
+  ],
+  "buy": "sol",
+  "buy_position": 2,
+  "likelihood": {
+   "accepted": 3.0,
+   "hybrid": 2.0,
+   "sol": 4.0,
+   "opus": 2.0,
+   "kimi": 2.0
+  },
+  "why": "C actually tells me what I'm buying upfront—explicit, Book Two, and clearly an MFF setup instead of coyly hinting at it—and that opening hook about the brunch confessions being part of the seduction has real heat and tension without making Vee sound like a college kid.",
+  "nearly_put_off": "The 'literary erotica' and 'psychologically exact' tag makes me worry it'll be too much in her head, and two lovers running a secret game on her edges close to coercion or betrayal if the author mishandles it."
+ },
+ {
+  "persona": "romantasy",
+  "model": "gemini-helium",
+  "rep": 1,
+  "order": [
+   "hybrid",
+   "kimi",
+   "opus",
+   "sol",
+   "accepted"
+  ],
+  "buy": "sol",
+  "buy_position": 3,
+  "likelihood": {
+   "hybrid": 3.0,
+   "kimi": 2.0,
+   "opus": 3.0,
+   "sol": 4.0,
+   "accepted": 3.0
+  },
+  "why": "D hooks me in two sentences with the actual premise, gives me concrete, sexy details like the borrowed heels instead of vague longing, and is upfront that she wants both of them and it's explicit. It feels charged and intentional instead of just people being sad at brunch.",
+  "nearly_put_off": "The 'literary erotica... psychologically exact' tag makes me worry it'll get too heady or dry, and Randi and Pace hiding that they're together while running a 'seduction' skirts pretty close to manipulation even with the 'every step is Vee's' reassurance."
+ },
+ {
+  "persona": "romantasy",
+  "model": "gemini-helium",
+  "rep": 2,
+  "order": [
+   "kimi",
+   "opus",
+   "hybrid",
+   "sol",
+   "accepted"
+  ],
+  "buy": "sol",
+  "buy_position": 3,
+  "likelihood": {
+   "kimi": 2.0,
+   "opus": 3.0,
+   "hybrid": 2.0,
+   "sol": 4.0,
+   "accepted": 3.0
+  },
+  "why": "D hooks me in the first two sentences with a sharp, twisted premise and actually tells me up front what it is—contemporary, explicit, FFM, no coy euphemisms or hiding the ball. Plus it's punchy and concrete instead of vague or self-congratulatory, so I'm willing to jump in at Book Two just to see the tension pay off.",
+  "nearly_put_off": "Two lovers secretly playing a game with her and passing her private confessions around behind her back brushes right up against manipulation disguised as romance, and jumping straight into Book Two labeled 'literary erotica' makes me nervous it'll be all spiraling angst with no real HEA."
+ },
+ {
+  "persona": "romantasy",
+  "model": "gemini-helium",
+  "rep": 3,
+  "order": [
+   "kimi",
+   "opus",
+   "accepted",
+   "sol",
+   "hybrid"
+  ],
+  "buy": "sol",
+  "buy_position": 3,
+  "likelihood": {
+   "kimi": 2.0,
+   "opus": 3.0,
+   "accepted": 3.0,
+   "sol": 4.0,
+   "hybrid": 3.0
+  },
+  "why": "D cuts straight to the real hook, drops the 'college junior' label so it reads more mature, and is completely upfront about the explicit heat and Vee wanting both of them—no vague coyness or bait-and-switch. The garlic-on-the-stove and borrowed-heels details actually gave me a sense of voice and tension instead of generic blurb-speak, and the genre tag at the bottom tells me exactly what I'm buying.",
+  "nearly_put_off": "Two lovers running a secret 'game' behind her back while the blurb keeps insisting 'he asks; she chooses' rides uncomfortably close to manipulation dressed up as romance—plus starting on book two and seeing 'literary erotica' makes me worry it'll live too much in her head."
+ },
+ {
+  "persona": "romantasy",
+  "model": "gemini-helium",
+  "rep": 4,
+  "order": [
+   "opus",
+   "hybrid",
+   "kimi",
+   "accepted",
+   "sol"
+  ],
+  "buy": "sol",
+  "buy_position": 4,
+  "likelihood": {
+   "opus": 3.0,
+   "hybrid": 2.0,
+   "kimi": 2.0,
+   "accepted": 3.0,
+   "sol": 4.0
+  },
+  "why": "E actually hooks me in the first two lines instead of burying the premise, gives me specific heat and sensory detail, and is completely upfront about being Book Two and a triad so I'm not getting blindsided later. The line about her wanting both the man who sees her and the woman who makes her feel chosen—plus Pace asking and letting her choose—makes the seduction feel hot and intentional instead of bland or coy.",
+  "nearly_put_off": "Jumping in at Book Two when I haven't read Book One, the 'game' of them hiding their relationship while she confides in her best friend veering close to manipulation disguised as romance, and the 'literary erotica' label making me wonder if she'll spend half the book stuck in her own head."
+ },
+ {
+  "persona": "romantasy",
+  "model": "ergo-1.0",
+  "rep": 0,
+  "order": [
+   "kimi",
+   "opus",
+   "sol",
+   "accepted",
+   "hybrid"
+  ],
+  "buy": "accepted",
+  "buy_position": 3,
+  "likelihood": {
+   "kimi": 3.0,
+   "opus": 4.0,
+   "sol": 4.0,
+   "accepted": 5.0,
+   "hybrid": 3.0
+  },
+  "why": "D actually sells me the feeling: being seen, fed, desired, and slowly learning to own my hunger is pure catnip, and Randi’s “hungry out loud” line has a pulse. It promises explicit sex and emotional consequences, not just a trope pileup.",
+  "nearly_put_off": "Randi and Pace secretly scripting Vee’s seduction could tip into coercion or cruelty, and I don’t love jumping into book two blind."
+ },
+ {
+  "persona": "romantasy",
+  "model": "ergo-1.0",
+  "rep": 1,
+  "order": [
+   "kimi",
+   "hybrid",
+   "accepted",
+   "opus",
+   "sol"
+  ],
+  "buy": "sol",
+  "buy_position": 4,
+  "likelihood": {
+   "kimi": 3.0,
+   "hybrid": 4.0,
+   "accepted": 4.0,
+   "opus": 3.0,
+   "sol": 5.0
+  },
+  "why": "E puts actual heat in the blurb: the warm kitchen, the borrowed heels, and Vee wanting both of them give me something to picture and a reason to care. It also makes the woman/woman thread and Vee's consent clear, so I'm not walking into a bait-and-switch.",
+  "nearly_put_off": "The secret \"game\" is manipulative, it's book two, and there's no HEA/HFN or ending reassurance; I'd be checking book one and the reviews for coercion and cliffhangers."
+ },
+ {
+  "persona": "romantasy",
+  "model": "ergo-1.0",
+  "rep": 2,
+  "order": [
+   "accepted",
+   "sol",
+   "hybrid",
+   "kimi",
+   "opus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {},
+  "why": "",
+  "nearly_put_off": ""
+ },
+ {
+  "persona": "romantasy",
+  "model": "ergo-1.0",
+  "rep": 3,
+  "order": [
+   "kimi",
+   "hybrid",
+   "sol",
+   "opus",
+   "accepted"
+  ],
+  "buy": "accepted",
+  "buy_position": 4,
+  "likelihood": {
+   "kimi": 2.0,
+   "hybrid": 3.0,
+   "sol": 4.0,
+   "opus": 3.0,
+   "accepted": 4.0
+  },
+  "why": "E sells both the fantasy and the ache: he treasures the body she has hidden, and Randi’s “finally hungry out loud” line makes their pull feel specific rather than decorative. It promises explicit heat with psychological mess underneath, not just three attractive people withholding vocabulary.",
+  "nearly_put_off": "The secret “we chose her together” game could become manipulation I refuse to romanticize, and I would rather start with book one unless this works standalone."
+ },
+ {
+  "persona": "romantasy",
+  "model": "ergo-1.0",
+  "rep": 4,
+  "order": [
+   "accepted",
+   "kimi",
+   "hybrid",
+   "opus",
+   "sol"
+  ],
+  "buy": "sol",
+  "buy_position": 4,
+  "likelihood": {
+   "accepted": 4.0,
+   "kimi": 2.0,
+   "hybrid": 3.0,
+   "opus": 3.0,
+   "sol": 5.0
+  },
+  "why": "E is the one I’d one-click: it puts the whole triangle on the table, makes Randi’s desire and Vee’s answering pull explicit, and sells shame, safety, appetite, and a nasty little power game rather than just promising spice. A has some gorgeous lines, but E’s kitchen, borrowed heels, and lingering kisses feel more embodied—and “every step is Vee’s” is the consent reassurance I needed.",
+  "nearly_put_off": "The couple secretly choosing and steering an oblivious third is one bad reveal away from coercion dressed up as erotica; if Vee doesn’t get the truth and real agency, I’m out. Starting with book two nearly stopped me too."
+ }
+]

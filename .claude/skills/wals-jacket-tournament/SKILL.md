@@ -48,7 +48,7 @@ jackets use "a young mathematician." **Quoting is the known failure** (author
 **The brief** every drafter and judge gets: the volume's summary; from `meta-blurb.md`
 its header, **Blurb design goals**, **Genre & positioning** and **Craft discipline**; the
 reader personas, labelled by role — **targets** rom-grad-bicurious (era 2, the reader the series was written for; author 2026-12-19) and fsog-refugee,
-**warn off** dark-romance (era 2, 2026-12-19), **don't over-promise** sapphic-reader (era 2, 2026-12-19; was queer-woman), and warn the
+**warn off** dark-romance (era 2, 2026-12-19), **secondary target** sapphic-reader (era 2; was queer-woman; role changed from don't-over-promise 2026-12-20, guards in `meta-blurb.md` design goals), and warn the
 f/f-averse (`reviews/capture-panel/personas/`; author 2026-12-18); the volume's arc
 section; and the previous volume's jacket. Judges score reader fit first.
 
