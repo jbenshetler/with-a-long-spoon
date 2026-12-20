@@ -65,6 +65,11 @@
       "provider_model": "qwen/qwen3.8-max-0902",
       "in": 2.0,
       "out": 6.0
+    },
+    "gemini-helium": {
+      "provider_model": "google/gemini-helium",
+      "in": 1.5,
+      "out": 7.5
     }
   }
 }

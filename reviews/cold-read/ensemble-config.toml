@@ -114,7 +114,7 @@ models = [
 # gemini-4-neon added 2026-12-12 (author request): borrowed-history trial on Vol 3,
 # `--lane gemini-4-neon:romance-graduate --borrow-from gpt-5.6-sol`, gates under
 # gemini-4-neon-on-gpt-5.6-sol/ (SPEC "Borrowed history for new-model trials").
-available = ["muse-spark-1.3", "muse-wonder", "claude-opus-5-5", "gemini-4-carbon", "kimi-k3.1-pro", "gemini-4-hydrogen", "gemini-helium", "claude-fable-5-1", "ergo-1.0", "gemini-4-neon", "deepseek-v4.1-flash-1214"]
+available = ["muse-wonder", "claude-opus-5-5", "gemini-4-carbon", "kimi-k3.1-pro", "gemini-helium", "claude-fable-5-1", "ergo-1.0", "gemini-4-neon", "deepseek-v4.1-flash-1214"]
 # THE DEFAULT LANES (author ruling 2026-11-21; supersedes the 2026-10-10 "Standing
 # TWO" persona default). A bare `capture_dag.py` run reads exactly these
 # (model:persona) pairs: every [capture].models reader as `default_persona`. Any other
@@ -138,6 +138,18 @@ default_persona = "rom-grad-bicurious"
 # capture_stats and capture_delta all read this one setting.
 memory = "grounded"
 fact_checkpoint = "consensus"
+# Prompt layout and Gemini transport (author ruling 2026-12-20). Every capture lane,
+# existing ones included, reads with the chat layout from its next chapter on: each
+# decade as a conversation (chapter, her own reply verbatim, next chapter), the LEDGER
+# folded once per decade. Measured cache reads 79-88% (deepseek, ergo, muse, kimi,
+# helium-direct). Scores run a little lower (deepseek Vol 1 -0.39, at the noise floor);
+# the author accepts that as headroom. A lane's switch point is visible in its gate
+# headers (`layout chat`); compare a lane only with itself on one side of it.
+# gemini-* lanes call the Gemini API directly (GEMINI_API_KEY), whose implicit cache
+# hits reliably; via OpenRouter it did not. Helium's settings stay as tested (direct,
+# chat, the model's default thinking).
+layout = "chat"
+gemini_route = "google"
 # The model that audits those checkpoints' fact sections against the raw prose
 # (tools/checkpoint_audit.py; runs itself at mint and on first capture use). Needs a
 # context window for the whole raw book through the boundary (~370k tokens at ch70).
@@ -160,6 +172,10 @@ retired = [
   "kimi-k3",
   "glm-5.3-flash",
   "gpt-6-astra",
+  # Deprecated 2026-12-19 (author): hydrogen superseded by gemini-helium; muse-spark-1.3
+  # dropped. Reader blocks kept so historical gates still resolve.
+  "gemini-4-hydrogen",
+  "muse-spark-1.3",
 ]
 
 # ---------------------------------------------------------------------------
@@ -316,6 +332,11 @@ provider_model = "google/gemini-helium"
 # List price $1.50/M in, $7.50/M out, same as hydrogen; expected ~50% cheaper in
 # practice. Same first-party exemption as gemini-4-argon.
 quantizations = []
+# Pinned to Vertex (2026-12-20): on OpenRouter only the google-vertex endpoint returned
+# prompt-cache hits (82% of an 11.7k prompt cached, cost -78%); AI Studio and the default
+# routing returned none.
+provider_order = ["google-vertex"]
+allow_fallbacks = false
 
 [readers."gemini-4-neon"]
 vendor = "google"

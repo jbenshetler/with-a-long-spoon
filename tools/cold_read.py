@@ -21,6 +21,7 @@ from __future__ import annotations
 import argparse
 import concurrent.futures
 import os
+import re
 import sys
 import tempfile
 import time
@@ -239,6 +240,100 @@ def make_api_agent_fn(*, system_prompt, pricing, effort, budget_usd, timeout,
         return {"output": text, "id": getattr(resp, "id", label), "usage": usage}
     return agent_fn
 
+# Prompt-cache breakpoint (2026-12-20). A caller may put this marker in a prompt at the
+# end of its stable prefix; the OpenRouter adapter splits there and marks the first part
+# with cache_control, so providers that cache only at explicit breakpoints (Gemini via
+# OpenRouter, Bedrock models such as ergo) can reuse it on the next call. Every other
+# lane strips it with strip_cache_break().
+CACHE_BREAK = "\n<<<cache-breakpoint>>>\n"
+
+
+# Chat-transcript prompts (2026-12-20): a caller may split a prompt into turns with
+# TURN_MARK.format(role=...). The OpenRouter adapter sends them as real alternating
+# messages, so each call's messages are exactly the previous call's plus two turns —
+# the shape an end-of-prompt cache (Bedrock: ergo) can hit. Other lanes flatten them.
+TURN_MARK = "\n<<<turn {role}>>>\n"
+_TURN_RE = re.compile(r"\n<<<turn (user|assistant)>>>\n")
+
+
+def strip_cache_break(prompt: str) -> str:
+    """Flatten the transport markers for lanes that take a single prompt string."""
+    prompt = prompt.replace(CACHE_BREAK, "\n")
+    return _TURN_RE.sub(lambda m: ("\n===== WHAT YOU REPLIED THEN =====\n"
+                                   if m.group(1) == "assistant" else
+                                   "\n===== NEXT =====\n"), prompt)
+
+
+def prompt_messages(system_prompt: str, prompt: str) -> list[dict]:
+    """[system, user, assistant, user, …] from a TURN_MARK-split prompt."""
+    msgs = [{"role": "system", "content": system_prompt}]
+    pieces = _TURN_RE.split(prompt)
+    msgs.append({"role": "user", "content": pieces[0]})
+    for role, text in zip(pieces[1::2], pieces[2::2]):
+        msgs.append({"role": role, "content": text})
+    return msgs
+
+
+def make_google_agent_fn(*, system_prompt, policy, effort=None, timeout=None,
+                         max_output_tokens=None, prices=None):
+    """Direct Gemini API adapter (author 2026-12-20): the key is GEMINI_API_KEY from the
+    environment. Sends TURN_MARK-split prompts as real alternating turns so Google's
+    implicit prompt cache can hit the repeated prefix (via OpenRouter it rarely did).
+    Logs the same `cost` line as the OpenRouter adapter; usd is computed from
+    `prices` = (in $/M, out $/M) with cached input at 10% of the input rate, and marked
+    `usd~` because Google returns no billed cost."""
+    import cold_read_config
+    from google import genai
+    from google.genai import types
+
+    settings = cold_read_config.openrouter_policy(policy)
+    timeout = timeout if timeout is not None else settings.get("timeout")
+    if max_output_tokens is None:
+        max_output_tokens = settings.get("max_output_tokens")
+    key = os.environ.get("GEMINI_API_KEY")
+    if not key:
+        raise SystemExit("GEMINI_API_KEY not set in the environment.")
+    client = genai.Client(api_key=key)
+
+    def agent_fn(*, prompt, model, label):
+        msgs = prompt_messages(system_prompt, prompt.replace(CACHE_BREAK, "\n"))[1:]
+        contents = [types.Content(role="model" if m["role"] == "assistant" else "user",
+                                  parts=[types.Part(text=m["content"])]) for m in msgs]
+        cfg = types.GenerateContentConfig(system_instruction=system_prompt,
+                                          max_output_tokens=max_output_tokens)
+        t0 = time.time()
+        pool = concurrent.futures.ThreadPoolExecutor(max_workers=1)
+        fut = pool.submit(lambda: client.models.generate_content(
+            model=model, contents=contents, config=cfg))
+        try:
+            resp = fut.result(timeout=timeout)
+        except concurrent.futures.TimeoutError:
+            raise RuntimeError(f"google call for {label!r} ({model}) exceeded {timeout}s") from None
+        finally:
+            pool.shutdown(wait=False, cancel_futures=True)
+        um = resp.usage_metadata
+        in_tok = um.prompt_token_count or 0
+        cached = um.cached_content_token_count or 0
+        out_tok = (um.candidates_token_count or 0) + (um.thoughts_token_count or 0)
+        reasoning = um.thoughts_token_count or 0
+        cand = resp.candidates[0] if resp.candidates else None
+        finish = getattr(getattr(cand, "finish_reason", None), "name", None)
+        cost = None
+        if prices:
+            pin, pout = prices
+            cost = ((in_tok - cached) * pin + cached * pin * 0.10 + out_tok * pout) / 1e6
+        print(f"  cost {label} google/{model} in={in_tok} out={out_tok} reasoning={reasoning} "
+              f"cached={cached} cache_write=0 usd~={cost if cost is not None else 'unknown'} "
+              f"finish={finish}/direct", file=sys.stderr, flush=True)
+        return {"output": (resp.text or "").strip(), "id": label,
+                "usage": {"input": in_tok, "output": out_tok, "reasoningTokens": reasoning,
+                          "cacheRead": cached, "cacheWrite": 0, "cost": cost,
+                          "provider": "google-direct", "finishReason": finish,
+                          "duration_ms": (time.time() - t0) * 1000.0, "turns": 1}}
+
+    return agent_fn
+
+
 def make_openrouter_agent_fn(*, system_prompt, api_key, policy,
                              effort=None, timeout=None, max_output_tokens=None):
     """Return an OpenRouter Chat Completions adapter with a mandatory token cap.
@@ -267,13 +362,19 @@ def make_openrouter_agent_fn(*, system_prompt, api_key, policy,
         max_retries=0,
     )
 
+    def user_content(prompt):
+        if CACHE_BREAK not in prompt:
+            return prompt
+        head, tail = prompt.split(CACHE_BREAK, 1)
+        return [{"type": "text", "text": head, "cache_control": {"type": "ephemeral"}},
+                {"type": "text", "text": tail}]
+
     def agent_fn(*, prompt, model, label):
         kwargs = {
             "model": model,
-            "messages": [
-                {"role": "system", "content": system_prompt},
-                {"role": "user", "content": prompt},
-            ],
+            "messages": (prompt_messages(system_prompt, prompt) if _TURN_RE.search(prompt)
+                         else [{"role": "system", "content": system_prompt},
+                               {"role": "user", "content": user_content(prompt)}]),
             "max_tokens": max_output_tokens,
             # Resolved per call: routing policy can be overridden per reader,
             # and the model is only known here.
@@ -311,6 +412,11 @@ def make_openrouter_agent_fn(*, system_prompt, api_key, policy,
         out_tok = getattr(usage, "completion_tokens", 0) or 0
         details = getattr(usage, "completion_tokens_details", None)
         reasoning_tok = (getattr(details, "reasoning_tokens", 0) or 0) if details else 0
+        # Prompt-cache accounting (2026-12-20): how much of the input the provider billed
+        # at its cached rate, and how much it wrote to cache.
+        pdet = getattr(usage, "prompt_tokens_details", None)
+        cached_tok = (getattr(pdet, "cached_tokens", 0) or 0) if pdet else 0
+        cache_write_tok = (getattr(pdet, "cache_write_tokens", 0) or 0) if pdet else 0
         finish_reason = getattr(response.choices[0], "finish_reason", None)
         # The provider's own reason (Google: STOP, MAX_TOKENS, SAFETY, PROHIBITED_CONTENT…).
         # argon's mid-sentence truncations (5 on file) came back with zero usage and no
@@ -324,6 +430,7 @@ def make_openrouter_agent_fn(*, system_prompt, api_key, policy,
         # One line per paid call, on stderr so it lands in the run log beside the
         # gate it paid for: `grep '^  cost ' <log>` sums a run by model.
         print(f"  cost {label} {model} in={in_tok} out={out_tok} reasoning={reasoning_tok} "
+              f"cached={cached_tok} cache_write={cache_write_tok} "
               f"usd={cost if cost is not None else 'unknown'} "
               f"finish={finish_reason}/{native_finish}", file=sys.stderr, flush=True)
         return {
@@ -334,8 +441,8 @@ def make_openrouter_agent_fn(*, system_prompt, api_key, policy,
                 "output": out_tok,
                 "reasoningTokens": reasoning_tok,
                 "totalTokens": getattr(usage, "total_tokens", 0) or (in_tok + out_tok),
-                "cacheRead": 0,
-                "cacheWrite": 0,
+                "cacheRead": cached_tok,
+                "cacheWrite": cache_write_tok,
                 "promptTokens": in_tok,
                 "nonMessageTokens": 0,
                 "cost": cost,

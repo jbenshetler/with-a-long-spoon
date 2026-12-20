@@ -1,7 +1,7 @@
 #!/usr/bin/env -S uv run --script
 # /// script
 # requires-python = ">=3.11"
-# dependencies = ["openai>=1.40", "openai-codex"]
+# dependencies = ["openai>=1.40", "openai-codex", "google-genai"]
 # ///
 """Capture DAG — cold-reader-model persona reads of Volume 1.
 
@@ -302,6 +302,17 @@ def mint_prompt(d: Path, n: int) -> str:
 # --borrow-history are retired with them. SPEC "Memory v3".
 MEMORY = "chain"
 BORROW = False
+# Prompt layout (author 2026-12-20, cost trial). "blocked" is the v3 order: WHAT I SAID
+# (all of this volume), LEDGER, then RECENT CHAPTERS, then the new chapter — the growing
+# and changing blocks sit early, so no two calls share a long prefix. "interleaved" keeps
+# the same information but makes each decade an append-only transcript (stable memory
+# first; then chapter B+1, her reaction; chapter B+2, her reaction; …; the changing
+# LEDGER and the new chapter last), so a provider's prompt cache can bill the repeated
+# prefix at its cached rate. Still one call per chapter; nothing after chapter N is seen.
+LAYOUT = "blocked"
+# Transport for gemini-* lanes (2026-12-20): "openrouter" (default) or "google" (the
+# Gemini API directly, GEMINI_API_KEY; implicit prompt caching).
+ROUTE = "openrouter"
 # Donor-history trial (author ruling 2026-12-12, SPEC "Borrowed history for new-model
 # trials"): `--borrow-from DONOR` with one named `--lane MODEL:PERSONA` reads as MODEL,
 # writes to <MODEL>-on-<DONOR>/dag/<PERSONA>/, and takes any earlier chapter the lane has
@@ -435,6 +446,13 @@ def history_source(d: Path, model_id: str, persona: str, i: int) -> tuple[Path, 
 
 def history(d: Path, model_id: str, persona: str, n: int) -> tuple[str, list[int]]:
     """WHAT I SAID for chapters 1..n-1, plus the chapters that were borrowed."""
+    items, borrowed = history_items(d, model_id, persona, n)
+    return "\n".join(p for _, p in items), borrowed
+
+
+def history_items(d: Path, model_id: str, persona: str,
+                  n: int) -> tuple[list[tuple[int, str]], list[int]]:
+    """history() per chapter: [(i, '--- chapter i: Title ---\\n<reaction>\\n')], borrowed."""
     vol = checkpoint_bundle.volume_scenes.volume_of(slugs()[n - 1])
     parts, borrowed, missing = [], [], []
     for i in range(1, n):
@@ -451,12 +469,12 @@ def history(d: Path, model_id: str, persona: str, n: int) -> tuple[str, list[int
             body, _ = split_ledger(strip_header(text))
         else:
             body = gate_block(text)
-        parts.append(f"--- chapter {i}: {title} ---\n{body}\n")
+        parts.append((i, f"--- chapter {i}: {title} ---\n{body}\n"))
     if missing:
         raise RuntimeError(
             f"no reaction on file for chapter(s) {missing[:8]}{'…' if len(missing) > 8 else ''} "
             f"in {d.relative_to(REPO)} — read from chapter 1")
-    return "\n".join(parts), borrowed
+    return parts, borrowed
 
 
 class Ledger:
@@ -553,6 +571,53 @@ def seed_prompt(model_id: str, persona: str, k: int) -> str:
     return "\n".join(parts)
 
 
+def chat_prompt_v3(d: Path, model_id: str, persona: str, n: int, b: int,
+                   items: list[tuple[int, str]], borrowed: list[int],
+                   facts: str) -> tuple[str, str]:
+    """--layout chat (2026-12-20): each decade as a conversation. Turn 1 carries the
+    decade's fixed memory (fact record, earlier reactions, the LEDGER folded as of the
+    boundary) and chapter B+1; each later chapter is a user turn after her own previous
+    reply, verbatim. Call N's messages are call N-1's plus two turns, so an end-of-prompt
+    cache (Bedrock) hits. Nothing after chapter N is seen. The per-call LEDGER is not
+    re-rendered (it would break the prefix): she carries it in her replies."""
+    import cold_read
+
+    def ask(i: int) -> str:
+        return "\n".join(x for x in (
+            jacket_block(i), "===== THE NEW CHAPTER =====\n", chapter_block(i),
+            f"Read chapter {i} and produce your REACTION, then your single gate block, "
+            "then your LEDGER.") if x)
+
+    first = []
+    if b:
+        body, _ = fact_checkpoint(b)
+        first.append(f"===== WHAT HAPPENED (a record of the story through chapter {b}) "
+                     f"=====\n\n{body}\n")
+    early = "\n".join(p for i, p in items if i <= b)
+    if early:
+        first.append("===== WHAT I SAID (your own reactions, verbatim: everything for "
+                     "this volume, the gate notes for earlier ones) =====\n\n" + early)
+    led_b = None
+    if b:
+        led_b, _ = ledger_for(d, model_id, persona, b + 1)
+        first.append(f"===== MY LEDGER (as of chapter {b}) =====\n\n{led_b.render()}\n")
+    first.append(ask(b + 1))
+    turns = ["\n".join(first)]
+    for i in range(b + 1, n):
+        said = strip_header(gate_path(d, i).read_text(encoding="utf-8")).strip()
+        turns.append(cold_read.TURN_MARK.format(role="assistant") + said)
+        turns.append(cold_read.TURN_MARK.format(role="user") + ask(i + 1))
+    prompt = "".join(turns)
+    hist = f"history ch001..ch{n - 1:03d}" if n > 1 else "history none"
+    if borrowed:
+        hist += f" (borrowed from {DONOR} {ranges(borrowed)})"
+    lsha = hashlib.sha256((led_b.render() if led_b else "").encode()).hexdigest()[:12]
+    prov = (f"memory {MEMORY}: facts {facts} · {hist} · ledger as of ch{b:03d} {lsha}"
+            f" · layout chat" + (f" · route {ROUTE}" if ROUTE != "openrouter"
+                                  and model_id.startswith("gemini") else ""))
+    return prompt, prov
+
+
 def read_prompt_v3(d: Path, model_id: str, persona: str, n: int) -> tuple[str, str]:
     """(prompt, memory provenance for the gate header)."""
     b = boundary(n)
@@ -570,16 +635,41 @@ def read_prompt_v3(d: Path, model_id: str, persona: str, n: int) -> tuple[str, s
                          f"=====\n\n{body}\n")
         if n - 1 > b:
             facts += f" + raw ch{b + 1:03d}..ch{n - 1:03d}"
-    said, borrowed = history(d, model_id, persona, n) if n > 1 else ("", [])
-    if said:
-        parts.append("===== WHAT I SAID (your own reactions, verbatim: everything for "
-                     "this volume, the gate notes for earlier ones) =====\n\n" + said)
+    items, borrowed = history_items(d, model_id, persona, n) if n > 1 else ([], [])
     led, note = ledger_for(d, model_id, persona, n)
-    if n > 1:
-        parts.append(f"===== MY LEDGER (as of chapter {n - 1}) =====\n\n{led.render()}\n")
-    if MEMORY != "full" and n - 1 > b:
-        parts.append("===== RECENT CHAPTERS (raw, still fresh) =====\n")
-        parts += [chapter_block(i) for i in range(b + 1, n)]
+    if LAYOUT == "chat" and MEMORY != "full":
+        return chat_prompt_v3(d, model_id, persona, n, b, items, borrowed, facts)
+    if LAYOUT == "interleaved" and MEMORY != "full":
+        # Append-only within a decade: everything up to the boundary first (fixed for
+        # the whole decade), then each recent chapter followed by her reaction to it,
+        # then the parts that change every call (LEDGER, the new chapter).
+        early = "\n".join(p for i, p in items if i <= b)
+        if early:
+            parts.append("===== WHAT I SAID (your own reactions, verbatim: everything for "
+                         "this volume, the gate notes for earlier ones) =====\n\n" + early)
+        recent = {i: p for i, p in items if i > b}
+        if n - 1 > b:
+            parts.append("===== RECENT CHAPTERS (raw, still fresh), each followed by what "
+                         "I said about it =====\n")
+            for i in range(b + 1, n):
+                parts.append(chapter_block(i))
+                parts.append("===== WHAT I SAID about that chapter =====\n\n" + recent[i])
+        # Everything above is the stable prefix the next call repeats: mark it for
+        # providers that cache only at explicit breakpoints (stripped on other lanes).
+        import cold_read
+        parts.append(cold_read.CACHE_BREAK.strip("\n"))
+        if n > 1:
+            parts.append(f"===== MY LEDGER (as of chapter {n - 1}) =====\n\n{led.render()}\n")
+    else:
+        said = "\n".join(p for _, p in items)
+        if said:
+            parts.append("===== WHAT I SAID (your own reactions, verbatim: everything for "
+                         "this volume, the gate notes for earlier ones) =====\n\n" + said)
+        if n > 1:
+            parts.append(f"===== MY LEDGER (as of chapter {n - 1}) =====\n\n{led.render()}\n")
+        if MEMORY != "full" and n - 1 > b:
+            parts.append("===== RECENT CHAPTERS (raw, still fresh) =====\n")
+            parts += [chapter_block(i) for i in range(b + 1, n)]
     parts.append("===== THE NEW CHAPTER =====\n")
     parts.append(chapter_block(n))
     parts.append(f"Read chapter {n} and produce your REACTION, then your single gate "
@@ -590,6 +680,10 @@ def read_prompt_v3(d: Path, model_id: str, persona: str, n: int) -> tuple[str, s
         hist += f" (borrowed from {DONOR} {ranges(borrowed)})"
     lsha = hashlib.sha256(led.render().encode()).hexdigest()[:12]
     prov = f"memory {MEMORY}: facts {facts} · {hist} · ledger {note} {lsha}"
+    if LAYOUT != "blocked":
+        prov += f" · layout {LAYOUT}"
+    if ROUTE != "openrouter" and model_id.startswith("gemini"):
+        prov += f" · route {ROUTE}"
     if led.unmatched:
         print(f"  ledger: {len(led.unmatched)} update(s) name an unknown id "
               f"(first: {led.unmatched[0]})", flush=True)
@@ -812,9 +906,25 @@ def make_agent(model_id: str, effort: str):
     """Return (agent_fn(system,prompt,label), close())."""
     if model_id.startswith(authorship_audit.CLAUDE_PREFIX):
         def fn(system, prompt, label):
-            return authorship_audit.run_claude(model_id, system, prompt, label)
+            import cold_read
+            return authorship_audit.run_claude(model_id, system,
+                                               cold_read.strip_cache_break(prompt), label)
         return fn, (lambda: None)
     import cold_read
+    if ROUTE == "google" and model_id.startswith("gemini"):
+        import json as _json
+        lane = _json.loads((REPO / "audits" / "prices" / "baseline.json").read_text())["lanes"]
+        pr = lane.get(model_id)
+        prices = (pr["in"], pr["out"]) if pr else None
+        holders = {}
+
+        def fn(system, prompt, label):
+            k = hashlib.sha256(system.encode()).hexdigest()[:8]
+            if k not in holders:
+                holders[k] = cold_read.make_google_agent_fn(
+                    system_prompt=system, policy="capture", prices=prices)
+            return (holders[k](prompt=prompt, model=model_id, label=label) or {}).get("output") or ""
+        return fn, (lambda: None)
     if model_id in OPENROUTER_MODELS:
         import os
         key = os.environ.get("OPENROUTER_API_KEY")
@@ -839,7 +949,8 @@ def make_agent(model_id: str, effort: str):
         if key not in holders:
             holders[key] = cold_read.make_codex_agent_fn(system_prompt=system, effort=effort)
         f, _ = holders[key]
-        return (f(prompt=prompt, model=model_id, label=label) or {}).get("output") or ""
+        return (f(prompt=cold_read.strip_cache_break(prompt), model=model_id,
+                  label=label) or {}).get("output") or ""
 
     def close():
         for _, c in holders.values():
@@ -973,6 +1084,18 @@ def main() -> None:
                          "(grounded fact checkpoint + her verbatim reactions + ledger) in "
                          "dag/; full = v3 with the raw book in place of the checkpoint "
                          "(pre-pub reads), in dag-full/; chain = retired (refused)")
+    ap.add_argument("--layout", choices=["blocked", "interleaved", "chat"],
+                    default=str(cold_read_config.load_config()["capture"].get("layout", "blocked")),
+                    help="v3 prompt order. interleaved = append-only per decade (each recent "
+                         "chapter followed by her reaction; LEDGER and the new chapter last) so "
+                         "provider prompt caches can bill the repeated prefix cheaply. Same "
+                         "information as blocked. chat = each decade as a conversation (chapter, "
+                         "her reply, next chapter…; LEDGER folded once per decade), for "
+                         "end-of-prompt caches (Bedrock). Trials (2026-12-20): use with --experiment.")
+    ap.add_argument("--route", choices=["openrouter", "google"],
+                    default=str(cold_read_config.load_config()["capture"].get("gemini_route", "openrouter")),
+                    help="gemini-* lanes only: google = call the Gemini API directly "
+                         "(GEMINI_API_KEY), for its implicit prompt cache. Still a paid lane.")
     ap.add_argument("--borrow-history", action="store_true",
                     help="retired with the chain era (refused)")
     ap.add_argument("--borrow-from", metavar="DONOR",
@@ -984,8 +1107,10 @@ def main() -> None:
                          "model/persona and its token estimate, then exit (no calls)")
     args = ap.parse_args()
 
-    global EXPERIMENT, DATED, MEMORY, BORROW, DONOR
+    global EXPERIMENT, DATED, MEMORY, BORROW, DONOR, LAYOUT, ROUTE
     EXPERIMENT = args.experiment
+    LAYOUT = args.layout
+    ROUTE = args.route
     MEMORY = args.memory
     BORROW = args.borrow_history
     if MEMORY == "chain" or BORROW:

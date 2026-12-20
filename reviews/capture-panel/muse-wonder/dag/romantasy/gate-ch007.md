@@ -1,0 +1,34 @@
+*capture-dag-v3-grounded · gate ch007 · muse-wonder · romantasy · prompt-sha 82eeee9d05a9 · prose-sha e2e0a893863f · experiment cache-interleaved · dated · memory grounded: facts none + raw ch001..ch006 · history ch001..ch006 · ledger no seed 520cc2f72af5 · layout interleaved · 2026-12-20*
+
+REACTION
+
+Okay, this one was quiet and it still got me — just not in the direction I expected. I came in braced for the first real date, for Pace turning all that *May I* loose on Vee with nobody else at the table, and instead the book puts me in a rec pool with Cassie and makes me watch Vee have a body for ten minutes without hating it.
+
+The walk down the side of the pool first. Chin level, shoulders open, towel rolled and carried *down* at her side, not clutched up against her like a shield — she knows exactly what entrance she's making, she knows the suit from when she was sixteen fits and gives her nowhere to hide, and then the bleachers start. "You won't need floaties with *those*." "Legs for *days*." She gives one a long blink and the other an eyeroll at the ceiling and keeps walking, and I was proud of her and furious in the exact proportion the book wanted. She can do that walk. It costs her fifty yards of held breath, but she can do it.
+
+And then she goes under and the whole room switches off and I just — exhaled with her. The sculling hands remembering the figure-eight before she asks them to, looking up at the bright ceiling of the surface where nobody can see her, staying a beat past where her lungs asked. "She had loved this before she had a body to be a problem." That line. That is Vee's whole tragedy in one sentence, and the pool is the one place it was never taken from her. Randi has a face she hides behind; Vee has underwater. It's the only room in this book so far where a woman gets to be unlooked-at and *not* be performing the unlooking. Even Pace's house, warm as it is, is built entirely for looking.
+
+Cassie though. Cassie is quietly becoming the best person in this book and I don't think she's going to survive it intact, emotionally speaking. She doesn't pitch her voice up into the bleachers — she *has* the lungs, the book makes sure I know that — she keeps "Tossers. They will never know the love of a woman" low, just for Vee, and breaks the game face with it. And then in the water she watches Vee come up with her face on wrong and doesn't ask, because asking is for people who want the sad version to get bigger. She just *shoots* a sheet of water ten feet so Vee has to come fight her. That's love in Cassie's language: not a conversation, a splash war. The ugly shriek-laugh, the body that's such a problem left up on the deck with the rolled towel. I needed that friendship to be real and solid before whatever's coming, and now it is, which of course makes me more scared, not less. Cassie said "Goodbye, Vee" in chapter four and I have not forgotten it for one second.
+
+Then the locker room, and Pace is back even though he never appears. "Saturday — would she have dinner with him." She had the yes ready, *in her mouth*, and he said "Don't answer tonight" and smiled and walked off with his hands in his pockets. Who does that? Vee asks it herself, standing on the corner with her mouth still open on the yes, and I had two reactions stacked on top of each other and both of them are true. One: god, that's hot, that's the bench all over again, that is a man so certain of the answer that he can afford to make her carry it overnight — he did the same thing with Randi, he stopped, he waited, he made the needing ripen. Two: he is *edging this girl's consent like it's a scene she agreed to be in*, and she did not agree to be in a scene, she agreed to frozen yogurt. He is pacing her exactly the way he paced Randi facedown on the bench, except Randi knew the word for stop and Vee thinks this is just what it feels like when a nice grad student likes you. Her body got ahead of her mind over a calculus problem yesterday; now he's given her a full night and a pool and a hot shower to sit in her towel winding a wet curl around her finger wondering what he does with those thick-knuckled hands besides math. By the time she texts back, that yes is going to feel like it grew in her. Maybe it did. That's sort of the horror of this book — both things keep being true at once.
+
+And she *knows* he's older now, or half-knows. That little piece of detective work with the TA — "late twenties, thirty," her doing the maths, nearly ten years, then immediately softening it by putting him in a hoodie in her head — I watched her file that under *odd, I like it* and felt something in me file it elsewhere. Randi's sisters tried to make him small with "short-cute." Vee is making him safe with a hoodie. Everyone keeps resizing this man to fit the room they're in, and he just keeps folding into chairs like he measured them first.
+
+The ending did its job on me completely. One text in the whole thread, the froyo question, and her thumb hanging over the keys while the light goes to WALK and back to don't, apparently. She hasn't answered. I have. I'm already on Saturday night and I haven't even been asked. That's the book doing to me exactly what Pace is doing to her, and I'm annoyed that I can see it and it still works.
+
+GATE 7 — Water Wings
+DECISION: CONTINUE
+CAPTURE: 7
+NEXT: 9
+HEAT: 1
+ROMANCE: 1
+ALMOST-STOPPED: none
+WHY: A pool, a splash war, and a girl not answering a text shouldn't hold me like this — but Vee underwater is the first free version of her I've seen, and Pace's "don't answer tonight" has me already standing at Saturday dinner.
+
+LEDGER
++ LOVE: Vee in the water — weightless, sculling without thinking, staying a beat past her lungs in the one place having a body was never a problem for her
++ SUSPICION: Pace pacing Vee's yes overnight is the bench technique without the bench — he's making her carry an unanswered wanting the way he made Randi wait to beg, except Vee never agreed to a scene and doesn't know that's what's happening
++ WAITING: Saturday dinner, and what Vee's yes will feel like to her after a night and a day of being made to hold it in her mouth
+~ L4.1 DEEPENED: Cassie didn't just refuse Randi's currency, she has her own — she kept the bleacher insult low and private, then answered Vee's wrong face with a ten-foot splash instead of a question, and got the ugly laugh back
+~ S4.3 DEEPENED: Cassie's goodbye feels less like recognition of losing a fight and more like someone who watches from the shallow end on purpose — planted, arms on the surface, exactly as far as she goes and no further
+~ W1.5 SHIFTED: The first date is no longer just Randi clearing a runway — Pace has asked for Saturday, forbidden an answer until she's slept on it, and I'm now waiting on the text Vee is standing at a crosswalk not sending
