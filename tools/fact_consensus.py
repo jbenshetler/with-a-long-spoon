@@ -140,12 +140,18 @@ def extract(slot: str, model: str, b: int, page: str, page_sha: str, force: bool
             encoding="utf-8").split("\n", 1)[0]:
         legacy.rename(p)
     head = f"# slot {slot} · model {model} · bundle-sha256 {page_sha} · prompt-sha256 " \
-           f"{sha(EXTRACT_PROMPT.read_text(encoding='utf-8'))}"
+           f"{sha(EXTRACT_PROMPT.read_text(encoding='utf-8'))} · layout {PROMPT_LAYOUT}"
     if p.exists() and not force and p.read_text(encoding="utf-8").startswith(head):
         return p.read_text(encoding="utf-8")
-    system = EXTRACT_PROMPT.read_text(encoding="utf-8")
-    prompt = (f"===== THE NOVEL, CHAPTERS 1–{b} =====\n\n{page}\n\n"
-              f"Write the facts of chapters 1–{b} now, one per line.")
+    # Prefix-stable layout (author 2026-12-20): the instruction lives in the system
+    # message and the user turn is the prose alone under a fixed header, so the prompt
+    # for ck-ch020 begins with the whole prompt for ck-ch010 and a provider's prompt
+    # cache (including an end-of-prompt one, as on Bedrock) can bill it at its cached
+    # rate when checkpoints are minted in order.
+    system = (EXTRACT_PROMPT.read_text(encoding="utf-8")
+              + "\n\nThe user turn is the novel from chapter 1. Write the facts of every "
+                "chapter in it, one per line.")
+    prompt = f"===== THE NOVEL =====\n\n{page}"
     try:
         raw = call(model, system, prompt, f"facts·{slot}·{model}·ch{b:03d}")
         ranges = f"1-{b}"
@@ -192,6 +198,9 @@ def pov_consensus(lists: dict[str, list[dict]], quorum: int) -> dict[int, list[s
 
 
 CHUNK_CHARS = 900_000
+# Bumped when the prompt arrangement changes, so cached slot files minted under the
+# old arrangement are not reused (2: prefix-stable, 2026-12-20).
+PROMPT_LAYOUT = 2
 
 
 def chunk_ranges(b: int) -> list[tuple[int, int]]:
@@ -382,14 +391,16 @@ READING_RE = re.compile(r"^\W*(IMPRESSION|SYMBOL|QUESTION)\s*\|\s*([^|]+?)\s*\|\
 def extract_readings(slot: str, model: str, b: int, page: str, page_sha: str, force: bool) -> str:
     p = slot_raw_path(b, slot, model, "readings")
     head = (f"# readings · slot {slot} · model {model} · bundle-sha256 {page_sha} · "
-            f"prompt-sha256 {sha(READINGS_PROMPT.read_text(encoding='utf-8'))}")
+            f"prompt-sha256 {sha(READINGS_PROMPT.read_text(encoding='utf-8'))} · "
+            f"layout {PROMPT_LAYOUT}")
     if p.exists() and not force and p.read_text(encoding="utf-8").startswith(head):
         return p.read_text(encoding="utf-8")
-    prompt = (f"===== THE NOVEL, CHAPTERS 1–{b} =====\n\n{page}\n\n"
-              f"Write your readings as of the end of chapter {b} now, one per line.")
+    prompt = f"===== THE NOVEL =====\n\n{page}"
     # Readings need the whole book in view; a slot that cannot take it in one piece
     # fails (and the build degrades) rather than reading the book in halves.
-    raw = call(model, READINGS_PROMPT.read_text(encoding="utf-8"), prompt,
+    raw = call(model, READINGS_PROMPT.read_text(encoding="utf-8")
+               + "\n\nThe user turn is the novel from chapter 1. Write your readings as of "
+                 "the end of its last chapter, one per line.", prompt,
                f"readings·{slot}·{model}·ch{b:03d}")
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(f"{head} · {date.today().isoformat()}\n\n{raw.strip()}\n", encoding="utf-8")
