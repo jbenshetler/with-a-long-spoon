@@ -168,18 +168,20 @@ def stale_report(lanes: list[tuple[str, str]], to_n: int) -> dict:
     Three tiers, because they matter very differently for a style edit:
       direct      — this gate's OWN chapter changed; the reaction is to text that is gone
       window      — a chapter in this gate's raw window (B+1..N-1) changed
-      checkpoint  — a changed chapter fed this gate's ck-ch<B> mint (weakest signal:
-                    the reader's memory of it is a consolidated summary, which a
-                    style edit usually leaves true)
+      checkpoint  — a changed chapter fed this gate's ck-ch<B> mint
+    Each change is sized and labelled by tools/prose_scope.py (author 2026-12-20): a
+    change the author marked `Prose-Scope: cosmetic` counts as no change; `plant` keeps
+    the chapter's own gates current but still flags the gates downstream of it.
     """
+    import prose_scope
     current = {}
     for n in range(1, min(to_n, len(slugs())) + 1):
         try:
             current[n] = chapter_sha(n)
         except Exception:
             pass
-    changed, unverifiable = set(), 0
-    gates = []
+    unverifiable = 0
+    gates, worst = [], {}
     for m, p in lanes:
         d = dag_dir(m, p)
         if not d.is_dir():
@@ -189,25 +191,33 @@ def stale_report(lanes: list[tuple[str, str]], to_n: int) -> dict:
             if not gp.exists():
                 continue
             rec = recorded_prose_sha(gp)
-            gates.append((m, p, n, rec))
+            scope = None
             if rec is None:
                 unverifiable += 1
             elif n in current and rec != current[n]:
-                changed.add(n)
-    tiers = {"direct": 0, "window": 0, "checkpoint": 0}
-    for _m, _p, n, rec in gates:
+                a = prose_scope.assess_read(slugs()[n - 1], rec)
+                scope = a["scope"]
+                if n not in worst or prose_scope.RANK[scope] > prose_scope.RANK[worst[n]["scope"]]:
+                    worst[n] = a
+            gates.append((m, p, n, rec, scope))
+    downstream = {c for c, a in worst.items() if a["scope"] != "cosmetic"}
+    tiers = {"direct": 0, "accepted": 0, "window": 0, "checkpoint": 0}
+    for _m, _p, n, rec, scope in gates:
         b = boundary(n)
-        if n in changed:
+        if scope in ("cosmetic", "plant"):
+            tiers["accepted"] += 1
+        elif scope is not None:
             tiers["direct"] += 1
-        elif any(b < c < n for c in changed):
+        elif any(b < c < n for c in downstream):
             tiers["window"] += 1
-        elif any(c <= b for c in changed):
+        elif any(c <= b for c in downstream):
             tiers["checkpoint"] += 1
-    return {"changed_chapters": sorted(changed), "tiers": tiers,
+    return {"changed_chapters": sorted(worst), "assess": worst, "tiers": tiers,
             "unverifiable": unverifiable, "gates": len(gates)}
 
 
 def print_stale_report(rep: dict) -> None:
+    import prose_scope
     if rep["unverifiable"]:
         print(f"  note: {rep['unverifiable']} gate(s) predate prose-sha tracking "
               f"— staleness unverifiable for those", flush=True)
@@ -216,16 +226,21 @@ def print_stale_report(rep: dict) -> None:
             print("  prose check: all existing gates match current chapter text",
                   flush=True)
         return
-    ch = ", ".join(f"ch{c:03d}" for c in rep["changed_chapters"])
+    print("  PROSE CHANGED since some gates were read (size · scope · commits):", flush=True)
+    for c in rep["changed_chapters"]:
+        print(f"    ch{c:03d} {slugs()[c - 1]}: {prose_scope.describe(rep['assess'][c])}",
+              flush=True)
     t = rep["tiers"]
-    print(f"  STALE PROSE — changed since minting: {ch}", flush=True)
-    print(f"    direct     {t['direct']:5}  gate's own chapter changed "
-          f"(re-read these if the edit was substantive)", flush=True)
-    print(f"    window     {t['window']:5}  changed chapter sat in the raw window",
-          flush=True)
-    print(f"    checkpoint {t['checkpoint']:5}  changed chapter fed the carry-forward "
-          f"(usually ignorable for a style edit)", flush=True)
-    print("    proceeding — re-read a chapter with `--to <N> --fresh`", flush=True)
+    print(f"    accepted   {t['accepted']:5}  own chapter changed, labelled cosmetic/plant "
+          f"(no re-read)", flush=True)
+    print(f"    direct     {t['direct']:5}  own chapter changed, revision or unlabelled "
+          f"(re-read if substantive)", flush=True)
+    print(f"    window     {t['window']:5}  a plant/revision/unlabelled chapter sat in the "
+          f"raw window", flush=True)
+    print(f"    checkpoint {t['checkpoint']:5}  …fed the carry-forward (usually ignorable "
+          f"unless it is a plant later chapters lean on)", flush=True)
+    print("    proceeding — re-read a chapter with `--to <N> --fresh`; label edits with a "
+          "`Prose-Scope:` commit trailer (tools/prose_scope.py)", flush=True)
 
 
 def jacket_block(n: int) -> str:
@@ -1181,9 +1196,17 @@ def main() -> None:
                  if fact_model() == "consensus"
                  else cold_read_config.checkpoint_path(fact_model(), b))
             if p.exists() and fact_stale(b, p.read_text(encoding="utf-8")):
+                import prose_scope
+                ch = prose_scope.changed_since_file(slugs()[:b], p)
+                verdict = prose_scope.summarize(ch)
+                if ch and all(a["scope"] == "cosmetic" for a in ch):
+                    print(f"  facts ok: {p.relative_to(REPO)} — changes since are cosmetic "
+                          f"({verdict})", flush=True)
+                    continue
                 stale_facts.append(p.name)
                 print(f"  STALE FACTS: {p.relative_to(REPO)} predates a prose change in "
-                      f"ch1..{b} (re-mint after a plot addition)", flush=True)
+                      f"ch1..{b} — {verdict} (re-mint if a plant or revision adds a fact "
+                      f"later chapters use)", flush=True)
     if args.check_stale:
         return
 

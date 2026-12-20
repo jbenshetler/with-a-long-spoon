@@ -1,0 +1,13 @@
+# Scope labels for prose commits made before the Prose-Scope trailer existed, or that
+# lack one (author ruling 2026-12-20; tools/prose_scope.py). New commits carry a
+# `Prose-Scope:` trailer instead.
+#   cosmetic  stale reads count as current
+#   plant     the chapter's own reads count as current; downstream reads and fact
+#             checkpoints are flagged as possibly missing it
+#   revision  re-read
+
+[[label]]
+commit = "1dc16739"
+slugs = ["water-wings"]
+scope = "plant"
+note = "appraisal trim + TA age seed ('Thirty, then'); seeds Rock's 'Twenty-two' (author 2026-12-20)"

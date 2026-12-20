@@ -152,7 +152,12 @@ def stale_report(model_ids: list[str]) -> dict:
             except Exception:
                 continue
             if rec != cur:
-                stale.append((m, slug))
+                import prose_scope
+                a = prose_scope.assess_read(slug, rec)
+                if a["scope"] in ("cosmetic", "plant"):
+                    ok += 1  # labelled small (author 2026-12-20): the review stands
+                else:
+                    stale.append((m, slug, prose_scope.describe(a)))
             else:
                 ok += 1
     return {"stale": stale, "unverifiable": unverifiable, "current": ok}
@@ -165,8 +170,8 @@ def print_stale_report(rep: dict) -> None:
     if rep["stale"]:
         print(f"  STALE PROSE — {len(rep['stale'])} review(s) written against text "
               f"that has since changed:", flush=True)
-        for m, slug in rep["stale"][:20]:
-            print(f"    {m:22} {slug}", flush=True)
+        for m, slug, why in rep["stale"][:20]:
+            print(f"    {m:22} {slug}: {why}", flush=True)
         if len(rep["stale"]) > 20:
             print(f"    … and {len(rep['stale']) - 20} more", flush=True)
         print("    proceeding — re-read with `--scope <slug> --fresh`", flush=True)

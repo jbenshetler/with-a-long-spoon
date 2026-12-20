@@ -63,9 +63,11 @@ def source_fingerprints(bundle: str, extractor_prompt: str) -> dict[str, str | i
     }
 
 
-def clean_scene_text(slug: str) -> str:
-    """Mirror of cold_read_batch.clean_scene_text — see module docstring."""
-    raw = (REPO / f"scenes/{slug}.md").read_text()
+def clean_scene_text(slug: str, raw: str | None = None) -> str:
+    """Mirror of cold_read_batch.clean_scene_text — see module docstring. `raw` lets a
+    caller clean a historical version (tools/prose_scope.py)."""
+    if raw is None:
+        raw = (REPO / f"scenes/{slug}.md").read_text()
     lines = raw.splitlines()
     start = 1 if lines and lines[0].startswith("# ") else 0
     divider = None
