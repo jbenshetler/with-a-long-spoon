@@ -299,8 +299,10 @@ def make_google_agent_fn(*, system_prompt, policy, effort=None, timeout=None,
         msgs = prompt_messages(system_prompt, prompt.replace(CACHE_BREAK, "\n"))[1:]
         contents = [types.Content(role="model" if m["role"] == "assistant" else "user",
                                   parts=[types.Part(text=m["content"])]) for m in msgs]
-        cfg = types.GenerateContentConfig(system_instruction=system_prompt,
-                                          max_output_tokens=max_output_tokens)
+        cfg = types.GenerateContentConfig(
+            system_instruction=system_prompt, max_output_tokens=max_output_tokens,
+            # None = the model's default thinking (the tested helium setting).
+            thinking_config=(types.ThinkingConfig(thinking_level=effort) if effort else None))
         t0 = time.time()
         pool = concurrent.futures.ThreadPoolExecutor(max_workers=1)
         fut = pool.submit(lambda: client.models.generate_content(

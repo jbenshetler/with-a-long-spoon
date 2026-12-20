@@ -313,6 +313,8 @@ LAYOUT = "blocked"
 # Transport for gemini-* lanes (2026-12-20): "openrouter" (default) or "google" (the
 # Gemini API directly, GEMINI_API_KEY; implicit prompt caching).
 ROUTE = "openrouter"
+# Gemini-direct thinking level (None = model default, the tested setting).
+GOOGLE_THINKING: str | None = None
 # Donor-history trial (author ruling 2026-12-12, SPEC "Borrowed history for new-model
 # trials"): `--borrow-from DONOR` with one named `--lane MODEL:PERSONA` reads as MODEL,
 # writes to <MODEL>-on-<DONOR>/dag/<PERSONA>/, and takes any earlier chapter the lane has
@@ -922,7 +924,8 @@ def make_agent(model_id: str, effort: str):
             k = hashlib.sha256(system.encode()).hexdigest()[:8]
             if k not in holders:
                 holders[k] = cold_read.make_google_agent_fn(
-                    system_prompt=system, policy="capture", prices=prices)
+                    system_prompt=system, policy="capture", prices=prices,
+                    effort=GOOGLE_THINKING)
             return (holders[k](prompt=prompt, model=model_id, label=label) or {}).get("output") or ""
         return fn, (lambda: None)
     if model_id in OPENROUTER_MODELS:
@@ -1096,6 +1099,9 @@ def main() -> None:
                     default=str(cold_read_config.load_config()["capture"].get("gemini_route", "openrouter")),
                     help="gemini-* lanes only: google = call the Gemini API directly "
                          "(GEMINI_API_KEY), for its implicit prompt cache. Still a paid lane.")
+    ap.add_argument("--google-thinking", choices=["minimal", "low", "medium", "high"],
+                    help="--route google only: set the Gemini thinking level (default: the "
+                         "model's own default, as tested 2026-12-20)")
     ap.add_argument("--borrow-history", action="store_true",
                     help="retired with the chain era (refused)")
     ap.add_argument("--borrow-from", metavar="DONOR",
@@ -1111,6 +1117,8 @@ def main() -> None:
     EXPERIMENT = args.experiment
     LAYOUT = args.layout
     ROUTE = args.route
+    global GOOGLE_THINKING
+    GOOGLE_THINKING = args.google_thinking
     MEMORY = args.memory
     BORROW = args.borrow_history
     if MEMORY == "chain" or BORROW:
