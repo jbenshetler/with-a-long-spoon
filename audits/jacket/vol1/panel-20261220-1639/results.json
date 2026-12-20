@@ -1,0 +1,1062 @@
+[
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 5.0
+  },
+  "why": "I’d buy it: the wanting is already alive on the page, the bisexual tension feels central rather than decorative, and the secret arrangement promises exactly the kind of psychologically messy explicitness I’m always hoping literary erotica will actually deliver. I need to know what happens when Vee learns the truth.",
+  "nearly_put_off": "The covert plan edges uncomfortably close to manipulation, and “psychologically exact” is a slightly pretentious promise the book had better earn."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 5.0
+  },
+  "why": "I’d buy this immediately: the desire is already moving in three directions, the consent sounds genuinely charged, and Randi wanting Vee through Pace is exactly the kind of psychologically messy setup I can lose a Saturday to. It promises explicit scenes that reveal character instead of interchangeable furniture gymnastics.",
+  "nearly_put_off": "The secret plan edges toward manipulation, and “psychologically exact” is a slightly dangerous amount of confidence."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 4.0
+  },
+  "why": "Okay, the wanting-her-friend thread, the consent-forward guy, and the 'every yes was freely given, that was the problem' line hooked me. It reads like someone who knows exactly what she's doing, and I'd click the sample for sure. I'd hope the F/F heat with Randi is real and not staged for him.",
+  "nearly_put_off": "The 'literary erotica... psychologically exact' tag line and the 'plan' she doesn't know about made me wary of manipulation being sold as sexy, and of it turning into sex written as tragedy."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 4.0
+  },
+  "why": "A threesome with a hidden agenda, a woman wanting a woman she won't admit to, and \"every yes was freely given, that was the problem\" is a sharp, distinctive hook. Consent-forward Pace and the explicit label promise the sex will arrive and matter. I'd click the sample and probably buy it.",
+  "nearly_put_off": "\"Literary erotica\" and \"psychologically exact\" made me wary of sex written as tragedy or too much in her head. The secret setup, with Randi making Pace report every detail, kept me in."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 4.0
+  },
+  "why": "This actually has a hook I haven't read fifty times: the woman-woman wanting isn't decorative, and the consent stuff is doing real psychological work instead of just being sexy wallpaper. \"Every yes was freely given. That was the problem\" got me immediately.",
+  "nearly_put_off": "\"Literary erotica\" makes me nervous it'll be all interiority and no heat, or sex staged as tragedy — but it says explicit, and the premise is sharp enough that I'd sample it."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 5.0
+  },
+  "why": "This hits the exact thing I linger on: a woman quietly wanting another woman, explicit and charged, with the consent itself as the tension instead of a cheap miscommunication plot. It sounds like it knows what it's doing and won't hand Vee neatly back to a man.",
+  "nearly_put_off": "“Literary erotica” makes me wary it'll be coy or tasteful after promising heat, but it says explicit and psychologically exact, so I'd sample it."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "gemini-helium",
+  "rep": 0,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 4.0
+  },
+  "why": "That blurb actually has teeth—the last line hooked me, it promises explicit heat instead of literary-fiction teasing, and the tension between Vee and Randi sounds messy and real instead of staged for a guy.",
+  "nearly_put_off": "Calling it 'literary erotica' made me squint a little in case it turns pretentious or bleak, and Vee being twenty-one plus the whole secret-plan setup makes me want to check reviews for how ugly the ending gets."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "gemini-helium",
+  "rep": 1,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 4.0
+  },
+  "why": "A sharp, genuinely distinctive premise that promises explicit heat alongside messy psychological tension—and the women wanting each other feels real instead of staged for a guy. I'd buy this right away just to see if it actually knows what it's doing.",
+  "nearly_put_off": "Vee being twenty-one gave me a slight pause, and 'literary erotica' in a Book One always makes me worry I'm signing up for cold prose or a bleak ending with no real payoff."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "ergo-1.0",
+  "rep": 0,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 4.0
+  },
+  "why": "That last line sold me: it sounds like the book actually wants to dig into wanting, consent, and being wanted while still delivering explicit sex. Vee wanting Randi back is the part I'd keep reading for.",
+  "nearly_put_off": "The secret \"plan\" could easily become coercion in a silk robe; if Vee stays a clueless little pawn instead of a woman with her own appetite, I'm out."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "ergo-1.0",
+  "rep": 1,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 4.0
+  },
+  "why": "That voice has me—‘quietly starving’ and ‘Every yes was freely given. That was the problem’ promise explicit, psychologically messy desire rather than trope furniture. Vee not letting herself notice how much she wants Randi is the part I’d actually keep reading for.",
+  "nearly_put_off": "The secret ‘plan’ could mean a couple manipulating a twenty-one-year-old, and I’d bail if Randi’s desire became a decorative bisexual detour staged for Pace."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 4.0
+  },
+  "why": "I’d buy it—the voice has bite, the consent sounds genuinely erotic, and the setup promises sex that exposes character instead of just filling pages. This feels messy and psychologically alive, not same man, different tattoo.",
+  "nearly_put_off": "The secret plan could turn manipulative fast, and I’d want the Randi/Vee dynamic to feel emotionally true rather than like performative FFM titillation."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 4.0
+  },
+  "why": "I’d buy it—the voice has bite, the consent language is genuinely hot, and the desire sounds psychologically messy rather than like a trope checklist. I want to know whether the plan detonates because these are actual people, not because the plot needs a third-act tantrum.",
+  "nearly_put_off": "Randi and Pace secretly steering Vee could tip from erotic manipulation into consent violation, and the F/F focus may pull attention from the male-female heat I came for."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 4.0
+  },
+  "why": "Consent-forward, explicit, female-centered desire with a real hook: Vee is being set up, and Randi's secret want is the engine. 'Every yes was freely given. That was the problem' is the line that sold me. It reads like people with brains, not tattooed hockey players.",
+  "nearly_put_off": "'Literary erotica' and 'psychologically exact' made me worry about chilly prestige fiction, with desire treated as damage and lots of rumination. The secret-watching setup also edges toward manipulation, but the framing suggests it's examined rather than sold as romantic. I'd check the sample for heat by 25%."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 4.0
+  },
+  "why": "Consent-forward, explicit, and psychologically sharp is exactly what I want, and the secret triangle gives it real erotic tension instead of just trope inventory. The hook line 'Every yes was freely given. That was the problem.' got me, and I'd sample it right away.",
+  "nearly_put_off": "The 'literary erotica' label made me worry about chilly prestige fiction, with desire treated as damage and a bleak ending. The setup, where Vee is being manipulated without knowing it, also sits close to cheating-as-romance. The strong voice in the blurb is what kept me in."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 4.0
+  },
+  "why": "This one has a pulse: explicit without euphemism, Vee's hunger is the engine, and the hidden-plan tension gives the sex some teeth. It reads like people instead of trope inventory.",
+  "nearly_put_off": "The 'doesn't know there's a plan' setup can curdle into consent games sold as hot; I'd need the sample to prove it's psychologically exact rather than just coy."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 4.0
+  },
+  "why": "This is the rare blurb that makes consent and wanting feel like the hot part instead of a checklist, and the explicit/psychologically exact promise plus the Randi-Pace reveal gives it real bite. I’d sample it immediately and probably buy if the first pages have that same control.",
+  "nearly_put_off": "The hidden “plan” and “literary erotica” label make me brace for a consent game or chilly prestige coyness, but “explicit” and “every yes was freely given” pull me back in."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "gemini-helium",
+  "rep": 0,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 4.0
+  },
+  "why": "Finally, not a tattooed hockey player—the mathematician asking before he takes and Randi debriefing in his lap is genuinely hot, and the blurb promises explicit sex with an actual brain behind it.",
+  "nearly_put_off": "Twenty-one feels a little young, and 'literary erotica' plus the secret plan makes me slightly wary it'll turn chilly or punish everyone for wanting it, but I'm definitely in for the sample and probably the buy."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "gemini-helium",
+  "rep": 1,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 4.0
+  },
+  "why": "Pace asking before he takes until saying yes is the hottest part—that alone got me, and the whole setup actually sounds sharp and explicit instead of the usual copy-paste formula.",
+  "nearly_put_off": "Twenty-one feels a little young for me, and 'literary erotica' plus that last line makes me slightly wary it'll get chilly or turn into a misery-fest where she gets punished for wanting it."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "ergo-1.0",
+  "rep": 0,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 4.0
+  },
+  "why": "Finally, a blurb where sex might actually expose something instead of just filling chapters. Vee wanting Randi as much as Pace is the real hook, and all that explicit asking could be filthy without being cutesy or turning her into an idiot.",
+  "nearly_put_off": "The secret “plan” smells like manipulation in a literary trench coat. If her yeses are technically free but engineered, I’m out."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "ergo-1.0",
+  "rep": 1,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 4.0
+  },
+  "why": "The voice has bite, and making “yes” the erotic part is very much my thing. Pace and Vee sound genuinely hot, with Randi demanding every detail afterward adding the kind of psychological mess I'll actually read for.",
+  "nearly_put_off": "The secret “plan” smells like manipulation; if Vee's yeses were engineered rather than freely given, I'm out, no matter how pretty the prose is."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 5.0
+  },
+  "why": "I’d buy this for the wanting humming in every direction: Vee’s hunger, Pace making every yes matter, and Randi secretly aching for her while steering the whole arrangement. The plan gives it danger without making cruelty the thrill.",
+  "nearly_put_off": "The phrase “literary erotica” made me worry it might be colder and more self-conscious than consuming."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 5.0
+  },
+  "why": "I’d buy this immediately: Vee’s hunger feels real, the wanting runs in every direction, and the secret plan gives all those freely chosen yeses a dangerous emotional charge. I need to know what happens when she realizes she wasn’t merely desired but deliberately, obsessively chosen.",
+  "nearly_put_off": "The word “steers” and the hidden plan nearly tipped this into manipulation I wouldn’t enjoy, but her desire is unmistakably her own."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 4.0
+  },
+  "why": "An ordinary, starving girl who gets steered toward a man who asks first and makes yes the most erotic thing she's done, while a glamorous woman watches from the wings: that's the pull I read for. The secret plan and the 'every yes was freely given, that was the problem' line promise obsession with real feeling and a gray area that's about her desire, not contempt.",
+  "nearly_put_off": "The manipulation: she's being steered without knowing, and the 'literary, psychologically exact' tagline hints at a colder, clinical read. I'd want to see her wanting stay hers and not turn into a game they play on her."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 4.0
+  },
+  "why": "An ordinary woman who's quietly starving, wanted by two people who've planned her, and 'Pace asks before he takes' makes saying yes the transgression. The secret steering and Randi hearing every detail at night is the gray, charged setup I'll follow. It's consensual on the surface but not tidy, and 'every yes was freely given, that was the problem' promises a cost.",
+  "nearly_put_off": "The 'literary erotica... psychologically exact' tag felt a little precious, and being manipulated without knowing could turn cruel. But the desire seems to be hers, so I'm in."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 5.0
+  },
+  "why": "This is the pull I'm always chasing: a girl who thinks she's ordinary, wanted by two people who can't stop thinking about her, every yes hers, and a secret that makes the wanting feel dangerous to look at. The manipulation reads as desire, not contempt, which is the line I care about.",
+  "nearly_put_off": "'Literary erotica' and 'psychologically exact' could mean gorgeous but cold, or so careful it reads like a consent brochure. And if Randi's steering turns out to be contempt for Vee rather than hunger for her, I'm out."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 4.0
+  },
+  "why": "Quietly starving, 'fine has never been enough,' going to him because everything in her was waiting to — that's the exact pull I'm hunting for. And 'she never lets herself notice how much she wants Randi too' tells me her desire is hers, which is the one thing the mafia books got wrong.",
+  "nearly_put_off": "'Literary erotica, psychologically exact' made me brace for something elegant and withheld that keeps me at arm's length — and a 'plan' can tip fast from steering into a cold reveal that humiliates her instead of wanting her. The 'every yes was freely given' line feels like it's promising feeling in the transgression, not a gotcha, so I'm in, but I'll be watching that ten percent for it."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gemini-helium",
+  "rep": 0,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 5.0
+  },
+  "why": "A woman who's quietly starving for more, two people completely obsessed with her, and that killer line—'Every yes was freely given. That was the problem.'—is exactly the kind of charged, morally gray pull I'd one-click at midnight.",
+  "nearly_put_off": "The 'literary erotica... psychologically exact' tag made me pause for a second in case it's too cool and detached to really sweep me away, and I'll be watching to make sure their 'plan' stays obsession rather than cruelty."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gemini-helium",
+  "rep": 1,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 4.0
+  },
+  "why": "A quietly starving girl who is suddenly the whole obsession of two people—and they're steering her into it without her knowing—is the exact kind of messy, charged pull I live for. Even the way Pace asks sounds hot instead of careful, and Randi in his lap demanding every detail sold me instantly.",
+  "nearly_put_off": "The 'literary erotica... psychologically exact' tag made me hesitate for a second in case it turns out more detached and observant than sweeping, and I'll be watching closely to make sure the plan is about wanting her, not playing her for laughs."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "ergo-1.0",
+  "rep": 0,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 5.0
+  },
+  "why": "Vee being quietly starved for more, then wanting both of them before she can admit it, is exactly my kind of trouble. The secret arrangement adds charge without cancelling her desire—every yes is hers, and Randi has something real at stake too.",
+  "nearly_put_off": "The secret plan could easily become manipulation with a wink, but Pace asking before he takes, and that final line insisting her yeses were free, kept me hooked."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "ergo-1.0",
+  "rep": 1,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 5.0
+  },
+  "why": "This is exactly my weakness: a quietly hungry woman suddenly at the center of two people's wanting, with consent making the transgression sharper instead of sanding it off. Randi making Pace repeat every detail is obsession, and I need to know why all those freely given yeses became a problem.",
+  "nearly_put_off": "The secret steering could easily become manipulation in a nicer dress. If Vee is being managed rather than genuinely wanted, I'm out."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v1reorder": 2.0
+  },
+  "why": "The secret orchestration has bite, but this sounds like a literary threesome built around sharing, and I came for one terrifying man’s exclusive fixation. Psychologically exact is nice; Randi sitting in his lap demanding details is not enough to sell me the arrangement.",
+  "nearly_put_off": "The Randi/Vee attraction and obvious sharing setup."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v1reorder": 1.0
+  },
+  "why": "The writing has teeth, but this is an arranged sharing dynamic with a woman already feeding her lover details, and that kills the exclusive fixation I came for. Psychologically exact or not, I’d spend the whole book waiting to feel baited and vaguely annoyed.",
+  "nearly_put_off": "Randi and Pace being lovers who jointly plan to seduce Vee"
+ },
+ {
+  "persona": "dark-romance",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v1reorder": 2.0
+  },
+  "why": "The voice is good and 'every yes was freely given, that was the problem' is a great line. But it's a literary erotica MMF/FFM triangle where he narrates his afternoons to his lover, and that reads as sharing and a plot built on Vee being managed. I came for one man fixated on one woman, and the bi-curious thread would feel like a bait-and-switch. No villain, no menace, no 'touch her and die', so it isn't what I'm after.",
+  "nearly_put_off": "The sharing and bisexual triangle, with Randi and Pace swapping details of Vee. Also 'literary erotica', which usually means slow, with lots of internal monologue."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v1reorder": 2.0
+  },
+  "why": "The setup is interesting, a sharp premise with voice, and I'd sample it. But it's a consent-forward MMF triangle with no possessive, terrifying hero. 'Asks before he takes' is the opposite of what I buy these for. The heroine's attraction to Randi also reads as a bait-and-switch for an exclusive male-female fixation, and the 'literary erotica' label tells me there's no grovelling payoff.",
+  "nearly_put_off": "Pace asking permission, the woman-woman angle, and 'literary erotica' all signal a polite, cerebral book without the dangerous, obsessive man I came for. The 'sharing' element could also be a hard limit."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v1reorder": 2.0
+  },
+  "why": "It sounds sharp and well-written, but it's literary poly erotica with the woman-woman fixation front and center and no morally gray man losing his mind over her. That's not what I'm clicking for at midnight.",
+  "nearly_put_off": "\"Literary erotica\" plus the F/F/poly setup — I want the exclusive male-female obsession, not a third person steering the whole thing."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v1reorder": 2.0
+  },
+  "why": "The premise is sharp and the consent-as-problem line almost got me, but this reads like literary poly erotica, not the possessive, dangerous-man fixation I'm actually here for.",
+  "nearly_put_off": "No mafia/stalker/captive hook, a two-lovers plan I'd probably find more manipulative than hot, and F/F as a main course rather than flagged flavor."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "gemini-helium",
+  "rep": 0,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v1reorder": 1.0
+  },
+  "why": "Hard pass—a 'young mathematician' who asks permission and goes home to sit with his girlfriend in his lap while she listens to the recap is literally the opposite of the possessive, exclusive obsession I'm here for. 'Literary erotica' just tells me I'm going to be skimming fifty pages of brunch vibes and feelings.",
+  "nearly_put_off": "Instant no at the sharing setup and another woman in his lap; the line 'Every yes was freely given. That was the problem.' is sharp, though, I'll give it that."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "gemini-helium",
+  "rep": 1,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v1reorder": 1.0
+  },
+  "why": "That last line is sharp, and at least it doesn't read like Wattpad slop—but sharing is a hard no for me. I read for a terrifying man obsessed with *one* woman, not a polite young mathematician going home to recap his afternoons in his girlfriend's lap.",
+  "nearly_put_off": "The existing couple plotting to share her killed it instantly, and 'literary erotica' screams slow brunch scenes and zero actual menace."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "ergo-1.0",
+  "rep": 0,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v1reorder": 1.0
+  },
+  "why": "The blurb has voice, but two established lovers deliberately steering the same woman is sharing, and that's a hard DNF for me. I want exclusive, consuming fixation—not a couples' project with literary garnish.",
+  "nearly_put_off": "Not almost: the shared-woman premise killed it immediately, and Vee's attraction to Randi isn't the M/F obsession I'm shopping for."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "ergo-1.0",
+  "rep": 1,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v1reorder": 1.0
+  },
+  "why": "This is a sharing setup with an established couple running a secret plan around their third, and that's a hard DNF for me. The psychologically exact consent hook is intriguing, but I want one dangerous man's exclusive obsession, not an MMF arrangement.",
+  "nearly_put_off": "Nothing nearly put me off—the premise did it outright, and the 'literary erotica' label only made it feel more like homework."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 4.0
+  },
+  "why": "I’d buy it: Randi’s hunger, jealousy, and erotic dependence on hearing about Vee have exactly the psychological mess I want, and the prose promises more than interchangeable bodies doing a checklist. I’m wary, but I need to know when Vee finally notices what’s happening across that brunch table.",
+  "nearly_put_off": "The secret plan and Pace acting as erotic intermediary could turn into coercion dressed up as consent—or keep the women yearning while he gets all the actual sex.",
+  "between_women": "I expect Randi and Vee to move from charged confession and voyeuristic intimacy to an explicit encounter around the final third, though I’d be furious if the series postponed it beyond this book."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 4.0
+  },
+  "why": "I’d buy it: “quietly starving,” Randi demanding every detail, and that ominous last line promise actual appetite and psychological mess, not therapy-speak with strap-ons. The desire between the women already feels like the real live wire, even with Pace sitting inconveniently in the circuit.",
+  "nearly_put_off": "The engineered seduction and male-mediated desire could become coercion dressed up as consent—or a long queerbaiting tease where Pace gets all the actual sex.",
+  "between_women": "I expect Randi and Vee’s charged friendship to become openly erotic and physical, probably after a slow, jealous build around the midpoint or in the second half."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 4.0
+  },
+  "why": "Two lovers who both want the same woman, and Randi is a first-time-wanting-a-woman who has to hear every detail at night. That's real specific tension, and the consent-forward framing plus 'psychologically exact' suggests the sex will reveal character. It's a man-woman-woman setup, so I'm slightly wary, but the Randi/Vee hunger is front and centre.",
+  "nearly_put_off": "Pace is the male lead and the first sex is with him, so it could turn into a fantasy for him. The Randi plot, where she gets off on secondhand accounts, could also keep the women apart for most of the book. Vee is 21 and Randi is a scheming 'glamorous' friend, which gives me a manipulation/coercion flag to check in the reviews.",
+  "between_women": "I expect Randi and Vee to have slow, charged brunch scenes with lots of loaded looks, and I'd guess they touch each other, maybe in a threesome, somewhere in the second half. I'm not certain it pays off between them rather than through Pace."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 4.0
+  },
+  "why": "Two lovers sharing a secret plan to seduce the same woman, with Randi's first-ever want for a woman and Vee quietly wanting her too, is specific tension and a clearly named triangle. Yes, it's a triangle and a man is in the middle, but the blurb is honest about it, and the voice sounds sharp enough that I'd read the sample.",
+  "nearly_put_off": "The man is the main sexual conduit and Vee's desire for Randi is only hinted at ('never lets herself notice'), so I worry it stays subtext. The 'she doesn't know there's a plan' manipulation could also tip into coercion played as sexy, but 'asks before he takes' and 'every yes freely given' suggest the book knows what it's doing.",
+  "between_women": "I expect Randi and Vee to circle each other through the brunches and retellings, with real physical contact between them maybe a third to halfway in, and I'm wary it could end up a threesome or stay mostly mediated through Pace."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v1reorder": 1.0
+  },
+  "why": "This is a man-woman erotic setup with sapphic attraction hovering as the twist, and the blurb promises the exact bait-and-switch I refuse to pay for. The craft might be real, but I’m not buying a book where the women’s desire is the secret garnish on a straight couple’s project.",
+  "nearly_put_off": "The “plan” and “Every yes was freely given. That was the problem”—that reads like manipulation framed as erotic suspense, which is a hard no for me.",
+  "between_women": "In A, I’d expect Vee and Randi’s charged brunch confessions and Randi’s hunger to smolder for most of the book, with any actual woman-woman sex arriving late and subordinated to the Vee-Pace erotic engine."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v1reorder": 2.0
+  },
+  "why": "This reads like a man-centered erotic setup where Randi’s first real wanting of a woman is mostly fuel for Pace’s afternoons and her lap-time debriefs. The secret “plan” and the line about freely given yeses being the problem also smell like coercion dressed as psychological exactness, which is a hard no for me.",
+  "nearly_put_off": "The promise of Randi and Vee wanting each other almost got me, but the blurb keeps routing every erotic charge through Pace and a plan Vee doesn’t know about.",
+  "between_women": "I’d expect Vee and Randi’s desire to simmer mostly through charged brunches and Pace’s retellings, with anything sexual between them arriving late and likely only in a man-present threesome."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "gemini-helium",
+  "rep": 0,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 4.0
+  },
+  "why": "The voice has teeth, and explicit literary erotica about a woman quietly starving for something real while getting steered by a glamorous new friend hits my weakness for messy, slightly dangerous longing. Even with a man in the middle, that brunch scene and the closing line gave me immediate click-to-read-sample energy.",
+  "nearly_put_off": "A couple running a secret plan on a twenty-one-year-old—with Randi sitting in his lap to hear about his afternoons with Vee—rides dangerously close to a male-gaze fantasy or bisexuality used as garnish, and 'Book One' makes me suspicious the women won't actually touch until the end.",
+  "between_women": "I expect heavy tension, loaded eye contact, and Randi orchestrating things from the sidelines for the first two-thirds, with the first real physical moment between her and Vee breaking open around seventy-five or eighty percent—likely unresolved enough to drag me into Book Two."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "gemini-helium",
+  "rep": 1,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 4.0
+  },
+  "why": "The blurb actually has a voice and promises explicit, psychologically sharp mess instead of sanitized trope-soup, and the dynamic between Randi leaning in over brunch and wanting her first woman is catnip enough to get my click.",
+  "nearly_put_off": "The setup risks reading like a Book One stall where Pace gets all the real scenes while Randi stays in his lap using Vee as garnish—and 'twenty-one' paired with a secret plan makes me watch closely for how self-aware the manipulation actually is.",
+  "between_women": "I expect heavy, unresolved tension and loaded brunch confessions for most of the book, building to a first kiss or charged, secret encounter between Randi and Vee somewhere around 75 to 85 percent in, right before the whole arrangement blows up as a Book Two hook."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "ergo-1.0",
+  "rep": 0,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 4.0
+  },
+  "why": "The voice has a pulse, and Randi leaning in for every detail while Vee refuses to notice her own wanting is specific, messy hunger rather than vague “unexpected connection” nonsense. I’d buy for the psychological knot and the Randi/Vee charge, not the shiny ménage packaging.",
+  "nearly_put_off": "Pace looked suspiciously like the delivery system for bi-woman-as-seasoning, male-gaze erotica—and I’m supposedly off love triangles, despite extensive evidence to the contrary.",
+  "between_women": "I expect Randi to keep consuming Vee by proxy until the confessions force something direct between them, probably a kiss or a painfully charged admission in the last third; if they never get alone and actually touch, I’ll feel shortchanged."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "ergo-1.0",
+  "rep": 1,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 4.0
+  },
+  "why": "Randi is the hook: Vee reporting every detail to the woman she won't admit she wants is exactly my kind of queasy, hungry tension. I'd buy for that psychological mess and the promise of genuinely explicit prose, not for Pace.",
+  "nearly_put_off": "The secret plan could tip from delicious manipulation into coercion, and book one might turn out to be mostly Vee/Pace sex with Randi's desire used as bisexual garnish.",
+  "between_women": "I expect Randi and Vee to keep circling through those confessions and Randi's barely concealed hunger, with an actual kiss or touch only late—probably the last third of book one, if it happens at all."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v1reorder": 2.0
+  },
+  "why": "There is real charge in Randi wanting Vee through Pace, but the setup feels engineered for erotic complication rather than discovered through character. I would read the sample, yet twenty-one, a planned seduction, and the promise of being “psychologically exact” all make me suspect a polished version of the thing it claims to transcend.",
+  "nearly_put_off": "The “literary erotica” label, the series framing, and Vee being only twenty-one."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v1reorder": 2.0
+  },
+  "why": "The triangulated desire and Randi’s hungry complicity could have real psychological bite, but this reads engineered to sell a sexual arrangement rather than a novel with consequences. I’d sample it, then probably decide the sentences were trying too hard to assure me it was intelligent erotica.",
+  "nearly_put_off": "The twenty-one-year-old heroine, the series framing, and especially the words “literary erotica.”"
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v1reorder": 2.0
+  },
+  "why": "It has a real predicament, with desire, a triangle and secrets that could cost her something. But 'literary erotica' on the page is the label that makes me leave, and the premise sounds engineered. The blurb gives me no press quotes, no sentences to judge, and no imprint. 'Every yes was freely given. That was the problem.' reads like a tagline, and the 'asks before he takes' consent gloss feels like a romance-style selling point. I'd read the sample if it's free, but I wouldn't buy on this.",
+  "nearly_put_off": "The 'literary erotica: explicit' tag, the series branding ('Book One of'), and the sleek, trope-shaped setup of a mathematician, a glamorous friend, and a voyeuristic threesome that Vee 'never lets herself notice'. The closing slogan nearly made me close the tab."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v1reorder": 2.0
+  },
+  "why": "\"Literary erotica\" on the page, the plot of a lover-triangle setup, and \"every yes was freely given. That was the problem\" feel like marketing rather than a novel. Vee is \"quietly starving\" at twenty-one, and \"pace asks before he takes\" reads like the consent-as-kink romance shelf. The hidden desire for Randi and the voyeuristic debriefs in Pace's lap do tempt me, but I'd want to read the sample and see whether the sentences are precise before spending money.",
+  "nearly_put_off": "The word \"erotica\" and the series branding (\"Book One of With a Long Spoon\") made me almost leave at once. The blurb is also heavy on the trope-driven setup, with a mathematician, a glamorous friend and a woman who is \"starving\", and it has no press quotes or serious imprint to reassure me."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 4.0
+  },
+  "why": "It promises the thing I actually want: explicit sex with consequence and a real moral snag underneath it, not just a checklist of spice. The hidden plan and the consensual-yes-that-wasn't-quite framing make me want to see whether the prose can carry the unease.",
+  "nearly_put_off": "The 'twenty-one and quietly starving' plus glamorous friend setup edges toward NA, and 'literary erotica' is a claim that often overpromises."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 4.0
+  },
+  "why": "The premise has the exact thing I want: desire that costs something, a plan that makes every free yes suspect, and enough self-deception to keep the sex from being decorative. It reads like an adult predicament rather than a trope string, though I'd still read the sample before committing.",
+  "nearly_put_off": "The blurb calling itself 'psychologically exact' and 'literary erotica' makes me suspicious that the book is reassuring me about its own seriousness, and the two-lovers-manipulate-a-young-woman setup could easily become male-gaze spectacle."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "gemini-helium",
+  "rep": 0,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v1reorder": 3.0
+  },
+  "why": "The setup—especially that last line about every yes being freely given—and the unspoken, slightly cruel triangle with Randi actually hooked me, so I'd probably read the sample. I just wouldn't click buy sight unseen without knowing the sentences live up to it.",
+  "nearly_put_off": "Calling itself 'literary erotica' and 'psychologically exact' in the tagline almost made me close the tab on principle, and a twenty-one-year-old protagonist in 'Book One' of a series makes me brace for YA-with-better-lighting."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "gemini-helium",
+  "rep": 1,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v1reorder": 2.0
+  },
+  "why": "The triangle—especially the unspoken pull toward Randi and the ugliness of what's happening behind Vee's back—almost tempted me, because I like manipulation when a book is smart enough to see it. Still, I wouldn't buy it off a blurb alone without a sample and some real reviews to prove it isn't just glossy, self-congratulatory pulp.",
+  "nearly_put_off": "Calling itself \"literary erotica\" right under \"Book One of\" made me wince, and a twenty-one-year-old \"quietly starving\" heroine already feels a little young and slick for me."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "ergo-1.0",
+  "rep": 0,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 4.0
+  },
+  "why": "The hook is Randi: Vee's unacknowledged wanting, and the possibility that every yes can be free while the whole arrangement is still manipulative. If the prose matches that last line's restraint, I'd read it for the self-deception and damage, not the threesome.",
+  "nearly_put_off": "The “Literary erotica… psychologically exact” tagline is so busy certifying its own seriousness that it nearly put me off."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "ergo-1.0",
+  "rep": 1,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 4.0
+  },
+  "why": "That last line is the hook: not whether Vee consented, but what Randi and Pace did with her consent, and what Vee refuses to know about her own wanting. The brunch scene promises appetite, shame and self-deception rather than a kink checklist.",
+  "nearly_put_off": "The self-congratulating “psychologically exact” pitch and the couple-with-a-plan setup; it could easily become glossy coercion or male-gaze bisexuality."
+ },
+ {
+  "persona": "romantasy",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 4.0
+  },
+  "why": "I’d buy it: the premise is sharp, explicitly filthy, and psychologically messy in a way that makes the sex matter. Vee’s undisclosed pull toward Randi is right there in the blurb, so I know exactly what entanglement I’m getting.",
+  "nearly_put_off": "The secret plan edges dangerously close to manipulation-as-romance, and “Book One” tells me nothing about cliffhangers or whether the series is complete."
+ },
+ {
+  "persona": "romantasy",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 4.0
+  },
+  "why": "I’d buy it: the voice has bite, the desire already feels psychologically loaded, and it promises explicit sex where the wanting actually means something. The triangle is disclosed honestly, and “Every yes was freely given. That was the problem” absolutely got me.",
+  "nearly_put_off": "Randi and Pace secretly planning around an unsuspecting twenty-one-year-old edges dangerously close to coercion dressed up as sophistication, and I’m wary of an erotica series stretching one relationship past its natural length."
+ },
+ {
+  "persona": "romantasy",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 4.0
+  },
+  "why": "Explicit, psychologically sharp contemporary with a consent-forward hero and a built-in triangle, which is the depth I'm missing elsewhere. The premise hooks me in a few lines, and 'Every yes was freely given' is a great closer.",
+  "nearly_put_off": "Randi secretly getting Pace's play-by-play while Vee is kept in the dark reads like manipulation, and it could tip into cheating or coercion. I also can't tell whether it's a real series with a payoff or one that dangles me for four books, and the 'Book One of' line worries me. I'd check the reviews for the ending and the heat before buying."
+ },
+ {
+  "persona": "romantasy",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 4.0
+  },
+  "why": "Sharp premise, explicit without coy euphemisms, and the consent-as-eroticism hook plus the Randi/Pace voyeur setup promises real tension with a payoff. It's contemporary, but the stakes feel psychological and charged rather than bland.",
+  "nearly_put_off": "The 'Every yes was freely given. That was the problem.' line and the secret plan made me wary of manipulation dressed up as romance. I also worried about too much interior spiraling, and the book 1 of a series label makes me want to check that it doesn't end on a cliffhanger."
+ },
+ {
+  "persona": "romantasy",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v1reorder": 3.0
+  },
+  "why": "The voice has a pulse and it's refreshingly upfront about being explicit, but 'she doesn't know there's a plan' is exactly the hidden-agenda setup that makes me distrust the consent, and I don't want a series opener built on her being managed.",
+  "nearly_put_off": "The secret plan and the heroine being kept in the dark — that's the coercion-disguised-as-romance trap, even if the blurb insists every yes was free."
+ },
+ {
+  "persona": "romantasy",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 4.0
+  },
+  "why": "Sharp, explicit, and psychologically charged without coy euphemisms, and the three-way want is disclosed up front instead of bait-and-switched. The consent framing and the hidden plan make it feel like it has actual teeth, not just spice.",
+  "nearly_put_off": "The secret plan between Randi and Pace reads close to manipulation disguised as romance, and it being a series opener makes me wary of a cliffhanger."
+ },
+ {
+  "persona": "romantasy",
+  "model": "gemini-helium",
+  "rep": 0,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 4.0
+  },
+  "why": "It's sharp, completely upfront about what it is, and two people secretly scheming over the same woman hits my exact weakness for obsessive, explicit tension. The premise has real bite, and I'm curious enough to see how messy the fallout gets.",
+  "nearly_put_off": "The 'literary erotica' tag makes me wary of pretentious navel-gazing or cold sex with no romantic payoff, and the secret setup on a twenty-one-year-old skates close to manipulation that could easily feel gross instead of hot."
+ },
+ {
+  "persona": "romantasy",
+  "model": "gemini-helium",
+  "rep": 1,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 4.0
+  },
+  "why": "The premise is sharp, explicit, and completely upfront about the three-way dynamic, and Pace asking before he takes while Randi makes him recount every detail hits that obsessive, high-tension sweet spot I'm actually craving. It feels like a real break from brooding-prince romantasy without sounding bland or closed-door.",
+  "nearly_put_off": "Calling it 'literary erotica' and 'psychologically exact' makes me worry it'll be too clinical and stuck in her head, plus Vee being twenty-one and kept in the dark about a 'plan' edges close to manipulation/coercion territory—and it's Book One of a series."
+ },
+ {
+  "persona": "romantasy",
+  "model": "ergo-1.0",
+  "rep": 0,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 4.0
+  },
+  "why": "That’s a voice I’d keep reading: Vee not letting herself want Randi while Randi makes Pace replay every detail is specific, shameful, and hot. After all the lore and filler, contemporary, explicit erotica with an actual psychological knot sounds like exactly the change I want.",
+  "nearly_put_off": "The secret plan could curdle into coercion despite all the consent language, and “Book One” makes me wary of investing without a payoff."
+ },
+ {
+  "persona": "romantasy",
+  "model": "ergo-1.0",
+  "rep": 1,
+  "order": [
+   "v1reorder"
+  ],
+  "buy": "v1reorder",
+  "buy_position": 0,
+  "likelihood": {
+   "v1reorder": 4.0
+  },
+  "why": "Okay, that blurb can write. Vee's unspoken want for Randi, plus the consent-charged pining and psychological mess, is exactly the kind of explicit contemporary tension I'd actually read.",
+  "nearly_put_off": "The secret plan could tip into manipulation or cheating, and Book One might leave me hanging; if those freely given yeses turn out to be coerced, I'm out."
+ }
+]
