@@ -17,6 +17,6 @@ finishing a PhD, and she set the thought down without opening it"* (`:197`), on 
 this the **first rung of the three-step age reveal** — Substitution (young, unexamined) →
 {{What to Wear}} (*"He must be… Almost finished already"*, Kayla's older-man premise waved
 through) → {{Rock}}'s porch, where *"Twenty-two"* lands and Vee catches her own assumption
-in the act. {{Water Wings}}' coda (2026-10-25) adds a half-rung, still with no number and no PhD comparison: *"and young. Put him in a hoodie and he could have been any boy from the dorms."* The ladder's later two rungs are recorded in `meta-triage-what-to-wear.md` and
+in the act. {{Water Wings}}' coda adds a half-rung. Since 2026-12-19 (author) it gives Vee a **wrong** number: her stats TA, 28 with a couple of years left, makes a finished PhD "Thirty, then. Nearly ten years older than her" — and *"Put Pace in a hoodie and he could have been any boy from the dorms."* The rule is that she never holds the **true** number before {{Rock}}; her estimate makes "You're not" a belief overturned. (Was, 2026-10-25: *"and young. Put him in a hoodie…"*, no number.) The ladder's later two rungs are recorded in `meta-triage-what-to-wear.md` and
 `meta-triage-rock.md`; this rung was undocumented until now.
 

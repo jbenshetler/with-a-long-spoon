@@ -90,3 +90,8 @@ The Vol 1 structural re-runs on the new diagnose prompt (opus-5-5, sol, muse-won
 **Kept, author ruling:** `:19–25`, his doctorate, the six hours and the powerlifting. Ch8 has the facts in summary (`may-i-choose.md:93`, `:101`). What this chapter adds is Vee giving them "his voice for the last of it, flat and certain": his discipline, and her fondness and pride in front of her friends (sol's gate praised it).
 
 The existing Left-standing rulings (the summary telling at the shirt, the tree drift, both "for what" lines, the same-speaker tag) are unchanged.
+
+
+## The age estimate (author 2026-12-19)
+
+Vee now holds a **wrong** number from {{Water Wings}} (`water-wings.md:47`): her stats TA, 28 with a couple of years left, makes a finished math PhD about thirty, "Nearly ten years older than her." The ruling above still holds for the **true** number, which first appears at {{Rock}}'s "Twenty-two"; "You're not" now overturns a belief she has held since ch7, and What to Wear's "He must be" rests on it.

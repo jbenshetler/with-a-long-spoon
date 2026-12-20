@@ -81,3 +81,10 @@ reader's reaction, not a ruling. Author to rule; then move the item to Fixed or 
   She'd typed it at the crosswalk" (`may-i-choose.md:7`), then "I'd love to." A cold read of
   ch7 alone cannot see the payoff. Even unrendered it would sit below the level that needs
   rendering. Closes the 2026-11-03 open singleton above.
+
+
+## The coda appraisal and the age seed (author 2026-12-19)
+
+Capture readers (`romantasy`, `sapphic-reader`, deepseek `hetero-man`) heard `:45` as a second pass over Substitution's appraisal (`substitution.md:65`, `:105`). **Cut:** "A regular face, hair cut short by somebody who wasn't trying to sell him anything, and young. Put him in a hoodie and he could have been any boy from the dorms, hauling a laundry bag down to the basement." **Kept:** "He wasn't gorgeous… trying to be fair about it. You'd pass him in the bookstore and not look up." (praised, deepseek `hetero-man`) and the behaviours that attract her. The cut took the age half-rung with it (`meta-condensed-substitution.md:20`, found after the cut), so `:47` now seeds the age reveal directly: the stats TA ("I'm twenty-eight and I've got a couple years left, if that's a data point"), "Thirty, then. Nearly ten years older than her," the lines at the TA's eyes, and "Put Pace in a hoodie and he could have been any boy from the dorms." Vee is twenty-one (`rock.md:131`), hence "Nearly." Workshopped over six rounds; ending option 3 (the reader makes the comparison).
+
+**Ending kept as option 3 (author 2026-12-19).** In the chapter-local re-read, deepseek (`rom-grad-bicurious`) gave the TA's eye lines to Pace ("A man with lines at the corners of his eyes… in a hoodie"); `gemini-helium` read it cleanly ("Pace probably pushing thirty") and sol was silent on it; scores held (sol 9, deepseek 8). Left standing: the juxtaposition, not an explicit "Pace's face hadn't had a line on it." Do not re-flag on a single conflation.

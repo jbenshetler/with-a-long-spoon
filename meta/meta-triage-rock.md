@@ -257,3 +257,8 @@ Plan: Vee's want rendered by arc stage — body-before-mind order kept; remedy o
 Lines with heavy reader praise whose criticism does not rise above NOISE under the lane rules (`tools/friction_check.py`; `reviews/cold-read/SPEC.md:577`; `reviews/capture-panel/SPEC.md` rules 2–3a). Do not cut or reword without a new author ruling. Counts are approximate praise mentions across cold reads and capture gates, as of 2026-11-14.
 
 - **:225 "That much got past her. She kept the rest behind her teeth."** — ~9 praise; complaints: none.
+
+
+## The age estimate (author 2026-12-19)
+
+Vee now holds a **wrong** number from {{Water Wings}} (`water-wings.md:47`): her stats TA, 28 with a couple of years left, makes a finished math PhD about thirty, "Nearly ten years older than her." The ruling above still holds for the **true** number, which first appears at {{Rock}}'s "Twenty-two"; "You're not" now overturns a belief she has held since ch7, and What to Wear's "He must be" rests on it.
