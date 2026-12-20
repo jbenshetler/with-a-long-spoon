@@ -38,5 +38,19 @@ a long while before she can call it anything else."). $0.30; 1 call failed.
 No sentence removed the expectation: an explicit book plus women kissing reads to her as
 f/f sex to come. Ceiling backfired (the kiss read as the start, not the top). Slowburn moved
 the expected timing late without costing buys; one reader read "a long while" as stringing
-her along. Her near-misses in every version are the same and are book content, not copy:
-"they chose her together" as coercion, and Randi as garnish while Pace gets the explicit scenes.
+her along. Her near-misses in every version are the same: "they chose her together" as
+coercion, and Randi as garnish while Pace gets the explicit scenes. The garnish worry is a
+reading of the jacket, not of the book (author 2026-12-20: Randi is fully realized, with a deep
+inner life, and arguably less predatory than Pace; she and Vee do not consummate until Vol 5,
+which the series hinges on, so no Vol 2–4 jacket can meet the expectation; Pace and Randi are
+both punished).
+
+## Draft A: Randi's own want (same day, `panel-20261220-1608`, $0.08)
+
+Replaces "and that everything she confides travels farther than she knows" with "and that
+Randi asks for every detail on the plan's behalf and wants each one for herself." Same design
+as the follow-ups. Sapphic buys 9/10 (control 8/10), bicurious 10/10 (control 10/10); the
+"garnish / for his fantasy" worry in 4/10 near-misses (control 5/10) — no measurable change at
+n=10. Expectation of Randi–Vee sex unchanged (9/9 buyers). Sol read the intended double edge
+("Randi's divided motives making the encounter both genuinely wanted and ethically
+radioactive"); one deepseek declined on "on the plan's behalf" as coercion.
