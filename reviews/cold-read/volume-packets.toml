@@ -16,7 +16,7 @@
 # refresh this inline copy. Stamp before syncing the text and the packet will
 # serve stale copy while reporting "in sync."
 
-blurb_source_sha256 = "c54990ff599359020439f1aac9d1137ff623fa4bce03213a6d535fcca70972f0"
+blurb_source_sha256 = "039ffbeda8f091ae0ccde202d572671a18984bd821cb797c6b34264e354deeb6"
 
 [volumes."1"]
 opening_slug = "the-bench"
@@ -55,7 +55,7 @@ The jacket / blurb page:
 >
 > Warmer and more explicit than the book before it, *A Warm Reception* lets the reader, a step ahead of Vee from the first page, feel every degree of the heat come up.
 >
-> They welcomed her warmly. A warm reception is also what you call walking into fire.
+> She wanted every bit of it. Wanting was never the problem.
 >
 > *Book Two of* With a Long Spoon. *Literary erotica: contemporary, explicit, and psychologically exact.*'''
 

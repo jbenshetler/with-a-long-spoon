@@ -1,0 +1,2980 @@
+[
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 3.0
+  },
+  "why": "A—the last line lands like an ache instead of explaining the title to me, and the messy triangle, female desire, and promised explicitness are absolutely sample-click bait. I want to see whether the book can make that secrecy feel psychologically sharp rather than merely gross.",
+  "nearly_put_off": "Book two without having read the first, plus Randi and Pace sharing Vee’s intimate confidences behind her back could turn coercive fast."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 3.0
+  },
+  "why": "A—the final line lands on desire instead of explaining the title to me, and the charged friendship plus the reader knowing the secret sounds genuinely hot and psychologically messy. I’d sample it first, but I can absolutely see losing a Saturday to this.",
+  "nearly_put_off": "It’s book two, and the lovers secretly choosing Vee together edges uncomfortably close to manipulation dressed up as erotic discovery."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "gpt-5.6-sol",
+  "rep": 2,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 4.0,
+   "v2wanting": 5.0
+  },
+  "why": "B—the final line lands on desire instead of explaining the title to me, and the charged friendship with Randi is honestly what gets the sample click. The secrecy sounds genuinely messy rather than trope-list messy, and “explicit and psychologically exact” is basically bait designed for me.",
+  "nearly_put_off": "Book two, plus the possibility that “they chose her together” turns into coercion dressed up as sexy."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "gpt-5.6-sol",
+  "rep": 3,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 3.0
+  },
+  "why": "A—the secrecy is deliciously alarming, the woman-to-woman charge feels genuinely central, and “Wanting was never the problem” lands much harder than B’s explained fire metaphor. I’d sample first, but “explicit and psychologically exact” plus that messy triangle would probably get my money.",
+  "nearly_put_off": "It’s book two, and Pace and Randi secretly choosing Vee together could turn coercive or make her look painfully oblivious."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "gpt-5.6-sol",
+  "rep": 4,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 5.0,
+   "v2fire": 4.0
+  },
+  "why": "The secret arrangement, creeping intimacy with Randi, and promise of psychologically exact explicitness got me; A’s final line lands on Vee’s desire instead of explaining the title metaphor to me. I’d absolutely sample it despite not reading book one.",
+  "nearly_put_off": "Randi and Pace sharing Vee’s intimate confidences without her knowledge could turn coercive fast, and being dropped into book two makes me hesitate."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 3.0
+  },
+  "why": "The blurbs are the same, and the setup hooks me: a secret couple picked her together, and she tells her best friend everything. I want to watch that heat build. A's last line is about her wanting, which is what I'm here for. B's line explains its own pun, and that feels like a trope trench coat.",
+  "nearly_put_off": "It's book two and I haven't read book one. 'Literary erotica' and 'psychologically exact' also make me wary of sex written as tragedy, and the 'friendship' kissing with Randi might turn out to be decorative."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 3.0,
+   "v2wanting": 4.0
+  },
+  "why": "I'm a sucker for the brunch-table girl-talk that turns into something else, and for the reader knowing more than the heroine. B's closing line puts the wanting first, and that's the part I'd actually read it for. A's pun is a bit cutesy and leans on the trap angle.",
+  "nearly_put_off": "The secret-lovers-manipulating-her setup could turn into coercion played as sexy. \"Literary erotica\" and \"psychologically exact\" also make me worry about sex written as tragedy. Starting on book two doesn't help either."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "claude-sonnet-5-5",
+  "rep": 2,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 3.0,
+   "v2wanting": 4.0
+  },
+  "why": "A heroine who tells her best friend every detail, while the friend and the guy are secretly lovers, is a premise I'll click on. The woman-woman tension feels real rather than staged. I'm going with the \"wanting was never the problem\" ending because it promises heat and a heroine who isn't a doormat. The \"walking into fire\" line reads like a thriller pun.",
+  "nearly_put_off": "The setup is a secret manipulation, which could turn into coercion played as sexy. \"Literary erotica\" and \"psychologically exact\" also make me wary of sex written as tragedy. I'd check the reviews for spice level and the ending before I bought it."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "claude-sonnet-5-5",
+  "rep": 3,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 3.0,
+   "v2wanting": 4.0
+  },
+  "why": "The premise hooks me: a secret threesome setup, a heroine drawn to her friend, and a reader who knows more than she does. The explicit promise doesn't hedge either. B's closing line is about wanting, so it sounds like the book is on her side. A's 'walking into fire' pun reads like a thriller tagline.",
+  "nearly_put_off": "The 'literary erotica, psychologically exact' label made me worry about sex written as tragedy. The secret that Randi and Pace are betraying her could also be coercion dressed up as sexy, and I'd be starting at book two."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "claude-sonnet-5-5",
+  "rep": 4,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 3.0,
+   "v2wanting": 4.0
+  },
+  "why": "The blurb hooks me either way: the dramatic irony, the brunch confessions, and a woman who's 'finally hungry out loud' while two lovers quietly play her. B's closing line is about her wanting, which is what I actually read for. A's 'walking into fire' pun feels like a trope-trailer line.",
+  "nearly_put_off": "It's book two of a series I haven't read, and the setup is a deception, with the confidences being passed along. That could turn into manipulation played as sexy. 'Literary erotica' also makes me wary of sex written as tragedy, though 'explicit' and 'warmer' reassure me."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 4.0,
+   "v2wanting": 5.0
+  },
+  "why": "Literary erotica that's explicit, psychologically exact, and puts her in a triangle she doesn't know she's in—I'm reading for the dread and the wanting, and the 'wanting was never the problem' line is the one that got me. The brunch-table confessions and the goodbye kisses that last longer each time are exactly the charged interiority I want inside a scene.",
+  "nearly_put_off": "The 'literary erotica' label makes me brace for sex written as tragedy or a lecture, and starting on book two of a series I haven't read almost stopped me. Also A and B are the same blurb with a different tagline, which made me double-check I wasn't looking at a listing error."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 3.0
+  },
+  "why": "Same book, different tagline, and A's is the one that sold me: 'Wanting was never the problem' tells me the heat is real and the trouble is the deception, which is exactly the tension I want building for three hundred pages. A woman finally hungry out loud, a man who won't name her, a friend who kisses her goodbye a little longer each time, and the reader a step ahead of all of it — that's a secret I'll read past twenty percent for.",
+  "nearly_put_off": "'Literary erotica' is a phrase that usually means the sex gets punished and everyone suffers beautifully and nobody's actually horny, and it's book two of a series I haven't started — plus Pace's 'believe what I do and I'll say nothing more' is one bad scene away from being miscommunication dressed as mystique. B's 'walking into fire' tagline read more like a thriller sell, which made me trust it less."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 2,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 4.0,
+   "v2wanting": 5.0
+  },
+  "why": "Both are the same book, and the setup is exactly my catnip — a woman hungry out loud, a woman she calls a friend, a triple that's actually real and about to cost something — but B's closing line is the one that got me, because wanting and doing it anyway is the whole thing. A's 'walking into fire' pun is a little too pleased with itself for a book I'm already trusting with this much.",
+  "nearly_put_off": "Book two in a series I haven't read, and 'literary erotica' usually means sex written as a symptom — plus 'a step ahead of Vee from the first page' could be dramatic irony stretched until I'm skimming to get her caught up. 'Explicit, and psychologically exact' is what kept me in the sample."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 3,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2fire",
+  "buy_position": 0,
+  "likelihood": {
+   "v2fire": 4.0,
+   "v2wanting": 3.0
+  },
+  "why": "The tagline about walking into fire promises dread and a payoff, and a real queered triangle where the F/F isn't a decorative phase is exactly the thing I'd pretend not to click on and then click on anyway. B's tagline sounds like generic romance-blurb copy; A's sounds like someone knows what the book is doing.",
+  "nearly_put_off": "The word 'literary' in front of erotica, plus 'psychologically exact' — sounds like a book that might be more theory than heat, and I've been burned by elegant suffering with no wanting in it. Also it's book two and I'm worried the 'everything she confides' suspense gets stretched thin."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 4,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 3.0
+  },
+  "why": "It's the same book twice, so it comes down to the tagline: 'wanting was never the problem' tells me the deception is going to be handled with her desire intact, not just a gotcha. A widowed-body-into-courage, mathematician, brunch-table confessions, two women who matter — that's a premise I'd actually click, and 'explicit and psychologically exact' is the exact pair of words that gets me anyway.",
+  "nearly_put_off": "The twist is that Randi and Pace picked her together and she doesn't know — that's inches from gaslighting dressed up as heat, and if Vee reads as managed instead of choosing, I'm out at twenty percent. Also Book Two of a series I haven't started, and 'literary' is a word that's burned me before."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "gemini-helium",
+  "rep": 0,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 3.0,
+   "v2wanting": 4.0
+  },
+  "why": "The premise—a woman falling for a guy and unknowingly confiding everything to his lover who's secretly into her too—hits every single button I pretend to be over, and B's closing line promises unapologetic desire instead of a cautionary tale.",
+  "nearly_put_off": "It's book two of a series I haven't read, and the 'literary erotica' label plus the secret setup made me worry it's going to be tragedy-porn with a messy, punishing ending—especially in A with that 'walking into fire' line."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "gemini-helium",
+  "rep": 1,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 3.0,
+   "v2wanting": 4.0
+  },
+  "why": "The setup already has me by the throat—courtly man in the woods, slow-burn tension with the best friend, explicit heat, and a mess I actually didn't see coming from a trope list—and B's closing line seals it by sounding sharp and unapologetically horny instead of explaining its own title pun like A does.",
+  "nearly_put_off": "Jumping in at Book Two without reading the first, plus the 'they chose her together' twist risking a doormat heroine or a literary-fiction ending that punishes her for wanting it."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "gemini-helium",
+  "rep": 2,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 3.0,
+   "v2wanting": 4.0
+  },
+  "why": "That closing line in B completely sells it—it promises a heroine with actual appetite instead of a doormat walking into a tragedy, and the blurb hits that exact sweet spot of explicit heat, real tension between two women, and a premise I haven't read a hundred times already. A's tagline explains the pun a little too hard and made it sound more like a cautionary tale than something I'd stay up until 2 a.m. reading.",
+  "nearly_put_off": "Starting at Book Two without having read the first, plus the slight anxiety that two lovers secretly picking her could slide into ugly betrayal or a miserable ending instead of the messy-but-satisfying payoff I actually want."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "gemini-helium",
+  "rep": 3,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 3.0,
+   "v2wanting": 4.0
+  },
+  "why": "A mathematician in the woods, explicit heat, and those brunch-table kisses with Randi—this hits every nerve I didn't know I was looking for, and it actually sounds like the book knows what it's doing. I went with B because 'wanting was never the problem' promises she's hungry and complicit, whereas A's walking-into-fire line reads a little too much like a tragic trap.",
+  "nearly_put_off": "It's Book Two of a series I haven't started, and the whole 'they chose her together and share her secrets' setup could easily veer into creepy or depressing literary-bait territory if the ending turns bleak."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "gemini-helium",
+  "rep": 4,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 3.0,
+   "v2wanting": 4.0
+  },
+  "why": "A mathematician in the woods, lingering goodbye kisses with his secret lover who feeds Vee's hunger right back to her, and actual explicit heat—finally something that isn't the same five tropes in a trench coat. B's last line gives Vee way more agency than A's 'walking into fire' pun, which makes me believe she's hungry and complicit instead of just getting played.",
+  "nearly_put_off": "Jumping in at Book Two, and the nagging fear that 'literary erotica' plus the betrayal setup means a bleak, messy ending where Vee gets burned instead of getting a payoff."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "ergo-1.0",
+  "rep": 0,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 3.0
+  },
+  "why": "A’s last line has bite: Vee’s appetite is real, and that still doesn’t make the deception harmless. B’s “walking into fire” turns it into a familiar ominous-trap pitch and makes me expect the sex to end in punishment.",
+  "nearly_put_off": "The couple secretly choosing her could easily become coercion in literary packaging, and I’d rather not start with book two."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "ergo-1.0",
+  "rep": 1,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 3.0
+  },
+  "why": "A trusts Vee’s appetite; B keeps elbowing me to make sure I’ve noticed the fire. The secrecy, explicitness, and Randi extracting all those confessions across a brunch table are catnip—A just sounds less interested in punishing Vee for wanting it.",
+  "nearly_put_off": "Book two, and “they chose her together” is one bad scene away from coercion in a nice shirt; if Randi is decorative bi garnish or the ending is elegant misery, I’m out."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "ergo-1.0",
+  "rep": 2,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 2.0
+  },
+  "why": "A keeps Vee's appetite at the center and makes the mess sound psychological rather than simply predatory. B's “walking into fire” warning is more generic, and makes me expect elegant suffering where I was hoping for heat.",
+  "nearly_put_off": "The couple secretly choosing her and passing around her confessions sounds like coercion in good tailoring, and starting with book two is annoying."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "ergo-1.0",
+  "rep": 3,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 3.0,
+   "v2wanting": 4.0
+  },
+  "why": "B's last line is the hook: Vee can want every bit of it and still be betrayed, while A makes it sound like the book might punish her for being hungry. The reader-ahead setup promises heat with dread, and Randi is the part I'd actually read for.",
+  "nearly_put_off": "The 'they chose her together' secrecy could turn into coercion dressed up as sophistication, and there's no promise this works without book one."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "ergo-1.0",
+  "rep": 4,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 2.0,
+   "v2wanting": 4.0
+  },
+  "why": "“Hungry out loud” is a hell of a line, and the Randi/Vee tension is what I’d keep reading for. B makes Vee sound like she has an appetite and some agency, not just like a lamb being led toward two hot people and a lesson.",
+  "nearly_put_off": "The couple secretly choosing her and swapping her confidences is one lazy chapter away from coercion dressed up as sophistication; starting with book two doesn’t help."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 4.0,
+   "v2wanting": 5.0
+  },
+  "why": "B gets my click: the secrecy is genuinely messy, the heat sounds tied to character, and “Wanting was never the problem” lands harder than the fire wordplay. I want to know what she does when she realizes they chose her together.",
+  "nearly_put_off": "Book two without having read book one, plus the risk that sharing her intimate confidences without consent gets dressed up as romantic."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 3.0
+  },
+  "why": "A gets my click because “Wanting was never the problem” promises a sexually hungry heroine without shaming her, and the secrecy sounds genuinely volatile rather than like a manufactured third-act breakup. B’s walking-into-fire line is a little too pleased with its own blurb copy.",
+  "nearly_put_off": "Starting with book two, plus Pace and Randi secretly choosing Vee together and sharing her intimate confidences without her knowledge—it could be psychologically hot, or an enormous consent problem sold as sophistication."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "gpt-5.6-sol",
+  "rep": 2,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 3.0,
+   "v2wanting": 4.0
+  },
+  "why": "B gets my sample because “She wanted every bit of it” lands on desire instead of explaining the title to me. The secrecy is genuinely messy, and “explicit and psychologically exact” promises sex that actually changes the people in it.",
+  "nearly_put_off": "They chose her together without her knowledge veers dangerously close to consent violations sold as erotic, and this being book two makes me worry I’ll be missing too much."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "gpt-5.6-sol",
+  "rep": 3,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 3.0,
+   "v2wanting": 4.0
+  },
+  "why": "B gets my click because “Wanting was never the problem” promises desire without shaming her, and the voice sounds sharp enough that the sex might actually reveal character. A’s walking-into-fire line feels a little too pleased with itself.",
+  "nearly_put_off": "Starting with book two, plus Pace and Randi secretly sharing Vee’s confidences could become a consent violation dressed up as erotic sophistication."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "gpt-5.6-sol",
+  "rep": 4,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 3.0
+  },
+  "why": "A gets my click because “Wanting was never the problem” promises female desire without punishment, and the secrecy sounds genuinely messy rather than tropey. The fire line in B feels too pleased with itself and makes the same setup sound more ominous than erotic.",
+  "nearly_put_off": "Book two without having read the first, plus the consent implications of two lovers secretly choosing her and sharing everything she confides."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 3.0,
+   "v2fire": 3.0
+  },
+  "why": "The blurb is mostly the same, and I like it. The reader is a step ahead of Vee, and the setup is a secret three-way betrayal with real stakes, which is the kind of psychological tension I'll actually sample. The closing lines are the only difference, and A's 'Wanting was never the problem' lands better for me. It's about desire without shame, which is what I want. B's 'walking into fire' pun feels a little cutesy and telegraphs the plot.",
+  "nearly_put_off": "The 'literary erotica' label and 'psychologically exact' could mean a lot of rumination and not much happening. I also don't like that Vee is being manipulated and has no idea. It could read as cheating or consent-murky, and it's book two, so I'd be coming in cold."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2fire",
+  "buy_position": 0,
+  "likelihood": {
+   "v2fire": 3.0,
+   "v2wanting": 3.0
+  },
+  "why": "Honestly it's the same blurb, and the setup hooks me: a heroine who's finally hungry out loud, a secret triangle, and explicit heat that's said to build. The 'walking into fire' closer has a bit more bite than B's tidy line, so I'd sample A, though I'd want the voice to prove itself by 10%.",
+  "nearly_put_off": "The 'literary erotica, psychologically exact' label could mean a lot of rumination and not much happening. The Randi and Vee kisses might also pull focus from the man. I'd bail if the first page was chilly and the sex was cutaway."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "claude-sonnet-5-5",
+  "rep": 2,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2fire",
+  "buy_position": 1,
+  "likelihood": {
+   "v2wanting": 3.0,
+   "v2fire": 4.0
+  },
+  "why": "The premise is catnip: explicit, a heroine whose desire is treasured, and a friend-with-secret-lover triangle where I'm a step ahead of her. B's closing line, 'a warm reception is also what you call walking into fire,' has bite and promises a voice, while A's 'wanting was never the problem' feels more like a tagline.",
+  "nearly_put_off": "Being the second book in a series I haven't read, plus the 'literary erotica' label. I worry it will be chilly and psychological with less heat than promised. The setup also reads as manipulative: Vee is being deceived and her confidences passed along, which could tip into consent-violation territory."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "claude-sonnet-5-5",
+  "rep": 3,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2fire",
+  "buy_position": 1,
+  "likelihood": {
+   "v2wanting": 3.0,
+   "v2fire": 4.0
+  },
+  "why": "The premise is the hook: a heroine confiding every explicit detail to a brunch friend who's secretly her lover's partner, with the reader a step ahead. That's real erotic tension, not just tropes. B's closing line, 'a warm reception is also what you call walking into fire,' has more bite than A's flat 'wanting was never the problem.'",
+  "nearly_put_off": "The 'literary erotica' label made me worry about chilly, over-thought prose where nothing happens. The betrayal and manipulation setup also risks reading as desire treated as damage, and I'd check the sample for heat before the 25% mark."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "claude-sonnet-5-5",
+  "rep": 4,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2fire",
+  "buy_position": 1,
+  "likelihood": {
+   "v2wanting": 3.0,
+   "v2fire": 4.0
+  },
+  "why": "Explicit literary erotica with a dramatic-irony setup (she's being shared and doesn't know) has real erotic tension, and the 'walking into fire' line has more bite than A's gauzy closer. I'm wary of the 'psychologically exact' pitch, but the premise is good enough for a sample.",
+  "nearly_put_off": "The lit-erotica label and Vee's possible passivity made me worry it'd be all rumination and chilly prestige. The manipulation also has to be written with real heat, not just clinical dread, and it's a book two I haven't read the start of."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 3.0,
+   "v2wanting": 4.0
+  },
+  "why": "It's the same book twice, but B's tagline is the one that sells it — wanting as the whole point, no shame, no lesson. 'Psychologically exact' and 'explicit' both reading like they mean it, and the brunch-table confession setup has a real sharpened edge to it instead of insta-lust dressed up as love.",
+  "nearly_put_off": "Two lovers secretly choosing her together and her confiding everything to one of them is the kind of premise that lives or dies on the voice — played flat it's just a drawn-out misunderstanding with a sex scene. Also it's book two, and 'literary erotica' can mean gorgeous sentences and three hot scenes stretched over four hundred pages."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 3.0
+  },
+  "why": "Same book, but A's closer is the one I want: 'Wanting was never the problem' tells me nobody's going to get shamed for being hungry, and Pace seeing her hidden body as something to treasure is the exact fantasy that gets my click. B's closing line is a pun on the title, which reads like cutesy copy and makes me trust it a half degree less.",
+  "nearly_put_off": "The couple chose her together and everything she confides travels farther than she knows — that's Vee being managed by two people who are sleeping together, and I'm not sure I'm getting the male-female heat I actually buy for, or a heroine with full agency instead of a project. Plus it's book two of a series I haven't started, so I'd sample first, not one-click."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 2,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 4.0,
+   "v2wanting": 5.0
+  },
+  "why": "This promises explicit, female-centered, psychologically exact sex where desire reveals character, and 'you're just finally hungry out loud' is exactly the shame-and-appetite beat that makes it hotter. B's 'wanting was never the problem' lands sharper than A's fire line, so B gets the buy.",
+  "nearly_put_off": "It's book two, and Vee not knowing Randi and Pace are lovers could tip into manufactured betrayal or consent games—but the explicit, character-driven promise would still get my sample and likely my money."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 3,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 3.0,
+   "v2fire": 2.0
+  },
+  "why": "Same blurb, but A's closing line promises the heroine's wanting isn't the thing that gets punished, which is the one thing that'll get me past the setup. Explicit, psychologically exact, and sold as 'not really a romance, but very sexy' — that's exactly what earns a sample from me.",
+  "nearly_put_off": "The secret-lovers con where everyone's a step ahead of Vee — deception I'd usually DNF on unless the voice is genuinely good, and 'literary erotica' can mean a lot of thinking and not much happening. Plus the Randi business could easily pull heat off the man I'm actually buying for. B's 'walking into fire' pun on the title is exactly the cutesy copy that makes me close the tab."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 4,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 3.0,
+   "v2fire": 2.0
+  },
+  "why": "Same blurb twice, so it comes down to the last line, and A's is the one that sounds like a person wrote it instead of a marketing department. 'Explicit and psychologically exact' is the language that gets my sample click, and a heroine being slowly starved of a straight answer while getting everything else is a real erotics of wanting — provided the voice holds up on page one.",
+  "nearly_put_off": "The two of them chose her together and she doesn't know it — that's two people managing her, and it can read as betrayal dressed up as heat. Also the goodbyes and brunches between Vee and Randi are where the intimacy lives in this blurb, which makes me wonder if the male-female charge I'm actually buying for is the smaller share. B's title-pun closer felt like cutesy copy and I bounced off it."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "gemini-helium",
+  "rep": 0,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 3.0,
+   "v2wanting": 4.0
+  },
+  "why": "B's closing line hits way harder—it promises a heroine who isn't shamed for her appetite, and honestly the premise of a courtly, exact mathematician in the woods plus 'explicit and psychologically exact' has me curious enough to grab a sample even without reading book one. A's pun on 'warm reception' sounds a little too clever and makes it feel like a chilly trap-thriller instead of hot erotica.",
+  "nearly_put_off": "Starting on book two of a series, the fact that her 'friend' is feeding her private confessions to Pace behind her back (borderline trust/consent mess), and wondering if the woman-woman angle will pull focus from Pace."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "gemini-helium",
+  "rep": 1,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v2wanting": 3.0,
+   "v2fire": 2.0
+  },
+  "why": "I'm not blind-buying Book Two of a series, especially when the whole hook is the hero and the best friend secretly trading her confidences behind her back, though A's last line ('Wanting was never the problem') actually made me curious enough to want a sample—unlike B's clunky 'walking into fire' pun, which just smells like getting punished for wanting.",
+  "nearly_put_off": "It's Book Two, the deception between Pace and Randi skates right up against a consent problem, and the 'literary erotica' tag makes me worry it's chilly prestige fiction in disguise—plus Randi pulling focus away from the man."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "gemini-helium",
+  "rep": 2,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 2.0
+  },
+  "why": "The premise is way sharper and weirder than the usual KU template, and \"Wanting was never the problem\" hits the exact note I want—explicit, unapologetic appetite instead of B's clunky \"walking into fire\" cliché that makes it sound like she's going to get punished for wanting it.",
+  "nearly_put_off": "Jumping in at Book Two without reading the first, plus the slight betrayal/manipulation vibe of Pace and Randi secretly being lovers and sharing what she tells them—and I'm a little wary of the \"literary erotica\" label meaning it gets chilly or pulls focus too far from the man."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "gemini-helium",
+  "rep": 3,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 3.0,
+   "v2wanting": 4.0
+  },
+  "why": "B's line—'Wanting was never the problem'—is so much sharper than A's cliché 'walking into fire,' and it promises a book that actually owns female desire instead of punishing her for it. A courtly, exact mathematician in 'explicit, psychologically exact' literary erotica is a welcome break from interchangeable tattooed hockey players.",
+  "nearly_put_off": "Jumping in at book two, plus the secret-conspiracy setup where they 'chose her together' and share her confessions—if that tips into cruel manipulation or consent-violation territory, I'm out by 30%."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "gemini-helium",
+  "rep": 4,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 3.0
+  },
+  "why": "Finally a blurb that sounds like it's about actual adults instead of a trope checklist, and 'Wanting was never the problem' nails exactly what I want to read—explicit and unapologetic. B's tagline explaining the title pun feels clunky and a little too 'she's about to get punished for wanting this.'",
+  "nearly_put_off": "Jumping into Book Two cold, the 'literary erotica' label making me brace for chilly prose, and the whole 'they chose her together and share her secrets' setup flirting a little too close to manipulation sold as hot."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "ergo-1.0",
+  "rep": 0,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 2.0
+  },
+  "why": "A treats Vee's appetite as information, not a character flaw, and the Randi material sounds like it could be genuinely hot rather than decorative. B turns the same pitch into a warning about incoming damage, which makes me less eager to spend an evening there.",
+  "nearly_put_off": "The secret-couple manipulation is a huge consent red flag; “she wanted it” had better not become the book's excuse for it. Starting at book two didn't help either."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "ergo-1.0",
+  "rep": 1,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 2.0,
+   "v2wanting": 4.0
+  },
+  "why": "B. That last line promises hunger without shame; A's “walking into fire” framing makes the same setup sound like a bleak gotcha instead of psychologically messy, female-centered erotica.",
+  "nearly_put_off": "Pace and Randi secretly choosing her and sharing her confidences could curdle into a consent violation, and starting with book two sight unseen isn't my usual move."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "ergo-1.0",
+  "rep": 2,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 2.0,
+   "v2wanting": 4.0
+  },
+  "why": "B sells Vee’s hunger as hers, not as some sin the plot has to punish, and the secrecy could give the explicit stuff real psychological tension. A makes the same setup sound more like watching a woman get emotionally burned.",
+  "nearly_put_off": "Pace and Randi secretly choosing her and sharing her confidences could easily turn into cheating or a consent violation dressed up as spice."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "ergo-1.0",
+  "rep": 3,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 2.0
+  },
+  "why": "A sells what I actually want: explicit heat, a woman whose appetite isn't treated as a flaw, and enough psychological mess to keep it from feeling generic. B makes the same book sound like a chilly cautionary tale about a woman getting burned for wanting too much, which is not the reading mood I'm shopping for.",
+  "nearly_put_off": "Pace and Randi secretly choosing Vee and passing around her confidences could become manipulation sold as titillation. If the sample doesn't treat that deception as a real violation with consequences, I'm out."
+ },
+ {
+  "persona": "rom-grad-straight",
+  "model": "ergo-1.0",
+  "rep": 4,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 2.0
+  },
+  "why": "A centers Vee’s appetite without immediately framing it as her downfall, and the copy promises explicit heat with some psychological bite. B’s “walking into fire” makes it sound like she’s about to be punished for wanting too much.",
+  "nearly_put_off": "Randi and Pace secretly choosing Vee together could turn into a consent violation sold as titillation; jumping into book two without the first one also gives me pause."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2fire",
+  "buy_position": 0,
+  "likelihood": {
+   "v2fire": 5.0,
+   "v2wanting": 4.0
+  },
+  "why": "I’d buy A: Vee being treasured into hunger, then unknowingly chosen by two lovers, has exactly the obsession, transgression, and emotional danger I want. The walking-into-fire line promises that all this wanting will actually cost them something.",
+  "nearly_put_off": "Starting with book two, plus the risk that Pace and Randi’s secret arrangement turns Vee’s consent into a technicality."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 4.0,
+   "v2wanting": 5.0
+  },
+  "why": "Vee being treasured in the body she hid, then discovering she can be hungry out loud, is exactly my weakness. B seals it with the thing I need to trust before following them into that deception: she wanted it, even if she doesn't yet know the whole shape of it.",
+  "nearly_put_off": "Starting with book two, and the fact that Randi passes on Vee's intimate confidences without her knowledge."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gpt-5.6-sol",
+  "rep": 2,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 5.0,
+   "v2fire": 4.0
+  },
+  "why": "A lands exactly where I need it to: her hunger is real and hers, even while the secret arrangement makes the whole thing dangerous and charged. B’s fire line is clever, but it nudges the promise closer to harm; A makes me want to see what her wanting costs.",
+  "nearly_put_off": "Starting with book two, and the possibility that Pace and Randi’s deception will make Vee’s consent feel retroactively stolen."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gpt-5.6-sol",
+  "rep": 3,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 5.0,
+   "v2fire": 4.0
+  },
+  "why": "A seals it with her wanting: the secrecy is dangerous, but her desire still belongs to her, and the whole setup feels intensely focused on an ordinary woman becoming extraordinary to three people. B’s walking-into-fire line tilts the same irresistible premise a little too hard toward threat.",
+  "nearly_put_off": "It’s book two, and the secret arrangement could become unforgivably manipulative if her eventual choice isn’t allowed to matter."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gpt-5.6-sol",
+  "rep": 4,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 5.0,
+   "v2fire": 4.0
+  },
+  "why": "A gets me with the hidden body becoming treasured, the hunger she owns, and the charged betrayal of being chosen by two people before she knows it. That final line tells me the book understands the difference between transgression and coercion without draining the danger out of it.",
+  "nearly_put_off": "Starting with book two, plus the possibility that Pace and Randi's secret turns Vee's consent into a technicality."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 3.0,
+   "v2wanting": 3.0
+  },
+  "why": "The blurbs are identical except for the last line, so it's a coin flip. I'll take B because 'Wanting was never the problem' sounds like her desire is hers, which is what I look for. Pace seeing her, the body she hid becoming the thing he treasures, and the secret setup all pull me in. The 'she's being watched and shared' angle is gray in a way I'll follow.",
+  "nearly_put_off": "The 'literary erotica... psychologically exact' tagline and the 'lets the reader feel every degree of the heat' line read a bit precious and clinical. I also hesitated over the betrayal, with Randi and Pace running her together, because I'd need her desire to stay hers and not become something done to her."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2fire",
+  "buy_position": 0,
+  "likelihood": {
+   "v2fire": 3.0,
+   "v2wanting": 3.0
+  },
+  "why": "A gives me a world bigger than hers, a man who sees her, and the hint that there's a trap in it. That's the pull I came for, though the secret-sharing triangle makes it gray. The two descriptions are identical except for the last line. 'A warm reception is also what you call walking into fire' has more heat and menace than B's flatter tagline, so I'd click A.",
+  "nearly_put_off": "The betrayal setup: Randi and Pace chose her together and pass along what she confides. That could slide into cruelty as the point. The ad's 'what it has begun to cost' and 'how real it has become' suggest feeling underneath, so I'd give it a chance. The slightly clinical 'psychologically exact' tagline also cooled me a little."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "claude-sonnet-5-5",
+  "rep": 2,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v2fire": 2.0,
+   "v2wanting": 2.0
+  },
+  "why": "The ordinary woman seen as extraordinary, the house in the woods and the courtly man who treasures her body all pull at me. But the secret is that her friend and her lover chose her together and are passing along what she confides. That reads like being managed, not wanted. The blurb is also so polished and 'psychologically exact' that it feels like a lit-fic pamphlet and not a swept-away read, and I'd be jumping in at book two. If I did buy, B's closing line ('Wanting was never the problem') is the one that speaks to me.",
+  "nearly_put_off": "The betrayal setup, where she's being steered and her private confessions are shared without her knowing, plus the cool, literary tone. I'm also not sure whether the heat is for her or for the reader watching her get played."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "claude-sonnet-5-5",
+  "rep": 3,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2fire",
+  "buy_position": 1,
+  "likelihood": {
+   "v2wanting": 3.0,
+   "v2fire": 3.0
+  },
+  "why": "The premise hooks me: an overlooked woman whose body is treasured by a man who sees her, with a secret she can't see. The 'walking into fire' closer gives it more dread and pull than A's softer, defensive line.",
+  "nearly_put_off": "Her best friend and her lover chose her together and pass along everything she confides. That could be contempt for her rather than want for her. I'd need the cost to all three to be real, and I'd want to know the book isn't asking me to admire the deception."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "claude-sonnet-5-5",
+  "rep": 4,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 2.0,
+   "v2wanting": 3.0
+  },
+  "why": "The blurb is the same either way, and I like the setup: a woman who's been seen for the first time, a house in the woods, a man who won't name it, and the heat building. The closing line is the only difference. 'Wanting was never the problem' goes straight to the hunger and promises she owns her desire. 'A warm reception is also what you call walking into fire' reads like a warning and a wink, and it makes me worry she's being set up.",
+  "nearly_put_off": "Randi and Pace chose her together and pass along everything she confides. That's close to being managed and watched, so I'd want her desire to stay her own. The 'literary, psychologically exact' label also sounds a bit careful."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2fire",
+  "buy_position": 0,
+  "likelihood": {
+   "v2fire": 4.0,
+   "v2wanting": 3.0
+  },
+  "why": "Her wanting is explicitly hers, the secrecy and the wrongness have real stakes and a cost, and the walking-into-fire tagline promises the sweep I'm after instead of soothing me. The B version's 'wanting was never the problem' reads like it's reassuring me before I've even opened it.",
+  "nearly_put_off": "The three-of-them setup where everything she confides travels back to Pace could tip into managed-and-deceived rather than wanted, and I'm jumping in at book two with the whole Randi arrangement already in motion."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 5.0,
+   "v2fire": 4.0
+  },
+  "why": "This is the thing I keep hunting for: a woman who thinks she's ordinary, wanted all the way, and the step further is hers. The secret between Randi and Pace is exactly the gray I'll follow, and \"she wanted every bit of it, wanting was never the problem\" tells me her desire is hers, which is the line I won't cross.",
+  "nearly_put_off": "The \"literary erotica, psychologically exact\" tag made me brace for something careful and admiring of itself, and I'm coming in at book two. But the pull is in there, so I'd risk it."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 2,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 3.0
+  },
+  "why": "It's the same book either way, so it comes down to which tagline sells it to me — 'wanting was never the problem' tells me her hunger is the engine and the cost lives in the secrecy, not in her being punished for wanting. B's 'walking into fire' leans toward danger-as-heat, and that's the thing I left the mafia books over.",
+  "nearly_put_off": "The setup has her kept in the dark while Pace and Randi are lovers running a plan on her, and everything she confides 'travels farther than she knows' — if the book makes her a fool instead of making all three pay for it, I'm out. The blurb saying it costs all three is the only thing holding me in."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 3,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 4.0,
+   "v2wanting": 4.0
+  },
+  "why": "The hidden throuple, the betrayal she can't see, and the line that her body is finally treasured and every step further is hers: that's the pull I'm chasing, and B's tagline ('she wanted every bit of it') tells me her wanting is her own, not something done to her.",
+  "nearly_put_off": "The brunch-table girl-talk set-up read dangerously close to a slow burn, and the same description printed twice made me suspicious, but 'psychologically exact' and 'what it has begun to cost' kept my thumb hovering over buy."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 4,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 3.0
+  },
+  "why": "It's the setup I'm always hunting: a woman who thinks she's ordinary discovering she's the thing two people chose, with secrets and steering I'm happy to follow as long as her wanting is real—and 'every step further is hers,' 'She wanted every bit of it,' tells me it is. The prose feels exact rather than tiptoeing, which is what I want when the heat is this explicit.",
+  "nearly_put_off": "The 'what it has begun to cost' and being a step ahead of Vee—I need the reveal to make her a woman finding out what she wants, not a fool being managed. If the other two are steering her somewhere she wouldn't choose, I'm gone. B's 'walking into fire' tagline is what made me pick A—it noses toward the danger-as-the-point stuff I left behind."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gemini-helium",
+  "rep": 0,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 3.0,
+   "v2wanting": 4.0
+  },
+  "why": "The setup already has me—an ordinary woman with a body she used to hide, pulled into something secret and charged where she's chosen and finally allowed to be hungry out loud. B's closing line seals it because it puts her wanting right at the center, while A's pun about walking into fire feels a little too clever and makes me worry it's tilting toward a cruel trap instead of real obsession.",
+  "nearly_put_off": "Jumping in at book two without reading the first one, and 'literary erotica... psychologically exact' sounds a hair cool when I want to be swept up."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gemini-helium",
+  "rep": 1,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 3.0
+  },
+  "why": "An overlooked woman becoming someone two people are completely obsessed with, secrets and steering and all, is right in my wheelhouse—and A's closing line nails it by keeping her hunger front and center instead of making her sound like she's just walking into a trap.",
+  "nearly_put_off": "The 'chose her together' setup gave me a flicker of worry that they're laughing behind her back or treating her like a toy, plus the fact that it's Book Two makes me hesitate to jump in without starting at Book One."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gemini-helium",
+  "rep": 2,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 3.0
+  },
+  "why": "A's closing line—\"She wanted every bit of it. Wanting was never the problem\"—hits the exact nerve I read for: gray, tangled secrets where her desire is completely hers and there's real heat and cost to it. B's pun on walking into fire tilts it a little too close to a trap where she gets burned by them, which makes me wary.",
+  "nearly_put_off": "It's book two of a series I haven't started yet, and \"literary erotica\" sometimes makes me worry it'll be cool and distant instead of sweeping me away."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gemini-helium",
+  "rep": 3,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 3.0
+  },
+  "why": "That ordinary-woman-treasured pull plus the secret triangulation between Pace and Randi has me hooked, especially since it sounds like it got way too real for them to be cruel about it. A's closing line—'She wanted every bit of it. Wanting was never the problem.'—seals it for me, where B's 'walking into fire' feels a little more like a trap.",
+  "nearly_put_off": "The setup of two lovers steering her and sharing what she tells them in confidence skirts close to contempt, and 'literary erotica' always makes me worry a book will be cool and clinical instead of sweeping me away."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gemini-helium",
+  "rep": 4,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 3.0,
+   "v2wanting": 4.0
+  },
+  "why": "They're identical right up to the punchline, and B nails the exact feeling I chase—that unapologetic, aching hunger where her desire is totally hers even when the situation is messy and secret—whereas A trades that gut-punch for a cute pun on the title. The setup has me hooked either way: an overlooked woman finally treasured in private, pulled into something bigger and secretly orchestrated that turns real for all three of them.",
+  "nearly_put_off": "It's book two in a series I haven't started, and 'every step further is hers' paired with 'psychologically exact' makes me wonder for a second if it's going to be a little too careful or heady instead of sweeping."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "ergo-1.0",
+  "rep": 0,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 3.0
+  },
+  "why": "A’s last line sells me: Vee’s hunger stays hers, and the secrecy sounds like it will cost all three of them something instead of making her the butt of the joke. B’s “walking into fire” makes the same setup feel more like a trap, which is where I start backing away.",
+  "nearly_put_off": "Pace and Randi choosing her behind her back and sharing what she confides could curdle into humiliation or contempt; I’d need her desire—and her ability to say no—to stay real."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "ergo-1.0",
+  "rep": 1,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 3.0
+  },
+  "why": "A keeps Vee’s hunger and being truly seen at the center, while the secret triangle promises obsession, transgression, and real emotional cost. B’s “walking into fire” makes me brace for a cruel trap or for Vee being punished for wanting it, which is where I start backing out.",
+  "nearly_put_off": "Randi and Pace choosing her together and sharing her confidences is serious manipulation, not just a sexy secret; if the book winks at that instead of making them reckon with it, I’m out."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "ergo-1.0",
+  "rep": 2,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 2.0
+  },
+  "why": "A makes her hunger the live wire: she is being seen, she wants it, and the secrecy has an emotional cost. B's walking-into-fire line makes me brace for cruelty or punishment, where I start backing out.",
+  "nearly_put_off": "Pace and Randi secretly choosing her and trading her confidences is a nasty breach; if the book uses her desire to excuse that, I'm done."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "ergo-1.0",
+  "rep": 3,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 2.0
+  },
+  "why": "A sells Vee’s hunger, the intensity of being seen, and a secret intimacy that could turn genuinely consuming. I’ll follow the manipulation if her wanting stays hers and the fallout costs all three of them something; B sounds more interested in watching her get burned.",
+  "nearly_put_off": "Randi and Pace secretly choosing her and sharing her confidences could curdle into humiliation or cruelty, and starting with book two without the earlier relationship groundwork gives me pause."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "ergo-1.0",
+  "rep": 4,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 3.0
+  },
+  "why": "A keeps Vee’s hunger and choice at the center: she’s being opened up, not merely hunted. B’s “walking into fire” makes me brace for the couple to get their heat from burning her.",
+  "nearly_put_off": "Pace and Randi secretly choosing her and sharing her confidences; if that turns into contempt for Vee instead of a real, costly entanglement, I’m out."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v2wanting": 2.0,
+   "v2fire": 1.0
+  },
+  "why": "The writing has heat, but a secret couple choosing her together means sharing and likely a triad, which is absolutely not what I buy romance for—especially starting at book two. A tempts me more because “hungry out loud” lands; B’s explanation of the title feels painfully try-hard.",
+  "nearly_put_off": "“Literary erotica” and “psychologically exact” sound like promises of pages of tasteful rumination between the scenes."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 3.0,
+   "v2fire": 2.0
+  },
+  "why": "A’s last line actually lands: shame, appetite, and self-deception are catnip. B explains its title twice like it’s terribly pleased with the metaphor.",
+  "nearly_put_off": "Book Two without Book One, plus the secret couple choosing her together could turn into sharing bait instead of the obsessive devotion I want."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "gpt-5.6-sol",
+  "rep": 2,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v2wanting": 1.0,
+   "v2fire": 1.0
+  },
+  "why": "They secretly chose her together and pass her intimate confessions around? That’s sharing plus manipulation dressed up as psychologically exact literary erotica, and I already feel more studied than seduced. Neither closing line can rescue it.",
+  "nearly_put_off": "Book two without book one, the coy relationship label, and the promise that the reader stays ahead of Vee—but the concealed triad is what actually killed it."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "gpt-5.6-sol",
+  "rep": 3,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v2wanting": 1.0,
+   "v2fire": 1.0
+  },
+  "why": "The secret couple choosing her together screams sharing and manipulation without the exclusive fixation I came for. Add “literary erotica” and book two without book one, and I’m expecting elegant rumination where I wanted obsession.",
+  "nearly_put_off": "Everything involving Randi; this feels like a poly setup disguised as friendship, which is a hard no."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "gpt-5.6-sol",
+  "rep": 4,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v2wanting": 2.0,
+   "v2fire": 1.0
+  },
+  "why": "The secrecy and psychological mess have teeth, but this is clearly building toward sharing, which is a hard no for me—especially in book two of a series I haven't started. A's closing line is much sharper; B explains its own title like I couldn't manage the metaphor.",
+  "nearly_put_off": "The established Randi/Pace relationship choosing Vee together didn't nearly put me off; it finished the job."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v2fire": 2.0,
+   "v2wanting": 1.0
+  },
+  "why": "The voice is good and the 'walking into fire' line made me look twice. But it's book two, it's 'literary erotica' rather than dark romance, and the hero is secretly sleeping with the best friend. That's sharing and cheating, and the heroine gets played and humiliated, which are my hard limits. The girl-on-girl part also reads like a bait-and-switch for a book I'd want to be about one man's fixation on her.",
+  "nearly_put_off": "The hero is lovers with Randi and they picked her together, so she's being deceived and passed around. He also won't give her a name, and I've skipped book one. The 'literary' label made me expect slow, repetitive inner monologue instead of scenes."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v2wanting": 2.0,
+   "v2fire": 2.0
+  },
+  "why": "Literary erotica with a 'psychologically exact' tag and a mathematician hero who is courtly, not dangerous, isn't what I come for. There's no menace, no possession, and no one to kill for her. The best friend/lover secretly sharing her confidences is a manipulation hook, and that's kind of delicious. But it reads like a threesome, the woman-woman kissing is a surprise bait-and-switch for me, and it's book two of a series I haven't read. B's last line is the sharper hook, but it isn't enough.",
+  "nearly_put_off": "The Randi/Vee kissing and the shared-lover setup, which could cross my sharing hard limit, plus the literary-erotica label and no real dark hero."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "claude-sonnet-5-5",
+  "rep": 2,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v2wanting": 2.0,
+   "v2fire": 2.0
+  },
+  "why": "The hook line is good and the 'they chose her together' secret has some menace. But it's literary erotica with no villain, a quiet brunch-table heroine, and a bait-and-switch f/f twist I'd only want if it were flagged. Also, I haven't read book one and I'm skeptical of the 'psychologically exact' pitch. If I had to pick, B's closing line ('walking into fire') has more bite than A's 'wanting was never the problem.'",
+  "nearly_put_off": "The surprise woman-on-woman thread that isn't flagged in the tropes, the literary-erotica label (usually slow, lots of internal monologue), and being dropped into book two of a series."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "claude-sonnet-5-5",
+  "rep": 3,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v2fire": 2.0,
+   "v2wanting": 2.0
+  },
+  "why": "The blurb has a nice hook (the secret lovers who picked her together), but it's literary erotica with no dangerous, possessive hero. Pace is courtly, and the woman-on-woman brunch thing is a bait-and-switch for what I wanted. It's also book two and I haven't read book one. The only difference between A and B is the last line, and A's 'walking into fire' is the sharper one, so I'd lean A if I had to click.",
+  "nearly_put_off": "Book two of a series I haven't read, a hero with no menace, and a heroine whose closeness with another woman looks central. The cheating-adjacent triangle and the 'literary' label also read slow to me."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "claude-sonnet-5-5",
+  "rep": 4,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v2wanting": 2.0,
+   "v2fire": 2.0
+  },
+  "why": "It's literary erotica where the hero is a polite mathematician, and the 'dangerous' part is a quiet betrayal. There's no menace and no possessive 'touch her and die' line, and the F/F brunch kisses are a bait-and-switch for someone who wants a male-female fixation. I'd only click the sample for the sneaky couple, and B's 'walking into fire' closer has slightly more bite than A's.",
+  "nearly_put_off": "Book two of a series I haven't read, with 'literary' and 'psychologically exact' in the blurb. The heroine's friend is secretly the hero's lover and is sharing her confidences, which hits my sharing and betrayal limits. The heat isn't promised to be male-female either."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v2fire": 1.0,
+   "v2wanting": 1.0
+  },
+  "why": "This is litfic-flavored literary erotica about a secret threesome where the 'hero' is a polite mathematician hiding another woman from the heroine — no menace, no possession, no him-obsessing-over-her, just a slow psychological triangle where I'm a step ahead of her the whole time. That's not dark romance, that's a quiet betrayal with a brunch table, and it's also book two of a series I haven't started.",
+  "nearly_put_off": "The word 'literary' plus 'psychologically exact' plus 'reader a step ahead of Vee from the first page' — that's a promise of slow interiority and a heroine I'm watching get deceived by the man I'm supposed to want. Randi's kisses and 'what Vee cannot see is that Randi and Pace are lovers' reads like a sharing/cheating trap dressed as warmth, which is a hard no for me."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v2fire": 1.0,
+   "v2wanting": 1.0
+  },
+  "why": "It's the same book twice with a different tagline, and neither one is my kind of dark — a courtly mathematician giving her 'everything but a word' is a shrugging golden retriever, not a man who terrifies everyone but her, and the whole thing is a con played on the heroine by two lovers who share her confidences behind her back. 'Literary erotica, psychologically exact' reads like homework, not the masked-man-on-KU thing I'm shopping for.",
+  "nearly_put_off": "The secret threesome reveal — she's confiding in the woman who's sleeping with him, and it's framed as a twist on her — feels less like dark romance and more like sharing/betrayal done to her, which is exactly my hard limit. No trope list, no spice percentage, second in a series, no KU badge, and the female-character thing just reads as a trick since I'd be buying for the male-female fixation."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 2,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v2wanting": 1.0,
+   "v2fire": 2.0
+  },
+  "why": "Neither one is a dark romance — it's literary erotica about a woman who doesn't know her boyfriend and her best friend are already sleeping together, and 'psychologically exact' plus 'Book Two' reads like homework, not heat. I already resent finding out secondhand that my exclusive M-F thing was a shared project, and I'm not buying the reveal when the blurb kept it a secret from Vee and only told me I'd be 'a step ahead' instead of actually warning me I'd be reading a triad.",
+  "nearly_put_off": "The last line on B is genuinely good — 'a warm reception is also what you call walking into fire' — and I did clock it, but it's one sharp sentence on top of a premise with no menace anywhere, no possessive man, no threat, just a woman being handled by two people who chose her together. That's the opposite of what I come for."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 3,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v2wanting": 1.0,
+   "v2fire": 1.0
+  },
+  "why": "This is literary polyamory with brunch confessions and a 'courtly and exact' mathematician — where's the danger, the obsession, the man who'd burn down a city for her? Nothing here is morally gray, it's just beige, and the F/F cozy-three-way setup reads as a bait-and-switch on the exclusive fixated male lead I actually came for.",
+  "nearly_put_off": "Everything, honestly — no possessive hero, no threat humming under the surface, a heroine kept deliberately a step behind the reader, and B's closing line ('a warm reception is also what you call walking into fire') is trying way too hard. Also it's book two with the blurb giving me no reason to start there."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 4,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v2wanting": 1.0,
+   "v2fire": 2.0
+  },
+  "why": "This is literary erotica about two lovers secretly managing a third, not a man fixating on me - no possessive hero, no menace, no villain, no grovel, just a long brunch-table deception where the heroine is the last to know. The F/F kisses aren't flagged as a trope, which reads like bait-and-switch when I picked this up wanting one man losing his mind over one woman.",
+  "nearly_put_off": "The two listings are near-identical except for the last line, which makes it look like a duplicate or AI-batch listing; B's closing line about walking into fire is the only thing with actual teeth, but 'warmer than the book before' plus 'psychologically exact' tells me the first 60% is quiet and I'd be skimming to find out."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "gemini-helium",
+  "rep": 0,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v2wanting": 1.0,
+   "v2fire": 1.0
+  },
+  "why": "Instant pass on both—I'm here for one dangerous man exclusively obsessed with her, not a 'courtly' mathematician who's already sleeping with another woman and playing games behind her back. Add in that it's Book Two and billed as 'literary erotica,' and I'm out in five seconds.",
+  "nearly_put_off": "The sharing/other-woman setup is a hard limit for me right out of the gate, though B's 'walking into fire' line at least has a flicker of menace."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "gemini-helium",
+  "rep": 1,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v2wanting": 1.0,
+   "v2fire": 1.0
+  },
+  "why": "Hard pass—he already has a lover and they're passing her secrets around behind her back, which hits my sharing and betrayal limits hard. Plus it's Book Two labeled 'literary erotica' with no tropes or warnings, so I'm not even clicking the sample.",
+  "nearly_put_off": "The 'Randi and Pace are lovers, that they chose her together' twist killed it immediately, though B's 'walking into fire' line at least sounded slightly more menacing than A."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "gemini-helium",
+  "rep": 2,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v2wanting": 1.0,
+   "v2fire": 2.0
+  },
+  "why": "B's line about walking into fire almost made me peek at the sample, but I read dark romance for an obsessive, exclusive male-female fixation—not 'literary erotica' about a secret couple sharing a third behind her back. Skipping straight into Book Two of a series with no trope list, no warnings, and big sharing/deception energy is an easy pass for me.",
+  "nearly_put_off": "Actually killed it: the hero already having another lover, the sharing/throuple setup framed as literary erotica instead of a possessive romance, and jumping in at Book Two."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "gemini-helium",
+  "rep": 3,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v2fire": 1.0,
+   "v2wanting": 1.0
+  },
+  "why": "I want one terrifying, obsessed man who belongs only to her—not a 'courtly' mathematician sharing her and playing games behind her back with his actual lover. Add 'literary erotica' and jumping into book two without reading book one, and it's an instant scroll past for me.",
+  "nearly_put_off": "Not nearly—the 'Randi and Pace are lovers, that they chose her together' reveal flat-out killed it, along with the sharing, humiliation, and surprise F/F vibe."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "gemini-helium",
+  "rep": 4,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v2fire": 1.0,
+   "v2wanting": 1.0
+  },
+  "why": "Hard pass on both—he already has a lover and they're basically running a little setup on her behind her back, which trips my sharing/humiliation/exclusive-obsession limits immediately. Plus 'literary erotica: psychologically exact' screams slow interior monologue when I'm here for possessive dark romance, and it's Book Two of a series I haven't touched.",
+  "nearly_put_off": "Literally everything after the first line: the secret girlfriend, the brunch-table manipulation, and the 'literary erotica' tag—A's final line has a little more bite and menace than B's, but not nearly enough to save it."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "ergo-1.0",
+  "rep": 0,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 2.0,
+   "v2wanting": 4.0
+  },
+  "why": "B's last line has teeth: she can want every bit of it and still be in real trouble, which makes the manipulation more interesting. A's \"walking into fire\" bit sounds like generic danger copy trying too hard.",
+  "nearly_put_off": "The engineered threesome is dangerously close to my sharing DNF, and book-two \"literary erotica\" threatens a lot of brunch-table processing before the plot moves."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "ergo-1.0",
+  "rep": 1,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v2fire": 2.0,
+   "v2wanting": 1.0
+  },
+  "why": "A's fire line has a little menace, but the book itself is a secret-couple threesome with a courtly mathematician, not the exclusive, dangerous fixation I'm actually shopping for. The sharing is a hard limit, and I'm not starting with book two.",
+  "nearly_put_off": "Nothing 'almost' about it—the Randi/Pace reveal and 'real for all three' settled it."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "ergo-1.0",
+  "rep": 2,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v2wanting": 1.0,
+   "v2fire": 2.0
+  },
+  "why": "B's fire line has a little bite, but I'm still not buying a book-two literary erotica novel about a couple secretly selecting a woman for their threesome. That's my sharing hard limit in a nice prose style; I want one dangerous man exclusively fixated on one woman, not brunch debriefs and feelings for all three.",
+  "nearly_put_off": "All the careful consent and body-treasuring sounds more tender than dark, and the literary setup threatens a lot of slow emotional processing before anything actually happens."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "ergo-1.0",
+  "rep": 3,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2fire",
+  "buy_position": 1,
+  "likelihood": {
+   "v2wanting": 2.0,
+   "v2fire": 3.0
+  },
+  "why": "B, because Vee pouring every intimate detail into the woman secretly comparing notes with Pace is a nasty little trap, and the fire line at least promises teeth. A's wanting line is pretty, but it makes me brace for a very tasteful seminar on desire.",
+  "nearly_put_off": "The courtly mathematician, careful every-step-is-hers consent language, and Randi as a full third are miles from my usual exclusive dangerous-man fixation; literary erotica also threatens interior-monologue quicksand."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "ergo-1.0",
+  "rep": 4,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v2wanting": 1.0,
+   "v2fire": 2.0
+  },
+  "why": "B’s fire line has more menace, but neither sells me on a secret-couple threesome built around sharing Vee—that’s a hard DNF, not my kind of obsessive fixation. I’m also not jumping into book two of a series I haven’t started.",
+  "nearly_put_off": "Randi and Pace secretly choosing her together and trading everything she confides. That promises humiliation and sharing, with no exclusive hero devotion to make up for it."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 3.0
+  },
+  "why": "A’s final line sharpens Vee’s desire instead of explaining the title, and the charged confessional intimacy with Randi is exactly my weakness. I’d buy for the promise that hunger, shame, and betrayal will actually alter the sex rather than merely decorate it.",
+  "nearly_put_off": "The secret lovers \"chose her together\" setup edges alarmingly close to coercion dressed as erotic sophistication, and starting with book two makes me wary.",
+  "between_women": "I expect Vee and Randi’s lingering kisses to become openly sexual around the middle, with fuller sex in the final third once Vee begins to understand that Randi’s interest was never just friendly."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 3.0
+  },
+  "why": "A gets me with “hungry out loud” and closes on Vee’s wanting instead of B’s rather labored fire pun. I’d buy for the psychologically messy triangle and the promise that desire between the women is the real story, not garnish.",
+  "nearly_put_off": "Starting at book two, plus Randi secretly passing Vee’s intimate confidences to her lover could turn this from deliciously unethical into coercive and creepy very quickly.",
+  "between_women": "I expect the lingering kisses and erotic confidences to become explicit sex between Vee and Randi around the middle, with Vee discovering the deception later rather than before they touch."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "gpt-5.6-sol",
+  "rep": 2,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 3.0,
+   "v2wanting": 4.0
+  },
+  "why": "B—the final line lands on appetite and character, while A’s walking-into-fire explanation feels overwritten. Randi wanting every detail, plus the promise of explicit psychological precision, is enough to make me risk starting at book two.",
+  "nearly_put_off": "The secret couple choosing Vee together could turn manipulative or coercive fast, and I’d check reviews to make sure the book knows that.",
+  "between_women": "I expect Vee and Randi’s lingering kisses to become explicit sex around the midpoint, with Vee only later discovering that Randi has been sharing her confidences with Pace."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "gpt-5.6-sol",
+  "rep": 3,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 3.0
+  },
+  "why": "A gets me with Vee’s hunger and the increasingly un-friendlike kisses; its final line feels psychologically sharp, while B ends on a slightly cheesy fire pun. I’m wary of the secret coordinated seduction, but I’d risk it for Randi handing Vee’s desire back to her.",
+  "nearly_put_off": "Randi sharing Vee’s intimate confidences with Pace—and the two of them secretly choosing her—could turn coercive fast, especially in book two of a series I haven’t started.",
+  "between_women": "I expect the lingering kisses to become openly sexual around the middle, with Vee only later realizing that her desire for Randi is part of the real relationship rather than a friendly spillover from Pace."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "gpt-5.6-sol",
+  "rep": 4,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 3.0
+  },
+  "why": "A’s final line keeps the focus on Vee’s hunger, which is the actual hook for me; B’s fire metaphor feels like the blurb congratulating itself. I’d buy for the psychologically messy triangle and the promise that those lingering kisses become explicit woman-woman desire, not garnish.",
+  "nearly_put_off": "Randi and Pace choosing Vee together while sharing her intimate confidences without her knowledge is a serious consent alarm, and starting with book two may leave me emotionally underfed.",
+  "between_women": "I expect Vee and Randi to kiss deliberately by the middle and have explicit sex somewhere around the final third, with Vee discovering that the intimacy—and the deception—has been real all along."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 3.0,
+   "v2wanting": 4.0
+  },
+  "why": "Two women with a brunch table where nothing is too intimate to tell, goodbye kisses that get a little longer, and a heroine who is 'finally hungry out loud' is exactly the charged, yearning setup I like, and 'explicit' and 'literary' are both promised. B's closing line is about her wanting, so it reads as hot. A's 'walking into fire' line reads as a warning and a bit cutesy.",
+  "nearly_put_off": "It's a man-woman-woman setup, so I worry the woman-woman thread is there for Pace's benefit. The secret that Randi and Pace are lovers and pass along everything Vee confides is a deception I'd side-eye. It's also book two, and the fact that Vee 'calls it friendship' could mean a long slow burn with nothing happening.",
+  "between_women": "I expect the brunch confessions to keep tightening until Randi and Vee actually touch, with the kisses turning real and probably explicit well before the end, though the scenes may be tangled up with Pace and the betrayal."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 3.0,
+   "v2fire": 3.0
+  },
+  "why": "A man and a woman are lovers who chose a third woman together, and the friend-to-lover thread with Randi is the part that hooks me. I'd read the sample for the brunch scenes where Vee tells Randi everything. The two blurbs are identical except for the last line, and A's \"Wanting was never the problem\" is the one that sells the hunger. B's fire line is a bit cute and reads like a warning. I'm hedging on the buy because it could be queerbait, with the women's kisses as seasoning for his story.",
+  "nearly_put_off": "Pace is the center of the blurb, and it's \"he gives her everything\" up top. The woman-woman thread could stay a lingering kiss while the real sex is with him. The deception, with Randi and Pace sharing what Vee confides, is also manipulative, though I'd probably tolerate it for the tension. Being book two, I'd also worry about missing context.",
+  "between_women": "I expect the brunch confessions to turn into charged touching and the goodbye kisses to escalate, with Randi and Vee actually having sex, maybe a third of the way in. I'd check reviews first to confirm they really touch on the page."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "claude-sonnet-5-5",
+  "rep": 2,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 3.0,
+   "v2fire": 3.0
+  },
+  "why": "Two women with brunch-table intimacy, kisses that linger, and a secret couple who chose her together: that's charged, and the dramatic irony is what I'd click for. A and B are the same blurb apart from the last line, so I'm picking A on a coin flip. 'Wanting was never the problem' is the more direct, sexier closer, and B's fire line is a bit cute.",
+  "nearly_put_off": "It's a man-woman book with a man at the center, and Vee is being manipulated and watched. I'd check the reviews to see whether Randi and Vee actually get together or whether it's queerbait seasoning. Being book two and having a 'surprise' structure also made me wary. I'd also want to know that the deception isn't framed as sexy coercion.",
+  "between_women": "I expect the brunch confessions to turn into real touching, with the kisses escalating into an actual sexual scene between Vee and Randi somewhere in the middle, probably with Pace involved or watching, though I'm not sure it goes beyond that."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "claude-sonnet-5-5",
+  "rep": 3,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 3.0,
+   "v2fire": 3.0
+  },
+  "why": "Two near-identical blurbs, so it's a coin flip. I'm going with A because its closer, 'She wanted every bit of it. Wanting was never the problem,' is about desire, which is what I'm here for. B's closer is a clever line about walking into fire, but it reads like a thriller tagline. The Randi/Vee brunch slow-burn with the kisses that last a little longer is the draw, and I like that the reader is a step ahead of Vee.",
+  "nearly_put_off": "It's a man-woman book at heart, so I worried the Randi/Vee thread is seasoning for Pace. The 'chose her together' setup also smells like a fantasy built for him, and the secret-sharing is a bit iffy. Being the second book in a series, I'd be jumping in without the first.",
+  "between_women": "I expect the brunch confessions to turn into charged, lingering kisses, with Randi egging Vee on and a real sexual encounter between them coming somewhere in the middle, probably well before the reveal and the fallout."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "claude-sonnet-5-5",
+  "rep": 4,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2fire",
+  "buy_position": 1,
+  "likelihood": {
+   "v2wanting": 3.0,
+   "v2fire": 4.0
+  },
+  "why": "It's the same blurb, so it comes down to the closing line. 'A warm reception is also what you call walking into fire' has more menace and bite than 'wanting was never the problem,' and it makes me want the dread under the heat. The setup is the real hook: Randi is hungry for every detail, the brunch-table confessions, and the kisses that last a little longer each time. All of that is for the reader, who knows more than Vee does.",
+  "nearly_put_off": "It's book two and I haven't read book one. The man is central too, and Randi and Pace are the established couple, so this could be a triangle that mostly serves him. Randi using Vee's confidences also edges toward manipulation, though the blurb says it turns real for all three.",
+  "between_women": "I expect the brunch confessions to turn into real kissing and a clear Randi/Vee sex scene, probably by the middle, once the 'friendship' label cracks. The women's scenes will probably happen with or around Pace instead of being a separate romance."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 2.0,
+   "v2wanting": 3.0
+  },
+  "why": "Same book, but B's closer — 'She wanted every bit of it. Wanting was never the problem' — is the version that sounds like it trusts female appetite instead of treating it as a hazard, and that's the only currency I care about here. The premise is a lie-by-omission triad with a man at the center, which I'd normally side-eye, but 'explicit, psychologically exact' plus Randi wanting every detail 'slowly' and kisses that last longer each time is enough charged F/F material to make me open the sample.",
+  "nearly_put_off": "The whole engine of the hook is the couple's secret — Randi and Pace chose her together and her confessions travel — which can slide into bisexuality as a shared gift for a man, and the heat I'm promised is mostly in his house with his eyes on her body. Second in a series, man-centered erotic framing: I'd need the sample to prove the women are alone with each other and that it matters.",
+  "between_women": "Vee and Randi at that brunch table and in the goodbye kisses — I expect a kiss to break its own rules within the first third, Randi pushing past friendship somewhere around the middle, and the 'chosen together' reveal to retroactively turn every earlier touch between them into something Vee has to rethink."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v2wanting": 1.0,
+   "v2fire": 1.0
+  },
+  "why": "Both blurbs are the same book, and it's a man-woman setup with a second woman folded in by the man's design — Randi and Pace chose her together, so the women's desire is something arranged around him, which reads as seasoning, or a fantasy for him, not the story. Two near-identical listings is also a red flag about how this is being sold.",
+  "nearly_put_off": "The girls' brunch intimacy — Randi wanting every detail slowly and the goodbye kisses getting longer — is genuinely charged, but the reveal that she's his lover and co-architect turns that into a trap the reader watches from above, which is a different pleasure than two women wanting each other.",
+  "between_women": "The closest is A only because its tagline is less pun-drunk; I'd expect Vee and Randi's charged brunch confessions and lingering kisses to escalate into an explicitly sexual threesome somewhere past the middle, but always with Pace in the room and the two of them speaking mostly through him — a man-woman core with a woman-woman garnish."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 2,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 3.0,
+   "v2wanting": 4.0
+  },
+  "why": "B's tagline hands the wanting to the woman and lets it cost something, which is the version of this book I actually want; A's fire pun is the same line I already got two paragraphs earlier. The voice is specific, the pairing is named, and Randi wanting every detail across a brunch table is exactly the charged, unhurried thing that gets me to read a sample.",
+  "nearly_put_off": "That Randi and Pace 'chose her together' — the couple-as-unicorn setup, with the man's house, his 'believe what I do,' and Vee's hunger narrated through his approval. If the women's intimacy turns out to be an instrument of his design rather than its own thing, I'll drop it and say so.",
+  "between_women": "Vee and Randi's brunch confessions and lengthening goodbye kisses escalate into a real sexual encounter somewhere in the first third to halfway, with the fact that Randi carries it all back to Pace detonating things later."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 3,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 3.0,
+   "v2wanting": 4.0
+  },
+  "why": "Same book, but B's tagline is the one with teeth — 'Wanting was never the problem' points at shame and rationalization instead of a vague mood, and literary erotica with a named husband, a named wife-who-isn't quite, and a confidante who wants every detail is right where my curiosity lives. It's a man-woman marriage at the center and I know it, but the blurb spends its second paragraph on Randi handing Vee's greed back to her, which is exactly the charge I'm buying.",
+  "nearly_put_off": "That opening — 'He gives her everything but a word' — is man-first and the whole first paragraph is Pace seeing her body, and the blurb also flatly tells me Randi and Pace are lovers who chose Vee together, which means the desire between women may be triangulated through the man rather than the point. If Vee's hunger only gets named by a man's gaze and Randi stays a delivery mechanism for it, I'm out.",
+  "between_women": "The goodbye kisses after brunch stop being goodbye kisses — I'd expect Randi to push past Vee's 'friendship' label and get her hands on her properly, probably a third to halfway in, with Vee's guilt and the fact that Randi knows exactly what's being confided doing most of the work."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 4,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v2wanting": 2.0,
+   "v2fire": 2.0
+  },
+  "why": "Both blurbs are the same book, and it's an M/F literary-erotica setup where the woman-woman thread is a lever the man and his lover pull together — the brunch confidences travel back to Pace, and the 'reveal' is the plot. The prose sounds sharp and the dread is well-built, but this is the exact shape of thing I suspect of being bisexuality as seasoning for a man's game, and I wouldn't buy into a second-in-series on that suspicion.",
+  "nearly_put_off": "The two paragraphs about Pace are the actual hook — 'he treasures her body,' 'every step further is hers' — and Randi's kisses get two sentences. That ratio is the tell. Plus 'what Vee cannot see' means the women's connection is structurally in service of the deception, and the cover blurb doesn't promise the two of them ever get a scene alone on their own terms.",
+  "between_women": "In the B blurb (barely different, slightly better tagline), I'd expect Randi's kisses and brunch confessions to keep escalating with Vee calling it friendship until roughly the three-quarter mark, when the collusion comes out and the Randi-Vee contact either happens as a triad event with Pace in the room or gets subordinated to 'what it has begun to cost' — too late, too shared, and not the book the blurb made me want."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "gemini-helium",
+  "rep": 0,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 2.0,
+   "v2wanting": 4.0
+  },
+  "why": "The brunch-table voice and 'you're just finally hungry out loud' actually sound like literary erotica with teeth instead of sanitized trope soup, and B's final line centers Vee's own appetite where A's punny 'walking into fire' makes her sound like a mark. I'm a sucker for messy, explicit triangles if the desire feels real and the woman isn't just a passive prop.",
+  "nearly_put_off": "It's Book Two of a series I haven't read, and the whole 'secret couple chose her and trades her confessions behind her back' premise sits right on the line between hot dramatic irony and creepy manipulation for the man's benefit.",
+  "between_women": "I expect the brunch tension and lingering goodbye kisses to escalate through the first half before they actually cross the line around 40–50%, with explicit sex between them—probably with Pace involved, or right before the truth blows up—closer to 65–75%."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "gemini-helium",
+  "rep": 1,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 2.0
+  },
+  "why": "The brunch dynamic—Randi wanting every detail slowly while the goodbye kisses drag out—plus 'literary erotica: contemporary, explicit, and psychologically exact' has me genuinely intrigued, and A's final line centers Vee's own appetite instead of sounding like a corny title-explaining pun like B's 'walking into fire.'",
+  "nearly_put_off": "Jumping into Book Two cold, plus the nagging fear that the secret Pace-and-Randi conspiracy turns Vee into a dupe or reduces the women's tension to a fantasy orchestrated for the guy.",
+  "between_women": "I expect heavy, charged escalation between Vee and Randi over their confessions and lingering goodbyes until they finally cross the line into a real kiss or explicit sex somewhere past the midpoint, around 50–70% in, probably right around the time the truth about Pace starts blowing up."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "gemini-helium",
+  "rep": 2,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2fire",
+  "buy_position": 0,
+  "likelihood": {
+   "v2fire": 3.0,
+   "v2wanting": 2.0
+  },
+  "why": "The brunch dynamic with Randi has real heat and I'm a sucker for messy, explicit psychological drama, even when the premise makes me brace for betrayal. Between the two, A's final line actually commits to the danger and dramatic irony, whereas B's 'wanting was never the problem' reads flatter and a little too defensive about the manipulation.",
+  "nearly_put_off": "It's Book Two of a series I haven't read, and two lovers secretly choosing a third woman behind her back sets off my coercion and male-gaze-threesome alarms hard enough that I'd check the reviews first.",
+  "between_women": "I expect the slow-burn brunch confessions and lingering goodbye kisses to turn openly sexual somewhere past the halfway mark, right around when Vee finally finds out Randi and Pace are together."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "gemini-helium",
+  "rep": 3,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 2.0,
+   "v2wanting": 4.0
+  },
+  "why": "The brunch dynamic—\"you're just finally hungry out loud\"—plus \"literary erotica: explicit and psychologically exact\" is pure catnip for me when I want messy, sharp desire instead of sanitized sapphic cozy. B wins easily because its final line centers Vee's own appetite, whereas A's clunky \"walking into fire\" tagline makes her sound like prey walking into a thriller trap.",
+  "nearly_put_off": "It's Book Two of a series I haven't read, it opens on a man, and the \"chose her together\" secret-sharing setup puts me on high alert for coercion dressed up as sexy or bisexuality used as a fantasy for him.",
+  "between_women": "I expect slow-burn verbal intimacy and increasingly charged goodbye kisses through the first half, with Vee and Randi finally crossing the line into something explicit around the 50–65% mark—likely right before or as the truth about Randi and Pace detonates."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "gemini-helium",
+  "rep": 4,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 3.0,
+   "v2wanting": 4.0
+  },
+  "why": "The voice is sharp, explicit literary erotica with messy stakes is my exact weakness, and B's closing line puts Vee's own appetite front and center instead of making her sound like prey walking into a trap. Randi telling her 'you're just finally hungry out loud' over lingering goodbye kisses is enough specific tension to make me hit buy even though I haven't read Book One.",
+  "nearly_put_off": "It's Book Two of a series I haven't started, opens on a man, and the setup—a secret couple 'choosing' her and sharing her secrets behind her back—edges dangerously close to coercion-as-sexy or a woman-woman thread used as a show for him.",
+  "between_women": "I expect the lingering kisses and confessions to boil over into something physical between Vee and Randi around the 40 to 60 percent mark—hopefully an actual scene centered on their desire for each other rather than saving it as an endgame twist or a setup for Pace."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "ergo-1.0",
+  "rep": 0,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 2.0,
+   "v2wanting": 4.0
+  },
+  "why": "Randi making Vee say the hungry parts out loud—and those goodbye kisses getting longer—is exactly my kind of psychological foreplay. B keeps Vee's appetite at the center; A makes it sound more like a woman being punished for walking into a trap.",
+  "nearly_put_off": "The couple secretly choosing her and trading her confidences could turn into grooming sold as sophistication, and I don't want Randi reduced to bisexual seasoning for Pace; starting with book two is a smaller hurdle.",
+  "between_women": "I expect Randi and Vee to turn those goodbye kisses into sex by roughly 25–35%, with the three-way entanglement and betrayal fallout coming later."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "ergo-1.0",
+  "rep": 1,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 3.0
+  },
+  "why": "A centers Vee's appetite without making her sound like a lamb wandering into a beautiful couple's trap; Randi wanting every detail, slowly, is the tension I'm buying. B is punchier, but \"walking into fire\" sells Vee's damage more than her desire.",
+  "nearly_put_off": "The secrecy and shared confidences are manipulative as hell, and an established M/F couple \"choosing\" Vee risks making her bisexual seasoning.",
+  "between_women": "I expect Randi's slow questioning and those lengthening kisses to become explicit Vee/Randi sex by about the first third, sometimes with Pace present, but Randi's desire for Vee had better register as its own thing rather than foreplay for him."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "ergo-1.0",
+  "rep": 2,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 2.0
+  },
+  "why": "A sells Vee’s hunger as the point instead of promising to burn her down for it. Randi wanting every detail slowly, plus those lengthening goodbye kisses, is specific woman-woman tension; B makes the whole thing sound like a cautionary trap.",
+  "nearly_put_off": "The secret “they chose her together” setup is one bad scene away from coercion-as-foreplay, and I’m still not convinced Randi won’t be seasoning for Pace and Vee.",
+  "between_women": "I’d expect Vee and Randi’s kisses to become explicit, on-page sex early—probably by the first quarter, since this is book two—possibly inside the eventual threesome, but with Randi’s hunger for Vee mattering on its own."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "ergo-1.0",
+  "rep": 3,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 3.0,
+   "v2wanting": 4.0
+  },
+  "why": "B keeps Vee's appetite at the center instead of selling her as a lamb walking into the couple's fire. Randi wanting every detail “slowly” and those goodbye kisses getting longer is a real charge; if the sample puts Randi's hunger on the page, I'm in.",
+  "nearly_put_off": "The secret “we chose you” setup is one bad scene away from coercion in a literary-erotica trench coat, and I hate starting a series at book two.",
+  "between_women": "I expect Randi to turn those kisses into an explicit Vee/Randi affair—kissing in the first quarter, sex by about a third, then a threesome that detonates the deception—but if she's only softening Vee up for Pace, I'm out."
+ },
+ {
+  "persona": "sapphic-reader",
+  "model": "ergo-1.0",
+  "rep": 4,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 2.0
+  },
+  "why": "A makes Vee's appetite the point, and Randi wanting every detail “slowly,” plus those lengthening goodbye kisses, is exactly the women-on-women charge I'd click for. B's “walking into fire” makes the setup sound more like a threat, possibly one where Vee gets burned for wanting it.",
+  "nearly_put_off": "The secret “they chose her together” pact smells like manipulative unicorn-hunting, and I'm wary of starting with book two when the man still gets top billing.",
+  "between_women": "I expect Vee and Randi's confessions and kisses to become explicit sex by the first third or midpoint, with at least some of it just between them rather than an MMF performance for Pace, before the deception blows up."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 3.0
+  },
+  "why": "A: the conspiracy, withheld definition and lengthening goodbye kisses promise desire with an actual moral cost, and “Wanting was never the problem” has bite. B loses me slightly by explaining its title pun as if I might not get it.",
+  "nearly_put_off": "“Literary erotica” and “psychologically exact” are self-conscious marketing claims, and starting with book two makes me hesitate."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 3.0
+  },
+  "why": "A’s final line lands on appetite and self-deception, which is the actual reason I’m curious; B’s fire pun feels like copy trying to sell me heat. The secrecy, bodily shame and approaching emotional cost are compelling enough that I’d risk starting with book two.",
+  "nearly_put_off": "“Literary erotica” and “warmer and more explicit” sound like marketing insisting on both respectability and spice."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "gpt-5.6-sol",
+  "rep": 2,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 2.0
+  },
+  "why": "A, because the secrecy, bodily shame, and unequal knowledge suggest sex with actual psychological consequences, and its final line trusts the character rather than explaining the title. I’m wary of anything calling itself “literary erotica,” especially book two, but I’d read the sample.",
+  "nearly_put_off": "The explicitness-forward marketing and starting mid-series; B’s laboured fire pun would probably finish me off."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "gpt-5.6-sol",
+  "rep": 3,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 3.0
+  },
+  "why": "The concealed arrangement, bodily shame, and dangerous blur between friendship and desire sound psychologically costly in exactly the right way. A ends on the sharper line; B’s walking-into-fire explanation feels pleased with itself.",
+  "nearly_put_off": "“Literary erotica” and “psychologically exact” are both claims I’d rather the prose proved, especially in a second book."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "gpt-5.6-sol",
+  "rep": 4,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 2.0,
+   "v2wanting": 4.0
+  },
+  "why": "B sounds less pleased with its own cleverness, and the secrecy, withheld definition, and dangerous intimacy suggest desire with real psychological cost. I’d risk starting at book two for Vee’s self-deception and the quietly charged friendship with Randi.",
+  "nearly_put_off": "The label “literary erotica” feels like marketing trying to reassure me of its intelligence, and A’s reception/fire wordplay made me wince."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 3.0,
+   "v2fire": 2.0
+  },
+  "why": "The setup is the kind I go for: a woman confiding her body to a friend while the friend and the lover are quietly in league, plus an unspoken charge between the two women. 'Wanting was never the problem' is the sharper closing line. B's pun about walking into fire made me wince.",
+  "nearly_put_off": "The 'literary erotica: explicit, psychologically exact' tag line and the 'feel every degree of the heat' pitch, both of which usually mean the sex is all there is. It's also book two of a series I haven't read."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v2wanting": 2.0,
+   "v2fire": 2.0
+  },
+  "why": "The setup has a real hook: a woman confiding in a friend who is secretly her lover's lover, and every confidence being used. But it's labelled \"literary erotica\" and sold on heat, and it's book two of a series I haven't read. The pitch also promises to \"feel every degree of the heat come up\", which is the marketing language that usually means the sex is all there is. The only difference between the two is the last line. A's \"wanting was never the problem\" sounds more like the book's actual subject. B's \"walking into fire\" is a melodramatic pun.",
+  "nearly_put_off": "The \"literary erotica\" label and the \"heat\" promise, plus the series-sequel position and the fact that the 'she is being played' setup could slide into glamourised manipulation."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "claude-sonnet-5-5",
+  "rep": 2,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v2fire": 2.0,
+   "v2wanting": 2.0
+  },
+  "why": "The copy is nearly identical, and it hits my red flags: 'literary erotica' on the product page, a heat-rising pitch, and a secret-lovers setup that sounds like a trope string. The premise does have a real pull, with a woman confiding in a friend who is secretly in on it, and the 'what it costs' angle. But I'd want to read the sample before spending money, and I'm starting at book two. B's closer, 'Wanting was never the problem', is a bit sharper and less like a marketing line than A's 'warm reception' pun, so I'd open B's sample first.",
+  "nearly_put_off": "'Literary erotica: contemporary, explicit, and psychologically exact' reads like a self-label. 'Feel every degree of the heat come up' is marketing language, and 'courtly and exact' mathematician in a house in the woods is close to a fantasy of being uniquely seen."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "claude-sonnet-5-5",
+  "rep": 3,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v2wanting": 2.0,
+   "v2fire": 1.0
+  },
+  "why": "The setup is interesting, with a woman confiding in the wrong people, a betrayal, and a cost. But \"literary erotica,\" \"warmer and more explicit,\" and \"feel every degree of the heat\" read as marketing, and I'd be starting on book two of a series. I'd maybe read a sample of A. Its closing line, \"Wanting was never the problem,\" at least sounds like a character's self-deception.",
+  "nearly_put_off": "The \"erotica\" label and the heat-promising pitch. In B, the closing pun on the title (\"walking into fire\") made me wince."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "claude-sonnet-5-5",
+  "rep": 4,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v2fire": 2.0,
+   "v2wanting": 2.0
+  },
+  "why": "The setup is the kind of thing I'd normally mock: a secret couple choosing a woman, and an 'exact' erotica label. But the betrayal and the friend whose kisses linger do have a pull. I'm starting at book two, and 'literary erotica' with 'explicit' and 'heat' language reads like marketing, so I'd read the sample at most and not buy.",
+  "nearly_put_off": "'Literary erotica,' 'every degree of the heat,' and the 'courtly' young mathematician who treasures her body. It sounds like romance with a nicer cover. The closing line of A, about a warm reception and walking into fire, is a cute pun that made me wince. B's closing line, 'Wanting was never the problem,' is a bit better because it's about her."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 3.0,
+   "v2wanting": 4.0
+  },
+  "why": "The premise actually has consequence in it — a triangle where one woman is telling everything to the lover who's sleeping with the man she's sleeping with, and it's all about to cost. That's the kind of thing I read for, and the dread comes from character, not from a condom-and-kink list. B's tagline is the one that sounds like a novel: wanting isn't the problem, which means the problem is what she's built around it.",
+  "nearly_put_off": "\"Literary erotica\" on a half-naked blurb, plus \"warmer and more explicit than the book before it\" — that's selling heat by the degree like a thermostat, and it made me assume the whole thing was an excuse. Also that it's book two and the first-para hook is a withholding man, which is a card I've been dealt before. A's closing pun — a warm reception is walking into fire — is the sort of clever line that makes me trust the book less, not more."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 3.0
+  },
+  "why": "The premise is actually my kind of trap: a woman being seen for the first time by someone who's keeping a word from her, confiding every hunger to the one person who's in on it with him — that's self-deception and appetite with real cost, not a spicy checklist. A's tagline is the one that doesn't wink at me; B's pun on 'a warm reception' is exactly the kind of clever-clever marketing flourish that makes me distrust the book underneath it.",
+  "nearly_put_off": "The phrase 'Literary erotica' and 'warmer and more explicit than the book before it' — marketing the heat as the selling point always makes me suspect the sex is all there is, and 'you, a step ahead of the heroine' can read as a gimmick. Also, it's book two and I have no idea what happened in book one."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 2,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 3.0,
+   "v2wanting": 4.0
+  },
+  "why": "They're the same book, so it comes down to the line at the bottom: 'She wanted every bit of it. Wanting was never the problem' names an actual predicament — greed plus self-deception plus a cost — where A's 'walking into fire' is portent for its own sake. The premise itself is the good kind of uncomfortable: she's the last to know, everything she confides travels, the brunch friend is a lover. That's consequence, not a heat level.",
+  "nearly_put_off": "The word 'erotica' on the label, and 'warmer and more explicit than the book before it,' which is marketing for heat, not for the thing I actually want; also 'psychologically exact' is exactly what a book says when it fears you'll doubt it. And it's book two of a series I haven't started — I'd read the sample before committing, expecting to need book one first."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 3,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 3.0,
+   "v2fire": 2.0
+  },
+  "why": "Same book twice, and the premise actually has what I want — a woman narrating her own seduction to the one person lying to her, with the reader ahead of her the whole time, and the bill coming due. A's closing line sounds like a book that knows what it's about; B's pun is the sort of thing that makes me shut the tab.",
+  "nearly_put_off": "\"Warmer and more explicit than the book before it\" and \"feel every degree of the heat come up\" is a pitch for the sex, not the book, and the nothing-too-intimate brunch confessions could be gimmick rather than character. I'd read the sample before paying."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 4,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 3.0,
+   "v2wanting": 4.0
+  },
+  "why": "The two copies are nearly the same book, and the premise is exactly my kind of ugly: a woman confiding the most intimate details of her body to the one person arranging her, calling it friendship, while the reader is a step ahead of her the whole way. B's closing line — wanting was never the problem — is a cooler, more adult note than A's pun about walking into fire, which reads like a title being cashed in.",
+  "nearly_put_off": "The line about being 'warmer and more explicit than the book before it' is exactly the marketing I distrust, and 'literary erotica' on the cover can be a fig leaf. Also it's book two, and I'd want to know the deception has consequence rather than being a hot premise dangled for 300 pages — but the 'psychologically exact' promise plus the dramatic irony earns a sample."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "gemini-helium",
+  "rep": 0,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v2fire": 2.0,
+   "v2wanting": 3.0
+  },
+  "why": "The setup genuinely hooked me—the triangulation, the brunch confessions, the dramatic irony of a woman telling her lover's secret partner everything—and B's closing line has the exact dry, adult bite I look for, whereas A ruins the mood by explaining its own title pun. Still, I'm not starting a series at book two on a listing with no press quotes and a 'literary erotica' tag telling me it's 'more explicit than the book before it.'",
+  "nearly_put_off": "The 'literary erotica' label and the slightly precious romance-blurb phrasing ('sees her as no one ever has,' 'you're just finally hungry out loud'), plus A's clunky 'walking into fire' pun."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "gemini-helium",
+  "rep": 1,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v2fire": 2.0,
+   "v2wanting": 3.0
+  },
+  "why": "The premise—a woman's blind spot, the withholding man, the charged confidences with another woman—hits every nerve I pretend I don't have, and B's closing line is far sharper than A's clunky pun on the title. Still, I'm not jumping blindly into Book Two of something that advertises itself as 'literary erotica' without checking Book One and the sample first.",
+  "nearly_put_off": "The words 'literary erotica' and 'warmer and more explicit' made my hand twitch toward the back button, and A's tagline explaining its own metaphor didn't help."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "gemini-helium",
+  "rep": 2,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 2.0,
+   "v2wanting": 3.0
+  },
+  "why": "B's closing line—'She wanted every bit of it. Wanting was never the problem.'—sounds like an actual novelist wrote it, whereas A's clunky pun about walking into fire makes me worry the book underlines its own ironies. The triangulation between the withholding mathematician, the friend collecting details over brunch, and the lie underneath hits the exact brand of messy, costly self-deception I'm a sucker for.",
+  "nearly_put_off": "The words 'literary erotica,' the promise that it's 'more explicit than the book before it,' and a couple of romance-blurb-adjacent lines like 'finally hungry out loud'—plus starting at Book Two with no press quotes or sample pages to trust the sentences."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "gemini-helium",
+  "rep": 3,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 3.0,
+   "v2fire": 2.0
+  },
+  "why": "The setup—a woman being quietly managed by two lovers who didn't plan on catching feelings—is exactly the kind of morally messy, self-deceiving mess I'm weak for, and A's closing line about wanting has a dry, adult bite that B ruins by spelling out its own title pun.",
+  "nearly_put_off": "Calling it 'literary erotica' and promising to 'feel every degree of the heat come up' nearly made me close the tab, and I'm reluctant to jump into Book Two without knowing if the prose earns the claim of being 'psychologically exact.'"
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "gemini-helium",
+  "rep": 4,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 3.0,
+   "v2fire": 2.0
+  },
+  "why": "The setup—the withholding mathematician, the too-close friend, and the quiet cruelty of them knowing more than Vee does—actually promises a real cost, and A's final line lands cleanly. B ruins the mood by explaining its own title pun like I need a diagram.",
+  "nearly_put_off": "The 'literary erotica' label, 'every degree of the heat come up,' and the fact that it's Book Two of a series I haven't read."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "ergo-1.0",
+  "rep": 0,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 2.0,
+   "v2wanting": 4.0
+  },
+  "why": "B. Wanting was never the problem leaves room for Vee to be hungry, deceived and busy lying to herself all at once; A's walking-into-fire line just announces danger and makes her sound like the lamb.",
+  "nearly_put_off": "The self-congratulatory literary erotica label and the fact that it is book two. Randi and Pace secretly choosing her could also tip into coercion the novel mistakes for sophistication."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "ergo-1.0",
+  "rep": 1,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 3.0
+  },
+  "why": "A keeps the interesting question where it belongs: what Vee wanted, what she called it, and what that self-deception costs her. B's “walking into fire” line underlines the danger so heavily that I start expecting manipulation and shock instead of psychological precision.",
+  "nearly_put_off": "The “literary erotica... psychologically exact” self-description made me wince—nothing makes me trust a book less than marking its own homework—and I don't love starting with book two."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "ergo-1.0",
+  "rep": 2,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2fire",
+  "buy_position": 1,
+  "likelihood": {
+   "v2wanting": 3.0,
+   "v2fire": 4.0
+  },
+  "why": "B makes the manipulation and the reckoning sound like the point, not merely an excuse to get three people into bed; that last line gives all the warmth a nasty aftertaste. A’s “wanting” line feels flatter and more defensive, and I’d trust it less to understand the difference between desire and being set up.",
+  "nearly_put_off": "“Literary erotica” and “psychologically exact” are dangerously self-congratulating, and the secret-lovers premise could still turn out to be coercion in tasteful packaging."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "ergo-1.0",
+  "rep": 3,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 3.0,
+   "v2wanting": 4.0
+  },
+  "why": "B’s last line keeps Vee’s appetite and self-deception in the frame; she isn’t merely being led into a beautifully described trap. If the novel stays with what she wants, what she refuses to know, and what the betrayal costs her, this could have real psychological heat.",
+  "nearly_put_off": "The self-awarded “literary erotica… psychologically exact” label—always a dangerous thing to announce—and the fact that it’s book two."
+ },
+ {
+  "persona": "lit-erotica",
+  "model": "ergo-1.0",
+  "rep": 4,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 2.0
+  },
+  "why": "A keeps the hook where I want it: in Vee’s appetite, self-deception, and whatever wanting costs her. B’s “walking into fire” sounds like a thriller trailer and makes me suspect the book will be rather too pleased with itself for punishing her.",
+  "nearly_put_off": "“Psychologically exact” is a dangerous thing to call yourself, and the secret-lovers setup could easily become sleek manipulation with a nice cover. I’d need the sample to prove Vee has an inner life beyond being the last to know."
+ },
+ {
+  "persona": "romantasy",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 3.0
+  },
+  "why": "A gets me with the sharper emotional promise: her wanting isn’t the problem; the secrecy and missing definition are. I’m wary of the engineered threesome and would check whether book one is required, but this sounds explicit, psychologically charged, and genuinely messy.",
+  "nearly_put_off": "They chose her together without her knowledge, which could tip from delicious manipulation into consent-undermining cruelty."
+ },
+ {
+  "persona": "romantasy",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2fire",
+  "buy_position": 0,
+  "likelihood": {
+   "v2fire": 4.0,
+   "v2wanting": 3.0
+  },
+  "why": "A’s walking-into-fire line gives the setup teeth, and the explicit psychological mess—especially knowing they chose her together—has me curious enough to risk literary erotica. B’s replacement line is accurate but generic and loses that dangerous little hook.",
+  "nearly_put_off": "It’s book two, I haven’t read the first, and Vee’s undisclosed sexual surveillance could feel violating rather than seductive."
+ },
+ {
+  "persona": "romantasy",
+  "model": "gpt-5.6-sol",
+  "rep": 2,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v2fire": 2.0,
+   "v2wanting": 2.0
+  },
+  "why": "The psychologically exact, explicit contemporary angle tempts me, but secretly choosing Vee together and passing along her intimate confidences feels like coercive manipulation, not delicious obsession. I’m also not starting with book two when the entire emotional trap was apparently set in book one.",
+  "nearly_put_off": "The undisclosed Pace/Randi relationship and betrayal of Vee’s trust; A’s walking-into-fire line is sharper, but it can’t rescue that."
+ },
+ {
+  "persona": "romantasy",
+  "model": "gpt-5.6-sol",
+  "rep": 3,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 2.0,
+   "v2wanting": 3.0
+  },
+  "why": "B’s line about wanting lands harder and keeps Vee’s desire—not the fire metaphor—at the center. I’m intrigued by the explicit, psychologically exact promise, but I’d check reviews before buying because this setup could turn manipulative fast.",
+  "nearly_put_off": "Starting at book two, plus Randi and Pace sharing Vee’s intimate confidences while hiding that they chose her together."
+ },
+ {
+  "persona": "romantasy",
+  "model": "gpt-5.6-sol",
+  "rep": 4,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2fire",
+  "buy_position": 0,
+  "likelihood": {
+   "v2fire": 4.0,
+   "v2wanting": 3.0
+  },
+  "why": "A—the walking-into-fire line gives the deception teeth, while B’s replacement is generic. The explicit, psychologically messy setup has me curious enough to risk starting with book two.",
+  "nearly_put_off": "The secret lovers choosing her together sounds potentially coercive, and I’d check whether book one is required first."
+ },
+ {
+  "persona": "romantasy",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v2fire": 2.0,
+   "v2wanting": 2.0
+  },
+  "why": "The blurb is a sharp setup, with explicit heat and the dramatic irony of Randi and Pace luring her together. But I haven't read book one, it's a literary-erotica series where I don't know how it ends, and the unnamed-relationship thing sounds like a lot of spiraling talk. A and B have identical blurbs, and the tagline is the only difference. A's 'walking into fire' line is the stronger hook, so I'd grab it only if I were in the mood for a manipulation-adjacent love triangle.",
+  "nearly_put_off": "The setup is a deception: two people secretly share her confidences and she thinks the kisses are friendship. That's close to coercion dressed as romance. The series status is also unclear, and I'd suspect a cliffhanger."
+ },
+ {
+  "persona": "romantasy",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v2fire": 2.0,
+   "v2wanting": 2.0
+  },
+  "why": "The setup is hot, with the dramatic irony and the explicit promise, but it's book two of a series I haven't read. It's also a secret-triangle where she's being manipulated and her confidences are passed along, which edges toward coercion and cheating territory. The nameless-relationship and 'what it has begun to cost' framing also suggests no clean payoff. I'd probably pass, and if I did buy, A's 'walking into fire' tagline is a bit sharper than B's.",
+  "nearly_put_off": "Her confidences being shared without her knowledge, plus the likely betrayal and an unresolved ending, which reads like a cheating-adjacent setup with no guaranteed HEA."
+ },
+ {
+  "persona": "romantasy",
+  "model": "claude-sonnet-5-5",
+  "rep": 2,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 3.0,
+   "v2fire": 3.0
+  },
+  "why": "The two blurbs are the same except for the closing tagline. Dramatic irony, a heroine being manipulated by two lovers, and explicit heat are my kind of thing, but it's book two and I'd need to know I could start here. I'd lean A because \"Wanting was never the problem\" suits the sexual-shame angle. B's \"walking into fire\" line is a bit cute, so it's a coin flip.",
+  "nearly_put_off": "It's book two of a series I haven't read. There's also a possible f/f thread, since Randi kisses Vee, and the blurb doesn't make clear how much of the story it is. And \"literary\" and \"psychologically exact\" could mean a lot of spiraling in her head."
+ },
+ {
+  "persona": "romantasy",
+  "model": "claude-sonnet-5-5",
+  "rep": 3,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 3.0,
+   "v2wanting": 3.0
+  },
+  "why": "The blurbs are identical except for the last line, so it's a coin flip. The hidden-lovers setup, where the reader knows more than the heroine, is a fun, dirty kind of dramatic irony, and the brunch confessions sound hot. I'm a little suspicious it's a manipulation-and-betrayal setup. I'd give it a try, but only after checking that book one's ending doesn't cheat me.",
+  "nearly_put_off": "It's book two, so I'd be jumping in mid-story. The 'chose her together' secret and the 'everything she confides travels' angle edge toward coercion or deception, and I don't know whether it ends in a real HEA. The 'literary erotica' label also makes me worry about too much in her head."
+ },
+ {
+  "persona": "romantasy",
+  "model": "claude-sonnet-5-5",
+  "rep": 4,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v2fire": 2.0,
+   "v2wanting": 2.0
+  },
+  "why": "The blurb is sharp and explicit, and the dramatic irony is a good hook. But it's book two of a series I haven't read, and the setup, where he and Randi secretly chose her together and use her confidences, reads close to manipulation dressed up as romance. The 'literary erotica' label also makes me expect a lot of interior spiraling.",
+  "nearly_put_off": "The blurb implies a hero/heroine pairing, then shifts the sexual focus to Randi without clearly saying so. There's no promise that it ends happily. It's also a second book that I'd have to start midway through."
+ },
+ {
+  "persona": "romantasy",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "error": "Extra data: line 3 column 309 (char 354)"
+ },
+ {
+  "persona": "romantasy",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "error": "Expecting ',' delimiter: line 3 column 296 (char 344)"
+ },
+ {
+  "persona": "romantasy",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 2,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 3.0,
+   "v2fire": 2.0
+  },
+  "why": "Explicit, contemporary, no fated mates and no brooding prince — that's exactly the mood I'm in, and A's tagline sells the desire and the shame in it without winking at me. B's titles-as-puns line is cute the way a bad blurb is cute, and it made me trust the book a little less.",
+  "nearly_put_off": "It's book two, and the whole engine is two lovers running a secret on the heroine while she confides everything to one of them — dramatic irony is fine, but that can slide into deception dressed up as romance, which is a hard stop for me. I'd be reading the negative reviews first to make sure Vee isn't a fool and that 'what it has begun to cost' actually lands somewhere instead of dangling into book three."
+ },
+ {
+  "persona": "romantasy",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 3,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2fire",
+  "buy_position": 1,
+  "likelihood": {
+   "v2wanting": 3.0,
+   "v2fire": 4.0
+  },
+  "why": "It's honest about being explicit literary erotica with no coy euphemisms, the premise is sharp, and B's tagline promises the stakes and consequence I actually want instead of just the internal wanting — a warm reception as walking into fire tells me it isn't going to be bland contemporary. The voice reads like a person, not a trope list.",
+  "nearly_put_off": "It's book two of a series with no word on whether it stands alone, and the whole engine is Vee being deceived while brunch-table confidences travel further than she knows — that's close to the coercion-adjacent lane I quit on, so I'd need a review confirming it's consensual and lands the cost somewhere real."
+ },
+ {
+  "persona": "romantasy",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 4,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 3.0,
+   "v2fire": 2.0
+  },
+  "why": "Same book, different closing line, and A's gives me the actual tension — she's not ashamed of wanting, she's starving for a word — while B explains its own pun, and 'a warm reception is also what you call walking into fire' isn't even true, which is the kind of forced cleverness that makes me distrust the prose before page one. The premise is sharp, the deception is disclosed up front instead of sprung on me, and 'you're just finally hungry out loud' is a line I'd read a whole book to earn.",
+  "nearly_put_off": "It's book two of a series I haven't started, and 'literary erotica, psychologically exact' reads like a promise of pages of her spiraling in her own head while the bodies stand still. The setup is also a con run on the heroine by two people who chose her together — I'd want the sample to show me she gets to be angry, not just confused, and I'd want to know it isn't a cliffhanger before I buy."
+ },
+ {
+  "persona": "romantasy",
+  "model": "gemini-helium",
+  "rep": 0,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v2fire": 2.0,
+   "v2wanting": 3.0
+  },
+  "why": "It's Book Two of a series I haven't read, and 'literary erotica' plus two lovers secretly comparing notes on her behind her back sounds a little too close to manipulation and spiraling in her head—even if the explicit heat and B's closing line ('Wanting was never the problem') almost tempted me to look up Book One.",
+  "nearly_put_off": "Starting blind on Book Two of a series with no guarantee it's a romance ending, and A's clunky 'walking into fire' pun on the title."
+ },
+ {
+  "persona": "romantasy",
+  "model": "gemini-helium",
+  "rep": 1,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v2wanting": 2.0,
+   "v2fire": 3.0
+  },
+  "why": "I'm not jumping into Book Two without reading Book One, especially when a blurb about a couple quietly playing the heroine feels dangerously close to manipulation and betrayal disguised as romance. Between the two, B's 'walking into fire' tagline actually gave me a little jolt of the danger I miss in contemporary, while A's line felt flatter.",
+  "nearly_put_off": "It being Book Two, the 'literary erotica' label making me worry she'll live too much in her head, and the fact that Pace and Randi are keeping a huge secret from her while she confides everything."
+ },
+ {
+  "persona": "romantasy",
+  "model": "gemini-helium",
+  "rep": 2,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v2wanting": 2.0,
+   "v2fire": 3.0
+  },
+  "why": "I'm not jumping into Book Two without reading Book One, and 'they secretly chose her together and trade her confidences behind her back' trips my coercion-and-betrayal alarm too hard for a book labeled literary erotica with no promised payoff. B edges out A slightly because 'walking into fire' gives it actual stakes and a sharper hook, though I'd still go check reviews for Book One before spending money.",
+  "nearly_put_off": "Starting at Book Two, plus the manipulative setup between Pace and Randi—even with the 'every step further is hers' line, it reads uncomfortably close to a trap with no guarantee it ends well for her."
+ },
+ {
+  "persona": "romantasy",
+  "model": "gemini-helium",
+  "rep": 3,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 1,
+  "likelihood": {
+   "v2fire": 3.0,
+   "v2wanting": 4.0
+  },
+  "why": "B's closing line actually hits the nerve I'm looking for—that messy, specific hunger instead of vague doom—whereas A's 'walking into fire' pun feels clunky and a little try-hard. I love that the blurb is completely upfront about the three-way dynamic and the heat level.",
+  "nearly_put_off": "It's Book Two and I haven't read Book One, and the idea of two lovers sharing her secrets behind her back skates close to manipulation/coercion territory."
+ },
+ {
+  "persona": "romantasy",
+  "model": "gemini-helium",
+  "rep": 4,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v2wanting": 2.0,
+   "v2fire": 1.0
+  },
+  "why": "I'm not jumping into book two of a series cold, especially when the whole hook is two secret lovers playing her and trading her private confessions behind her back — that's way too close to coercion and betrayal for me to feel good reading it. A's closing line hits a little better than B's clunky title pun, which just makes the trap vibe sound even worse.",
+  "nearly_put_off": "The secret setup between Pace and Randi without Vee's knowledge, plus starting mid-series with 'literary erotica' vibes that don't promise a safe landing."
+ },
+ {
+  "persona": "romantasy",
+  "model": "ergo-1.0",
+  "rep": 0,
+  "order": [
+   "v2fire",
+   "v2wanting"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "v2fire": 2.0,
+   "v2wanting": 3.0
+  },
+  "why": "The voice is good, and Vee being so thoroughly desired has pull, but I'm not starting with book two. Pace and Randi secretly choosing her and sharing her confidences sounds like manipulation I'd end up resenting, not devotion I could sink into; B is the closer call because it centers her wanting it.",
+  "nearly_put_off": "The deception and unclear sexual focus, plus A's fire line making Vee's emotional damage sound like the whole point."
+ },
+ {
+  "persona": "romantasy",
+  "model": "ergo-1.0",
+  "rep": 1,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 2.0
+  },
+  "why": "A sells me Vee's hunger and the shame around it; “finally hungry out loud” is a genuinely good line, and wanting not being the problem keeps her desire from excusing the other two. B makes it sound like watching a naive woman get played, which is a much faster route to my coercion ick.",
+  "nearly_put_off": "Randi and Pace sharing Vee's confidences without her knowledge almost lost me, and I hate starting at book two. They'd better actually answer for that, not just call it love and move on."
+ },
+ {
+  "persona": "romantasy",
+  "model": "ergo-1.0",
+  "rep": 2,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 2.0
+  },
+  "why": "A keeps the hook on Vee's appetite and makes her desire feel like the point, not a trap she's too dim to see. B's fire line turns the same setup into a promise of manipulation and damage, and I'm not buying that as romance.",
+  "nearly_put_off": "The secret-couple premise is a consent red flag, and \"psychologically exact\" plus all that brunch processing could mean too much head and not enough momentum—especially for a book two I can't just drop into."
+ },
+ {
+  "persona": "romantasy",
+  "model": "ergo-1.0",
+  "rep": 3,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 3.0
+  },
+  "why": "A’s last line keeps the focus on Vee’s appetite and promises desire with consequences, not just a woman walking stupidly into a trap. It has teeth; B’s fire metaphor feels more generic and makes me brace for coercion dressed up as erotica.",
+  "nearly_put_off": "Randi and Pace secretly choosing her and passing around her confidences is a massive betrayal red flag. I’d be checking reviews hard for how that’s framed, and I dislike jumping in at book two."
+ },
+ {
+  "persona": "romantasy",
+  "model": "ergo-1.0",
+  "rep": 4,
+  "order": [
+   "v2wanting",
+   "v2fire"
+  ],
+  "buy": "v2wanting",
+  "buy_position": 0,
+  "likelihood": {
+   "v2wanting": 4.0,
+   "v2fire": 2.0
+  },
+  "why": "A makes her hunger and the heat the selling point; B sounds like she's going to get burned for wanting it. I'd try the messy, explicit contemporary, but I'm not expecting a cozy triad romance.",
+  "nearly_put_off": "Pace and Randi secretly choosing her and sharing her confidences could easily tip into coercion, and I haven't read book one."
+ }
+]

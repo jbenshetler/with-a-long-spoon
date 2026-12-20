@@ -24,7 +24,7 @@ External reader-facing copy for *With a Long Spoon* — marketing and positionin
 
 ## Volume 2 blurb (*A Warm Reception* · copy accepted 2026-10-20)
 
-*Written for the second fall book ({{Lesson}} through {{Nothing Underneath}}) after the 2026-10-09 split, from a full read of the volume and inside its arc summary (`meta-volumes.toml`). Pace's refusal to name it, Vee's new erotic life processed across Randi's brunch table, the game turning real at a cost. Tagline moved here from the retired spring alternate, which was written for this title. ~260 words before the comp line.*
+*Written for the second fall book ({{Lesson}} through {{Nothing Underneath}}) after the 2026-10-09 split, from a full read of the volume and inside its arc summary (`meta-volumes.toml`). Pace's refusal to name it, Vee's new erotic life processed across Randi's brunch table, the game turning real at a cost. Tagline moved here from the retired spring alternate, which was written for this title. ~260 words before the comp line. **Closer replaced 2026-12-20 (author):** "They welcomed her warmly. A warm reception is also what you call walking into fire." gave way to "She wanted every bit of it. Wanting was never the problem." (from the 2026-12-18 closer set) after a head-to-head with the era-2 personas: wanting won every persona, dark-romance stayed warned off, and readers called the fire line a pun that explains its own title (`audits/jacket/vol2/panel-20261220-1653/FINDINGS.md`).*
 
 > He gives her everything but a word for what they are.
 >
@@ -36,7 +36,7 @@ External reader-facing copy for *With a Long Spoon* — marketing and positionin
 >
 > Warmer and more explicit than the book before it, *A Warm Reception* lets the reader, a step ahead of Vee from the first page, feel every degree of the heat come up.
 >
-> They welcomed her warmly. A warm reception is also what you call walking into fire.
+> She wanted every bit of it. Wanting was never the problem.
 >
 > *Book Two of* With a Long Spoon. *Literary erotica: contemporary, explicit, and psychologically exact.*
 
