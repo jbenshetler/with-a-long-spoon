@@ -36,7 +36,7 @@ he only kisses her, and holds her longer than usual. Vee takes it as tenderness.
 reread it is the first deed of a man who now knows something. Unlike {{Made-Up}}, his
 face does not go still.
 
-**{{Pillows}} (Pace POV, a Randi–Pace chapter, before {{Grace}}).**
+**{{Pillows}} (Wed Feb 17; Pace POV; a Randi–Pace chapter, before {{Grace}}).**
 The beats, in order (author 2026-12-21):
 
 1. **Sex as cover: {{Gesso}}, told filthy.** Randi is raw. {{Inversion}} has just made her pay
@@ -77,7 +77,10 @@ The beats, in order (author 2026-12-21):
    picture of falling" (`dancer.md:247`). Then she tells him what the kisses mean to her,
    and that around Vee she can laugh freely because she isn't afraid of how she looks.
    Everything she tells him actually happened on the page. Keep this beat tight.
-8. **She apologizes, too hard on herself.**
+8. **She apologizes to Pace, too hard on herself.** Randi is submissive and masochistic: the
+   world outside gets a queen, and Pace gets a person. She has betrayed the trust of the only
+   man who has ever seen her (the bench: "There you are"). What she is sorry for is the
+   breach with him, not with Vee. In her register, apologizing too hard is asking to be hurt.
 9. **He apologizes, for {{Four}}.** He should have called. (In *The Usual*, `the-usual.md:143`,
    he waited six weeks because "she had always been the one who came, and the choosing was
    hers.") This isn't what he thought it would be. It's more than a bit of fun, and he
@@ -95,13 +98,18 @@ The beats, in order (author 2026-12-21):
 - Bodies hot from pressing together, faces wet. Randi kisses him tentatively, testing
   whether they are all right. He kisses her back through the salt, slowly at first, then
   quickly. **The sex never mentions Vee.**
-- No punishment. ({{In Her Place}}'s frame is untouched.)
+- No punishment. Her over-apology asks for it, and he doesn't give it; he apologizes back
+  instead (beat 9). ({{In Her Place}}'s frame is untouched.)
 
 **{{Grace}}.** Pace knows everything when he asks for the Telling and gives Vee the key: the
 forgery, the want, and the fear.
 
-**Crowding (author 2026-12-21).** It is crowded, but this is the most natural place in the
-volume for all of it. It flows with a little arranging, and some beats stay tight.
+**Crowding and length (author 2026-12-21).** It is crowded, but this is the most natural
+place in the volume for all of it, and it flows with a little arranging. Length is not the
+worry; the book writes long. Draft with extra words and trim back afterward. What matters
+is that it flows and that every beat is motivated: never choppy, never unmotivated. Don't
+compress beats to a word budget. That includes Pace's apology: it is the most he has ever
+said, so give it room, in his register, rather than clipping it into fragments.
 
 ## Dropped
 
@@ -115,8 +123,7 @@ volume for all of it. It flows with a little arranging, and some beats stay tigh
 1. ~~Pace's suspicion in {{Safely Held}}~~: decided, (b) above.
 2. ~~{{Pillows}} as one chapter or two~~: decided, one chapter, containing the realization
    and the confrontation.
-3. **{{Pillows}}'s date and place:** after {{Held Loosely}} (Tue Feb 16) and before {{Grace}}
-   (Fri Feb 26), as in the chronology now?
+3. ~~{{Pillows}}'s date~~: decided, **Wed Feb 17**, the day after {{Held Loosely}} (Tue Feb 16), at Pace's (author 2026-12-21).
 4. **When applied, update:** the reveal plan (supersede "Vee takes the message back to Pace"
    and the "Proposed shape"; answer open questions 3 and 4); the chronology entries
    ({{The Bricklayers Game}}, {{Safely Held}}, {{Pillows}}, {{Grace}}); the Volume 3 arc
