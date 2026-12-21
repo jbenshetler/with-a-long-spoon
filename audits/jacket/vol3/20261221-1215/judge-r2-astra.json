@@ -1,0 +1,92 @@
+{
+  "ranking": ["C3", "C6", "C4", "C2", "C5", "C1"],
+  "notes": {
+    "C3": {
+      "promises": [
+        {"promise": "Reconciliation without December's answer.", "check": "KEPT: the unresolved relationship question carries forward."},
+        {"promise": "Tender, explicit control games, feeding, body painting, and Vee's agency.", "check": "KEPT: supported by the romance and body strands."},
+        {"promise": "Randi's attention encourages wants Vee struggles to name.", "check": "KEPT: supports the central tension without disclosing its resolution."},
+        {"promise": "Further kissing, without sex between the women.", "check": "KEPT: consistent with the stated ceiling; the supplied arc does not independently establish the precise kiss choreography."},
+        {"promise": "Denial becomes difficult; the lovers' shared plan becomes emotionally real.", "check": "KEPT: pressure rather than disclosure of protected turns."}
+      ],
+      "strength": "Best overall balance: all three principals are identified immediately, consent feels active, and the women's ceiling is legible. Warmth and unease coexist without promising cruelty or a threesome.",
+      "weakness": "The first sentence is overloaded. 'Hungrily, unmistakably, and no further' is grammatically awkward, and the table ending explains the title's charge a little too insistently.",
+      "revise": "Shorten the opening while retaining all three identities in one sentence.",
+      "unkept": []
+    },
+    "C6": {
+      "promises": [
+        {"promise": "Vee returns without the requested word.", "check": "KEPT."},
+        {"promise": "Tender bodily attention, control games, painting, and increasing nerve.", "check": "KEPT in substance; arriving unannounced and disrupting his composure are not independently established by this outline."},
+        {"promise": "Vee's feelings about Randi change, she withholds truth from Pace, and maintains a friendship boundary.", "check": "KEPT: the denial and lying are supported."},
+        {"promise": "Pace and Randi chose Vee together; the game becomes real and costly.", "check": "KEPT."}
+      ],
+      "strength": "Most natural sustained prose. Pace's appeal is tangible, Vee has agency, and the deception remains emotionally complicated rather than predatory.",
+      "weakness": "The opening repeats itself, delaying the volume's central tension. 'Holds the line' does not clearly tell the sapphic reader that kissing is this volume's ceiling. Explicitness appears only in the inherited series line.",
+      "revise": "Replace the repeated return-to-Pace sentence with a clear statement that the women's physical intimacy remains at kissing.",
+      "unkept": []
+    },
+    "C4": {
+      "promises": [
+        {"promise": "Reconciliation leaves the December question unanswered.", "check": "KEPT."},
+        {"promise": "Pace's care and Randi's attention make Vee feel cherished and bolder.", "check": "KEPT."},
+        {"promise": "A returned kiss, no further physical escalation between the women, and desire intruding into Vee's sex with Pace.", "check": "KEPT in broad outline; the last element approaches the protected Grace realization."},
+        {"promise": "Control games make confession pleasurable.", "check": "RISK: potentially points toward the protected Telling, though it does not explicitly disclose it."},
+        {"promise": "The shared plan becomes real, Vee conceals desire, and everyone is trapped.", "check": "KEPT as tightening pressure, not a literal outcome."}
+      ],
+      "strength": "Strong rhythm and warmth, with an unusually effective final tightening. Clearly signals female desire without promising female-female sex.",
+      "weakness": "Pace is initially untagged. The movement from the kiss's taste into his bed comes too close to packaging the curtain's private emotional mechanism.",
+      "revise": "Replace the kiss-following-her-into-bed clause with pressure about what Vee cannot tell Pace.",
+      "unkept": []
+    },
+    "C2": {
+      "promises": [
+        {"promise": "Unanswered reconciliation and a kiss that unsettles friendship.", "check": "KEPT."},
+        {"promise": "Shared selection, real feelings, feeding, painting, and chosen surrender.", "check": "KEPT."},
+        {"promise": "One hungry kiss is the women's physical ceiling.", "check": "KEPT in scope; exact enumeration is not established by the supplied outline."},
+        {"promise": "Vee spends the remainder consciously wanting more.", "check": "UNKEPT: replaces the volume's struggle toward recognition with a settled ongoing state."},
+        {"promise": "Desire destabilizes control and belonging.", "check": "KEPT as pressure."}
+      ],
+      "strength": "Excellent opening hook and clear physical ceiling. The concrete attention and pleasure should attract both primary readers.",
+      "weakness": "The names arrive before their tags, and 'This is the volume in which' turns the jacket into an editorial explanation. It overstates Vee's sustained recognition.",
+      "revise": "Replace the sentence announcing the volume's kiss with a sentence showing Vee's continuing difficulty naming what it means.",
+      "unkept": ["though Vee spends the rest of it wanting more"]
+    },
+    "C5": {
+      "promises": [
+        {"promise": "Unresolved reconciliation, attentive care, painting, games, and growing nerve.", "check": "KEPT in substance; several scene-level details exceed the outline's verification."},
+        {"promise": "The lovers' shared game becomes real and costly.", "check": "KEPT."},
+        {"promise": "A sorority-party joke kiss becomes meaningful, Vee reciprocates and withholds information.", "check": "PARTLY VERIFIED: concealment and escalating desire are supported; the party and joke staging are not established here."},
+        {"promise": "Kissing remains the ceiling and Pace remains central.", "check": "KEPT."},
+        {"promise": "Freely chosen desire carries danger.", "check": "KEPT as the dark cue."}
+      ],
+      "strength": "Specific bodily care and reciprocal play give the primary readers something attractive to buy. The physical ceiling is unmistakable.",
+      "weakness": "The enormous opening sentence buries the hook. 'Pace remains the centre' is positioning machinery, and calling the book a romance activates precisely the ending contract the brief rejects.",
+      "revise": "Replace the explicit declaration of Pace's centrality with an active sentence showing Vee choosing intimacy with him.",
+      "unkept": ["this tender, explicit romance"]
+    },
+    "C1": {
+      "promises": [
+        {"promise": "Unanswered reconciliation, tender control, and increased bodily confidence.", "check": "KEPT."},
+        {"promise": "Randi wants Vee more openly.", "check": "UNKEPT as stated: the supplied arc emphasizes Randi's fear of telling Vee, not increasing openness."},
+        {"promise": "A crowded-party kiss is reciprocated and is the women's physical ceiling.", "check": "PARTLY VERIFIED: the ceiling fits; the location and choreography are not established by this outline."},
+        {"promise": "The kiss intrudes into Pace's bed and confession becomes pleasure.", "check": "RISK: clusters suggestively around the protected realization and Telling."},
+        {"promise": "The shared plan becomes real while secrecy, shame, and cost intensify.", "check": "KEPT as pressure."}
+      ],
+      "strength": "Immediate relationship friction, appealing care, and an explicit ceiling give it commercial clarity.",
+      "weakness": "Randi's advertised openness mischaracterizes the tension. Multiple danger signals overwhelm the requested single dark cue, and the ending asserts inevitable cost more heavily than the volume needs.",
+      "revise": "Replace Randi's increasing openness with her difficulty concealing what she wants.",
+      "unkept": ["wants her more openly than Vee can bear to understand"]
+    }
+  },
+  "lines": [
+    {
+      "id": "C5",
+      "line": "Pace invents the games; Vee chooses, again and again, to step into them."
+    },
+    {
+      "id": "C2",
+      "line": "Vee has Pace back, but not the answer she demanded in December."
+    }
+  ]
+}

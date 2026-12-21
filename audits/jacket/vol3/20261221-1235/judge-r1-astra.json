@@ -1,0 +1,137 @@
+{
+  "ranking": ["C3", "C2", "C8", "C5", "C4", "C6", "C7", "C1"],
+  "notes": {
+    "C3": {
+      "promises": [
+        {"promise": "Reconciliation brings affection, food, pleasure and more daring control games.", "status": "KEPT"},
+        {"promise": "December's unanswered demand remains a pressure.", "status": "KEPT"},
+        {"promise": "Vee reciprocates Randi's kiss; the women's physical progression stops at kissing.", "status": "KEPT"},
+        {"promise": "Vee struggles with wanting Randi and turns toward Pace.", "status": "KEPT"},
+        {"promise": "All three know the game is running.", "status": "UNKEPT: Vee does not know the shared design; the sentence conflates consensual erotic play with the concealed plan."},
+        {"promise": "Randi and Pace secretly chose Vee, and their feelings now cost all three.", "status": "KEPT"},
+        {"promise": "Vee retains agency.", "status": "KEPT"}
+      ],
+      "strength": "The strongest complete sales contract: Pace anchors the warmth and erotic control, Randi's thread has a clear physical ceiling, and the ending supplies cost without disclosing the landing. Both primary readers have a reason to buy; the sapphic reader knows what she is buying.",
+      "weakness": "The sentence about everyone knowing the game introduces a central factual contradiction. The opening also leaves Pace untagged until sentence two. 'This time' makes the otherwise valuable kissing ceiling sound slightly procedural.",
+      "revise": "Replace the everyone-knows sentence with a direct statement that Vee does not know Pace and Randi chose her together.",
+      "unkept": ["Vee, Pace, and Randi all know the game is still running—except Vee does not know that Randi and Pace are lovers, or that they chose her together."]
+    },
+    "C2": {
+      "promises": [
+        {"promise": "Vee rationalizes her attraction to Randi and keeps thinking about their kiss.", "status": "KEPT"},
+        {"promise": "Vee and Pace have reconciled, while his verbal answer remains missing.", "status": "KEPT"},
+        {"promise": "Pace offers care and explicit control games shaped by Vee's willing participation.", "status": "KEPT"},
+        {"promise": "Another kiss intensifies the women's attraction, without sex between them.", "status": "KEPT"},
+        {"promise": "Vee denies Randi's significance while remaining involved with Pace.", "status": "KEPT"},
+        {"promise": "Pace and Randi's concealed joint plan continues beneath real affection.", "status": "KEPT"},
+        {"promise": "Love makes the game dangerous.", "status": "KEPT"}
+      ],
+      "strength": "The best immediate hook and an unusually efficient combination of explicit pleasure, attentive dominance and freely chosen participation. The kissing ceiling prevents the most consequential reader mismatch.",
+      "weakness": "Opening on Randi and later saying Vee merely 'tells herself' Pace is central can suggest the real romance will replace him. Neither woman is identified at first mention. 'Every explicit pleasure' sounds like marketing language inserted into otherwise inhabited prose.",
+      "revise": "Make Pace's central relationship an affirmative fact rather than something Vee tells herself.",
+      "unkept": []
+    },
+    "C8": {
+      "promises": [
+        {"promise": "Vee and Pace are reunited, but December's demand remains unanswered.", "status": "KEPT"},
+        {"promise": "Vee's initiated kiss with Randi develops beyond friendly meaning.", "status": "KEPT"},
+        {"promise": "Pace's control games develop through Vee's agency and growing bodily confidence.", "status": "KEPT"},
+        {"promise": "Randi's feelings deepen while Vee alternates kissing and distance.", "status": "KEPT"},
+        {"promise": "The concealed joint plan continues and increasingly costs its makers.", "status": "KEPT"},
+        {"promise": "This volume is warmer and more explicit than Book Two.", "status": "KEPT"},
+        {"promise": "Freely chosen pleasure carries danger.", "status": "KEPT"}
+      ],
+      "strength": "The cleanest continuation of the previous jacket's voice. The three-name sentence is lucid, the control-and-nerve premise is prominent, and warmth precedes danger. It sells the primary readers effectively without spending a protected turn.",
+      "weakness": "The sapphic progression has no explicit ceiling: kisses, clearer wanting and rising heat can collectively promise more than kissing. The opening closely repeats the previous jacket's construction, and the final aphorism feels inherited rather than specific to this volume.",
+      "revise": "State within the Randi paragraph that the women's physical progression in this volume remains kissing.",
+      "unkept": []
+    },
+    "C5": {
+      "promises": [
+        {"promise": "Vee wants language for both her relationship with Pace and her feelings about Randi.", "status": "KEPT"},
+        {"promise": "The reconciliation restores Pace's care and Randi's intimate confidences.", "status": "KEPT"},
+        {"promise": "Pace demonstrates love while withholding the requested verbal answer.", "status": "KEPT"},
+        {"promise": "Vee's kiss with Randi acquires an unfriendly meaning she resists naming.", "status": "KEPT"},
+        {"promise": "The concealed plan becomes emotionally real and costly.", "status": "KEPT"},
+        {"promise": "Control games intensify through Vee's nerve, consent and self-deception.", "status": "KEPT"},
+        {"promise": "The volume increases warmth and explicitness while tightening the danger.", "status": "KEPT"}
+      ],
+      "strength": "Elegant architecture: the two words organize the volume's competing pressures without revealing their resolution. Care, control and self-deception work together, and the food imagery earns its place.",
+      "weakness": "The opening leaves all three names untagged. The women's ceiling remains unstated, and the county-road detail spends space without strengthening this volume's question. The borrowed house-style tagline and familiar consent phrasing reduce freshness, though the supplied evidence does not establish a quotation from the manuscript.",
+      "revise": "Replace the county-road recap with a clear kissing-only ceiling for the women's thread.",
+      "unkept": []
+    },
+    "C4": {
+      "promises": [
+        {"promise": "Vee is reconciled with Pace and closer to Randi.", "status": "KEPT"},
+        {"promise": "Pace and Randi remain secret lovers pursuing their shared choice of Vee.", "status": "KEPT"},
+        {"promise": "Pace publicly becomes her boyfriend while continuing intimate care and body-focused attention.", "status": "KEPT: the public naming and painting are supported; the supplied arc does not verify every scene detail or 'everyone she loves'."},
+        {"promise": "The December demand remains unanswered.", "status": "KEPT"},
+        {"promise": "Kissing Randi becomes difficult to dismiss but goes no further this spring.", "status": "KEPT"},
+        {"promise": "Warmth, explicitness and emotional involvement increase.", "status": "KEPT"},
+        {"promise": "Vee's belonging has an ominous second meaning.", "status": "KEPT"}
+      ],
+      "strength": "The best first-mention identification and one of the clearest sapphic ceilings. Domestic particulars give the warmth substance, and the closing double meaning belongs to this title.",
+      "weakness": "The middle becomes an inventory of scenes. Consent and Vee's nerve are largely absent, while the dark cue is too oblique to reliably interrupt a romance-shaped expectation. The boyfriend announcement followed by the missing 'word' also needs greater semantic care.",
+      "revise": "Replace one sentence of Pace's scene inventory with a sentence showing Vee actively choosing the next step in their control games.",
+      "unkept": []
+    },
+    "C6": {
+      "promises": [
+        {"promise": "Vee has regained Pace but cannot name what is happening with Randi.", "status": "KEPT"},
+        {"promise": "Pace feeds her, publicly names the relationship and paints her body.", "status": "KEPT: the broad developments are supported; the universal claim about her friends is not independently established."},
+        {"promise": "Vee chooses the progression, while Pace's requested declaration remains absent.", "status": "KEPT"},
+        {"promise": "Randi receives intimate confidences and their kissing becomes genuinely desired.", "status": "KEPT"},
+        {"promise": "A kiss begins as a performance for a watching man.", "status": "UNVERIFIED: this staging is not established in the supplied arc."},
+        {"promise": "The secret shared plan becomes real and costly for all three.", "status": "KEPT"},
+        {"promise": "The volume is warmer and more explicit, with Vee's belonging secretly arranged.", "status": "KEPT"}
+      ],
+      "strength": "Concrete domestic affection makes Pace appealing, and the bodily disagreement with Vee's denial supplies useful interior tension.",
+      "weakness": "The repeated 'He' sentences read as a list. Advertising the kiss as a show for a man undermines the women's independent desire, even with the subsequent correction. It lacks a kissing ceiling, repeats the table-setting image, and never puts all three names in one sentence.",
+      "revise": "Replace the mixer sentence with a statement of reciprocal kissing and its physical limit this volume, without the watching-man framing.",
+      "unkept": []
+    },
+    "C7": {
+      "promises": [
+        {"promise": "Vee enjoys belonging and care with Pace while his requested word remains withheld.", "status": "KEPT"},
+        {"promise": "Pace feeds her, paints her and publicly names himself her boyfriend.", "status": "KEPT"},
+        {"promise": "Vee sees Pace and Randi socializing warmly.", "status": "KEPT"},
+        {"promise": "Intimate confidences and kisses develop into attraction Vee resists naming.", "status": "KEPT"},
+        {"promise": "The decisive kiss begins as a performance for a watching man.", "status": "UNVERIFIED: the supplied arc does not establish this staging."},
+        {"promise": "Pace and Randi secretly chose Vee; the game becomes real while her steps remain voluntary.", "status": "KEPT"},
+        {"promise": "The volume is warmer and more explicit.", "status": "KEPT"},
+        {"promise": "Vee is the unwitting object of everyone's appetite.", "status": "UNKEPT: the ending overstates a collective predatory relationship and substitutes it for the specified mutually entrapping game."}
+      ],
+      "strength": "The opening ties nourishment to belonging naturally, and the public boyfriend beat gives the relationship visible movement.",
+      "weakness": "The final sentence names the appetite and sells the predatory reading the brief rejects. The women's kiss is again marketed through male spectatorship, its ceiling is absent, and the isolated heat claim feels appended. Warm domestic detail cannot fully undo that final positioning.",
+      "revise": "Replace the final sentence with pressure on all three participants rather than an image of Vee as everyone's intended meal.",
+      "unkept": ["Everyone at this table is hungry. Only Vee thinks she's a guest."]
+    },
+    "C1": {
+      "promises": [
+        {"promise": "Randi is Vee's glamorous confidante and kissing friend.", "status": "KEPT"},
+        {"promise": "Vee has returned to Pace, who supplies pleasure, safety and social belonging.", "status": "KEPT"},
+        {"promise": "Randi is the woman chosen together.", "status": "UNKEPT: the sentence assigns Vee's role in the plan to Randi."},
+        {"promise": "Pace's requested word remains absent; Vee cannot name what Randi means.", "status": "KEPT"},
+        {"promise": "A consequential kiss intensifies Vee's denial and sends her toward Pace.", "status": "KEPT"},
+        {"promise": "Pace elicits truth while Vee conceals another truth.", "status": "KEPT as pressure-language, but perilously close to advertising the protected final mechanism."},
+        {"promise": "The plan continues, becomes real and costly, and preserves Vee's voluntary participation.", "status": "KEPT"},
+        {"promise": "This warmer, more explicit volume reaches heightened belonging over a concealed design.", "status": "KEPT"}
+      ],
+      "strength": "Tenderness, safety and voluntary participation are clear. The final pairing of real affection with concealed design captures the series' central tension economically.",
+      "weakness": "A grammatical error reverses the central configuration. Randi dominates the opening, Vee first appears untagged, and 'Randi gives her another word she cannot bear to name' confuses words with feelings. The truth-telling passage approaches protected material, while 'a single' kiss gives a misleadingly narrow account of the women's progression.",
+      "revise": "Rewrite the second paragraph so it explicitly says that Randi and Pace chose Vee together.",
+      "unkept": ["Vee, a college junior, has returned to Pace, the young mathematician she loves, while Randi remains between them: her confidante, his secret lover, and the woman they chose together."]
+    }
+  },
+  "lines": [
+    {
+      "id": "C5",
+      "line": "As his games of control grow more intimate and her nerve rises to meet them, every step remains hers—including the ones she can only take by lying to herself."
+    },
+    {
+      "id": "C4",
+      "line": "This spring it goes no further than kisses, and kisses are enough to keep her awake."
+    }
+  ]
+}

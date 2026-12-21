@@ -149,7 +149,7 @@ fact_checkpoint = "consensus"
 # hits reliably; via OpenRouter it did not. Helium's settings stay as tested (direct,
 # chat, the model's default thinking).
 layout = "chat"
-gemini_route = "google"
+gemini_route = "google"   # every tool that routes Gemini reads this: direct Google API, not OpenRouter (author 2026-12-21)
 # The model that audits those checkpoints' fact sections against the raw prose
 # (tools/checkpoint_audit.py; runs itself at mint and on first capture use). Needs a
 # context window for the whole raw book through the boundary (~370k tokens at ch70).

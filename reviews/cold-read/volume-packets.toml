@@ -16,7 +16,7 @@
 # refresh this inline copy. Stamp before syncing the text and the packet will
 # serve stale copy while reporting "in sync."
 
-blurb_source_sha256 = "039ffbeda8f091ae0ccde202d572671a18984bd821cb797c6b34264e354deeb6"
+blurb_source_sha256 = "2a83fa20b0873957a395598f36641800362ee294943343c9e33e64821f609df2"
 
 [volumes."1"]
 opening_slug = "the-bench"
@@ -59,7 +59,7 @@ The jacket / blurb page:
 >
 > *Book Two of* With a Long Spoon. *Literary erotica: contemporary, explicit, and psychologically exact.*'''
 
-# Volume 3 (spring-1, "A Place at the Table") — full jacket, accepted 2026-11-18
+# Volume 3 (spring-1, "A Place at the Table") — full jacket, accepted 2026-12-21
 # (the copy under "## Volume 3 blurb" in meta/meta-blurb.md).
 [volumes."3"]
 opening_slug = "missed-a-spot"
@@ -67,15 +67,15 @@ packet = '''On the cover: the series line **WITH A LONG SPOON · BOOK THREE**, t
 
 The jacket / blurb page:
 
-> Randi and Pace chose Vivienne "Vee" Thorne together, before she knew either of them. She thinks she found them on her own.
+> One word would tell college junior Vee Thorne what she is to Pace, the young mathematician whose care is as exact as his desire; another would name what she wants from Randi, her glamorous best friend—a hunger Vee can no longer call only friendship.
 >
-> Vee is a college junior. Pace, a mathematician, can show her love in a hundred ways and cannot say it. In December she asked him for the word, and when he wouldn't give it she walked out. After the coldest winter of her life she went back, on Randi's advice, and surprised him on his porch. They are together again. What she asked for in December has never come up since.
+> Their reconciliation restores Pace's care and Randi's confidences, but never answers what Vee demanded in December. He can fill a house, a table, and her body with proofs of love; she still waits for the word.
 >
-> And there is Randi, glamorous and rich, the best friend Vee has ever had, the one she tells everything. The night Vee came to her in tears, Vee kissed her. Not the goodbye Randi always gives her. Vee started this one herself. She has a dozen reasons it meant nothing, and she keeps needing another.
+> What Vee still cannot see is that Pace and Randi are lovers, that they chose her together, and that the game has become real enough to cost them all. As the games between them grow more intimate and her nerve rises to meet them, every open door is an invitation and every step is hers—including the ones she can take only by lying to herself.
 >
-> *A Place at the Table* is warmer and more explicit than the book before it.
+> Warmer and more explicit than Book Two, *A Place at the Table* keeps the reader a step ahead of Vee, close enough to feel every tenderness tighten.
 >
-> She has a place at the table. She thinks she's a guest.
+> Every door opens at her choosing. She is still finding which room is hers.
 >
 > *Book Three of* With a Long Spoon. *Literary erotica: contemporary, explicit, and psychologically exact.*'''
 

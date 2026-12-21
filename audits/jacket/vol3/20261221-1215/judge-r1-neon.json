@@ -1,0 +1,91 @@
+{
+  "ranking": ["C10", "C5", "C4", "C8", "C6", "C3", "C2", "C1", "C7", "C9"],
+  "notes": {
+    "C10": {
+      "strength": "Warm, explicit, and emotionally charged prose that hits both target readers while setting the sapphic ceiling naturally ('One long kiss is as far as the women go, but its taste follows Vee into Pace's bed') without male-gaze staging, and cleanly foregrounding that Randi and Pace are lovers who chose Vee together.",
+      "weakness": "Vee and Pace appear as bare names in sentence one before being tagged in sentence three, and it attributes the kiss to Randi at a party rather than the aftermath of the kiss Vee started in Book Two.",
+      "revise": "Tag Vee and Pace in the opening two sentences and reframe the kiss as the one Vee started that will not stay a friend's kiss.",
+      "unkept": [
+        "At a crowded party, Randi kisses her."
+      ]
+    },
+    "C5": {
+      "strength": "Disciplined and series-true: tags all three principals in sentence one, carries the food and appetite imagery, uses positive consent phrasing ('He opens doors; every step through them is hers'), avoids male-gaze framing, and keeps every restricted turn unspent.",
+      "weakness": "'Only the reader knows' reads slightly meta compared to Book Two's 'What Vee cannot see', paragraph two leans list-y, and the sapphic ceiling is implied through denial rather than stated plainly enough to prevent sapphic readers from expecting sex.",
+      "revise": "Replace 'Only the reader knows' with 'What Vee cannot see is that' and add one in-voice clause making clear the women go no further than that kiss.",
+      "unkept": []
+    },
+    "C4": {
+      "strength": "Fluid, warmth-first jacket voice that matches Book Two closely, tags all three principals at first mention, names all three in one sentence, and avoids 'staged for a boy' framing while landing a sharp dark cue.",
+      "weakness": "The sapphic ceiling is too open-ended ('Telling herself why she wants to do it again is harder' leaves room for a sapphic reader to expect consummation), and 'the truer her answer, the more pleasure he gives her' edges close to spending the Telling mechanic.",
+      "revise": "Make the ceiling between Vee and Randi unmistakably legible (nothing beyond that kiss) and broaden the line about Pace's games so it does not telegraph the Telling.",
+      "unkept": []
+    },
+    "C8": {
+      "strength": "Standout sensory prose ('names every inch of her aloud in the winter daylight'), an effortless in-voice sapphic ceiling, clear dramatic irony, and the sharpest closing beat in the field ('Everyone at the table means it now. No one can get up.').",
+      "weakness": "No single sentence names all three principals (Vee is on a pronoun in sentence two), Pace and Randi appear before their tags, and 'a kiss staged for a boy across the room' trips the sapphic reader's male-gaze alarm.",
+      "revise": "Combine Vee, Pace, and Randi by name with brief tags in one opening-half sentence and remove 'staged for a boy across the room' so the women's desire reads as their own.",
+      "unkept": [
+        "Then, at Randi's sorority mixer, a kiss staged for a boy across the room stops being a joke halfway through."
+      ]
+    },
+    "C6": {
+      "strength": "The first three paragraphs have genuine literary warmth, clear legibility at first mention, strong consent-as-agency phrasing, and a clean single-sentence statement of the lovers' plan.",
+      "weakness": "Paragraph four collapses into brief-compliance language ('The women go no further than that kiss; Pace remains the centre of this tender, explicit romance'), introduces British spelling ('centre'), and uses 'romance' on the jacket, which risks triggering HEA expectations.",
+      "revise": "Rewrite paragraph four in the warm, dramatic voice of paragraphs one through three, dropping 'romance' and weaving the ceiling into Vee's denial rather than stating it as a disclaimer.",
+      "unkept": [
+        "Then, at a sorority party, a kiss between Vee and Randi staged as a joke stops being one for Vee."
+      ]
+    },
+    "C3": {
+      "strength": "All three principals are named and tagged above the fold, the concrete details with Pace feel warm and earned, and the sapphic ceiling is integrated smoothly into Vee's avoidance.",
+      "weakness": "Never states that Pace and Randi are lovers (only that they 'chose her together'), which blunts the core dramatic irony; 'a show for a boy' trips the sapphic male-gaze guard; uses 'romance' on the jacket.",
+      "revise": "State plainly in paragraph one that Pace and Randi are lovers, cut 'a show for a boy', and replace 'deepens a tender romance' with non-romance-shelf phrasing.",
+      "unkept": [
+        "Then Randi kisses her on a crowded dance floor, laughing it off as a show for a boy."
+      ]
+    },
+    "C2": {
+      "strength": "Electric opening hook ('a buttoned coat with nothing beneath it'), clear tags at first mention, strong dramatic irony, and a memorable closing line playing directly on the title.",
+      "weakness": "Fails both sapphic guards by framing the kiss as 'staged to tease a boy' and leaving no legible ceiling ('her body running ahead of her' invites readers to expect f/f sex), and omits 'explicit' from the body copy.",
+      "revise": "Cut 'staged to tease a boy', state clearly that the women go no further than that kiss while Pace remains the center of her bed, and weave 'explicit' into the body copy.",
+      "unkept": [
+        "Then comes a sorority dance and a kiss staged to tease a boy, and Vee learns it was never going to stay a show."
+      ]
+    },
+    "C1": {
+      "strength": "Punchy opening line, clear Pace-centered heat and agency, and a clean closing dark cue ('Now the bill is coming due.').",
+      "weakness": "Never tells the reader that Randi and Pace are lovers (only 'the secret plan that drew them together'), leaves Vee bare in sentence one, and breaks immersion with checklist prose ('Pace remains the center of Vee's bed, while the women's desire stays at charged kisses').",
+      "revise": "Name explicitly that Randi and Pace are lovers who chose Vee together, and rewrite the compliance sentence in paragraph three as dramatic tension rather than a content note.",
+      "unkept": [
+        "Yet the kiss Randi, her glamorous best friend, pulls her into on a dance floor refuses to stay a joke."
+      ]
+    },
+    "C7": {
+      "strength": "Correctly credits Vee with starting the kiss in the opening hook, foregrounds the lovers' plan cleanly, and keeps warmth and dread balanced.",
+      "weakness": "Directly contradicts the series timeline by promising that this is the volume where the goodbye kisses become one real kiss (that happened in Book Two), uses painfully meta phrasing ('This is the volume in which...'), and leaves all three principals untagged in the first two sentences.",
+      "revise": "Tag Vee, Pace, and Randi at first mention and replace the meta 'This is the volume in which' sentence with Vee's present-tense denial of the kiss she already started.",
+      "unkept": [
+        "This is the volume in which the women’s lingering goodbye kisses become one real, hungry kiss"
+      ]
+    },
+    "C9": {
+      "strength": "Confident, erotic, character-driven prose in the first three paragraphs with strong female agency, clear tagging at first mention, and a crisp sapphic ceiling.",
+      "weakness": "Explicitly spends the house key—item one on the volume's 'Must not spend' list—and 'What Vee, Pace and Randi cannot admit in one room' is inaccurate because Vee does not know Randi and Pace are lovers.",
+      "revise": "Cut the cabin house-key reveal completely and reframe paragraph four as what Vee still cannot see rather than what all three cannot admit.",
+      "unkept": [
+        "At his cabin Pace gives her his house key — belonging without a name"
+      ]
+    }
+  },
+  "lines": [
+    {
+      "id": "C8",
+      "line": "He feeds her, paints her body like a still life, and names every inch of her aloud in the winter daylight, and each new door he opens is hers to walk through."
+    },
+    {
+      "id": "C2",
+      "line": "A college junior who has spent her life covering up, she ends a month of silence on her lover's porch in a buttoned coat with nothing beneath it."
+    }
+  ]
+}

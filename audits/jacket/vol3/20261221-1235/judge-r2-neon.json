@@ -1,0 +1,72 @@
+{
+  "ranking": [
+    "C5",
+    "C6",
+    "C3",
+    "C2",
+    "C4",
+    "C1"
+  ],
+  "notes": {
+    "C5": {
+      "strength": "Best overall synthesis of craft and brief discipline: tags all three principals in sentence one, names all three together, hits the 197-word sweet spot, sets a smooth and unmistakable sapphic ceiling ('kisses, only kisses') while keeping yearning alive, anchors Pace as the sensual center ('fill a house, a table, and her body with proofs of love'), warns off dark-romance readers via warmth and agency, and closes on a fresh tightening beat.",
+      "weakness": "Stacking all three character tags into the symmetrical opener makes sentence one slightly heavy (35 words) above the fold; repeats 'door' across paragraphs three and five ('every open door' / 'Every door opens'); and plural 'kisses' slightly overstates new kissing in a volume where Vee mostly dodges and holds the line.",
+      "revise": "Trim sentence one for sharper above-the-fold snap and replace the repeated 'door' in paragraph three or five while anchoring the sapphic ceiling to the aftermath of the kiss Vee started rather than plural new kisses.",
+      "unkept": []
+    },
+    "C6": {
+      "strength": "Strong compliance on legibility (all three tagged at first mention and named in one sentence) and on the sapphic ceiling ('kisses and nothing more'), with Pace clearly central and vivid, inhabited details ('Pace watches color rise under her skin', 'Randi listens with a patience that looks like hope', 'what it now asks of the people who made it').",
+      "weakness": "The closing line ('This spring, the bill comes due.') promises consequence and reckoning that Book 3 explicitly withholds until Books 4–5, breaking the end-on-tightening rule; 'each retreat makes the next kiss harder to dismiss' implies a recurring cycle of new kisses; paragraph two repeats 'waits'; and 'December’s question' is slightly opaque to a cold reader.",
+      "revise": "Replace 'This spring, the bill comes due.' with a tightening cue that fits a volume ending at the top of the bloom, and rewrite paragraph three so the tension rests on Vee's dodges after the kiss she started rather than a chain of new kisses.",
+      "unkept": [
+        "This spring, the bill comes due.",
+        "each retreat makes the next kiss harder to dismiss."
+      ]
+    },
+    "C3": {
+      "strength": "Highest raw prose quality and sharpest two-sentence hook above the fold; 'fill a house, a table, and her body with proofs of love', 'including the ones she can only take by lying to herself', and 'close enough to feel every tenderness tighten' deliver elite pull for both primary targets and exact series voice.",
+      "weakness": "Fails the sapphic-ceiling guard—vague 'what Randi has become' paired with 'refuses to remain a friend’s kiss' and 'Warmer and more explicit than Book Two' will reproduce the Volume 2 mismatch where sapphic readers expect Randi–Vee sex; leaves all three principals untagged at first mention in paragraph one; runs long at 210 words with a dense 91-word second paragraph; and 'the word she asked for still goes unsaid' slightly contradicts Pace giving her 'boyfriend' this volume.",
+      "revise": "Tag Vee, Pace, and Randi at first mention, clarify that the unsaid word is love (not December's label), and state the kissing-only ceiling between the women explicitly so sapphic readers are not misled.",
+      "unkept": [
+        "the word she asked for still goes unsaid.",
+        "Another would tell her what Randi has become."
+      ]
+    },
+    "C2": {
+      "strength": "Matches Book 2's cadence and structure closely, nails first-mention legibility and the single-sentence naming rule, stays inside 192 words, delivers strong pull for romance graduates and Fifty Shades refugees ('games of control feed on her answers, her nerve, and the pleasure she is learning to claim without apology'), and lands a crisp dark cue.",
+      "weakness": "Completely omits a sapphic ceiling and actively over-promises with 'Vee answers with kisses she cannot explain' (in Vol 3 Vee dodges, lies, and holds the line), which paired with 'more explicit' will make sapphic readers expect Randi–Vee sex; also stitches several brief phrases together visibly ('Pace beckons', 'Randi listens, chooses her, and wants her more than she meant to').",
+      "revise": "Replace 'Vee answers with kisses she cannot explain' with an honest ceiling line showing Vee's denial and holding the line at kissing, and rewrite the brief-borrowed phrasing in paragraphs three and four into fresh prose.",
+      "unkept": [
+        "Vee answers with kisses she cannot explain"
+      ]
+    },
+    "C4": {
+      "strength": "Clean first-mention legibility, makes the sapphic ceiling unmistakable ('This spring, kissing is as far as the women go'), and delivers a warm, explicit, positive-agency Pace paragraph ('He feeds her, treasures her, and turns control into exquisite attention...').",
+      "weakness": "Fails the rule that one sentence must name all three principals (paragraph four uses 'She' for Vee); invents a Randi-initiated kiss ('Then Randi kisses her again.') as a Vol 3 turn; drops the punchy series tagline and ends softly on the women's thread, leaving the dark cue too faint to warn off HEA-seeking readers; and reads slightly flat and checklist-like ('at the center of her life').",
+      "revise": "Cut 'Then Randi kisses her again.', name Vee alongside Randi and Pace in paragraph four, and add a sharp closing tagline that restores the unmistakable dark cue without placing the women's thread in the closing slot.",
+      "unkept": [
+        "Then Randi kisses her again."
+      ]
+    },
+    "C1": {
+      "strength": "Crisp opening rhythm, concise at 174 words, sets a kissing ceiling ('only a kiss'), has a strong Pace sentence ('Pace feeds her, treasures her...'), and closes on a punchy dark cue ('The love is real. That is what makes the game dangerous.').",
+      "weakness": "Mispositions the volume by devoting the entire above-the-fold hook to Vee's conscious desire for Randi and then writing 'Vee tells herself Pace is the center of it'—which undercuts Pace as the true center of the romance; leaves Vee and Randi bare at first mention; invents both specific excuses ('the wine, the dancing, the joke') and 'Then Randi kisses her again.'; and omits the series bridge paragraph promising greater warmth and explicitness.",
+      "revise": "Lead above the fold with Pace and the unanswered reconciliation, tag all three principals at first mention, cut 'Then Randi kisses her again.' and 'Vee tells herself Pace is the center of it.', and restore the Book 3 warmth-and-explicitness bridge paragraph.",
+      "unkept": [
+        "Vee has a reason for every time she wants Randi: the wine, the dancing, the joke, the heat of the moment.",
+        "Then Randi kisses her again.",
+        "Vee tells herself Pace is the center of it."
+      ]
+    }
+  },
+  "lines": [
+    {
+      "id": "C2",
+      "line": "His games of control feed on her answers, her nerve, and the pleasure she is learning to claim without apology."
+    },
+    {
+      "id": "C4",
+      "line": "He feeds her, treasures her, and turns control into exquisite attention, opening each door to explicit pleasure while leaving every step through it to her."
+    }
+  ]
+}

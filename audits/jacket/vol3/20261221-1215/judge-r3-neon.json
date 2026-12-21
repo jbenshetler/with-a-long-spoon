@@ -1,0 +1,25 @@
+```json
+{
+  "ranking": ["C2", "C1"],
+  "notes": {
+    "C2": {
+      "strength": "Solves the brief's hardest measured trap by making the sapphic ceiling unmistakable ('what they share still stops at kissing'), gets the Book 2-to-Book 3 timeline right, puts both central tensions above the fold, keeps Pace plainly at the romance's center, and ties the dark cue directly to the volume's title.",
+      "weakness": "Sentence one is overloaded with three appositive tags, 'Explicit, unhurried, and wholly hers to continue, each new step...' reads like meta-copy grafted onto prose, and the closing line ('what place they have made for her') tilts slightly colder and more sinister than the book's warmth-first register.",
+      "revise": "Unpack the opening sentence so the three character tags don't stack in one 35-word clause, and reframe 'She wants more than friendship now' as denial or reader-side pressure so it does not spend Vee's realization before Grace.",
+      "unkept": [
+        "She wants more than friendship now (crowds the 'do not spend the realization itself' rule by stating Vee's conscious want directly rather than keeping it in denial)"
+      ]
+    },
+    "C1": {
+      "strength": "Warmer, more sensual prose cadence—especially paragraph two's concrete beats ('arriving unannounced, teasing his composure until it slips, letting paint move over her bare skin')—and the closing tagline ('Every yes was freely given. That was the problem.') nails the anti-Fifty Shades / anti-dark-romance positioning without sounding sinister.",
+      "weakness": "Fails to make the sapphic ceiling legible (leaving sapphic readers room to expect consummation before Book 5), shifts awkwardly from past tense ('went back') to present tense ('devises'), repeats 'Vee' twice in paragraph four, and omits 'explicit' from the body copy.",
+      "revise": "Make the Book 3 sapphic ceiling explicit (kissing only, held in denial rather than conscious wanting), fix the past-to-present tense shift and Vol 2 kiss tense ('gave', not 'gives'), and cut the second 'Vee' in paragraph four.",
+      "unkept": [
+        "The kiss Vee gives Randi (present tense misplaces a Volume 2 event as a new Volume 3 beat)",
+        "She wants more (crowds the 'do not spend the realization itself' rule and leaves the sapphic ceiling too open)"
+      ]
+    }
+  },
+  "lines": []
+}
+```

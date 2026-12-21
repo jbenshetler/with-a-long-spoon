@@ -1,0 +1,65 @@
+```json
+{
+  "ranking": ["C5", "C6", "C4", "C2", "C1", "C3"],
+  "notes": {
+    "C5": {
+      "strength": "The only candidate that stays faithful to Volume 3's actual sapphic arc without fabricating a new kiss, signalling the ceiling naturally in prose ('holds the line she can still call friendship') while tagging all three principals cleanly at first mention and rendering Pace's tenderness and Vee's nerve with sensory warmth.",
+      "weakness": "Omits the word 'explicit' from the body copy (relying only on the series line), repeats 'went back' across the first two sentences above the fold, recycles the brief's exact example tagline, and uses present tense ('The kiss Vee gives Randi') that slightly blurs the Book 2 chronology.",
+      "revise": "Tighten the opening hook to cut the repeated 'went back', put 'The kiss Vee gave Randi' in past tense, work 'explicit' plainly into the second paragraph, and write a fresh closing dark cue tied to the table title.",
+      "unkept": [
+        "The kiss Vee gives Randi, meaning it as friendship, does not stay a friend's kiss for her."
+      ]
+    },
+    "C6": {
+      "strength": "Sharpest prose rhythm, heat, and series voice match ('Vivienne \"Vee\" Thorne'), with an outstanding, original closing dark cue ('everyone at the table means it. No one can get up.'), explicitness stated plainly, and strong warmth-first interiority.",
+      "weakness": "Promises 'One long, returned kiss' between Randi and Vee in this volume—which Volume 3 does not deliver—risking a betrayal feel for the sapphic reader; also leaves 'Pace' untagged on first mention in the opening sentence.",
+      "revise": "Replace 'One long, returned kiss is as far as the women go, but its taste follows Vee into Pace’s bed' with the real Volume 3 rung (Vee's denial, dodges, and rising unspoken want without a new Randi–Vee kiss), and tag Pace in the first sentence.",
+      "unkept": [
+        "One long, returned kiss is as far as the women go, but its taste follows Vee into Pace’s bed"
+      ]
+    },
+    "C4": {
+      "strength": "Cleanest structural execution of legibility—all three principals are tagged on first mention in the opening paragraph—paired with plain explicitness, positive consent phrasing ('every step is hers to take'), and a sharp title-resonant closing line.",
+      "weakness": "Explicitly promises that Randi and Vee 'kiss again: hungrily, unmistakably' in this volume, which the Volume 3 arc does not deliver; the opening sentence is also slightly heavy for the above-the-fold hook.",
+      "revise": "Break the opening sentence into two punchier lines above the fold and replace 'Randi and Vee kiss again: hungrily, unmistakably, and no further' with the actual beat—Vee's lingering want after the Book 2 kiss and the nerve it takes to hold the friendship line.",
+      "unkept": [
+        "Randi and Vee kiss again: hungrily, unmistakably, and no further."
+      ]
+    },
+    "C2": {
+      "strength": "Evocative, high-pull prose ('Pace feeds every hunger Vee admits. Randi listens for the ones she hides.'), plain explicitness, strong sense of tightening dread underneath deepening tenderness, and a fresh agency-focused dark cue.",
+      "weakness": "Fabricates a specific scene ('At a crowded party, Randi kisses her. Vee kisses back.') that does not exist in Volume 3 and reverses who initiated the kiss; also leaves Vee and Pace untagged in the first paragraph.",
+      "revise": "Cut the invented crowded-party kiss and anchor the sapphic thread in the aftermath of the kiss Vee started in Book Two, and tag Vee and Pace on first mention.",
+      "unkept": [
+        "At a crowded party, Randi kisses her. Vee kisses back. One long kiss is as far as the women go, but its taste follows Vee into Pace’s bed"
+      ]
+    },
+    "C1": {
+      "strength": "Punchy two-sentence hook above the fold, clear warmth-first explicitness, and a strong closing dark cue that echoes the volume title.",
+      "weakness": "Breaks voice badly with meta-editorial disclaimer phrasing ('This is the volume in which...'), promises a new 'real, hungry kiss' between the women that Volume 3 does not deliver, and opens with bare names for all three principals before tagging them in paragraph two.",
+      "revise": "Cut the meta phrasing 'This is the volume in which...' and the unkept hungry kiss, show Vee holding the line in character-level prose instead, and add brief tags for Vee, Pace, and Randi at first mention.",
+      "unkept": [
+        "This is the volume in which the women’s lingering goodbye kisses become one real, hungry kiss—and go no further"
+      ]
+    },
+    "C3": {
+      "strength": "Tags all three principals at first mention and gives vivid, concrete texture to Vee's growing nerve with Pace in the second paragraph.",
+      "weakness": "Fabricates a sorority-party joke-kiss between Vee and Randi not in the arc, explicitly labels the book a 'romance' (violating the hard never-romance / no-HEA-contract rule), reads like a compliance checklist in paragraph four ('The women go no further than that kiss; Pace remains the centre...'), and runs long at 215 words.",
+      "revise": "Remove the invented sorority-party kiss, drop the word 'romance' and the checklist phrasing, tighten to under 200 words, and write an original closing line instead of recycling the brief's example tagline.",
+      "unkept": [
+        "Then, at a sorority party, a kiss between Vee and Randi staged as a joke stops being one for Vee. She kisses back, wants more, tells Pace only part of it"
+      ]
+    }
+  },
+  "lines": [
+    {
+      "id": "C2",
+      "line": "As jealousy, secrecy and shame tighten around them, the tenderness only deepens."
+    },
+    {
+      "id": "C3",
+      "line": "With him she is finding her nerve: arriving unannounced, teasing his exact control until it slips, letting him paint her bare skin and bring her pleasure before his own."
+    }
+  ]
+}
+```

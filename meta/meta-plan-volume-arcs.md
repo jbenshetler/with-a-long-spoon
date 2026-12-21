@@ -192,7 +192,7 @@ Decided 2026-12-17 (author). Planned and unwritten: {{The Bricklayers Game}}, {{
 
 ### Subplots
 
-1. **The Pace romance, deepening** (the summary's "tender romance, run on his games of control and her nerve"): {{Back}}, {{Among Friends}}, {{Another Round}} (Sheri), {{Hangover}} ("There isn't anyone else"), {{Still Life}}, {{Safely Held}}, {{Grace}} (the key, "house," not "home"). **Outcome: turned** — the name given ("boyfriend", said aloud at {{Among Friends}}); the key; "I love you" withheld to Volume Four (author 2026-12-21).
+1. **The Pace romance, deepening** (the summary's "tender romance, run on the games between them": his control, and her nerve that meets it and gives orders of its own; author 2026-12-21): {{Back}}, {{Among Friends}}, {{Another Round}} (Sheri), {{Hangover}} ("There isn't anyone else"), {{Still Life}}, {{Safely Held}}, {{Grace}} (the key, "house," not "home"). **Outcome: turned** — the name given ("boyfriend", said aloud at {{Among Friends}}); the key; "I love you" withheld to Volume Four (author 2026-12-21).
 2. **Brooke and the house:** {{On Her Floor}} → {{Inversion}} → the relay in {{Held Loosely}} ("too loose and sloppy"). **Outcome: turned** — Randi punished for Vee; the pattern settles to one dinner a week. Brooke embodies the institution (Volume 2 note).
 3. **MIRA:** carried to Volume Four's {{Known}} (author 2026-12-17): Vee uses it in a kindness.
 
@@ -202,7 +202,7 @@ Cassie ({{Unpacking}}, {{Some of Mine}}, the game); the floor friends ({{Across}
 
 ### Touchpoints and jacket
 
-*Provisional (author 2026-12-21), for the jacket tournament; revisit after the planned chapters are drafted and the Volume 3 structural run.* From Book Three on, the jacket is written for the reader who finished the previous book, not the cold shopper.
+*Jacket accepted 2026-12-21 (`meta-blurb.md`, Volume 3): it promises the two words, the friendship-plus-desire floor, the plan's dramatic irony, and the heat; it spends nothing below. Provisional (author 2026-12-21), for the jacket tournament; revisit after the planned chapters are drafted and the Volume 3 structural run.* From Book Three on, the jacket is written for the reader who finished the previous book, not the cold shopper.
 
 | the jacket may promise | delivered by |
 |---|---|
@@ -211,7 +211,7 @@ Cassie ({{Unpacking}}, {{Some of Mine}}, the game); the floor friends ({{Across}
 | The plan, still running under everything (dramatic irony) | {{Pillows}}: the plan turns on its makers |
 | Warmer and more explicit than Book Two | the volume |
 
-**Must not spend:** the key; the Telling; the forgeries and {{Pillows}} (the confrontation); {{Inversion}}; the realization itself. **Sapphic guard:** Randi and Vee do not consummate until Volume Five; nothing may imply sex between them in this volume.
+**Must not spend:** the key; the Telling; the forgeries and {{Pillows}} (the confrontation); {{Inversion}}; the realization itself. **Sapphic guard:** Randi and Vee do not consummate until Volume Five; nothing may imply sex between them in this volume. **Nor may the jacket announce the ceiling** ("only kisses", "stops at kissing"): that gives away a reveal. Draw the reader in with the pressure; let the book keep its answers (author 2026-12-21).
 
 ## Volume 4 — *A Proper Serving* — working, to refine
 

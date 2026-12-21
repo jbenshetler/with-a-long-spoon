@@ -1,7 +1,7 @@
 #!/usr/bin/env -S uv run --script
 # /// script
 # requires-python = ">=3.11"
-# dependencies = ["openai>=1.40", "openai-codex"]
+# dependencies = ["openai>=1.40", "openai-codex", "google-genai"]
 # ///
 """Jacket buying panel — simulated readers choose which jacket they would buy, with the
 order shuffled every time, across models and repetitions, so the result is a

@@ -191,3 +191,21 @@ AI: Right idea
 > She asked not to see. Everyone else already can.
 >
 > *Book Four of* With a Long Spoon. *Literary erotica: contemporary, explicit, and psychologically exact.*
+
+## Volume 3 — copy accepted 2026-11-18, replaced 2026-12-21
+
+*Replaced by the tournament pick (see `meta-blurb.md`). Its "on Randi's advice" had gone stale once {{My Friend Randi}} made going back Vee's own decision.*
+
+*Written for Book Three ({{Missed a Spot}} through {{Grace}}). It poses the two questions Book Two leaves open, and nothing inside the volume: the word Vee asked for in December, never answered by the reconciliation, and the kiss she started in {{My Friend Randi}}. Pace's one-line description is this volume's pressure on him, not a repeat of the earlier jackets' epithet; "mathematician" stays as the identifying noun. The tagline turns on the title's charge (guest / dish).*
+
+> Randi and Pace chose Vivienne "Vee" Thorne together, before she knew either of them. She thinks she found them on her own.
+>
+> Vee is a college junior. Pace, a mathematician, can show her love in a hundred ways and cannot say it. In December she asked him for the word, and when he wouldn't give it she walked out. After the coldest winter of her life she went back, on Randi's advice, and surprised him on his porch. They are together again. What she asked for in December has never come up since.
+>
+> And there is Randi, glamorous and rich, the best friend Vee has ever had, the one she tells everything. The night Vee came to her in tears, Vee kissed her. Not the goodbye Randi always gives her. Vee started this one herself. She has a dozen reasons it meant nothing, and she keeps needing another.
+>
+> *A Place at the Table* is warmer and more explicit than the book before it.
+>
+> She has a place at the table. She thinks she's a guest.
+>
+> *Book Three of* With a Long Spoon. *Literary erotica: contemporary, explicit, and psychologically exact.*

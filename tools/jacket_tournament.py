@@ -1,7 +1,7 @@
 #!/usr/bin/env -S uv run --script
 # /// script
 # requires-python = ">=3.11"
-# dependencies = ["openai>=1.40", "openai-codex"]
+# dependencies = ["openai>=1.40", "openai-codex", "google-genai"]
 # ///
 """Jacket tournament — diverse drafters write a volume's jacket copy; a cross-vendor
 panel ranks the drafts blind; the best go back to their own drafters for revision;
@@ -61,7 +61,8 @@ OUT = REPO / "audits" / "jacket"
 LEDGER = OUT / "ledger.json"
 
 DRAFTERS = {"opus": "claude-opus-5-5", "sol": "gpt-5.6-sol", "kimi": "kimi-k3.1-pro",
-            "glm": "glm-5.3", "deepseek": "deepseek-v4.1-flash-1214", "muse": "muse-wonder"}
+            "glm": "glm-5.3", "deepseek": "deepseek-v4.1-flash-1214", "muse": "muse-wonder",
+            "helium": "gemini-helium"}
 JUDGES = {"astra": "gpt-6-astra", "neon": "gemini-4-neon", "ergo": "ergo-1.0",
           "muse": "muse-wonder"}
 # Defaults after the 2026-12-18 Vol 2 run: ergo dropped as a judge (it spent its whole
@@ -75,6 +76,10 @@ ANGLES = [
     "Lead with the dramatic irony: what the reader knows that Vee cannot.",
     "Lead with Randi: the friend across the table, and what she is to Vee now.",
     "Lead with the volume's central question, posed so it pulls without answering.",
+    "Lead with the two words: the one Vee wants from Pace, and the one she can't find for Randi.",
+    "Lead with Pace: the man who shows love in every way but one.",
+    "Lead with the title's double meaning: a place at the table.",
+    "Lead with Vee's denial: the reasons she keeps finding. Pressure only, never the answer.",
 ]
 # The jacket rule (meta-blurb.md, "No 'girl,' no girlhood, no childhood", author
 # 2026-10-20) gates; the wider title-screen words only warn (accepted jackets use
@@ -122,6 +127,35 @@ def arc_section(v: int) -> str:
     doc = (REPO / "meta" / "meta-plan-volume-arcs.md").read_text(encoding="utf-8")
     m = re.search(rf"^## Volume {v} .*?(?=^## Volume |\Z)", doc, re.M | re.S)
     return m.group(0) if m else ""
+
+
+def promise_table(v: int) -> str:
+    """The volume's jacket-promise section ("Touchpoints and jacket"): what the jacket may
+    promise and must not spend. Drafters get it too (author 2026-12-21: a drafter told the
+    question but not the must-not-spend list wrote the answer, and the judges failed it)."""
+    m = re.search(r"^### Touchpoints and jacket.*?(?=^### |^## |\Z)", arc_section(v), re.M | re.S)
+    if not m:
+        return ""
+    # Drafters get only what may be promised: the "delivered by" column names the payoffs
+    # (the chapters, the outcomes), which a drafter must not be handed.
+    out = []
+    for line in m.group(0).strip().splitlines():
+        cells = [c for c in line.strip().strip("|").split("|")] if line.lstrip().startswith("|") else None
+        out.append(f"| {cells[0].strip()} |" if cells else line)
+    return "\n".join(out)
+
+
+def drafter_slots(specs: list[str]) -> list[tuple[str, int, list[int]]]:
+    """`opus:3 sol:3 kimi:2@1,5` -> [(opus, 3, []), (sol, 3, []), (kimi, 2, [1, 5])]. A bare
+    name counts 0 (it takes --angles); `@` pins that model's angles by number (1-based)."""
+    out = []
+    for sp in specs:
+        sp, _, pins = sp.partition("@")
+        k, _, n = sp.partition(":")
+        if k not in DRAFTERS:
+            raise SystemExit(f"unknown drafter {k!r}; choose from {', '.join(DRAFTERS)}")
+        out.append((k, int(n) if n else 0, [int(x) for x in pins.split(",") if x]))
+    return out
 
 
 def arc_for_drafters(v: int) -> str:
@@ -292,6 +326,18 @@ def call(model: str, system: str, user: str, label: str, paid: bool,
         finally:
             close()
     import cold_read_config
+    route = str(cold_read_config.load_config()["capture"].get("gemini_route", "openrouter"))
+    if model.startswith("gemini") and route == "google":
+        # Gemini runs on the direct Google API, never OpenRouter (author 2026-12-21).
+        # Paid all the same; needs GEMINI_API_KEY (launch with `bash -ic`).
+        if not paid:
+            raise SystemExit(f"{model} is a paid Gemini lane; pass --paid only with the "
+                             "author's authorization for this run")
+        lane = json.loads((REPO / "audits" / "prices" / "baseline.json").read_text())["lanes"]
+        pr = lane.get(model)
+        fn = cold_read.make_google_agent_fn(system_prompt=system, policy=policy,
+                                            prices=(pr["in"], pr["out"]) if pr else None)
+        return (fn(prompt=user, model=model, label=label) or {}).get("output") or ""
     provider = cold_read_config.openrouter_models().get(model)
     if not provider:
         raise SystemExit(f"{model} has no provider_model in ensemble-config.toml")
@@ -318,7 +364,9 @@ RUBRIC = """Judge each candidate on:
 1. Reader fit: would the two TARGET readers buy on it? Would the dark-romance reader
    see it is not their book? Would the sapphic reader buy it (secondary target) while
    expecting no more between the women than this volume delivers, with Pace plainly the
-   centre? Is the f/f-averse reader warned?
+   centre? Is the f/f-averse reader warned? Honesty here comes from not over-promising,
+   never from announcing a limit: a stated ceiling ("only kisses") gives away a reveal and
+   counts against the copy (author 2026-12-21).
 2. Honesty: every promise is delivered by this volume (see the brief); nothing past it
    is spent; the plan is foregrounded; no threesome promised before Book Five.
 3. Fresh lines: no quoting or near-quoting of the book's own signature lines.
@@ -396,12 +444,34 @@ def judge(model, cands, brief, paid, label):
 # ------------------------------------------------------------------- the run
 def run(a) -> None:
     v = a.volume
-    drafters = {k: DRAFTERS[k] for k in a.drafters}
+    slots = drafter_slots(a.drafters)
+    drafters = {k: DRAFTERS[k] for k, _, _ in slots}
+    # Instances (author 2026-12-21): `opus:3` is three drafts by opus. Every instance gets
+    # its own angle, dealt round-robin across the models so each model spreads its angles.
+    counts = {k: (n or a.angles) for k, n, _ in slots}
+    pinned = {k: p for k, _, p in slots if p}
+    order, seen = [], {k: 0 for k in counts}
+    while any(seen[k] < counts[k] for k in counts):
+        for k in counts:
+            if seen[k] < counts[k]:
+                order.append((k, seen[k])); seen[k] += 1
+    if len(order) > len(ANGLES):
+        raise SystemExit(f"{len(order)} drafts but only {len(ANGLES)} angles")
+    taken = {x - 1 for p in pinned.values() for x in p}
+    free = iter(j for j in range(len(ANGLES)) if j not in taken)
+    angle_of = {}
+    for k, i in order:
+        p = pinned.get(k, [])
+        angle_of[(k, i)] = ANGLES[p[i] - 1] if i < len(p) else ANGLES[next(free)]
     judges = {k: JUDGES[k] for k in a.judges}
     common = (f"===== BRIEF: Book {v} =====\n{summary(v)}\n\n{rules()}\n\n{readers()}\n\n"
               f"===== PREVIOUS VOLUME'S JACKET (series voice) =====\n{prior_jacket(v)}")
     brief = (common + "\n\n===== THE VOLUME'S MAIN PLOT AND PLAN STRAND (orientation; find "
              f"the rest in the text) =====\n{arc_for_drafters(v)}")
+    pt = promise_table(v)
+    if pt:
+        brief += ("\n\n===== WHAT THIS JACKET MAY PROMISE, AND MUST NOT SPEND (obey it) =====\n"
+                  + pt)
     jbrief = (common + "\n\n===== THE VOLUME'S FULL ARC: plot, strands, subplots, outcomes, "
               "and the jacket-promise table (check every promise against it) =====\n"
               f"{arc_section(v)}")
@@ -412,7 +482,7 @@ def run(a) -> None:
                  if not m.startswith(("claude-", "gpt-"))]
     print(f"[jacket] Book {v} · prose ~{len(prose) // 4:,} tokens · drafter brief ~{len(brief) // 4:,} · "
           f"judge brief ~{len(jbrief) // 4:,} · "
-          f"{len(drafters)} drafters × {len(angles)} angles · judges {', '.join(judges)} · "
+          f"{len(order)} drafts ({', '.join(f'{k}×{counts[k]}' for k in counts)}) · judges {', '.join(judges)} · "
           f"rounds {a.rounds} · top {a.top} · paid lanes: {', '.join(paidlanes) or 'none'}")
     if a.dry_run:
         return
@@ -429,7 +499,7 @@ def run(a) -> None:
             t = re.sub(r"\n*<!-- gate:.*?-->\s*$", "", f.read_text(), flags=re.S).strip()
             cands[cid] = {"drafter": k, "model": drafters.get(k, DRAFTERS[k]), "text": t,
                           "gate": gate(t, page), "warn": warnings(t, page),
-                          "angle": angles[int(i) - 1] if int(i) <= len(angles) else ""}
+                          "angle": angle_of.get((k, int(i) - 1), "")}
             print(f"  {cid}: {'PASS' if not cands[cid]['gate'] else 'GATE'} (resumed)", flush=True)
         for f in list(rd.glob("r[2-9]-*.md")) + list(rd.glob("judge-*.json")):
             f.rename(f.with_suffix(f.suffix + ".stale"))
@@ -481,8 +551,8 @@ def run(a) -> None:
                 cands[cid] = c
                 (rd / f"{cid}.md").write_text(c["text"] + "\n")
                 print(f"  {cid}: {'PASS' if not c['gate'] else 'GATE ' + '; '.join(c['gate'])[:120]}")
-    jobs = [] if (a.resume or a.seed) else [(k, m, i, ang) for k, m in drafters.items()
-                                            for i, ang in enumerate(angles)]
+    jobs = [] if (a.resume or a.seed) else [(k, drafters[k], i, angle_of[(k, i)])
+                                            for k, i in order]
     with ThreadPoolExecutor(max_workers=6) as pool:
         for cid, c in pool.map(one, jobs):
             cands[cid] = c
@@ -646,7 +716,9 @@ def main() -> None:
     sys.stdout.reconfigure(line_buffering=True)
     ap = argparse.ArgumentParser(description=(__doc__ or "").split("\n\n")[0])
     ap.add_argument("--volume", type=int)
-    ap.add_argument("--drafters", nargs="+", default=DEFAULT_DRAFTERS, choices=list(DRAFTERS))
+    ap.add_argument("--drafters", nargs="+", default=DEFAULT_DRAFTERS,
+                    help=f"models, optionally with an instance count: opus:3 sol:3 kimi:2 "
+                         f"(choices: {', '.join(DRAFTERS)}; a bare name takes --angles)")
     ap.add_argument("--judges", nargs="+", default=DEFAULT_JUDGES, choices=list(JUDGES))
     ap.add_argument("--seed", nargs="+", metavar="FILE",
                     help="seeded run: these jackets enter round 1 as candidates, and every "

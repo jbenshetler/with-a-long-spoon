@@ -1,0 +1,102 @@
+{
+  "ranking": ["C4", "C1", "C6", "C5", "C3", "C2"],
+  "notes": {
+    "C4": {
+      "promises": [
+        {"promise": "Vee and Pace reconcile while December’s question remains unresolved.", "check": "KEPT as the opening situation."},
+        {"promise": "Pace expresses love through attentive, consensual games of control; Vee grows bolder.", "check": "KEPT."},
+        {"promise": "Randi wants Vee; Vee tries to explain their kisses as friendship.", "check": "KEPT; pressure without disclosing the realization."},
+        {"promise": "The women’s physical progression stops at kissing this spring.", "check": "KEPT; the ceiling is unmistakable."},
+        {"promise": "Pace and Randi remain lovers pursuing their shared plan, which now costs its makers.", "check": "KEPT; the specific turn remains protected."},
+        {"promise": "The volume offers greater warmth and explicitness, with danger beneath Vee’s happiness.", "check": "KEPT."}
+      ],
+      "strength": "Best balance of honest scope and attraction. All three principals arrive together with useful identities; Pace remains central; the women’s ceiling is clear. Tenderness and agency distinguish the book from coercive dark romance.",
+      "weakness": "The opening sentence does too much work, leaving a weak second sentence above the fold. 'Nothing more' understates the emotional progression. The bill metaphor adds a second ominous emphasis after the plan’s costs.",
+      "revise": "Split the opening sentence after Pace’s description and make the kiss the second sentence.",
+      "unkept": []
+    },
+    "C1": {
+      "promises": [
+        {"promise": "The reconciliation leaves December’s demand unanswered.", "check": "KEPT as setup; the opening risks suggesting the requested relationship label never arrives."},
+        {"promise": "Pace shows love through consensual control and Vee increasingly claims pleasure.", "check": "KEPT."},
+        {"promise": "Randi’s desire deepens while Vee responds with kisses and withdrawal.", "check": "KEPT."},
+        {"promise": "The kiss exceeds friendship in emotional significance.", "check": "KEPT, but no physical ceiling is specified."},
+        {"promise": "The lovers’ shared plan continues and genuine feelings make it costly.", "check": "KEPT."},
+        {"promise": "Greater warmth and explicitness accompany happiness and increasing danger.", "check": "KEPT."}
+      ],
+      "strength": "The most fluid selling copy: warm, sexually legible, attentive to Vee’s agency, and strong on the three-person configuration. It makes both primary targets want the experience.",
+      "weakness": "It leaves the documented sapphic expectation problem unresolved: escalating kisses plus greater explicitness can imply sex between the women. The opener also closely repeats the previous jacket’s sales proposition rather than distinguishing this volume.",
+      "revise": "Replace the sentence about Vee’s answering kisses with one that explicitly limits the women’s physical progression to kissing.",
+      "unkept": []
+    },
+    "C6": {
+      "promises": [
+        {"promise": "Vee wants a relationship word from Pace and struggles to name her desire for Randi.", "check": "KEPT."},
+        {"promise": "The women kiss but do not have sex this spring.", "check": "KEPT."},
+        {"promise": "Reconciliation restores intimacy while December’s demand remains unanswered.", "check": "KEPT as setup."},
+        {"promise": "The relationship word continues to go unsaid.", "check": "UNKEPT as a volume-wide promise: 'boyfriend' is delivered."},
+        {"promise": "Pace offers tangible care and increasingly intimate consensual control; Vee answers with nerve and self-deception.", "check": "KEPT."},
+        {"promise": "The shared plan becomes emotionally costly for all three.", "check": "KEPT."},
+        {"promise": "Greater warmth and explicitness coexist with tightening danger.", "check": "KEPT."}
+      ],
+      "strength": "Efficiently establishes everyone, clearly limits the sapphic payoff, and connects sexual agency to self-deception. The final spatial image suits the volume’s belonging motif.",
+      "weakness": "The opening is overloaded and explains the thematic architecture before making us feel it. 'Their reconciliation' briefly sounds three-way. Most seriously, the relationship-word framing makes its continued absence sound like the volume’s outcome.",
+      "revise": "Change 'the word still goes unsaid' to a clearly time-bounded statement about what remains unanswered when the reconciliation begins.",
+      "unkept": ["the word still goes unsaid."]
+    },
+    "C5": {
+      "promises": [
+        {"promise": "Vee seeks words for her relationship with Pace and her changing feelings toward Randi.", "check": "KEPT."},
+        {"promise": "Reconciliation restores attentive love and intimate friendship.", "check": "KEPT."},
+        {"promise": "The word Vee requested remains unspoken.", "check": "UNKEPT as a volume-wide relationship-state promise; the opening defines it as what she is to Pace, and 'boyfriend' arrives."},
+        {"promise": "The kiss with Randi becomes difficult to contain within friendship.", "check": "KEPT; the physical ceiling remains unspecified."},
+        {"promise": "Pace and Randi’s shared plan becomes real and costly.", "check": "KEPT."},
+        {"promise": "Increasingly intimate control meets Vee’s freely chosen participation and self-deception.", "check": "KEPT."},
+        {"promise": "Greater warmth and explicitness preserve dramatic irony and tightening danger.", "check": "KEPT."}
+      ],
+      "strength": "Strongest conceptual hook and excellent continuity of appetite, care, and emotional pressure. The prose sells interiority without calling it depth.",
+      "weakness": "Bare names precede identification. The relationship-word promise is misleading, and the women’s physical ceiling is absent. The county-road detail consumes space without making the premise more compelling.",
+      "revise": "Rewrite the second paragraph to anchor the unanswered demand at the reconciliation’s outset and explicitly bound the women’s progression at kissing.",
+      "unkept": ["the word she asked for still goes unsaid."]
+    },
+    "C3": {
+      "promises": [
+        {"promise": "Vee reconciles with Pace without resolving her earlier demand and remains preoccupied with Randi’s kiss.", "check": "KEPT."},
+        {"promise": "Pace remains central, offering care and consensual explicit pleasure that develops Vee’s nerve.", "check": "KEPT."},
+        {"promise": "Randi kisses Vee again; kissing is their physical ceiling.", "check": "KEPT."},
+        {"promise": "Vee can no longer classify her feelings as friendship.", "check": "UNKEPT under the tournament rule: this spends the protected realization."},
+        {"promise": "The shared plan continues, with real love making it dangerous.", "check": "KEPT."},
+        {"promise": "The volume is warmer and more explicit while Vee approaches unnamed desire.", "check": "KEPT, although it retreats from the recognition already announced."}
+      ],
+      "strength": "Clear, warm, and unusually responsible about the sapphic ceiling. Pace’s attention and Vee’s initiative offer both primary targets a concrete attraction.",
+      "weakness": "It discloses the recognition the volume is built to reach. The final sentence then puts that recognition back in the future. It also misses the required single sentence naming all three principals.",
+      "revise": "Replace the assertion that Vee cannot call her feelings friendship with pressure on her continuing attempt to do so.",
+      "unkept": ["it is already too far for Vee to keep calling what she feels friendship."]
+    },
+    "C2": {
+      "promises": [
+        {"promise": "Vee repeatedly rationalizes wanting Randi and cannot stop thinking about their kiss.", "check": "KEPT in broad emotional direction; the specific wine-and-dancing inventory is not established by the supplied arc."},
+        {"promise": "Reconciliation leaves Vee wanting an answer from Pace while refusing to name desire for Randi.", "check": "KEPT as setup."},
+        {"promise": "Pace offers attentive, consensual control and explicit pleasure.", "check": "KEPT."},
+        {"promise": "Randi kisses Vee again; their physical change is limited to kissing.", "check": "KEPT."},
+        {"promise": "Vee recognizes that the kiss cannot honestly be called friendly.", "check": "UNKEPT under the tournament rule: it spends the protected realization."},
+        {"promise": "Pace’s centrality is something Vee tells herself.", "check": "Misleading emphasis: it makes the actual central romance sound like a defensive fiction."},
+        {"promise": "Pace and Randi’s concealed shared plan becomes dangerous because their love is real.", "check": "KEPT."}
+      ],
+      "strength": "Immediate psychological motion and a clear physical ceiling. The attention-and-consent sentence supplies credible erotic appeal.",
+      "weakness": "The opening gives the women primary billing and later casts Pace’s centrality as denial, inviting precisely the wrong sapphic expectation. Identification comes late, and the copy spends the recognition instead of selling the struggle.",
+      "revise": "Recenter the opening on the reconciliation and describe Vee defending the friendship label without announcing that she knows it is false.",
+      "unkept": ["no longer one Vee can honestly call friendly."]
+    }
+  },
+  "lines": [
+    {
+      "id": "C5",
+      "line": "Warmer and more explicit than Book Two, *A Place at the Table* keeps the reader a step ahead of Vee, close enough to feel every tenderness tighten."
+    },
+    {
+      "id": "C3",
+      "line": "With him, Vee is learning how much nerve desire can ask of her—and how gladly she can answer."
+    }
+  ]
+}

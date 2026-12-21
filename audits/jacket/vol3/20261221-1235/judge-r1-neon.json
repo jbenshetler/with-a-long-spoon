@@ -1,0 +1,93 @@
+{
+  "ranking": [
+    "C3",
+    "C8",
+    "C5",
+    "C4",
+    "C2",
+    "C1",
+    "C7",
+    "C6"
+  ],
+  "notes": {
+    "C3": {
+      "strength": "Best prose craft and literary-erotica voice in the field. Hits both primary targets (warmth, exact care, escalating games of control, her nerve, explicitness, agency-first consent) while warning off dark-romance readers, fitting Book Two's jacket seamlessly, and hinting at her self-deception without spending any turn.",
+      "weakness": "Fails to make the sapphic ceiling legible: 'what Randi has become' paired with 'refuses to remain a friend's kiss' and 'Warmer and more explicit' invites the exact Vol 2 panel failure mode where sapphic readers expect consummation in this volume. Also recycles Book One's verbatim tagline and leaves the three names untagged in paragraph one.",
+      "revise": "State the kiss-only ceiling on the Randi thread (replacing 'what Randi has become' with desire she won't cross or name), tag the three principals at first mention, and replace the recycled Book One closing tagline with a fresh Book Three dark cue.",
+      "unkept": [
+        "Another would tell her what Randi has become (with no ceiling stated alongside 'Warmer and more explicit', implies Randi crosses into lover/consummation in this volume rather than an unacted-on realization Vee turns from)",
+        "everything she crossed a county road to reclaim: Pace... and Randi (she crossed the road to reclaim Pace, not Randi)"
+      ]
+    },
+    "C8": {
+      "strength": "Strongest combination of hook, legibility, sensory specificity ('in plain winter daylight tells her, part by part, why he can't look away'), sapphic ceiling ('This spring it goes no further than kisses, and kisses are enough to keep her awake'), and closing dark cue ('She thinks she has a place at the table. She does.'). Names and tags all three in sentence one and avoids male-gaze staging.",
+      "weakness": "Omits both Pace's games of control / Vee's nerve and any explicit consent-as-agency line, weakening its pull on the Fifty Shades refugee and softening the dark-romance filter. Also misdates Book Two's December kiss to January and creates a minor December/'boyfriend' contradiction.",
+      "revise": "Cut the 'introduces himself as her boyfriend' detail (which muddles December's unanswered demand) and replace it with a sentence delivering Pace's games of control, Vee's nerve, and her freely given yes; fix 'In January' to reflect the prior kiss without misdating it.",
+      "unkept": [
+        "In January, Vee kissed Randi first, a friend's kiss (misdates the Book Two December kiss from My Friend Randi)",
+        "Pace introduces himself as her boyfriend to everyone she loves (overstates her college friends at dinner and clashes with 'He still hasn't said the word she asked him for in December')"
+      ]
+    },
+    "C5": {
+      "strength": "Cleanest strategic and factual compliance of all eight candidates: zero unkept promises, zero spent turns, all three principals tagged in one sentence above the fold, Pace plainly the center, strong control/nerve/agency/pleasure-without-apology pull for both primary targets, and an honest slow-burn sapphic signal ('kisses she cannot explain and distance').",
+      "weakness": "Reads as an assembly of the brief's own phrases and Book Two's template—the opening sentence closely echoes Book Two's opener, and abstract phrasing ('beckons', 'listens, chooses her', 'wants her more than she meant to') lacks vivid, inhabited imagery or table/appetite texture.",
+      "revise": "Rewrite the opening sentence so it doesn't echo Book Two's opener, replace the brief-derived verbs in paragraph three with one concrete sensory image of Pace's attention and one clear kiss-only ceiling for the women.",
+      "unkept": []
+    },
+    "C4": {
+      "strength": "High-heat, Pace-centered opening above the fold that immediately grabs both primary targets with warmth, feeding, pleasure, and exacting control. Sets an unmistakable sapphic ceiling without male-gaze staging and closes on positive agency.",
+      "weakness": "Makes a serious factual slip in paragraph four by claiming Vee, Pace, and Randi 'all know the game is still running' (implying Vee knows Randi is in on a game). 'This time, kissing is as far as the women go' reads slightly editorial, 'Randi takes her mouth' feels a touch pushy for a character who never pushes, and the closing cue is passive.",
+      "revise": "Fix paragraph four so only Randi and Pace are running the plan beneath Vee's life, soften the editorial ceiling into prose with yearning, and sharpen the closing line out of passive voice.",
+      "unkept": [
+        "Vee, Pace, and Randi all know the game is still running (Vee does not know Randi is part of any game with her and Pace)"
+      ]
+    },
+    "C2": {
+      "strength": "Sharp, tight prose with the single best Pace erotic-consent sentence in the batch, an elegant and honest sapphic ceiling ('only a kiss—and no longer one Vee can honestly call friendly'), and a punchy final dark cue.",
+      "weakness": "Opens above the fold with two full sentences solely about Vee wanting Randi (leaving both names bare and Pace absent above the fold), and pairs 'Vee tells herself Pace is the center of it' with 'She tells herself Randi is only a friend'—implying Pace is merely a cover rather than the real romance center.",
+      "revise": "Move Pace and the tagged introduction of all three principals into the opening two sentences above the fold, and remove 'Vee tells herself Pace is the center of it' so Pace's centrality reads as fact rather than self-deception.",
+      "unkept": [
+        "Vee tells herself Pace is the center of it (paralleled with 'She tells herself Randi is only a friend', falsely implying Pace is not the genuine center of the romance)"
+      ]
+    },
+    "C1": {
+      "strength": "Memorable, cutting dark cue at the close ('Everyone at this table is hungry. Only Vee thinks she's a guest.'), clean retail length, and clear dramatic irony.",
+      "weakness": "Putting 'staged as a joke for a watching boy' on the jacket violates the sapphic guard against male-gaze staging and will alienate the secondary target; offers no kiss-only ceiling. The Pace paragraph reads cozy-domestic with almost no erotic heat or games of control, recycles Book Two's 'nothing is too intimate to tell', and opens with clunky syntax ('at the table of Pace').",
+      "revise": "Remove 'staged as a joke for a watching boy' and state a clear kiss-only ceiling, replace the domestic Pace checklist with explicit heat and his games of control/her nerve, and smooth out the opening sentence.",
+      "unkept": [
+        "He still won't give her the one word she asked for in December (contradicted by giving away 'introduces himself to each of her friends as her boyfriend', which answers December's demand for what they are)",
+        "It doesn't stay a joke (with no ceiling stated alongside 'Warmer and more explicit', invites sapphic readers to expect sex between the women in this volume)"
+      ]
+    },
+    "C7": {
+      "strength": "Clear, readable opening that frames both unnamed tensions cleanly and tags all three principals at first mention.",
+      "weakness": "Triggers the sapphic reader's male-gaze hard limit with 'a show for a boy who is watching' while failing to cap the women's thread ('Her body keeps disagreeing'). Pace's paragraph is a choppy, low-heat domestic list that undersells the erotica shelf, recycles 'Randi wants every detail, slowly' from Book Two's jacket, runs long (225 words), and repeats 'set' across its final two sentences.",
+      "revise": "Cut the watching-boy framing and add a kiss-only ceiling, condense the choppy domestic Pace list into charged control and explicit desire, trim below 200 words, and eliminate the repeated 'set' in the ending.",
+      "unkept": [
+        "The thing she asked him in December, he still hasn't said (clashes with revealing 'introduces himself to every one of her friends as her boyfriend')",
+        "Vee calls it nothing. Her body keeps disagreeing. (with 'warmer and more explicit' and no ceiling, implies escalation beyond kissing in this volume)"
+      ]
+    },
+    "C6": {
+      "strength": "Names the kiss-only rung cleanly ('a single unmistakably real kiss') and maintains a smooth series-voice cadence.",
+      "weakness": "Contains multiple disqualifying errors: grammatically identifies Randi as 'the woman they chose together', invents 'a place among his people', spends the Telling and borders on the Grace climax ('how tenderly he can make her tell the truth—while keeping one truth for herself') with a coercive verb ('make her'), garbles 'gives her another word she cannot bear to name', opens on Randi with Vee untagged, and 'takes the wanting back to Pace' risks reading as sapphic desire handed back to a man.",
+      "revise": "Fix the antecedent error so Vee is unambiguously the woman Randi and Pace chose, cut 'a place among his people' and the Telling/truth-keeping beat entirely, open with Pace and Vee tagged above the fold, and replace coercive 'make her' phrasing with her agency.",
+      "unkept": [
+        "while Randi remains between them: her confidante, his secret lover, and the woman they chose together (grammatically claims Randi, not Vee, is the woman they chose together)",
+        "a place among his people (Pace lives apart and meets her friends rather than bringing her into his people)",
+        "discovers how tenderly he can make her tell the truth—while keeping one truth for herself (spends the Telling and edges into the Grace realization/denial climax, both on the must-not-spend list)",
+        "Randi gives her another word she cannot bear to name (Randi gives her no such word; Vee has no word for her feelings)"
+      ]
+    }
+  },
+  "lines": [
+    {
+      "id": "C2",
+      "line": "Pace feeds her, treasures her, and turns control into a game of exquisite attention, every explicit pleasure shaped by her nerve and her freely given yes."
+    },
+    {
+      "id": "C2",
+      "line": "What changes between the women is only a kiss—and no longer one Vee can honestly call friendly."
+    }
+  ]
+}

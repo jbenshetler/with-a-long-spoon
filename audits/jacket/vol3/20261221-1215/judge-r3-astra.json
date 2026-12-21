@@ -1,0 +1,114 @@
+{
+  "promise_checks": {
+    "C1": [
+      {
+        "promise": "Vee resumes her relationship with Pace without the word she demanded in December.",
+        "status": "KEPT",
+        "check": "The reconciliation and unanswered demand are the volume's setup."
+      },
+      {
+        "promise": "The kiss Vee initiated with Randi develops beyond friendship.",
+        "status": "KEPT",
+        "check": "Permitted pressure on the women's thread; the subsequent kissing ceiling prevents a sex promise."
+      },
+      {
+        "promise": "Pace offers tender control, close attention, body painting, and opportunities for Vee's nerve to challenge his composure.",
+        "status": "KEPT",
+        "check": "Supported by the romance and body strands."
+      },
+      {
+        "promise": "Explicit, unhurried encounters preserve Vee's agency and help her feel seen and treasured.",
+        "status": "KEPT",
+        "check": "Consistent with the volume's sexual register and developing bodily acceptance."
+      },
+      {
+        "promise": "Vee confides in Randi while withholding the changing significance of their kisses.",
+        "status": "KEPT",
+        "check": "Supported by the friendship, attraction, and avoidance strand."
+      },
+      {
+        "promise": "She wants more than friendship now.",
+        "status": "UNKEPT",
+        "check": "States the protected recognition too directly and makes it sound like an established conscious position. The jacket may pressure this question, not supply its answer."
+      },
+      {
+        "promise": "The women's physical relationship stops at kissing; Vee maintains a boundary and withholds truth from Pace.",
+        "status": "KEPT",
+        "check": "Supported by the volume's boundary-holding and denial. The ceiling is particularly useful."
+      },
+      {
+        "promise": "Pace and Randi are lovers who jointly chose Vee; their game has become emotionally real and costly.",
+        "status": "KEPT",
+        "check": "Accurately states the open design and hints at its consequences without naming the protected turns."
+      },
+      {
+        "promise": "Vee experiences belonging while remaining unaware of the design beneath it.",
+        "status": "KEPT",
+        "check": "Matches the title's double meaning, although the closing formulation makes the seducers sound more calculating than the brief intends."
+      }
+    ],
+    "C2": [
+      {
+        "promise": "Vee returns to Pace despite her unanswered December demand.",
+        "status": "KEPT",
+        "check": "Accurate setup."
+      },
+      {
+        "promise": "His house, table, and tender attention make her previously hidden body feel valued.",
+        "status": "KEPT",
+        "check": "Supported by the deepening romance and body strand."
+      },
+      {
+        "promise": "Games of control, Vee's unannounced arrival and teasing, and painting on bare skin develop their intimacy through her choices.",
+        "status": "KEPT",
+        "check": "Consistent with the supplied romance and painting material; no protected payoff is named."
+      },
+      {
+        "promise": "Vee confides in Randi but conceals her changing feelings.",
+        "status": "KEPT",
+        "check": "Supported by the attraction and avoidance strand."
+      },
+      {
+        "promise": "The kiss Vee intended as friendship acquires another meaning for her.",
+        "status": "KEPT",
+        "check": "Falls within the expressly permitted kiss premise, though the wording blurs the previous volume's initiating kiss with this volume's development."
+      },
+      {
+        "promise": "She wants more",
+        "status": "UNKEPT",
+        "check": "In context, directly answers the protected question of Vee's desire rather than leaving it under pressure."
+      },
+      {
+        "promise": "Vee gives Pace only part of the truth and maintains a boundary she calls friendship.",
+        "status": "KEPT",
+        "check": "Supported by her denial and boundary-holding, but does not clearly establish kissing as this volume's ceiling."
+      },
+      {
+        "promise": "Pace and Randi jointly chose Vee, and their concealed game has become real and costly for everyone.",
+        "status": "KEPT",
+        "check": "Foregrounds the design without revealing the confrontation or other protected turns."
+      },
+      {
+        "promise": "Freely chosen intimacy carries troubling stakes.",
+        "status": "KEPT",
+        "check": "A permitted dark cue, although making consent itself sound like the problem muddies the emotional promise."
+      }
+    ]
+  },
+  "ranking": ["C1", "C2"],
+  "notes": {
+    "C1": {
+      "strength": "The stronger retail contract: all three principals are identified in one opening sentence, Pace anchors the warmth and explicit intimacy, and the women's kissing ceiling welcomes sapphic curiosity without promising sex. Agency is active and attractive.",
+      "weakness": "The opening is overloaded, the direct declaration of desire spends protected recognition, and the final sentence makes mutual emotional entanglement sound like a predetermined scheme against Vee. Warmth and agency discourage cruelty-seeking readers, but the closing menace partly reverses that signal. No demonstrable manuscript quotation appears in the supplied evidence.",
+      "revise": "Replace the sentence beginning 'She wants more than friendship now' with unresolved pressure around the kisses, retaining the explicit kissing ceiling.",
+      "unkept": ["She wants more than friendship now"]
+    },
+    "C2": {
+      "strength": "More fluid and sensuous at sentence level: the house, table, bodily attention, and Vee's teasing give the primary readers concrete reasons to want this relationship. The plan paragraph names all three principals and preserves dramatic irony.",
+      "weakness": "The first two sentences spend the fold repeating her return rather than establishing this volume's central tension. 'She wants more' spends recognition, while 'holds the line' leaves the sapphic ceiling uncertain. Consent and tenderness distinguish the book from cruelty-driven romance, but the familiar closing slogan feels imported rather than earned. No demonstrable manuscript quotation appears in the supplied evidence.",
+      "revise": "Replace the sentence beginning 'She wants more' with pressure-language that leaves her recognition unresolved and explicitly limits the women's physical progression to kissing.",
+      "unkept": ["She wants more"]
+    }
+  },
+  "lines": []
+}
