@@ -154,7 +154,7 @@ def stale_report(model_ids: list[str]) -> dict:
             if rec != cur:
                 import prose_scope
                 a = prose_scope.assess_read(slug, rec)
-                if a["scope"] in ("cosmetic", "plant"):
+                if prose_scope.own_read_current(a):
                     ok += 1  # labelled small (author 2026-12-20): the review stands
                 else:
                     stale.append((m, slug, prose_scope.describe(a)))

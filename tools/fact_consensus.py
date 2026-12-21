@@ -295,6 +295,21 @@ def render(admitted: list[dict], b: int, povs: dict[int, list[str]]) -> str:
     return "\n".join(out).strip() + "\n"
 
 
+def needs_remint(b: int) -> tuple[bool, str]:
+    """Graded staleness (author 2026-12-20): a stale ck-ch<B> needs a re-mint only if a
+    chapter through B changed by a revision, an unlabelled edit, or a plant whose payoff
+    is after B. Cosmetic and local edits and spent plants leave its facts true."""
+    import prose_scope
+    p = ROOT / f"ck-ch{b:03d}.md"
+    if not p.exists():
+        return True, "missing"
+    ch = prose_scope.changed_since_file(checkpoint_bundle.reader_slugs()[:b], p)
+    hits = [a for a in ch if prose_scope.affects_facts(a, b)]
+    if not hits:
+        return False, prose_scope.summarize(ch)
+    return True, "; ".join(f"{a['slug']} ({prose_scope.scope_for(a, b + 1, facts=True)})" for a in hits)
+
+
 def build(b: int, force: bool = False, reextract: bool = False) -> Path:
     cfg = settings()
     slots: dict[str, str] = dict(cfg["slots"])
@@ -606,6 +621,9 @@ def main() -> None:
                     help="rebuild even if current; reuses cached slot extractions")
     ap.add_argument("--reextract", action="store_true",
                     help="also call every slot model again (paid for OpenRouter slots)")
+    ap.add_argument("--if-needed", action="store_true",
+                    help="skip a stale checkpoint whose changes are all cosmetic, local or "
+                         "spent plants (tools/prose_scope.py); print the verdict")
     ap.add_argument("--readings", action="store_true",
                     help="build ck-ch<B>.readings.md (Impression, Symbolism, Open questions; "
                          "competing readings kept) instead of the facts")
@@ -618,6 +636,11 @@ def main() -> None:
     if args.readings:
         build_readings(args.to, args.reextract)
         return
+    if args.if_needed and not (args.force or args.reextract):
+        need, why = needs_remint(args.to)
+        print(f"  ck-ch{args.to:03d}: {'RE-MINT — ' if need else 'keep — '}{why}", flush=True)
+        if not need:
+            return
     build(args.to, args.force or args.reextract, args.reextract)
 
 

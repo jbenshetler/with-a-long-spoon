@@ -170,8 +170,9 @@ def stale_report(lanes: list[tuple[str, str]], to_n: int) -> dict:
       window      — a chapter in this gate's raw window (B+1..N-1) changed
       checkpoint  — a changed chapter fed this gate's ck-ch<B> mint
     Each change is sized and labelled by tools/prose_scope.py (author 2026-12-20): a
-    change the author marked `Prose-Scope: cosmetic` counts as no change; `plant` keeps
-    the chapter's own gates current but still flags the gates downstream of it.
+    change the author marked `Prose-Scope: cosmetic` counts as no change; `local` (a cut or
+    swap nothing later leans on) flags the chapter's own gates only; `plant` keeps the chapter's own gates current but
+    flags the gates downstream of it, up to its payoff chapter if it names one.
     """
     import prose_scope
     current = {}
@@ -200,17 +201,17 @@ def stale_report(lanes: list[tuple[str, str]], to_n: int) -> dict:
                 if n not in worst or prose_scope.RANK[scope] > prose_scope.RANK[worst[n]["scope"]]:
                     worst[n] = a
             gates.append((m, p, n, rec, scope))
-    downstream = {c for c, a in worst.items() if a["scope"] != "cosmetic"}
     tiers = {"direct": 0, "accepted": 0, "window": 0, "checkpoint": 0}
     for _m, _p, n, rec, scope in gates:
         b = boundary(n)
-        if scope in ("cosmetic", "plant"):
+        hits = [c for c, a in worst.items() if c < n and prose_scope.affects_after(a, n)]
+        if scope is not None and prose_scope.own_read_current({"scope": scope}):
             tiers["accepted"] += 1
         elif scope is not None:
             tiers["direct"] += 1
-        elif any(b < c < n for c in downstream):
+        elif any(b < c for c in hits):
             tiers["window"] += 1
-        elif any(c <= b for c in downstream):
+        elif hits:
             tiers["checkpoint"] += 1
     return {"changed_chapters": sorted(worst), "assess": worst, "tiers": tiers,
             "unverifiable": unverifiable, "gates": len(gates)}
@@ -233,7 +234,7 @@ def print_stale_report(rep: dict) -> None:
     t = rep["tiers"]
     print(f"    accepted   {t['accepted']:5}  own chapter changed, labelled cosmetic/plant "
           f"(no re-read)", flush=True)
-    print(f"    direct     {t['direct']:5}  own chapter changed, revision or unlabelled "
+    print(f"    direct     {t['direct']:5}  own chapter changed, local, revision or unlabelled "
           f"(re-read if substantive)", flush=True)
     print(f"    window     {t['window']:5}  a plant/revision/unlabelled chapter sat in the "
           f"raw window", flush=True)
@@ -1199,9 +1200,9 @@ def main() -> None:
                 import prose_scope
                 ch = prose_scope.changed_since_file(slugs()[:b], p)
                 verdict = prose_scope.summarize(ch)
-                if ch and all(a["scope"] == "cosmetic" for a in ch):
-                    print(f"  facts ok: {p.relative_to(REPO)} — changes since are cosmetic "
-                          f"({verdict})", flush=True)
+                if ch and not any(prose_scope.affects_facts(a, b) for a in ch):
+                    print(f"  facts ok: {p.relative_to(REPO)} — changes since are cosmetic, "
+                          f"local or spent plants ({verdict})", flush=True)
                     continue
                 stale_facts.append(p.name)
                 print(f"  STALE FACTS: {p.relative_to(REPO)} predates a prose change in "

@@ -16,18 +16,31 @@ says only "changed". This module says how much and what kind:
            Prose-Scope: revision (water-wings) — coda rewritten
 
          cosmetic  the read is unchanged in substance: stale reads count as current.
+         local     the chapter reads differently, by a cut or a swap (a gloss cut, a line
+                   moved, a food beat recast), but nothing downstream leans on it: the
+                   chapter's own reads are stale; downstream reads and fact checkpoints
+                   stay current (author 2026-12-20).
+         echo      a small addition for the reader's ear, not the fact record (a motif
+                   seed whose payoff states its own point): like a plant for reads
+                   (own reads current; downstream gates flagged, up to its payoff if it
+                   names one), but fact checkpoints stay current (author 2026-12-20).
          plant     a small addition later chapters may lean on: the chapter's own read
                    counts as current, but downstream reads and fact checkpoints are
-                   flagged as possibly missing it.
+                   flagged as possibly missing it. A plant may name its payoff chapter,
+                   `plant (water-wings→rock)` (or `->`; toml `until = "rock"`): it matters
+                   only to what is read before the payoff, since after it the reveal is
+                   on the page (author 2026-12-20). Checkpoint ck-ch<B> needs it only if
+                   B is before the payoff; a gate at chapter N only if N <= the payoff.
          revision  re-read.
          Commits already made can be labelled after the fact in audits/prose-scope.toml:
            [[label]]
            commit = "1dc16739"      # prefix ok
            slugs = ["water-wings"]  # optional
            scope = "plant"
+           until = "rock"           # optional: the payoff chapter
            note = "TA age seed"
 
-A range of edits takes its most serious label (cosmetic < plant < revision); any
+A range of edits takes its most serious label (cosmetic < local < echo < plant < revision); any
 unlabelled commit, or an uncommitted change, makes it "unlabelled", which the reports
 treat as today's plain "stale". A "cosmetic" label whose diff is not small (a sentence
 added or removed, or more than COSMETIC_MAX_PCT of the chapter) is reported as a
@@ -52,10 +65,10 @@ REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO / "tools"))
 import checkpoint_bundle  # noqa: E402
 
-RANK = {"cosmetic": 0, "plant": 1, "revision": 2, "unlabelled": 3}
+RANK = {"cosmetic": 0, "local": 1, "echo": 2, "plant": 3, "revision": 4, "unlabelled": 5}
 COSMETIC_MAX_PCT = 2.0
 TRAILER_RE = re.compile(
-    r"^Prose-Scope:\s*(cosmetic|plant|revision)\s*(?:\(([^)]*)\))?\s*(?:[—–-]+\s*(.*))?$",
+    r"^Prose-Scope:\s*(cosmetic|local|echo|plant|revision)\s*(?:\(([^)]*)\))?\s*(?:[—–-]+\s*(.*))?$",
     re.I | re.M)
 SENT_RE = re.compile(r"(?<=[.!?…])[\"”’*_)]*\s+")
 
@@ -111,7 +124,7 @@ def diff_stats(old: str, new: str) -> dict:
     def unmatched(a, b):
         return [s for s in a - b
                 if not difflib.get_close_matches(s, list(b - a), n=1, cutoff=0.6)]
-    return {"words_changed": changed, "words": len(nw),
+    return {"words_changed": changed, "words": len(nw), "words_before": len(ow),
             "pct": 100.0 * changed / max(1, len(ow)),
             "sent_added": len(unmatched(ns_, os_)),
             "sent_removed": len(unmatched(os_, ns_))}
@@ -125,18 +138,28 @@ def retro_labels() -> tuple[dict, ...]:
     return tuple(tomllib.loads(p.read_text()).get("label", []))
 
 
-def commit_labels(commit: str, slug: str) -> list[tuple[str, str]]:
-    """[(scope, note)] a commit declares for this chapter."""
+PAYOFF_RE = re.compile(r"\s*(?:→|->)\s*")
+
+
+def commit_labels(commit: str, slug: str) -> list[tuple[str, str, str | None]]:
+    """[(scope, note, until)] a commit declares for this chapter; `until` is a plant's
+    payoff slug, or None."""
     out = []
     for m in TRAILER_RE.finditer(git("log", "-1", "--format=%B", commit)):
         scope, slugs, note = m.group(1).lower(), m.group(2), (m.group(3) or "").strip()
-        if slugs and slug not in [s.strip() for s in slugs.split(",")]:
-            continue
-        out.append((scope, note))
+        until = None
+        if slugs:
+            items = [PAYOFF_RE.split(s.strip(), maxsplit=1) for s in slugs.split(",")]
+            hit = [it for it in items if it[0] == slug]
+            if not hit:
+                continue
+            until = hit[0][1].strip() if len(hit[0]) > 1 else None
+        out.append((scope, note, until))
     for lab in retro_labels():
         if commit.startswith(str(lab.get("commit", "~"))) and (
                 not lab.get("slugs") or slug in lab["slugs"]):
-            out.append((str(lab["scope"]).lower(), str(lab.get("note", ""))))
+            out.append((str(lab["scope"]).lower(), str(lab.get("note", "")),
+                        lab.get("until")))
     return out
 
 
@@ -156,16 +179,16 @@ def assess_since(slug: str, since: str | None) -> dict:
             continue  # touched the file but not the prose a reader sees
         labs = commit_labels(c, slug)
         if not labs:
-            labels.append((c[:8], "unlabelled", ""))
+            labels.append((c[:8], "unlabelled", "", None))
             scope = "unlabelled"
             continue
-        for sc, note in labs:
-            labels.append((c[:8], sc, note))
+        for sc, note, until in labs:
+            labels.append((c[:8], sc, note, until))
             if RANK[sc] > RANK[scope]:
                 scope = sc
     head = clean_at(slug, "HEAD")
     if head is not None and head != cur:
-        labels.append(("worktree", "unlabelled", "uncommitted edit"))
+        labels.append(("worktree", "unlabelled", "uncommitted edit", None))
         scope = "unlabelled"
     if not commits and head == cur and old == cur:
         scope = "cosmetic"  # nothing a reader would see
@@ -192,9 +215,54 @@ def changed_since_file(slugs: list[str], path: Path) -> list[dict]:
     out = []
     for slug in slugs:
         old = clean_at(slug, since)
-        if old is not None and old != clean_at(slug, None):
+        if old is None:
+            # a chapter inserted after the artifact was written: it has never seen it
+            out.append({"slug": slug, "known": False, "scope": "unlabelled", "labels": [],
+                        "stats": None, "mismatch": False, "new": True})
+        elif old != clean_at(slug, None):
             out.append(assess_since(slug, since))
     return out
+
+
+@functools.lru_cache(maxsize=None)
+def position(slug: str) -> int | None:
+    """1-based reader-sequence number of a chapter (None if not in the sequence)."""
+    s = checkpoint_bundle.reader_slugs()
+    return s.index(slug) + 1 if slug in s else None
+
+
+def scope_for(a: dict, n: int, facts: bool = False) -> str:
+    """The chapter's scope as it bears on something read at chapter position n (a gate at
+    N, or a checkpoint through B with n = B + 1): plant labels whose payoff comes before n
+    are spent and drop out; with facts=True, echo labels drop out too. Mismatched or
+    unknown assessments stay as they are."""
+    if not a.get("known") or a.get("mismatch"):
+        return a["scope"]
+    worst = "cosmetic"
+    for _c, sc, _note, until in a["labels"]:
+        if sc in ("plant", "echo") and until and (position(until) or 10**6) < n:
+            continue
+        if facts and sc == "echo":
+            continue
+        if RANK[sc] > RANK[worst]:
+            worst = sc
+    return worst
+
+
+def own_read_current(a: dict) -> bool:
+    """A read of the changed chapter itself still stands."""
+    return a["scope"] in ("cosmetic", "echo", "plant")
+
+
+def affects_after(a: dict, n: int) -> bool:
+    """The change can matter to a gate at chapter n downstream of it."""
+    return scope_for(a, n) not in ("cosmetic", "local")
+
+
+def affects_facts(a: dict, b: int) -> bool:
+    """The change can matter to fact checkpoint ck-ch<b>, which is read from b + 1 on.
+    A plant counts until its payoff: ck-ch<b> needs it only if the payoff is after b."""
+    return scope_for(a, b + 1, facts=True) not in ("cosmetic", "local")
 
 
 def summarize(assessments: list[dict]) -> str:
@@ -210,14 +278,16 @@ def summarize(assessments: list[dict]) -> str:
 
 
 def describe(a: dict) -> str:
+    if a.get("new"):
+        return "chapter added since — unlabelled"
     if not a["known"]:
         return "read version not found in git — unlabelled"
     s = a["stats"]
     size = (f"{s['words_changed']} words changed ({s['pct']:.1f}%)"
             + (f", +{s['sent_added']} sentence(s)" if s["sent_added"] else "")
             + (f", −{s['sent_removed']} sentence(s)" if s["sent_removed"] else ""))
-    labs = "; ".join(f"{c} {sc}" + (f" — {note}" if note else "")
-                     for c, sc, note in a["labels"]) or "no prose commits"
+    labs = "; ".join(f"{c} {sc}" + (f"→{until}" if until else "") + (f" — {note}" if note else "")
+                     for c, sc, note, until in a["labels"]) or "no prose commits"
     flag = "  [label says cosmetic, diff is not small]" if a["mismatch"] else ""
     return f"{size} · {a['scope']} · {labs}{flag}"
 

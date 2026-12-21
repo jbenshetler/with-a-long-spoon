@@ -2,12 +2,319 @@
 # lack one (author ruling 2026-12-20; tools/prose_scope.py). New commits carry a
 # `Prose-Scope:` trailer instead.
 #   cosmetic  stale reads count as current
+#   echo      a seed for the reader's ear: flags downstream reads (to `until`), never facts
 #   plant     the chapter's own reads count as current; downstream reads and fact
 #             checkpoints are flagged as possibly missing it
+#   local     a cut or swap nothing later leans on: the chapter's own reads are stale;
+#             downstream reads and facts stay current
 #   revision  re-read
+# A plant may carry `until = "<payoff slug>"`: it stops mattering after its payoff.
 
 [[label]]
 commit = "1dc16739"
 slugs = ["water-wings"]
 scope = "plant"
+until = "rock"
 note = "appraisal trim + TA age seed ('Thirty, then'); seeds Rock's 'Twenty-two' (author 2026-12-20)"
+
+[[label]]
+commit = "7c39a09b"
+slugs = ["see-you-later"]
+scope = "local"
+note = "'a total fox' moved to the high table and into what Vee keeps; recalled nowhere later"
+
+[[label]]
+commit = "fa749b67"
+slugs = ["tannin"]
+scope = "local"
+note = "Pace's report: 'All of it. She took her time.' (Vee finished the froyo); recalled nowhere later"
+
+[[label]]
+commit = "3f115011"
+slugs = ["new-ordinary"]
+scope = "local"
+note = "'Boston had been longer… These four she'd done to them herself.'; recalls not-in-your-bed, recalled nowhere later"
+
+[[label]]
+commit = "8b57877f"
+slugs = ["four"]
+scope = "local"
+note = "drawer made willful ('he did not let it'); The Usual :143 carries the reading (author 2026-12-20: not enough for a re-read)"
+
+[[label]]
+commit = "2173de4f"
+slugs = ["four"]
+scope = "local"
+note = "Daphne lie line added at the drawer; same ruling as 8b57877f"
+
+[[label]]
+commit = "5a40bd7c"
+slugs = ["fairytale", "old-acquaintances"]
+scope = "plant"
+note = "Randi's midnight text becomes 'love you, gorgeous girl 💋': the first time she writes the word"
+
+[[label]]
+commit = "5a40bd7c"
+slugs = ["my-friend-randi"]
+scope = "local"
+note = "'fifty years of sisters went on looking to the left' for 'under all those framed faces'"
+
+[[label]]
+commit = "55a6d5a0"
+slugs = ["portion"]
+scope = "local"
+note = "Randi asks for cheese and eats nothing he made; the untouched bowl unchanged"
+
+[[label]]
+commit = "a0b7e818"
+slugs = ["substitution"]
+scope = "echo"
+until = "not-in-your-bed"
+note = "the fine plant: 'She had gone out with a few of them. They had been fine.'; Not in Your Bed states the realization itself"
+
+[[label]]
+commit = "c7cea03e"
+slugs = ["tannin"]
+scope = "revision"
+note = "the drive opens on the bench in Randi's body (~20 sentences)"
+
+[[label]]
+commit = "372c669d"
+slugs = ["sorority", "the-induction"]
+scope = "revision"
+note = "Randi pays for the heels; 'She owed Randi now.'"
+
+[[label]]
+commit = "c158186e"
+slugs = ["what-to-wear"]
+scope = "local"
+note = "the invitation moved up (a reorder; same facts)"
+
+[[label]]
+commit = "37598032"
+slugs = ["lesson"]
+scope = "revision"
+note = "Pace a long-time regular, not the class teacher; Keith brings cab money, refused"
+
+[[label]]
+commit = "4402eaca"
+slugs = ["above-him", "new-ordinary", "four"]
+scope = "local"
+note = "food-beat pass: recipe and making cut, tasting compressed; Four's relay rebuilt on the library line, same beat"
+
+[[label]]
+commit = "4402eaca"
+slugs = ["all-the-time"]
+scope = "echo"
+until = "cropped"
+note = "Randi coins 'eating with the sound off', picked up in Cropped"
+
+[[label]]
+commit = "aa2bafbf"
+slugs = ["outlier"]
+scope = "revision"
+note = "panel one split out as Cluster (ch36); opens on a one-sentence recall of Randi's father's loans"
+
+[[label]]
+commit = "aa2bafbf"
+slugs = ["see-you-later"]
+scope = "cosmetic"
+note = "Randi at Vee's left elbow (seat continuity)"
+
+[[label]]
+commit = "adbc7eb7"
+slugs = ["all-the-time"]
+scope = "revision"
+note = "diptych: panel one template trim; panel two begins (Randi's POV)"
+
+[[label]]
+commit = "19d6daac"
+slugs = ["all-the-time"]
+scope = "revision"
+note = "diptych panel two: the park, supper bridge, the room R1-R5"
+
+[[label]]
+commit = "c37df472"
+slugs = ["all-the-time"]
+scope = "revision"
+note = "diptych panel two: the room R6-R8"
+
+[[label]]
+commit = "d922e9fc"
+slugs = ["all-the-time"]
+scope = "revision"
+note = "diptych panel two complete (R9-R10, ends on 'Damn him.')"
+
+[[label]]
+commit = "d98ef77c"
+slugs = ["we-find-out"]
+scope = "revision"
+note = "wings opener: Vee turns back to Cassie, the repair after the fight; Randi claims Sunday"
+
+[[label]]
+commit = "630d1ff3"
+slugs = ["believe-me"]
+scope = "revision"
+note = "re-dated to the night after finals; new arrival paragraph: she arranged the night, pushed her flight"
+
+[[label]]
+commit = "630d1ff3"
+slugs = ["my-friend-randi"]
+scope = "cosmetic"
+note = "two-word touch"
+
+[[label]]
+commit = "4ac58505"
+slugs = ["my-friend-randi"]
+scope = "revision"
+note = "My Friend Randi passes 2026-12-16: Randi on Vee's side; Vee owns the decision; Cyrano touches; the kiss explained away"
+
+[[label]]
+commit = "42c7d871"
+slugs = ["my-friend-randi"]
+scope = "revision"
+note = "My Friend Randi passes 2026-12-16: Randi on Vee's side; Vee owns the decision; Cyrano touches; the kiss explained away"
+
+[[label]]
+commit = "5b0b73b5"
+slugs = ["my-friend-randi"]
+scope = "revision"
+note = "My Friend Randi passes 2026-12-16: Randi on Vee's side; Vee owns the decision; Cyrano touches; the kiss explained away"
+
+[[label]]
+commit = "1b3a44ac"
+slugs = ["my-friend-randi"]
+scope = "revision"
+note = "My Friend Randi passes 2026-12-16: Randi on Vee's side; Vee owns the decision; Cyrano touches; the kiss explained away"
+
+[[label]]
+commit = "d1e36975"
+slugs = ["my-friend-randi"]
+scope = "revision"
+note = "My Friend Randi passes 2026-12-16: Randi on Vee's side; Vee owns the decision; Cyrano touches; the kiss explained away"
+
+[[label]]
+commit = "0046ff13"
+slugs = ["my-friend-randi"]
+scope = "revision"
+note = "My Friend Randi passes 2026-12-16: Randi on Vee's side; Vee owns the decision; Cyrano touches; the kiss explained away"
+
+[[label]]
+commit = "53a957a5"
+slugs = ["nothing-underneath"]
+scope = "revision"
+note = "at the door: forgoing the word (first Randi's advice)"
+
+[[label]]
+commit = "0046ff13"
+slugs = ["nothing-underneath"]
+scope = "revision"
+note = "at the door: forgoing the word made Vee's own decision ('what she had decided on Randi's bed')"
+
+[[label]]
+commit = "530d8d59"
+slugs = ["nothing-underneath"]
+scope = "local"
+note = "explain-after-show cuts (:21 and the car)"
+
+[[label]]
+commit = "660e4a81"
+slugs = ["the-bench"]
+scope = "local"
+note = "spanking stretch tightened: cuts and thinning, no event changed"
+
+[[label]]
+commit = "944deccc"
+slugs = ["the-bench"]
+scope = "local"
+note = "'He waited' three to one; mirror run thinned"
+
+[[label]]
+commit = "594ebbb2"
+slugs = ["the-bench", "the-pointing-game", "dear", "what-to-wear", "two-towels", "a-round"]
+scope = "cosmetic"
+note = "table wood: walnut/oak"
+
+[[label]]
+commit = "050a4b33"
+slugs = ["substitution", "sorority"]
+scope = "cosmetic"
+note = "date/place slips"
+
+[[label]]
+commit = "0c237de2"
+slugs = ["the-bench"]
+scope = "cosmetic"
+note = "'the small' word cuts"
+
+[[label]]
+commit = "65c80809"
+slugs = ["leave-no-trace", "not-in-your-bed", "cropped"]
+scope = "cosmetic"
+note = "Cassie's question marks"
+
+[[label]]
+commit = "e0ca3531"
+slugs = ["all-the-time"]
+scope = "cosmetic"
+note = "one-line fix"
+
+[[label]]
+commit = "126453c3"
+slugs = ["all-the-time"]
+scope = "cosmetic"
+note = "fact-audit one-line fix"
+
+[[label]]
+commit = "3fc702d0"
+slugs = ["not-in-your-bed", "new-ordinary"]
+scope = "cosmetic"
+note = "bench position"
+
+[[label]]
+commit = "f54b8f6e"
+slugs = ["the-bench", "not-in-your-bed", "bare"]
+scope = "cosmetic"
+note = "structural slips"
+
+[[label]]
+commit = "8194a0fe"
+slugs = ["nothing-underneath"]
+scope = "cosmetic"
+note = "heater -> radiator"
+
+[[label]]
+commit = "2173de4f"
+slugs = ["bare"]
+scope = "cosmetic"
+note = "4 words around the Dancer insertion"
+
+[[label]]
+commit = "61b68359"
+slugs = ["see-you-later", "dear", "how-its-done", "fed", "sorority"]
+scope = "local"
+note = "copied meal narration cut"
+
+[[label]]
+commit = "a7ae15cb"
+slugs = ["substitution"]
+scope = "local"
+note = "right-angles gloss cut"
+
+[[label]]
+commit = "c158186e"
+slugs = ["how-its-done"]
+scope = "local"
+note = "repeats trimmed"
+
+[[label]]
+commit = "2173de4f"
+slugs = ["outlier", "old-acquaintances"]
+scope = "local"
+note = "trims around the Dancer insertion"
+
+[[label]]
+commit = "cd45d7cc"
+slugs = ["believe-me"]
+scope = "local"
+note = ":9 narrator summary cut"
