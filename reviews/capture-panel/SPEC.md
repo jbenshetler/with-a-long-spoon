@@ -1577,3 +1577,6 @@ Borrowed reads are not expected to match native reads; they show how the model r
 The `-on-` lane is not on the roster, so `capture_stats` leaves it out of panel totals
 (inspect with `--model`). First run: `gemini-4-neon-on-gpt-5.6-sol`, romance-graduate,
 ch52 Missed a Spot (CAPTURE 10, NEXT 10; $0.19).
+
+
+**Pending experiment: ergo at moderate thinking (author 2026-12-21, deferred).** The author found helium (direct, default thinking) gives consistently correct craft and pacing notes, and hopes ergo can match it. First test, ch50–55 rom-grad-bicurious from ergo's own history (`split-experiments/ergo-medium/`, $0.43): `--effort medium` did not raise ergo's reasoning (low used more reasoning tokens in five of six chapters; Bedrock appears to ignore or remap the effort word), and medium gave fewer craft notes than low. To do: a fair comparison with helium on the same persona and history (helium reading ch50–55 as rom-grad-bicurious from ergo's history), and a probe of an explicit reasoning-token budget for ergo.
