@@ -173,7 +173,7 @@ Decided 2026-12-17 (author). Planned and unwritten: {{The Bricklayers Game}}, {{
 
 ### Main plot (A) — the feelings for Randi
 
-*Can Vee accept that she has sexual feelings for Randi?* Answer this volume: no, by her own choice, at a cost.
+*Can Vee accept that she has sexual feelings for Randi?* Answer this volume: she realizes it at {{Grace}} (the curtain of hair) and turns from it to "You", so the realization comes and the answer is no, by her own choice, at a cost. Getting to the realization is the volume's main tension (author 2026-12-21).
 
 - **Spine:** {{Missed a Spot}} ("gross," "wrong": the judgment she was raised with, turned on herself) → {{Covering}} (the neck) → {{A Clean Plate}} ("I do") → {{The Reach}} → {{On Her Floor}} → {{Boyfriend}} ("I'm not gay"; she lies to Pace) → {{Coming Due}} (the first dodge) → {{Some of Mine}} ("Is this what you want?") → {{Gesso}} (her first feminine taste, wondered at) → {{The Bricklayers Game}} (the second dodge; a light first try with Meg) → {{Held Loosely}} (she holds the line; the hollowness) → {{Grace}}.
 - **Climax:** {{Grace}}, the watched act: "What are you thinking about?" — a dark curtain of hair, a mouth coming up to her slow; she turns from it to "You" (`grace.md:251–253`), and says yes to the Telling. The denial becomes a promise she will have to keep.
@@ -182,9 +182,9 @@ Decided 2026-12-17 (author). Planned and unwritten: {{The Bricklayers Game}}, {{
 
 ### Plan strand (C) — the plan turns on its makers
 
-- **Spine:** {{My Pleasure}} ("She's not the only one in love") → {{Boyfriend}} (Pace's threesome plant; Vee fails the container and lies) → {{Inversion}} (Randi pays the house's price for choosing Vee) → the forged-message reveal: Randi forges a second message the night of {{The Bricklayers Game}}; Vee uses *tits* again with Pace; Randi says *tits* to Pace; he checks his deleted messages ({{Pillows}}) → {{Grace}} (he gives Vee the key knowing; Randi, who throws the deadbolt, has never had one).
+- **Spine:** {{My Pleasure}} ("She's not the only one in love") → {{Boyfriend}} (Pace's threesome plant; Vee fails the container and lies) → {{Inversion}} (Randi pays the house's price for choosing Vee) → the forged-message reveal: Randi forges a second message the night of {{The Bricklayers Game}}; Vee answers it at {{Safely Held}}; in {{Pillows}} (Wed Feb 17) Randi says *tits*, he finds the forgery and Vee's reply in his deleted messages, and the confrontation ends in her confession and their reconciliation, with no punishment (`meta-plan-forged-message-reveal.md`, author 2026-12-21) → {{Grace}} (he gives Vee the key knowing; Randi, who throws the deadbolt, has never had one).
 - **Randi's forgeries drive Vee across thresholds with Pace** (author 2026-12-17): {{Made-Up}} (she quotes the first in costume), then the Valentine's pearl necklace (she answers the second); her words also set up the Telling in {{Grace}}, which Vee reads as reciprocal play. Randi "produces with words what Pace produces with his body" (`meta-orientation.md:46`), made literal; the ghost in the machine.
-- **Outcome in Vol 3: turned** — the plan now costs the people who made it; Pace knows what Randi did.
+- **Outcome in Vol 3: turned** — the plan now costs the people who made it; Pace knows what Randi did, and why: she wants Vee and is too afraid to tell her.
 
 ### Body strand — her wetness, accepted
 
@@ -192,7 +192,7 @@ Decided 2026-12-17 (author). Planned and unwritten: {{The Bricklayers Game}}, {{
 
 ### Subplots
 
-1. **The Pace romance, deepening** (the summary's "tender romance, run on his games of control and her nerve"): {{Back}}, {{Among Friends}}, {{Another Round}} (Sheri), {{Hangover}} ("There isn't anyone else"), {{Still Life}}, {{Safely Held}}, {{Grace}} (the key, "house," not "home"). **Outcome: turned** — the key; the word withheld to Volume Four.
+1. **The Pace romance, deepening** (the summary's "tender romance, run on his games of control and her nerve"): {{Back}}, {{Among Friends}}, {{Another Round}} (Sheri), {{Hangover}} ("There isn't anyone else"), {{Still Life}}, {{Safely Held}}, {{Grace}} (the key, "house," not "home"). **Outcome: turned** — the name given ("boyfriend", said aloud at {{Among Friends}}); the key; "I love you" withheld to Volume Four (author 2026-12-21).
 2. **Brooke and the house:** {{On Her Floor}} → {{Inversion}} → the relay in {{Held Loosely}} ("too loose and sloppy"). **Outcome: turned** — Randi punished for Vee; the pattern settles to one dinner a week. Brooke embodies the institution (Volume 2 note).
 3. **MIRA:** carried to Volume Four's {{Known}} (author 2026-12-17): Vee uses it in a kindness.
 
@@ -202,7 +202,16 @@ Cassie ({{Unpacking}}, {{Some of Mine}}, the game); the floor friends ({{Across}
 
 ### Touchpoints and jacket
 
-To fill after the planned chapters are drafted and the Volume 3 structural run.
+*Provisional (author 2026-12-21), for the jacket tournament; revisit after the planned chapters are drafted and the Volume 3 structural run.* From Book Three on, the jacket is written for the reader who finished the previous book, not the cold shopper.
+
+| the jacket may promise | delivered by |
+|---|---|
+| A word Vee wants from Pace, who can show love but not say it | the name "boyfriend" ({{Among Friends}}); the key ({{Grace}}). "I love you" is not delivered (Volume Four) |
+| A word Vee can't find for Randi; the kiss Vee started in {{My Friend Randi}} will not stay a friend's kiss | the realization at {{Grace}}, and her turning from it |
+| The plan, still running under everything (dramatic irony) | {{Pillows}}: the plan turns on its makers |
+| Warmer and more explicit than Book Two | the volume |
+
+**Must not spend:** the key; the Telling; the forgeries and {{Pillows}} (the confrontation); {{Inversion}}; the realization itself. **Sapphic guard:** Randi and Vee do not consummate until Volume Five; nothing may imply sex between them in this volume.
 
 ## Volume 4 — *A Proper Serving* — working, to refine
 
