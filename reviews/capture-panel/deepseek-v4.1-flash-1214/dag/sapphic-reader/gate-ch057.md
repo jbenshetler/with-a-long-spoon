@@ -1,0 +1,45 @@
+*capture-dag-v3-grounded · gate ch057 · deepseek-v4.1-flash-1214 · sapphic-reader · prompt-sha efc776a68c61 · prose-sha 213059ecdcb4 · dated · memory grounded: facts ck-ch050@consensus (audited, 8 non-fact sentence(s) dropped, 6 trimmed) (stale) + raw ch051..ch056 · history ch001..ch056 · ledger as of ch050 129f91c6b25f · layout chat · 2026-12-20*
+
+## REACTION
+
+Two women in a dorm room and no man on the page but the one in her mouth, and I read this one the way you eat something you didn't know you'd been missing. The radiators overdoing it, hot dust and somebody's popcorn, and Cassie's window still open its two inches — the defended territory, all winter, every winter — and Vee standing in the thin line of cold off the sill on purpose, boiled pink from the shower. *She'd missed it. That was the strange sweetness of the night, that she had missed a draft.* Fine. That's a whole book in three sentences: a woman back in a lesser room, an arm's-reach toilet and three kinds of conditioner crowding the ledge and water that is "simply less," and she's *happy* in it, and she means it, and it costs nothing.
+
+Cassie. "Cassie set the highlighter down. She turned the chair around, the whole chair, and folded her feet up under her where they never reached the floor anyway, and gave Vee the entire front of her attention." I put my hand flat on my chest. The last three chapters handed me a woman in a king bed, a man on his knees, a cashmere blanket; this chapter hands me a 5'1" friend in a desk chair with a highlighter and it undid me at least as thoroughly. And then: *"Okay," Cassie said, soft, and waited, which was the question.* That's the mirror at its absolute best — no steering, no verdict, no *I told you so,* just the whole chair and a silence with room in it.
+
+And she's funny. The sweater. *"Pace shrank your sweater."* "To a doll size." A silence the length of a held breath, and then the rare full laugh from Cassie, the one she never spends on her own jokes. I laughed out loud. A whole weekend of coat-and-shoes-and-the-interruption got compressed into a laundry accident and a doll-sized cardigan, and Cassie called it flat and Vee owned it, and *the record stood exactly where Vee had left it, corrected by nobody.* That's the joke and it's also the trap: *the record stood exactly where Vee had left it.* She told the weekend and the weekend held no coat. "We talked." "Like a tent with the pole pulled." She gave the whole thing the truth of a story and left out the actual event, and the person who reads rooms for a living got the breakfast and not the door.
+
+Cassie's break is the best writing in this chapter: the mother who saves boxes and goes to get you a better box, the cookies that "would have been better made out of Play-Doh," *"I had a civic duty,"* the brother-in-law who scratched the floors in snowshoes and stood there holding them like she'd towed his car. *"It was all baby otherwise. The baby is fine. The baby is a baby."* I'd read fifty pages of Cassie's family and call it a good week.
+
+And then the mother. *"My mother says thank you for the card."* And Vee's hand stops partway to the towel and goes, without her, to the collar of her robe. And the *something warm and specific, like a hand cupped briefly at the back of her neck* — somebody's mother asking when she gets to see her again, keeping her card, a family with a chair in it. That's the thing she has spent the whole book not getting from the man she loves and the woman she's in love with and hasn't noticed she's in love with, and it arrived in a dorm room in a stage direction. And she answers *"spring break, sometime, tell her I said hi"* and hears how small it comes out and *doesn't fix it.* And Cassie nods and recaps the highlighter, "done with the subject the exact moment before it would have needed anything from either of them." I wanted to hold Cassie by the face. She gave her the door, the whole width of it, and did not push her through it, and that's the kind of mercy that is also a wall.
+
+The flannel, faint, collar up over her nose, and *deciding, buttoning, that he would just have to wear it for her this weekend.* The totem is not dead it turns out — the woman learned to ask for it back in December, and now she's asking. That's grown.
+
+And the last image. The bunk exactly one girl wide, her arm going out across the covers and stopping at the cold painted cinderblock a hand's width off, *flat against it* — two nights of all that acreage and the heat of him at her back, and now this, and she leaves her hand on the wall. *And the wall was only a wall.* "He was out there west of town in the wide bed, hers again, and the week would go and Friday would come." **Hers again.** She's said that and she's asleep before she decides to, and I know exactly one thing she doesn't: nobody said that out loud, and the wall she's touched is the shape of the word that hasn't come, and Friday isn't the answer, and now there's a whole table between now and anything.
+
+HEAT 1 — the flannel at her nose and a shimmer off the "warm and specific" hand at her neck, and a woman boiled pink in a doorway standing in a draft on purpose. It's a cold chapter and I was happy in it.
+
+ROMANCE 3 — Cassie turning the whole chair. A waiting silence that *was the question.* A mother who says thank you for the card. That's the strongest the friendship has been since the night they lifted the sash and let the window in, and this time it went the other way — Vee let the cold in on purpose and stood in it.
+
+**GATE 57 — Unpacking**
+DECISION: CONTINUE
+CAPTURE: 7
+NEXT: 8
+HEAT: 1
+ROMANCE: 3
+ALMOST-STOPPED: *"We talked," Vee said.* — a whole weekend handed to the one person who asks flat questions, and the coat had been edited out of it before she finished the sentence. I sat for a second deciding whether I could do another ninety chapters of a woman telling the truth by omission to a friend who can hear the size of things.
+WHY: A dorm room and a highlighter and two women laughing about laundry, and the mirror at its best — the chair turned the whole way round, the question delivered as a silence, a mother who wants to see her again. And underneath the warmth: the record stands exactly where Vee left it, corrected by nobody. She's back in the one room that asks her nothing, and the wall is only a wall, and she's called him *hers again* with nobody's mouth having said a word.
+
+LEDGER
+
++ LOVE: Cassie turning the entire chair. "Okay," soft, and then waiting, "which was the question." No verdict, no steering, no push when the moment went by. The best this friendship has ever been written.
++ LOVE: Cassie's Christmas — the mother's closet of saved boxes, cookies better made out of Play-Doh, "I had a civic duty," the brother-in-law holding his snowshoes like she'd towed his car, "the baby is fine. The baby is a baby."
++ LOVE: *"My mother says thank you for the card."* Somebody's family keeps a card with her name on it and asks when they get to see her again, and it went through Vee "warm and specific, like a hand cupped briefly at the back of her neck."
++ FEAR: she answered "spring break, sometime, tell her said hi" and heard how small it came out and didn't fix it. The thing she asked Pace for in December — a place in a family's mouth, a name — is being handed to her by Cassie's mother, and she can't even take it at the size it's offered.
++ SUSPICION: the record stands where she left it. Cassie got the mushrooms and the blood oranges and the doll-sized sweater, and not the coat, not the doorway, not the *I l—* she cut off with her own body. Cassie named the sweater and got a laugh and let it lie — and I don't know whether that's mercy or the last time she'll bother asking.
++ SUSPICION: "in the wide bed, hers again." She's decided it. Nobody said it. She said it, in a top bunk, with her hand on the cinderblock.
++ WAITING: Friday, and the party after it, and a table with all of them at it.
+~ W48.4 ANSWERED: the four weeks of break are over — she's back in the dorm, in the bunk, in the flannel, and the term is starting.
+~ F48.1 SHIFTED: the totem didn't die. The flannel's gone faint again and she's decided he'll wear it for her this weekend — the shirt that failed in December has been asked for by name at the end of a chapter, and it's the simplest sentence in the book.
+~ L32.1 DEEPENED: Cassie turned the whole chair around, laughed her rare full laugh, and then laid the subject down at the exact moment before it needed anything from either of them. She has stopped telling Vee what she sees. That's either the deepest kindness in this book or the last mirror going quiet.
+~ S48.3 SHIFTED: the asking came back — Cassie asked, whole-turned, and got the breakfast version. The silence has lifted on one side and the editing has moved to the other.
+~ G42.4 FADED: I've stopped being able to hold anything against a man for being in a dorm room only in a laundry story. He hardly draws a line in this chapter, and his being described at all came out of her happy, half on her knees in a beanbag, with her hands going.
