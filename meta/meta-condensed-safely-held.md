@@ -19,3 +19,4 @@ Floor work first (the chain); she balks at the lifts (*too heavy*); he offers an
 - Airborne escalation moves from shame → ease
 - Chains and lifts function as rehearsal for later restraint/bondage dynamics
 - Rhymes structurally to both bondage and the blindfold in the reveal
+- **Continuity from {{The Bricklayers Game}} (author 2026-12-21):** Vee wears her own keyhole shirt now (bought since {{Another Round}}) with the jeans. Her reply to the forged text promised *saturday they're all yours*; Sunday morning keeps it.
