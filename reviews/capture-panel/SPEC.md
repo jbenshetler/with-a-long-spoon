@@ -1535,6 +1535,34 @@ this SPEC that say `dag-v3/` mean today's `dag/`; those that say `dag/` mean the
 The trials this SPEC cites by name (`v3-ch21`, `v3c-ch45`, `date-fix`, …) are read from there.
 `capture_dag --experiment NAME` still writes a fresh trial under `split-experiments/NAME/`.
 
+## Default lanes, 2026-12-22 (author ruling): explicit pairs, chosen by actionable yield
+
+`[capture].default_lanes` now lists the default (model, persona) pairs explicitly; when it is
+set, a bare run reads exactly those, and `--models`/`--personas` narrow by filtering them. The
+rest of the 2026-11-21 rule below (narrow-only, `--lane` for anything else, `--paid-ok`) stands.
+
+**Why these lanes.** A read of the reaction **bodies** (not the ALMOST-STOPPED lines, which are
+mostly quoted high points) on the same 12 chapters (31, 36, 38, 41, 45, 48, 51, 54, 60, 65, 70,
+76) in every lane, classifying each finding as craft, trust, appetite, hook or noise and
+checking quotes against the scene (2026-12-22):
+- **Actionable per 10 chapters:** sonnet 13–18 (free), helium 11.7, sol 4–5 (free), ergo-fsog
+  3.3, deepseek 1–2.5, argon 5.0 (mostly duplicates of helium and sonnet), glm 1.3, flash 0.
+- **Diversity:** CAPTURE scores track the chapter for every lane (r .71–.89), so scores add
+  little independent signal; the three Gemini lanes overlap (score r .64–.79; three of argon's
+  four craft finds were helium's). One Gemini lane is enough.
+- **Persona:** within a model, sol reads nearly the same as bicurious or sapphic; sonnet's two
+  personas each find about half their issues alone, bicurious skewing to pacing and
+  repetition. Consistent with the 2026-12-20 jacket-panel finding (persona outweighs model;
+  bicurious ≈ straight; sapphic its own cluster). So bicurious runs on the free lanes plus
+  near-free deepseek; sapphic carries the paid Gemini lane (helium).
+- **Moved to on demand:** glm-5.3, gemini-3.8-flash, gemini-4-argon. Paid spend falls from about
+  $0.80 to about $0.27 a chapter.
+- Confidence low to moderate (8–12 chapters per lane; persona tangled with model for helium).
+
+**Note on helium's thinking level.** On the direct Google route `--effort` is ignored; the
+thinking level is `--google-thinking` (default: the model's own default). The helium reads the
+author judged most useful ran at that default.
+
 ## Default lanes: romance-graduate only; every other lane named (author ruling 2026-11-21)
 
 Supersedes the 2026-10-10 "roster × 2". A **lane** is one (model, persona) pair. The default

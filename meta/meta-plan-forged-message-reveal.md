@@ -26,8 +26,11 @@ Pace). He falls asleep after sex. She touches herself while she writes it, and a
 while she reads Vee's reply. The reader learns all of this only from her confession in
 {{Pillows}}. This satisfies the guard "never the same beat twice".
 
-**The thread is the word.** The message uses words Pace would not use (*tits*). A first
-reader takes it the way Vee does. On a reread the word gives it away, as at {{Made-Up}}.
+**The thread is the word.** The message uses words Pace would not use (*tits*). **The
+reader is ahead of Vee (author 2026-12-22):** having watched Randi write the first message
+at {{Nachtmusik}}, a first reader recognizes the second at once (the word, the hour, the
+silence), while Vee takes it as Pace's. The suspense is whether and when Pace finds out.
+Evidence: all three capture readers of {{Quiver}} named Randi as the sender on first read.
 
 **{{Quiver}}.** A midnight-league game (tip-off ~11, final whistle ~midnight;
 Pace, up at six, is long asleep). Vee herself told Randi the hour, smoothing over the

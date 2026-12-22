@@ -1,34 +1,44 @@
-*capture-dag-v3-grounded · gate ch075 · claude-sonnet-5-5 · rom-grad-bicurious · prompt-sha 7dcecc918d97 · prose-sha c1b81b8d9103 · dated · memory grounded: facts ck-ch070@consensus (audited, 11 non-fact sentence(s) dropped, 2 trimmed) + raw ch071..ch074 · history ch001..ch074 · ledger as of ch070 ec560de368e3 · layout chat · 2026-12-20*
+*capture-dag-v3-grounded · gate ch075 · claude-sonnet-5-5 · rom-grad-bicurious · prompt-sha 7dcecc918d97 · prose-sha e1c0a16f4406 · dated · memory grounded: facts ck-ch070@consensus (audited, 11 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch071..ch074 · history ch001..ch074 · ledger as of ch070 ec560de368e3 · layout chat · 2026-12-22*
 
 REACTION
 
-Whoa, a time jump to Friday the 26th, and the book hands me the cabin weekend like a gift. It starts slow. The cabin description and the tikka masala got a real skim from me. But the cider-and-curry pairing, "I wanted to please you," and Vee deciding she's good at letting the old wish go made me wince. She's gotten very good at that, and it's not a compliment.
+Oh, this is the chapter that finally lets her breathe, and I felt the breath. She tries space: hugs first, kisses firm and fast, skips the soft second press, and then stands at the bottom of the steps with her mouth still asking for it. That's the best beat. Her body won't take the "friend" deal she's cutting.
 
-The key in the oyster-silk box is the big beat. "You're more than a guest in my house." Guest. The jacket's last line is sitting right there in his mouth, and he gives her a key and not the word. She waits half a beat for the other one and lets it go. I'm not mad. I just see how little she asks for now. And the oyster silk she half-recognizes is the lining Randi's strip sat against. Nice quiet plant.
+The sweater is a little knife. Randi in the white reindeer-snowbank sweater with nothing under it, and Vee's skin remembering the inside of it. And the kicked-leg recital bit is pure joy, two girls shaking with laughter in the back row. I love them like this. Marsh's goat and the Nuer cucumber-ox are doing the book's thesis again, and Vee writing "the goat walks off with it" while she dumps everything on Cassie is a sharp little self-catch. The cost-nothing line reads like a warning to me.
 
-Then the mirror, and the long catalogue. He narrates her body part by part, blindfolded in his flannel, and the line that got me is "A beautiful body is just a fact... It's whose this one is." Her body's the only thing she's ever been ashamed of, and he names every piece plainly and she doesn't die of it. It's hot and it's tender, though it ran long, and I skimmed the middle of the inventory. "Show me" is the kicker, and her trying to spank herself and realizing you can't, a real laugh in the middle of all that heat.
+The Cassie game is the warm center, and I got teary at the pizza slice slid onto her plate. "I've got a game." That's care with no debt again. The Whoomp playlist, Brick, the three-pointer: I'd read a whole book of these girls.
 
-The turn is "What are you thinking about?" The dark curtain of hair, the mouth coming up slow, and she turns from it so fast and says "you." And that's the lie, second one, dressed as a gasp. It's the second lie to him and this one she tells with her whole body. Then he asks her to tell him when she touches herself thinking of him, and she says yes without hearing it. Oh, honey. That promise is going to cost her. He also doesn't notice, or does and says nothing.
+Then the text. "Touching myself thinking of your gorgeous tits." Midnight Pace, and she's thrilled. But I know the dress text was Randi's forgery, and Pace noticed "tits" wasn't Vee's word. Pace doesn't talk like this. No dots after her reply, ever. I think it's Randi on his phone again, or Randi in his bed at midnight on a Tuesday, the night she dodged. "Next week, then!" with the bright face and the buttons, and then midnight. I'm nearly sure. Vee reads it as him being brave and replies "midnight you is my favorite you." Oh, honey. If that's Randi, she just got a love letter meant for him.
 
-Dread: two lies now, a standing promise to report her fantasies, and Randi's Thursday penalty still unspoken. I'm very keen to see what he does with it.
+Low on heat on the page, but the text and flannel keep a hum. The fluff in her hair at the end is lovely. The middle game section ran a touch long, but it earned it.
 
-GATE 75 — Grace
+GATE 75 — Quiver
 DECISION: CONTINUE
 CAPTURE: 8
-NEXT: 9
-HEAT: 3
+NEXT: 10
+HEAT: 1
 ROMANCE: 3
-ALMOST-STOPPED: none. The nearest was the cabin, picnic and spice-list opening, which ran long before the key.
-WHY: The key and "more than a guest" is the jacket line landing, and the blindfolded body-naming is tender and hot. Her saying "you" over Randi's mouth, then promising to report her fantasies, loads the dread.
+ALMOST-STOPPED: none. The nearest was the play-by-play of the basketball game.
+WHY: Vee tries distance and her mouth betrays her, Cassie's slice is the quiet heart, and then a midnight "tits" text that smells like Randi's forgery. I need to know who sent it.
 
 LEDGER
-+ LOVE: "A beautiful body is just a fact... It's whose this one is," said to a blindfolded Vee.
-+ LOVE: The key in the oyster-silk box, "more than a guest in my house."
-+ LOVE: Vee trying to spank herself and realizing you can't.
-+ FEAR: Vee agreed to tell Pace when she touches herself thinking of him, and she thinks of Randi.
-+ SUSPICION: The oyster silk is the same fabric as the lining that held Randi's strip, so the key box carries Randi in it.
-+ GRUDGE: Vee's second lie, "You," shouted over Randi's mouth.
-+ WAITING: Whether Pace reads the curtain-of-hair flicker, and what the key does to the three of them.
-~ G45.3 SHIFTED: He gave a key and "house," not the word, and she's learned to let it go; I'm less angry and sadder.
-~ S70.5 DEEPENED: Pace is still steering her toward saying it, now by asking her to report her fantasies.
-~ F69.6 DEEPENED: Randi's mouth is in her head even while she's with him.
++ LOVE: Randi's kicked-leg recital bit and both of them folding over laughing.
++ LOVE: Cassie sliding her own slice onto Vee's plate, "I've got a game."
++ LOVE: Vee's mouth making the second press on nothing at the bottom of the steps.
++ SUSPICION: The midnight "tits" text with no dots after is Randi again on Pace's phone, or Randi in his bed, not Pace.
++ SUSPICION: Randi's bare-under-the-sweater outfit and the tiny silence at Vee's clothes mean she's rattled by the distance.
++ FEAR: Vee answered "midnight you is my favorite you" and "saturday they're all yours" to a message that may not be Pace's.
++ WAITING: Saturday, and who actually sent the text.
+~ F26.1 DEEPENED: A second midnight text in Pace's name suggests the forgery habit is back.
+~ S38.2 DEEPENED: The "tits" word again makes me think Pace didn't write it.
+~ W74.0 SHIFTED: Randi pushed Vee toward telling Pace to kiss her, and no sign yet if she did.
+~ F50.3 DEEPENED: Randi's "next week, then" is the friend cover held up with a bright face over a flinch.
+
+GATE 75 — Quiver
+DECISION: CONTINUE
+CAPTURE: 8
+NEXT: 10
+HEAT: 1
+ROMANCE: 3
+ALMOST-STOPPED: none. The nearest was the basketball play-by-play.
+WHY: Vee tries distance and her mouth betrays her, Cassie's slice is the quiet heart, and then a midnight "tits" text that smells like Randi's forgery. I need to know who sent it.

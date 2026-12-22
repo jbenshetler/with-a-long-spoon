@@ -49,7 +49,8 @@ def capture_models(*, include_available: bool = False) -> tuple[str, ...]:
     """The capture-DAG roster (`[capture].models`) — the single source of truth.
     `include_available` adds the on-demand readers (run only when named)."""
     models = tuple(load_config()["capture"]["models"])
-    return models + capture_available() if include_available else models
+    extra = tuple(a for a in capture_available() if a not in models)
+    return models + extra if include_available else models
 
 
 def capture_available() -> tuple[str, ...]:
@@ -65,8 +66,21 @@ def capture_default_persona() -> str:
 
 
 def capture_default_lanes() -> tuple[tuple[str, str], ...]:
-    """The (model, persona) pairs a bare capture run reads: every `[capture].models`
-    reader as `default_persona`. Anything else must be named with --extra-lane."""
+    """The (model, persona) pairs a bare capture run reads. If `[capture].default_lanes`
+    is set (author ruling 2026-12-22), exactly those "model:persona" pairs; otherwise
+    every `[capture].models` reader as `default_persona`. Anything else must be named
+    with --lane."""
+    cap = load_config()["capture"]
+    if "default_lanes" in cap:
+        out = []
+        for spec in cap["default_lanes"]:
+            m, sep, p = str(spec).partition(":")
+            if not sep or not m or not p:
+                raise SystemExit(f"[capture].default_lanes: bad entry {spec!r} (want MODEL:PERSONA)")
+            if m not in cap["models"]:
+                raise SystemExit(f"[capture].default_lanes: {m} is not in [capture].models")
+            out.append((m, p))
+        return tuple(out)
     persona = capture_default_persona()
     return tuple((m, persona) for m in capture_models())
 

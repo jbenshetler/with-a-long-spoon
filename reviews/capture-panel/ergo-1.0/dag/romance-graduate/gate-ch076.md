@@ -1,4 +1,4 @@
-*capture-dag-v3-grounded · gate ch075 · ergo-1.0 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha c1b81b8d9103 · dated · memory grounded: facts ck-ch070@consensus (audited, 11 non-fact sentence(s) dropped, 3 trimmed) (stale) · history ch001..ch070 · ledger no seed e809b643202d · 2026-12-08*
+*capture-dag-v3-grounded · gate ch076 · ergo-1.0 · romance-graduate · prompt-sha f302bdd10d12 · prose-sha c1b81b8d9103 · dated · memory grounded: facts ck-ch070@consensus (audited, 11 non-fact sentence(s) dropped, 3 trimmed) (stale) · history ch001..ch070 · ledger no seed e809b643202d · 2026-12-08*
 
 REACTION — Oh, I am in trouble. I asked for Randi’s head and got Pace’s whole religion instead, and for long stretches I did not care.
 

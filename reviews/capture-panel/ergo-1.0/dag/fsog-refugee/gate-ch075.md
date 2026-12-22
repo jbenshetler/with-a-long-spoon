@@ -1,72 +1,63 @@
-*capture-dag-v3-grounded · gate ch075 · ergo-1.0 · fsog-refugee · prompt-sha 9df7469f396c · prose-sha c1b81b8d9103 · dated · memory grounded: facts ck-ch070@consensus (audited, 11 non-fact sentence(s) dropped, 2 trimmed) + raw ch071..ch074 · history ch001..ch074 · ledger as of ch070 3e37527f621b · layout chat · 2026-12-20*
+*capture-dag-v3-grounded · gate ch075 · ergo-1.0 · fsog-refugee · prompt-sha 9df7469f396c · prose-sha e1c0a16f4406 · dated · memory grounded: facts ck-ch070@consensus (audited, 11 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch071..ch074 · history ch001..ch074 · ledger as of ch070 3e37527f621b · layout chat · 2026-12-22*
 
-REACTION — The key got me before the blindfold did.
+REACTION — That white sweater is a declaration, and Vee’s body reads it before she can get her coat unbuttoned. No collar. No cuffs at the wrist. Nothing under it. Randi has taken the thing Vee wore while laughing herself off Santa’s knee and put it directly against her own skin. Vee can show up in thermals, jeans, sneakers, pearls, and a VT sweatshirt — dressed for bleachers, dressed *not* to be looked at — and still have her whole skin remember being inside that fuzz.
 
-He made the box. He carried it up a mountain. He cut a key to his own door and said, **“You’re more than a guest in my house.”** I am not going to sneer at that because it isn’t the sentence she asked for in December. It’s a real thing. She can arrive without being invited. She can let herself in. He has made room in the most literal way he knows how.
+Randi not having a compliment ready got me too. Randi, who has a word for every girl in every room, sits there with her smile holding and nothing behind it because Vee didn’t dress for her. Then she recovers with the snowbank. Vee is the one who asks about kicking her leg up. Randi performs the entire recital face, points her toe straight at Vee’s heart, and they both collapse laughing. That matters: this isn’t only Randi doing things *to* Vee. They have a private language. They’re funny together. Vee reaches for the joke because some part of her wants Randi to play.
 
-And she hears *house* and waits half a beat for the other word. Then she lets it go.
+The wintergreen on Randi’s notes feels like Vee trying to put the old ritual back exactly where it belongs. Randi looks at it a half-second too long. Then the knee. Vee moves against it twice and Randi’s pen never stops. Vee gets so hot she has to take her coat off. She can layer herself like an onion and still feel the shape of Randi’s leg.
 
-That’s the ache under all the warmth. She is getting very good at letting it go.
+Marsh’s goats are almost too perfect. Vee immediately recognizes Cassie as the person she loaded everything onto: *You’ve never liked her.* Good. Then she decides cheering at the game is the costly sacrifice that sets it right, and I wanted to say, baby, that is a lovely thought and also not an apology.
 
-The oyster silk made my neck prickle. She can’t place it. I can. Or I think I can. That little almost-memory sliding off her feels like the whole book in miniature: something from the old design is right there against the new promise, and she doesn’t have the frame to hold onto it.
+Cheering for Cassie is real. Pizza on the floor is real. Cassie taking that charge and then hitting the three while Vee screams herself hoarse — all of it is love. But it doesn’t erase the fact that Vee reached for the cheapest available wound when Cassie asked what she wanted. Cassie doesn’t demand the apology. Cassie gives her the barely started slice and bumps her fist without looking. That’s why Cassie is dangerous to every story Vee tells: she keeps loving her without making her perform first.
 
-Then there’s the blindfold, which is exactly my fantasy and also the place I started side-eyeing him.
+Vee declining dinner is allowed. She promised her friends. She’s overwhelmed. She can take a Tuesday. But **“By next week she’d be normal”** made my teeth hurt. Space is not a spell. Calling it hormones and too much weekend is not going to make Randi’s mouth stop being the thing she wants.
 
-He asks. She says yes. She unties the bows herself. He doesn’t simply tell her she’s beautiful; he takes the things she has spent her life covering and makes them the reason he can’t look away. **“The spill is the part I want most.”** The freckles. The soft belly. The wet. The body answering out loud. And then, before it can become only a very elaborate worship of her shape: her laugh, her mind, her nerve. **“Your body’s only the part of you I get to put my hands on.”** That’s the line. That’s why this works instead of turning her into a still life he owns.
+I did love Vee taking the goodbye into her own hands. She steps into the hug first, gives one firm friend-kiss, and gets out before Randi can find her jaw. That’s a real attempt at a boundary, however messy. Then her mouth spends the entire walk across the quad forming the second press on empty air. **She edited the goodbye. She did not edit the appetite.** That’s the whole book in one image.
 
-Somewhere around the little toe I did think, *Pace, I understand, she is composed entirely of miracles.* But then her own hands started moving and it stopped being his catalogue.
+And the dorm room! Kayla plucks white fuzz off Vee’s shoulder and asks who she’s been cuddling, a Persian? Vee looks down, sees more of it on the front of her sweatshirt — and doesn’t brush it off. She wears it through pizza, through *Whoomp*, through Cassie’s game. She lets “boyfriend” light her up in front of everybody. She eats because she’s hungry. Nobody needs her to be extraordinary; Meg talks about being Naruto’s wife for four hundred strangers, Cassie blocks Kayla’s invisible hook shot, and Vee laughs until she has to put her plate down. This is the ordinary abundance I want for her. It isn’t a consolation prize for the charged life. It’s a life.
 
-**“Go ahead”** is a trapdoor.
+Now the part where I sat straight up.
 
-He asks whether she wants relief. She says yes with her whole body. Then he leaves her standing there, blind, searching the empty air for his hands. He doesn’t help. He doesn’t take it back. The pressure is gentle and total, and I nearly put the phone down—not because I need him to do every single thing for her, but because he turns her need into a problem she has to solve while he watches.
+**Babe. The last “tits” text was Randi’s.**
 
-Then she solves it, and some of it stops belonging to his choreography.
+Randi wrote the dress message on Pace’s phone. Randi deleted the evidence. Vee has spent months quoting that line back to Pace and building an entire private religion around Midnight Pace — the man who can say it alone in the dark and never with the lights on. His stillness never became a confirmation. And now another midnight text arrives with the same word, after Vee has just refused Randi dinner, and Vee doesn’t ask one question about the source. She just lights up.
 
-She starts where he started. She feels the weight and heat of herself through his map. And then her hand gets rougher than his reverence, harder at her breast, her own appetite arriving without asking whether it’s pretty. She discovers she can’t spank herself or tickle herself; some of what he gives her requires another person. That isn’t failure. That’s the difference between knowing her own body and needing him to replace the discovery. She gets both.
+Maybe Pace sent it. Maybe Randi did. Maybe they were together and this is another piece of the arrangement. But the no-dots afterward does not reassure me, and Randi has already proved she knows exactly which version of Pace’s voice Vee will answer.
 
-The wet sound. The picture of him watching. Shame and wanting making each other stronger instead of cancelling out. I was right there with her, and then he asked, **“What are you thinking about?”**
+Vee’s answer is hers: *midnight you is my favorite you / keep going / Saturday they’re all yours.* It’s playful and filthy and freely given. That doesn’t make it safe. If Randi is on the other end, Vee has just handed her another live reply to use as proof of what Vee wants. And if Pace really sent it, he still hasn’t told her who wrote the first one. Either way, the source matters.
 
-Randi’s mouth comes first.
+Then Vee climbs into the top bunk in his flannel, grinning at his text, and finds Randi’s white fluff behind her ear.
 
-For one held breath, it’s the dark curtain of hair and that mouth coming up slow. Vee turns away from it so fast she can almost pretend it wasn’t there, and says, **“You.”**
+She holds it up in the moonlight. She breathes on it. It shivers and lies back down, and she breathes on it again.
 
-That can be true and still be an edit.
+She didn’t throw it away. That’s where I’m ending the night: Pace’s words on the phone, Randi’s fuzz between her fingers, and Vee not making either one disappear.
 
-She wants Pace. She comes apart saying *you, you, you*, and I believe her. Randi is also in the room. Both things are true, and Vee makes one of them disappear so the other can stay clean. Then Pace says that thinking about him bringing her pleasure makes him feel close to her, and something in me went cold. He is close to the version she just gave him. The whole true answer would have made the closeness harder and more real.
+My 1 a.m. text: *Randi wore the snowbank sweater with NOTHING under it and Vee still chose pizza and left before the second kiss and then her mouth kept kissing empty air across the quad. Also the new midnight “tits” text made every alarm in my head go off because RANDI WROTE THE FIRST ONE. And Vee is in bed breathing on Randi’s sweater fuzz. I need Tuesday intravenously.*
 
-And after all that, he asks her to tell him when she touches herself thinking of him.
-
-It’s tender. It’s hot. It’s also another yes given while she’s sinking down onto him, barely attending to the words. Now her private pleasure has a reporting requirement, and she has already shown me exactly how she’ll handle the parts that don’t fit: she’ll edit. Randi wants the stories across a table. Pace wants them whispered in bed. Neither of them has the whole woman yet.
-
-I loved this chapter. I also don’t want another weekend of Vee being adored into a cleaner silence. The key is real. His attention is real. Her pleasure is real. So is Randi’s mouth. I need one whole true sentence with everybody’s clothes on.
-
-My 1 a.m. text: *He gave her a key and then blindfolded her and narrated her entire body until “too much” became the part he wanted most. Then he said “go ahead” and made her do it herself and IT WAS SO HOT and also sir, I saw that. She thought of Randi’s mouth and said “you.” He believed her. I need to lie down.*
-
-GATE 75 — Grace
+GATE 75 — Quiver
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
-HEAT: 3
+HEAT: 2
 ROMANCE: 3
-ALMOST-STOPPED: “Go ahead.”
-WHY: The key, the warmed hands, and “the spill is the part I want most” are the fantasy at full voltage, and Vee’s own rougher touch keeps the scene hers. But “Go ahead” is pressure dressed as patience, and “you” is a true answer with Randi cut out of it; I need the next chapter to let the whole truth survive.
+ALMOST-STOPPED: none
+WHY: The white sweater, the unbrushed fuzz, Cassie’s game, and Vee glowing at “boyfriend” make this huge and warm and filthy all at once. But she’s calling space a cure and Cassie’s game an atonement — and she may have just answered another forged midnight text with “Saturday they’re all yours.”
 
 LEDGER
-+ LOVE: The handmade box and the key — real access, not another beautiful speech; she can let herself in.
-+ LOVE: “The spill is the part I want most,” followed by his wanting her laugh, mind, and nerve; her abundance and her personhood belong in the same sentence.
-+ LOVE: Vee untying the bows herself, then finding a roughness in her own touch that isn’t Pace’s choreography.
-+ GRUDGE: “Go ahead” after “Do you want relief?” — he leaves her searching the empty air and calls the pressure waiting.
-+ GRUDGE: He asks for reports of her private pleasure while she is taking him back inside; another yes given at the exact moment she isn’t attending to it.
-+ FEAR: The key will become one more solid thing that lets Vee retire the word and the Randi disclosure.
-+ FEAR: “You” will become the official story, and Pace will feel close to an edited version of her.
-+ SUSPICION: The oyster silk is the dress’s hidden lining come back; the old secret architecture is inside the new promise.
-+ WAITING: For Vee to tell Pace that Randi’s mouth was there too, without turning it into a confession of betrayal.
-+ WAITING: For Vee to use the key — to arrive without being invited and see whether “house” can become “home” in an actual sentence.
-+ WAITING: One whole true sentence with everybody’s clothes on.
-~ W49.5 SHIFTED: The key is a real answer with a handhold in it, but neither “I love you” nor the truth about Randi and the beginning has been spoken.
-~ W44.6 DEEPENED: She still hasn’t asked for the word; now she hears “house,” waits for “home,” and lets the key do the work.
-~ F37.1 DEEPENED: His actions are becoming permission to stop asking, including the questions whose answers are concealment.
-~ L34.1 DEEPENED: Vee authors the showing again — the bows, the pace, the roughness — even inside a scene Pace designed.
-~ F70.1 DEEPENED: At the edge of orgasm she gives him the answer that fits; truth in daylight remains harder than truth with his eyes on her.
-~ W70.26 DEEPENED: Randi and Pace are both in her head, but Vee still cannot let them occupy the same sentence.
-~ F60.3 DEEPENED: “Boyfriend” now has a key beside it; both real gifts can be used as proof she never needs to ask about Randi or the staged beginning.
++ SUSPICION: Randi sent the new “tits” text after Vee refused dinner; same vocabulary, same phone history, and Vee still doesn’t check the source.
++ FEAR: Vee’s genuine answer will become material in Randi’s hands, just like the replies to the forged dress message.
++ LOVE: The dorm pizza and midnight game — Vee can be hungry, ridiculous, loyal, and loved without being extraordinary.
++ LOVE: Cassie’s barely started slice and no-look fist bump; care without making Vee confess first.
++ LOVE: Vee and Randi’s recital-leg laugh; their shared history is real, not only a script.
++ GRUDGE: Vee calls Cassie’s game the costly sacrifice instead of apologizing for laying the old jealousy accusation on her.
++ WAITING: For Vee to ask who actually sent the midnight text before offering “Saturday they’re all yours.”
++ WAITING: Next Tuesday — whether Vee can take space without calling it a cure or turning the second kiss into something her mouth has to beg empty air for.
+~ G26.1 DEEPENED: The new “tits” text reactivates the phone theft; Vee still doesn’t know Randi wrote the original midnight message.
+~ W26.3 DEEPENED: Vee may now have answered a second message written in Pace’s name by somebody else.
+~ F24.4 DEEPENED: Her private mythology of midnight Pace is another real feeling attached to an unverified source.
+~ W34.4 DEEPENED: The thread is live again; “midnight you is my favorite you” makes the source matter more, not less.
+~ L7.1 DEEPENED: Cassie’s game, the fist bump, and the whole room dancing belong with the pool and the wings — Vee has a life outside being wanted.
+~ L57.1 DEEPENED: Pizza on the floor and Cassie’s playlist make the room a home; the white fluff is the one thing Vee doesn’t put away.
+~ W70.21 SHIFTED: Vee chooses her friends and keeps the goodbye brief, but her mouth immediately asks for the second kiss; distance is not an answer.
+~ F70.25 DEEPENED: She can glow at “boyfriend” and sext Pace while carrying Randi’s fluff; one desire is not cancelling the other.
+~ W63.2 DEEPENED: Randi wears their shared sweater bare and lets the stopped buttons show the refusal landed, but she still doesn’t say plainly what Vee does to her.

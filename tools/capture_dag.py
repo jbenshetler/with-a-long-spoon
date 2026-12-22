@@ -1016,9 +1016,18 @@ def resolve_lanes(models: list[str] | None, personas: list[str] | None,
     default_persona = cold_read_config.capture_default_persona()
     lanes: list[tuple[str, str]] = []
     if not named or models or personas or with_defaults:
-        want = [(m, p) for m in (models or default_models)
-                for p in (personas or [default_persona])]
-        outside = [(m, p) for m, p in want if (m, p) not in defaults]
+        if cold_read_config.load_config()["capture"].get("default_lanes") is not None:
+            # explicit default lanes (author ruling 2026-12-22): narrow by filtering
+            want = [(m, p) for m, p in defaults
+                    if (not models or m in models) and (not personas or p in personas)]
+            asked = [(m, p) for m in (models or [None]) for p in (personas or [None])]
+            outside = [(m or "*", p or "*") for m, p in asked
+                       if not any((m is None or m == dm) and (p is None or p == dp)
+                                  for dm, dp in defaults)]
+        else:
+            want = [(m, p) for m in (models or default_models)
+                    for p in (personas or [default_persona])]
+            outside = [(m, p) for m, p in want if (m, p) not in defaults]
         if outside:
             raise SystemExit(
                 "not a default capture lane: " + ", ".join(f"{m}:{p}" for m, p in outside)

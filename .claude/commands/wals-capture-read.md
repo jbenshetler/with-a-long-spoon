@@ -34,9 +34,10 @@ Harness: `tools/capture_dag.py`. Contract and results history:
 
 ## Lanes — the default set, and naming anything else (author ruling 2026-11-21)
 
-A **lane** is one (model, persona) pair. **The default lanes are every
-`[capture].models` reader as `romance-graduate`** (`[capture].default_persona`;
-supersedes the 2026-10-10 "roster × 2"). Print them with `tools/cold_read_config.py`.
+A **lane** is one (model, persona) pair. **The default lanes are the explicit
+`[capture].default_lanes` pairs** (author ruling 2026-12-22; supersedes "every
+`[capture].models` reader as `default_persona`", which still applies only if that key
+is absent). Print them with `tools/cold_read_config.py`; never restate them here.
 
 - **Bare run** (`capture_dag.py --to N`) reads exactly the default lanes.
 - **`--models` / `--personas` only narrow** the defaults. A combination landing

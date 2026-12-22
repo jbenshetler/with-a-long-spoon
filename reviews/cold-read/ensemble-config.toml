@@ -75,28 +75,23 @@ available = ["claude-opus-5-5", "gemini-4-argon"]
 retired = ["claude-opus-4-8", "claude-opus-5", "claude-sonnet-5", "gpt-5.6-terra", "qwen3.8-max-0902", "glm-5.3-flash", "claude-fable-5", "kimi-k3", "gpt-5.5", "deepseek-v4-pro-0813"]
 
 [capture]
+# Panel rebuilt 2026-12-22 (author ruling), from a read of the reaction BODIES of 12
+# chapters across every lane (/tmp/lane-assessment.md; summary in
+# reviews/capture-panel/SPEC.md "Default lanes, 2026-12-22"). glm-5.3, gemini-3.8-flash
+# and gemini-4-argon moved to on demand: near-zero actionable or unique findings, and
+# argon (~$0.40/ch) mostly duplicated helium. gemini-helium is the one paid lane with
+# distinct open findings; one Gemini lane is enough. deepseek (~$0.006/ch) keeps a
+# third vendor; ergo reads fsog-refugee only.
+# History: glm-5.3, gemini-3.8-flash, gemini-4-argon were defaults until 2026-12-22
+# (argon added 2026-10-21); claude-sonnet-5-5 promoted 2026-10-25 after a one-chapter
+# trial; claude-fable-5-1 on demand 2026-11-21; claude-opus-5-5 on demand 2026-11-03
+# (reinstated 2026-10-05 with memory bootstrapped from claude-fable-5-1).
 models = [
   "gpt-5.6-sol",
-  "glm-5.3",
-  "gemini-3.8-flash",
-  # claude-fable-5-1 moved to on demand 2026-11-21 (author ruling): it had no DAG
-  # gates on disk. Promoted from a one-round trial 2026-09-26.
-  # claude-opus-5-5 moved to on demand 2026-11-03 (author ruling; see `available`).
-  # History: reinstated 2026-10-05 (author ruling), reversing the 2026-09-26 retirement.
-  # The earlier trial was dropped as "not different enough from the other Opus
-  # lanes"; this lane is a different instrument because its memory is
-  # BOOTSTRAPPED FROM claude-fable-5-1 rather than minted natively — it reads
-  # with fable's carry-forward, not its own. Bootstrap checkpoint: a copy of
-  # f1c719a5:reviews/capture-panel/claude-fable-5-1/dag/<persona>/ck-ch040.md (chain era),
-  # provenance recorded in the file.
-  # Added 2026-10-21 (author request): paid OpenRouter lane, first run is
-  # romance-graduate through Volume 3.
-  "gemini-4-argon",
-  # Promoted 2026-10-25 (author ruling, "use sonnet going forward") after a
-  # one-chapter trial on May I Choose (ch8, romance-graduate). It has no native
-  # lane history yet: chapter-local reads before its first mint read raw prose
-  # only (fine below ch10).
   "claude-sonnet-5-5",
+  "gemini-helium",
+  "deepseek-v4.1-flash-1214",
+  "ergo-1.0",
 ]
 # On demand: not run by default, accepted by capture_dag when named, and still
 # counted by capture_stats (author ruling 2026-10-24). Not retired.
@@ -114,7 +109,7 @@ models = [
 # gemini-4-neon added 2026-12-12 (author request): borrowed-history trial on Vol 3,
 # `--lane gemini-4-neon:romance-graduate --borrow-from gpt-5.6-sol`, gates under
 # gemini-4-neon-on-gpt-5.6-sol/ (SPEC "Borrowed history for new-model trials").
-available = ["muse-wonder", "claude-opus-5-5", "gemini-4-carbon", "kimi-k3.1-pro", "gemini-helium", "claude-fable-5-1", "ergo-1.0", "gemini-4-neon", "deepseek-v4.1-flash-1214"]
+available = ["glm-5.3", "gemini-3.8-flash", "gemini-4-argon", "muse-wonder", "claude-opus-5-5", "gemini-4-carbon", "kimi-k3.1-pro", "claude-fable-5-1", "gemini-4-neon"]
 # THE DEFAULT LANES (author ruling 2026-11-21; supersedes the 2026-10-10 "Standing
 # TWO" persona default). A bare `capture_dag.py` run reads exactly these
 # (model:persona) pairs: every [capture].models reader as `default_persona`. Any other
@@ -126,6 +121,21 @@ available = ["muse-wonder", "claude-opus-5-5", "gemini-4-carbon", "kimi-k3.1-pro
 # Era 2 (author 2026-12-19): rom-grad-bicurious, the reader the series was written for;
 # era-1 romance-graduate gates stay under their own name.
 default_persona = "rom-grad-bicurious"
+# THE DEFAULT LANES since 2026-12-22 (author ruling): explicit pairs, which supersede
+# "every [capture].models reader as default_persona". Bicurious: two free lanes plus a
+# near-free third vendor (persona adds little for sol; sonnet bicurious carries the
+# pacing and repetition signal). Sapphic: the distinct view, with helium as the paid
+# Gemini lane. ergo on fsog-refugee for the consent lens.
+default_lanes = [
+  "gpt-5.6-sol:rom-grad-bicurious",
+  "claude-sonnet-5-5:rom-grad-bicurious",
+  "deepseek-v4.1-flash-1214:rom-grad-bicurious",
+  "gpt-5.6-sol:sapphic-reader",
+  "claude-sonnet-5-5:sapphic-reader",
+  "gemini-helium:sapphic-reader",
+  "deepseek-v4.1-flash-1214:sapphic-reader",
+  "ergo-1.0:fsog-refugee",
+]
 # Memory v3 (capture_dag.py --memory grounded; author ruling 2026-11-01): the
 # shared FACT memory every capture lane reads — this model's native grounded
 # checkpoints under reviews/cold-read/<id>/checkpoints/. Facts are not what the
