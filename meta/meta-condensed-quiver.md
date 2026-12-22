@@ -1,4 +1,4 @@
-# Condensed — The Bricklayers Game (working title)
+# Condensed — Quiver
 
 *SCENE · Unwritten · Vee POV · Tue Feb 9, 7:00 PM to past midnight · present: Vee, Randi (class only), Cassie, Kayla, Meg · beats workshopped and approved 2026-12-21 (author)*
 

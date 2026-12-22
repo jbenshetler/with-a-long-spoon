@@ -169,20 +169,20 @@ The floor friends (Meg's "He hasn't said it?", Kayla's "boyfriend"); the food an
 
 ## Volume 3 — *A Place at the Table* ({{Missed a Spot}} → {{Grace}}, ch55–75 drafted; 4 planned)
 
-Decided 2026-12-17 (author). Planned and unwritten: {{The Bricklayers Game}}, {{Safely Held}}, {{Held Loosely}}, {{Pillows}} (the reveal).
+Decided 2026-12-17 (author). Planned and unwritten: {{Quiver}}, {{Safely Held}}, {{Held Loosely}}, {{Pillows}} (the reveal).
 
 ### Main plot (A) — the feelings for Randi
 
 *Can Vee accept that she has sexual feelings for Randi?* Answer this volume: she realizes it at {{Grace}} (the curtain of hair) and turns from it to "You", so the realization comes and the answer is no, by her own choice, at a cost. Getting to the realization is the volume's main tension (author 2026-12-21).
 
-- **Spine:** {{Missed a Spot}} ("gross," "wrong": the judgment she was raised with, turned on herself) → {{Covering}} (the neck) → {{A Clean Plate}} ("I do") → {{The Reach}} → {{On Her Floor}} → {{Boyfriend}} ("I'm not gay"; she lies to Pace) → {{Coming Due}} (the first dodge) → {{Some of Mine}} ("Is this what you want?") → {{Gesso}} (her first feminine taste, wondered at) → {{The Bricklayers Game}} (the second dodge; a light first try with Meg) → {{Held Loosely}} (she holds the line; the hollowness) → {{Grace}}.
+- **Spine:** {{Missed a Spot}} ("gross," "wrong": the judgment she was raised with, turned on herself) → {{Covering}} (the neck) → {{A Clean Plate}} ("I do") → {{The Reach}} → {{On Her Floor}} → {{Boyfriend}} ("I'm not gay"; she lies to Pace) → {{Coming Due}} (the first dodge) → {{Some of Mine}} ("Is this what you want?") → {{Gesso}} (her first feminine taste, wondered at) → {{Quiver}} (the second dodge; a light first try with Meg) → {{Held Loosely}} (she holds the line; the hollowness) → {{Grace}}.
 - **Climax:** {{Grace}}, the watched act: "What are you thinking about?" — a dark curtain of hair, a mouth coming up to her slow; she turns from it to "You" (`grace.md:251–253`), and says yes to the Telling. The denial becomes a promise she will have to keep.
 - **Coda (planned):** after the weekend with Pace, Vee feels guilty for thinking about Randi, the key in her hand.
 - **Outcome in Vol 3: resolved** — no, not yet; her choice. Hands Volume Four its plot (saving the friendship).
 
 ### Plan strand (C) — the plan turns on its makers
 
-- **Spine:** {{My Pleasure}} ("She's not the only one in love") → {{Boyfriend}} (Pace's threesome plant; Vee fails the container and lies) → {{Inversion}} (Randi pays the house's price for choosing Vee) → the forged-message reveal: Randi forges a second message the night of {{The Bricklayers Game}}; Vee answers it at {{Safely Held}}; in {{Pillows}} (Wed Feb 17) Randi says *tits*, he finds the forgery and Vee's reply in his deleted messages, and the confrontation ends in her confession and their reconciliation, with no punishment (`meta-plan-forged-message-reveal.md`, author 2026-12-21) → {{Grace}} (he gives Vee the key knowing; Randi, who throws the deadbolt, has never had one).
+- **Spine:** {{My Pleasure}} ("She's not the only one in love") → {{Boyfriend}} (Pace's threesome plant; Vee fails the container and lies) → {{Inversion}} (Randi pays the house's price for choosing Vee) → the forged-message reveal: Randi forges a second message the night of {{Quiver}}; Vee answers it at {{Safely Held}}; in {{Pillows}} (Wed Feb 17) Randi says *tits*, he finds the forgery and Vee's reply in his deleted messages, and the confrontation ends in her confession and their reconciliation, with no punishment (`meta-plan-forged-message-reveal.md`, author 2026-12-21) → {{Grace}} (he gives Vee the key knowing; Randi, who throws the deadbolt, has never had one).
 - **Randi's forgeries drive Vee across thresholds with Pace** (author 2026-12-17): {{Made-Up}} (she quotes the first in costume), then the Valentine's pearl necklace (she answers the second); her words also set up the Telling in {{Grace}}, which Vee reads as reciprocal play. Randi "produces with words what Pace produces with his body" (`meta-orientation.md:46`), made literal; the ghost in the machine.
 - **Outcome in Vol 3: turned** — the plan now costs the people who made it; Pace knows what Randi did, and why: she wants Vee and is too afraid to tell her.
 

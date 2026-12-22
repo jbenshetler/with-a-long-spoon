@@ -16,7 +16,7 @@
 | part | chapter | POV |
 |---|---|---|
 | Randi forges the message | not shown | — |
-| Vee receives it | {{The Bricklayers Game}}, Tue Feb 9 | Vee |
+| Vee receives it | {{Quiver}}, Tue Feb 9 | Vee |
 | Vee acts on it | {{Safely Held}}, Valentine's Sunday morning | Vee |
 | Pace realizes, confronts, and they come through it | {{Pillows}}, Wed Feb 17 | Pace |
 
@@ -29,7 +29,7 @@ while she reads Vee's reply. The reader learns all of this only from her confess
 **The thread is the word.** The message uses words Pace would not use (*tits*). A first
 reader takes it the way Vee does. On a reread the word gives it away, as at {{Made-Up}}.
 
-**{{The Bricklayers Game}}.** A midnight-league game (tip-off ~11, final whistle ~midnight;
+**{{Quiver}}.** A midnight-league game (tip-off ~11, final whistle ~midnight;
 Pace, up at six, is long asleep). Vee herself told Randi the hour, smoothing over the
 arrival compliment: "Cassie's got a midnight league game." Randi's motive is the pullback:
 the turned mouth ({{Coming Due}}), the closed mouth ({{Gesso}}), the dressed-down Tuesday and
@@ -39,7 +39,7 @@ text arrives. Vee is delighted and replies, *midnight you is my favorite you* / 
 going* / *saturday they're all yours*, and giggles with Meg. No answer comes; that is
 midnight Pace, as at {{Nachtmusik}}. Randi is never seen after class. Vee's end is closed by
 the pattern: no text from Vee to Pace that night besides the reply, and his ordinary texts
-in the week never mention it (author 2026-12-21; `meta-condensed-bricklayers-game-tbd.md`).
+in the week never mention it (author 2026-12-21; `meta-condensed-quiver.md`).
 
 **{{Safely Held}}.** Valentine's Sunday morning: Vee uses her breasts on Pace's cock and
 brings him to orgasm, saying *tits* and quoting the message he never sent. **Vee misreads
