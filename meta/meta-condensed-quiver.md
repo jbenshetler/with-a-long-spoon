@@ -10,7 +10,7 @@ The game is a **midnight league** slot: tip-off about 11:00, final whistle about
 
 ## 1. The saved seat (7:00)
 
-- **Dressed down.** Vee comes dressed for bleachers: jeans over thermals, sneakers, an old sweatshirt. She has always dressed up for Randi; tonight the game dresses her. Unremarked.
+- **Dressed down.** Vee comes dressed for bleachers: jeans over thermals, sneakers, an old maroon VT sweatshirt (author 2026-12-22: Tech maroon flatters her dark red hair). She has always dressed up for Randi; tonight the game dresses her. Unremarked.
 - **The white sweater.** From the doorway, the white fuzz in the overhead light, then Randi in the saved seat (back third, aisle) in the {{Dancer}} sweater. The pang, body first. Vee's twin is in her drawer, unworn since December.
 - **No collar, no sleeves.** Randi wears it the way Vee wore hers, over nothing but a bra (`dancer.md:173`). Vee's skin remembers the inside of the sweater, involuntarily, in fresh words. Her hands stay busy on her coat buttons.
 - **The compliment comes due.** Their arrival ritual is always a compliment. Randi's eyes go over the sweatshirt and, for once, she has nothing ready: a hem, a beat behind (a sanctioned wordless tell). Vee, generous, smooths it: "Cassie's got a midnight league game. I'm dressed for bleachers." (This tells Randi the hour Vee will be awake.)

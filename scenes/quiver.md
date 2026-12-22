@@ -8,11 +8,11 @@ It stood up off the back third of the room in the overhead light, soft at every 
 
 The sweater. The one from the mall, from the snowbank afternoon, the reindeer and the elf and Santa's knee. Hers was folded in the bottom drawer under the bunk, where it had been since the week before Christmas. She hadn't taken it out once.
 
-She came up the aisle. She was on time tonight, neither early nor cutting it close, and she was dressed for the bleachers: jeans over a pair of thermals, sneakers, the old gray sweatshirt with the cuffs gone soft, her coat over all of it. The pearls. Every other Tuesday of the semester she'd stood at the closet working out what Randi would get to see across a table. Tonight the game had dressed her, and there had been nothing to decide.
+She came up the aisle. She was on time tonight, neither early nor cutting it close, and she was dressed for the bleachers: jeans over a pair of thermals, sneakers, the old maroon sweatshirt with VT across the front and the cuffs gone soft, her coat over all of it. The pearls. Every other Tuesday of the semester she'd stood at the closet working out what Randi would get to see across a table. Tonight the game had dressed her, and there had been nothing to decide.
 
 Closer, she saw there was no collar at Randi's throat. The neck of the sweater lay right on her skin, on the fine bones at the base of her neck, and at the cuffs there was only wrist, bare, the bracelet riding there. No shirt under it. Nothing under it at all.
 
-And Vee's skin remembered, all at once and with no say from her. The inside of that sweater, nearly as soft as the outside. How it had moved on her every time she breathed, every time she laughed, the whole long fuzzy weight of it going with her, lying over her chest and down to the band of her skirt like a second, warmer self. Under the gray sweatshirt now her skin went alive with it in a wave, shoulders to waist.
+And Vee's skin remembered, all at once and with no say from her. The inside of that sweater, nearly as soft as the outside. How it had moved on her every time she breathed, every time she laughed, the whole long fuzzy weight of it going with her, lying over her chest and down to the band of her skirt like a second, warmer self. Under the maroon sweatshirt now her skin went alive with it in a wave, shoulders to waist.
 
 She got to the row. Her hands found her coat buttons and stayed busy there.
 
@@ -132,7 +132,7 @@ Kayla stopped mid-Tyler, reached across, and plucked something off the shoulder 
 
 Meg laughed. Kayla blew the tuft off her fingers and went back to Tyler.
 
-Vee looked down at herself. More of it stood up off the gray, here and there, at her shoulder, a few soft white hairs on the front of her where the hug had been. She didn't brush them off. She took a plate and two slices, pepperoni and pineapple, and sat down on the floor next to Meg with her back against the bed frame.
+Vee looked down at herself. More of it stood up off the maroon, here and there, at her shoulder, a few soft white hairs on the front of her where the hug had been. She didn't brush them off. She took a plate and two slices, pepperoni and pineapple, and sat down on the floor next to Meg with her back against the bed frame.
 
 Cassie had ordered. The phones were out halfway through the first slice, everyone sending her their share, the little chimes going off on Cassie's phone on the blanket one after another while she ate and didn't look at it.
 
@@ -186,7 +186,7 @@ Vee knew it from the first two bars. She was grinning before anyone else had pla
 
 Kayla came up off the chair like she'd been launched. "*Whoomp,*" she sang, pointing at the ceiling, at all of them, "*there it is—*"
 
-Meg bobbed her head against the radiator and then gave up and got up too. Vee was already up. She danced in her socks in the space between the bunks and the desks, in the gray sweatshirt with the white still on it, with her whole body and no idea what it was doing, singing the half of the words she knew and laughing through the rest. Kayla grabbed her hands and spun her into the dresser. Meg did a thing with her shoulders that made Kayla scream.
+Meg bobbed her head against the radiator and then gave up and got up too. Vee was already up. She danced in her socks in the space between the bunks and the desks, in the maroon sweatshirt with the white still on it, with her whole body and no idea what it was doing, singing the half of the words she knew and laughing through the rest. Kayla grabbed her hands and spun her into the dresser. Meg did a thing with her shoulders that made Kayla scream.
 
 Cassie didn't dance. She stood up in her laced shoes and bounced on her toes, loose, stone-faced, shaking out her hands, and when Kayla came spinning past her with her arm up for the hook, Cassie stepped in and swatted the nothing out of her hand, clean, and stepped back.
 
