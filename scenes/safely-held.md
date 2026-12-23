@@ -80,7 +80,7 @@ She did her face. She put on the pearls. She went out.
 
 He was in the den, sitting on the edge of the couch with one boot on and the other in his hand, and he looked up.
 
-He didn't put the boot down at first. He sat there holding it. His eyes went over her the way they'd gone over her on the riser the first time, when he'd measured her for the dress — slow, the whole of her, not in a hurry about any part of it. Then he set the boot on the floor very carefully, as though it were full of something.
+He didn't put the boot down at first. He sat there holding it. His eyes went over her the way they'd gone over her on the riser the first time, when he'd measured her for the dress — slow, the whole of her. Then he set the boot on the floor very carefully, as though it were full of something.
 
 "You take my breath away," he said. "I'm going to be the envy of that hall."
 
@@ -148,7 +148,7 @@ And then the other thing, the old thing, which was always there and always quick
 
 "I'm too heavy," she said.
 
-He didn't argue. He didn't say *no, you're not*. He just nodded, as if she'd told him she didn't like cilantro, and went on leading her through the step.
+He didn't say *no, you're not*. He just nodded, as if she'd told him she didn't like cilantro, and went on leading her through the step.
 
 Sheri had come up to the rail. She had her longneck under her chin and her eyes shining.
 
@@ -222,7 +222,7 @@ Vee burst out laughing. It came all the way up from her stomach and doubled her 
 
 It was the truest thing she'd ever said about herself. She had been saying it in her head since sixth grade. And it was just — a thing girls said. Girls smaller than *Sheri* said it. Every one.
 
-She straightened up. Pace was standing a little way off, waiting, not asking. She could see it all too easily now, his hands at her own waist and the floor dropping away under her, and the picture went through her low and bright.
+She straightened up. Pace was standing a little way off, waiting. She could see it all too easily now, his hands at her own waist and the floor dropping away under her, and the picture went through her low and bright.
 
 "Okay," she said, sheepish. Sheri giggled at her. "Okay. Show me."
 
@@ -308,9 +308,9 @@ He threw her hands toward the floor.
 
 And she didn't reach.
 
-She didn't decide not to. Her hands just stayed where they'd been thrown, out low in front of her, and her head wouldn't go down, and something in her chest had clenched up small and hard. All the faces. The whole room. She was bent half over in front of everybody with her hands out like a child playing at something.
+She didn't decide not to. Her hands just stayed where they'd been thrown, out low in front of her, and her head wouldn't go down, and something in her chest had clenched up small and hard. All the faces. The whole room. She was bent half over in front of everybody with her hands out like a diver who'd lost her nerve at the end of the board.
 
-He didn't wait. He didn't look at her. He took her hands where they were and drew her back up into the frame and danced her on through the next bar, the next, as if this had been the step all along, and there was nothing in his face, nothing at all, and nobody at the rail had seen anything happen, because nothing had.
+He didn't wait. He didn't look at her. He took her hands where they were and drew her back up into the frame and danced her on through the next bar, the next, as if this had been the step all along, and there was nothing in his face, and nobody at the rail had seen anything happen.
 
 Nothing had happened. She could have stood there and cried with how much nothing had happened.
 
