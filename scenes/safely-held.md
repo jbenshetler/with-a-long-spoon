@@ -406,7 +406,7 @@ She had been wet since the middle of "Brand New Man," and he found all of it. He
 
 When his mouth closed over her at last and stayed, the sound that came out of her filled the low room.
 
-She couldn't go anywhere. That was the thing. His arms were locked across her thighs, the same as they'd been on the floor with the whole hall watching, holding her exactly where he wanted her, and when her hips tried to rise to his mouth they couldn't, and when they tried to twist away from it they couldn't either. She was held. She could do nothing at all but lie there open and take what he was doing to her — and the thought of that went through her harder than his tongue did.
+She couldn't go anywhere. That was the thing. His arms were locked across her thighs, the same as they'd been on the floor with the whole hall watching, holding her exactly where he wanted her, and when her hips tried to rise to his mouth they couldn't, and when they tried to twist away from it they couldn't either. She was held. She could do nothing at all but lie there open and take what he was doing to her. And because she couldn't, none of it was hers to answer for: not the sounds, not her hips straining up at his face, not how wet she was. The part of her that always stood off to one side and watched — with her mother's eyes, with the eyes of every room she had ever walked into — had nothing to watch, because she wasn't doing anything. She was only being held. It let go of her, and the letting go went through her harder than his tongue did.
 
 He slid two fingers into her, easy, she was so wet, and crooked them, and kept his mouth on her.
 
@@ -488,9 +488,19 @@ She uncapped the bottle and squirted it into her palm, a lot, more than you'd ev
 
 The word was strange in her mouth and she said it anyway, plainly, as if she said it every day. It went down her like a swallow of something hot.
 
+His eyes went past her, to the bedside table, where his phone lay face-down on its charger — once, and back. A little crease came between his brows.
+
+"I've never — " he said, and stopped.
+
+He was embarrassed. She could see it. Midnight Pace would write it to her in the dark, but here it was in the daylight, said back to him, his own words, and he couldn't finish a sentence.
+
+"Said it out loud?" She smiled down at him. "I know." And then, softer: "Your shy face is sweet. And sexy."
+
+He didn't say anything else. The crease went, and his mouth softened, and the smile came.
+
 "I did some *thinking* of my own," she said.
 
-She'd lain in the top bunk on game night, with Cassie not home yet and his message glowing a foot from her face, and thought about exactly this until she couldn't think about anything else.
+She had lain in the top bunk on game night in his flannel, Cassie not home yet, his message glowing a foot from her face, and read it again, and again. Her hands had been moving before she noticed them. Over the flannel first, absentmindedly, her nipples drawn up hard under the worn cotton and her palm going over them, and over them. Then down, under the hem, between her legs, where she was already wet, and resting there. Only resting. She'd lain with her hand cupped over the ache, pressing now and then and letting it go, and planned. The drugstore. What she'd buy. Sunday morning, and what she'd say to him, and how. She hadn't let her hand finish anything. She had kept the ache instead and fallen asleep on it, and the little white tuft she'd breathed on lay on the pillow by her mouth all night.
 
 She put a hand on his chest and pushed him back onto the pillows, and came up onto her knees between his legs. He was hard. He was so hard he lay up against his stomach, and she looked at him there for a moment, at what she'd done to him with a jar of lotion and one word, and felt it go through her low and proud.
 
@@ -502,11 +512,7 @@ All of him was held in her now, the hard heat of him pressed in the slick betwee
 
 It was what she had pictured in the top bunk in the dark, and it was better, because she could see him.
 
-His eyes closed. A little crease came between his brows, a puzzled furrow, the face of a man trying to work something out. And then his mouth softened, and the smile came, and his head went back on the pillow.
-
-He was embarrassed. She could see it. Midnight Pace would write it to her in the dark, but here it was in the daylight, said back to him, his own words, and he couldn't look.
-
-"Your shy face is sweet," she told him. She moved on him, slow. "And sexy."
+She looked down at herself, at the slick full weight of her breasts closed around him and moving, and Tuesday came up without asking. The white sweater in the lecture hall, no collar, nothing under it. How it would have lain on Randi. Randi's breasts were smaller, higher; on her it would look nothing like this. It would be some other thing altogether, the white fuzz moving on her every time she breathed, the shape of her under it, and Vee had sat beside that for an hour and a half on Tuesday and not let herself wonder what it looked like. Her nipples dragged hard on his thighs. The heat went through her low and fast with nowhere to put it, and she pressed her breasts tighter around him and moved faster, and he made the sound again, and she let the picture go under.
 
 She took her time. She watched him the whole way — his hands open on the sheet and then fisting in it, his breath coming deeper, his stomach drawing tight under her, his whole body pulling taut from his heels to his throat. She squeezed him tighter between her breasts and quickened, just a little, and felt him swell against her breastbone, and kept on, and kept on, until he said her name like something breaking and came. She felt the pulse of him in her own chest, and the heat of him landed on her, on her breasts and her collarbone and up the side of her throat, warm, again, again.
 

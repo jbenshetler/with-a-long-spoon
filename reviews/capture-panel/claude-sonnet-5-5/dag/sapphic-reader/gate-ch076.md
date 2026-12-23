@@ -1,39 +1,49 @@
-*capture-dag-v3-grounded · gate ch076 · claude-sonnet-5-5 · sapphic-reader · prompt-sha efc776a68c61 · prose-sha abe11620352c · dated · memory grounded: facts ck-ch070@consensus (audited, 11 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch071..ch075 · history ch001..ch075 · ledger as of ch070 362f1881faae · layout chat · 2026-12-22*
+*capture-dag-v3-grounded · gate ch076 · claude-sonnet-5-5 · sapphic-reader · prompt-sha efc776a68c61 · prose-sha cf33e25923ab · dated · memory grounded: facts ck-ch070@consensus (audited, 11 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch071..ch075 · history ch001..ch075 · ledger as of ch070 362f1881faae · layout chat · 2026-12-22*
 
 **REACTION**
 
-Warm, funny, very explicit, and the first chapter in a while where Vee gets to just be happy. It's also the one where my jacket-brain sees the strings.
+A big, happy, sweaty, funny chapter, and I'm enjoying it and distrusting it in equal parts.
 
-The double-wide breakfast, "the usual," the waitress's pencil stopping at the strawberry shake: I loved that. Pace walking her into another of his rooms without a speech. Then Randi arrives anyway, in the clink of two glasses and in the Thursday backstory. Randi cut Thursdays, Vee says "I belong to Pace this weekend," and Randi announces "You'll be naked all weekend. I'm so jealous" to a hallway. Vee thinks she saved the funny breakfast for Tuesday "like a normal best friend," and I audibly said "babe."
+The Randi-shaped hole is the best thing in it. Vee at the double-wide thinking about telling Randi the pencil-stopping-over-the-shake story, then "that's normal, you save her the good parts." Oh, honey. And the Thursday flashback: "I belong to Pace this weekend," Randi's "you'll be naked all weekend, I'm so jealous," at full volume. Randi is now Vee's audience for her boyfriend, and Randi loudly paying for it is a knife. The glass clink like "two people knocking on the same door" is a great line.
 
-The dance hall is the best Pace-and-Vee set piece since the bench. Keith being thrown around is delightful. Sheri's "I'm too heavy. Every one. Girls smaller than me" is exactly the line Vee needed, and her laugh is a real release. The shoulder roll, her not reaching, him not even blinking and just dancing her through it, then the second try, her up on his shoulders with his breath through the denim in front of everyone. Hot and tender. "I'm soaking wet" at his ear. I'm on board.
+Dressing for Pace, the shirt, the bare midriff, "I can't make them jealous if they don't see me", then thinking of Randi's eyes going down it. Her wanting Randi's word for it. Yes. She's lost the argument and keeps playing.
 
-The reach, again. He wipes his mouth. She gets as far as "You don't—" and it stops at her teeth. Third time. I'm tired in a good way of the pattern, because it's clearly the spine.
+The dance hall is lovely: Keith being flipped, "Superman," Sheri's "I'm too heavy," every girl says it. That's the book handing Vee a bit of healing through a funny man in the air. Her freezing on the shoulder roll, him not even looking at her and just dancing on, then her doing it, sitting up there held. "Nothing had happened. She could have cried with how much nothing had happened." That's him loving her correctly. I teared up a little, honestly. Sheri's motorboat payoff made me cackle.
 
-The rose, the card signed "Vee's Boyfriend," the honeyed tea she never told him she liked. Then the lotion and the breast-sex, her taking his midnight text and saying it back to him. This is where I stop trusting. She thinks he wrote "Touching myself thinking of your gorgeous tits." Randi has his phone, and he looks embarrassed in a way that reads as shy but could be blank, a man hearing his own supposed words. Vee mocks him gently for it. If I'm right, that's a quiet gut-punch waiting. Also the lotion tells me I was right about her wanting it, and the chapter's sex is hot and a bit long.
+The oral scene is hot, and the "she was only being held" passage is the character work I want. Then the beat: he wipes his mouth, she almost says "you don't have to," and the old voice stops her again. That unfinished thing keeps being the book's pulse.
 
-He held her a long time and said nothing. Still no word.
+Now the thing I can't unsee: the text. Pace looks at his phone, the crease between his brows, "I've never—" and doesn't finish. Vee reads it as shyness. I read it as a man who has never sent that and is about to work out who did. The card, "Vee's Boyfriend," capital B, is sweet, and he still can't say the word. Titfuck with Randi's white sweater arriving in her head mid-stroke is hot and honest. Vee making Pace come while picturing Randi's breasts under fuzz is the book not flinching.
 
-Gripes: the dance instruction ran long and the "not X, but Y" tic rolls on. Randi's absent in body and everywhere in Vee's head, which is the right amount.
+Gripes: the Keith choreography ran long, I skimmed the blow-by-blow, and the "not X, but Y" tic persists.
 
 GATE 76 — Safely Held
 DECISION: CONTINUE
 CAPTURE: 9
-NEXT: 9
+NEXT: 10
 HEAT: 3
 ROMANCE: 3
-ALMOST-STOPPED: none. The step-by-step dance and lift choreography was the slowest stretch.
-WHY: Vee flies over Pace's shoulders, laughs at "I'm too heavy," and gets a rose and a card signed "Vee's Boyfriend." Then she quotes the midnight text back to him in bed. I think he never wrote it, and that's going to hurt.
+ALMOST-STOPPED: none. The step-by-step Keith lift choreography was the slowest stretch.
+WHY: Vee gets held, flipped, and told "girls smaller than me say it" and is healed a little, while Randi's absence hums under every table. Then Pace's crease at the "midnight" text suggests he never sent it, and Vee reads it as shyness.
 
 LEDGER
-+ LOVE: Sheri's "Girls smaller than me. I'm too heavy," and Vee's laugh.
-+ LOVE: The single rose and the card signed "Vee's Boyfriend," with honey in the tea she never mentioned.
-+ LOVE: Pace dancing her on through the step she couldn't take, without a flicker.
-+ GRUDGE: Vee mocking Pace's "shy face" for words I suspect he never wrote.
-+ FEAR: When the midnight text gets traced to Randi, Vee's tenderness will turn into humiliation.
-+ SUSPICION: Pace's embarrassment at the text was a blank man hearing words he didn't write.
-~ S75.1 DEEPENED: Vee quoted the "gorgeous tits" text to his face and he reacted only with shyness, no recognition.
-~ L47.3 DEEPENED: Vee misses Randi at the diner and saves the funny story for Tuesday.
-~ W64.5 ANSWERED: Valentine's Saturday at the hall happened, with Sheri and Pace and Vee on the same floor.
-~ F70.4 DEEPENED: The lie still sits under the happiest weekend, and Vee imagines Randi's mouth even at the Rusty Nail.
-~ W45.5 DEEPENED: The card says "boyfriend" and "miss you," but the word "love" is still unsaid.
++ LOVE: Keith dancing backwards-taught, being flipped, and Sheri's "I'm too heavy" line.
++ LOVE: Vee frozen on the roll and Pace dancing on as if nothing happened.
++ LOVE: The single red rose and the card signed "Vee's Boyfriend."
++ LOVE: "I belong to Pace this weekend" / "I'm so jealous," and the clink like two people knocking on one door.
++ SUSPICION: Pace's crease and unfinished "I've never—" mean he didn't send the midnight text, and he'll work out who did.
++ GRUDGE: Vee still can't say "you don't have to" and he still wipes his mouth.
++ WAITING: Pace confronting Randi about the phone.
++ WAITING: Tuesday, Vee telling Randi the double-wide story.
+~ S75 midnight text SHIFTED: Pace's reaction suggests Randi wrote it.
+~ L47.3 DEEPENED: Vee pictures Randi's eyes on the shirt and wants to hear her word for it.
+~ F70.4 DEEPENED: Vee imagines Randi's chest while making Pace come, so the lie grows.
+~ W64.5 ANSWERED: The hall happened, and Sheri was delighted.
+
+GATE 76 — Safely Held
+DECISION: CONTINUE
+CAPTURE: 9
+NEXT: 10
+HEAT: 3
+ROMANCE: 3
+ALMOST-STOPPED: none. The step-by-step Keith lift choreography was the slowest stretch.
+WHY: Vee gets held, flipped, and told "girls smaller than me say it" and is healed a little, while Randi's absence hums under every table. Pace's crease at the "midnight" text suggests he never sent it.
