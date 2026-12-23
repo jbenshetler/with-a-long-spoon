@@ -733,3 +733,7 @@ Raised at drafting; none acted on. Author to review.
 - Lint: 44 ASK hits unreviewed (the-way 14, there-was-were 13, warm 6, filter-verbs 4, could-not-have-said 2, a-small 2, singles).
 - Randi's margin note *"Which one are we?"* under Marsh's avoidance/joking lecture: a character's tease, but it points the lecture at the two of them. Keep or let the lecture stand alone?
 - The relay's procedural color (a closed room off the landing, a folder with Randi's name on the tab in Brooke's ballpoint): continuity pass cleared it against the Inversion guard (Vee never learns the charges or the offer); author's eye on whether it says more than *too loose and sloppy, the bitch*.
+- Capture (first read, 8 lanes, all CONTINUE, CAPTURE 9–10, NEXT 10): sonnet (both personas) found Vee's retelling of the dance slow, "which I'd just read." Consider trimming Keith's display and the Superman, keeping "No stilts," "I'm too heavy" and the Sheri lurch, which carry the Randi beats. One vendor; weigh before cutting.
+
+**{{Pillows}} re-read after the coda revision (2026-12-23):** all CONTINUE, CAPTURE 10 on seven lanes (sonnet rom-grad 9); capture_delta shows no movement (as expected for an ending edit). The new coda landed (deepseek sapphic quoted the purchase line). Sonnet again found the final sex long ("lingered past its point," both personas): three sonnet reads now flag it, one vendor; review with the filter-verb cluster above. The {{Boyfriend}}-confidence almost-stop recurred (ergo, helium, sol rom-grad; sol sapphic on "He had a thing in his keeping that was Vee's").
+

@@ -1,85 +1,97 @@
-*capture-dag-v3-grounded · gate ch077 · ergo-1.0 · fsog-refugee · prompt-sha 9df7469f396c · prose-sha 5e5a4690e211 · dated · memory grounded: facts ck-ch070@consensus (audited, 11 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch071..ch076 · history ch001..ch076 · ledger as of ch070 3e37527f621b · layout chat · 2026-12-23*
+*capture-dag-v3-grounded · gate ch077 · ergo-1.0 · fsog-refugee · prompt-sha 9df7469f396c · prose-sha 7026716a9547 · dated · memory grounded: facts ck-ch070@consensus (audited, 11 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch071..ch076 · history ch001..ch076 · ledger as of ch070 3e37527f621b · layout chat · 2026-12-23*
 
-REACTION — I wanted to throw my phone. Then Randi started crying and I wanted to crawl into the bed and hold both of them. Then Pace gave away Vee’s secret and I wanted to throw the phone again.
+REACTION — Everybody finally told the truth to the wrong person, and I don’t know whether to sob or throw the Kindle.
 
-Vee riding home with that rose between her knees, taking the card out twice, texting **“Best weekend of my life”** — that is real. She isn’t lying to make Randi jealous. She’s happy. She wants to save the rest for Tuesday because Randi is still the person she tells. And it lands on Randi alone on Valentine’s Day, on probation, watching another woman get the weekend she thinks is disappearing from her own life. I don’t blame Vee for that. I also don’t think Randi’s pain is ridiculous. **“I’m glad for her… and it’s still less of me”** is the first completely clean sentence Randi has managed about the whole arrangement. She’s allowed to want more. She isn’t allowed to make Vee responsible for stopping time.
+Randi told Pace she meant the kiss. Pace told Randi what Vee said at two in the morning. The two people in the room got honest, and the woman across town is still alone with a lie. That is this book’s favorite miracle and its favorite evasion, and this chapter does both at full volume.
 
-Randi waiting in the gravel in that red dress, with “I didn’t want you to say no,” made my shoulders go up. So did “Maybe the sheets are still warm.” She knows exactly what she’s doing: making Vee’s just-vacated place part of the charge. Pace tries to change the bed. One small attempt at a boundary. She takes his hand and walks him down his own hall, and he lets her.
+But **“Stay. I don’t want to lose you.”**
 
-And he knows.
+I had to put the phone down.
 
-That’s where this got ugly for me. He knows about the phone before he gets out of the truck. He lets her undress him, gets inside her, listens to her build a whole fantasy out of Vee, and waits for her to incriminate herself. He did a version of this with Vee after the mixer: truth extracted in bed, intimacy used as the room where somebody finally can’t keep lying. I hate that this is becoming his method. Randi’s “You *let* me” is a real hit. It doesn’t erase what she did. It does mean he doesn’t get to stand there spotless while she hangs herself.
+Randi has the red dress in her hands. She is getting it right side out so she can put it on and leave, and he lets her do it. He doesn’t block the door, doesn’t tell her she’s overreacting, doesn’t turn being caught into the reason she has to stay and make him feel better. He just says *stay*, with his hand lying open on the sheet between them.
 
-Then she tries to leave, and he says **“Stay.”**
+He reaches first. Not Vee. Not Randi. Him. Without knowing she’ll turn around.
 
-That word went through me. Not “the choosing is yours.” Not a perfect open door she can disappear through while he calls it respect. *Stay. I don’t want to lose you.* He finally reaches before she’s all the way gone. And when she tells him she’s being edged out, he doesn’t soothe her with a lie. He says, “I’m not leaving.” Not a promise that nothing will ever change. Just the true thing he can stand behind.
+That doesn’t erase the way he gets the confession. He knew when he got out of the truck. He knew when she took him down the hall, when she put her face in Vee’s pillow, when she started asking about the boots and the shirt. He lets her build the whole picture and then stops inside her on **“Her gorgeous tits.”**
 
-Randi’s confession is hideous and necessary. Both texts. The stolen photograph still on her phone. Vee’s birthday opening what her own couldn’t. Tuesday night, with Pace asleep beside her and Vee answering from across town. **“I touched myself… And when she answered.”** She doesn’t make it pretty once she starts. And “It’s in your deleted messages… I couldn’t make myself empty it” sounds like some part of her wanted to get caught. That doesn’t make it less violating. It makes it lonelier.
+I felt that trap close. Her “You knew, and you let me” is fair. He did let her. He used the bed to make her hear herself, and I don’t love that he needed it there. But he stops. He lets her push him off. He doesn’t make an orgasm the price of the truth or turn her exposure into entertainment. And when she reaches for the dress, he doesn’t let his old respect-shaped silence do the leaving for him.
 
-But “Not my thing” breaking her open — that got me. She heard five words across a table, with Vee’s hand in hers, and turned them into a verdict on whether she could ever be wanted directly. I’ve been furious at her for months. Watching her cry like something had been physically taken out of her didn’t make the theft okay. It made the person under the strategy impossible to look away from.
+Randi’s confession is ugly and specific and hers. She tried her own birthday first. She sent herself the photograph. She wrote in his voice, touched herself while Vee answered, kept the replies, read them until she had the line breaks memorized, and left them in deleted messages because some part of her wanted him to find them. She doesn’t get to make that romantic. She doesn’t, in the end, try.
 
-Pace not touching her is the thing. Every part of him knows how to fix, feed, hold, warm. He sits there and lets her be heard instead of using his body to stop the crying. That’s aftercare without making her perform being all right first.
+**“I used you. Your phone. Your name. Your voice.”**
 
-Then he gives her the apology I’ve wanted since November: **“Nine weeks. I counted them.”** He should have come and found her. He thought about her every day. And then the competence cracks all the way open — *I don’t know what to do* — and he cries in front of her. Randi crosses the bed. Not because he’s useful. Not because he can lift a house off its foundations. Because he finally let her see the part that doesn’t know.
+No *for us*. No *Vee made me*. No explanation about being edged out until the apology disappears. She says she took something from a man who has never taken anything she didn’t hand him. That sentence nearly took me out. Being caught didn’t make her honest by itself; she lies twice first. But when she finally gets there, she stays there.
 
-And what Randi loves about Vee is so much bigger than the arrangement. The falling Santa picture. Vee conducting her own stats story with both hands. Laughing with her shoulders. Eating like hunger is allowed. **“She walks into a room like she’s sorry for taking up space, and then she forgets to be sorry, and she fills it.”** That’s the woman I fell for in chapter one of Vee’s story. Randi sees her. Randi loves watching her forget.
+And Pace learns what Thursdays cost. Brooke’s chair, the statements, *instructor*, Sloane’s lie, the offer to make it all disappear if Randi will publicly put down “the friend” and “the gentleman.” Randi said no. She has been carrying that alone, and Vee still doesn’t know. Then Pace gives her the thing he has owed since November:
 
-Which is why what Pace does next made me sick.
+**“Nine weeks. I counted them.”**
 
-He tells her.
+He should have come and found her. He thought about her every day. He says it without turning her choice to leave into something she did to him. And then he admits the arrangement was never the clean, costless pleasure he pretended it was. It is more. It has been more for a long time. He doesn’t know what to do.
 
-He gives Randi Vee’s two-in-the-morning confession: the kiss, the wanting her mouth lower, *I’m not gay* said too fast because she was terrified. I have wanted Randi to know Vee wanted her for months. I still don’t want it like this.
+He cries. In his own bed, with a woman watching. He doesn’t make her comfort him, and she doesn’t make him stop. She crosses the bed herself. And afterward he doesn’t put the conversation away with the good plates. He asks about Vee. He keeps going.
 
-Vee’s fear was hers. Her desire was hers. She told Pace in the most undefended state imaginable, then lied because the truth was too big to hold. He does not get to decide that Randi’s pain makes that confession community property. This is his oldest arrogance in its warmest clothes: he knows what somebody can bear, he knows what the gift should be, and he opens the door without asking. Randi now has an advantage Vee never agreed to give her. If she uses it to steer Vee into a kiss, I will lose my mind.
+The passcode is almost too much symbolism for one phone to hold. He takes Vee’s birthday off the lock and puts Randi’s on, slowly, so she can watch every number. The woman who tried her own birthday first and had to use Vee’s body as a key finally gets a door with her own name on it.
 
-And Pace knows exactly how big it is. That’s the worst part. He isn’t careless. He chooses.
+It’s beautiful. It’s also another private solution. A phone that opens for Randi does not tell Vee who has been writing to her.
 
-Randi’s answer is the thing she should have said in the parking lot, to Vee: **“It wasn’t a show. I meant every second.”** She went there to tell her. She practiced the words. She would take back making it a joke if she got one thing. And “I want her too” has no *for us* wrapped around it. Finally. But she said all of that to Pace. Vee still hasn’t heard it.
+But Randi doesn’t reach for it.
 
-The phone code made me make a noise I can’t describe. Her birthday, entered slowly so she can watch every number. It’s intimate and romantic and completely insane. You do not answer somebody stealing your phone by giving her easier access to the phone that holds another woman’s photographs and messages. That isn’t only his privacy to redistribute.
+That may be the thing I trust most in the whole chapter. She has the access now. She has permission. She lies there in the dark with Vee’s pillow against her face and does not turn that permission into another message. She lets *she wants you* be something she has to carry into daylight instead of something she can spend at midnight.
 
-But then Randi doesn’t touch it.
+And the sex after all that talking is devastating because nobody is performing competence. He puts her on **his** pillow. He kisses the path the tears took. She keeps opening her eyes and finding him. *Still here.* Her face isn’t arranged. Her hair is stuck to her cheeks. She looks wrecked and lets him keep looking. When she comes with her eyes on his, it isn’t Randi finally being good at surrender. It’s Randi not leaving the room while somebody sees her.
 
-She lies there in the dark knowing it would open for her now, with his arm heavy across her waist, and she leaves it alone. One clean choice. Not absolution. Not proof she’ll never do it again. Just the first time access is freely available and she doesn’t take it.
+Then he gives her Vee’s secret, and my whole body went cold.
 
-And the sex between them — God. It starts with Randi saying “Like you’d have her,” still trying to make Vee the price of admission. It ends with Pace putting Randi on **his** pillow. The one that smells only like him. He kisses the freckles she covers every morning. She comes with her eyes open, looking at him, her face ruined and unarranged and nothing held back. For once she isn’t supplying a fantasy or collecting material. She’s there. He’s there. It’s hot because nobody is performing competence.
+I understand the mercy. Randi is dying of *not my thing*. Vee is across town with a rose on her desk, terrified of the same want. He can see both of them starving and he stops being able to keep it.
 
-I don’t know how to make the whole night clean. It isn’t clean. Vee’s stolen confession is in the room. Randi’s theft is in the room. Pace’s cowardice is in the room. But so are “stay,” and his tears, and her hand between his shoulder blades, and two people who have been routing everything through a third woman finally looking straight at each other.
+But **“She wanted your mouth lower” is not his sentence to spend.**
 
-At the end Randi still knows nothing is solved. Vee wants her; Vee is frightened. Randi is frightened too. Knowing she isn’t the only one doesn’t magically make her brave. She still has a house waiting to write down her car at dawn. She still has Thursdays and a folder with her name on it. She still has to decide whether she can ask Vee for something without using what Pace just handed her.
+Vee rang that bell twice. She told him in the dark while she was still shaking, and then she lied because the truth was too big. He let her lie. Now he decides Randi can have the confession, the fear, the *I’m not gay*, and his interpretation that Vee wants it so much she can’t stand up under it. He keeps back the parts he decides are Vee’s alone, which means he is still deciding. Still choosing which pieces make the gift work.
 
-My 1 a.m. text: *Pace finally said STAY and cried and Randi let him see her whole unarranged face and then he told her Vee’s secret 2 a.m. confession and I nearly threw the book. Also Randi sent both texts and kept the replies and DIDN’T touch the phone when he changed the code to her birthday. I am not okay. Tuesday. TUESDAY.*
+It may bring them together. It may save all three of them. It is still Vee’s private terror becoming somebody else’s relief without her permission.
+
+And when Randi laughs “Beautiful, naive Vee” and makes the joke about her not being able to say *pussy*, I laughed too — and then wanted to cover Vee’s ears. The relief is real. So is the fact that Vee isn’t there to hear her own vulnerability turned into their shared tenderness. She isn’t a puzzle they get to solve because they finally stopped lying to each other.
+
+Randi’s **“It wasn’t a show. I meant every second”** is everything I have wanted from her. She went to that mixer planning to tell Vee. She had practiced the words. She got the kiss, got all the way to the edge, and then *Not my thing* came back and she made Vee carry the joke. She names it as the thing she would take back.
+
+To Pace.
+
+Vee still thinks it was a show. Randi says “I want her too” to the man in the bed, not “I want you” to the woman whose pillow she’s holding.
+
+So yes, I’m wrecked. Yes, that eye-contact sex is going to live in my head. And now I need the truth to travel the last ten feet. Pace owes Vee the texts and what he repeated. Randi owes Vee “I believed every second of it.” Vee gets to be angry. She gets to decide what she wants after she finds out who has been speaking in whose voice.
+
+Also: what color did Randi order? Fastest shipping, no looking at the price, heart going against the mattress? I need to know immediately.
+
+My 1 a.m. text: *He finally said STAY and cried and changed his passcode to Randi’s birthday and she didn’t even touch the phone afterward. Then he told her Vee’s mixer confession without asking Vee and I don’t know whether to swoon or commit a crime. Also Randi meant every second of the kiss. TELL VEE, COWARD.*
 
 GATE 77 — Pillows
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
-HEAT: 2
+HEAT: 3
 ROMANCE: 3
 ALMOST-STOPPED: “She said, *I wanted the kiss. I wanted her mouth on me.*”
-WHY: Pace’s “stay,” Randi’s unhidden face, and that slow eye-contact sex wrecked me; they finally stopped making each other into a route to Vee. But Pace hands Randi Vee’s private confession, and I need Vee to get the truth and her anger before this becomes another beautiful theft.
+WHY: Pace finally reaches, Randi finally confesses, and that eye-contact sex is devastating. But he spends Vee’s secret to get there; I’m reading straight on for Vee’s anger and for Randi to say the true thing to Vee herself.
 
 LEDGER
-+ FEAR: Randi will use Vee’s stolen 2 a.m. confession as a script instead of asking Vee what she wants.
-+ GRUDGE: Pace gives Randi Vee’s private confession without Vee’s consent, deciding again what somebody else can bear.
-+ GRUDGE: Pace waits until he is inside Randi to force the phone truth; his eventual honesty doesn’t make the delay clean.
-+ LOVE: “Stay. I don’t want to lose you” — Pace reaches before she disappears and lets the need be heard.
-+ LOVE: Randi’s unarranged face during sex, looking straight at Pace and letting him look back.
-+ LOVE: Randi loving Vee’s hands, appetite, whole-body laugh, and the moment she forgets to apologize for taking up space.
-+ SUSPICION: The new phone code is both intimacy and dangerous access; Randi not touching it is the real test.
-+ WAITING: For Pace to tell Vee he gave her confession away and let her be angry without calling it care.
-+ WAITING: For Randi to tell Vee “I meant every second” without using what Pace stole.
-+ FEAR: Brooke will catch Randi leaving at dawn and turn one more private night into a public charge.
-~ G42.3 RESOLVED: Pace names the nine weeks and says he should have reached for her; Randi finally hears it.
-~ W65.22 ANSWERED: “Stay” is Pace reaching first toward somebody who might not answer.
-~ F65.12 DISPROVED: He lets Randi see him cry and does not turn grief into rejection.
-~ G26.1 DEEPENED: Randi confesses both forged texts, the kept photograph, the saved replies, and what she did while Vee answered.
-~ W26.3 SHIFTED: Pace and Randi now know the whole phone story; Vee still does not.
-~ S70.17 CONFIRMED: Pace knew Vee omitted the kisses and now gives Randi the account Vee would not give her.
-~ W63.2 SHIFTED: Randi says “I want her too” and tells Pace the mixer was real; Vee still has not heard it.
-~ W15.4 SHIFTED: Randi can say she meant the kiss and wants Vee, but only to Pace.
-~ L40.1 DEEPENED: Pace and Randi can be about each other — his pillow, his tears, her unguarded face — not only about Vee.
-~ F70.14 DEEPENED: Pace has supplied the material for the next scene and may call it Vee’s appetite.
-~ W70.7 SHIFTED: Pace finally tells a whole truth, but he tells it to Randi instead of Vee.
-~ W49.5 SHIFTED: “I don’t want to lose you” is spoken to Randi; Vee still waits for the equivalent sentence and the frame.
-~ F50.2 DEEPENED: Randi no longer has to engineer Vee’s answer blind; she has stolen knowledge she can use instead of asking directly.
++ LOVE: Pace’s “Stay. I don’t want to lose you,” his hand open on the sheet — reaching without knowing she’ll turn around.
++ LOVE: Randi’s “I used you. Your phone. Your name. Your voice,” with no “for us” attached.
++ LOVE: The eye-contact sex — Randi stays visible, comes back to him, and lets him see the unarranged face.
++ LOVE: Randi leaves the newly unlocked phone on its charger and turns toward Vee’s pillow instead.
++ GRUDGE: Pace gives Randi Vee’s mixer confession and “I’m not gay” without Vee’s consent; keeping back a few details doesn’t make the rest his to spend.
++ GRUDGE: “Beautiful, naive Vee” turns Vee’s private terror into shared laughter before Vee gets to speak for herself.
++ FEAR: Randi’s new passcode becomes another private door that lets Pace and Randi feel honest while Vee stays uninformed.
++ SUSPICION: Randi’s fastest-shipping order is a gift for Vee — another gesture arriving before the sentence she owes.
++ WAITING: Vee learns who wrote both midnight texts, that her replies were kept, and what Pace repeated — and gets to be angry without being managed.
++ WAITING: Randi says “I meant every second” directly to Vee, with no Harrison and no joke.
++ WAITING: What Randi ordered, and why she knew the color before anything else.
+~ W65.22 ANSWERED: Pace reaches first — “Stay,” with his hand open and no guarantee she’ll take it.
+~ G42.3 RESOLVED: He names the hormones lie, counts the nine weeks, and says he should have come after her.
+~ F65.26 DISPROVED: He lets Randi hold him and keeps talking — Vee, the cost, the frame — instead of putting it all away.
+~ F49.3 SHIFTED: He can ask Randi to stay now; Vee still hasn’t received the equivalent risk or the truth.
+~ G69.2 SHIFTED: Randi admits the “show” was cowardice to Pace; Vee is still living under the cover until Randi tells her.
+~ W69.5 SHIFTED: “I meant every second” exists, but Pace heard it; Vee is still owed the sentence.
+~ W26.3 DEEPENED: Both forgeries are confessed between Pace and Randi, but Vee still doesn’t know and her answers were kept and reread.
+~ W70.7 DEEPENED: Pace tells Randi Vee’s truth instead of telling Vee his.
+~ S63.1 CONFIRMED: Randi wants both — “I want her too” — and Pace answers that he cannot give Vee up.
+~ F70.46 DEEPENED: Randi now knows Vee wants her before Vee has chosen to tell her.

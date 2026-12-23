@@ -1,20 +1,22 @@
-*capture-dag-v3-grounded · gate ch077 · claude-sonnet-5-5 · sapphic-reader · prompt-sha efc776a68c61 · prose-sha 5e5a4690e211 · dated · memory grounded: facts ck-ch070@consensus (audited, 11 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch071..ch076 · history ch001..ch076 · ledger as of ch070 362f1881faae · layout chat · 2026-12-23*
+*capture-dag-v3-grounded · gate ch077 · claude-sonnet-5-5 · sapphic-reader · prompt-sha efc776a68c61 · prose-sha 7026716a9547 · dated · memory grounded: facts ck-ch070@consensus (audited, 11 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch071..ch076 · history ch001..ch076 · ledger as of ch070 362f1881faae · layout chat · 2026-12-23*
 
 **REACTION**
 
-Oh. This is the chapter the whole book has been building to, and the book stopped being a step ahead of anyone and just let the adults talk.
+Well. The jacket's "the game has become real enough to cost them all" finally lands on the page, and it's the best chapter in a while. It's also the one that scares me most.
 
-It's all Pace and Randi, and Vee is gone except for the rose and the card. The opening is a clean handoff: Vee waves the rose at him from the door, then he's alone in the truck working out the phone. The crease at breakfast was exactly what I read it as. He did the math: "midnight," "wish I was a dress," Randi's Tuesday visit. My Quiver call was right and I'm a little smug. Randi's car in his headlights, red dress, "Happy Valentine's, Professor," "Maybe the sheets are still warm" — she's so good at it, and he knows he lets her have every evening.
+It opens on Vee, glowing, rose in her lap, texting Randi "best weekend of my life." Then the book hands the wheel to Pace, and my 1 a.m. theory from last chapter is confirmed. The midnight texts were Randi on his phone. I'm a little smug about that. His slow, awful arithmetic in the truck, "Not her word. Nowhere in her," is lovely, and so is the reveal that he caught it at the crease and carried it all day without spoiling Vee's morning. That's him at his best.
 
-The sex starts as the old game and then breaks. The lotion bottle is the knife. "Her gorgeous tits" out of Randi's mouth, and he stops mid-thrust. "Where did she hear them?" "It wasn't me," far too fast. I've waited for Pace to catch her since ch26, and the way he does it, still inside her, not raising his voice, is quietly devastating. Then "Stay. I don't want to lose you," a hand held open on the sheet. Her face coming apart at the mouth.
+Randi's Valentine's ambush is pure Randi: red dress, heels in the gravel, deadbolt, "Maybe the sheets are still warm." The scene where she smells Vee off the pillow and then finds the lotion is hot and ugly. Then she says "Her gorgeous tits" in Vee's own words, and Pace stops mid-thrust. That is the best use of a sex scene as an interrogation in the book. "It wasn't me," way too fast, is the whole woman.
 
-Her crying is the best writing about her. Not the bench-sideways crying; she knows, and it comes anyway. "I'm being edged out. Every week there's a little less of me and a little more of her." And "I get kisses. From her. That's what I get." I had to put the phone down. She says "not my thing" and cries like something was taken out of her body. And she's the one who tells him the Standards trial, probation, Brooke's offer, "I was the girl in trouble." Pace crying in return, "I don't know what to do," and neither of them performing. The tissues set in a square pile. Her mother-taught neatness even now.
+What I didn't expect is how it opens up. He doesn't throw her out. "Stay. I don't want to lose you." Randi cries the real kind, not the bench kind. "I'm being edged out" is the truest thing she's said. The speech about Vee's hands and laugh, "I just laugh with her," made my chest hurt. Pace crying in his own bed, "I don't know what to do," is a first. I've held a grudge against him for 70 chapters and it's mostly gone now.
 
-And then the big move: Pace breaks his own rule. He tells her what Vee confessed in bed after the mixer, "I wanted her mouth on me," "I'm not gay." I wasn't sure he would. Is it a betrayal of Vee? Yes, absolutely, and the book knows it; he says so himself. But it's also the first time anyone has told Randi the truth she needed, and her laugh-cry, "She can't even say pussy," is the release I wanted. "I want her too," out loud. The phone passcode swap, him typing her birthday slowly so she can see each number, is the trust-gift of the book.
+But then he tells her. Vee's midnight confession, "I wanted her mouth on me," and the "I'm not gay," are the one thing he swore was Vee's alone. He breaks it because he can't stand watching two people starve in the same sickness. I understand it. I'm also furious on Vee's behalf. Randi gets the permission slip she's been waiting for, and Vee has no idea her secret is gone. That's a betrayal dressed as kindness, and it's going to blow up.
 
-The final sex is tender in a way the early bench scenes only gestured at: eyes open, breathing together, salt on everything. And then Randi in the dark, face in Vee's pillow, not reaching for the phone. That's the real ending.
+Randi's "I want her too" is the book finally saying it. He changes the phone code to her birthday, which is a lovely, loaded gift of trust. The sex that follows is tender, eyes open, nothing held back. It's beautifully done and I'm glad the book let them have it.
 
-Gripes: Pace telling Vee's secret is a violation I'll hold against him even while I get why. Vee still doesn't know she's been outed, and the dread is now real. The "not X, but Y" tic again, and the tears-and-salt cataloguing ran long. Also this chapter all but hands the reveal to the two of them and leaves Vee as the only one in the dark. Which is the jacket. It's earned.
+The last beat is a hook. Randi, alone in the dark with Vee's pillow, orders something online with a color she knew on sight, overnight, no look at the price. I have no idea what it is. A strap-on, a dress, Vee's color? I need to know.
+
+Gripes: it's very long, and I skimmed the second sex scene a bit. The "not X, but Y" tic is back. But this is the engine at full throttle.
 
 GATE 77 — Pillows
 DECISION: CONTINUE
@@ -22,24 +24,24 @@ CAPTURE: 10
 NEXT: 10
 HEAT: 3
 ROMANCE: 3
-ALMOST-STOPPED: none. The tear-and-salt kiss inventory in the last sex scene was the slowest stretch.
-WHY: Pace catches Randi's forged text mid-sex, and instead of leaving she cries it all out. Then he tells her Vee's confession and she says "I want her too." It's the book's turn, and Vee's absence is the dread.
+ALMOST-STOPPED: none. The long second sex scene was the only slack.
+WHY: Pace works out the forged midnight texts and catches Randi in Vee's own words. The two of them break down, and Pace tells her Vee's "I wanted her mouth." Randi says "I want her too" and secretly orders something in a color she knew on sight.
 
 LEDGER
-+ LOVE: Pace stopping mid-thrust, "Where did she hear them?", and still holding her gently afterward.
-+ LOVE: Pace typing Randi's birthday into the phone slowly so she could watch every number.
-+ LOVE: Randi's tissues set down in a neat square after sobbing.
-+ LOVE: Randi in Vee's pillow, not reaching for the phone.
-+ GRUDGE: Pace gave Randi Vee's private confession, "I wanted her mouth on me," without Vee's say.
-+ FEAR: Vee is now the only one in the dark, and when she learns they know what she said in bed, it will land as a double betrayal.
-+ FEAR: Brooke will see Randi's car at dawn and finish her off.
-+ WAITING: What Pace and Randi do now that they've said "I want her too," and who tells Vee.
-~ S70.5 CONFIRMED: Pace reported Vee's confession to Randi, though gently and with guilt.
-~ S39.4 CONFIRMED: The midnight text was Randi's, and Pace has now said so.
-~ G26.6 RESOLVED: Randi confessed and apologized for the phone, and he changed the passcode to hers.
-~ W26.7 ANSWERED: The forged text is out between Pace and Randi.
-~ F2.2 DEEPENED: Randi's Standards probation is now told to Pace, and one more strike ends her.
-~ F40.7 RESOLVED: Randi's face came all the way off, with Pace, in tears.
-~ S63.4 DEEPENED: Pace cried and said "I don't know what to do," so he's in too deep with Randi.
-~ G69.3 RESOLVED: Randi named "I almost believed it" as the thing she'd take back.
-~ F37.5 DEEPENED: Pace now holds both women's secrets and chose to spend Vee's on Randi.
++ LOVE: Pace stopping mid-thrust at "Her gorgeous tits," and the quiet "Where did she hear them?"
++ LOVE: "Stay. I don't want to lose you," his hand left open on the sheet.
++ LOVE: Randi's "I just laugh with her," and the Santa's-chair picture she keeps in her desk.
++ LOVE: Pace changing the passcode to Randi's birthday while she watches.
++ GRUDGE: Pace gave Randi Vee's "I'm not gay" and "I wanted her mouth" without Vee knowing, when he swore he never would.
++ FEAR: Vee thinks her biggest secret is hers alone, and it isn't. When she learns it, the betrayal will be double.
++ FEAR: Randi, still on probation, is hiding her car from the house at dawn, and Brooke is watching the drive.
++ WAITING: What Randi bought, and for whom.
++ WAITING: Tuesday, with Randi now knowing everything Vee said and doing what she wants with it.
+~ G26.6 FORGIVEN: Randi confessed the phone, said sorry, and Pace took it, so the violation is finally out in the open.
+~ S75 midnight text CONFIRMED: Randi wrote both texts as Pace, and Pace worked it out.
+~ G70.3 DEEPENED: Pace steered Vee's confession, then handed it to Randi.
+~ S70.5 CONFIRMED: Pace did report the confession to Randi.
+~ F37.5 DEEPENED: The unmasking is no longer in Pace's hands alone, and the two of them now hold Vee's secrets together.
+~ F40.7 SHIFTED: The face is off, and Randi cried and said "I want her too" aloud to Pace.
+~ S43.3 DEEPENED: Brooke's trial on probation is now told to Pace, so he knows what Randi has risked.
+~ G1.4 FORGIVEN: Pace is finally cracking open and cries in front of her.
