@@ -502,7 +502,7 @@ He didn't say anything else. The crease went, and his mouth softened, and the sm
 
 She had lain in the top bunk on game night in his flannel, Cassie not home yet, his message glowing a foot from her face, and read it again, and again. Her hands had been moving before she noticed them. Over the flannel first, absentmindedly, her nipples drawn up hard under the worn cotton and her palm going over them, and over them. Then down, under the hem, between her legs, where she was already wet, and resting there. Only resting. She'd lain with her hand cupped over the ache, pressing now and then and letting it go, and planned. The drugstore. What she'd buy. Sunday morning, and what she'd say to him, and how. She hadn't let her hand finish anything. She had kept the ache instead and fallen asleep on it, and the little white tuft she'd breathed on lay on the pillow by her mouth all night.
 
-She put a hand on his chest and pushed him back onto the pillows, and came up onto her knees between his legs. He was hard. He was so hard he lay up against his stomach, and she looked at him there for a moment, at what she'd done to him with a jar of lotion and one word, and felt it go through her low and proud.
+She put a hand on his chest and pushed him back onto the pillows, and came up onto her knees between his legs. He was hard. He was so hard he lay up against his stomach, and she looked at him there for a moment, at what she'd done to him with a bottle of lotion and one word, and felt it go through her low and proud.
 
 She bent over him. She took her breasts in her two hands, the weight of them slick and warm and shining, and lowered herself, and laid him in the deep valley between them, and closed them around him.
 

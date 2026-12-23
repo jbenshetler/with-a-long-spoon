@@ -1,4 +1,4 @@
-*capture-dag-v3-grounded · gate ch077 · gemini-helium · sapphic-reader · prompt-sha efc776a68c61 · prose-sha c1b81b8d9103 · dated · memory grounded: facts ck-ch070@consensus (audited, 11 non-fact sentence(s) dropped, 2 trimmed) + raw ch071..ch074 · history ch001..ch074 · ledger as of ch070 7bdaed9a7c67 · layout chat · route google · 2026-12-20*
+*capture-dag-v3-grounded · gate ch078 · gemini-helium · sapphic-reader · prompt-sha efc776a68c61 · prose-sha c1b81b8d9103 · dated · memory grounded: facts ck-ch070@consensus (audited, 11 non-fact sentence(s) dropped, 2 trimmed) + raw ch071..ch074 · history ch001..ch074 · ledger as of ch070 7bdaed9a7c67 · layout chat · route google · 2026-12-20*
 
 REACTION
 

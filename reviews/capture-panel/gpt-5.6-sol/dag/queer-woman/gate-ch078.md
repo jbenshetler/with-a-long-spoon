@@ -1,4 +1,4 @@
-*capture-dag-v3-grounded · gate ch077 · gpt-5.6-sol · queer-woman · prompt-sha 4dd55ee40bca · prose-sha c1b81b8d9103 · dated · memory grounded: facts ck-ch070@consensus (audited, 11 non-fact sentence(s) dropped, 3 trimmed) · history ch001..ch070 · ledger no seed 37e026645161 · 2026-12-06*
+*capture-dag-v3-grounded · gate ch078 · gpt-5.6-sol · queer-woman · prompt-sha 4dd55ee40bca · prose-sha c1b81b8d9103 · dated · memory grounded: facts ck-ch070@consensus (audited, 11 non-fact sentence(s) dropped, 3 trimmed) · history ch001..ch070 · ledger no seed 37e026645161 · 2026-12-06*
 
 REACTION — Oh, Vee said “you” while Randi’s mouth was still disappearing behind the word.
 

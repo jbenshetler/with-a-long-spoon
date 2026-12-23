@@ -104,7 +104,7 @@ When new operations are discovered in the writing, add them here. The list is ge
 
 **Harms Randi continuously.** Every report is fresh evidence that Pace's seeing was real and that the inadequacy at the bench was Randi's. *The bench wound is updated weekly across the year.* Randi receives the harm in private; she conceals the harm from Vee; the harm compounds.
 
-**Avoidability.** Harm-one register with respect to Pace (he has no access to what his continued operation on Vee is doing to Randi because Randi has concealed the wound from him). The configuration's structure produces this; Pace is not running an additional operation on Randi here.
+**Avoidability.** Harm-one register with respect to Pace (he has no access to what his continued operation on Vee is doing to Randi because Randi has concealed the wound from him). The configuration's structure produces this; Pace is not running an additional operation on Randi here. *(Author 2026-12-23: superseded from {{Pillows}} on. Randi tells Pace the wound to his face; from Valentine's night he continues the configuration knowing what it costs her.)*
 
 **Craft notes.** Each SATC lunch where Vee speaks about Pace operates on this dial. Render Vee's warmth in delivering the reports as her real warmth; render Randi's face as managing-something-she-will-not-show; do not let either party register what is happening in the room as harm-compounding. The reader on reread sees the mechanism.
 

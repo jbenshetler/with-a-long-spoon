@@ -135,6 +135,8 @@ If the author writes something and asks you to review it, delegate a continuity 
 
 Anything durable is recorded in the versioned repo, never in a machine-local memory store — the author works across multiple clones, and session memory does not travel. Novel canon and craft rules go in the right `meta/` doc — canon broader than one chapter (Randi's car is new; Vee was priced out of Greek life) goes in the arch docs or the Bible, not only in a chapter's note; assistant working rules go in this file; accepted style decisions go in `style/`. Local memory is for machine facts and soft working preferences only. When a session produces a committed decision, write it into the repo before the session ends.
 
+**Outgrown planning docs (author ruling 2026-12-23).** The architecture, thesis and track docs were written for a much shorter book, and drafting has outgrown them in places. Treat them as a check, not a veto. When the author's ruling or the drafted prose has moved past a doc, flag the conflict once, then update the doc to match with a short dated note; do not argue for the superseded design.
+
 ### Style checking
 
 `tools/novel-assistant/na.py style` is a prose linter that flags style tics — literal phrases (`the way`) and structures (`X, not Y`) — plus hard canon breaches. It is **recall-first: it flags, it never fixes**, and it over-flags on purpose. Use it as a review aid on drafted prose; the judgment stays with you and the author. It needs no index and no Ollama.

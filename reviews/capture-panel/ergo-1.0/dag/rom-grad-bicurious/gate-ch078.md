@@ -1,4 +1,4 @@
-*capture-dag-v3-grounded · gate ch077 · ergo-1.0 · rom-grad-bicurious · prompt-sha 7dcecc918d97 · prose-sha c1b81b8d9103 · dated · memory grounded: facts ck-ch070@consensus (audited, 11 non-fact sentence(s) dropped, 2 trimmed) + raw ch071..ch074 · history ch001..ch074 · ledger as of ch070 20a037985440 · layout chat · 2026-12-20*
+*capture-dag-v3-grounded · gate ch078 · ergo-1.0 · rom-grad-bicurious · prompt-sha 7dcecc918d97 · prose-sha c1b81b8d9103 · dated · memory grounded: facts ck-ch070@consensus (audited, 11 non-fact sentence(s) dropped, 2 trimmed) + raw ch071..ch074 · history ch001..ch074 · ledger as of ch070 20a037985440 · layout chat · 2026-12-20*
 
 He can say *your pussy* into a bright room. He can call her the quickest mind in it, say her body is only the part he gets to put his hands on, make her a key with his own hands—and he still cannot say *I love you*.
 

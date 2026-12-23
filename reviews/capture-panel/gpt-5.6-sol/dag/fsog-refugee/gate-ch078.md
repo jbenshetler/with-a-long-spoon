@@ -1,4 +1,4 @@
-*capture-dag-v3-grounded · gate ch077 · gpt-5.6-sol · fsog-refugee · prompt-sha 9df7469f396c · prose-sha c1b81b8d9103 · dated · memory grounded: facts ck-ch070@consensus (audited, 11 non-fact sentence(s) dropped, 2 trimmed) + raw ch071..ch074 · history ch001..ch074 · ledger as of ch070 e525484326e7 · layout chat · 2026-12-20*
+*capture-dag-v3-grounded · gate ch078 · gpt-5.6-sol · fsog-refugee · prompt-sha 9df7469f396c · prose-sha c1b81b8d9103 · dated · memory grounded: facts ck-ch070@consensus (audited, 11 non-fact sentence(s) dropped, 2 trimmed) + raw ch071..ch074 · history ch001..ch074 · ledger as of ch070 e525484326e7 · layout chat · 2026-12-20*
 
 REACTION — The first thing in Vee’s head was Randi.
 
