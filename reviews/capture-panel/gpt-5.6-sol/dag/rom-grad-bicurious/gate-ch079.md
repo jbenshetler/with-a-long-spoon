@@ -1,4 +1,4 @@
-*capture-dag-v3-grounded · gate ch078 · gpt-5.6-sol · rom-grad-bicurious · prompt-sha 7dcecc918d97 · prose-sha c1b81b8d9103 · dated · memory grounded: facts ck-ch070@consensus (audited, 11 non-fact sentence(s) dropped, 2 trimmed) + raw ch071..ch074 · history ch001..ch074 · ledger as of ch070 f934ba51a16d · layout chat · 2026-12-20*
+*capture-dag-v3-grounded · gate ch079 · gpt-5.6-sol · rom-grad-bicurious · prompt-sha 7dcecc918d97 · prose-sha c1b81b8d9103 · dated · memory grounded: facts ck-ch070@consensus (audited, 11 non-fact sentence(s) dropped, 2 trimmed) + raw ch071..ch074 · history ch001..ch074 · ledger as of ch070 f934ba51a16d · layout chat · 2026-12-20*
 
 REACTION — Oh, Vee finally put Randi’s face inside a fantasy with Pace, and when he asked what she was thinking about, she lied.
 

@@ -1,6 +1,6 @@
 # Condensed — Held Loosely
 
-*SCENE · Unwritten · SATC · the first dinner after the post-{{Gesso}} zero-week · within a few days of {{Safely Held}} · two days after {{Pillows}} (reordered 2026-12-23) · full chapter (author 2026-12-17)*
+*SCENE · Draft complete · SATC · the first dinner after the post-{{Gesso}} zero-week · within a few days of {{Safely Held}} · two days after {{Pillows}} (reordered 2026-12-23) · full chapter (author 2026-12-17)*
 
 **Reordered (author 2026-12-23):** {{Pillows}} now comes first, on Valentine's night. Randi arrives at this dinner two days after confessing the forgery to Pace, crying in front of him, being forgiven, and hearing from him that Vee wants her ({{Boyfriend}}). Vee knows none of it.
 

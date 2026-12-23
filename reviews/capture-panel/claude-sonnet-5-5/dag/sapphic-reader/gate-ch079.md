@@ -1,4 +1,4 @@
-*capture-dag-v3-grounded · gate ch078 · claude-sonnet-5-5 · sapphic-reader · prompt-sha efc776a68c61 · prose-sha c1b81b8d9103 · dated · memory grounded: facts ck-ch070@consensus (audited, 11 non-fact sentence(s) dropped, 2 trimmed) + raw ch071..ch074 · history ch001..ch074 · ledger as of ch070 362f1881faae · layout chat · 2026-12-20*
+*capture-dag-v3-grounded · gate ch079 · claude-sonnet-5-5 · sapphic-reader · prompt-sha efc776a68c61 · prose-sha c1b81b8d9103 · dated · memory grounded: facts ck-ch070@consensus (audited, 11 non-fact sentence(s) dropped, 2 trimmed) + raw ch071..ch074 · history ch001..ch074 · ledger as of ch070 362f1881faae · layout chat · 2026-12-20*
 
 **REACTION**
 

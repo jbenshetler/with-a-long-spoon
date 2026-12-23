@@ -718,3 +718,18 @@ Author ruling: rewrite the {{The Bench}}–{{Nachtmusik}} jacket in `meta-blurb.
 Randi's pitch in `colors.md` says "a sorority girl." Author position: the term definitionally carries that she is an adult, as "girlfriend" does. Retail filters may still read "girl" as age-coded (`meta-blurb.md:214`). Leave it in until an experienced erotica editor reviews it, before the book is offered for sale on Kindle.
 
 Author position (2026-12-09): a scan for "girl" cannot be context-free. "Hot girl summer" and "Girl!" are false positives; "little girl" is a true one. "Sorority girl" denotes a sorority member, by definition in college and an adult. The age-coded sweep in `meta-plan-editorial-checklist.md` already excludes dialogue. The author keeps using the phrase in dialogue until the decision. Instances: `colors.md` (dialogue, ×9), `kernel.md` (Meg); in narration, `the-bench.md:153`.
+
+## 56. Review flags from the {{Pillows}} and {{Held Loosely}} drafts (TODO — 2026-12-23)
+
+Raised at drafting; none acted on. Author to review.
+
+**{{Pillows}}** (`pillows.md`):
+- Lint: 98 ASK hits unreviewed (filter-verbs 31, the-way 17, there-was-were 15, warm 9, x-not-y 8, a-small 6, whole-of 5, singles). The filter verbs cluster in the closing sex ("he felt / he watched / he saw"); Pace POV is observer mode by the erotic-register note, so some are by design.
+- Capture (first read, all 10/10): single-lane slow spots — the salt-kiss inventory in the last sex (sonnet sapphic), the long big cry (deepseek sapphic). Convergent almost-stop on the {{Boyfriend}} confidence (sol ×2, ergo) read as a designed breach, not a craft fault.
+- Randi stays the night while on attendance probation (the overnight rule); the coda carries the risk only by the five o'clock alarm. Confirm.
+- "Tell her," Pace's prompt that draws "I can't" — assistant's choice; confirm.
+
+**{{Held Loosely}}** (`held-loosely.md`):
+- Lint: 44 ASK hits unreviewed (the-way 14, there-was-were 13, warm 6, filter-verbs 4, could-not-have-said 2, a-small 2, singles).
+- Randi's margin note *"Which one are we?"* under Marsh's avoidance/joking lecture: a character's tease, but it points the lecture at the two of them. Keep or let the lecture stand alone?
+- The relay's procedural color (a closed room off the landing, a folder with Randi's name on the tab in Brooke's ballpoint): continuity pass cleared it against the Inversion guard (Vee never learns the charges or the offer); author's eye on whether it says more than *too loose and sloppy, the bitch*.
