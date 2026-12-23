@@ -2,15 +2,29 @@
 
 *SCENE · Unwritten · SATC · the first dinner after the post-{{Gesso}} zero-week · within a few days of {{Safely Held}} · two days after {{Pillows}} (reordered 2026-12-23) · full chapter (author 2026-12-17)*
 
-**Reordered (author 2026-12-23):** {{Pillows}} now comes first, on Valentine's night. Randi arrives at this dinner having confessed the forgery to Pace, cried in front of him, and been forgiven; re-workshop the beats for that. Vee took the rose and card home and tells Randi about them here.
+**Reordered (author 2026-12-23):** {{Pillows}} now comes first, on Valentine's night. Randi arrives at this dinner two days after confessing the forgery to Pace, crying in front of him, being forgiven, and hearing from him that Vee wants her ({{Boyfriend}}). Vee knows none of it.
 
-The relay, and the dance as the funny story.
+The relay; the dance as the funny story; the gifts.
 
-## The chapter as planned (author 2026-12-17)
+## The chapter as planned (author 2026-12-23; supersedes the 2026-12-17 plan)
 
-The "Next week, then!" dinner from {{Quiver}}, Tue after class. Vee feels guilty for the two dodged Tuesdays and for "inadvertently" sexualizing her best friend; she is struggling with it. Randi relays the crackdown (below). Vee tells only the funny dance story from {{Safely Held}} (Keith, the backflip, the Superman) and redirects each time Randi tries to pry sexually: for the first time Vee holds the line, giving Randi only the dancing. The conflict: Randi is paying the price for choosing Vee at {{On Her Floor}} and {{Inversion}}, and wants Vee more than ever; her interior stays off the page, Vee sees the surface only. Randi is saddened by the short goodbye hug, struggling to stay bright. After, Vee feels loss: a hollowness unlike anything she has felt after seeing Randi before.
+Vee POV. The "Next week, then!" dinner from {{Quiver}}, Tue Feb 16 after class, in the loft (their corner, the bottle of red, alone up there). A partial reconciliation: both have been pulling back, Randi from pain and Vee from fear. **The line holds until spring break:** no explicit stories, no too-sexy kisses. What advances is objects only (one axis, one rung); stories, kisses and touch rest.
 
-**Superseded:** the cold open re-filing the {{On Her Floor}} kiss (below) is dropped; the dinner opens on the relay.
+**Randi knows Vee is afraid and knows Vee wants her. She tests, then turns tender.** Her interior stays off the page; Vee sees the surface.
+
+1. **Class and the walk** (Marsh, brief).
+2. **The relay, warm** (Brooke's crackdown, *"too loose and sloppy,"* *the bitch*). Vee's response is mixed, her body answering first with disappointment, which Randi sees: confirmation, two days after Pace told her. One dinner a week.
+3. **The dance as the funny story,** the Sheri lurch included ("I was right about the motorboating!"). Randi's test: she asks about Sheri again, knowing ("and you *liked* it?"). Vee gives only the dancing; she holds the line against prying.
+4. **The rose and the card.** Vee tells them; Randi, who was in that bed six hours after Vee left it, takes it smiling.
+5. **The gifts, at the end.**
+   - **Randi's: a jewel-tone teal set** (blue for Randi, green for Vee; never stated), open bra and open panties, covering nothing and offering everything, the straps like the heels she lent at {{My Friend Randi}}; a brand Vee doesn't know, wrapping and material she could never afford. Randi ordered it on Valentine's night from Pace's bed, overnight shipping, once he slept ({{Pillows}} coda). Vee: **"It's too much… and almost nothing,"** flushed, giggling, nervous heat. **"For Pace?"** goes unanswered. Randi: **"I picked it for how I imagined it would look on you."** Then: **"Hold it up. Let me see it on you."** (the "on you" intentional). Vee: **"Not *here*!"** Then she looks around the empty loft and holds it up against her sweater anyway, red to the ears, for one second, for Randi: fear, then want, the dance's lost-nerve reach and second reach ({{Safely Held}}). It is dress-up, as after {{Lesson}} in Randi's room ({{Broken In}}).
+   - **Vee's: a lipstick,** from a fancy department store, a brand Randi knows is expensive for Vee, in a very sexy red; bought Wednesday, the week of the lotion. **"To help you find the right man. I know you don't have trouble finding men, but I want you to end up with the right one, a person who makes you happy."** (*man* slides to *person*; Vee doesn't hear it; it seeds the {{The Falling Out and Repair}} accusation about Randi's never-produced men). Randi: **"Then I'll save it for the right person."** Then she blots off her own color with a napkin, bare-mouthed a moment in front of Vee, and puts on the red in her compact mirror.
+6. **The goodbye.** They get up. Vee looks at Randi's mouth too long. One kiss, soft, no second press; **"Happy Valentine's, gorgeous."**
+7. **Vee home, hollow,** Randi's red on her mouth, the box under her arm, her lips shaped for a second press that wasn't offered (in {{Quiver}} she refused it; here it doesn't come).
+
+**Downstream (open):** the teal set ends up in Pace's bed, worn by Vee for him; Randi's gift, on Vee, for Pace, and he knows who bought it. Pay off later (spring break or after); do not spend it here.
+
+**Superseded:** the cold open re-filing the {{On Her Floor}} kiss; the short rebuffed hug and Randi "struggling to stay bright" (2026-12-17).
 
 ## Key Craft Notes
 

@@ -542,12 +542,20 @@ It would open for her now. Her birthday. The numbers she had put in first, that 
 
 She did not turn over. She did not reach for it.
 
-She lay with her face in Vee's pillow and her back to him, his heat behind her and his breath on her neck, and after a long time his arm came over her in his sleep and settled across her waist, heavy, and pulled her back against him. She let it.
+She lay with her face in Vee's pillow and her back to him, his heat behind her and his breath on her neck, and after a long time his arm came over her in his sleep and settled across her waist, heavy, and pulled her back against him. She let it, for a while.
 
 The house had Thursdays. The house had a board and a folder with her name on it and a sophomore with candy-pink nails who wrote everything down. If anyone was watching the drive at dawn they would see her car come in, and they would write that down too.
 
-Her own phone was in her coat, on the arm of the couch in the den.
+When his breathing had gone all the way down again she lifted his arm off her, slowly, and laid it on the sheet, and he didn't stir. She got out from under the cashmere into the cool of the room and went down the hall barefoot in the dark, as she had gone in the fall with his phone in her hands. Her coat was on the arm of the couch where she had dropped it. She found her own phone in the pocket and stood in the dark den with it and set an alarm for five.
 
-Five o'clock, then. She would wake at five without it. She always had.
+Then she took it back to bed. She got in under the cashmere with her back to him and turned the screen down as low as it would go, and held it close under the blanket where the light wouldn't reach him, and went looking.
 
-She closed her eyes in Vee's pillow, inside his arm, under her own blanket, and did not sleep for a long time; and when she did, she did not dream about anything at all.
+It took a while. She knew the color she wanted before she knew anything else about it.
+
+When she found it a breath went into her, sharp, a small sound she caught too late. She looked over her shoulder. He slept.
+
+She looked at it a long time, the little lit square under the blanket. Then she smiled, alone in the dark, with her heart going so hard she could feel it against the mattress, and chose the fastest shipping there was, and pressed the button without looking at the price.
+
+She put the phone face down on the floor beside the bed and turned back into Vee's pillow. After a while his arm found her again in his sleep and settled over her waist, and she let it.
+
+She did not sleep for a long time; and when she did, she did not dream about anything at all.
