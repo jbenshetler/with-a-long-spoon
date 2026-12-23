@@ -83,6 +83,10 @@ So the operation is **sadism on Vee and masochism on herself in one gesture** �
 
 ---
 
+## Her love for Pace (author 2026-12-23)
+
+Randi loves Pace, with a different love from her love for Vee. **Vee is the love she will not risk:** the master need, aliveness itself, which she cannot have because she will not risk for it (the safe nothing chosen at {{Fairytale}}). **Pace is the love she has:** the one who sees her, the one room where she is not the queen; refuge, not longing. She has said it only deniably: "She's not the only one in love" (`my-pleasure.md:213`; the referent stays unresolved, `meta-note-my-pleasure.md:53`). Real and instrumental at once, as with Vee: the forgery uses him, and {{Pillows}} shows the love. The triangle is symmetrical: Pace and Randi each love the other second, both turned toward Vee. At the end they are apart (`meta-plan-volume-arcs.md`, Volume 5).
+
 ## The Archive — What She Wore, What They Did
 
 Randi's visits to Pace are core memories. She can recite them: what she wore each time, what happened, the specific details of each encounter. This is not sentiment — it is the wound maintaining its own inventory. The visits are the source of her aliveness, and her memory protects that source with the precision of someone who has been given something irreplaceable and knows it.

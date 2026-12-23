@@ -182,7 +182,7 @@ Decided 2026-12-17 (author). Planned and unwritten: {{Quiver}}, {{Safely Held}},
 
 ### Plan strand (C) — the plan turns on its makers
 
-- **Spine:** {{My Pleasure}} ("She's not the only one in love") → {{Boyfriend}} (Pace's threesome plant; Vee fails the container and lies) → {{Inversion}} (Randi pays the house's price for choosing Vee) → the forged-message reveal: Randi forges a second message the night of {{Quiver}}; Vee answers it at {{Safely Held}}; in {{Pillows}} (Wed Feb 17) Randi says *tits*, he finds the forgery and Vee's reply in his deleted messages, and the confrontation ends in her confession and their reconciliation, with no punishment (`meta-plan-forged-message-reveal.md`, author 2026-12-21) → {{Grace}} (he gives Vee the key knowing; Randi, who throws the deadbolt, has never had one).
+- **Spine:** {{My Pleasure}} ("She's not the only one in love") → {{Boyfriend}} (Pace's threesome plant; Vee fails the container and lies) → {{Inversion}} (Randi pays the house's price for choosing Vee) → the forged-message reveal: Randi forges a second message the night of {{Quiver}}; Vee answers it at {{Safely Held}}; in {{Pillows}} (Valentine's night, before {{Held Loosely}}) Randi lets slip *gorgeous tits* in bed with Pace, who already knows; he finds Vee's reply in his deleted messages, and the confrontation ends in her confession and their reconciliation, with no punishment (`meta-plan-forged-message-reveal.md`, author 2026-12-21, rebuilt 2026-12-23) → {{Grace}} (he gives Vee the key knowing; Randi, who throws the deadbolt, has never had one).
 - **Randi's forgeries drive Vee across thresholds with Pace** (author 2026-12-17): {{Made-Up}} (she quotes the first in costume), then the Valentine's pearl necklace (she answers the second); her words also set up the Telling in {{Grace}}, which Vee reads as reciprocal play. Randi "produces with words what Pace produces with his body" (`meta-orientation.md:46`), made literal; the ghost in the machine.
 - **Outcome in Vol 3: turned** — the plan now costs the people who made it; Pace knows what Randi did, and why: she wants Vee and is too afraid to tell her.
 
@@ -228,5 +228,6 @@ Cassie ({{Unpacking}}, {{Some of Mine}}, the game); the floor friends ({{Across}
 - **A (working):** Vee decides to have sex with a woman for the first time; she asks Pace into the threesome, safe after the word.
 - **Body strand:** a woman's taste (peaches).
 - **C:** the plan's endgame; to name.
+- **The ending (author 2026-12-23; working):** the book is one year, on campus, closed. Pace and Randi end apart, a tragedy for both, shown without Vee ever seeing either of them again; she learns it secondhand (e.g. from Cassie: Pace has left the university, Randi no longer lives in the house). How and when she learns it is open.
 
 **The taste ladder across the series (author 2026-12-17):** Volume One, seen wanting → Volume Three, her wetness accepted when he takes it → Volume Four, tasting herself → Volume Five, a woman's taste. Each volume's body step is a new rung.

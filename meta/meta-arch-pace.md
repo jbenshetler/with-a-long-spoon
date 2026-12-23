@@ -152,7 +152,7 @@ In moments when the situation produces an unusually clean demand for the operati
 
 ### The Parallel with Randi
 
-Both Pace and Randi run habituated refusals on the same architectural shape in different registers. Both prepared by family formation, deployed at a specific adult crisis, compounded across years into something that feels structural. **Randi's refusal of need; Pace's refusal to read the emotional after-register.** Both are recognized by the other as character rather than habit. The friendship and the love run partly on this mutual misreading. He gives Vee primacy and still loves Randi, unsaid (→ `meta-arch-bible.md`, the unwriteable love letter).
+Both Pace and Randi run habituated refusals on the same architectural shape in different registers. Both prepared by family formation, deployed at a specific adult crisis, compounded across years into something that feels structural. **Randi's refusal of need; Pace's refusal to read the emotional after-register.** Both are recognized by the other as character rather than habit. The friendship and the love run partly on this mutual misreading. He gives Vee primacy and still loves Randi; he tells her so in Volume Four (→ The Vow Against Declaration; `meta-arch-bible.md`, the unwriteable love letter).
 
 **When Randi is driving things, he lets it happen (author 2026-12-23).** The pattern runs from the first chapter (`the-bench.md`) through {{Nachtmusik}}, where she collects him at the airport and sets the evening, and into {{Pillows}}, where his one attempt to steer (straightening the room Vee just left) is overridden.
 
@@ -219,9 +219,11 @@ By {{Cropped}}'s porch movement, he knows what Vee is offering, knows he loves h
 - "It sharpens the pain, that the love is built on this structural lie."
 - It "creates real tension in Vee as she comes to acknowledge and accept that she sexually wants Randi."
 
-**Guards.** The word is real; the structure under it — the Telling, the instrument, Randi — is the lie, and saying it closes nothing and heals nothing. Randi's muteness (she cannot say *I want you*) is untouched. Vee's displaced *I love you* ({{Cropped}}'s porch movement, `cropped.md`) is untouched. The deeds-not-words texture before {{Grace}} stands: the vow held all fall and winter. Randi hears the word from Vee at {{Cabin Debrief Brunch}}; her answers run through {{For You}}, {{Postcard}} and {{Grain #2}} (`meta-plan-spring.md`, Randi's jaw).
+**Guards.** The word is real; the structure under it — the Telling, the instrument, Randi — is the lie, and saying it closes nothing and heals nothing. Randi's muteness (she cannot say *I want you*) is untouched. Vee's displaced *I love you* ({{Cropped}}'s porch movement, `cropped.md`) is untouched. The deeds-not-words texture before {{Grace}} stands: the vow held all fall and winter. Randi hears the word from Pace before she hears from Vee that he said it to Vee (author 2026-12-23; the earlier "Randi hears the word from Vee at {{Cabin Debrief Brunch}}" predates the move to the close of Volume Four).
 
-**The second heartbreak (author ruling 2026-11-18).** He says *I love you* twice in his life, to Daphne and to Vee, and both times his heart is broken. The second break is Vee leaving after the threesome reveal. Pace is never on the page after the reveal — he and Randi hid the structure from her for a year, and she gives them not one minute more — so the heartbreak is never rendered; the reader does the sum.
+**Saying it to Randi (author 2026-12-23).** He says it to Randi in Volume Four, after {{Pillows}} and before Vee's word. Pillows is where he learns what silence costs ("Stay. I don't want to lose you."); Randi, the woman who always came back, is the lower-risk test, so the vow gives way in steps: Pillows, then Randi, then Vee. Without it, Randi hearing from Vee that he said it to Vee would end Pace and Randi before the threesome.
+
+**The heartbreaks (author ruling 2026-11-18; amended 2026-12-23).** He says *I love you* three times in his life, to Daphne, to Randi and to Vee, and each time his heart is broken. The Vee break is Vee leaving after the threesome reveal; he and Randi end apart. Pace is never on the page after the reveal — he and Randi hid the structure from her for a year, and she gives them not one minute more — so the heartbreak is never rendered; the reader does the sum.
 
 The vow gives him his story afterward. *I was protecting myself. I did not lie.* He can know the immediate failure and still believe the silence limited the damage. He never sees that the vow was the wound.
 
@@ -297,6 +299,8 @@ Pace's long spoon is the method. He uses it correctly — each deed a declaratio
 ---
 
 ## The Future — Slow Attenuation
+
+*Unsettled (author 2026-12-23): this assumes Pace is rendered after the reveal, which may not happen. The book is one year, on campus, closed; a future state may not be rendered at all.*
 
 The substrate field narrows with his aging. The catches feel thinner. The *not finally the lady* reading gets lonelier each year as the evidence accumulates that Vee was the apex. The reading holds against the evidence by becoming more elaborate rather than being challenged. The jazz bar becomes uninhabitable. He does not name the attenuation. He does not perceive the bargain as a bargain. He says yes to advancing again because the question *what did I pay?* does not form in him.
 
