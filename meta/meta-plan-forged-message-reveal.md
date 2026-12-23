@@ -63,8 +63,12 @@ The beats, in order (author 2026-12-21):
    her with permission and which Pace took, she says *tits*. The plan already established
    that knowing the photo proves nothing, so it is the word that gives her away.
 2. **He realizes.** He says it quietly.
-3. **She denies it: "You forgot."** It is Randi's ironic lie to the man who forgets
-   nothing. **"I know."**
+3. **She denies it twice (author 2026-12-22).** First, fast, before she has thought: **"It
+   wasn't me."** He doesn't answer; he waits. Into his silence: **"You forgot."** It is
+   Randi's ironic lie to the man who forgets nothing, and worse than the first: she goes from
+   protecting herself to accusing him. Two lies from a woman who never fumbles show her
+   control gone and make her desperate. Her voice comes apart on the second, but there are
+   no tears yet; the denials build toward the tears at step 6. **"I know."** answers both.
 4. **Anger.** It is quiet, at the breach of trust, and ironic, since he deceives Vee too; the
    irony is left to the reader. He doesn't shout or escalate, and he keeps her grounded in
    the moment. She can't hold his eyes.
