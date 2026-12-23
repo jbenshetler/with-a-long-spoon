@@ -154,6 +154,8 @@ In moments when the situation produces an unusually clean demand for the operati
 
 Both Pace and Randi run habituated refusals on the same architectural shape in different registers. Both prepared by family formation, deployed at a specific adult crisis, compounded across years into something that feels structural. **Randi's refusal of need; Pace's refusal to read the emotional after-register.** Both are recognized by the other as character rather than habit. The friendship and the love run partly on this mutual misreading. He gives Vee primacy and still loves Randi, unsaid (→ `meta-arch-bible.md`, the unwriteable love letter).
 
+**When Randi is driving things, he lets it happen (author 2026-12-23).** The pattern runs from the first chapter (`the-bench.md`) through {{Nachtmusik}}, where she collects him at the airport and sets the evening, and into {{Pillows}}, where his one attempt to steer (straightening the room Vee just left) is overridden.
+
 Vee is the third practitioner whose refusal is locally relocatable — her apparatus has always been a hungering apparatus; the shame can become fuel; she can revise. **This is the architectural basis for Vee being the one who walks out.** Pace's and Randi's apparatuses do not have this property.
 
 ---
@@ -178,7 +180,7 @@ Vee's contemporary convention expects verbal declaration. His grammar does not n
 
 Toward women, in every register that does not touch his two real stakes (sex and love), Pace is reflexively, genuinely courtly. He leads by default and yields the moment a woman prefers otherwise on anything that costs him little and matters to her: he crosses the kitchen to turn the chair she gestured at and feels no loss in it. The deference is real, not performed, and frictionless, with no ego and no scorekeeping, precisely because the domain is weightless to him. The reader should register ease and good manners, never a power reversal.
 
-It is strictly domain-limited. Where the stake *is* sex or love the deference vanishes and the code takes over; the form-dependence that structures his intimate apparatus does not reach the weightless domains, where he is simply kind. This is why the courtesy is neither softness nor submission: it is the cheap, sincere generosity of a man giving away only what he never valued. It is also distinct in kind from the tenderness in the bedroom. That tenderness is calculated, part of the apparatus; the courtesy in the kitchen is genuinely thoughtless, not care performed but deference in a domain where deferring costs him nothing.
+It is strictly domain-limited. Where the stake *is* sex or love, deference gives way to something else: he lets the woman choose how the sex runs (consent, not courtesy), and the code governs what he will and won't do inside it (author 2026-12-23). The form-dependence that structures his intimate apparatus does not reach the weightless domains, where he is simply kind. This is why the courtesy is neither softness nor submission: it is the cheap, sincere generosity of a man giving away only what he never valued. It is also distinct in kind from the tenderness in the bedroom. That tenderness is calculated, part of the apparatus; the courtesy in the kitchen is genuinely thoughtless, not care performed but deference in a domain where deferring costs him nothing.
 
 ---
 

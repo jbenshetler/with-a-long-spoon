@@ -169,7 +169,7 @@ The floor friends (Meg's "He hasn't said it?", Kayla's "boyfriend"); the food an
 
 ## Volume 3 — *A Place at the Table* ({{Missed a Spot}} → {{Grace}}, ch55–75 drafted; 4 planned)
 
-Decided 2026-12-17 (author). Planned and unwritten: {{Quiver}}, {{Safely Held}}, {{Held Loosely}}, {{Pillows}} (the reveal).
+Decided 2026-12-17 (author). Planned and unwritten: {{Quiver}}, {{Safely Held}}, {{Pillows}} (the reveal; moved before {{Held Loosely}} 2026-12-23), {{Held Loosely}}.
 
 ### Main plot (A) — the feelings for Randi
 

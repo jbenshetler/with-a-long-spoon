@@ -18,7 +18,7 @@
 | Randi forges the message | not shown | — |
 | Vee receives it | {{Quiver}}, Tue Feb 9 | Vee |
 | Vee acts on it | {{Safely Held}}, Valentine's Sunday morning | Vee |
-| Pace realizes, confronts, and they come through it | {{Pillows}}, Wed Feb 17 | Pace |
+| Pace realizes, confronts, and they come through it | {{Pillows}}, Sun Feb 14, Valentine's night | Pace |
 
 **The sending is never shown.** Randi forges the message from Pace's phone after sex at
 his house on the Bricklayers night (Vee had dodged their Tuesday dinner; Randi went to
@@ -51,34 +51,55 @@ he only kisses her, and holds her longer than usual. Vee takes it as tenderness.
 reread it is the first deed of a man who now knows something. Unlike {{Made-Up}}, his
 face does not go still.
 
-**{{Pillows}} (Wed Feb 17; Pace POV; a Randi–Pace chapter, before {{Grace}}).**
-The beats, in order (author 2026-12-21):
+**{{Pillows}} (Sun Feb 14, Valentine's night; Pace POV, then Randi POV once he sleeps; a Randi–Pace chapter, before {{Held Loosely}} and {{Grace}}).**
+The beats, in order (author 2026-12-21; moved to Valentine's night and beats 1–4 rebuilt 2026-12-23):
 
-1. **Sex as cover: {{Gesso}}, told filthy.** Randi is raw. {{Inversion}} has just made her pay
-   the house's price for choosing Vee, and at {{Held Loosely}} Vee gave her only the
-   dancing. When she is exposed she turns it into sex, as she has with Pace again and
-   again. {{Gesso}} (Sat Feb 6) is the last sexual material she has, and it exposes her
-   least, because the sex there was all Vee's: the {{Still Life}} talk, the restroom, Vee
-   coming back flushed. Describing Vee's body in the {{Still Life}} photo, which Vee showed
-   her with permission and which Pace took, she says *tits*. The plan already established
-   that knowing the photo proves nothing, so it is the word that gives her away.
-2. **He realizes.** He says it quietly.
-3. **She denies it twice (author 2026-12-22).** First, fast, before she has thought: **"It
-   wasn't me."** He doesn't answer; he waits. Into his silence: **"You forgot."** It is
-   Randi's ironic lie to the man who forgets nothing, and worse than the first: she goes from
-   protecting herself to accusing him. Two lies from a woman who never fumbles show her
-   control gone and make her desperate. Her voice comes apart on the second, but there are
-   no tears yet; the denials build toward the tears at step 6. **"I know."** answers both.
-4. **Anger.** It is quiet, at the breach of trust, and ironic, since he deceives Vee too; the
+1. **The truck (author 2026-12-23).** Pace picked Vee up on Friday and drives her back Sunday
+   evening, a school night. All weekend he has not been alone with his messages; he doesn't
+   look at his phone when he's with someone (`meta-craft-pace.md`, Small habits). At
+   breakfast his eyes went to the phone and the crease came (`safely-held.md:491`): Vee's
+   "Is this what you were thinking about at midnight? My gorgeous tits?" (`:487`) told him
+   there was a midnight message in his name, in a word that isn't Vee's (`presence.md:159`).
+   He knows Randi slept over that Tuesday and that he fell asleep after sex holding her. On
+   the drive back he is deciding what to do, not working out who did it.
+2. **The driveway and the room.** Randi, alone on Valentine's Day and set off by Vee's text
+   about her fabulous weekend, is waiting in his driveway, uninvited, in something red and
+   slinky. The door is locked; he expected no one. The bed is made (he is neat) but smells of
+   Vee; the rose and card went home with Vee. He tries for a moment to straighten up; he
+   doesn't want Randi lying in Vee's smell. She isn't having it and drives toward the
+   bedroom: **"I know she was just here. That makes it better. Maybe the sheets are still
+   warm."** When Randi drives, he lets it happen (`meta-arch-pace.md`). It is the filthy
+   Valentine's cover: exposed and hurting, she turns it into sex about Vee. Pace already
+   knows, and he waits for her to tell him; his body is ahead of his decision. **They have
+   sex (author 2026-12-23):** lying sex, with Vee between them, Randi lying to Pace and
+   Pace's silence a lie to Randi. It is the measure for the honest sex at the end. Guard:
+   his interior never sets a trap; he half-hopes the sex is her way of telling him.
+3. **The lotion as fuel.** Well into the fantasy, Randi sees a bottle on the nightstand's
+   open shelf, under the drawer; Pace put it back there because it isn't his. She doesn't
+   know it: **"Is this for us?"** / **"For sex. From Vee."** The fantasy runs hotter on it,
+   and mid-sex her own words from the forgery come out of her: *gorgeous tits*. He goes
+   still inside her. The stop is the first blow, before he says a word.
+4. **The reveal and the two denials.** He stays inside her at least as the fight begins;
+   at some point in it they separate (drafting decides where).
+   **"Vee said those exact words to me this morning. Where did she hear them?"**
+   **"It wasn't me."** (She answers who when he asked where: the denial is the confession.)
+   **"She thought I sent them. At midnight."**
+   **"You forgot."** (Her ironic lie to the man who forgets nothing; she says it before he
+   has placed the night, so for a beat it almost holds. Her voice comes apart, but no tears
+   yet; the denials build toward step 7.)
+   **"On Tuesday. When you slept over."** The full stops are his conviction.
+   *Supersedes the 2026-12-21 opening (Wed Feb 17; {{Gesso}} told filthy, *tits* while
+   describing the {{Still Life}} photo, "I know." answering both denials).*
+5. **Anger.** It is quiet, at the breach of trust, and ironic, since he deceives Vee too; the
    irony is left to the reader. He doesn't shout or escalate, and he keeps her grounded in
    the moment. She can't hold his eyes.
-5. **Discovery.** He asks what Vee said back. Randi can't bring herself to say it and tells
+6. **Discovery.** He asks what Vee said back. Randi can't bring herself to say it and tells
    him to look in his deleted messages. Her knowing where it is gives away that she left it
    there: she wanted to be caught. That stays unsaid. The phone comes out only now. He reads
    Vee's reply while she watches: the message meant for him, which he never got. The proof
    is something she hands him, not an exhibit he waves at her. The phone is then in his
    hand for the passcode later.
-6. **Sorrow.** She admits it and breaks. **It is the first time she cries in front of him for
+7. **Sorrow.** She admits it and breaks. **It is the first time she cries in front of him for
    plainly emotional reasons, and he understands.** Earlier she cried on the bench, which was
    release, and on the November morning, which he let be hormones (*The Usual*,
    `the-usual.md:143`). He engages her sadness, not only holds her, and holds her clothed.
@@ -87,8 +108,10 @@ The beats, in order (author 2026-12-21):
    forwarded to herself at {{Nachtmusik}}. She touched herself while she wrote the second
    message, and again while she read Vee's reply. **"I can't."** She is too afraid to tell
    Vee. She gives Vee's own words from {{Between}}, the night Vee told her about Sheri's
-   look: "No. Not my thing." (`between.md:83-85`).
-7. **Reconciliation: "Tell me about the two of you."** He doesn't ask why she likes Vee. She
+   look: "No. Not my thing." (`between.md:83-85`). **His "I know." comes here (author
+   2026-12-23):** not a verdict on the denials but comfort: he already knew, and he is
+   still here.
+8. **Reconciliation: "Tell me about the two of you."** He doesn't ask why she likes Vee. She
    starts on sex and keeps slipping out of it into Vee the person, their friendship, love.
    **The {{Dancer}} print is the pivot from sex to the person.** It is the third print, the
    one she kept ("I'm having it," `dancer.md:255`), that "caught them going over… Vee's
@@ -96,21 +119,21 @@ The beats, in order (author 2026-12-21):
    picture of falling" (`dancer.md:247`). Then she tells him what the kisses mean to her,
    and that around Vee she can laugh freely because she isn't afraid of how she looks.
    Everything she tells him actually happened on the page. Keep this beat tight.
-8. **She apologizes to Pace, too hard on herself.** Randi is submissive and masochistic: the
+9. **She apologizes to Pace, too hard on herself.** Randi is submissive and masochistic: the
    world outside gets a queen, and Pace gets a person. She has betrayed the trust of the only
    man who has ever seen her (the bench: "There you are"). What she is sorry for is the
    breach with him, not with Vee. In her register, apologizing too hard is asking to be hurt.
-9. **He apologizes, for {{Four}}.** He should have called. (In *The Usual*, `the-usual.md:143`,
+10. **He apologizes, for {{Four}}.** He should have called. (In *The Usual*, `the-usual.md:143`,
    he waited six weeks because "she had always been the one who came, and the choosing was
    hers.") This isn't what he thought it would be. It's more than a bit of fun, and he
    doesn't know what to do. Without her, his life felt hollow. **This is why Pace cries.** He
    starts to say he can't give up Vee.
-10. **Randi silences him with a finger to his lips.** Then she tells him about
+11. **Randi silences him with a finger to his lips.** Then she tells him about
     {{On Her Floor}}: the kiss she covered as a game ("Oh, that was *perfect*… Did you
     *see* him?", `on-her-floor.md:201`) was real, and it haunts her. She doesn't want him to
     give Vee up; she wants Vee too.
 - Pace loves Randi and does not say it.
-- No sex until Randi says she is sorry. **After the apologies and before the sex, she
+- No honest sex until both have apologized (author 2026-12-23; was "no sex until Randi says she is sorry"). **After the apologies and before the sex, she
   watches him change the passcode to her birthday**, as a show of trust. (Now it is Vee's birthday,
   which is how she got in.) It rhymes with {{Grace}}'s key: Randi gets the phone, Vee gets
   the house.
@@ -118,7 +141,10 @@ The beats, in order (author 2026-12-21):
   whether they are all right. He kisses her back through the salt, slowly at first, then
   quickly. **The sex never mentions Vee.**
 - No punishment. Her over-apology asks for it, and he doesn't give it; he apologizes back
-  instead (beat 9). ({{In Her Place}}'s frame is untouched.)
+  instead (beat 10). ({{In Her Place}}'s frame is untouched.)
+- **The close mirrors {{Nachtmusik}} (author 2026-12-23):** Pace POV, then Randi POV once he
+  sleeps hard. She lies in sheets that smell of Vee, with his phone a foot away on its
+  charger, its passcode now her birthday. She does not open it.
 
 **{{Grace}}.** Pace knows everything when he asks for the Telling and gives Vee the key: the
 forgery, the want, and the fear.
@@ -158,7 +184,7 @@ said, so give it room, in his register, rather than clipping it into fragments.
 
 ## Open questions for the author (answered 2026-12-21)
 
-*1–2 are moot: Vee never brings the message to Pace. 3: the confrontation is in {{Pillows}} (Wed Feb 17), before {{Grace}}, with no punishment. 4: see the {{Pillows}} beats above.*
+*1–2 are moot: Vee never brings the message to Pace. 3: the confrontation is in {{Pillows}} (Sun Feb 14, Valentine's night), before {{Grace}}, with no punishment. 4: see the {{Pillows}} beats above.*
 
 1. **Why does Vee bring this one to him, when she kept the first?** Either she's bolder now and shows him delighted ("you did it again"), or the message oversteps. For example, it knows something only Vee and Randi share. That would be stronger, since it's another of Randi's slips, but it risks pointing Vee at Randi, and Vee must not learn.
 2. **Whose POV when she brings it?** In Pace's, his cover is the after-register, everything held in. In Vee's, she sees only that he's pleased, or quiet.

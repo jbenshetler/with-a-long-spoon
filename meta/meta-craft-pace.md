@@ -200,6 +200,7 @@ Scattered across the year, none load-bearing for the catastrophe, none in the co
 ## Small habits (author rulings 2026-11-20)
 
 - **His phone** lives on a magnetic charger on the bedside table; it is his alarm. His messages hold three threads — Vee, Randi, his supervisor **David** (first name only; the grandsupervisor stays unnamed); he clears the rest.
+- **He doesn't look at his phone when he's with someone (author 2026-12-23).** He doesn't text or scroll; with company it is for pictures and music. Vee to Randi: "He doesn't text, he doesn't scroll. The phone's for the music, and—" (`all-the-time.md:85`); "In the other room. He doesn't even look at it." (`my-friend-randi.md:97`). Like most people, he never opens Recently Deleted; he has no reason to. So a weekend with Vee is a weekend in which he has not been alone with his messages ({{Pillows}}).
 - **After sex he sleeps hard**, all the way down.
 - **Randi calls him "Professor."**
 

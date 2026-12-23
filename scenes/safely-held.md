@@ -2,7 +2,7 @@
 
 *Vee POV — Valentine's weekend at Pace's: Saturday at the diner on the county road, the hall, his bedroom; Sunday morning. Present: Pace, Sheri, Keith.*
 
-She had come out on Friday with a bag packed for the whole of it. The good jeans, the tightest pair she owned, the ones that took a lie-down on the bed to zip. The shirt, folded in tissue as if it might bruise. The ropers in a grocery bag, Dana's again, by way of Meg, who had handed them over with the face of a woman lending out a family horse. And at the bottom of the bag, under everything, a bottle of lotion she had bought at the drugstore on Wednesday and carried to the register as if it were a pregnancy test.
+On Friday he came for her. Weekends, she drove out to him; she always had. But it was Valentine's, and he was at the curb outside Vawter at five with the truck running, and she had a bag packed for the whole of it. The good jeans, the tightest pair she owned, the ones that took a lie-down on the bed to zip. The shirt, folded in tissue as if it might bruise. The ropers in a grocery bag, Dana's again, by way of Meg, who had handed them over with the face of a woman lending out a family horse. And at the bottom of the bag, under everything, a bottle of lotion she had bought at the drugstore on Wednesday and carried to the register as if it were a pregnancy test.
 
 She'd unpacked it into his bedside table while he was in the shower and shut the drawer on it and sat on the bed with her heart going.
 

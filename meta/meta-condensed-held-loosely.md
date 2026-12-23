@@ -1,6 +1,8 @@
 # Condensed — Held Loosely
 
-*SCENE · Unwritten · SATC · the first dinner after the post-{{Gesso}} zero-week · within a few days of {{Safely Held}} · full chapter (author 2026-12-17)*
+*SCENE · Unwritten · SATC · the first dinner after the post-{{Gesso}} zero-week · within a few days of {{Safely Held}} · two days after {{Pillows}} (reordered 2026-12-23) · full chapter (author 2026-12-17)*
+
+**Reordered (author 2026-12-23):** {{Pillows}} now comes first, on Valentine's night. Randi arrives at this dinner having confessed the forgery to Pace, cried in front of him, and been forgiven; re-workshop the beats for that. Vee took the rose and card home and tells Randi about them here.
 
 The relay, and the dance as the funny story.
 
