@@ -172,6 +172,25 @@ CONTACT_EMAIL = "helen@helenriversbooks.com"
 NOTE_TO_READERS_TITLE = "A Note to Test Readers"
 
 
+def continuation(vol: dict, blurb_path: Path, scenes_dir: Path, root: Path):
+    """The next book, for the "story continues" back matter (author 2026-12-24):
+    its title, cover, jacket body and opening chapter as a sample. None for the
+    last volume, or when the next volume has no jacket or no drafted opener."""
+    n = int(vol["series_index"]) + 1
+    if n > volume_scenes.volume_count():
+        return None
+    nxt = volume_config(n)
+    if nxt["blurb_heading"] is None:
+        return None
+    body = load_blurb(blurb_path, nxt)[0]
+    cover = (root / nxt["cover"]).resolve()
+    first = volume_scenes.scenes_for_volume(n)[0]
+    sample = scenes_dir / f"{first['slug']}.md"
+    return {"vol": nxt, "body": body,
+            "cover": cover if cover.exists() else None,
+            "sample": (first["title"], sample) if sample.exists() else None}
+
+
 def note_to_readers(reader=None, book_word="Book One"):
     """The back-matter note, addressed to this copy's recipient if there is one.
 
@@ -501,7 +520,7 @@ def page(title: str, body: str, lang: str = LANGUAGE, bodyattr: str = "") -> str
 
 # --- epub assembly -------------------------------------------------------------
 def build(chapters, blurb, cover_path: Path, author: str, out_path: Path,
-          modified: str, vol: dict, build_id: str = "", reader=None):
+          modified: str, vol: dict, build_id: str = "", reader=None, cont=None):
     body_paras, tagline, comp, description = blurb
     files = []  # (id, href, media-type, properties, content_bytes, in_spine)
 
@@ -571,6 +590,40 @@ def build(chapters, blurb, cover_path: Path, author: str, out_path: Path,
                 + scene_body_html(text, section_dates))
         add(f"ch{i:03d}", href, "application/xhtml+xml", page(title, body))
         toc.append((href, f"{i} · {title}"))
+
+    if cont:
+        # "The story continues" (author 2026-12-24): the next book's title, cover and
+        # jacket right after the last chapter, then its opening chapter as a sample.
+        nv = cont["vol"]
+        img = ""
+        if cont["cover"] is not None:
+            ext = cont["cover"].suffix.lower().lstrip(".")
+            mt = {"png": "image/png", "jpg": "image/jpeg", "jpeg": "image/jpeg"}[ext]
+            add("next-cover", f"next-cover.{ext}", mt, cont["cover"].read_bytes(),
+                spine=False)
+            img = (f'<div class="cover"><img src="next-cover.{ext}" '
+                   f'alt="{esc(nv["title"])}"/></div>')
+        label = f"The Story Continues in {nv['title']}"
+        cbody = ['<div class="backmatter blurb">',
+                 f'<p class="series">{esc(SERIES_NAME.upper())} · '
+                 f'{esc(nv["series_label"])}</p>',
+                 f"<h1>The story continues in <i>{esc(nv['title'])}</i></h1>", img]
+        cbody += [f"<p>{inline(p)}</p>" for p in cont["body"]]
+        cbody.append("</div>")
+        add("continues", "continues.xhtml", "application/xhtml+xml",
+            page(label, "\n".join(cbody)))
+        toc.append(("continues.xhtml", label))
+        if cont["sample"]:
+            stitle, spath = cont["sample"]
+            stext = spath.read_text(encoding="utf-8")
+            sheading, sdates = chapter_dates.date_lines(spath.stem, stext)
+            sdate = f'<p class="dateline">{esc(sheading)}</p>' if sheading else ""
+            sbody = (f'<div class="chapter-open"><p class="chapnum">'
+                     f'{esc(nv["book_word"])} · Chapter 1</p>'
+                     f'<h1 class="chapter">{esc(stitle)}</h1>{sdate}</div>\n'
+                     + scene_body_html(stext, sdates))
+            add("sample", "sample.xhtml", "application/xhtml+xml", page(stitle, sbody))
+            toc.append(("sample.xhtml", f"Sample · {stitle}"))
 
     note = ['<div class="backmatter">',
             f"<h1>{esc(NOTE_TO_READERS_TITLE)}</h1>"]
@@ -861,8 +914,9 @@ def main():
         out = root / f"build/{stem}.epub"
     out.parent.mkdir(parents=True, exist_ok=True)
 
+    cont = continuation(vol, args.blurb, args.scenes, root)
     book_id = build(chapters, blurb, args.cover, args.author, out,
-                    info["modified"], vol, build_id, reader)
+                    info["modified"], vol, build_id, reader, cont)
     if reader:
         record_recipient(root, reader, build_id, out, book_id)
     words = sum(len(p.read_text(encoding="utf-8").split())

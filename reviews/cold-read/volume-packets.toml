@@ -16,7 +16,7 @@
 # refresh this inline copy. Stamp before syncing the text and the packet will
 # serve stale copy while reporting "in sync."
 
-blurb_source_sha256 = "a6343b0053e3b3580708fc8b32b6883a4c754446e46a00ffa02587eac6c5551f"
+blurb_source_sha256 = "c2c5bcb07036e3f82a850026b67a7ab26f69cfec1bfcbba3aa5364d9e536f9d2"
 
 [volumes."1"]
 opening_slug = "the-bench"
@@ -34,7 +34,7 @@ The jacket / blurb page:
 >
 > Every yes was freely given. That was the problem.
 >
-> *Book One of* With a Long Spoon. *Polyamorous romance, warm and explicit, about the best year of a woman's life and what it cost the people who planned it.*'''
+> *Book One of four in* With a Long Spoon. *Polyamorous romance, warm and explicit, about the best year of a woman's life and what it cost the people who planned it.*'''
 
 # Volume 2 (fall-2, "A Warm Reception") — full jacket, accepted 2026-10-20 (the
 # copy under "## Volume 2 blurb" in meta/meta-blurb.md). Replaced the title-only
@@ -57,7 +57,7 @@ The jacket / blurb page:
 >
 > She wanted every bit of it. Wanting was never the problem.
 >
-> *Book Two of* With a Long Spoon. *Polyamorous romance, warm and explicit, about the best year of a woman's life and what it cost the people who planned it.*'''
+> *Book Two of four in* With a Long Spoon. *Polyamorous romance, warm and explicit, about the best year of a woman's life and what it cost the people who planned it.*'''
 
 # Volume 3 (spring-1, "A Place at the Table") — full jacket, accepted 2026-12-21
 # (the copy under "## Volume 3 blurb" in meta/meta-blurb.md).
@@ -77,7 +77,7 @@ The jacket / blurb page:
 >
 > Every door opens at her choosing. She is still finding which room is hers.
 >
-> *Book Three of* With a Long Spoon. *Polyamorous romance, warm and explicit, about the best year of a woman's life and what it cost the people who planned it.*'''
+> *Book Three of four in* With a Long Spoon. *Polyamorous romance, warm and explicit, about the best year of a woman's life and what it cost the people who planned it.*'''
 
 # Volume 4 (spring-2, "A Proper Serving") — full jacket, accepted 2026-10-23 (the
 # copy under "## Volume 4 blurb" in meta/meta-blurb.md). Replaced the pre-split copy

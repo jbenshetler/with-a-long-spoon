@@ -18,7 +18,7 @@ External reader-facing copy for *With a Long Spoon* — marketing and positionin
 >
 > Every yes was freely given. That was the problem.
 >
-> *Book One of* With a Long Spoon. *Polyamorous romance, warm and explicit, about the best year of a woman's life and what it cost the people who planned it.*
+> *Book One of four in* With a Long Spoon. *Polyamorous romance, warm and explicit, about the best year of a woman's life and what it cost the people who planned it.*
 
 ---
 
@@ -38,7 +38,7 @@ External reader-facing copy for *With a Long Spoon* — marketing and positionin
 >
 > She wanted every bit of it. Wanting was never the problem.
 >
-> *Book Two of* With a Long Spoon. *Polyamorous romance, warm and explicit, about the best year of a woman's life and what it cost the people who planned it.*
+> *Book Two of four in* With a Long Spoon. *Polyamorous romance, warm and explicit, about the best year of a woman's life and what it cost the people who planned it.*
 
 ---
 
@@ -56,7 +56,7 @@ External reader-facing copy for *With a Long Spoon* — marketing and positionin
 >
 > Every door opens at her choosing. She is still finding which room is hers.
 >
-> *Book Three of* With a Long Spoon. *Polyamorous romance, warm and explicit, about the best year of a woman's life and what it cost the people who planned it.*
+> *Book Three of four in* With a Long Spoon. *Polyamorous romance, warm and explicit, about the best year of a woman's life and what it cost the people who planned it.*
 
 ---
 
@@ -179,10 +179,10 @@ Reading order and placement — an epub has no back cover, so the blurb lives in
 3. **Title page** — title, *Book One*, author.
 4. **Copyright page** — boilerplate plus one line only: *"An erotic novel, for adult readers."* No itemized content-warning list for the test round (the blurb self-selects; a CW list telegraphs). Revisit for wide release.
 5. **Chapter one** — nothing between front matter and the bench: no epigraph, no note-to-readers, no priming.
-6. **Back matter** — *Note to test readers*: thanks + feedback questions. Asks live here, never up front (first read unshaped, reflection directed). Core questions: *did you keep falling for Pace and enjoying the brunches even though you knew?* / *was there a point where the warmth curdled?*
-7. **Metadata** — description field: the blurb body (every volume; the separate "Explicit / Short" metadata blurb was dropped 2026-10-23 as unused outside this field); series: With a Long Spoon, Book 1; title: *A Polite Invitation (With a Long Spoon, Book 1)*.
+6. **Back matter** — **The story continues** (author 2026-12-24), right after the last chapter: the next book's series line, title, cover and jacket body, then its opening chapter as a sample (`tools/build_epub.py`, `continuation()`; omitted for the last volume). It frames the volume's open ending as a designed break, not an unfinished book, at the moment readers are most ready to buy. No newsletter yet; add the signup here when one exists. Then the *Note to test readers*: thanks + feedback questions. Asks live here, never up front (first read unshaped, reflection directed). Core questions: *did you keep falling for Pace and enjoying the brunches even though you knew?* / *was there a point where the warmth curdled?*
+7. **Metadata** — description field: the blurb body (every volume; the separate "Explicit / Short" metadata blurb was dropped 2026-10-23 as unused outside this field); series: With a Long Spoon, Book 1 of 4 (revised 2026-12-24); title: *A Polite Invitation (With a Long Spoon, Book 1)*.
 
-Deliberately absent: elevator pitch and unused taglines (query/ad material, not product); any mention of series total scope ("Book One" says it all).
+Deliberately absent: elevator pitch and unused taglines (query/ad material, not product); ~~any mention of series total scope ("Book One" says it all)~~ — **reversed 2026-12-24 (author):** romance shoppers check series length and status, so the series line reads "Book One of four". The plan is **four volumes** for packaging and jacket testing (author 2026-12-24: at least four; final count fixed before publishing). `meta-volumes.toml`, the chronology and the accepted Volume 4 and 5 jackets still carry five volumes; merge them when the count is final.
 
 *This section is the packaging spec for `tools/build_epub.py`, which implements it: chronology (Volume One entries, story order) + `scenes/` prose + this doc's Test-epub blurb (blurb page and metadata description) + each volume's cover, read in place from the sibling cover repo (`../cover/output/<tag>/`) → `build/a-polite-invitation.epub` (reader-facing filename = the volume title). Run `tools/build_epub.py` (author defaults to Helen Rivers; `--list` previews the roster). Deterministic; aborts if a Volume One chapter lacks prose.*
 
