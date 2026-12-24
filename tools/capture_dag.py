@@ -1120,7 +1120,7 @@ def main() -> None:
     ap.add_argument("--personas", nargs="+", default=None, choices=ALL_PERSONAS,
                     help="narrow the default lanes to these personas (default: "
                          "[capture].default_persona). Never adds a lane — use --lane")
-    ap.add_argument("--lane", nargs="+", default=None, metavar="MODEL:PERSONA",
+    ap.add_argument("--lane", nargs="+", action="extend", default=None, metavar="MODEL:PERSONA",
                     help="a non-default lane, named in full (an on-demand model, a second "
                          "persona, or both). Only when the author named it for this run. "
                          "Alone it runs only these lanes; add --with-defaults for both")

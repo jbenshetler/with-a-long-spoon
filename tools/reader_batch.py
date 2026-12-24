@@ -49,7 +49,7 @@ def capture_jobs(argv: list[str]) -> list[tuple[str, list[str]]]:
     ap = argparse.ArgumentParser(add_help=False)
     ap.add_argument("--models", nargs="+", default=None)
     ap.add_argument("--personas", nargs="+", default=None)
-    ap.add_argument("--lane", nargs="+", default=None)
+    ap.add_argument("--lane", nargs="+", action="extend", default=None)
     ap.add_argument("--with-defaults", action="store_true")
     ap.add_argument("--allow-retired", action="store_true")
     ap.add_argument("--paid-ok", action="store_true")
