@@ -90,6 +90,8 @@ From the chronology entries; Brooke from mentions in the prose.
 
 The double ending: Vee's chosen step (ch25), then Randi's irreversible one (ch26). The first satisfies the volume's question; the second turns the series question (what Randi and Pace planned before Vee knew either of them, and how far Randi will go).
 
+**Felt close (as drafted, 2026-12-24):** warm, not sinister. Pace and Randi are playful and fond, Vee in the bed between them in fantasy; Randi's forgery lands as love — Vee's *"I'm keeping this forever"*, Randi's silent laugh and *"Oh, honey"* (`nachtmusik.md:159–161`) — then the erasure, and the kept picture. The irreversible step reads as longing; the menace is only what the reader knows.
+
 ---
 
 ## Volume 2 — *A Warm Reception* ({{Lesson}} → {{Nothing Underneath}}, ch27–54)
@@ -103,7 +105,7 @@ Decided 2026-12-17 (author): A is the main plot (Vee's), C the plan strand. The 
 - **Antagonist:** Pace's silence, with his fear under it ("He had hurt her because he was afraid of how much she could hurt him," {{The Usual}}; Daphne), and her own pride.
 - **Spine:** {{Lesson}} (jealousy; wanting a claim in public) → the pool in {{Not in Your Bed}} → {{Kernel}} ("He hasn't said it?") → {{Cropped}} (the crackers speech) → {{Under the Rug}} → {{Believe Me}} ("Words are cheap. Believe what I do."; the walkout) → {{My Friend Randi}} ("I'd rather have him") → {{Nothing Underneath}} (she stops his "Vee, I l—").
 - **Climax:** {{Nothing Underneath}} (ch54).
-- **Outcome in Vol 2: resolved.** She answers it herself: him, without the name. Bleak, and her own choice.
+- **Outcome in Vol 2: resolved.** She answers it herself: him, without the name. Her own choice, and it lands as a happy-for-now: she stops his *"Vee, I l—"* (`nothing-underneath.md:65`) because the body says it better. The close is comic and triumphant: the coat, the pancakes, *"I missed you so much"* (`:129`), Cassie's *"Hmm"* (`:135`), too happy to explain (2026-12-24; was "Bleak").
 
 ### Plan strand (C) — the game becomes real
 
@@ -176,9 +178,9 @@ Decided 2026-12-17 (author). Planned and unwritten: {{Quiver}}, {{Safely Held}},
 *Can Vee accept that she has sexual feelings for Randi?* **Seam moved (author 2026-12-23):** the volume now closes on {{Held Loosely}}, which answers it in her body and closes on the delayed correction, *"For her boyfriend."* (author 2026-12-24); {{Grace}} opens Volume Four, and its turn from the unseen thing to "You" begins Volume Four's lie. *Earlier plan:* Answer this volume: she realizes it at {{Grace}} (the curtain of hair) and turns from it to "You", so the realization comes and the answer is no, by her own choice, at a cost. Getting to the realization is the volume's main tension (author 2026-12-21).
 
 - **Spine:** {{Missed a Spot}} ("gross," "wrong": the judgment she was raised with, turned on herself) → {{Covering}} (the neck) → {{A Clean Plate}} ("I do") → {{The Reach}} → {{On Her Floor}} → {{Boyfriend}} ("I'm not gay"; she lies to Pace) → {{Coming Due}} (the first dodge) → {{Some of Mine}} ("Is this what you want?") → {{Gesso}} (her first feminine taste, wondered at) → {{Quiver}} (the second dodge; a light first try with Meg) → {{Held Loosely}} (she holds the line; the hollowness) → {{Grace}}.
-- **Climax:** {{Grace}}, the watched act: "What are you thinking about?" — a dark curtain of hair, a mouth coming up to her slow; she turns from it to "You" (`grace.md:251–253`), and says yes to the Telling. The denial becomes a promise she will have to keep.
-- **Coda (planned):** after the weekend with Pace, Vee feels guilty for thinking about Randi, the key in her hand.
+- **Climax:** {{Held Loosely}} (seam moved, author 2026-12-23): she holds Randi's gift up over her sweater for one second, and the second kiss does not come; the hollow at the mirror, and the delayed correction, *"For her boyfriend."* {{Grace}}'s watched act (the curtain of hair, the turn to "You", `grace.md:251–253`) now opens Volume Four.
 - **Outcome in Vol 3: resolved** — no, not yet; her choice. Hands Volume Four its plot (saving the friendship).
+- **Felt close (as drafted, 2026-12-24):** yearning inside happiness. Comedy (Keith; *"Whoomp. There it is,"* `held-loosely.md:413`) and real joy (*"She was happy,"* `:409`) carry the ache: the second kiss withheld, the red left on her mouth, *"Then I'll save it for the right person"* (`:319`). The irony is a slow burn the reader sees before she does, closing on *"For her boyfriend."*
 
 ### Plan strand (C) — the plan turns on its makers
 
@@ -218,7 +220,7 @@ Cassie ({{Unpacking}}, {{Some of Mine}}, the game); the floor friends ({{Across}
 - **A (working):** Vee trying to save her friendship with Randi. **Body strand:** tasting herself fully — the whiskey-and-wine chapter; the full self-taste near the end, which sets up peaches in Volume Five.
 - **C (working):** Randi learns Vee has a key to Pace's house → the grains, which put Vee's self-doubt close to the threesome and turn the desire she thought she read in Randi into projection.
 - **The drawer, off-page** (the plan escaping Randi): moved to Randi's {{For You}} visit, after she learns of the key (author 2026-12-17).
-- **Opens on {{Grace}} (author 2026-12-23):** the key (Volume Four's C engine), the Telling (a promise she will have to keep), "house" not "home" and the unfinished "I need—" (raising the word, answered at the volume's close); the coda is a hook into the brunch.
+- **Opens on {{Grace}} (author 2026-12-23):** the key (Volume Four's C engine), the Telling (a promise she will have to keep), "house" not "home" and the unfinished "I need—" (raising the word, answered at the volume's close); the coda is a hook into the brunch (planned: after the weekend with Pace, Vee feels guilty for thinking about Randi, the key in her hand; moved from Volume Three, 2026-12-24).
 - **Opening run (author 2026-12-17; debrief merged into {{Known}} 2026-12-24):** {{Grace}} (Fri Feb 26 – Mon Mar 1) → {{Known}} (opens with Vee telling Randi about the key; Randi's overnight on probation has been seen, menace building toward {{Randi — Social Price #2}}) (Tue Mar 2: Randi drunk, disgusted with her father; Vee's *"I know"* — MIRA used in a kindness; temporarily closer) → {{For You}} (the taking) → {{Claim}} (Grain #1) → {{Postcard}} (Randi's photo answers the key and Vee pulling away, which Randi has felt).
 - **MIRA resolved here** (moved from Volume Three's open list): kindness, never leverage.
 - **Close:** *"Vee, I love you"* (moved from {{Grace}}, author 2026-12-17): it makes Vee feel safe enough to ask him into the threesome in Volume Five.

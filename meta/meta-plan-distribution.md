@@ -71,7 +71,7 @@ below against those. Companions: `meta-plan-free-sample.md` (discovery funnel),
   to manipulation/dubcon (see §4 packaging note). Certify accurately via D2D's ECS;
   conservative covers + PG-13 descriptions everywhere, regardless of interior heat.
 - **Retailers:** Kobo friendliest/clearest; Apple viable but vaguer; B&N effectively
-  closed to erotica (2017 purge); library channels exclude erotica.
+  closed to erotica (2017 purge; tightened Aug 2024, see §3a); library channels exclude erotica.
 - **AI-cover disclosure is LIVE again (corrected 2026-09-18).** The earlier claim
   here — that disclosure was moot because the cover is human-made — is **void**:
   the Blender build is unfinished and the asset currently shipping
@@ -80,6 +80,69 @@ below against those. Companions: `meta-plan-free-sample.md` (discovery funnel),
   aggregators ask about AI-generated content at publish time, so this must be
   answered accurately — or the human cover must land first. Fine for a
   test-reader copy, which is not a retail listing; **a wide-release gate.**
+
+## 3a. Ads and categories — explicit romance vs. erotica (research, 2026-12-24)
+
+Recorded while workshopping a happy ending (MFF, why-choose), which would retire the
+never-romance ruling (`meta-blurb.md`). Research only; no shelf decision. Most
+official pages are undated; [A] marks author-community reports, not policy.
+
+- **Ad access follows category and packaging, not interior heat.** An erotica
+  category bars Amazon Ads ("Erotica or books containing pornography" is
+  unacceptable), Kindle Deals and Prime Reading, and, by author report [A],
+  Meta ads. Explicit romance in Romance categories can advertise if the cover,
+  title and copy are clean.
+- **KDP's adult flag** ("Sexually Explicit Images or Title") keys on images and
+  title/subtitle, not text. Yes → excluded from general search. KDP can set it
+  itself, irreversibly, and can re-categorize at will. No published trigger list;
+  reported triggers [A]: cover, title/description/keyword words, "content warning"
+  in the description (authors write "content notes"), "reverse harem" in title or
+  blurb (why the genre renamed itself "why choose").
+- **Kindle has a Polyamory Romance category**; no why-choose/ménage category (those
+  go in subtitle and keywords). Three categories per format since 2023.
+- **Amazon Ads moderation** reviews book content, cover and ad text. Cover must pass
+  a PG-13 test: no undressing, lingerie, provocative embraces, beds or showers.
+  Ad copy may not use "provocative terms related to specific sexual practices,
+  including acronyms (e.g., BDSM, Alpha, MMF, Harem)." Polyamory/ménage/why-choose
+  are not named; untested. Rejections are inconsistent and often reversed on
+  appeal [A].
+- **Meta:** written policy allows suggestive imagery and language behind 18+
+  targeting; no nudity, no "discussing sexual practices" in text. Automated review
+  is reported stricter than the text [A].
+- **Google Ads:** books may promote without sexualized language; naming
+  "threesome" makes an ad restricted (Search only). **TikTok ads:** no suggestive
+  text or imagery at all, landing page included; organic BookTok is not ads.
+- **Promo newsletters:** BookBub (Erotic Romance Featured Deals; BookBub Ads with
+  explicit creative must target erotic/dark romance readers), Freebooksy/Bargain
+  Booksy (Erotic Romance) and Fussy Librarian (explicit rating) accept explicit
+  romance. ENT refuses erotica and "controversial subject matter"; Robin Reads'
+  featured slot refuses steamy titles.
+- **Wide:** D2D's Erotica subject code or erotic flag blocks OverDrive, Hoopla,
+  cloudLibrary, BorrowBox and Bookshop.org; ECS declares prohibited themes (incest
+  incl. step, bestiality, rape for titillation, age play, dub-con). Whether a
+  mature-audience romance must self-certify is unstated. Kobo requires the Erotica
+  category when erotica is the "main focus." Google Play: mark mature, clean
+  metadata. B&N has hidden explicit titles by default since Aug 2024; D2D/Smashwords
+  dropped age-play/dub-con erotica Sept 2024.
+- **Card networks:** the 2025 crackdown hit games and creator platforms (Steam,
+  itch.io, Fansly); as of Aug 2026 no ebook retailer had been hit [A, ALLi].
+- **Line between the shelves:** no retailer publishes a test. Community test [A]:
+  romance if the relationship and its happy ending drive the plot, however explicit;
+  erotica if the sex drives it. Packaging decides treatment; deliberate
+  miscategorization risks the account everywhere.
+- **Against this book (as of 2026-12-24):** the Vol 1 cover (brass triangle, hand
+  plane, pendant, sleep mask on folded velvet) passes the PG-13 cover test. The
+  jacket tagline "*Literary erotica…*" (`meta-blurb.md`, every volume) would undo a
+  romance shelf; the tagline was driven by the no-HEA ending and can change with it.
+  Keep "BDSM", "threesome" and trope acronyms out of ad copy.
+
+Sources: KDP help G201097560, G200672390, G200652170; Amazon Ads book moderation
+guide (advertising.amazon.com/library/guides/book-ad-moderation-and-approval);
+Meta ad standards (adult nudity; sexual solicitation); Google Ads policy 6023699;
+TikTok ads adult-content policy; bookbub.com/partners/policies/bookbub-ads;
+draft2digital.com/content-guidelines (updated 2025-10-27) and /faq; kobo.com/contentpolicy;
+ALLi, selfpublishingadvice.org/erotica-authors (updated Aug 2026); Jane Friedman on
+B&N (2024-08-28).
 
 ## 4. Audience & positioning
 
@@ -210,7 +273,8 @@ below against those. Companions: `meta-plan-free-sample.md` (discovery funnel),
   (nothing to be caught out on).
 - **Discovery is slow-and-compounding, not a launch spike** — ads are largely closed
   (Meta/Amazon/Google and most promo newsletters exclude explicit). This suits a long
-  series: each volume grows the list that sells the next.
+  series: each volume grows the list that sells the next. *(2026-12-24: true of the
+  erotica shelf only; ads track category and packaging, not interior heat — see §3a.)*
 
 ### ARC round — NetGalley via Victory Editing co-op (recorded 2026-10-26)
 
