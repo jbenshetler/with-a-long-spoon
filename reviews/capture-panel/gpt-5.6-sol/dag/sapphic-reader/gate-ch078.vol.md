@@ -1,0 +1,12 @@
+*capture-dag-v3-grounded · volume ch078 · gpt-5.6-sol · sapphic-reader · prompt-sha efc776a68c61 · prose-sha b9d09c688f85 · dated · memory grounded: facts ck-ch070@consensus (audited, 11 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch071..ch077 · history ch001..ch077 · ledger as of ch070 e8806c748fe7 · layout chat · progress-v1 · next jacket volume 4 · 2026-12-24*
+
+VOLUME REACTION — This volume delivered the jacket’s central promise almost cruelly well: every tenderness tightened. Vee got the public word *boyfriend*, a place in Pace’s wider life, and more confidence in her appetites than she has ever possessed. At the same time, her hunger for Randi became impossible to dismiss as friendship. The best material held both truths together—Vee glowing over Pace while carrying Randi’s white fibers on her chest, or lying in his flannel with Randi’s lipstick on her mouth and lingerie under her hand. Her desire is genuinely additive. The tragedy is that only she lacks the map.
+
+The stretch from the mixer through Valentine’s Day carried me hardest. Vee’s panicked confession, the missed kisses, Cassie’s clean “Is this what you want?”, Randi’s Standards hearing, the gesso fantasy, and Pace finally confronting the forged messages all kept changing what every touch meant. Randi and Pace crying together and admitting the arrangement now costs them was the emotional turn I needed.
+
+The middle’s repeated sex reports and restaurant rituals occasionally threatened to loop—Vee tells Randi everything, becomes aroused, escapes to masturbate, then explains it through Pace—but the repetitions accumulated rather than merely stalled. Each return removed another excuse until Randi’s mouth between Vee’s thighs became the fantasy that completed her.
+
+The ending is gorgeous and maddening. Randi finally holds Vee loosely enough for Vee to feel herself reaching back, but she does so with knowledge Pace disclosed behind Vee’s back. Volume Three ends exactly where my patience with concealment ends. The next jacket’s line that Vee “doesn’t know there are three” worries me because I cannot tolerate another whole book of cultivated desire before disclosure. But I am absolutely opening it: the wanting is settled, the relationships are real, and now I need the reckoning. If Book Four treats Vee’s eventual yes as absolution instead of making Pace and Randi answer for the design, I will be furious.
+
+ENDING: 10 — exquisite hollow, immediate need for truth
+VOLUME: 9 — emotionally compulsive, erotically specific, ethically enraging

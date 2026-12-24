@@ -191,12 +191,18 @@ def next_jacket(n: int) -> tuple[int, str]:
 def vol_ask(n: int) -> str:
     vol = checkpoint_bundle.volume_scenes.volume_of(slugs()[n - 1])
     nxt, packet = next_jacket(n)
+    vs = [i + 1 for i, x in enumerate(slugs())
+          if checkpoint_bundle.volume_scenes.volume_of(x) == vol]
+    first = vs[0]
+    span = (f"Volume {_VOLUME_WORDS.get(vol, vol).title()} ran from chapter {first}, "
+            f"{checkpoint_bundle.display_title(slugs()[first - 1])}, to chapter {vs[-1]}; "
+            "judge only those chapters as this volume. ")
     parts = []
     if packet:
         parts.append(f"===== THE NEXT VOLUME'S JACKET =====\n\n{packet}\n")
     parts.append(
-        f"You have finished Volume {_VOLUME_WORDS.get(vol, vol).title()}. This is not a "
-        "chapter gate. Write a VOLUME REACTION of about 200-400 words: how this volume "
+        f"You have finished Volume {_VOLUME_WORDS.get(vol, vol).title()}. " + span
+        + "This is not a chapter gate. Write a VOLUME REACTION of about 200-400 words: how this volume "
         "landed against its jacket's promise, which stretch carried you and which sagged, "
         "and what does or doesn't pull you into the next volume"
         + (", given its jacket above" if packet else "") + ". Then these two lines, and "

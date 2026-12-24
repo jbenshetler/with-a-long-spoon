@@ -1,0 +1,14 @@
+*capture-dag-v3-grounded · volume ch078 · deepseek-v4.1-flash-1214 · sapphic-reader · prompt-sha efc776a68c61 · prose-sha b9d09c688f85 · dated · memory grounded: facts ck-ch070@consensus (audited, 11 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch071..ch077 · history ch001..ch077 · ledger as of ch070 5638afcec05e · layout chat · progress-v1 · next jacket volume 4 · 2026-12-24*
+
+## VOLUME REACTION
+
+Book Three promised me the thing I've been howling for since chapter one: the mask coming off the woman, and the girl getting warm enough and then brave enough to stop being a guest. It half delivered, which is more than most of this shelf does, and the half it delivered was better than I'd hoped and the half it didn't is the half nobody can write.
+
+It delivered the flame: the waxing chapter, gesso and the cherry, the tray with one red rose, *Pace's girlfriend* said out loud for the pleasure of her own voice, the keyhole shirt bought herself. It delivered something bigger than that. Chapter seventy-three — *Inversion* — is the best chapter in the series, and I sat up for it. The trial in the chair Randi built, tried by the sentence she wrote and declined to soften, the dead bylaw waiting in a drawer, *I don't dispute any of it*, the lipstick dropped and left on the carpet, *she went back in without it.* And then two chapters later she gave me her whole childhood's worth of disguise in a folded napkin: the berry pressed off, the bare mouth nobody has ever been allowed to see. *Pillows* afterwards wrecked me, the way it turned the midnight texts into evidence and then let a man who has never once said the word hand her her own birthday as a key.
+
+It sagged exactly where the jacket told me it would: the interiority loops. A few chapters of a woman thinking about the same question while doing arithmetic on the same want, and I did the thing I do — skimmed for dialogue and sex. Also, three chapters running, the same beat: question asked flat, answer too fast, question folded. The book has been slow-blinking that button for a while.
+
+Book Four's jacket is promising one more round of *Vee doesn't know there are three games*. I have now been a step ahead of her for four hundred pages, and the getting there is more interesting than the staying. But the ending of this volume put a hollow in a girl and a red mouth on her and one flat sentence shutting the drawer — *for her boyfriend* — and I want to see the drawer come open.
+
+ENDING: 8 — *it didn't come* was exactly the right last note, and the flat shut of *for her boyfriend* gives the volume a direction, but it's a held breath rather than a turn.
+VOLUME: 9 — the strongest of the three, and the trial and the bare mouth are the best things this series has done. It loses a mark for a sag of chat in the middle and for a beat it has now run three times.

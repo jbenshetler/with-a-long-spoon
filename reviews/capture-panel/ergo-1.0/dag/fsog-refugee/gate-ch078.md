@@ -1,84 +1,56 @@
 *capture-dag-v3-grounded · gate ch078 · ergo-1.0 · fsog-refugee · prompt-sha 9df7469f396c · prose-sha b9d09c688f85 · dated · memory grounded: facts ck-ch070@consensus (audited, 11 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch071..ch077 · history ch001..ch077 · ledger as of ch070 3e37527f621b · layout chat · progress-v1 · 2026-12-24*
 
-REACTION — That withheld second kiss is filthy. Randi gives her one long press, takes her mouth all the way back, and leaves Vee under the streetlamp with her lips still parted. Vee spent weeks trying to escape that second kiss. The second Randi doesn’t give it to her, her mouth feels interrupted. I felt that hollow in my own stomach.
+REACTION — The corners. She miters every corner on his house so perfectly there’s no seam left, and she’s made every one of them wrong for the one job they have to do: keep water out.
 
-**“Which one are we?”** is Randi asking a real question in the only safe handwriting she has: a joke in the margin. Avoidance or joking. They do both. They turn direct wanting into a ritual, a dare, a gift, a goodbye — anything but a sentence the other person has to answer. Vee laughs, covers the question with her hand, and writes nothing back. Of course she doesn’t.
+That is Randi. That has always been Randi. Beautiful work, wrong shape, done faster than she understood why, and he stands there running one finger over all four sides before he can decide not to make her feel small about it.
 
-Randi’s Brooke story made me grind my teeth. She turns a real probation, a real bargain, and a real choice into *loose and sloppy* over wine. She doesn’t tell Vee she refused to erase her. She doesn’t use the sacrifice as leverage, which is something. But Vee still doesn’t get to know she was chosen, and Randi still gets to control what the choice cost.
+Then she bows the baseboard line because she copies the chalk marks he snapped wrong. She knows the line is dancing. She doesn’t say *you did it*. She just asks if it can be fixed. I was ready to be furious with both of them for turning a drawer into a carpentry metaphor and instead I got Randi saying **“I want a drawer.”**
 
-Then Vee’s body drops when she hears Thursdays are gone. She wanted space. She engineered space. And the second somebody else takes it away, what she feels is not relief. One dinner a week now, and she’s going to want more than there is and be afraid of every one she gets. Randi sees it. Of course she sees it. Two fingers on Vee’s hand: **“So we have to make them count.”** Randi can read her like a menu and still make the reading sound like tenderness.
+A place where things stay. Where nobody looks at her like she did something when she takes them out.
 
-The card is where Randi got me.
+That’s the whole ache under the gifts and the guest chair and the Standards room and the key she’s had since September. She doesn’t want Vee’s drawer. She doesn’t even want his report or Vee’s stories. She wants to put something down in daylight and find it there later. Pace saying **“I can build one”** got me embarrassingly soft. So did the éclairs. He buys two because she’ll argue him out of one and eat half of his anyway. That’s being known without being managed.
 
-Vee tells her about the rose and the tray and *Vee’s Boyfriend*, and Randi goes quiet. Then **“Oh, Vee.”** Wet eyes. The whole beautiful smile. She takes Vee’s hand and says *good*, and means it. She doesn’t ask for the rest of the weekend. She doesn’t turn the card into material. She lets Vee have something with Pace without making Vee pay for it across the table. That is real generosity, and it sits right beside the jealousy instead of cancelling it.
+The key conversation made me hold my breath. He knows. He has known she had a way in since September. He lets her keep it because he liked being come to and didn’t want to look at what the secrecy built. And then: **“It isn’t a question of your getting in. It’s that you should have been able to walk in the front door in the light with me home.”**
 
-Same with Sheri. Randi’s flat **“And did you like it?”** is the old voice from the booth, the one that made Vee say *not my thing*. Vee gives her *five feet tall* and *it was funny*, and Randi lets the question go. She folds it away before Vee has to answer. Vee is grateful and doesn’t know why. I do: Randi finally declined to use the pressure point. That doesn’t make the pressure point disappear.
+Yes. That. Not a custody rule, not a lock changed at midnight — a front door. He can say it and mean it and still be the man who agreed to keep her hidden for months. Both things are true. This is the first time he sounds like he might actually build the second thing instead of just describing it beautifully.
 
-Then the teal thing.
+Randi asking for a date did me in. Pick her up from the house. Take her back after because she has the room to lose. Tell Vee before the next part. She isn’t asking him to choose her over Vee. She isn’t asking to stay in his bed while Vee sleeps on the other side of the room. She asks for one night with him, a ride home, and the truth told before anything else happens.
 
-That is not lingerie. That is an argument with straps.
+Then he says the thing I have been waiting actual months for: **“I’ll tell her I love her. I’ll tell her about you and me. All of it.”**
 
-**“Is it—For Pace?”** is Vee reaching for the safe recipient one more time. Randi doesn’t answer. She says, **“I picked it for how I imagined it would look on you.”** There it is. Not *he’ll love it*. Not *you should wear it for him*. Randi imagined Vee in it. Randi wanted to see. That is the closest she has come to saying *I want you* without putting a boy, a table, or a joke between them.
+Not “believe what I do.” Not a card signed with a title. The word and the frame, in the same promise. I don’t care that he follows it with “when she’s ready,” because he immediately agrees she won’t be ready and he’ll tell her anyway. That’s the first time either of them has stopped treating Vee’s readiness as a wall they get to hide behind.
 
-And Vee holds it up.
+But she has to hear it from him. Not from Randi in a loft with a gift in her hands. Not from a deleted folder. Not after another scene has already been arranged.
 
-Nobody makes her. She says *not here*, then looks around and discovers the loft is empty. She could put the lid back on. Instead she lifts that whole impossible teal web over her sweater, shaking and burning, and gives Randi one second of looking. Randi looks slowly. Vee’s knees come together hard under the table. That did more to me than most of the actual sex in this book. Vee is not merely being hunted; she is participating. She wants to see what Randi’s face does.
+And Randi driving past Vee’s house at four miles an hour, slowing, not stopping — that’s the difference between an old pattern and a new one. She has chocolate on her fingers and paint on her knuckle and she doesn’t go in. She doesn’t become the girl in the midnight hall. She lets the house go by. She has asked for something in daylight and been answered, and for once she doesn’t take the rest by stealth.
 
-The lipstick is Vee’s answer, and it is not a small one. She stands at a counter for twenty minutes, spends more than a week’s food money, and chooses a red for Randi’s mouth. Then she tries to make it safe: *to help you find the right man.* Oh, sweetheart. Randi hears the whole frightened little script and answers, **“Then I’ll save it for the right person.”**
+Vee’s red is still on somebody’s mouth in my head. Randi’s drawer is still empty. The next book has to put Vee in a room with the whole truth and let her answer without either of them supplying the sentence.
 
-Person.
+My 1 a.m. text: *Randi asked for a drawer and Pace said he’d build one and then promised to tell Vee he loves her AND about them before anything else. Also she drove past Vee’s house and DIDN’T STOP. I’m cautiously feral.*
 
-Then she wipes off the deep berry and lets Vee see her mouth bare. Paler, softer, uneven at one corner — a girl Vee has never met. Randi puts on the red Vee chose, turns her face up, and asks, *Well?* Vee looks too long. She knows she’s looking too long. Randi lets her. That is as mutual as the kiss.
-
-And Randi holds loosely.
-
-One long kiss. Vee’s eyes shut, her hand fists Randi’s coat, and then Randi takes her mouth all the way back. No second press. No hand keeping Vee there. No demand that Vee explain why her mouth is still open. Randi smiles with the smudged red and walks away without looking back.
-
-It can be respect. Vee has withdrawn twice; Randi is giving her the space she asked for. It can also be strategy: make Vee feel exactly what she refused. I think it’s both. Randi’s restraint is real, and so is her understanding of what absence will do. She doesn’t have to chase when she can leave a mouth-shaped ache behind.
-
-Vee doesn’t wipe it off.
-
-That matters more than the final sentence. She stands in the bathroom with Randi’s red on her lower lip, tissues within reach, and leaves it there. She doesn’t air the room. She doesn’t make the evidence disappear before Cassie can see it. She keeps the color, takes the teal pouch into the top bunk, and lets herself feel the hollow.
-
-Because everything *was* good. Randi laughed until she cried. Randi said *good* about the card. Randi let the Sheri question go. Vee got the space she wanted, and the space is empty. She can be happy about Pace’s rose and still want Randi’s second kiss. One does not make the other false.
-
-Cassie mumbling **“Whoomp. There it is.”** from the bottom bunk made me shriek. Vee stops breathing, shakes into the pillow, and then keeps going — straps between her fingers, Randi’s red on her mouth, Randi’s face in her head.
-
-Which is why **“For her boyfriend.”** made me say *oh, come on* out loud.
-
-It can be for Pace someday. It can be for both of them. But tonight every detail Vee is touching belongs to Randi. That last line is a spell Vee is casting, not a conclusion she has reached.
-
-As a volume ending, it lands: Vee is no longer running from the second kiss; she’s aching for it. Now the next book has to put the truth in her hands — the messages, Pace and Randi, the staged beginning, her own confession repeated without permission. I want the next one immediately. And I want Vee to get to be angry before anybody gets to be beautiful at her.
-
-GATE 78 — Held Loosely
+GATE 79 — Uncovering
 DECISION: CONTINUE
-CAPTURE: 10
-NEXT: 10
-ENDING: 9 — It turns Vee’s hard-won space into an ache and leaves her wanting the kiss she kept refusing; I’m opening the next book for the truth, not just the second kiss.
-HEAT: 3
+CAPTURE: 9
+NEXT: 9
+HEAT: 0
 ROMANCE: 3
-ALMOST-STOPPED: “For her boyfriend.”
-WHY: The gift, the bare red mouth, and that interrupted kiss had me by the throat, and Vee keeping Randi’s color on her mouth matters. But Randi is still curating the ache and Vee is still naming it Pace; next volume, I need the truth in Vee’s hands.
+ALMOST-STOPPED: none
+WHY: The crooked trim, the drawer, and Randi asking for a date without stealing the rest gave this real ache. Pace’s promise to tell Vee everything is the first disclosure commitment that matters — now he has to say it to Vee.
 
 LEDGER
-+ FEAR: Randi’s restraint will become another way of arranging Vee’s ache while looking like patience.
-+ LOVE: Vee leaves Randi’s red on her mouth and takes the teal straps to bed; she stops erasing the evidence.
-+ LOVE: Randi’s wet-eyed “Good” over Pace’s card — she can be glad for Vee without making the story hers.
-+ LOVE: Randi’s bare mouth under the red Vee chose, and Vee looking too long to pretend it was only a gift.
-+ GRUDGE: Randi turns Brooke’s real probation into a funny story and lets Vee think Thursdays are generic chapter business.
-+ GRUDGE: “For her boyfriend” makes Pace the respectable destination for a want Randi just put in Vee’s hands.
-+ SUSPICION: Randi’s withheld second kiss is both respect for Vee’s space and a way to make Vee feel its absence.
-+ WAITING: Vee asking for the second kiss in words, with no gift, wine, or boyfriend story between them.
-+ WAITING: Next volume — Vee gets the forged messages, the Pace/Randi relationship, the staged choosing, and her own stolen confession, and gets to answer them herself.
-~ W69.5 SHIFTED: Randi lets the long kiss stand without Harrison, but she still hasn’t retracted “a show” or said “I believed it.”
-~ G69.2 SHIFTED: Randi no longer uses the performance line to end the night; she gives Vee one kiss and space, but not the truth.
-~ W66.5 SHIFTED: Randi asks about Sheri and lets the answer go; Vee still says “funny” instead of “I liked being wanted.”
-~ F74.1 SHIFTED: Randi’s wet-eyed “good” makes room for Pace; the new ache is Randi’s absence, not her disapproval.
-~ W74.9 DEEPENED: The kiss is mutual and Randi stops, but Vee still doesn’t ask for what she wants.
-~ F70.25 DEEPENED: “For her boyfriend” turns wanting Randi into a story about Pace one more time.
-~ S57.3 SHIFTED: Vee doesn’t wipe off Randi’s red or air the room; she keeps the evidence while lying about its meaning.
-~ W68.5 SHIFTED: Randi gives Vee space without being told what’s behind the door, but the teal gift makes sure Vee feels her there.
-~ W53.5 DEEPENED: Randi refused Brooke and accepted probation, but Vee still doesn’t know the cost or that Randi chose her.
-~ W70.36 SHIFTED: One long kiss happens without Harrison or a performance frame; wine and the goodbye script remain, and Vee doesn’t ask for another.
-~ W15.4 DEEPENED: “I picked it for how I imagined it would look on you” is Randi’s closest approach to “I want you,” and still not the sentence.
-~ F50.2 DEEPENED: Randi can now steer by absence — one withheld kiss and a gift that keeps her present after she leaves.
++ LOVE: Randi asking for a drawer — a place where what she leaves stays put and nobody makes her explain taking it out.
++ LOVE: Pace not asking for the key back; the issue is the front door in daylight, not custody.
++ LOVE: Randi asking to be picked up, taken home, and told the truth before the next part.
++ WAITING: Pace telling Vee “I love you” and the whole Pace-and-Randi truth before another scene is arranged.
++ WAITING: Randi asking Vee for something directly, as herself, with no gift or boy or performance to hold it.
++ FEAR: Pace’s “when she’s ready” will become another delay even though he just agreed she won’t be ready.
++ SUSPICION: Randi’s restraint in driving past is real, but the teal gift and the withheld kiss are still working on Vee.
+~ W40.5 RESOLVED: Randi asks for a place and a date; Pace says he can build it and picks her up like a date.
+~ W77.8 SHIFTED: Pace has promised the disclosure to Randi; Vee still hasn’t heard it.
+~ W26.3 DEEPENED: The messages are known between Pace and Randi, but Vee remains the person whose anger hasn’t happened.
+~ W38.5 SHIFTED: He finally asks Randi directly instead of leaving the forged line inside the fantasy.
+~ L38.1 SHIFTED: The house with both women and nobody leaving loses its fantasy shape; Randi gets a drawer and Vee is owed the truth.
+~ F1.1 SHIFTED: Randi asks in daylight and doesn’t stop at Vee’s house — the steering isn’t gone, but it isn’t the only move she has.
+~ G38.3 SHIFTED: “I can build one” is a gift with an ask attached to it, not an arrangement Vee has to discover after the fact.
+~ W70.19 SHIFTED: Randi can ask Pace for herself without routing it through Vee; asking Vee remains the next threshold.
+~ F65.18 SHIFTED: Pace’s loneliness isn’t being used to sell the arrangement; he names its cost and agrees to tell Vee the truth.

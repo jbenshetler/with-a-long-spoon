@@ -1,161 +1,189 @@
 *capture-dag-v3-grounded · gate ch078 · gpt-5.6-sol · sapphic-reader · prompt-sha efc776a68c61 · prose-sha b9d09c688f85 · dated · memory grounded: facts ck-ch070@consensus (audited, 11 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch071..ch077 · history ch001..ch077 · ledger as of ch070 e8806c748fe7 · layout chat · progress-v1 · 2026-12-24*
 
-REACTION — Oh, Randi gives Vee exactly the space Vee has been trying to create, and Vee experiences it as a hollow.
+REACTION — Oh, Randi gives Vee exactly the space Vee has been trying to create, and Vee discovers the space is a hollow.
 
-One kiss. Soft, red, held long enough for Vee to stop breathing and grip Randi’s coat. Then Randi withdraws completely before the expected second press and walks away without looking back.
+One kiss. No second press.
 
-That is the most controlled thing Randi has ever done with Vee’s desire.
+That absence is the whole ending.
 
-She knows now. Pace told her Vee wanted the kiss and wanted her mouth lower. Randi no longer has to guess whether the softness Vee keeps refusing is wanted underneath the refusal. And instead of using that knowledge to complete the ritual anyway—as she did after brunch—she leaves the second kiss absent.
+Vee has spent two weeks trying to make their goodbye kisses smaller: turning her face, inventing illness, closing her mouth, stepping out of reach, initiating one firm friend-kiss before Randi can add the softness. She has treated the second press as the dangerous part, the point where friendship becomes something her body cannot explain away.
 
-Vee’s mouth stays open for it.
+So Randi finally removes it.
 
-The missing kiss follows her home more powerfully than another kiss could have. She has spent two weeks trying to make the kisses smaller, firmer, friendlier, less charged. Randi finally accepts the boundary and gives her only the one press. Vee gets exactly what she has been demanding and discovers it is not what she wants.
+She kisses Vee once, longer than usual, and then withdraws completely. No override. No “let me say goodbye right.” No trusting Vee’s hidden desire more than the limit Vee has been trying to establish. She steps back, says Happy Valentine’s, and walks away without looking back.
 
-That is both emotionally exquisite and a little calculated. Randi knows the architecture of their goodbye. She knows Vee’s body expects the second press. Withholding it lets Vee feel the wanting without Randi having to tell her anything or cross the visible limit. It is restraint, but it is not neutral restraint. Randi has left a carefully shaped absence.
+And Vee’s mouth stays open waiting.
 
-And Vee cannot call the hollow sex brain. Nothing sexual actually happens beyond the kiss they have exchanged for months. No tongue, no hand under clothing, no party, no alcohol, no Pace waiting elsewhere to absorb the heat. Randi simply stops sooner than Vee wants her to.
+That devastated me. The desire is no longer proven by what Vee does when Randi keeps touching her. It is proven by what remains after Randi stops. Randi leaves the choice entirely on Vee’s side of the distance, and Vee walks home feeling as though the only awake part of her is the mouth that did not receive enough.
 
-That is the problem in its cleanest form.
+“Held loosely” is such a beautiful and excruciating answer to “Safely Held.” Pace holds Vee’s whole weight until she can stop managing herself. Randi finally loosens her hold enough for Vee to feel whether she moves toward her on her own.
 
-The opening lecture names them perfectly: avoidance and joking as two compulsory ways of managing a dangerous relationship. Which one are they? Both. They avoid the truth through jokes, and joke their way into contact they would otherwise have to avoid. The question Randi writes in Vee’s margin is playful, but she is also asking the actual question of the volume: what kind of relationship are we?
+She does not move yet.
 
-Vee covers it with her hand and never answers.
+But she feels the empty place.
 
-Then Randi tells her about Standards, and I wanted to shake her. She tells enough truth to explain Thursdays but still removes the queer charge, the testimony about the mixer, Brooke’s demand that she renounce “the friend” and “the gentleman,” and the fact that she chose Vee over her position in the house.
+The lecture named them perfectly again: avoidance and joking, two obligatory relationships organized around dangerous intimacy. Randi and Vee have been doing both. They avoid the direct question through boyfriend, best friend, Pace stories, Harrison, “not my thing,” and “sex brain.” Then they use teasing as the sanctioned channel through which everything forbidden can still be said.
 
-She turns a formal punishment for loving Vee into a funny Brooke story.
+“Which one are we?” is almost unbearably direct for Randi. She writes it in Vee’s notes rather than speaking, makes it a joke, and leaves Vee to answer. Vee puts her hand over the question.
 
-That concealment is loving in the way Randi’s worst concealments are loving: she does not want Vee to feel guilty, frightened, responsible, or pressured to answer. She wants the choice she made to remain wholly hers. But she also denies Vee information about the danger surrounding their relationship. Vee cannot decide how publicly to move through the sorority’s world when she does not know the house has opened a file containing her visits, date, and kiss.
+She does not erase it.
 
-And Randi lies by omission about what “loose and sloppy” means. Vee laughs at *loose* because she hears ordinary sorority policing. She does not know the women in that room were punishing Randi because the kiss looked real.
+And then Randi gives her the Standards story, but not the truth.
 
-Still, “Not yours” landed hard. Randi tells Vee Thursday has been taken from them using the language of possession both women find increasingly charged. Vee’s body responds before thought: not relief but loss. She immediately understands that one dinner a week will not be enough, while also knowing she will fear every dinner she gets.
+She tells Vee about the folder, the handwritten tab, “loose and sloppy,” and mandatory Thursdays. She lets Vee understand that the sorority has punished her and that Thursday dinners have been taken. But she leaves out what the case was actually about: Pace, the nights away, Vee in her room, the mixer kiss, the witnesses, the probation, and Brooke’s offer to make it disappear if Randi publicly renounced “the friend” and “the gentleman.”
 
-That is the arithmetic Vee has been refusing to do. She does not want less Randi. She wants more Randi and less knowledge of why.
+Most importantly, she leaves out that she chose them.
 
-Randi sees the disappointment. “So we have to make them count” is almost a vow. The sorority can reduce the number of dinners, but Randi will increase their weight.
+Vee asks, “What did you do?” and Randi answers, “Everything. Nothing.” Another entirely true lie. She gives Vee the funny, survivable version in which Brooke is being absurdly controlling, not the version in which the house identified their relationship as queer, put Vee into a disciplinary record, and demanded that Randi stop being seen with her.
 
-Then the Sheri question returns, and this time Randi handles it differently.
+I understand why Randi cannot tell her. Saying, *I risked my home because I would give it up before I gave you up*, would expose the meaning of the relationship before Vee is ready to hear it.
 
-“Did you like it?”
+But Vee deserves to know that the missing Thursdays are not ordinary chapter business. She deserves to know she has already become evidence in a system willing to punish Randi for loving her.
 
-Vee still cannot say yes. She explains Sheri’s size, incompetence, and comedy as though enjoyment stops being queer when the woman leading is short and funny. But she does not say no this time. That matters. The denial is gone. She offers every fact around the answer and leaves its center empty.
+And Vee’s response proves the loss matters. She wanted space when it was hers to choose. The instant someone else takes a dinner away, the floor drops under her. One dinner a week is not relief. It is scarcity. She knows she will want more of every Tuesday precisely because there are fewer of them.
 
-And Randi lets it go.
+Randi sees that.
 
-That felt like love. She knows Vee enjoyed Sheri’s attention; she probably knows Vee’s embarrassment is the answer. But she takes the question down before Vee has to lie again. After the wax, the foot under the table, and the repeated insistence that she knows what Vee will enjoy, this is Randi finally refusing to carry Vee past the point where she can stand.
+“I know. Just Tuesdays now. So we have to make them count.”
 
-Then Vee gives her Pace’s card, and Randi says good with tears in her eyes.
+That line landed as promise and threat. Randi already knows Vee wants her from Pace’s disclosure. She can read the disappointment on Vee’s face. She now enters every remaining Tuesday with the full knowledge Vee believes she still lacks.
 
-I believe her. Randi is jealous, wounded, and terrified of being edged out, but she still wants Vee to receive the name and words she deserves. She does not make Pace’s declaration smaller to preserve herself. She blesses it.
+The Sheri question made that imbalance especially sharp. Randi asks again whether Vee liked being danced with by a woman. Vee gives her the old evasion—Sheri is tiny, clumsy, funny—and Randi does not press.
 
-That may be one of the purest acts of love Randi has managed: she holds Vee’s hand while hearing evidence that Pace’s relationship with Vee has become everything hers has not—public, named, verbally affirmed—and says, twice, that it is good.
+She takes the question out of the air and folds it away.
 
-But the card still stops short of love. Pace’s language is warmer, clearer, and more generous than ever, and *Vee’s Boyfriend* means the world to her. The unfinished declaration remains unfinished. This volume ends with the promised word still waiting.
+That is gentler than extracting the answer. It is also informed by knowledge Vee did not choose to give her. Randi already knows the answer is yes, knows Vee wanted Randi’s mouth on her, knows the panicked denial is fear rather than rejection. She can afford to wait now because Pace has removed her uncertainty.
 
-Then the teal box appears.
+Vee experiences that restraint as rescue. She is grateful almost to tears because Randi does not make her say what Randi already knows.
 
-Of course Randi bought lingerie. Of course she knew the color first. Teal is Vee’s swimming-pool color, deep water and sunlight, the place where Vee’s body once belonged only to herself. Randi has turned it into an erotic frame designed to reveal rather than cover every part of Vee she wants.
+That is loving, and compromised, and exactly where this whole book lives.
 
-And she says it plainly:
+Then Vee gives Randi the Valentine’s card, and Randi says, “Good.”
+
+Her eyes are wet, but she does not turn the tenderness into jealousy or ask for the sexual details. She blesses Pace’s public name and his words because she genuinely wants Vee to be loved well. “You deserve every word of it” is Randi at her best: no competition, no attempt to diminish what Vee has with him, only grief and gladness occupying the same face.
+
+And then the lingerie arrives.
+
+Of course Randi bought teal. The swimming-pool color, the color of Vee belonging to herself. Not Randi’s black, not Pace’s burgundy, not the green underwear from Vee’s first night. Teal: blue and green held together, vivid and deep.
+
+It is also the most Randi gift imaginable—ruinously expensive, exquisitely fitted, nearly absent, and so overdetermined that Vee can barely touch it without laughing.
+
+The bra frames rather than covers. The panties are open. Every strap exists to direct the eye toward Vee’s body while pretending to be clothing. Randi has bought Vee an object whose entire function is saying: there you are.
+
+Vee asks the essential question.
+
+“Is it for Pace?”
+
+Randi does not answer yes.
 
 “I picked it for how I imagined it would look on you.”
 
-That is the closest Randi has come to directing her desire at Vee without Pace, Harrison, friendship, or hypothetical men absorbing it. Vee asks whether the lingerie is for Pace. Randi refuses the offered cover. She does not say no, but she does not let Vee turn her gaze into his.
+That is the closest Randi has come to giving her desire directly to Vee in her own voice. Not Pace’s phone. Not a man in a story. Not Harrison. Not a threesome. Randi imagined Vee wearing it. Randi chose the color, the straps, the open places, and the exact size because she remembers Vee standing in her room in a bra.
 
-She chose it because she imagined Vee wearing it.
+The gift is for Randi’s gaze.
 
-Then she asks Vee to hold it up.
+And Randi asks Vee to hold it up.
 
-I was intensely turned on and uneasy. Randi is again using an expensive gift to create an erotic scene Vee has not anticipated, and Vee’s history of debt around Randi’s generosity is still active. “Open mine” overrides Vee’s attempt to establish reciprocity, and “Let me see it on you” turns the gift immediately into access.
+I was braced for another boundary push, but she waits. Vee says not here, looks around, sees the empty loft, looks back, and chooses to take the lingerie out again. Randi does not touch her or insist. She waits with no smile covering what she wants.
 
-But this time Randi waits.
+Vee holds it against herself for Randi.
 
-Vee says not here. Randi laughs, but does not press. Vee looks around, discovers the privacy, looks back, removes the lid herself, lifts the lingerie, and chooses to hold it against her body. Randi remains across the table and only looks.
-
-That sequence matters. The gift is loaded, extravagant, and absolutely an erotic proposition, but Vee takes the final action herself after seeing the room and the woman waiting. Randi does not touch, dress, adjust, or reinterpret her hesitation.
-
-And Vee wants the gaze. Her knees clamp together because being seen by Randi is the point. She has dressed to be looked at by this woman for months; now she holds up the explicit visual frame Randi selected and experiences the look passing through sweater and suede as touch.
+One second, over a sweater, and it is still one of the most naked things she has done. Her hands shake. Her knees press together. She looks at Randi looking at her and feels the look travel through every layer.
 
 “There.”
 
-Neither of them can say what happened, so they agree on the fact that it happened.
+Neither woman can say what has just occurred, so they share the smallest possible word for it.
 
-Then Vee’s gift nearly broke me.
+Then Vee gives Randi the lipstick, and I nearly stopped breathing.
 
-She spent more than a week’s food on lipstick for Randi. She stood at the counter testing colors on her own skin until she found the red that belonged on Randi’s mouth. That is courtship every bit as deliberate as the teal lingerie. Vee may call it a gift to help Randi find the right man, but her body chose something intimate, expensive, and made to be watched in use.
+Vee has spent more than a week’s food budget finding the exact red for Randi’s mouth. She has tested a dozen colors on her own wrist, studied undertones, and driven separately from the drugstore because some part of her knows the lingerie for Pace and the lipstick for Randi belong to different chambers of her desire.
 
-“It’s to help you find the right man” is Vee putting a man around her desire again, exactly as Randi has done all series. She cannot say, *I want to choose the color of your mouth.* So she invents a future male recipient.
+Then she panics and says it is to help Randi find the right man.
 
-Randi answers perfectly: “Then I’ll save it for the right person.”
+Of course she does.
 
-Not man. Person.
+But Randi answers, “Then I’ll save it for the right person.”
 
-And then she puts it on for Vee.
+Person.
 
-The removal of the berry lipstick felt almost more intimate than the new red. Vee has never seen Randi’s bare mouth. The polished face is briefly dismantled in front of her, and underneath is a softer, uneven mouth belonging to “a girl Vee had never met.” That is the woman Vee has been waiting to see since the beginning.
+She changes the noun and Vee does not consciously catch it.
 
-Then Randi uses Vee’s chosen color to build the mouth again.
+Then Randi removes the berry mouth Vee has known since October. She wipes it away print by print and lets Vee see her bare lips for the first time—the softer, uneven mouth of the unperformed girl beneath the face.
 
-Vee watches too long. Randi lets her.
+That felt almost more intimate than the lingerie. Randi does not merely accept the gift. She removes her established self in front of Vee and lets Vee’s chosen color replace it.
 
-The gifts are mutual declarations neither woman can translate. Randi gives Vee an erotic garment chosen for Randi’s gaze. Vee gives Randi an erotic mouth chosen by Vee’s hand. Each woman dresses the other’s body with desire while continuing to call the relationship friendship and point vaguely toward a man.
+The red goes onto Randi’s mouth with absolute confidence, but the choice belongs to Vee. Vee made this mouth. She selected how it would look before it kissed her.
 
-And the red transfers.
+And she stares.
 
-That destroyed me. Randi walks away, but the color Vee chose remains on Vee’s own mouth. She has effectively kissed herself through Randi: selected the red, watched Randi apply it, received it back softened at the edges. Vee stands before the mirror carrying visible evidence that her desire has returned to her.
+Randi lets her.
 
-She refuses to wipe it off.
+“It’s perfect” is about the lipstick, the mouth, the woman, and the whole impossible fit between them. They say it to each other across the box because neither can survive saying what is perfect directly.
 
-After all the windows opened, hands scrubbed, sheets aired, and bodily evidence erased before Cassie returned, Vee finally leaves the mark of female desire on her body. She turns off the light rather than remove it.
+Then Randi kisses Vee with the red Vee chose.
 
-That is a real turn even though she still cannot name it.
+That is the Valentine’s gift returning home. Vee gives Randi the color; Randi presses it onto Vee’s mouth; Vee carries the mark back to her mirror. Randi leaves her desire visibly on Vee, but this time Vee knows exactly where it came from.
 
-Then she climbs into bed in Pace’s flannel with Randi’s lingerie in her hand. Again the entire triangle assembles through objects: Pace around her body, Randi’s red on her mouth, Randi’s straps under her fingers, Pace’s rose on the desk. Vee is genuinely happy about both relationships at once. The desires coexist perfectly until language arrives.
+And Vee does not wipe it away.
 
-Cassie’s half-asleep “Whoomp, there it is” made me laugh so hard after all that pressure. Yes, Cassie. There it absolutely is. The sapphic desire is in the building, under the covers, wearing the boyfriend’s shirt and stroking the best friend’s crotchless teal lingerie.
+That mattered enormously after all the washing, airing out, buttoning up, and scrubbing her hands twice. She stands in bright bathroom light with evidence of a woman’s mouth on hers, sees the tissues, knows removal would take one second, and chooses to keep it.
 
-And then Vee completes the final lie:
+No Pace mediation. No male spectator. No joke. Randi’s red is on Vee’s lips, and Vee wants it there.
 
-“For her boyfriend.”
+The hollow that follows is finally emotional rather than merely sexual. Vee has orgasmed to Randi, imagined her mouth, become wet under her gaze, and wanted the second kiss. But here she recognizes what Randi’s absence does after an otherwise perfect evening.
 
-Oh, honey.
+Everything is “all right,” exactly as Vee claimed to want. Randi asked no hard question, did not demand more, blessed the boyfriend, gave her space, and walked away lightly.
 
-She knows Randi chose it for how she imagined it on Vee. She knows Randi asked to see it held against her. She knows the look made her wet, the lipstick remained on her mouth, and the deliberately missing second kiss hollowed her out. She cannot truly believe the gift’s erotic meaning belongs only to Pace.
+Vee feels emptied by getting what she asked for.
 
-But that sentence lets her keep all of it. She can wear Randi’s fantasy for Pace, just as she enacted Randi’s forged message for Pace. She can inhabit the triangle without confronting it.
+That is not sex brain. It is not hormones or alcohol or a body doing meaningless things. It is attachment. She misses the second kiss because the second kiss has become part of how Randi says *I am still here; this is ours; the meal is not quite over.*
 
-As a volume ending, this is both deeply satisfying and maddening. The emotional truth has become unmistakable. Vee wants Pace, wants the public name girlfriend, loves his care, and is delighted by his card. She also wants Randi’s gaze, mouth, gifts, missing kiss, and specific imagined body. The book never treats one desire as invalidating the other.
+Held loosely enough, Vee finally feels herself wanting to hold on.
 
-But the full factual truth still does not reach her.
+Then she goes to bed in Pace’s flannel with Randi’s lingerie in her hand and Randi’s red on her mouth.
 
-Pace and Randi privately repair their relationship, confess the phone violations, exchange Vee’s secret, and admit they both want her. Then they allow Vee to sit through another dinner without learning any of it. Randi gives her lingerie before disclosure. The volume promised every door opens at Vee’s choosing, but she is still choosing among doors whose shared hallway has been hidden from her.
+The triangle is physically complete again: boyfriend around her body, best friend against her lips and under her fingers. Vee permits herself happiness in both. That is the first genuinely hopeful thing in the ending. She does not need to make the rose less real to feel the hollow after Randi. She does not need to love Pace less to imagine wearing Randi’s gift.
 
-I am absolutely opening the next book, because the final image is almost cruelly effective: Vee in her boyfriend’s flannel, marked by Randi’s mouth, touching the lingerie Randi imagined on her, insisting it is for him.
+And Cassie, half asleep, says, “Whoomp. There it is.”
 
-There is no room left for the truth to hide except language.
+I laughed so hard. Of course Cassie gets the final outside word. She has been watching the answer arrive since the coffee shop. Even unconscious, she names the thing Vee keeps refusing to name.
+
+There it is.
+
+Vee’s final “For her boyfriend” is such a transparent lie now that it almost feels affectionate. Sure, honey. You are lying in your boyfriend’s shirt, wearing another woman’s lipstick, touching the crotchless teal lingerie that woman bought because she imagined it on you, remembering the sound she made while looking, and planning to wear it exclusively for the gentleman. Completely heterosexual administrative matter.
+
+But I am angry that the volume stops here.
+
+Pace and Randi now possess the entire map. They have privately confessed, repaired, disclosed Vee’s secret between them, and agreed they both want her. Randi comes to dinner armed with certainty Pace gave her and uses that certainty to wait, tease, gift, mark, and withdraw. Vee remains unaware of everything that would let her interpret the evening honestly.
+
+She does not know the midnight message was Randi’s. She does not know Pace knows. She does not know they spent Valentine’s night together in the bed she had just left. She does not know Pace told Randi what she confessed after the mixer. She does not know Randi intended to declare love. She does not know the Standards punishment was for choosing her. She does not know they chose her together before she ever entered the coffee shop.
+
+This chapter gives Vee a gorgeous, autonomous recognition of absence. I love that. Randi finally stops completing the second kiss, and Vee discovers the want herself. The gift is held up by Vee’s own hands. The lipstick remains because Vee chooses not to wipe it off.
+
+But the people who planned the year are still letting her discover desire while withholding history.
+
+So yes, I am absolutely continuing. I need Book Four immediately. The wanting is no longer in doubt. The romance is no longer in doubt. What remains is whether these two emotionally constipated, exquisitely attentive disasters can give Vee the truth before they mistake her eventual yes for absolution.
 
 GATE 78 — Held Loosely
 DECISION: CONTINUE
 CAPTURE: 10
 NEXT: 10
-ENDING: 9 — emotionally exact and fiercely compelling, but the full disclosure is deferred one volume longer than my patience wanted
 HEAT: 3
 ROMANCE: 3
-ALMOST-STOPPED: “I picked it,” she said, “for how I imagined it would look on you.”
-WHY: Randi finally respects the space Vee asks for, and the deliberately missing second kiss reveals Vee’s want more cleanly than another escalation could. The mutual gifts are unmistakable courtship—Randi imagines Vee in teal straps, Vee chooses Randi’s red mouth—and Vee ends happily holding both lovers while still routing Randi’s desire through her boyfriend.
+ALMOST-STOPPED: none
+WHY: Randi finally withdraws the second kiss and gives Vee enough space to discover the hollow its absence leaves, while their gifts become nearly explicit confessions: lingerie chosen for Randi’s gaze and lipstick chosen for Randi’s mouth. Vee keeps the red on her lips and carries the teal straps into Pace’s flannel, but the volume ends with her still denied the map both lovers now share.
 
 LEDGER
-+ WAITING: Vee wearing the teal lingerie—and whether she wears it first for Pace, Randi, herself, or the truth finally brings all three meanings into the same room.
-+ LOVE: Vee choosing Randi’s red, watching her remove the polished mouth underneath, and leaving the transferred color on her own lips instead of wiping it away.
-~ S77.2 CONFIRMED: Randi’s fastest-shipped purchase is teal lingerie chosen explicitly for how she imagined it on Vee; the gift is a direct erotic invitation, though truth still has not preceded it.
-~ W77.3 DEEPENED: The volume ends without Vee receiving the complete map; Pace and Randi have privately confessed everything while Randi gives Vee another intimate object whose full context remains concealed.
-~ F77.1 DEEPENED: Pace and Randi’s private repair allows them to approach Vee with renewed tenderness while she remains unaware that Pace disclosed her secret and Randi confessed both impersonations.
-~ F73.1 DEEPENED: Randi tells Vee about probation but edits out the queer charges, the mixer testimony, Brooke’s demand that she renounce both lovers, and her own choice of Vee over the house.
-~ F74.1 SHIFTED: Knowing Vee’s hidden desire, Randi no longer completes the kiss over Vee’s visible withdrawal; she gives one kiss, removes herself before the second, and lets Vee discover the want inside the absence.
-~ W63.1 DEEPENED: Randi now tells Vee she imagined the lingerie on her and looks without disguise when Vee holds it up, but still stops short of naming love or sexual desire directly.
-~ W69.3 DEEPENED: The private confrontation still does not happen; instead Randi withdraws the expected second kiss, and Vee carries its absence home as proof she wants what she has been refusing.
-~ F35.1 DEEPENED: “Best friend” now contains exchanged Valentine’s gifts, explicit lingerie selected for Randi’s gaze, lipstick chosen for Randi’s mouth, transferred red, and grief over an omitted kiss; only Vee’s final “for her boyfriend” keeps the name intact.
-~ F40.1 DEEPENED: Vee ends the volume genuinely happy in Pace’s flannel with his rose and card nearby, while wearing Randi’s red and touching Randi’s erotic gift; the separate futures already coexist in her body.
-~ G26.1 DEEPENED: The consequences of Randi’s impersonation continue shaping Vee’s sexuality and relationship with Pace, yet Vee finishes the volume without learning either message came from Randi.
++ GRUDGE: This volume ends after Pace and Randi privately exchange the whole emotional truth while Vee still does not know either lover’s relationship, the impersonations, or that her most private confession was disclosed.
++ WAITING: Book Four must begin the actual reckoning—Vee learning the complete history before her desire, the lingerie, or another engineered invitation becomes a yes to the triangle.
+~ S77.2 CONFIRMED: Randi’s fastest-shipped purchase is teal open lingerie selected specifically for how she imagined it on Vee; the gift is an erotic invitation in Randi’s own name, though still offered before disclosure.
+~ W77.3 DEEPENED: The final chapter does not put Vee in the room with the entire truth; instead Randi approaches her with knowledge Pace supplied while Vee remains unaware of the shared map.
+~ F73.1 DEEPENED: Randi tells Vee about the Standards punishment but conceals that it targeted Pace and Vee, that Brooke demanded public renunciation, and that Randi chose them over the house.
+~ W63.1 DEEPENED: Randi tells Vee she imagined the lingerie on her, lets her see the desire in the look, and marks her mouth with Vee’s chosen red—but still does not directly say she loves or wants her.
+~ W69.3 DEEPENED: Randi deliberately removes the expected second kiss, and Vee finally experiences its absence as a deep emotional hollow rather than merely thwarted heat.
+~ F69.2 SHIFTED: No male spectator can absorb the Valentine exchange: Randi chooses lingerie for her own imagined view, Vee chooses lipstick for Randi’s mouth, and Vee knowingly keeps the transferred red on her lips.
+~ F74.1 SHIFTED: Randi honors the limit Vee has been trying to create by withdrawing after one kiss; Vee’s longing emerges in the space left behind rather than through Randi overriding her.
+~ F35.1 SHIFTED: “Best friend” can no longer contain what Vee feels; when Randi gives her the safe friendship she claimed to want, Vee experiences the missing erotic tenderness as a hollow that ordinary happiness cannot fill.
+~ F40.1 DEEPENED: Vee lies happily in Pace’s flannel with his rose and card nearby while wearing Randi’s red and holding Randi’s lingerie; both loves coexist in her body even though she still assigns only one a romantic name.
+~ W54.3 DEEPENED: Pace’s Valentine card finally says he misses Vee and names himself her boyfriend, but love, December, Randi, and the forged messages remain unsaid.
+~ F3.1 DEEPENED: Randi now knows Vee’s desire through Pace’s unauthorized disclosure and uses that certainty to pace the gift and kiss, while Vee still cannot knowingly consent to the relationship surrounding these invitations.
