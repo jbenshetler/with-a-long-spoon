@@ -212,9 +212,9 @@ Vee pulled the ribbon. It came loose in one long slide. She lifted the lid, and 
 
 Teal.
 
-That was the first thing. The color of it, lying in the black: a deep, rich, glowing teal, somewhere between blue and green and the best of both, a color like the bottom of a swimming pool with the sun on it. Silk, and something sheer, and a great many fine straps.
+That was the first thing. The color of it, lying in the black: a deep, rich, glowing teal, somewhere between blue and green and the best of both, a color like the bottom of a swimming pool with the sun on it. Ultrasuede, and something sheer at the edges, and a great many fine straps.
 
-She touched it. It was so soft her fingertip slid.
+She touched it. The strap had a nap to it, soft, so soft her fingertip caught and then slid.
 
 She lifted it, a little, by one strap, and it came up out of the tissue and unfolded in the air, and she saw what it was.
 
@@ -272,9 +272,9 @@ One second. She couldn't breathe for it. Her face was burning and her hands were
 
 Randi didn't say anything. Randi looked.
 
-It was the way she had looked at her in her room. Slowly. All of it. And Vee felt the look go over her through the sweater and the silk, every strap of it, and something low in her went tight and hot and would not let go, and she brought her knees together hard under the table.
+It was the way she had looked at her in her room. Slowly. All of it. And Vee felt the look go over her through the sweater and the suede, every strap of it, and something low in her went tight and hot and would not let go, and she brought her knees together hard under the table.
 
-She put it down. She got it back into the tissue somehow, her fingers clumsy, and the lid on, and both hands flat on the lid.
+She put it down. She got it back into the little pouch that lay at the bottom of the box, somehow, her fingers clumsy, and the tissue over it, and the lid on, and both hands flat on the lid.
 
 "There," she said. She didn't know what she meant.
 
@@ -404,4 +404,16 @@ That was what she'd wanted.
 
 Vee looked at the red on her mouth in the mirror, and the mouth in the mirror stayed a little open, soft, the way it had been left under the streetlamp, and she put her fingers to it, and the hollow came up in her from somewhere very low and very deep, a long way under the good dinner and the laughing, a place that had never been empty before, after Randi.
 
-She turned off the light. She went to bed with it on.
+She turned off the light and went back out into the dark room, and changed into his flannel by feel, and took the pouch out of the box on her desk and up into the top bunk with her.
+
+She was happy. She lay there and let herself be, all the way: the best weekend of her life with her boyfriend, the rose on her desk, the card she could say by heart. And a gift from her best friend, Randi, that nobody else in the world would have thought to give her. Glamorous, and thoughtful, and so far over the top it made her laugh into the pillow.
+
+She slid her hand into the pouch, under the covers, and found it by feel. The straps first. The soft nap of them under her fingertips, so many of them, the same nap as the black heels Randi had pressed into her hands in January. She would look outrageous. She lay with her hand on it and thought about the loft, holding it up over her sweater for one second, and Randi across the table in that red, her lips a little apart, and the low sound she'd made—
+
+"Whoomp," Cassie said, from the bottom bunk, thick with sleep. "There it is."
+
+Vee stopped breathing. Below her Cassie turned over, and sighed, and was gone again. Vee pressed her face into the pillow and shook.
+
+When she could, she lay still. The nap of it under her fingers. Randi's red still on her mouth. And that was with a sweater on. It would be so much better when she wore nothing else.
+
+For her boyfriend.

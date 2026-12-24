@@ -83,7 +83,7 @@ The jacket / blurb page:
 # copy under "## Volume 4 blurb" in meta/meta-blurb.md). Replaced the pre-split copy
 # written when this content was Book Two.
 [volumes."4"]
-opening_slug = "cabin-debrief-brunch"
+opening_slug = "grace"
 packet = '''On the cover: the series line **WITH A LONG SPOON · BOOK FOUR**, the volume title **A PROPER SERVING**, and the author **Helen Rivers**. (No tagline on the front — it is the blurb page's closing beat.)
 
 The jacket / blurb page:

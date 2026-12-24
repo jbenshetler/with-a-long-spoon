@@ -22,6 +22,8 @@ Vee POV. The "Next week, then!" dinner from {{Quiver}}, Tue Feb 16 after class, 
 6. **The goodbye.** They get up. Vee looks at Randi's mouth too long. One kiss, soft, no second press; **"Happy Valentine's, gorgeous."**
 7. **Vee home, hollow,** Randi's red on her mouth, the box under her arm, her lips shaped for a second press that wasn't offered (in {{Quiver}} she refused it; here it doesn't come).
 
+**The volume close (author 2026-12-24):** the mirror keeps the hollow. Then the top bunk in Pace's flannel, happy (the best weekend of her life, the card, "a gift from her best friend, Randi"), her hand in the pouch on the napped teal ultrasuede straps (the nap of Randi's black heels). She remembers the loft wrong: Randi in the red, lips apart, a low sound (none of it happened; the red went on after). Cassie, asleep: "Whoomp. There it is." Then: "It would be so much better when she wore nothing else." / **"For her boyfriend."** The try-on is saved for a Volume Four chapter.
+
 **Downstream (open):** the teal set ends up in Pace's bed, worn by Vee for him; Randi's gift, on Vee, for Pace, and he knows who bought it. Pay off later (spring break or after); do not spend it here.
 
 **Superseded:** the cold open re-filing the {{On Her Floor}} kiss; the short rebuffed hug and Randi "struggling to stay bright" (2026-12-17).

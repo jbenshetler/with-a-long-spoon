@@ -167,13 +167,13 @@ The floor friends (Meg's "He hasn't said it?", Kayla's "boyfriend"); the food an
 
 ---
 
-## Volume 3 — *A Place at the Table* ({{Missed a Spot}} → {{Grace}}, ch55–75 drafted; 4 planned)
+## Volume 3 — *A Place at the Table* ({{Missed a Spot}} → {{Held Loosely}}; seam moved from after {{Grace}}, author 2026-12-23)
 
 Decided 2026-12-17 (author). Planned and unwritten: {{Quiver}}, {{Safely Held}}, {{Pillows}} (the reveal; moved before {{Held Loosely}} 2026-12-23), {{Held Loosely}}.
 
 ### Main plot (A) — the feelings for Randi
 
-*Can Vee accept that she has sexual feelings for Randi?* Answer this volume: she realizes it at {{Grace}} (the curtain of hair) and turns from it to "You", so the realization comes and the answer is no, by her own choice, at a cost. Getting to the realization is the volume's main tension (author 2026-12-21).
+*Can Vee accept that she has sexual feelings for Randi?* **Seam moved (author 2026-12-23):** the volume now closes on {{Held Loosely}}, which answers it in her body and closes on the delayed correction, *"For her boyfriend."* (author 2026-12-24); {{Grace}} opens Volume Four, and its turn from the unseen thing to "You" begins Volume Four's lie. *Earlier plan:* Answer this volume: she realizes it at {{Grace}} (the curtain of hair) and turns from it to "You", so the realization comes and the answer is no, by her own choice, at a cost. Getting to the realization is the volume's main tension (author 2026-12-21).
 
 - **Spine:** {{Missed a Spot}} ("gross," "wrong": the judgment she was raised with, turned on herself) → {{Covering}} (the neck) → {{A Clean Plate}} ("I do") → {{The Reach}} → {{On Her Floor}} → {{Boyfriend}} ("I'm not gay"; she lies to Pace) → {{Coming Due}} (the first dodge) → {{Some of Mine}} ("Is this what you want?") → {{Gesso}} (her first feminine taste, wondered at) → {{Quiver}} (the second dodge; a light first try with Meg) → {{Held Loosely}} (she holds the line; the hollowness) → {{Grace}}.
 - **Climax:** {{Grace}}, the watched act: "What are you thinking about?" — a dark curtain of hair, a mouth coming up to her slow; she turns from it to "You" (`grace.md:251–253`), and says yes to the Telling. The denial becomes a promise she will have to keep.
@@ -218,6 +218,7 @@ Cassie ({{Unpacking}}, {{Some of Mine}}, the game); the floor friends ({{Across}
 - **A (working):** Vee trying to save her friendship with Randi. **Body strand:** tasting herself fully — the whiskey-and-wine chapter; the full self-taste near the end, which sets up peaches in Volume Five.
 - **C (working):** Randi learns Vee has a key to Pace's house → the grains, which put Vee's self-doubt close to the threesome and turn the desire she thought she read in Randi into projection.
 - **The drawer, off-page** (the plan escaping Randi): moved to Randi's {{For You}} visit, after she learns of the key (author 2026-12-17).
+- **Opens on {{Grace}} (author 2026-12-23):** the key (Volume Four's C engine), the Telling (a promise she will have to keep), "house" not "home" and the unfinished "I need—" (raising the word, answered at the volume's close); the coda is a hook into the brunch.
 - **Opening run (author 2026-12-17):** {{Cabin Debrief Brunch}} — Vee tells Randi about the key (Randi learns of it) → {{Known}} (Tue Mar 2: Randi drunk, disgusted with her father; Vee's *"I know"* — MIRA used in a kindness; temporarily closer) → {{For You}} (the taking) → {{Claim}} (Grain #1) → {{Postcard}} (Randi's photo answers the key and Vee pulling away, which Randi has felt).
 - **MIRA resolved here** (moved from Volume Three's open list): kindness, never leverage.
 - **Close:** *"Vee, I love you"* (moved from {{Grace}}, author 2026-12-17): it makes Vee feel safe enough to ask him into the threesome in Volume Five.

@@ -86,7 +86,7 @@ title = "A Place at the Table"
 status = "decided"
 decided = "2026-11-18"
 first = "missed-a-spot"
-last = "grace"
+last = "held-loosely"
 summary = """Vee and Pace are back together on a reconciliation that never answered
 what she demanded in December, and the kiss Vee started with Randi will not stay
 a friend's kiss. It is a tender romance, run on the games between them: his
@@ -98,9 +98,10 @@ control, and her nerve that meets it and gives orders of its own."""
 # is something a host gives a person. Runner-up: "A Long Sitting" (spring carries
 # the painting thread — Gesso, Grain #1-3, Still Life, The Restoration — so
 # "sitting" doubles as a portrait sitting and she is being rendered; the risk is
-# "long" muddying the series title). The seam after Grace ends the volume at the
-# top of the bloom — the word said, the Randi hook left open under it (author
-# ruling 2026-11-18).
+# "long" muddying the series title). The seam now falls after Held Loosely (author
+# 2026-12-23; was after Grace, 2026-11-18): the volume closes at the table, on
+# the gifts and the red left on Vee's mouth, and Grace (the key, the unfinished
+# "I need—") opens Volume Four.
 
 [[volume]]
 tag = "spring-2"
@@ -109,7 +110,7 @@ season = "Spring, second book"
 title = "A Proper Serving"
 status = "decided"
 decided = "2026-10-09"
-first = "cabin-debrief-brunch"
+first = "grace"
 last = "vee-on-the-bench"
 summary = """Under a Hallmark romance that runs on BDSM, Vee lies to herself and to
 Pace about wanting Randi, holds back out of guilt at perverting their friendship,
