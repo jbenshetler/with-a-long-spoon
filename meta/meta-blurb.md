@@ -22,19 +22,19 @@ External reader-facing copy for *With a Long Spoon* — marketing and positionin
 
 ---
 
-## Volume 2 blurb (*A Warm Reception* · copy accepted 2026-10-20)
+## Volume 2 blurb (*A Warm Reception* · copy accepted 2026-12-24)
 
-*Written for the second fall book ({{Lesson}} through {{Nothing Underneath}}) after the 2026-10-09 split, from a full read of the volume and inside its arc summary (`meta-volumes.toml`). Pace's refusal to name it, Vee's new erotic life processed across Randi's brunch table, the game turning real at a cost. Tagline moved here from the retired spring alternate, which was written for this title. ~260 words before the comp line. **Closer replaced 2026-12-20 (author):** "They welcomed her warmly. A warm reception is also what you call walking into fire." gave way to "She wanted every bit of it. Wanting was never the problem." (from the 2026-12-18 closer set) after a head-to-head with the era-2 personas: wanting won every persona, dark-romance stayed warned off, and readers called the fire line a pun that explains its own title (`audits/jacket/vol2/panel-20261220-1653/FINDINGS.md`).*
+*Written for the reader who finished Book One; also printed on Book One's "the story continues" page. **Accepted 2026-12-24 (author)**: a hybrid of the 2026-10-20 copy (its heat-and-irony paragraph, "courtly and exact", and the quoted *you're just finally hungry out loud*, kept by the author against the no-quoting rule on panel evidence) on the cut and cost line of the seeded tournament's winner (`audits/jacket/vol2/20261224-1555/`, opus). 228 words. Buying panel `audits/jacket/vol2/panel-20261224-1632/`: hybrid over the old copy for every target (poly-romance 25% vs 4%, rom-grad-bicurious 58% vs 42%, fsog-refugee 60% vs 40%); dark-romance declined 88%. The cost beat uses only what the Do-not-spend list allows. The 2026-10-20 copy is in `meta-blurb-drafts.md`.*
 
 > He gives her everything but a word for what they are.
 >
-> Vivienne "Vee" Thorne has found the best thing in her life, and it has no name. Pace, a young mathematician, courtly and exact, sees her as no one ever has. In his house in the woods, the body she has always hidden becomes the thing he treasures, and every step further is hers. When she asks what she is to him out in the world, he tells her to believe what he does, and says nothing more.
+> Vee Thorne has found what she was starving for, and it has no name. Pace, a young mathematician, courtly and exact, sees her as no one ever has. In his house in the woods, the body she has always hidden becomes the thing he treasures, and every step further is hers. When she asks what she is to him in public, he tells her to believe what he does.
 >
-> She brings all of it to Randi: the new hungers, what her body does now, what she can't make sense of alone, and the silence where his word should be. Across a brunch table where nothing is too intimate to tell, Randi wants every detail, slowly, and hands Vee's greed back to her as a gift: *you're just finally hungry out loud.* The goodbye kisses last a little longer each time. Vee calls it friendship.
+> She brings it all to brunch with Randi: what her body does now, the silence where his word should be. Randi wants every detail and hands Vee's greed back to her as a gift: *you're just finally hungry out loud.* The goodbye kisses last longer each time. Vee calls it friendship.
 >
-> What Vee cannot see is that Randi and Pace are lovers, that they chose her together, and that everything she confides travels farther than she knows. What none of them counted on is how real it has become for all three, and what it has begun to cost.
+> What Vee cannot see is that Randi and Pace are lovers, that they chose her together, and that everything she confides travels farther than she knows. Randi wants her more than she meant to, more than the plan allows. The game has turned real for all three, and it has begun to cost the two who planned it.
 >
-> Warmer and more explicit than the book before it, *A Warm Reception* lets the reader, a step ahead of Vee from the first page, feel every degree of the heat come up.
+> Warmer and more explicit than the book before it, *A Warm Reception* lets the reader, a step ahead of Vee, feel every degree of the heat come up.
 >
 > She wanted every bit of it. Wanting was never the problem.
 >

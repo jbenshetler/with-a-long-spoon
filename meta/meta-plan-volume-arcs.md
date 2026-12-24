@@ -143,16 +143,18 @@ The floor friends (Meg's "He hasn't said it?", Kayla's "boyfriend"); the food an
 | S4 — Cassie | 32, 33, 36, 45 | 9 (36→45) |
 | S5 — Brooke | 28, 29, 40, 53 | 13 (40→53): thin; see todo |
 
-### Jacket promises (`meta-blurb.md:25–41`)
+### Jacket promises (`meta-blurb.md`, Volume 2 copy accepted 2026-12-24)
 
 | Promise | Delivered |
 |---|---|
 | "He gives her everything but a word for what they are" | A |
-| He "tells her to believe what he does, and says nothing more" | `believe-me.md:53` |
+| "Vee Thorne has found what she was starving for, and it has no name" (2026-12-24) | A |
+| He "tells her to believe what he does" | `believe-me.md:53` |
 | "you're just finally hungry out loud" | `all-the-time.md:49` |
-| "The goodbye kisses last a little longer each time" | the SATC staircase |
+| "The goodbye kisses last longer each time" | the SATC staircase |
 | Randi and Pace "chose her together"; what she confides "travels farther than she knows" | C |
-| "how real it has become for all three, and what it has begun to cost" | C's outcome |
+| "Randi wants her more than she meant to, more than the plan allows" (2026-12-24) | C, hint only: the Do-not-spend list's allowed wording for {{Fairytale}} |
+| "The game has turned real for all three, and it has begun to cost the two who planned it" (2026-12-24) | C's outcome |
 
 **Soft spots.**
 - **"Every Saturday"** — fixed: "She brings all of it to Randi" (author 2026-12-18).

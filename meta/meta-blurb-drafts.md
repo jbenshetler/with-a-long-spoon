@@ -1,5 +1,25 @@
 # Blurb workshop drafts — Book 3 (A Proper Serving) and Book 4 (A Hot Meal), 2026-10-21..23
 
+## Volume 2 copy accepted 2026-10-20 (replaced 2026-12-24)
+
+*Written for the second fall book ({{Lesson}} through {{Nothing Underneath}}) after the 2026-10-09 split, from a full read of the volume and inside its arc summary (`meta-volumes.toml`). Pace's refusal to name it, Vee's new erotic life processed across Randi's brunch table, the game turning real at a cost. Tagline moved here from the retired spring alternate, which was written for this title. ~260 words before the comp line. **Closer replaced 2026-12-20 (author):** "They welcomed her warmly. A warm reception is also what you call walking into fire." gave way to "She wanted every bit of it. Wanting was never the problem." (from the 2026-12-18 closer set) after a head-to-head with the era-2 personas: wanting won every persona, dark-romance stayed warned off, and readers called the fire line a pun that explains its own title (`audits/jacket/vol2/panel-20261220-1653/FINDINGS.md`).*
+
+> He gives her everything but a word for what they are.
+>
+> Vivienne "Vee" Thorne has found the best thing in her life, and it has no name. Pace, a young mathematician, courtly and exact, sees her as no one ever has. In his house in the woods, the body she has always hidden becomes the thing he treasures, and every step further is hers. When she asks what she is to him out in the world, he tells her to believe what he does, and says nothing more.
+>
+> She brings all of it to Randi: the new hungers, what her body does now, what she can't make sense of alone, and the silence where his word should be. Across a brunch table where nothing is too intimate to tell, Randi wants every detail, slowly, and hands Vee's greed back to her as a gift: *you're just finally hungry out loud.* The goodbye kisses last a little longer each time. Vee calls it friendship.
+>
+> What Vee cannot see is that Randi and Pace are lovers, that they chose her together, and that everything she confides travels farther than she knows. What none of them counted on is how real it has become for all three, and what it has begun to cost.
+>
+> Warmer and more explicit than the book before it, *A Warm Reception* lets the reader, a step ahead of Vee from the first page, feel every degree of the heat come up.
+>
+> She wanted every bit of it. Wanting was never the problem.
+>
+> *Book Two of four in* With a Long Spoon. *Polyamorous romance, warm and explicit, about the best year of a woman's life and what it cost the people who planned it.*
+
+---
+
 ## Volume 1 copy accepted 2026-11-23 (replaced 2026-12-24; tagline as revised 2026-12-24)
 
 *Book 1's extent ({{The Bench}} through {{Nachtmusik}}), inside its arc summary (`meta-volumes.toml`); ~175 words. Leads with the want (both of them want Vee) and the dramatic irony; the heat is a concrete act from the book, Randi's *"Tell me"* in Pace's lap ({{Tannin}}), never a heat adjective. Volume 1's Randi–Vee meals are brunches; the dinners begin in Volume 3. No triad promised (it first forms in Volume 3). The comp line is the plain descriptor while the jacket comp is under review (Genre & positioning).*
