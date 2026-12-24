@@ -1,0 +1,106 @@
+{
+  "promise_audit": {
+    "C1": [
+      {"promise": "Vee is twenty-one, a college junior; Randi is her glamorous new best friend and Pace's lover; Pace is a young mathematician.", "status": "KEPT"},
+      {"promise": "Randi and Pace choose Vee together in a game whose design she does not know.", "status": "KEPT"},
+      {"promise": "Vee feels unsatisfied by ordinary relationships and hungry for close attention.", "status": "KEPT: supported primarily through image and characterization."},
+      {"promise": "Randi engineers Vee's introduction to Pace; Vee willingly pursues him.", "status": "KEPT"},
+      {"promise": "Pace asks, Vee chooses, and being desired makes her own desire more available to her.", "status": "KEPT"},
+      {"promise": "Vee confides in Randi over brunch; Randi eagerly solicits details.", "status": "KEPT"},
+      {"promise": "Vee desires Randi while interpreting that feeling as friendship or gratitude, and continues wanting Pace.", "status": "KEPT"},
+      {"promise": "Randi privately demands accounts of Pace's encounters with Vee.", "status": "KEPT"},
+      {"promise": "Both planners develop feelings beyond their game, which begins costing them.", "status": "KEPT: pressure rather than disclosed turns."},
+      {"promise": "Freely chosen intimacy coexists with troubling concealed circumstances.", "status": "KEPT"}
+    ],
+    "C2": [
+      {"promise": "Randi and Pace are lovers who desire Vee and have a plan she does not know.", "status": "KEPT"},
+      {"promise": "Vivienne Thorne is called Vee, is twenty-one and a college junior, and feels emotionally unsatisfied.", "status": "KEPT"},
+      {"promise": "Glamorous friend Randi steers Vee toward young mathematician Pace; Vee welcomes the encounter.", "status": "KEPT"},
+      {"promise": "Pace asks and Vee freely chooses; their intimacy makes her bolder about expressing desire.", "status": "KEPT"},
+      {"promise": "Vee confides in Randi at brunch, and Randi solicits more.", "status": "KEPT"},
+      {"promise": "Randi kisses Vee, who interprets their attraction as friendship.", "status": "KEPT"},
+      {"promise": "Randi privately asks Pace to recount his encounters with Vee.", "status": "KEPT"},
+      {"promise": "Vee is the first woman Randi has allowed herself to want.", "status": "KEPT: explicitly permitted as a fair inference in the brief."},
+      {"promise": "Both planners fall beyond their intentions, and their game begins costing them.", "status": "KEPT"},
+      {"promise": "Freely chosen intimacy carries a concealed complication.", "status": "KEPT"}
+    ],
+    "C3": [
+      {"promise": "Randi and Pace are lovers who desire Vee and have a plan she does not know.", "status": "KEPT"},
+      {"promise": "Vee is twenty-one, a college junior, and dissatisfied with her previous relationships.", "status": "KEPT"},
+      {"promise": "Glamorous new friend Randi engineers an apparently accidental introduction to young mathematician Pace; Vee goes willingly.", "status": "KEPT"},
+      {"promise": "Pace asks, Vee chooses, and consent itself becomes erotically charged.", "status": "KEPT"},
+      {"promise": "Vee confides in Randi at brunch; Randi asks for more.", "status": "KEPT"},
+      {"promise": "The women's goodbye kiss lingers while Vee denies its significance.", "status": "UNKEPT: kissing and denial are supported, but lengthening goodbye kisses are assigned to Volume Two; the supplied Volume One arc does not establish this escalation."},
+      {"promise": "Vee returns to Pace carrying the emotional charge of her encounter with Randi.", "status": "KEPT: supported by the remembered touch and continuing Pace-centered romance."},
+      {"promise": "Randi privately demands accounts of Pace's encounters with Vee.", "status": "KEPT"},
+      {"promise": "Both planners develop feelings beyond their shared design.", "status": "KEPT"},
+      {"promise": "Neither planner can tell the other how real their feelings have become.", "status": "UNKEPT: the categorical mutual silence misrepresents a volume containing confrontation and admissions."},
+      {"promise": "Freely chosen intimacy carries a concealed complication.", "status": "KEPT"}
+    ],
+    "C4": [
+      {"promise": "Randi and Pace are lovers who desire Vee and have a plan she does not know.", "status": "KEPT"},
+      {"promise": "Vee is twenty-one, a college junior, and dissatisfied with previous relationships.", "status": "KEPT"},
+      {"promise": "Glamorous new friend Randi engineers an apparently accidental introduction to young mathematician Pace; Vee welcomes him.", "status": "KEPT"},
+      {"promise": "Pace asks, Vee chooses, and saying yes becomes intensely pleasurable.", "status": "KEPT"},
+      {"promise": "Vee confides in Randi at brunch; Randi eagerly encourages her.", "status": "KEPT"},
+      {"promise": "Vee desires Randi without admitting it to herself.", "status": "KEPT"},
+      {"promise": "Randi privately demands every detail of Pace's encounters with Vee.", "status": "KEPT: the demand is delivered, not comprehensive disclosure."},
+      {"promise": "Vee is the first woman Randi has allowed herself to want.", "status": "KEPT: permitted inference."},
+      {"promise": "The shared plan begins costing its makers as Randi falls for Vee.", "status": "KEPT"},
+      {"promise": "Freely chosen intimacy carries a concealed complication.", "status": "KEPT"}
+    ],
+    "C5": [
+      {"promise": "Randi and Pace are lovers who desire Vee and have a plan she does not know.", "status": "KEPT"},
+      {"promise": "Vee is twenty-one, a college junior, and dissatisfied with previous relationships.", "status": "KEPT"},
+      {"promise": "Glamorous new friend Randi engineers an apparently accidental introduction to young mathematician Pace; Vee welcomes him.", "status": "KEPT"},
+      {"promise": "Pace asks, Vee chooses, and saying yes becomes intensely pleasurable.", "status": "KEPT"},
+      {"promise": "Vee confides in Randi at brunch; Randi eagerly encourages her.", "status": "KEPT"},
+      {"promise": "Vee desires Randi without admitting it to herself.", "status": "KEPT"},
+      {"promise": "Randi privately demands every detail of Pace's encounters with Vee.", "status": "KEPT: promises her demand, not his complete compliance."},
+      {"promise": "Vee is the first woman Randi has allowed herself to want.", "status": "KEPT: permitted inference."},
+      {"promise": "Choosing Vee was intentional; falling for her was not; the game begins costing its makers.", "status": "KEPT"},
+      {"promise": "Freely chosen intimacy carries a concealed complication.", "status": "KEPT"}
+    ],
+    "shared_series_line": {
+      "promise": "A warm, explicit polyamorous romance series about Vee's best year and the cost to its planners.",
+      "status": "Author-approved series positioning. Volume One supplies explicit intimacy, warmth, the developing configuration, and initial strain; the full year's cost is series scope. No candidate explicitly promises a consummated threesome."
+    }
+  },
+  "ranking": ["C2", "C1", "C5", "C4", "C3"],
+  "notes": {
+    "C2": {
+      "strength": "Best balance of purchase pull and accurate expectations. Actual kissing makes the women's thread legible; the immediate return to Vee's growing boldness with Pace establishes the central romance. Mutual emotional consequences give the poly-romance reader a reason to tolerate the deception.",
+      "weakness": "Roles arrive after first mention. The closing run of short plan-versus-feeling statements overexplains its point. The consent sentence emphasizes his restraint before her agency. The supplied manuscript excerpts do not establish whether all inherited jacket phrases are fresh.",
+      "revise": "Replace the final three plan-and-cost sentences with one sentence conveying the planners' increasing emotional exposure.",
+      "unkept": []
+    },
+    "C1": {
+      "strength": "Only candidate that identifies all three principals and their relationships at first mention. Vee's misnaming of attraction performs interiority, and the paragraph returns desire to Pace. Both planners are implicated in the emotional cost.",
+      "weakness": "The opening reads like cast registration before it becomes a hook. Attraction is clear, but omitting the actual kiss weakens the precise promise to sapphic readers. The hunger is repeatedly explained rather than embodied.",
+      "revise": "Replace the abstract description of Vee's heat with a concrete reference to Randi kissing her, preserving Vee's friendship interpretation and the return to Pace.",
+      "unkept": []
+    },
+    "C5": {
+      "strength": "Strong premise above the fold, warm social detail, and a closing pressure beat that makes the planners answerable. The explicit label and attentive courtship attract the primary readers while discouraging cruelty-seeking readers.",
+      "weakness": "The women's desire receives a paragraph-ending emphasis without a concrete kiss to calibrate expectations. Pace's emotional involvement is less distinct than Randi's. Repeated explanations of hunger and the plan reduce momentum.",
+      "revise": "Rebuild the brunch sentence around a kiss Vee calls friendship, then close that paragraph on what she increasingly wants with Pace.",
+      "unkept": []
+    },
+    "C4": {
+      "strength": "The engineered introduction and affectionate confidences make the seduction feel welcoming, while the hidden lovers supply dramatic irony. The plot promises are supported.",
+      "weakness": "Randi's falling for Vee occupies the final narrative payoff slot, encouraging precisely the sapphic deadline the brief warns against. Pace's own emotional exposure disappears, weakening both the central romance and the promise that the deception costs both planners.",
+      "revise": "Replace the final narrative sentence with shared emotional pressure that explicitly includes Pace's growing attachment.",
+      "unkept": []
+    },
+    "C3": {
+      "strength": "Names a physical beat between the women and returns the paragraph to Pace; the opening establishes the dramatic irony efficiently.",
+      "weakness": "The lingering goodbye kiss risks importing Volume Two's rung, and the mutual inability to speak invents a cleaner miscommunication premise than the arc supports. The brunch sentence also has a faulty subject: grammatically, the kiss carries everything back to Pace.",
+      "revise": "Replace the lingering-kiss and mutual-silence claims with Volume One's established kissing, Vee's denial, and pressure on the shared plan.",
+      "unkept": [
+        "their goodbye kiss lingers",
+        "neither can tell the other how real it has become"
+      ]
+    }
+  },
+  "lines": []
+}

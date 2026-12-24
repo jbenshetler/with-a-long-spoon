@@ -1,5 +1,23 @@
 # Blurb workshop drafts — Book 3 (A Proper Serving) and Book 4 (A Hot Meal), 2026-10-21..23
 
+## Volume 1 copy accepted 2026-11-23 (replaced 2026-12-24; tagline as revised 2026-12-24)
+
+*Book 1's extent ({{The Bench}} through {{Nachtmusik}}), inside its arc summary (`meta-volumes.toml`); ~175 words. Leads with the want (both of them want Vee) and the dramatic irony; the heat is a concrete act from the book, Randi's *"Tell me"* in Pace's lap ({{Tannin}}), never a heat adjective. Volume 1's Randi–Vee meals are brunches; the dinners begin in Volume 3. No triad promised (it first forms in Volume 3). The comp line is the plain descriptor while the jacket comp is under review (Genre & positioning).*
+
+> Randi and Pace are lovers, and they want the same woman. Her name is Vivienne Thorne, and she doesn't know there's a plan.
+>
+> Everyone calls her Vee. She is twenty-one and quietly starving. The men have been fine. The friendships have been fine. Fine has never once been enough. So when her glamorous new friend Randi steers her, laughing, as if by accident, toward Pace, a young mathematician, Vee goes to him because everything in her has been waiting to.
+>
+> Pace asks before he takes, and takes only what she gives, until saying yes is the most erotic thing she has ever done. Over brunch she tells Randi everything, and Randi leans in, chin on her hands, and asks for more, and Vee never lets herself notice how much she wants Randi too.
+>
+> What Vee doesn't know is how Randi spends her nights: in Pace's lap, making him tell her every detail of his afternoons with Vee. She is the first woman Randi has ever let herself want.
+>
+> Every yes was freely given. That was the problem.
+>
+> *Book One of* With a Long Spoon. *Polyamorous romance, warm and explicit, about the best year of a woman's life and what it cost the people who planned it.*
+
+---
+
 ## 1. Legacy primary (accepted 2026-08-21; meta/meta-blurb.md:59)
 
 > Two people set the table for Vivienne "Vee" Thorne's spring. She believes she pulled out the chair herself.

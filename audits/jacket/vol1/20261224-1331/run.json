@@ -1,0 +1,304 @@
+{
+ "volume": 1,
+ "candidates": {
+  "r1-deepseek-vol1seed": {
+   "drafter": "deepseek",
+   "model": "deepseek-v4.1-flash-1214",
+   "text": "Randi and Pace are lovers, and they want the same woman. Her name is Vivienne Thorne, and she doesn't know there's a plan.\n\nEveryone calls her Vee. She is twenty-one and quietly starving. The men have been fine. The friendships have been fine. Fine has never once been enough. So when her glamorous new friend Randi steers her, laughing, as if by accident, toward Pace, a young mathematician, Vee goes to him because everything in her has been waiting to.\n\nPace asks before he takes, and takes only what she gives, until saying yes is the most erotic thing she has ever done. Over brunch she tells Randi everything, and Randi leans in, chin on her hands, and asks for more, and Vee never lets herself notice how much she wants Randi too.\n\nWhat Vee doesn't know is how Randi spends her nights: in Pace's lap, making him tell her every detail of his afternoons with Vee. She is the first woman Randi has ever let herself want \u2014 the woman she chose for him. And the plan has begun to cost its makers, starting with Randi.\n\nEvery yes was freely given. That was the problem.\n\n*Book One of* With a Long Spoon. *Polyamorous romance, warm and explicit, about the best year of a woman's life and what it cost the people who planned it.*",
+   "gate": [],
+   "warn": [
+    "retail-screen words to weigh: young"
+   ],
+   "angle": "revision of seed vol1seed"
+  },
+  "r1-kimi-vol1seed": {
+   "drafter": "kimi",
+   "model": "kimi-k3.1-pro",
+   "text": "Randi and Pace are lovers, and they want the same woman. Her name is Vivienne Thorne, and she doesn't know there's a plan.\n\nEveryone calls her Vee. She is a college junior, twenty-one and quietly starving. The men have been fine. The friendships have been fine. Fine has never once been enough. So when her glamorous new friend Randi steers her, laughing, as if by accident, toward Pace, a young mathematician, Vee goes to him because everything in her has been waiting to.\n\nPace asks before he takes, and takes only what she gives, until saying yes is the most erotic thing she has ever done. Over brunch she tells Randi everything, and Randi leans in, chin on her hands, and asks for more, and Vee never lets herself notice how much she wants Randi too.\n\nWhat Vee doesn't know is how Randi spends her nights: in Pace's lap, making him tell her every detail of his afternoons with Vee. She is the first woman Randi has ever let herself want. Choosing Vee was the plan. Falling for her was not. Now their game is beginning to cost its makers, too.\n\nEvery yes was freely given. That was the problem.\n\n*Book One of* With a Long Spoon. *Polyamorous romance, warm and explicit, about the best year of a woman's life and what it cost the people who planned it.*",
+   "gate": [],
+   "warn": [
+    "retail-screen words to weigh: young"
+   ],
+   "angle": "revision of seed vol1seed"
+  },
+  "r1-muse-vol1seed": {
+   "drafter": "muse",
+   "model": "muse-wonder",
+   "text": "Randi and Pace are lovers, and they want the same woman. Her name is Vivienne Thorne, and she doesn't know there's a plan.\n\nEveryone calls her Vee. She is twenty-one, a college junior, quietly starving. The men have been fine. The friendships have been fine. Fine has never once been enough. So when her glamorous new friend Randi steers her, laughing, as if by accident, toward Pace, a young mathematician, Vee goes to him because everything in her was waiting.\n\nPace asks before he takes, and takes only what she gives, until saying yes is the most erotic thing she has ever done. Over brunch she tells Randi everything, and Randi leans in, chin on her hands, and asks for more, and Vee never lets herself notice how much she wants Randi too.\n\nWhat Vee doesn't know is how Randi spends her nights: in Pace's lap, making him tell her every detail of his afternoons with Vee. She is the first woman Randi has ever let herself want. What was meant to serve them both has begun to cost them: Randi is falling for the woman she helped choose.\n\nEvery yes was freely given. That was the problem.\n\n*Book One of* With a Long Spoon. *Polyamorous romance, warm and explicit, about the best year of a woman's life and what it cost the people who planned it.*",
+   "gate": [],
+   "warn": [
+    "retail-screen words to weigh: young"
+   ],
+   "angle": "revision of seed vol1seed"
+  },
+  "r1-opus-vol1seed": {
+   "drafter": "opus",
+   "model": "claude-opus-5-5",
+   "text": "Randi and Pace are lovers, and they want the same woman. Her name is Vivienne Thorne, and she doesn't know there's a plan.\n\nEveryone calls her Vee. She is a college junior, twenty-one and quietly starving. The men have been fine. The friendships have been fine. Fine has never once been enough. So when Randi, her glamorous new best friend, steers her, laughing, as if by accident, toward Pace, a young mathematician, Vee goes to him because everything in her has been waiting to.\n\nPace asks before he takes, and takes only what she gives, until saying yes is the boldest thing she has ever done. Over brunch she tells Randi everything, and Randi leans in, chin on her hands, and asks for more, and Vee never lets herself notice how much she wants Randi too.\n\nWhat Vee doesn't know is how Randi spends her nights: in Pace's lap, making him tell her every detail of his afternoons with Vee. It began as their game. But Randi is falling for the woman she helped choose, the first woman she has ever let herself want, and the plan has begun to cost the two people who made it.\n\nEvery yes was freely given. That was the problem.\n\n*Book One of* With a Long Spoon. *Polyamorous romance, warm and explicit, about the best year of a woman's life and what it cost the people who planned it.*",
+   "gate": [],
+   "warn": [
+    "retail-screen words to weigh: young"
+   ],
+   "angle": "revision of seed vol1seed"
+  },
+  "r1-seed-vol1seed": {
+   "drafter": "seed",
+   "model": "seed",
+   "text": "Randi and Pace are lovers, and they want the same woman. Her name is Vivienne Thorne, and she doesn't know there's a plan.\n\nEveryone calls her Vee. She is twenty-one and quietly starving. The men have been fine. The friendships have been fine. Fine has never once been enough. So when her glamorous new friend Randi steers her, laughing, as if by accident, toward Pace, a young mathematician, Vee goes to him because everything in her has been waiting to.\n\nPace asks before he takes, and takes only what she gives, until saying yes is the most erotic thing she has ever done. Over brunch she tells Randi everything, and Randi leans in, chin on her hands, and asks for more, and Vee never lets herself notice how much she wants Randi too.\n\nWhat Vee doesn't know is how Randi spends her nights: in Pace's lap, making him tell her every detail of his afternoons with Vee. She is the first woman Randi has ever let herself want.\n\nEvery yes was freely given. That was the problem.\n\n*Book One of* With a Long Spoon. *Polyamorous romance, warm and explicit, about the best year of a woman's life and what it cost the people who planned it.*",
+   "gate": [],
+   "warn": [
+    "retail-screen words to weigh: young"
+   ],
+   "angle": "author seed"
+  },
+  "r1-sol-vol1seed": {
+   "drafter": "sol",
+   "model": "gpt-5.6-sol",
+   "text": "Randi and Pace are lovers, and they want the same woman. Her name is Vivienne Thorne, and she doesn't know there's a plan.\n\nEveryone calls her Vee. She is twenty-one and quietly starving. The men have been fine. The friendships have been fine. Fine has never once been enough. So when her glamorous new friend Randi steers her, laughing, as if by accident, toward Pace, a young mathematician, Vee goes to him because everything in her has been waiting to.\n\nPace asks before he takes, and takes only what she gives, until saying yes is the most erotic thing she has ever done. Over brunch she tells Randi everything, and Randi leans in, chin on her hands, and asks for more, and Vee never lets herself notice how much she wants Randi too.\n\nWhat Vee doesn't know is how Randi spends her nights: in Pace's lap, making him tell her every detail of his afternoons with Vee. She is the first woman Randi has ever let herself want\u2014and falling for the woman she helped choose is the first sign that their plan has begun to cost its makers.\n\nEvery yes was freely given. That was the problem.\n\n*Book One of* With a Long Spoon. *Polyamorous romance, warm and explicit, about the best year of a woman's life and what it cost the people who planned it.*",
+   "gate": [],
+   "warn": [
+    "retail-screen words to weigh: young"
+   ],
+   "angle": "revision of seed vol1seed"
+  },
+  "r2-kimi-vol1seed": {
+   "drafter": "kimi",
+   "model": "kimi-k3.1-pro",
+   "text": "Randi and Pace are lovers, and they want the same woman. Her name is Vivienne Thorne\u2014Vee\u2014and she doesn't know there's a plan.\n\nVee is a college junior, twenty-one and quietly starving. The men have been fine. The friendships have been fine. Fine has never once been enough. So when her glamorous new friend Randi steers her, laughing, toward Pace, a young mathematician, Vee goes before she can talk herself out of it.\n\nPace offers pleasure as a series of invitations, each hers to accept, until saying yes becomes the most erotic thing she has ever done. Randi listens to everything. When Randi kisses her, Vee calls it friendship, curiosity, anything easier than wanting her back. With Pace, being so precisely desired makes her bold enough to show him what she wants.\n\nWhat Vee doesn't know is that Randi spends her nights in Pace's lap, asking for every detail of his afternoons with her. Vee is the first woman Randi has ever let herself want. Choosing Vee was the plan; falling for her was not. Their game is turning real, and its makers have begun to pay\u2014Randi first.\n\nEvery yes was freely given. That was the problem.\n\n*Book One of* With a Long Spoon. *Polyamorous romance, warm and explicit, about the best year of a woman's life and what it cost the people who planned it.*",
+   "gate": [],
+   "warn": [
+    "retail-screen words to weigh: young"
+   ],
+   "angle": "revision of seed vol1seed",
+   "parent": "r1-kimi-vol1seed",
+   "adopted": null
+  },
+  "r2-muse-vol1seed": {
+   "drafter": "muse",
+   "model": "muse-wonder",
+   "text": "Vee, a twenty-one-year-old college junior, has a glamorous new best friend, Randi, and Randi has a lover, Pace, a young mathematician. Randi and Pace have chosen Vee together. It began as their game.\n\nShe is quietly starving. The men have been fine. The friendships have been fine. Fine has never once been enough. So when Randi steers her, laughing, as if by accident, toward Pace, Vee goes because everything in her has been waiting to be seen this closely.\n\nPace asks before he takes, and takes only what she gives, until saying yes is the most erotic thing she has ever done. Over brunch she tells Randi everything; Randi leans in, chin on her hands, and asks for more. Vee calls the heat she feels with Randi gratitude, friendship, and pours out every detail anyway, hungry for the way Randi listens and hungry again for Pace.\n\nWhat Vee doesn't know is how Randi spends her nights: in Pace's lap, making him retell his afternoons with Vee. Randi is falling for the woman she helped choose, Pace wants her more than the game allows, and the plan has begun to cost them both.\n\nEvery yes was freely given. That was the problem.\n\n*Book One of* With a Long Spoon. *Polyamorous romance, warm and explicit, about the best year of a woman's life and what it cost the people who planned it.*",
+   "gate": [],
+   "warn": [
+    "retail-screen words to weigh: young"
+   ],
+   "angle": "revision of seed vol1seed",
+   "parent": "r1-muse-vol1seed",
+   "adopted": {
+    "from": "r1-opus-vol1seed",
+    "model": "claude-opus-5-5",
+    "line": "It began as their game."
+   }
+  },
+  "r2-sol-vol1seed": {
+   "drafter": "sol",
+   "model": "gpt-5.6-sol",
+   "text": "Randi and Pace are lovers, and they want the same woman. Her name is Vivienne Thorne, and she doesn\u2019t know there\u2019s a plan.\n\nEveryone calls her Vee. She is a twenty-one-year-old college junior, quietly starving beneath a life that has always been fine. Then her glamorous new friend Randi steers her, laughing, as if by accident, toward Pace, a young mathematician\u2014and Vee goes because everything in her has been waiting to.\n\nPace opens every door and leaves each step to her, until saying yes is the most erotic thing Vee has ever done. Over brunch she tells Randi everything. Randi leans closer and asks for more; her good-night kisses linger, and Vee refuses to ask herself why she wants them to.\n\nWhat Vee doesn\u2019t know is how Randi spends her nights: in Pace\u2019s lap, making him recount every detail of his afternoons with Vee. But Vee is becoming more than either lover planned. Pace wants her beyond the terms of their game, Randi wants her in ways she has never permitted herself, and their plan has begun to cost its makers.\n\nEvery yes was freely given. That was the problem.\n\n*Book One of* With a Long Spoon. *Polyamorous romance, warm and explicit, about the best year of a woman\u2019s life and what it cost the people who planned it.*",
+   "gate": [],
+   "warn": [
+    "retail-screen words to weigh: young"
+   ],
+   "angle": "revision of seed vol1seed",
+   "parent": "r1-sol-vol1seed",
+   "adopted": null
+  },
+  "r3-kimi-vol1seed": {
+   "drafter": "kimi",
+   "model": "kimi-k3.1-pro",
+   "text": "Randi and Pace are lovers, and they want the same woman. Her name is Vivienne Thorne, and she doesn\u2019t know there\u2019s a plan.\n\nEveryone calls her Vee. She is a college junior, twenty-one and starving. Fine has never once been enough. So when her glamorous friend Randi steers her toward Pace, a young mathematician, Vee goes to him because everything in her has been waiting to.\n\nPace asks before he takes, and takes only what she gives, until saying yes is the most erotic thing she has ever done. Over brunch she tells Randi everything; Randi leans in, chin on her hands, and asks for more. When Randi kisses her, Vee blushes and calls it friendship. With Pace, being so precisely desired makes her bold enough to show him what she wants.\n\nWhat Vee doesn\u2019t know is how Randi spends her nights: in Pace\u2019s lap, making him recount his afternoons with Vee. She is the first woman Randi has ever let herself want. Pace wants Vee more than he meant to. Choosing Vee was the plan. Falling for her was not. Now their game is beginning to cost its makers.\n\nEvery yes was freely given. That was the problem.\n\n*Book One of* With a Long Spoon. *Polyamorous romance, warm and explicit, about the best year of a woman's life and what it cost the people who planned it.*",
+   "gate": [],
+   "warn": [
+    "retail-screen words to weigh: young"
+   ],
+   "angle": "revision of seed vol1seed",
+   "parent": "r1-kimi-vol1seed",
+   "adopted": {
+    "from": "r2-kimi-vol1seed",
+    "model": "kimi-k3.1-pro",
+    "line": "With Pace, being so precisely desired makes her bold enough to show him what she wants."
+   }
+  },
+  "r3-muse-vol1seed": {
+   "drafter": "muse",
+   "model": "muse-wonder",
+   "text": "Randi and Pace are lovers, and they want the same woman. Her name is Vivienne Thorne, and she doesn't know there's a plan.\n\nEveryone calls her Vee. She is twenty-one, a college junior, quietly starving. The men have been fine. The friendships have been fine. Fine has never once been enough. So when her glamorous new friend Randi steers her, laughing, as if by accident, toward Pace, a young mathematician, Vee goes willingly.\n\nPace asks before he takes, and takes only what she gives, until saying yes is the most erotic thing she has ever done. Over brunch Vee tells Randi everything, and Randi asks for more; their goodbye kiss lingers before Vee tells herself it means nothing, then carries everything back to Pace.\n\nWhat Vee doesn't know is how Randi spends her nights: in Pace's lap, making him retell his afternoons with Vee. The game was meant to serve them both. Now Pace wants her beyond their plan, Randi wants her beyond it too, and neither can tell the other how real it has become.\n\nEvery yes was freely given. That was the problem.\n\n*Book One of* With a Long Spoon. *Polyamorous romance, warm and explicit, about the best year of a woman's life and what it cost the people who planned it.*",
+   "gate": [],
+   "warn": [
+    "retail-screen words to weigh: young"
+   ],
+   "angle": "revision of seed vol1seed",
+   "parent": "r1-muse-vol1seed",
+   "adopted": null
+  }
+ },
+ "history": [
+  {
+   "round": 1,
+   "points": {
+    "r1-deepseek-vol1seed": 6,
+    "r1-kimi-vol1seed": 18,
+    "r1-muse-vol1seed": 14,
+    "r1-opus-vol1seed": 10,
+    "r1-seed-vol1seed": 4,
+    "r1-sol-vol1seed": 11
+   },
+   "perjudge": {
+    "astra": {
+     "r1-kimi-vol1seed": 6,
+     "r1-muse-vol1seed": 5,
+     "r1-opus-vol1seed": 4,
+     "r1-sol-vol1seed": 3,
+     "r1-seed-vol1seed": 2,
+     "r1-deepseek-vol1seed": 1
+    },
+    "neon": {
+     "r1-kimi-vol1seed": 6,
+     "r1-sol-vol1seed": 5,
+     "r1-muse-vol1seed": 4,
+     "r1-deepseek-vol1seed": 3,
+     "r1-opus-vol1seed": 2,
+     "r1-seed-vol1seed": 1
+    },
+    "muse": {
+     "r1-kimi-vol1seed": 6,
+     "r1-muse-vol1seed": 5,
+     "r1-opus-vol1seed": 4,
+     "r1-sol-vol1seed": 3,
+     "r1-deepseek-vol1seed": 2,
+     "r1-seed-vol1seed": 1
+    }
+   },
+   "promoted": [
+    "r1-kimi-vol1seed",
+    "r1-muse-vol1seed",
+    "r1-sol-vol1seed"
+   ],
+   "bank": [
+    {
+     "from": "r1-opus-vol1seed",
+     "model": "claude-opus-5-5",
+     "line": "It began as their game.",
+     "noms": 1
+    },
+    {
+     "from": "r1-deepseek-vol1seed",
+     "model": "deepseek-v4.1-flash-1214",
+     "line": "And the plan has begun to cost its makers, starting with Randi.",
+     "noms": 1
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "points": {
+    "r1-kimi-vol1seed": 14,
+    "r1-muse-vol1seed": 7,
+    "r1-sol-vol1seed": 5,
+    "r2-kimi-vol1seed": 13,
+    "r2-muse-vol1seed": 10,
+    "r2-sol-vol1seed": 14
+   },
+   "perjudge": {
+    "astra": {
+     "r2-kimi-vol1seed": 6,
+     "r2-sol-vol1seed": 5,
+     "r2-muse-vol1seed": 4,
+     "r1-kimi-vol1seed": 3,
+     "r1-muse-vol1seed": 2,
+     "r1-sol-vol1seed": 1
+    },
+    "neon": {
+     "r2-kimi-vol1seed": 6,
+     "r1-kimi-vol1seed": 5,
+     "r2-sol-vol1seed": 4,
+     "r2-muse-vol1seed": 3,
+     "r1-sol-vol1seed": 2,
+     "r1-muse-vol1seed": 1
+    },
+    "muse": {
+     "r1-kimi-vol1seed": 6,
+     "r2-sol-vol1seed": 5,
+     "r1-muse-vol1seed": 4,
+     "r2-muse-vol1seed": 3,
+     "r1-sol-vol1seed": 2,
+     "r2-kimi-vol1seed": 1
+    }
+   },
+   "promoted": [
+    "r1-kimi-vol1seed",
+    "r2-muse-vol1seed",
+    "r1-muse-vol1seed"
+   ],
+   "bank": [
+    {
+     "from": "r2-kimi-vol1seed",
+     "model": "kimi-k3.1-pro",
+     "line": "With Pace, being so precisely desired makes her bold enough to show him what she wants.",
+     "noms": 1
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "points": {
+    "r1-kimi-vol1seed": 10,
+    "r2-muse-vol1seed": 12,
+    "r1-muse-vol1seed": 5,
+    "r3-kimi-vol1seed": 14,
+    "r3-muse-vol1seed": 4
+   },
+   "perjudge": {
+    "astra": {
+     "r3-kimi-vol1seed": 5,
+     "r2-muse-vol1seed": 4,
+     "r1-kimi-vol1seed": 3,
+     "r1-muse-vol1seed": 2,
+     "r3-muse-vol1seed": 1
+    },
+    "neon": {
+     "r3-kimi-vol1seed": 5,
+     "r1-kimi-vol1seed": 4,
+     "r2-muse-vol1seed": 3,
+     "r1-muse-vol1seed": 2,
+     "r3-muse-vol1seed": 1
+    },
+    "muse": {
+     "r2-muse-vol1seed": 5,
+     "r3-kimi-vol1seed": 4,
+     "r1-kimi-vol1seed": 3,
+     "r3-muse-vol1seed": 2,
+     "r1-muse-vol1seed": 1
+    }
+   },
+   "promoted": [
+    "r3-kimi-vol1seed",
+    "r2-muse-vol1seed",
+    "r1-kimi-vol1seed"
+   ],
+   "bank": [
+    {
+     "from": "r1-muse-vol1seed",
+     "model": "muse-wonder",
+     "line": "She is twenty-one, a college junior, quietly starving.",
+     "noms": 1
+    },
+    {
+     "from": "r1-muse-vol1seed",
+     "model": "muse-wonder",
+     "line": "She is the first woman Randi has ever let herself want.",
+     "noms": 1
+    },
+    {
+     "from": "r3-muse-vol1seed",
+     "model": "muse-wonder",
+     "line": "Randi and Pace are lovers, and they want the same woman.",
+     "noms": 1
+    }
+   ]
+  }
+ ],
+ "judges": {
+  "astra": "gpt-6-astra",
+  "neon": "gemini-4-neon",
+  "muse": "muse-wonder"
+ }
+}

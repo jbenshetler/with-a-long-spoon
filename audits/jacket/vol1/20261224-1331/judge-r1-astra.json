@@ -1,0 +1,121 @@
+{
+  "promise_audit": {
+    "shared_by_every_candidate": [
+      {
+        "promise": "Randi and Pace are lovers who have chosen Vee without her knowing their plan.",
+        "status": "KEPT: the opening premise, not a withheld revelation."
+      },
+      {
+        "promise": "Vee is twenty-one, dissatisfied with previous relationships, and hungry for greater intimacy.",
+        "status": "KEPT: supported by characterization, though the copy explains the appetite the brief asks it to embody."
+      },
+      {
+        "promise": "Glamorous Randi befriends Vee and engineers her introduction to Pace, a young mathematician.",
+        "status": "KEPT."
+      },
+      {
+        "promise": "Pace asks for consent; Vee actively chooses intimacy and finds choosing transformative.",
+        "status": "KEPT: central to Vee's completed volume arc."
+      },
+      {
+        "promise": "Vee confides in Randi over brunch, and Randi eagerly solicits details.",
+        "status": "KEPT."
+      },
+      {
+        "promise": "Vee desires Randi without acknowledging that desire.",
+        "status": "KEPT: supported by kisses and bodily attention. However, none names kissing, leaving the expected physical progression insufficiently calibrated."
+      },
+      {
+        "promise": "Randi spends nights with Pace and demands details of his encounters with Vee.",
+        "status": "KEPT: the demand is delivered; complete disclosure is not promised."
+      },
+      {
+        "promise": "Vee is the first woman Randi has allowed herself to want.",
+        "status": "KEPT: explicitly accepted as a fair inference in the brief."
+      },
+      {
+        "promise": "Freely chosen intimacy coexists with an undisclosed arrangement that creates trouble.",
+        "status": "KEPT: the dramatic irony and the plan's developing strain deliver this."
+      },
+      {
+        "promise": "This begins a warm, explicit polyamorous romance series about Vee's happiness and its cost to the planners.",
+        "status": "KEPT as series positioning: this volume supplies warmth, explicit encounters and the beginning of the cost. It does not deliver an established three-person relationship or the full year's consequences."
+      }
+    ],
+    "candidate_specific": {
+      "C1": [
+        "Vee is a college junior: KEPT.",
+        "Saying yes becomes exceptionally erotic for Vee: KEPT as subjective characterization.",
+        "The arrangement was intended to serve both lovers: KEPT.",
+        "Randi is falling for Vee and the arrangement begins costing its makers: KEPT as permitted pressure-language."
+      ],
+      "C2": [
+        "Vee is a college junior: KEPT.",
+        "Saying yes becomes exceptionally erotic for Vee: KEPT as subjective characterization.",
+        "Choosing Vee was intentional; falling in love was unforeseen: KEPT under the brief's game-that-turned-real framing.",
+        "The game begins costing both planners: KEPT as pressure-language."
+      ],
+      "C3": [
+        "Saying yes becomes exceptionally erotic for Vee: KEPT as subjective characterization.",
+        "Randi falls for Vee: KEPT.",
+        "Her falling is the first sign of the plan's cost: supported as an interpretation of the early jealousy, but unnecessarily asserts a precise causal sequence."
+      ],
+      "C4": [
+        "Vee is a college junior and Randi becomes her best friend: KEPT.",
+        "Saying yes becomes Vee's boldest act: KEPT as subjective characterization.",
+        "The arrangement begins as a game and develops unforeseen emotional costs for both planners: KEPT."
+      ],
+      "C5": [
+        "Saying yes becomes exceptionally erotic for Vee: KEPT as subjective characterization.",
+        "Randi chose Vee for Pace: UNKEPT as a characterization of the plan; the stated premise is a shared choice for both lovers.",
+        "The cost begins with Randi: broadly supported by early jealousy, but narrows the shared emotional stakes unnecessarily."
+      ],
+      "C6": [
+        "Saying yes becomes exceptionally erotic for Vee: KEPT as subjective characterization.",
+        "No additional development of the planners' emotional cost is promised in the body; that expectation rests on the series descriptor."
+      ]
+    }
+  },
+  "ranking": ["C2", "C1", "C4", "C3", "C6", "C5"],
+  "notes": {
+    "C2": {
+      "strength": "Best balance of immediate premise, Vee's pleasure and accountability for both planners. Naming the game helps distinguish emotional entanglement from calculated predation. Strongest invitation to the poly-romance reader.",
+      "weakness": "The choosing/falling antithesis is familiar jacket language, and 'has been waiting to' is awkward. Like every candidate, it delays character tags, closes the intimacy paragraph on Randi, and leaves sapphic expectations too open. The consent formulation closely echoes the supplied book language; 'chin on her hands' directly repeats it.",
+      "revise": "Replace the brunch sentence with fresh language that names a kiss Vee rationalizes, then returns the paragraph's emphasis to her growing intimacy with Pace.",
+      "unkept": []
+    },
+    "C1": {
+      "strength": "The smoothest version of Vee's movement toward Pace. 'Meant to serve them both' preserves the shared plan, and Randi's falling supplies emotional stakes without exposing the ending.",
+      "weakness": "The final explanatory clause makes Randi's romantic development feel like the coming payoff, weakening Pace's centrality. It lacks C2's explicit game framing. Shared weaknesses include borrowed phrasing, delayed first-mention identification and an unnamed physical rung between the women.",
+      "revise": "End the planners' paragraph on pressure affecting both lovers, rather than on Randi falling for Vee.",
+      "unkept": []
+    },
+    "C4": {
+      "strength": "Clearly identifies Vee's college status and Randi's friendship, explicitly frames the arrangement as a game, and assigns its developing cost to both makers.",
+      "weakness": "'Boldest' loses the intimate specificity of 'most erotic.' The long final sentence packs first desire, falling in love and shared cost into an explanation rather than a persuasive movement. Its stronger best-friend label still arrives after Randi's first mention.",
+      "revise": "Compress the final paragraph's long sentence into a single concrete emotional pressure shared by Randi and Pace.",
+      "unkept": []
+    },
+    "C3": {
+      "strength": "Connects Randi's desire to the plan's destabilization without disclosing a protected turn. The shared opening remains immediately intelligible and commercially strong.",
+      "weakness": "'The first sign' sounds like analytical commentary and claims more chronological precision than the jacket needs. Vee's college status is missing. Randi again receives the strongest late romantic emphasis, with no kiss specified to calibrate the promise.",
+      "revise": "Replace the 'first sign' explanation with a brief statement of mounting pressure on both planners.",
+      "unkept": []
+    },
+    "C6": {
+      "strength": "The leanest and least explanatory version. It preserves the premise, Vee's agency and the emotional attraction without spending a plot turn.",
+      "weakness": "The body ends its relationship development on Randi's first desire, inviting the sapphic reader to expect that desire's consummation. The planners' vulnerability appears only in the series descriptor, leaving the poly-romance reader with less reason to trust that the deception will cost them.",
+      "revise": "Add a brief pressure beat showing the game becoming emotionally costly to both planners.",
+      "unkept": []
+    },
+    "C5": {
+      "strength": "Makes the cost legible and gives Randi an immediate emotional conflict.",
+      "weakness": "'The woman she chose for him' changes the shared plan into procurement for Pace and makes Randi's desire sound secondary to his. That undermines the women's independent attraction and the polyamorous premise. 'Starting with Randi' also makes the ending sound like an allocation of consequences.",
+      "revise": "Replace 'the woman she chose for him' with language preserving Randi's participation in a choice made for both lovers.",
+      "unkept": [
+        "She is the first woman Randi has ever let herself want — the woman she chose for him."
+      ]
+    }
+  },
+  "lines": []
+}

@@ -61,7 +61,7 @@ From the chronology entries; Brooke from mentions in the prose.
 | S2 — Pace/Randi strain | 11, 16, 19, 23, 26 | 5 (starts at 11: no strain before Vee) |
 | S3 — Brooke and the house | 1, 2, 9, 15, 18, 20, 23, 25, 26 | 7 (2→9) |
 
-### Jacket promises (`meta-blurb.md:11–19`)
+### Jacket promises (`meta-blurb.md`, Volume 1 copy accepted 2026-12-24)
 
 | Promise | Delivered |
 |---|---|
@@ -70,7 +70,11 @@ From the chronology entries; Brooke from mentions in the prose.
 | "Pace asks before he takes, and takes only what she gives" | ch8, ch14, ch17 |
 | Brunch: Randi leans in, "chin on her hands," and asks for more | `dear.md:109`, `how-its-done.md:263`, ch18 |
 | "Vee never lets herself notice how much she wants Randi too" | the kisses (ch15, ch18); the buckle "where Randi's two fingers had been" at {{The Induction}} |
-| Randi in Pace's lap at night, "making him tell her every detail" | ch6 ("Tell me"), ch11, ch16 |
+| Randi in Pace's lap at night, "making him recount his afternoons with Vee" | ch6 ("Tell me"), ch11, ch16 |
+| "When Randi kisses her, Vee blushes and calls it friendship" (2026-12-24) | the goodbye kiss explained away, `how-its-done.md:362–372` ("It's a French thing"); ch18 |
+| "With Pace, being so precisely desired makes her bold enough to show him what she wants" (2026-12-24) | ch14 (the fitting: her power over him), ch17, ch20 |
+| "Pace wants Vee more than he meant to" (2026-12-24) | ch6 (Randi reads his interest), ch16 |
+| "Choosing Vee was the plan. Falling for her was not, and the plan has begun to cost them both" (2026-12-24) | C's turn: Randi's want ({{Tannin}} → {{Nachtmusik}}), Pace and Randi under strain ({{Portion}} → {{Gone}} → {{Nachtmusik}}) |
 | "Every yes was freely given. That was the problem." | the theme, felt through C |
 
 **Soft spots.**

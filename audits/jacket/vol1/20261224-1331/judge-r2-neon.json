@@ -1,0 +1,51 @@
+{
+  "ranking": ["C6", "C2", "C4", "C5", "C1", "C3"],
+  "notes": {
+    "C6": {
+      "strength": "Best overall synthesis of pull, honesty, and reader-fit: keeps the electric above-the-fold hook and full legibility tags, echoes the title subtly with positive consent phrasing ('offers pleasure as a series of invitations, each hers to accept'), names the exact Vol 1 sapphic beat (kisses) in Vee's denial without stating a ceiling, closes paragraph 3 on Pace AND is the only candidate to put Vol 1's actual main plot (Vee growing bold enough to show him what she wants) on the jacket, while fixing the 'every detail' soft spot with 'asking for.'",
+      "weakness": "Ending paragraph 4 on 'have begun to pay—Randi first' both gives the final body slot to Randi (a soft sapphic-guard slip) and promises visible payment in Vol 1 when the real price is paid in Vols 2–3 and Vol 1 closes on Randi acting out of longing; it also trims the warm 'as if by accident' and brunch ('chin on her hands') concrete texture, and 'before she can talk herself out of it' has less longing than 'waiting to.'",
+      "revise": "Restore 'as if by accident' and a concrete brunch detail in paragraph 3, and replace 'its makers have begun to pay—Randi first' with a balanced closing beat that includes Pace's shift and stops at 'begun to cost them both.'",
+      "unkept": ["its makers have begun to pay—Randi first"]
+    },
+    "C2": {
+      "strength": "Preserves the sharpest above-the-fold hook, full legibility tags for all three principals, and the warmest, most literary cadence in paragraphs 2–3 ('Fine has never once been enough'; 'chin on her hands'), with zero unkept promises and a crisp, punchy turn in paragraph 4 ('Choosing Vee was the plan. Falling for her was not.') that sells warmth-first polyamory and warns off dark-romance readers cleanly.",
+      "weakness": "Violates the sapphic paragraph-closing guard by ending paragraph 3 on 'how much she wants Randi too' while leaving the Vol 1 women's rung vague (the exact phrasing that led sapphic readers to over-expect); paragraph 4 also leans heavily on Randi without explicitly showing Pace caught beyond the plan, misses Vee's own Vol 1 arc toward boldness, and ends on a slightly awkward ', too.'",
+      "revise": "Name the Vol 1 kisses inside paragraph 3 in Vee's denial and close that paragraph on Pace (and Vee's growing boldness), then tighten the final line of paragraph 4 by dropping ', too' and naming Pace's stake alongside Randi's.",
+      "unkept": []
+    },
+    "C4": {
+      "strength": "Delivers the strongest paragraph 4 alongside C5—explicitly naming Pace wanting Vee beyond the game's terms as well as Randi's forbidden want before landing on the cost to its makers, which reassures polyamory-romance readers and keeps Pace central—paired with the strong opening hook, full legibility tags, and clean agency-focused consent phrasing ('opens every door and leaves each step to her').",
+      "weakness": "Compressing 'Fine has never once been enough' into 'quietly starving beneath a life that has always been fine' and 'chin on her hands' into 'leans closer' flattens the prose voice; paragraph 3 closes on the women's thread (violating the closing-slot guard) and pulls Volume 2's recurring lengthening goodbye kisses into Volume 1 as 'good-night kisses linger.'",
+      "revise": "Restore the three-beat 'fine' rhythm in paragraph 2, replace 'her good-night kisses linger' with Vol 1's actual kiss beat in Vee's denial, and move that beat before a closing sentence on Pace.",
+      "unkept": ["her good-night kisses linger"]
+    },
+    "C5": {
+      "strength": "The only candidate that passes every sapphic structural guard cleanly across both paragraphs 3 and 4—keeping Vee's heat for Randi in denial mid-paragraph, swinging paragraph 3's close back to Pace, balancing both Pace and Randi in paragraph 4 before ending on 'cost them both'—while using Pace's canonical verb ('seen'), avoiding the 'every detail' overclaim, and making zero unkept promises.",
+      "weakness": "Its above-the-fold opening sentence ('Vee, a twenty-one-year-old college junior, has a glamorous new best friend, Randi, and Randi has a lover, Pace, a young mathematician') reads like a cast list rather than prose, buries the dramatic irony that Vee doesn't know there's a plan until paragraph 4, drops Vivienne Thorne's formal name, and leaves the women's rung slightly vague ('the heat she feels').",
+      "revise": "Replace paragraph 1 with the dramatic-irony opener ('Randi and Pace are lovers, and they want the same woman. Her name is Vivienne Thorne, and she doesn't know there's a plan.'), move the three character tags into paragraph 2, and anchor Vee's denial in paragraph 3 to Randi's kisses.",
+      "unkept": []
+    },
+    "C1": {
+      "strength": "Retains the magnetic above-the-fold hook, warm literary voice, clear consent-as-eroticism signal, and clean avoidance of unkept plot promises or Book 5 threesome bait.",
+      "weakness": "Fails the legibility check by omitting that Vee is a college junior; repeats the vague paragraph-3 closing on 'wants Randi too' (violating the sapphic closing-slot guard and risking over-expectation); attributes the plan's cost solely to Randi falling for Vee, leaving Pace looking untouched; and closes paragraph 4 on a heavy, spliced em-dash sentence.",
+      "revise": "Tag Vee as a college junior in paragraph 2, move a concrete Vol 1 kiss beat into the middle of paragraph 3 so Pace closes it, and break paragraph 4's final sentence so both Pace and Randi are shown caught by their own game.",
+      "unkept": []
+    },
+    "C3": {
+      "strength": "Keeps the strong opening hook, full legibility tags for all three principals, warm brunch texture, and clean warmth-over-cruelty positioning with no fabricated plot events.",
+      "weakness": "Violates the sapphic paragraph-closing guard twice—ending both paragraph 3 ('how much she wants Randi too') and the entire blurb body before the tagline (': Randi is falling for the woman she helped choose') on the women's thread, which signals to sapphic readers that Randi–Vee is Vol 1's payoff while sidelining Pace's emotional turn; 'everything in her was waiting' also softens the rhythm of paragraph 2.",
+      "revise": "Take the women's thread out of both paragraph-closing slots by ending paragraph 3 on Pace and paragraph 4 on both lovers paying the cost of a game that turned real, and name the actual Vol 1 kiss beat mid-paragraph rather than leaving Vee's want vague.",
+      "unkept": []
+    }
+  },
+  "lines": [
+    {
+      "id": "C5",
+      "line": "Vee calls the heat she feels with Randi gratitude, friendship, and pours out every detail anyway, hungry for the way Randi listens and hungry again for Pace."
+    },
+    {
+      "id": "C5",
+      "line": "Randi is falling for the woman she helped choose, Pace wants her more than the game allows, and the plan has begun to cost them both."
+    }
+  ]
+}

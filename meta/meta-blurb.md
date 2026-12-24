@@ -4,17 +4,17 @@ External reader-facing copy for *With a Long Spoon* — marketing and positionin
 
 ---
 
-## Test-epub blurb (Volume 1 · copy accepted 2026-11-23)
+## Test-epub blurb (Volume 1 · copy accepted 2026-12-24)
 
-*Book 1's extent ({{The Bench}} through {{Nachtmusik}}), inside its arc summary (`meta-volumes.toml`); ~175 words. Leads with the want (both of them want Vee) and the dramatic irony; the heat is a concrete act from the book, Randi's *"Tell me"* in Pace's lap ({{Tannin}}), never a heat adjective. Volume 1's Randi–Vee meals are brunches; the dinners begin in Volume 3. No triad promised (it first forms in Volume 3). The comp line is the plain descriptor while the jacket comp is under review (Genre & positioning).*
+*Book 1's extent ({{The Bench}} through {{Nachtmusik}}), inside its arc summary (`meta-volumes.toml`); 209 words before the series line. **Accepted 2026-12-24 (author)** for the Polyamory Romance shelf: a hybrid of the seeded tournament's winner (`audits/jacket/vol1/20261224-1331/`, kimi `r3-kimi-vol1seed`) with the 2026-11-23 copy's "The men have been fine" restored and muse's "the plan has begun to cost them both" as the cost line. Keeps the opener and the closer; adds the kiss Vee explains away and the cost to both planners, all paid in Volume 1 (promise table, `meta-plan-volume-arcs.md`). Buying panel (`audits/jacket/vol1/panel-20261224-1410/`): bought by 72% of poly-romance, 88% of rom-grad-bicurious, 76% of fsog-refugee answers; the same copy without the closer, 8–12%; dark-romance declined 58%. The 2026-11-23 copy is in `meta-blurb-drafts.md`.*
 
 > Randi and Pace are lovers, and they want the same woman. Her name is Vivienne Thorne, and she doesn't know there's a plan.
 >
-> Everyone calls her Vee. She is twenty-one and quietly starving. The men have been fine. The friendships have been fine. Fine has never once been enough. So when her glamorous new friend Randi steers her, laughing, as if by accident, toward Pace, a young mathematician, Vee goes to him because everything in her has been waiting to.
+> Everyone calls her Vee. She is a college junior, twenty-one and starving. The men have been fine. The friendships have been fine. Fine has never once been enough. So when her glamorous friend Randi steers her toward Pace, a young mathematician, Vee goes to him because everything in her has been waiting to.
 >
-> Pace asks before he takes, and takes only what she gives, until saying yes is the most erotic thing she has ever done. Over brunch she tells Randi everything, and Randi leans in, chin on her hands, and asks for more, and Vee never lets herself notice how much she wants Randi too.
+> Pace asks before he takes, and takes only what she gives, until saying yes is the most erotic thing she has ever done. Over brunch she tells Randi everything; Randi leans in, chin on her hands, and asks for more. When Randi kisses her, Vee blushes and calls it friendship. With Pace, being so precisely desired makes her bold enough to show him what she wants.
 >
-> What Vee doesn't know is how Randi spends her nights: in Pace's lap, making him tell her every detail of his afternoons with Vee. She is the first woman Randi has ever let herself want.
+> What Vee doesn't know is how Randi spends her nights: in Pace's lap, making him recount his afternoons with Vee. She is the first woman Randi has ever let herself want. Pace wants Vee more than he meant to. Choosing Vee was the plan. Falling for her was not, and the plan has begun to cost them both.
 >
 > Every yes was freely given. That was the problem.
 >

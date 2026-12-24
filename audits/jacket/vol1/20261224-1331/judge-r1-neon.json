@@ -1,0 +1,60 @@
+{
+  "ranking": [
+    "C6",
+    "C3",
+    "C2",
+    "C4",
+    "C5",
+    "C1"
+  ],
+  "notes": {
+    "C6": {
+      "strength": "Best overall balance of reader fit, legibility, and prose craft. Tags all three principals cleanly ('a college junior', 'her glamorous new friend Randi', 'Pace, a young mathematician'), keeps the crucial consent-as-eroticism hook ('most erotic'), frames the setup as 'their game' to disarm the predator read for polyamory readers, and uses 'Choosing Vee was the plan. Falling for her was not.' to widen the turn across both planners rather than turning the close into a Vol 1 sapphic romance deadline.",
+      "weakness": "The trailing ', too' in 'cost its makers, too' implies Vee is already paying a cost in Volume 1 (which has no reversal for her), six short sentences in a row at the close feel slightly staccato, and Paragraph 3 still leaves Vee's unspoken want for Randi in a paragraph-closing slot (sapphic Guard 4).",
+      "revise": "Cut ', too' from the final sentence of Paragraph 4 and reorder Paragraph 3 so it closes on Pace and Vee rather than on Vee wanting Randi.",
+      "unkept": [
+        "cost its makers, too"
+      ]
+    },
+    "C3": {
+      "strength": "Keeps 'most erotic' for the romance-graduate and Fifty Shades-refugee readers, warns off dark-romance readers cleanly, and closes Paragraph 4 on 'their plan has begun to cost its makers'—reassuring the polyamory reader while keeping the women's thread out of the final narrative payoff slot.",
+      "weakness": "Omits Vee's 'college junior' legibility tag, repeats 'woman' awkwardly in the closing sentence ('first woman ... falling for the woman'), narrows the falling-for-Vee shift solely to Randi (leaving Pace's emotional stake off the table), and leaves Paragraph 3 closing on Vee wanting Randi.",
+      "revise": "Add 'a college junior' to Vee's introduction and tighten Paragraph 4's closing sentence to remove the 'woman ... woman' repetition while showing the plan turning real on both Randi and Pace.",
+      "unkept": []
+    },
+    "C2": {
+      "strength": "Meets all three principal legibility tags ('a college junior'), tightens Paragraph 2's rhythm ('everything in her was waiting'), keeps 'most erotic', and accurately frames the plan as 'meant to serve them both' while signalling to polyamory readers that it has begun to cost the planners.",
+      "weakness": "Violates sapphic Guard 4 in the worst slot by closing Paragraph 4 on 'Randi is falling for the woman she helped choose'—escalating the documented Vol 1 sapphic-deadline problem from 'want' to 'falling for' right before the tagline—and still closes Paragraph 3 on Vee wanting Randi.",
+      "revise": "Invert the final sentence of Paragraph 4 so the clause about the plan beginning to cost them takes the closing beat rather than Randi falling for Vee.",
+      "unkept": []
+    },
+    "C4": {
+      "strength": "Keeps 'most erotic', avoids over-heating Randi's Vol 1 arc into 'falling for' (staying faithful to Vol 1's rung of private want), and puts the plan's cost in the final sentence of Paragraph 4.",
+      "weakness": "Describing Vee as 'the woman she chose for him' contradicts Paragraph 1 ('they want the same woman'), trips unicorn-hunter alarms for polyamory readers and the 'staged for a man' guard for sapphic readers, omits 'a college junior', repeats 'woman' and 'Randi' clunkily, and ends Paragraph 4 on 'starting with Randi'.",
+      "revise": "Replace 'the woman she chose for him' with phrasing that reflects their shared game, add 'a college junior' for Vee, and end Paragraph 4 on the cost to both planners rather than on Randi's name.",
+      "unkept": [
+        "the woman she chose for him"
+      ]
+    },
+    "C5": {
+      "strength": "Hits all legibility tags ('a college junior'), introduces the brief's 'game' framing ('It began as their game.'), and places the cost to the planners in Paragraph 4's closing slot for polyamory readers and sapphic Guard 4.",
+      "weakness": "Replaces 'most erotic' with 'boldest', gutting the consent-as-eroticism hook for Fifty Shades refugees and romance graduates; prematurely calls Randi Vee's 'new best friend' at the ch5 meet-cute; and loads Paragraph 4 with a bloated 31-word closing sentence that repeats 'woman ... woman' and echoes 'the people who planned it' from the series line right below.",
+      "revise": "Restore 'the most erotic thing she has ever done' in Paragraph 3, change 'new best friend' to 'new friend', and cut the redundant clause from Paragraph 4's closing sentence.",
+      "unkept": [
+        "her glamorous new best friend"
+      ]
+    },
+    "C1": {
+      "strength": "Clean, taut, well-paced prose (179 words) that keeps 'most erotic', establishes the warm consent-first voice, warns off dark-romance and f/f-averse readers, and stays free of unkept plot claims.",
+      "weakness": "Fails the polyamory-romance requirement in the body copy by giving zero sign that the game turns real or costs Randi and Pace (leaving them reading as smooth schemers until the italicized tagline), reproduces the exact documented sapphic Guard 4 failure by ending Paragraph 4 on 'She is the first woman Randi has ever let herself want', and omits Vee's 'college junior' tag.",
+      "revise": "Add 'a college junior' to Vee's introduction and add a closing beat to Paragraph 4 showing that their game has turned real and begun to cost its planners.",
+      "unkept": []
+    }
+  },
+  "lines": [
+    {
+      "id": "C5",
+      "line": "It began as their game."
+    }
+  ]
+}

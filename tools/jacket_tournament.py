@@ -232,7 +232,8 @@ LEN_TARGET = (150, 200)
 LEN_MIN, LEN_MAX = 130, 230
 
 PERSONAS = REPO / "reviews" / "capture-panel" / "personas"
-READERS = [("rom-grad-bicurious", "TARGET: must want to buy"),
+READERS = [("poly-romance", "TARGET (the shelf, author 2026-12-24: Polyamory Romance): must want to buy, and must trust the deception will cost the people who planned it"),
+           ("rom-grad-bicurious", "TARGET: must want to buy"),
            ("fsog-refugee", "TARGET: must want to buy"),
            ("dark-romance", "WARN OFF: must see this is not their book"),
            ("sapphic-reader", "SECONDARY TARGET: should want to buy, knowing the romance is Vee and Pace and the women's thread builds slowly; must not be promised more between the women than this volume delivers")]
@@ -495,11 +496,14 @@ def run(a) -> None:
         # Reuse the round-1 drafts already paid for; re-gate them; judge from round 1.
         for f in sorted(rd.glob("r1-*.md")):
             cid = f.stem
-            _, k, i = cid.split("-")
+            _, k, i = cid.split("-", 2)
             t = re.sub(r"\n*<!-- gate:.*?-->\s*$", "", f.read_text(), flags=re.S).strip()
-            cands[cid] = {"drafter": k, "model": drafters.get(k, DRAFTERS[k]), "text": t,
-                          "gate": gate(t, page), "warn": warnings(t, page),
-                          "angle": angle_of.get((k, int(i) - 1), "")}
+            # Seeded runs name drafts r1-<drafter>-<seedid> and the seed r1-seed-<seedid>.
+            angle = (angle_of.get((k, int(i) - 1), "") if i.isdigit()
+                     else "author seed" if k == "seed" else f"revision of seed {i}")
+            cands[cid] = {"drafter": k, "model": "seed" if k == "seed" else drafters.get(k, DRAFTERS[k]),
+                          "text": t, "gate": gate(t, page), "warn": warnings(t, page),
+                          "angle": angle}
             print(f"  {cid}: {'PASS' if not cands[cid]['gate'] else 'GATE'} (resumed)", flush=True)
         for f in list(rd.glob("r[2-9]-*.md")) + list(rd.glob("judge-*.json")):
             f.rename(f.with_suffix(f.suffix + ".stale"))
@@ -519,7 +523,7 @@ def run(a) -> None:
             return cid, {"drafter": k, "model": m, "text": "", "gate": [f"failed: {e}"],
                          "angle": ang}
 
-    if a.seed:
+    if a.seed and not a.resume:
         # Seeded run (author 2026-12-18): the seeds compete as they are, and every drafter
         # revises each seed from the brief and the author's direction (no prose read).
         def seeded(job):

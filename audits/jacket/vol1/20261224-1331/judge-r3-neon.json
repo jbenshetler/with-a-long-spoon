@@ -1,0 +1,49 @@
+```json
+{
+  "ranking": ["C4", "C3", "C2", "C1", "C5"],
+  "notes": {
+    "C4": {
+      "strength": "Best balance across every reader persona and craft guard. Keeps the sharp above-the-fold hook and Vivienne Thorne/Vee name play, names the actual Vol 1 sapphic rung ('When Randi kisses her, Vee blushes and calls it friendship') without stating a ceiling, warns the f/f-averse reader honestly, closes paragraph 3 on Pace and Vee's Plot A agency ('bold enough to show him what she wants'), and closes paragraph 4 on both trappers caught and paying the cost ('recount' also fixes the 'every detail' soft spot).",
+      "weakness": "Trimming 'quietly' from 'starving' makes 'starving' risk a literal beat, cutting 'laughing, as if by accident' loses a touch of warmth and engineered-accident charm, and paragraph 4 ends on five choppy short sentences in a row (209 words total, slightly above the 150–200 sweet spot).",
+      "revise": "Restore 'quietly starving' and 'laughing, as if by accident' in paragraph 2, then combine two of paragraph 4's short sentences (e.g., 'Pace wants Vee more than he meant to; choosing her was the plan, falling for her was not') to smooth the cadence and stay near 200 words.",
+      "unkept": []
+    },
+    "C3": {
+      "strength": "Best prose warmth and rhythm in paragraphs 1–2, keeping the full 'quietly starving / Fine has never once been enough' emotional swell and the above-the-fold hook, while cleanly landing paragraph 4 on the shared cost ('Choosing Vee was the plan. Falling for her was not.').",
+      "weakness": "Retains the old Era-2 paragraph 3 closer ('and Vee never lets herself notice how much she wants Randi too'), violating sapphic Guards 1 and 4 by closing on a vague female-desire line without naming the kissing beat; leaves Pace's own falling implied rather than stated; and the trailing ', too' in 'cost its makers, too' wrongly implies Vee is already paying a cost in Vol 1.",
+      "revise": "Replace paragraph 3's closing clause with the concrete Vol 1 kissing beat in Vee's denial followed by a closing beat on Pace, explicitly note that Pace wants her beyond the plan in paragraph 4, and cut ', too' from the final line of paragraph 4.",
+      "unkept": []
+    },
+    "C2": {
+      "strength": "Structurally honest and well balanced from paragraph 2 onward: uses Pace's canonical verb ('waiting to be seen this closely'), closes paragraph 3 on Pace ('hungry again for Pace'), closes paragraph 4 on both Randi and Pace caught and paying the cost, and uses 'retell' honestly.",
+      "weakness": "The opening sentence is an overloaded cast-list bio-dump that kills above-the-fold pull and reads like a checklist instead of literary prose, drops the Vivienne Thorne/Vee name play, leaves 'the heat she feels with Randi' vaguer than the actual kissing beat (weakening the f/f-averse warning and sapphic Guard 1), and drops 'the first woman Randi has ever let herself want.'",
+      "revise": "Replace paragraph 1 with a sharp two-sentence premise hook naming Vivienne Thorne and the plan, move the character tags naturally into paragraph 2, and name Randi's kiss in paragraph 3 while keeping the closing beat on Pace.",
+      "unkept": []
+    },
+    "C1": {
+      "strength": "Strong opening voice, warm interiority in paragraphs 1–2, keeps 'the first woman Randi has ever let herself want' and the anti-FSoG consent hook, and signals that the plan has begun to cost them.",
+      "weakness": "Double-violates sapphic Guard 4 by closing both paragraph 3 and paragraph 4 on Randi–Vee without naming the actual Vol 1 kissing beat, inviting sapphic readers to count chapters toward sex that Vol 1 doesn't deliver; also omits Pace from the emotional entrapment in paragraph 4, making him look detached to poly-romance readers.",
+      "revise": "Move paragraph 3's closing beat back onto Pace after naming Randi's kiss in Vee's denial, and revise paragraph 4's ending so both Pace and Randi are caught and paying the cost rather than closing solely on Randi falling for Vee.",
+      "unkept": []
+    },
+    "C5": {
+      "strength": "Tightest word count (195 words, right in the 150–200 target), preserves the strong opening hook and paragraph 2 warmth, names a kissing beat, and uses 'retell' honestly.",
+      "weakness": "Saying Vee tells herself the kiss 'means nothing, then carries everything back to Pace' violates sapphic Guard 6 and triggers romance-graduate irritation by making female desire read as seasoning for a man; drops the body's 'cost' reassurance needed by the poly-romance shelf; 'Vee goes willingly' is flat; 'their goodbye kiss lingers' borrows Vol 2's lengthening-goodbye-kiss beat; and claiming neither can tell the other how real it has become contradicts Pace's explicit admission ('She got past me') in Gone.",
+      "revise": "Cut 'carries everything back to Pace' so Randi's kiss stands as its own beat in Vee's denial before pivoting cleanly to Pace, restore 'the first woman Randi has ever let herself want' and the explicit 'cost' beat in paragraph 4, and cut the inaccurate mutual-silence claim.",
+      "unkept": [
+        "neither can tell the other how real it has become"
+      ]
+    }
+  },
+  "lines": [
+    {
+      "id": "C1",
+      "line": "She is twenty-one, a college junior, quietly starving."
+    },
+    {
+      "id": "C5",
+      "line": "Randi and Pace are lovers, and they want the same woman."
+    }
+  ]
+}
+```

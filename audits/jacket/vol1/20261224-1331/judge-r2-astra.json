@@ -1,0 +1,102 @@
+{
+  "promise_checks": {
+    "C1": [
+      "KEPT: Randi and Pace are lovers who choose Vee without her knowing their plan.",
+      "KEPT: Vee is a twenty-one-year-old college junior; dissatisfaction and hunger are supported, partly through imagery.",
+      "KEPT: Glamorous Randi engineers Vee's introduction to the young mathematician Pace.",
+      "KEPT: Pace asks permission; Vee's willing participation becomes erotically consequential.",
+      "KEPT: Vee confides in Randi, who solicits details; Vee resists recognizing her attraction to Randi.",
+      "KEPT: Randi seeks accounts of Pace's encounters with Vee while intimate with him. The demand for every detail does not promise that he supplies it.",
+      "KEPT: Vee is Randi's first permitted desire for a woman, an implication the brief explicitly allows.",
+      "KEPT: The game becomes emotionally real and begins straining its makers; no particular later consequence is named."
+    ],
+    "C2": [
+      "KEPT: The concealed plan, existing lovers, Vee's age and dissatisfaction, engineered introduction, and Pace's profession match the setup.",
+      "KEPT: Vee chooses pleasure with Pace and shares confidences with Randi while denying attraction to her.",
+      "KEPT: Randi requests intimate reports from Pace and permits herself to desire a woman.",
+      "KEPT WITH RESERVATION: Falling for Vee creates emotional cost, but calling it the first sign imposes a cleaner causal sequence than the arc establishes."
+    ],
+    "C3": [
+      "KEPT: The lovers choose an unaware Vee; her age, college status, dissatisfaction, and engineered introduction match the setup.",
+      "KEPT: Pace invites rather than coerces; Vee discovers pleasure in choosing.",
+      "KEPT: Brunch confidences, kisses, and Vee's unacknowledged desire belong to this volume. Lingering kisses remain a modest promise, although the brief assigns their further lengthening to Book Two.",
+      "KEPT: Randi requests reports from Pace during their intimacy.",
+      "KEPT: Both lovers develop feelings beyond their original game, and the arrangement begins to strain them. These are permitted pressure statements."
+    ],
+    "C4": [
+      "KEPT: The lovers' concealed plan, Vee's age and college status, dissatisfaction, and engineered introduction match the setup.",
+      "KEPT: Pace offers invitations Vee chooses to accept; his attention enables her to express desire.",
+      "KEPT: Randi listens, kisses Vee, and is desired in return without Vee acknowledging that desire.",
+      "KEPT: Randi requests accounts from Pace and permits herself to want a woman for the first time.",
+      "KEPT: Choosing becomes unplanned attachment, and the game begins imposing emotional costs.",
+      "UNSUPPORTED: The claim that Randi pays first is not established by the supplied arc."
+    ],
+    "C5": [
+      "KEPT: The lovers' concealed plan, Vee's age and college status, dissatisfaction, and engineered introduction match the setup.",
+      "KEPT: Pace asks permission and Vee finds choosing erotically transformative.",
+      "KEPT: Brunch confidences and Vee's denied attraction to Randi are delivered.",
+      "KEPT: Randi requests intimate reports from Pace and permits herself to desire a woman.",
+      "KEPT: A supposedly shared enterprise becomes emotionally costly, including Randi's attachment to Vee."
+    ],
+    "C6": [
+      "KEPT: Vee's age and college status, Randi's friendship, Pace's profession, the existing lovers, and their joint selection of Vee match the setup.",
+      "KEPT: Vee's dissatisfaction, engineered introduction, and pleasure in being seen are supported.",
+      "KEPT: Pace asks permission and Vee experiences choosing as erotic.",
+      "KEPT: Randi solicits confidences; Vee rationalizes attraction to her while continuing to desire Pace.",
+      "KEPT: Randi requests accounts from Pace during their intimacy.",
+      "KEPT: Both lovers become more attached than planned and experience emerging strain."
+    ],
+    "shared": [
+      "All six promise explicit, warm polyamorous romance through the prescribed series line; none explicitly promises a consummated threesome in Book One.",
+      "The best-year-and-cost descriptor is prescribed series positioning. It should not earn credit as evidence that substantial reckoning occurs within this volume.",
+      "All six retain the consent-based dark cue without disclosing the ending.",
+      "No previous-volume jacket was supplied, so series fit can be judged only against the stated house voice.",
+      "Freshness can be checked against the supplied excerpts, but comprehensive verification requires the manuscript. Existing jacket wording is not automatically a manuscript quotation."
+    ]
+  },
+  "ranking": ["C4", "C3", "C6", "C1", "C5", "C2"],
+  "notes": {
+    "C4": {
+      "strength": "Best balance of attraction and honest delivery. Concrete kissing signals the women's actual rung, then the paragraph returns to Pace and Vee's growing agency. The invitation sentence sells consent with warmth and movement.",
+      "weakness": "The claim that Randi pays first adds unsupported chronology. The opening delays character roles, and the fine-men refrain closely echoes the supplied manuscript excerpt. Two dark closing beats overstate the warning.",
+      "revise": "Replace the final claim about who pays first with pressure on the shared plan that establishes no order of consequences.",
+      "unkept": ["its makers have begun to pay—Randi first"]
+    },
+    "C3": {
+      "strength": "The cleanest compression and strongest alternative to C4. Concrete kisses improve honesty substantially, and both lovers' changing feelings make the plan feel vulnerable rather than merely predatory.",
+      "weakness": "The women's kisses occupy a paragraph-ending payoff position, encouraging the secondary reader to expect more. The door-and-step formulation closely follows the brief's canonical consent language, and the final paragraph explains feelings more than it dramatizes them.",
+      "revise": "Move the kissing sentence inside a paragraph that closes on Vee's desire and agency with Pace.",
+      "unkept": []
+    },
+    "C6": {
+      "strength": "Best first-mention legibility: every principal has an immediate role. Returning from Randi's attention to hunger for Pace preserves the central romance, while both planners' attachment supplies useful pressure.",
+      "weakness": "The opening reads like cast registration and does not immediately establish Vee's ignorance. Abstract heat supplies less honest calibration than the delivered kisses. The fine-men language risks spending the manuscript's own phrasing.",
+      "revise": "Recast the opening around Vee receiving apparently separate friendship and courtship while identifying the lovers' concealed joint choice.",
+      "unkept": []
+    },
+    "C1": {
+      "strength": "A forceful premise above the fold, appetitive momentum, and a clear progression from deliberate choosing to involuntary attachment. Pace's asking gives the primary readers a strong purchase signal.",
+      "weakness": "The women's attraction closes the central paragraph without naming its delivered expression, raising expectations beyond the kisses. The fine-men refrain closely paraphrases the supplied manuscript line; the choosing/falling contrast is familiar marketing shorthand.",
+      "revise": "Replace the abstract paragraph-ending attraction claim with a concrete kiss beat followed by a return to Pace.",
+      "unkept": []
+    },
+    "C5": {
+      "strength": "Clear dramatic irony and convincing warmth in the listening and permission beats. The final paragraph makes Randi's attachment legible without revealing her action.",
+      "weakness": "The ending explains a shared cost through Randi alone, weakening Pace's participation in the emotional predicament. It repeats C1's vague sapphic promise and manuscript-adjacent fine-men refrain.",
+      "revise": "Give Pace's growing attachment equal weight in the final pressure sentence.",
+      "unkept": []
+    },
+    "C2": {
+      "strength": "The concealed-plan hook remains strong, and the intimate reporting arrangement makes the configuration unusually easy to understand.",
+      "weakness": "It omits Vee's college role, leaves the women's physical rung vague, and burdens its final sentence with first-woman, falling, chronology, and cost claims. The first-sign explanation feels editorial rather than seductive.",
+      "revise": "Replace the overloaded final sentence with a short statement of mounting attachment that makes no first-sign claim.",
+      "unkept": []
+    }
+  },
+  "lines": [
+    {
+      "id": "C1",
+      "line": "Now their game is beginning to cost its makers, too."
+    }
+  ]
+}

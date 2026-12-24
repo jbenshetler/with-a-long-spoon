@@ -1,0 +1,1876 @@
+[
+ {
+  "persona": "poly-romance",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "current",
+   "hybrid-closer",
+   "hybrid-noclose"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 1,
+  "likelihood": {
+   "current": 3.0,
+   "hybrid-closer": 4.0,
+   "hybrid-noclose": 3.0
+  },
+  "why": "B gives me the clearest proof that Vee has separate, active chemistry with both Randi and Pace, rather than being a prop for an established couple. The kiss, explicit promise, and feelings wrecking the plan are enough to make me want the mess.",
+  "nearly_put_off": "The secret plan screams couple-hunting and cheating-with-extra-steps; I need a serious confession and grovel when Vee finds out."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "hybrid-closer",
+   "current",
+   "hybrid-noclose"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 0,
+  "likelihood": {
+   "hybrid-closer": 4.0,
+   "current": 3.0,
+   "hybrid-noclose": 4.0
+  },
+  "why": "A gives me the clearest promise that Vee has real, urgent bonds with both Randi and Pace, plus explicit sex and enough emotional fallout to keep this from feeling like a couple casually using a third. That final line also tells me the book knows consent does not magically erase deception.",
+  "nearly_put_off": "The secret plan and established couple choosing Vee sound dangerously close to cheating with extra steps—and possibly a unicorn-hunting disaster."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "gpt-5.6-sol",
+  "rep": 2,
+  "order": [
+   "hybrid-closer",
+   "hybrid-noclose",
+   "current"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 0,
+  "likelihood": {
+   "hybrid-closer": 4.0,
+   "hybrid-noclose": 3.0,
+   "current": 3.0
+  },
+  "why": "A gives me the clearest proof that Vee is building separate, charged relationships with both of them, and “warm and explicit” plus that consent hook would get the sample onto my Kindle. It also promises the plan will actually cost Randi and Pace, which I need if I’m going to tolerate their deception.",
+  "nearly_put_off": "The established couple secretly engineering Vee’s relationships sounds dangerously like cheating with extra steps—and like she may never become their equal."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "gpt-5.6-sol",
+  "rep": 3,
+  "order": [
+   "current",
+   "hybrid-noclose",
+   "hybrid-closer"
+  ],
+  "buy": "hybrid-noclose",
+  "buy_position": 1,
+  "likelihood": {
+   "current": 3.0,
+   "hybrid-noclose": 5.0,
+   "hybrid-closer": 4.0
+  },
+  "why": "B gives me actual F/F contact, separate chemistry with Pace, and confirmation that the original couple’s feelings are getting messily real. I’d buy for the warm, explicit triad and hope Vee becomes a genuine equal fast.",
+  "nearly_put_off": "The secret plan—this is dangerously close to a couple manipulating a third, and I’ll quit if they close ranks or call deception polyamory."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "gpt-5.6-sol",
+  "rep": 4,
+  "order": [
+   "hybrid-noclose",
+   "current",
+   "hybrid-closer"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 2,
+  "likelihood": {
+   "hybrid-noclose": 4.0,
+   "current": 3.0,
+   "hybrid-closer": 5.0
+  },
+  "why": "C gives me the F/F kiss, separate chemistry with both partners, explicit promise, and enough guilt around the setup to make me need to see the fallout. That last line adds exactly the dark little hook B has without sacrificing A’s relationship detail.",
+  "nearly_put_off": "The established couple secretly planning Vee’s involvement sounds dangerously like unicorn hunting and cheating with extra steps."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "hybrid-noclose",
+   "current",
+   "hybrid-closer"
+  ],
+  "buy": "current",
+  "buy_position": 1,
+  "likelihood": {
+   "hybrid-noclose": 3.0,
+   "current": 4.0,
+   "hybrid-closer": 3.0
+  },
+  "why": "B gives me the F/F pull the way I like it, with Vee wanting Randi before she'll admit it, and the blurb moves fast with no filler. The \"plan\" is shady and I'm braced for a couple using a third, but the dark, possessive setup is exactly what I'll end up buying anyway.",
+  "nearly_put_off": "The secret plan. Randi and Pace sharing her details behind her back is cheating with extra steps, and \"what it cost the people who planned it\" makes me worried the ending is a sad one where someone has to choose. I'd check the reviews to see whether all three end up together before I commit."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "hybrid-noclose",
+   "current",
+   "hybrid-closer"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 2,
+  "likelihood": {
+   "hybrid-noclose": 3.0,
+   "current": 3.0,
+   "hybrid-closer": 4.0
+  },
+  "why": "Randi and Pace are already lovers, and Randi is the first woman she's ever wanted. That gets me the F/F and M/F pull in the blurb, and C is the only version that shows Pace falling too, so the pairings look real on both sides. 'Every yes was freely given. That was the problem.' is a great hook, though I'm wary of the secret plan and want a quick, real grovel.",
+  "nearly_put_off": "The secret plan. Vee doesn't know she's being steered, which is cheating with extra steps. I'd also want proof the three of them end up together and nobody has to choose. B almost lost me because it only hints at Pace and Vee, and it pushes the Randi attraction to 'never lets herself notice'. A is fine but has no hook line."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "claude-sonnet-5-5",
+  "rep": 2,
+  "order": [
+   "hybrid-closer",
+   "hybrid-noclose",
+   "current"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 0,
+  "likelihood": {
+   "hybrid-closer": 4.0,
+   "hybrid-noclose": 3.0,
+   "current": 2.0
+  },
+  "why": "A is the one I'd grab: it says up front it's polyamorous, and Randi is an actual participant. She kisses Vee and wants her, so the women are involved with each other and it isn't just two guys sharing a girl. The \"every yes was freely given\" line makes me think the plan gets talked out, not left as cheating with extra steps. C hides Randi's side (\"never lets herself notice\"), so I'd worry the women stay roommates.",
+  "nearly_put_off": "The secret plan. Randi and Pace running a scheme on Vee behind her back is cheating-with-extra-steps territory, and \"what it cost\" hints at a painful stretch. I'd read the reviews first to see whether it gets confessed fast and whether everyone ends up together with no one forced to choose."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "claude-sonnet-5-5",
+  "rep": 3,
+  "order": [
+   "hybrid-closer",
+   "hybrid-noclose",
+   "current"
+  ],
+  "buy": "current",
+  "buy_position": 2,
+  "likelihood": {
+   "hybrid-closer": 3.0,
+   "hybrid-noclose": 3.0,
+   "current": 4.0
+  },
+  "why": "C gives me the thing I actually hunt for: Vee not letting herself notice she wants Randi too, plus Randi's want for her, so the women are in it and not just roommates. A and B tell me Randi kisses her and Vee brushes it off as friendship, and the men get the most space. A and B also say 'the plan has begun to cost them both', and that sounds like a forced third-act breakup to me.",
+  "nearly_put_off": "The secret plan. Randi and Pace are manipulating her and keeping it from her, which feels like cheating with extra steps. 'Every yes was freely given. That was the problem' hints they'll pay for it, but none of the blurbs promise a quick confession or who ends up together. I'd read reviews first to check that it's an everyone-together HEA. C is also vaguer about the cost, so I'd be nervous about that too."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "claude-sonnet-5-5",
+  "rep": 4,
+  "order": [
+   "current",
+   "hybrid-noclose",
+   "hybrid-closer"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 2,
+  "likelihood": {
+   "current": 2.0,
+   "hybrid-noclose": 3.0,
+   "hybrid-closer": 3.0
+  },
+  "why": "C is the only one that shows Randi and Vee's pull toward each other (the kiss Vee calls friendship) and Pace falling for her, so it reads like an actual polycule and not two people using a girl. The \"every yes was freely given, that was the problem\" line is the dark hook that gets me to click.",
+  "nearly_put_off": "The secret plan. A couple engineering a third and keeping her in the dark is cheating with extra steps, and the blurb doesn't promise a quick, honest grovel or say everyone ends up together. I'd check the reviews first to see whether it's a real HEA for all three before I committed."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "current",
+   "hybrid-noclose",
+   "hybrid-closer"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 2,
+  "likelihood": {
+   "current": 3.0,
+   "hybrid-noclose": 3.0,
+   "hybrid-closer": 4.0
+  },
+  "why": "C is the only version that keeps both the kiss Vee blushes off as friendship and the 'every yes was freely given, that was the problem' gut-punch, so I know Randi actually wants her and the lie is the real conflict rather than a vague will-they-won't-they. No 'will she choose' language, it tells me who's in bed with whom, and it's explicit on the label.",
+  "nearly_put_off": ""
+ },
+ {
+  "persona": "poly-romance",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "hybrid-closer",
+   "current",
+   "hybrid-noclose"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 0,
+  "likelihood": {
+   "hybrid-closer": 4.0,
+   "current": 3.0,
+   "hybrid-noclose": 4.0
+  },
+  "why": "A and C are the same blurb, so I'd grab A; it actually shows the Randi-Vee kiss and Vee wanting her before she names it, and Pace falling off-plan makes the triad feel like it has real weight. B just tells me Vee 'never lets herself notice' she wants Randi, which is the weaker version.",
+  "nearly_put_off": "The hidden plan. 'Every yes was freely given. That was the problem' almost reads like secrecy between partners, i.e. cheating with extra steps, but the blurb promises the plan costs them, so I'd risk it."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 2,
+  "order": [
+   "hybrid-closer",
+   "current",
+   "hybrid-noclose"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 0,
+  "likelihood": {
+   "hybrid-closer": 3.0,
+   "current": 2.0,
+   "hybrid-noclose": 3.0
+  },
+  "why": "A and C are the same blurb and I'd take either — the kiss and the blush, then 'the plan has begun to cost them both,' is the only thing that makes a couple conspiring to steer a twenty-one-year-old palatable. B spells out the manipulation ('new friend, laughing, as if by accident') and the wanting ('never lets herself notice') instead of letting them arrive, and drops the whole reckoning paragraph.",
+  "nearly_put_off": "The couple-looking-for-a-third setup with 'she doesn't know there's a plan' — deception with no coercion behind it is usually where I put the book down, and nothing confirms that Randi and Vee get a real bond of their own rather than Vee being a third they close ranks around."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 3,
+  "order": [
+   "hybrid-noclose",
+   "current",
+   "hybrid-closer"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "hybrid-noclose": 2.0,
+   "current": 1.0,
+   "hybrid-closer": 1.0
+  },
+  "why": "The hidden plan between Randi and Pace is exactly the secrecy I hate, and the blurb never promises Vee becomes an equal with her own bonds instead of their project. A is the least off-putting version, but I’d still pass.",
+  "nearly_put_off": "The 'she doesn’t know there’s a plan' setup—a couple steering a third with no danger and no grovel promised—and B/C’s 'Every yes was freely given. That was the problem' makes it worse."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 4,
+  "order": [
+   "current",
+   "hybrid-closer",
+   "hybrid-noclose"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 1,
+  "likelihood": {
+   "current": 3.0,
+   "hybrid-closer": 4.0,
+   "hybrid-noclose": 4.0
+  },
+  "why": "B and C are the same blurb and they're the ones to take — the F/F is actually on the page, Randi kisses her and it's Randi's want that's the draw, not a show put on for Pace, and it promises everyone in the same bed and the schemers paying for it. A is the same book with the kiss and the 'Pace fell for her too' bit filed off, so it's vaguer on whether we get a real triad or just the setup.",
+  "nearly_put_off": "The couple-with-a-plan premise is exactly the thing that makes me squint — luring a 'starving' twenty-one-year-old is one bad chapter away from 'they used her and closed ranks.' And it never flat-out says she ends up with both of them; 'what it cost the people who planned it' could mean a grovel or could mean a mess, and I want to know which before I pay for book one."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "glm-5.3",
+  "rep": 0,
+  "order": [
+   "hybrid-noclose",
+   "hybrid-closer",
+   "current"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 1,
+  "likelihood": {
+   "hybrid-noclose": 4.0,
+   "hybrid-closer": 4.0,
+   "current": 3.0
+  },
+  "why": "Randi wanting Vee on-page and the F/F tension showing up before anyone names it is exactly what I'm here for, and B's tagline promises the secrecy blows up in their faces. C cut the line about Pace falling for her, so I can't tell if he's a real third or just a delivery mechanism for Randi's plan.",
+  "nearly_put_off": "The whole premise is a couple hunting a third with a secret plan behind her back — that's the 'used her and closed ranks' setup I one-star. I'm only buying because the blurb admits the plan 'cost them both,' which reads like real fallout and grovel coming, not a rug swept under."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "glm-5.3",
+  "rep": 1,
+  "order": [
+   "hybrid-noclose",
+   "hybrid-closer",
+   "current"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 1,
+  "likelihood": {
+   "hybrid-noclose": 3.0,
+   "hybrid-closer": 4.0,
+   "current": 2.0
+  },
+  "why": "B and A are the same book but that last line in B — 'Every yes was freely given. That was the problem.' — actually tells me the consent games are the point, not just decoration. C cut too much, including Vee's side of wanting Randi, which is the exact thing I'm checking a blurb for.",
+  "nearly_put_off": "A couple with a secret plan steering an unsuspecting woman into bed is basically 'couple hunting a third' plus deception with extra steps — if Vee doesn't find out by mid-book and make them grovel, this is a one-star waiting to happen."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "glm-5.3",
+  "rep": 2,
+  "order": [
+   "current",
+   "hybrid-closer",
+   "hybrid-noclose"
+  ],
+  "buy": "hybrid-noclose",
+  "buy_position": 2,
+  "likelihood": {
+   "current": 2.0,
+   "hybrid-closer": 3.0,
+   "hybrid-noclose": 3.0
+  },
+  "why": "I'm a sucker for a planned third who becomes real, and C at least shows me Vee wanting Randi herself on the page instead of Randi just orchestrating from the sidelines like in A. But the whole 'she doesn't know there's a plan' thing is my least favorite flavor of poly romance — secrecy between partners is cheating with extra steps, so this is a maybe-if-the-grovel-delivers buy.",
+  "nearly_put_off": "Vee being deliberately kept in the dark about Randi and Pace being lovers while they debrief her sex life in bed. If the series doesn't blow that up with a proper grovel fast, I'm one-starring it."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "glm-5.3",
+  "rep": 3,
+  "order": [
+   "current",
+   "hybrid-noclose",
+   "hybrid-closer"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 2,
+  "likelihood": {
+   "current": 2.0,
+   "hybrid-noclose": 3.0,
+   "hybrid-closer": 3.0
+  },
+  "why": "C is the only one that tells me the F/F is real and on the page (Randi kisses her, Randi wants her) AND that Pace is falling too, so nobody's just a puppet — that's the everyone-with-everyone cast I'm shopping for. A hides the women actually touching, which makes me assume it's staged, and B cutting the 'every yes was freely given, that was the problem' line loses the hook.",
+  "nearly_put_off": "The whole 'there's a plan she doesn't know about' thing reads like a couple hunting a third with cheating-adjacent secrecy, so I'd check reviews fast to make sure Vee finds out early and there's a real grovel, or I'd one-star this and warn people."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "glm-5.3",
+  "rep": 4,
+  "order": [
+   "hybrid-noclose",
+   "hybrid-closer",
+   "current"
+  ],
+  "buy": "current",
+  "buy_position": 2,
+  "likelihood": {
+   "hybrid-noclose": 3.0,
+   "hybrid-closer": 3.0,
+   "current": 4.0
+  },
+  "why": "All three are the same book, but C is the one that makes me trust the F/F is real: Vee wanting Randi and trying not to notice is the hook I'm here for, not just the guys. The 'couple with a plan' setup normally makes me run, but the blurb admits the plan costs them, so I'm gambling on a real grovel and Vee ending up an equal, not a toy.",
+  "nearly_put_off": "Vee doesn't know there's a plan — that's a couple using a third in the making, and if she doesn't find out fast and get a real apology with equal bonds of her own, I'm one-starring it."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "kimi-k3.1-pro",
+  "rep": 0,
+  "order": [
+   "current",
+   "hybrid-closer",
+   "hybrid-noclose"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "current": 1.0,
+   "hybrid-closer": 2.0,
+   "hybrid-noclose": 1.0
+  },
+  "why": "B is the most tempting because Randi actually kisses Vee and both lovers start falling for her, but all three sell me a couple secretly engineering and debriefing her seduction behind her back. That’s cheating with extra steps, and the tagline doesn’t promise me she becomes an equal or that they get the grovel they’d need.",
+  "nearly_put_off": "The secret ‘plan’ and Randi making Pace recount his sex with Vee stopped me completely; without that, B would have been an easy buy."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "kimi-k3.1-pro",
+  "rep": 1,
+  "order": [
+   "hybrid-closer",
+   "current",
+   "hybrid-noclose"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 0,
+  "likelihood": {
+   "hybrid-closer": 4.0,
+   "current": 2.0,
+   "hybrid-noclose": 3.0
+  },
+  "why": "A gives me the most to bite on: Vee wanting Randi before she’ll admit it, an actual kiss, and Pace falling for her hard enough to wreck the plan. “Warm and explicit” plus that last consent line makes it sound self-aware rather than like a couple simply collecting a third, so I’d risk the one-click.",
+  "nearly_put_off": "The secret scheme and Randi and Pace privately rehashing Vee’s sex life are dangerously close to cheating with extra steps; if the confession and consequences are weak, I’m out."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "kimi-k3.1-pro",
+  "rep": 2,
+  "order": [
+   "current",
+   "hybrid-closer",
+   "hybrid-noclose"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 1,
+  "likelihood": {
+   "current": 3.0,
+   "hybrid-closer": 4.0,
+   "hybrid-noclose": 2.0
+  },
+  "why": "B has the clearest F/F spark and promises actual emotional fallout, so I’d risk it. I need Vee to become a real equal, though, not stay the pretty project Randi and Pace pass between them.",
+  "nearly_put_off": "The deliberate secret plan is cheating-with-extra-steps adjacent, and none of them explicitly promises everyone together."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "kimi-k3.1-pro",
+  "rep": 3,
+  "order": [
+   "hybrid-closer",
+   "hybrid-noclose",
+   "current"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 0,
+  "likelihood": {
+   "hybrid-closer": 4.0,
+   "hybrid-noclose": 3.0,
+   "current": 2.0
+  },
+  "why": "A gives me the fullest three-person tangle: real heat with Pace, an actual kiss with Randi, and both planners getting emotionally snared instead of Vee simply being their pretty third. That final consent line also makes the deception sound like the central wound rather than something the book will hand-wave.",
+  "nearly_put_off": "Randi and Pace secretly managing Vee is a huge ‘established couple uses her, then closes ranks’ red flag—secrecy with extra steps. I’d need the plan exposed fairly quickly, substantial grovel, and Vee ending up as an equal with a real bond of her own with each of them."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "kimi-k3.1-pro",
+  "rep": 4,
+  "order": [
+   "hybrid-closer",
+   "current",
+   "hybrid-noclose"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 0,
+  "likelihood": {
+   "hybrid-closer": 4.0,
+   "current": 2.0,
+   "hybrid-noclose": 3.0
+  },
+  "why": "A makes the women’s desire feel urgent and specific—the kiss, Vee’s blush, Randi finally wanting a woman—and that last consent line promises the scheme will have real consequences instead of being waved away as sexy polyamory. It sounds explicit, emotionally messy, and like all three people actually matter.",
+  "nearly_put_off": "Randi and Pace engineering Vee’s seduction and privately trading details while she’s clueless is cheating-with-extra-steps adjacent; if there isn’t a serious reckoning, a massive grovel, and Vee becoming a true equal, I’m out."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "hybrid-noclose",
+   "hybrid-closer",
+   "current"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 1,
+  "likelihood": {
+   "hybrid-noclose": 4.0,
+   "hybrid-closer": 5.0,
+   "current": 4.0
+  },
+  "why": "B gives me the whole deliciously questionable setup, real emotional jeopardy, and that killer line about every yes being freely given—I’d absolutely sample-click, then probably buy. The female desire feels integral rather than decorative, and “warm and explicit” promises the mess without threatening a miserable ending.",
+  "nearly_put_off": "The secret plan edges dangerously close to manipulation dressed up as consent, and Vee being a twenty-one-year-old college junior makes me wary of a power imbalance."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "hybrid-noclose",
+   "hybrid-closer",
+   "current"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 1,
+  "likelihood": {
+   "hybrid-noclose": 4.0,
+   "hybrid-closer": 5.0,
+   "current": 4.0
+  },
+  "why": "B gives me the whole deliciously questionable setup, real bisexual tension, explicit heat, and the sharpest promise that all this wanting will have consequences. “Every yes was freely given. That was the problem” is exactly the kind of line that makes me click Buy to find out whether the book actually knows what it’s doing.",
+  "nearly_put_off": "The secret plan could tip straight into coercion dressed up as consent, and Vee being only twenty-one makes me wary."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "gpt-5.6-sol",
+  "rep": 2,
+  "order": [
+   "current",
+   "hybrid-closer",
+   "hybrid-noclose"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 1,
+  "likelihood": {
+   "current": 4.0,
+   "hybrid-closer": 5.0,
+   "hybrid-noclose": 4.0
+  },
+  "why": "B gives me the most actual chemistry—especially Randi kissing Vee and Pace losing control of his own plan—then lands the deliciously ominous consent line. I’d buy it to find out whether the book genuinely understands the ethical mess it’s creating.",
+  "nearly_put_off": "The secret plan edges dangerously close to coercion dressed up as sexy, and their being college-aged makes me wary of juvenile drama."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "gpt-5.6-sol",
+  "rep": 3,
+  "order": [
+   "hybrid-noclose",
+   "current",
+   "hybrid-closer"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 2,
+  "likelihood": {
+   "hybrid-noclose": 4.0,
+   "current": 4.0,
+   "hybrid-closer": 5.0
+  },
+  "why": "C gives me the fullest sense of the chemistry in all three directions, then lands that genuinely sharp final line about consent and deception. I’d buy it to find out whether the book truly understands the dangerous thing it’s doing.",
+  "nearly_put_off": "The secret plan could tip into coercion dressed up as sexy, and twenty-one is younger than I usually want to read."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "gpt-5.6-sol",
+  "rep": 4,
+  "order": [
+   "hybrid-noclose",
+   "hybrid-closer",
+   "current"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 1,
+  "likelihood": {
+   "hybrid-noclose": 4.0,
+   "hybrid-closer": 5.0,
+   "current": 4.0
+  },
+  "why": "B gives me the clearest promise of heat, jealousy, female desire, and an actual emotional mess, then lands the hook with “Every yes was freely given. That was the problem.” I’d buy it to find out whether the book understands the consent problem it has deliberately created.",
+  "nearly_put_off": "Vee being a twenty-one-year-old college student secretly maneuvered by an established couple—if the book romanticizes that imbalance instead of interrogating it, I’m out."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "current",
+   "hybrid-noclose",
+   "hybrid-closer"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 2,
+  "likelihood": {
+   "current": 3.0,
+   "hybrid-noclose": 3.0,
+   "hybrid-closer": 4.0
+  },
+  "why": "A threesome with a woman-on-woman thread that's actually a plan, a mathematician who asks before he takes, and \"every yes was freely given, that was the problem\" is a hook I'd click on. C has that line plus the stakes: Pace falling and the plan costing them. A is vaguer about where the book goes, and B has the plot but no killer line.",
+  "nearly_put_off": "Where Randi and Pace are watching and planning around Vee, it risks being a hot, manipulative setup that's presented as sexy. The \"best year of her life, what it cost\" line reassures me the book knows what it's doing, and the Randi/Vee kiss reads as real rather than decorative."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "hybrid-closer",
+   "current",
+   "hybrid-noclose"
+  ],
+  "buy": "hybrid-noclose",
+  "buy_position": 2,
+  "likelihood": {
+   "hybrid-closer": 4.0,
+   "current": 3.0,
+   "hybrid-noclose": 5.0
+  },
+  "why": "C has the best hook: the Randi/Pace/Vee triangle, the kiss that Vee brushes off as friendship, and 'the plan has begun to cost them both' promise real tension and a queer thread that sounds like more than decoration. I'd skip the 'every yes was freely given' tagline, since it reads as a bit smug and I'd rather have the stakes than the slogan.",
+  "nearly_put_off": "Pace 'asks before he takes' and the secret nightly recaps of Vee could be coercion dressed up as sexy, and the 'best year of her life' framing hints at a sad ending. Still, the blurb seems to know what it's doing."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "claude-sonnet-5-5",
+  "rep": 2,
+  "order": [
+   "hybrid-closer",
+   "hybrid-noclose",
+   "current"
+  ],
+  "buy": "hybrid-noclose",
+  "buy_position": 1,
+  "likelihood": {
+   "hybrid-closer": 2.0,
+   "hybrid-noclose": 4.0,
+   "current": 3.0
+  },
+  "why": "A and B have the same hook, but B gives me the setup without the line that reads as a smug tagline. It spells out the Pace/Randi/Vee triangle, including Randi's kiss that Vee brushes off as friendship, and it promises a woman-on-woman thread that isn't decorative. Pace asking before he takes is the confident-man-who-knows-what-he's-doing thing I say I'm over and still fall for.",
+  "nearly_put_off": "The 'plan' premise could turn into manufactured conflict and a miscommunication third-act breakup. 'Every yes was freely given. That was the problem.' also sounds like it's winking at itself. A and C both have that line. B is the only one without it."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "claude-sonnet-5-5",
+  "rep": 3,
+  "order": [
+   "hybrid-closer",
+   "current",
+   "hybrid-noclose"
+  ],
+  "buy": "hybrid-noclose",
+  "buy_position": 2,
+  "likelihood": {
+   "hybrid-closer": 4.0,
+   "current": 3.0,
+   "hybrid-noclose": 4.0
+  },
+  "why": "The hook is strong: a couple secretly planning to seduce her, a woman Randi is secretly into, and the \"every yes was freely given\" line makes me want to see how it goes wrong. I want the version that tells me where the plot goes. 'The plan has begun to cost them both' promises real tension and a payoff, and the Randi kiss shows the f/f thread is real and not decorative.",
+  "nearly_put_off": "'Best year of a woman's life' and the 'twenty-one and starving' heroine made me wary of a doormat or instalove setup. The college-junior detail also made me wonder if it's New Adult fluff. I dropped A for the closing line, which feels a little like a trope-list tagline, and B for being vaguer."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "claude-sonnet-5-5",
+  "rep": 4,
+  "order": [
+   "current",
+   "hybrid-closer",
+   "hybrid-noclose"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 1,
+  "likelihood": {
+   "current": 2.0,
+   "hybrid-closer": 5.0,
+   "hybrid-noclose": 4.0
+  },
+  "why": "B gives me the setup plus the actual tension: Randi kisses Vee, Pace falls harder than planned, and the plan starts costing them. That means the payoff is coming, and I get the woman-woman thread I'd never admit I'm after. \"Every yes was freely given. That was the problem.\" is a great hook, so I'd click the sample.",
+  "nearly_put_off": "The secret plan could turn into a manufactured-conflict, miscommunication plot, and \"college junior\" plus \"best year of her life\" could mean a pile of twenty-something angst. A is vaguer about where the plot goes, and I'd have to guess."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "hybrid-closer",
+   "current",
+   "hybrid-noclose"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 0,
+  "likelihood": {
+   "hybrid-closer": 5.0,
+   "current": 4.0,
+   "hybrid-noclose": 5.0
+  },
+  "why": "A and C are the same blurb, and it’s the version with the Randi kiss, Vee getting bold, and Pace falling off-plan—that’s the charged, messy setup I’d actually click. It promises warm, explicit polyamory with a real woman-wanting-woman thread instead of just gesturing at it.",
+  "nearly_put_off": "The secret “plan” could easily become coercion dressed up as sexy; “every yes was freely given” is doing a lot of work there."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "error": "Extra data: line 5 column 2 (char 444)"
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 2,
+  "order": [
+   "hybrid-closer",
+   "current",
+   "hybrid-noclose"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 0,
+  "likelihood": {
+   "hybrid-closer": 5.0,
+   "current": 3.0,
+   "hybrid-noclose": 4.0
+  },
+  "why": "The premise is specific instead of a trope list, the wlw thread with Randi sounds real rather than decorative, and 'every yes was freely given. That was the problem' is the kind of line that tells me the book knows exactly what it's doing. B spells out Vee's wanting ('never lets herself notice') and drops the cost of the plan, and C cuts that closing line, which is the best thing in any of the three.",
+  "nearly_put_off": "She doesn't know there's a plan — that's one step from a deception plot, and polyamory setups can slide into coercion presented as sexy. The 'freely given' line and 'choosing Vee was the plan, falling for her was not' are what talked me back."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 3,
+  "order": [
+   "hybrid-closer",
+   "current",
+   "hybrid-noclose"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 0,
+  "likelihood": {
+   "hybrid-closer": 4.0,
+   "current": 3.0,
+   "hybrid-noclose": 3.0
+  },
+  "why": "A is the one — 'Every yes was freely given. That was the problem' is the line that got me, because it says the book is interrogating the plan's ethics instead of selling me a sneaky threesome, and it still keeps the bit where Vee gets bold enough to show Pace what she wants instead of just blushing. C drops the thesis line and B drops the 'falling for her was not' stakes, and I want both.",
+  "nearly_put_off": "The 'plan' itself — two lovers quietly steering a woman into bed without telling her — is exactly the coercion-dressed-as-sexy setup I normally DNF, and 'college junior, twenty-one' made me brace for a giggly heroine. The reframe plus 'warm and explicit, about the best year of a woman's life and what it cost the people who planned it' is what kept me clicking."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 4,
+  "order": [
+   "hybrid-noclose",
+   "current",
+   "hybrid-closer"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 2,
+  "likelihood": {
+   "hybrid-noclose": 4.0,
+   "current": 4.0,
+   "hybrid-closer": 5.0
+  },
+  "why": "C keeps the kiss with Randi and the 'every yes was freely given' twist, so it's not staging her curiosity as a phase and it knows the consent is the problem. That's the messy, explicit, charged premise I'd actually click.",
+  "nearly_put_off": "The secret plan could tip into manufactured miscommunication, but the blurb promises the fall is the cost, not a third-act fakeout."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "glm-5.3",
+  "rep": 0,
+  "order": [
+   "hybrid-noclose",
+   "current",
+   "hybrid-closer"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 2,
+  "likelihood": {
+   "hybrid-noclose": 4.0,
+   "current": 4.0,
+   "hybrid-closer": 4.0
+  },
+  "why": "It's basically one blurb three ways, and the manipulation-underneath thing is a red flag I'd normally run from—but 'every yes was freely given. That was the problem' is a line that knows what it's doing, and a heroine who wants the other woman too (not just as a decorative phase) is my exact weakness. C gives me the most of both threads.",
+  "nearly_put_off": "Randi and Pace basically grooming her toward a 'plan' reads coercion-flavored, and I'd be checking reviews the second I got suspicious that Vee stays a doormat about it."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "glm-5.3",
+  "rep": 1,
+  "order": [
+   "hybrid-closer",
+   "hybrid-noclose",
+   "current"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 0,
+  "likelihood": {
+   "hybrid-closer": 4.0,
+   "hybrid-noclose": 4.0,
+   "current": 4.0
+  },
+  "why": "The Randi-kisses-her-and-Vee-calls-it-friendship beat is the whole hook for me—that's the safe-distance curiosity I actually linger on, and 'every yes was freely given. that was the problem' is a first line that knows what it's doing. A and B are identical so I'd just grab whichever loaded first.",
+  "nearly_put_off": "A blurb that's mostly plot summary usually means flat interiority, and Randi puppetmastering Vee toward Pace edges toward the manipulation-as-romance thing I DNF over—so the reviews had better tell me Vee gets agency, not just orgasms."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "glm-5.3",
+  "rep": 2,
+  "order": [
+   "hybrid-closer",
+   "hybrid-noclose",
+   "current"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 0,
+  "likelihood": {
+   "hybrid-closer": 4.0,
+   "hybrid-noclose": 4.0,
+   "current": 3.0
+  },
+  "why": "The Randi kiss and 'falling for her was not the plan' is what sells me—the slow-burn of Vee wanting a woman and calling it friendship is exactly my catnip, and C's blurb strips that out. A and B are identical anyway, so I'd grab whichever.",
+  "nearly_put_off": "The whole premise is manipulation with a bow on it—two lovers 'planning' a starving twenty-one-year-old like a project. If it didn't promise that it costs them something, I'd call it a red flag with abs and pass."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "glm-5.3",
+  "rep": 3,
+  "order": [
+   "hybrid-closer",
+   "current",
+   "hybrid-noclose"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 0,
+  "likelihood": {
+   "hybrid-closer": 5.0,
+   "current": 4.0,
+   "hybrid-noclose": 5.0
+  },
+  "why": "The Randi-kissing-Vee-'friendship' bit is what sells me—that slow-burn bi awakening plus 'every yes was freely given, that was the problem' tells me the consent games are deliberate and the book knows what it's doing. Explicit, warm, and there's an actual secret building instead of four hundred pages of waiting.",
+  "nearly_put_off": "The manipulation plot could curdle into coercion-sold-as-sexy if handled lazy, and 'the plan' setup smells like a third-act betrayal I'd DNF over—but 'what it cost them' suggests the book is honest about it, so I'd sample first."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "glm-5.3",
+  "rep": 4,
+  "order": [
+   "current",
+   "hybrid-noclose",
+   "hybrid-closer"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 2,
+  "likelihood": {
+   "current": 4.0,
+   "hybrid-noclose": 4.0,
+   "hybrid-closer": 5.0
+  },
+  "why": "The 'every yes was freely given, that was the problem' line is doing a lot of work, and C is the only one that gives me both the emotional fallout (Pace falling for her, the plan costing them) AND that hook—plus a heroine wanting the other woman that doesn't look staged for anyone. This is sample-click territory immediately.",
+  "nearly_put_off": "A couple grooming a naive twenty-one-year-old who 'doesn't know there's a plan' is one bad review away from reading as coercive predator fantasy—I'd check reviews fast to confirm the consent talk is real, not just marketing."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "kimi-k3.1-pro",
+  "rep": 0,
+  "order": [
+   "hybrid-closer",
+   "hybrid-noclose",
+   "current"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 0,
+  "likelihood": {
+   "hybrid-closer": 5.0,
+   "hybrid-noclose": 4.0,
+   "current": 4.0
+  },
+  "why": "A has the most charge and the most actual trouble: the Randi kiss, Vee getting bolder, and Pace catching feelings all promise scenes I’d read for, not just a clever premise. That last line also makes me trust the book knows consent doesn’t magically make the scheme okay.",
+  "nearly_put_off": "Vee being the only one who doesn’t know there’s a plan—if the book romanticizes that deception instead of making it cost everybody, I’m out."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "kimi-k3.1-pro",
+  "rep": 1,
+  "order": [
+   "hybrid-noclose",
+   "hybrid-closer",
+   "current"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 1,
+  "likelihood": {
+   "hybrid-noclose": 4.0,
+   "hybrid-closer": 5.0,
+   "current": 3.0
+  },
+  "why": "B gives me the most charged version of the same setup: the Randi kiss, Pace falling harder than intended, and that killer final line make the consent-and-deception knot feel like an actual plot. “Warm and explicit” plus real woman-woman wanting gets my money.",
+  "nearly_put_off": "Vee not knowing there’s a plan—if the manipulation gets hand-waved as sexy or romantic rather than genuinely costly, I’d be out."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "kimi-k3.1-pro",
+  "rep": 2,
+  "order": [
+   "hybrid-closer",
+   "hybrid-noclose",
+   "current"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 0,
+  "likelihood": {
+   "hybrid-closer": 5.0,
+   "hybrid-noclose": 4.0,
+   "current": 4.0
+  },
+  "why": "A, easily: that final line makes the consent language feel dangerous instead of dutiful, and the Randi/Vee/Pace dynamic promises heat with actual emotional consequences. I’d one-click on the strength of the voice, provided the sample didn’t turn coy.",
+  "nearly_put_off": "Vee not knowing there’s a plan is manipulative as hell; if the book romanticizes the deception or eventually shuffles Randi aside for a tidy couple, I’m out."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "kimi-k3.1-pro",
+  "rep": 3,
+  "order": [
+   "current",
+   "hybrid-noclose",
+   "hybrid-closer"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 2,
+  "likelihood": {
+   "current": 4.0,
+   "hybrid-noclose": 4.0,
+   "hybrid-closer": 5.0
+  },
+  "why": "C gives me the most charge and the clearest promise of an actual plot: Vee wanting both of them, Pace losing control of the scheme, and that final line suggesting the book understands consent doesn’t make manipulation harmless. It sounds warm, filthy, and likely to hurt in the interesting way rather than just rearrange the furniture.",
+  "nearly_put_off": "The blurb seems awfully eager to make me sympathize with two people engineering a twenty-one-year-old’s seduction, and “Book One” makes me suspect the real ending is being held hostage."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "kimi-k3.1-pro",
+  "rep": 4,
+  "order": [
+   "hybrid-noclose",
+   "hybrid-closer",
+   "current"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 1,
+  "likelihood": {
+   "hybrid-noclose": 4.0,
+   "hybrid-closer": 5.0,
+   "current": 3.0
+  },
+  "why": "B has the sharpest version of the hook: female desire Vee won't admit, an explicitly filthy little retelling ritual, and that final line promising the book knows consent doesn't make manipulation harmless. Warm, explicit, messy, and with an actual cost? Fine, take my money.",
+  "nearly_put_off": "The secret plan almost made me bail—if Vee is just a naive college toy and the book expects me to find that sexy, I'm out; 'college junior' also makes me brace for juvenile prose."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "current",
+   "hybrid-closer",
+   "hybrid-noclose"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 1,
+  "likelihood": {
+   "current": 4.0,
+   "hybrid-closer": 5.0,
+   "hybrid-noclose": 4.0
+  },
+  "why": "B gives me the strongest sense that Vee’s desire is truly hers while the secret plan is going to hurt in ways that matter. Being precisely desired, becoming bold enough to ask for what she wants, and Pace falling harder than intended—that’s the pull I’d buy for.",
+  "nearly_put_off": "The hidden plan could curdle into manipulation, but “Every yes was freely given” convinces me the book knows exactly where the dangerous line is."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "hybrid-closer",
+   "hybrid-noclose",
+   "current"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 0,
+  "likelihood": {
+   "hybrid-closer": 5.0,
+   "hybrid-noclose": 4.0,
+   "current": 4.0
+  },
+  "why": "A gives me the strongest sense that Vee is being awakened by two people who are intensely, specifically focused on her, while the secret plan is already becoming emotionally expensive. That last line turns all the careful consent language into a promise of real trouble instead of a reassurance pamphlet.",
+  "nearly_put_off": "The repeated emphasis on Pace asking and taking only what she gives almost felt too carefully protective, but the secrecy and the cost pulled it back into dangerous territory."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gpt-5.6-sol",
+  "rep": 2,
+  "order": [
+   "hybrid-noclose",
+   "current",
+   "hybrid-closer"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 2,
+  "likelihood": {
+   "hybrid-noclose": 4.0,
+   "current": 3.0,
+   "hybrid-closer": 5.0
+  },
+  "why": "C gives me the whole pull: Vee becoming bolder under that precise attention, Randi’s forbidden wanting, and Pace falling hard enough to ruin his own plan. “Every yes was freely given. That was the problem” turns the consent language from reassurance into a sharp, complicated hook.",
+  "nearly_put_off": "The explicit insistence that Pace asks and every yes is freely given almost sounded like safety-copy, but the secrecy and emotional cost give it teeth."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gpt-5.6-sol",
+  "rep": 3,
+  "order": [
+   "hybrid-noclose",
+   "current",
+   "hybrid-closer"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 2,
+  "likelihood": {
+   "hybrid-noclose": 4.0,
+   "current": 4.0,
+   "hybrid-closer": 5.0
+  },
+  "why": "C gives me the whole pull: Vee becoming bolder under precise attention, Randi's secret hunger, and Pace falling hard enough to wreck the plan. That last line turns freely chosen desire into the danger instead of reassuring me about it, and I need to know what it costs them.",
+  "nearly_put_off": "The secret plan could tip from delicious manipulation into treating Vee like a shared project, especially because she's only twenty-one."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gpt-5.6-sol",
+  "rep": 4,
+  "order": [
+   "hybrid-noclose",
+   "hybrid-closer",
+   "current"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 1,
+  "likelihood": {
+   "hybrid-noclose": 4.0,
+   "hybrid-closer": 5.0,
+   "current": 4.0
+  },
+  "why": "B gives me the whole charged setup—Vee being precisely wanted, the secret arrangement, Randi’s hunger, and Pace falling outside the plan—then makes consent itself part of the emotional complication. That final line promises betrayal and cost without telling me Vee’s desire wasn’t truly hers.",
+  "nearly_put_off": "“Every yes was freely given” almost sounds like consent-copy reassurance, but “That was the problem” turns it back into a hook."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "hybrid-closer",
+   "current",
+   "hybrid-noclose"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 0,
+  "likelihood": {
+   "hybrid-closer": 4.0,
+   "current": 3.0,
+   "hybrid-noclose": 3.0
+  },
+  "why": "A gives me everything that hooks me: an ordinary woman starving for more, precisely desired, with a secret plan humming under the heat. The Randi kiss and Pace falling harder than he meant to add tension and cost. B is leaner and more mysterious, but it tells me less about what happens. C has the same setup but ends without the line \"Every yes was freely given. That was the problem,\" which is the best hook in any of them.",
+  "nearly_put_off": "The plan being hidden from her. I'd want her desire to stay her own and not become a game she's being played in. The \"every yes was freely given\" line and the cost to the planners reassured me enough to go on."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "hybrid-closer",
+   "hybrid-noclose",
+   "current"
+  ],
+  "buy": "hybrid-noclose",
+  "buy_position": 1,
+  "likelihood": {
+   "hybrid-closer": 2.0,
+   "hybrid-noclose": 4.0,
+   "current": 3.0
+  },
+  "why": "B gives me the plan, the secret, and Pace getting in deeper than he meant to, and it has the ordinary-woman-seen-so-precisely-she-gets-bold pull, with Randi's hidden want humming underneath. A's \"Every yes was freely given. That was the problem.\" reads like a reassurance, so it shuts out the unease that makes me want to read on. C is the most tease and the least stakes.",
+  "nearly_put_off": "The \"plan\" is a bit of manipulation, and the copy leans on consent, with \"asks before he takes\". That's close to pamphlet-careful. I'd still follow it, because the wanting is hers and the secret has a cost."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "claude-sonnet-5-5",
+  "rep": 2,
+  "order": [
+   "current",
+   "hybrid-closer",
+   "hybrid-noclose"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 1,
+  "likelihood": {
+   "current": 2.0,
+   "hybrid-closer": 5.0,
+   "hybrid-noclose": 3.0
+  },
+  "why": "B gives me what hooks me: an ordinary, starving woman being wanted so precisely that she gets bold, plus the kiss she calls friendship and the secret watching in Pace's lap. A is vaguer and has none of the pull. C has the same heat as B but drops the closing line, 'Every yes was freely given. That was the problem,' and that line is what tells me something will go wrong.",
+  "nearly_put_off": "The polyamorous setup is a quiet manipulation, because she's steered and doesn't know about the plan. 'Asks before he takes' also sounds a bit careful. But the line about the plan costing them keeps it gray and charged without making anyone cruel."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "claude-sonnet-5-5",
+  "rep": 3,
+  "order": [
+   "hybrid-noclose",
+   "hybrid-closer",
+   "current"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 1,
+  "likelihood": {
+   "hybrid-noclose": 3.0,
+   "hybrid-closer": 4.0,
+   "current": 4.0
+  },
+  "why": "A woman who's never been enough for \"fine\" being precisely, attentively wanted, plus a secret plan and Randi hungry in the background, is the pull I look for. B keeps the 'Pace asks before he takes' heat and the 'Every yes was freely given. That was the problem.' line, which promises a gray, costly story without cruelty. It also gives me more of Vee's boldness.",
+  "nearly_put_off": "The 'asks before he takes' consent language borders on pamphlet-careful, and a plan built on her not knowing is a little cold. The hook line and the 'she doesn't know' secret kept me in."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "claude-sonnet-5-5",
+  "rep": 4,
+  "order": [
+   "current",
+   "hybrid-closer",
+   "hybrid-noclose"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 1,
+  "likelihood": {
+   "current": 2.0,
+   "hybrid-closer": 5.0,
+   "hybrid-noclose": 3.0
+  },
+  "why": "B gives me the pull I'm after: an ordinary woman precisely desired, a kiss she calls friendship, and a plan that's costing everyone something. The 'Every yes was freely given. That was the problem.' line hooks me. A is too vague about what happens, and C has the same setup but loses the closing hook.",
+  "nearly_put_off": "The 'warm' and 'freely given' framing is a bit careful and reassuring, and a plan to steer her without her knowing is gray. It stays in because the want is hers and it costs them."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "hybrid-closer",
+   "current",
+   "hybrid-noclose"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 0,
+  "likelihood": {
+   "hybrid-closer": 5.0,
+   "current": 3.0,
+   "hybrid-noclose": 5.0
+  },
+  "why": "A gives me the exact pull I want: Vee being precisely desired until she gets bold, Randi's kiss she blushes off as friendship, and a hidden plan that actually costs the people who made it. It's transgressive with feeling, and Vee's desire stays hers.",
+  "nearly_put_off": "The hidden plan and “Every yes was freely given. That was the problem” almost read like engineered consent, which I hate—but the cost to Randi and Pace and the focus on Vee's wanting make me willing to try it."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "hybrid-noclose",
+   "current",
+   "hybrid-closer"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 2,
+  "likelihood": {
+   "hybrid-noclose": 4.0,
+   "current": 3.0,
+   "hybrid-closer": 5.0
+  },
+  "why": "C has the whole pull: Vee is ordinary and starving for more, the secret plan gives me the steering and obsession, and the cost to Randi and Pace makes the heat feel like it means something. The added line about every yes being freely given and still being the problem promises transgression with weight, not coercion with a wink.",
+  "nearly_put_off": "The 'every yes was freely given' line almost sounded like a reassurance pamphlet, but 'that was the problem' turned it into tension instead of a waiver."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 2,
+  "order": [
+   "hybrid-noclose",
+   "hybrid-closer",
+   "current"
+  ],
+  "buy": "hybrid-noclose",
+  "buy_position": 0,
+  "likelihood": {
+   "hybrid-noclose": 5.0,
+   "hybrid-closer": 4.0,
+   "current": 3.0
+  },
+  "why": "A gives me the ordinary girl made bold by being precisely wanted, the hidden plan, and the cost landing on the people who set it in motion. That last line about choosing her being the plan and falling for her not is exactly the pull I want.",
+  "nearly_put_off": "The secret plan made me wary—steering without her knowledge can slide into coercion—but A keeps every yes hers and makes the deceit cost them, so I'd risk it."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 3,
+  "order": [
+   "current",
+   "hybrid-closer",
+   "hybrid-noclose"
+  ],
+  "buy": "current",
+  "buy_position": 0,
+  "likelihood": {
+   "current": 5.0,
+   "hybrid-closer": 3.0,
+   "hybrid-noclose": 3.0
+  },
+  "why": "A keeps the charge in what Vee doesn't let herself notice and makes Randi's steering feel like a slow pull rather than a gimmick. The plan gives me the secrets and the cost, while every yes still belongs to Vee.",
+  "nearly_put_off": "The two-lovers-with-a-plan setup edges toward coercion, and B/C's “blushes and calls it friendship” line almost made me roll my eyes."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 4,
+  "order": [
+   "hybrid-noclose",
+   "current",
+   "hybrid-closer"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 2,
+  "likelihood": {
+   "hybrid-noclose": 4.0,
+   "current": 2.0,
+   "hybrid-closer": 5.0
+  },
+  "why": "C keeps everything that gets me — the starving girl being seen so precisely it makes her bold, the scheming lovers paying for what they planned — and then lands 'every yes was freely given, that was the problem,' which is the transgression-with-feeling I'm actually here for. B goes soft in two places, 'quietly starving' and 'never lets herself notice,' and loses the cost; A has the cost but not the line that made my stomach drop.",
+  "nearly_put_off": "'She doesn't know there's a plan' reads like the heroine being managed behind her back, which is the mafia-book move I quit — the 'every yes was freely given' line is the only thing that tells me her wanting is hers and the schemers are the ones who bleed for it."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "glm-5.3",
+  "rep": 0,
+  "order": [
+   "hybrid-closer",
+   "hybrid-noclose",
+   "current"
+  ],
+  "buy": "current",
+  "buy_position": 2,
+  "likelihood": {
+   "hybrid-closer": 4.0,
+   "hybrid-noclose": 4.0,
+   "current": 5.0
+  },
+  "why": "C is the one where I can feel Vee wanting and not letting herself know it—that line about Randi is the whole pull for me, an ordinary girl being wanted by two people and discovering her own hunger underneath. The other two give me more of the schemers' side, and I'd rather live inside her not-quite-admitted wanting.",
+  "nearly_put_off": "The manipulation plot—she doesn't know there's a plan—and 'every yes was freely given, that was the problem' almost read like the book will admire the deception. I'm banking on the warmth and the freely-given part holding."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "glm-5.3",
+  "rep": 1,
+  "order": [
+   "hybrid-noclose",
+   "hybrid-closer",
+   "current"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 1,
+  "likelihood": {
+   "hybrid-noclose": 4.0,
+   "hybrid-closer": 5.0,
+   "current": 3.0
+  },
+  "why": "B gives me everything: the steering, the secret, the heat, and 'Every yes was freely given. That was the problem.' — that line promises the obsession I'm here for without asking me to admire anyone's cruelty. A cuts that line and C loses Pace falling and the plan costing them, which is the ache underneath the heat.",
+  "nearly_put_off": "A plan she doesn't know about could curdle into a no that never counted — but the copy insists her yes is real and she goes to him because she's starving too, so I trust it enough to one-click."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "glm-5.3",
+  "rep": 2,
+  "order": [
+   "hybrid-closer",
+   "hybrid-noclose",
+   "current"
+  ],
+  "buy": "current",
+  "buy_position": 2,
+  "likelihood": {
+   "hybrid-closer": 4.0,
+   "hybrid-noclose": 4.0,
+   "current": 5.0
+  },
+  "why": "The setup has exactly the pull I'm hunting—she's chosen, steered, wanted with total focus, and the consent is the heat, not the excuse. C wins because Vee wanting Randi too and refusing to notice it gives her a hunger of her own, not just something being done to her.",
+  "nearly_put_off": "The 'there's a plan she doesn't know about' could tip into manipulation-as-cruelty if it goes wrong, and 'every yes was freely given, that was the problem' is doing a lot of heavy lifting to convince me."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "glm-5.3",
+  "rep": 3,
+  "order": [
+   "hybrid-noclose",
+   "hybrid-closer",
+   "current"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 1,
+  "likelihood": {
+   "hybrid-noclose": 4.0,
+   "hybrid-closer": 5.0,
+   "current": 3.0
+  },
+  "why": "The setup has exactly the pull I'm hunting: a plan, steering she doesn't see, a man precisely focused on her—and B's tagline lands it, 'Every yes was freely given. That was the problem' tells me the consent is real and the intensity is the point. A is nearly the same but ends soft; C trims Pace falling for her and reads more careful.",
+  "nearly_put_off": "The 'warm and explicit' pamphlet-y framing in the series line almost lost me, and Randi engineering the whole thing could tip into manipulation played cute if the book winks at Vee instead of aching for her."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "glm-5.3",
+  "rep": 4,
+  "order": [
+   "current",
+   "hybrid-closer",
+   "hybrid-noclose"
+  ],
+  "buy": "hybrid-noclose",
+  "buy_position": 2,
+  "likelihood": {
+   "current": 4.0,
+   "hybrid-closer": 4.0,
+   "hybrid-noclose": 4.0
+  },
+  "why": "This is the pull I've been chasing since Fifty Shades: an ordinary girl starving for more, so precisely wanted that saying yes becomes the thrill, with a plan underneath and real cost attached—the consent is explicit and the heat means something. A is nearly identical but thinner on the emotional stakes (no Randi kiss, no Pace falling), so I'd grab the fuller version.",
+  "nearly_put_off": "The 'she doesn't know there's a plan' setup flirts with steering I've hated in other books—but 'every yes was freely given, that was the problem' tells me the transgression is in the wanting, not cruelty toward her."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "kimi-k3.1-pro",
+  "rep": 0,
+  "order": [
+   "current",
+   "hybrid-closer",
+   "hybrid-noclose"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 1,
+  "likelihood": {
+   "current": 4.0,
+   "hybrid-closer": 5.0,
+   "hybrid-noclose": 4.0
+  },
+  "why": "B has the strongest pull: Vee’s desire feels active, Randi’s hunger is vivid, and “Every yes was freely given. That was the problem” promises a beautiful emotional trap with a real cost underneath the heat.",
+  "nearly_put_off": "The secret plan almost made the consent language feel like a reassuring wrapper for manipulation; I’d drop it fast if the betrayal were played with a wink or Vee’s wanting stopped being hers."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "kimi-k3.1-pro",
+  "rep": 1,
+  "order": [
+   "hybrid-noclose",
+   "current",
+   "hybrid-closer"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 2,
+  "likelihood": {
+   "hybrid-noclose": 4.0,
+   "current": 3.0,
+   "hybrid-closer": 5.0
+  },
+  "why": "The kiss, Vee getting bold enough to show Pace what she wants, and Pace falling for her make the desire feel mutual and expensive rather than merely engineered. “Every yes was freely given. That was the problem” is the nasty little emotional knot that would make me one-click.",
+  "nearly_put_off": "The plan could turn Vee into a prop in Randi and Pace’s story; I need her hunger to stay hers, not just be something they skillfully manage."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "kimi-k3.1-pro",
+  "rep": 2,
+  "order": [
+   "hybrid-closer",
+   "current",
+   "hybrid-noclose"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 0,
+  "likelihood": {
+   "hybrid-closer": 5.0,
+   "current": 3.0,
+   "hybrid-noclose": 4.0
+  },
+  "why": "A gives me Vee’s hunger and growing boldness alongside the secret plan, Pace’s unintended obsession, and a cost for everyone involved—that’s the swept-up, emotionally dangerous mess I want. B feels thinner because Vee mostly doesn’t let herself notice what she wants, and the planners’ feelings don’t carry the same stakes.",
+  "nearly_put_off": "The consent slogans and “warm and explicit” nearly sounded a little too carefully reassuring, but “Every yes was freely given. That was the problem.” promised enough emotional transgression to pull me in."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "kimi-k3.1-pro",
+  "rep": 3,
+  "order": [
+   "hybrid-noclose",
+   "current",
+   "hybrid-closer"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 2,
+  "likelihood": {
+   "hybrid-noclose": 4.0,
+   "current": 4.0,
+   "hybrid-closer": 5.0
+  },
+  "why": "C has the most dangerous pull: Vee blushing and growing bolder under Pace’s precise desire, Randi’s hunger, and a secret plan that starts costing them when wanting becomes falling. That final line makes the freely given yeses feel like the sharp edge, not a reassurance.",
+  "nearly_put_off": "I almost balked at two lovers engineering her seduction; if Vee becomes their plaything rather than a woman discovering her own wanting, I’m out."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "kimi-k3.1-pro",
+  "rep": 4,
+  "order": [
+   "hybrid-noclose",
+   "current",
+   "hybrid-closer"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 2,
+  "likelihood": {
+   "hybrid-noclose": 4.0,
+   "current": 4.0,
+   "hybrid-closer": 5.0
+  },
+  "why": "C gives me the most to ache over: Vee becoming bold under such precise wanting, the kiss she won’t name, Pace falling harder than planned, and that final line turning every yes into a threat. I’d buy it for the obsession and the emotional wreckage waiting underneath the warmth.",
+  "nearly_put_off": "The hidden plan could curdle into Vee being used as a prop, and the repeated reassurance about freely given yeses nearly sounded too careful—but C’s last line makes it feel like a complication, not a disclaimer."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "hybrid-noclose",
+   "current",
+   "hybrid-closer"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 2,
+  "likelihood": {
+   "hybrid-noclose": 3.0,
+   "current": 3.0,
+   "hybrid-closer": 4.0
+  },
+  "why": "C gives me the whole deliciously manipulative setup and then lands the sharpest hook: every yes was freely given, and somehow that’s the problem. Poly usually isn’t my fixation, but it’s clearly flagged, and Randi making Pace recount every detail is messy enough to get my click.",
+  "nearly_put_off": "The sharing/poly setup and the warning that this is only Book One."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "hybrid-noclose",
+   "current",
+   "hybrid-closer"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 2,
+  "likelihood": {
+   "hybrid-noclose": 3.0,
+   "current": 3.0,
+   "hybrid-closer": 4.0
+  },
+  "why": "C gives me the whole deliciously unethical setup plus the sharpest hook: every yes was freely given, and somehow that’s the problem. I’m wary of sharing, but the obsessive recounting and secret plan would absolutely get the sample click.",
+  "nearly_put_off": "“Warm” polyamorous romance sounds dangerously close to everyone communicating maturely while I wait for something unhinged to happen."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "gpt-5.6-sol",
+  "rep": 2,
+  "order": [
+   "hybrid-noclose",
+   "current",
+   "hybrid-closer"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 2,
+  "likelihood": {
+   "hybrid-noclose": 3.0,
+   "current": 3.0,
+   "hybrid-closer": 4.0
+  },
+  "why": "C gives me the whole deliciously manipulative setup, actual chemistry with both of them, and that last line is the one that gets the sample downloaded. I’m not usually shopping for poly, but it’s clearly flagged, and making consent itself part of the trap is interesting enough to sell me.",
+  "nearly_put_off": "“Warm” and polyamorous—I want obsession with teeth, not a wholesome throuple discovering communication."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "gpt-5.6-sol",
+  "rep": 3,
+  "order": [
+   "hybrid-noclose",
+   "hybrid-closer",
+   "current"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 1,
+  "likelihood": {
+   "hybrid-noclose": 3.0,
+   "hybrid-closer": 4.0,
+   "current": 3.0
+  },
+  "why": "B gives me the sharpest little knife with “Every yes was freely given. That was the problem,” while keeping enough jealousy, secrecy, and emotional mess to make the poly setup feel dangerous instead of decorative. I want to know exactly how that plan detonates.",
+  "nearly_put_off": "Polyamorous and “warm” are not usually my click-fast words, and Vee sounds dangerously close to being maneuvered through her own story."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "gpt-5.6-sol",
+  "rep": 4,
+  "order": [
+   "hybrid-noclose",
+   "hybrid-closer",
+   "current"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 1,
+  "likelihood": {
+   "hybrid-noclose": 3.0,
+   "hybrid-closer": 4.0,
+   "current": 3.0
+  },
+  "why": "B gives me the clearest emotional trap, and “Every yes was freely given. That was the problem” is exactly the kind of charged line that gets the sample downloaded before common sense intervenes. The secret orchestration and Pace falling harder than planned promise actual consequences, not just a pretty threesome.",
+  "nearly_put_off": "The polyamory—I'm usually here for one terrifyingly exclusive fixation, and this could easily feel like sharing dressed up as devotion."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "current",
+   "hybrid-closer",
+   "hybrid-noclose"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 1,
+  "likelihood": {
+   "current": 2.0,
+   "hybrid-closer": 4.0,
+   "hybrid-noclose": 3.0
+  },
+  "why": "B gives me the hook, the Randi/Pace/Vee triangle and the fact that Pace is falling too, and it tells me the Randi-kisses-Vee thing is in the book. I'm only mildly curious about the f/f, and it's flagged here so I won't feel tricked. It's poly, not the villain-obsessed-with-her setup I usually go for, but the watching and secret-planning has a stalker-ish hum. 'Every yes was freely given. That was the problem.' is a good line.",
+  "nearly_put_off": "It's warm, consensual poly with no morally gray hero, so it might be 'not dark, just rude' with a soft center. The 'best year of a woman's life and what it cost' line also hints at a sad ending, which I don't want."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "current",
+   "hybrid-noclose",
+   "hybrid-closer"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 2,
+  "likelihood": {
+   "current": 3.0,
+   "hybrid-noclose": 4.0,
+   "hybrid-closer": 5.0
+  },
+  "why": "It's a poly MMF slow-burn with a woman who wants both of them, and the secret plan with Randi in Pace's lap hearing every detail is the hook. C has the most menace-adjacent voice, and 'Every yes was freely given. That was the problem.' is the charged line that gets me to click. It also states the cost of the plan plainly.",
+  "nearly_put_off": "It's very soft for my taste. 'Pace asks before he takes' is the opposite of dark, and 'warm' reads more golden retriever than morally gray. The college-junior setup and the fact that it's a series opener made me hesitate too."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "claude-sonnet-5-5",
+  "rep": 2,
+  "order": [
+   "current",
+   "hybrid-noclose",
+   "hybrid-closer"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 2,
+  "likelihood": {
+   "current": 2.0,
+   "hybrid-noclose": 3.0,
+   "hybrid-closer": 4.0
+  },
+  "why": "It's not my usual mafia stack, but the premise has real voice and menace: the secret plan, her being watched and discussed, and Randi's longing. It also tells me up front that it's a polyamorous MMF-with-F/F flavor, so I don't feel tricked. C has the most hook, with the 'Every yes was freely given. That was the problem.' line and the stakes of the plan costing them.",
+  "nearly_put_off": "It's very consensual and 'warm', so it may be all golden retriever and no real darkness. The F/F thread is flagged, but it's still not the exclusive possessive-man fixation I usually want."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "claude-sonnet-5-5",
+  "rep": 3,
+  "order": [
+   "current",
+   "hybrid-closer",
+   "hybrid-noclose"
+  ],
+  "buy": "hybrid-closer",
+  "buy_position": 1,
+  "likelihood": {
+   "current": 3.0,
+   "hybrid-closer": 4.0,
+   "hybrid-noclose": 3.0
+  },
+  "why": "B gives me the actual hook: she's blushing and calling Randi's kiss 'friendship', he's falling harder than planned, and the plan is costing them. That's the tension and the payoff I'd read for. Polyamorous and warm is a bit soft for me, but the secret-plan setup has some menace and I'd sample it.",
+  "nearly_put_off": "Warm, consent-forward 'asks before he takes' is tamer than what I usually go for. It's also a wlw/MMF-ish trope stack, so I'm glad it's flagged in the blurb rather than a surprise."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "claude-sonnet-5-5",
+  "rep": 4,
+  "order": [
+   "hybrid-noclose",
+   "hybrid-closer",
+   "current"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "hybrid-noclose": 2.0,
+   "hybrid-closer": 2.0,
+   "current": 2.0
+  },
+  "why": "It's a polyamorous, warm-and-fuzzy romance with a consent-forward hero and a secret-plan setup that sounds more cozy than dangerous. There's no menace, no possessive line, and no morally gray man, and that's what I come here for. The 'plan' hook is interesting, but 'every yes was freely given' is basically a promise that nothing dark happens, and the sharing and woman-on-woman parts are hard-limit or bait-and-switch territory for me.",
+  "nearly_put_off": "The sharing (two lovers passing her between them) is a hard limit. The heroine's attraction to Randi is also a central part of the book, and I don't want a female love interest as a surprise. The 'Every yes was freely given' tagline in B and C also reads as a safe-and-sane promise when I want to be unsettled."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "hybrid-closer",
+   "current",
+   "hybrid-noclose"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "hybrid-closer": 2.0,
+   "current": 1.0,
+   "hybrid-noclose": 2.0
+  },
+  "why": "This is a slow literary con where the hero is already sleeping with another woman and the two of them are playing the heroine — that's not a possessive man fixated on one woman, that's a setup I'd feel tricked by. 'Warm and explicit' is the opposite of what makes me click; I want menace, not brunch.",
+  "nearly_put_off": ""
+ },
+ {
+  "persona": "dark-romance",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "hybrid-closer",
+   "current",
+   "hybrid-noclose"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "hybrid-closer": 1.0,
+   "current": 2.0,
+   "hybrid-noclose": 1.0
+  },
+  "why": "It's warm, explicit polyamory about nice people being honest with each other—where's the menace? Nobody's stalking anybody and the woman-on-woman angle is buried enough that I'd feel bait-and-switched two chapters in.",
+  "nearly_put_off": "B is the tightest and at least admits Vee wants Randi instead of winking about it, but 'the best year of a woman's life' reads like literary contemporary, not my dark romance lane."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 2,
+  "order": [
+   "hybrid-noclose",
+   "current",
+   "hybrid-closer"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "hybrid-noclose": 1.0,
+   "current": 2.0,
+   "hybrid-closer": 2.0
+  },
+  "why": "Three drafts of the same warm polyamory blurb with no villain, no threat, and no man losing his mind over one woman specifically — 'the plan has begun to cost them both' is a betrayal plot, not a dark romance. I don't need him to be scary in a mafia way, but I need someone in here to be unhinged about her, and instead I've got a couple conspiring and a starving twenty-one-year-old being steered around.",
+  "nearly_put_off": "The 'plan' — both of them in on it while she's kept ignorant — reads like emotional cheating by the people she trusts, which is close enough to a hard limit to kill it. Add 'warm and explicit' and Randi's whole existence reading as decoration for a male fantasy, and C's punchy 'every yes was freely given' just tells me the book is about consent paperwork."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 3,
+  "order": [
+   "hybrid-noclose",
+   "current",
+   "hybrid-closer"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "hybrid-noclose": 1.0,
+   "current": 1.0,
+   "hybrid-closer": 2.0
+  },
+  "why": "It's warm, literary polyamory with a consent-forward mathematician, not the dangerous, obsessed, exclusive MMC fixation I'm actually here for. The sharp 'every yes was freely given' line is the only thing that even gets a sample click.",
+  "nearly_put_off": "The 'warm and explicit' poly label plus Pace asking before he takes sounds like a consent brochure, not menace; and the F/F is flagged, so it's not a bait-and-switch, just not my current craving."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 4,
+  "order": [
+   "hybrid-noclose",
+   "hybrid-closer",
+   "current"
+  ],
+  "buy": "current",
+  "buy_position": 2,
+  "likelihood": {
+   "hybrid-noclose": 2.0,
+   "hybrid-closer": 4.0,
+   "current": 5.0
+  },
+  "why": "Not my usual — no masked man, no knife — but 'she doesn't know there's a plan' plus 'as if by accident' is a manipulation premise I'll actually click into, and 'every yes was freely given, that was the problem' is the sharpest line on the page. C tightens it and keeps that closer.",
+  "nearly_put_off": "'warm and explicit' polyamorous literary romance reads like the opposite of what I want, and I'd be worried the plan is soft instead of something that actually cuts — but the consent-as-weapon hook is enough to download a sample."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "glm-5.3",
+  "rep": 0,
+  "order": [
+   "current",
+   "hybrid-closer",
+   "hybrid-noclose"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "current": 1.0,
+   "hybrid-closer": 1.0,
+   "hybrid-noclose": 1.0
+  },
+  "why": "I bought a book about a man fixating on one woman and this is a planned poly trap with the hero sharing her with his girlfriend—not flagged in a trope stack, that's a bait-and-switch. Also no possession, no menace, the 'plan' is the only dark thing and it sounds like a feelings seminar.",
+  "nearly_put_off": "Honestly the 'she doesn't know there's a plan' hook had me for a second, but then the blurb bragged about how consensual and warm everything was. Warm is not what I'm here for."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "glm-5.3",
+  "rep": 1,
+  "order": [
+   "hybrid-noclose",
+   "current",
+   "hybrid-closer"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "hybrid-noclose": 1.0,
+   "current": 1.0,
+   "hybrid-closer": 1.0
+  },
+  "why": "It's flagged polyamorous and 'warm,' which is a no from me—I'm here for one obsessive man who'd burn the world for her, not a brunch-and-communication negotiation between three people. Also the FF angle is central, not a garnish, and I'd feel baited if I clicked for the mf fixation.",
+  "nearly_put_off": "'Every yes was freely given. That was the problem.' is actually a great line, and the manipulation-with-consent hook has teeth. But 'polyamorous romance, warm and explicit' is the tagline equivalent of a golden retriever with a math degree."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "glm-5.3",
+  "rep": 2,
+  "order": [
+   "current",
+   "hybrid-closer",
+   "hybrid-noclose"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "current": 2.0,
+   "hybrid-closer": 2.0,
+   "hybrid-noclose": 2.0
+  },
+  "why": "It's flagged honestly as polyamorous, so no bait-and-switch, but there's no possessive fixation, no danger, no morally gray man losing his mind over her — 'warm and explicit' with a guy who 'asks before he takes' is basically the opposite of what I'm shopping for.",
+  "nearly_put_off": "The manipulative plan angle almost hooked me — Randi orchestrating everything had stalker-adjacent potential — but Pace reads like a golden retriever with a consent checklist, and I need the obsession to be his."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "glm-5.3",
+  "rep": 3,
+  "error": "Expecting ',' delimiter: line 2 column 40 (char 55)"
+ },
+ {
+  "persona": "dark-romance",
+  "model": "glm-5.3",
+  "rep": 4,
+  "order": [
+   "hybrid-noclose",
+   "current",
+   "hybrid-closer"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "hybrid-noclose": 2.0,
+   "current": 2.0,
+   "hybrid-closer": 2.0
+  },
+  "why": "Where's my guy? No dangerous man, no possession, just a warm poly book about feelings and brunch—and the f/f thread isn't in the trope list, which smells like bait-and-switch. C's 'every yes was freely given, that was the problem' is the only line with any menace, so maybe a sample click on a desperate night.",
+  "nearly_put_off": "Randi and Pace grooming her 'according to plan' is actually a little creepy in a way I'd like, but 'warm and explicit' promises me the creep factor will get talked to death over mimosas."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "kimi-k3.1-pro",
+  "rep": 0,
+  "order": [
+   "hybrid-noclose",
+   "current",
+   "hybrid-closer"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "hybrid-noclose": 2.0,
+   "current": 1.0,
+   "hybrid-closer": 2.0
+  },
+  "why": "The writing has some charge, and C’s last line nearly earned a sample click, but “warm polyamorous romance” means sharing, which is a hard no for me. I want exclusive, ruinous obsession, not two people gently steering a third into their plan.",
+  "nearly_put_off": "The polyamory put me off completely; B’s heavier emphasis on Vee wanting Randi made it feel even less like the book I was shopping for."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "kimi-k3.1-pro",
+  "rep": 1,
+  "order": [
+   "current",
+   "hybrid-closer",
+   "hybrid-noclose"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "current": 1.0,
+   "hybrid-closer": 2.0,
+   "hybrid-noclose": 1.0
+  },
+  "why": "Sharing is a hard limit for me, and warm, consent-heavy polyamory centered on Randi’s desire is not the exclusive, dangerous male obsession I’m shopping for. B at least gives Pace an unintended attachment and some fallout, but that still isn’t enough to make me one-click.",
+  "nearly_put_off": "The secret-plan hook nearly earned a sample; the polyamory tag killed it."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "kimi-k3.1-pro",
+  "rep": 2,
+  "order": [
+   "current",
+   "hybrid-closer",
+   "hybrid-noclose"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "current": 2.0,
+   "hybrid-closer": 1.0,
+   "hybrid-noclose": 1.0
+  },
+  "why": "Two lovers secretly planning to share a sheltered twenty-one-year-old is a hard no, and the polyamory plus Randi’s attraction makes this feel like bait-and-switch when I want one obsessively fixated man who does not share. A’s final line has teeth, but not enough to make me buy a dynamic I already know I’ll hate.",
+  "nearly_put_off": "The deceptive-plan hook and A’s “Every yes was freely given. That was the problem” almost earned a sample; “polyamorous romance” killed it."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "kimi-k3.1-pro",
+  "rep": 3,
+  "order": [
+   "hybrid-noclose",
+   "current",
+   "hybrid-closer"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "hybrid-noclose": 1.0,
+   "current": 1.0,
+   "hybrid-closer": 2.0
+  },
+  "why": "C’s “Every yes was freely given” line made my thumb pause, but warm polyamory with sharing and an F/F thread isn’t the exclusive, dangerous MF obsession I’m here for. A careful mathematician asking nicely sounds emotionally interesting, not remotely likely to keep me up until 3 a.m.",
+  "nearly_put_off": "The sharing/polyamory was an instant no; C’s final line nearly earned it a sample anyway."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "kimi-k3.1-pro",
+  "rep": 4,
+  "order": [
+   "hybrid-noclose",
+   "hybrid-closer",
+   "current"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "hybrid-noclose": 1.0,
+   "hybrid-closer": 2.0,
+   "current": 1.0
+  },
+  "why": "B's “Every yes was freely given” is a damn good hook, and the secret plan has teeth, but all three are openly warm, consent-forward polyamory. Sharing is a hard limit for me, so I'd admire the writing and keep scrolling.",
+  "nearly_put_off": "Randi and Pace already being lovers killed the exclusive-obsession fantasy immediately; Randi's romantic involvement with Vee also isn't what I'm shopping for, however clearly it's flagged."
+ }
+]
