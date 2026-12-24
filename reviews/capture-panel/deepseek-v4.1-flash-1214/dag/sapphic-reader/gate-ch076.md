@@ -1,234 +1,174 @@
-*capture-dag-v3-grounded · gate ch076 · deepseek-v4.1-flash-1214 · sapphic-reader · prompt-sha efc776a68c61 · prose-sha cf33e25923ab · dated · memory grounded: facts ck-ch070@consensus (audited, 11 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch071..ch075 · history ch001..ch075 · ledger as of ch070 5638afcec05e · layout chat · 2026-12-22*
+*capture-dag-v3-grounded · gate ch076 · deepseek-v4.1-flash-1214 · sapphic-reader · prompt-sha efc776a68c61 · prose-sha 2f5f5aad1ba5 · dated · memory grounded: facts ck-ch070@consensus (audited, 11 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch071..ch075 · history ch001..ch075 · ledger as of ch070 5638afcec05e · layout chat · progress-v1 · 2026-12-24*
 
 ## REACTION
 
-The bag on Friday, packed for the whole of it. The good jeans "the ones that took a lie-down on the bed to zip," the shirt folded in *tissue as if it might bruise*, Dana's ropers carried by way of Meg "with the face of a woman lending out a family horse." And then, at the bottom of it: **a bottle of lotion she had bought at the drugstore on Wednesday and carried to the register as if it were a pregnancy test.** And unpacked it into his bedside table while he was in the shower and *sat on the bed with her heart going.*
+The Thursday, first, before anything else can have the floor.
 
-I put the phone down. A woman planning a sex act three days out, embarrassed to be buying a bottle of lotion at a CVS, clearing a drawer to hide it in, sitting on the edge of the bed with her pulse going like a girl who's snuck something past her own mother. That's the whole volume's mood in five lines and I laughed and then I didn't.
+*Thursday, after class, Randi had walked her out into the corridor, and stopped her by the doors with a hand on her arm, and said that the chapter had piled more on her this semester and she couldn't do Thursdays after class anymore. Not this one. Not any of them.*
 
-Then the diner, and I need to talk about the diner, because it's the first time in seventy-six chapters this book has put Vee in a *room that belongs to him and to a woman who isn't Randi.*
+I sat up in bed. Chapter seventy-three — I was in that trial chair. I watched the sentence get read out: attendance probation, mandatory Thursdays, a woman who'd sat at the head of that table given the punishment of a girl caught skipping a car wash. And I watched her turn down the soft way out, and I have been waiting three chapters to see what that costs her in a room with Vee in it.
 
-*"This is the place," he said, as if she'd asked. "Sheri's and mine."* And he takes them to the back booth *without looking for it, the way you walk to your own bed in the dark.* A double-wide by itself on the shoulder, white siding, a tin roof painted and repainted against the rust, three trucks in the gravel. And I'm sitting there thinking: this is what he has. Not friends, not a family, not a word — a county-road diner with a back booth and a waitress who knows his usual and calls it the usual. He built himself a small world out of nothing and it works.
+It costs her *the hour after class*, and it costs her in a voice that rolls its eyes at the chapter, and it lands somewhere under Vee's ribs *and stays there, heavy, the way a stone sits in a shoe.*
 
-And the waitress. *"The usual," Pace said. "And a strawberry shake." The pencil stopped. It was barely anything — the point of it held a quarter inch off the pad — and then it moved again, and the waitress's eyes came over to Vee with something new in them, as if Vee had walked in carrying a cake.* One pink shake and a woman who's worked there for years has read the entire situation. I'd like a whole chapter of that waitress's head. And then *chocolate* — the girl saying *I'll have what he's having. But chocolate*, and the shakes coming in tall glasses with the steel cups beside them and the extra still frosting the metal, and the glasses touching with *a thick, dull clink, nothing like crystal, a sound like two people knocking on the same door.*
+And Vee takes it. *That's okay,* *because it was what you said.* And then, to make it all right, out comes the thing she has that's hers and good, with a giggle she didn't plan: *"I belong to Pace this weekend anyway."*
 
-And the mimosa arrives in her head without asking, and she takes a long pull on chocolate and *held it in her mouth until her teeth ached.*
+**Belong.** *Something had dropped through her with the word, small and warm and pleasant, and she hadn't stopped to look at it.*
 
-Which is where the Thursdays come up, and where this chapter put one boot on my chest.
+I had to put the phone down. That's the whole chapter in two lines, and the whole book. A woman who has just been pushed out of one hour of her own week by a committee for *this girl*, and the girl does not know it — and the girl is so warm and pleased about belonging to somebody else that she doesn't stop to look at where she said it or who she said it to. Randi *lit up.* She said *"You'll be naked all weekend"* at full volume in a corridor and Vee's face went up in flames and *under the flames she had been pleased.* And then the hug — *she'd stood in the waxed hall with her arms around Randi and her chin in that dark hair and not let go when the hug would have let go — not that once, and not the beat after, Randi's head settling heavy on her chest, the bitter orange — because a hug was allowed, and Thursdays were gone, and you could hold your friend as long as you liked.*
 
-*The chapter had piled more on her this semester and she couldn't do Thursdays after class anymore. Not this one. Not any of them.* Rolling her eyes at the chapter. And Vee felt it "land somewhere under her ribs and stay there, heavy, the way a stone sits in a shoe," and said **"That's okay," because it was what you said.** And then, to make it all right — *because it was the thing she had that was hers and good* — she giggled and said:
+A hug as a substitute for the hour the house took off her, in a corridor, in public, in January, and the girl holding on past the end of it because she has one hour fewer now and she is *allowed* this. *No kiss. Thursdays had never had a kiss. That was for meals.*
 
-**"I belong to Pace this weekend anyway."**
+That's a woman rationing by the rules of a game she doesn't know is a game, and it's the loneliest thing in the chapter, and the chapter has a girl soaked-stays-driving-etc in it.
 
-*Belong.* *Something had dropped through her with the word, small and warm and pleasant, and she hadn't stopped to look at it.*
+Then the drive. The double-wide with the tin roof, *sheri's and mine,* and the waitress at the back booth taking her time — *looked at Pace, and looked at Vee, and took her time about it* — and the pencil stopping a quarter inch off the pad, and then her eyes coming over to Vee *with something new in them, as if Vee had walked in carrying a cake.*
 
-I stopped. I read that twice and I read it again with my jaw set, because I know exactly what happened on the other side of this and Vee doesn't and I had to be an adult about it. A woman sat in a chair and had her chair taken and her Thursdays handed to her as a punishment for choosing this girl, and she refused the way out, and now she is feeding Vee a cover story with a light voice and an eye-roll: *the chapter had piled more on her.* And the girl who is carrying the whole bill absorbs it with "that's okay" and then *volunteers the reason she'll be fine* — the weekend with the man — and Randi *lit up*, and *she didn't lower her voice by a hair.* **"You'll be naked all weekend."** *A sigh, enormous, a hand on her heart. "Oh, I'm so jealous."* Two people going past turned their heads.
+I love the waitress. That's a waitress who's seen Pace in that booth alone or with a small loud woman in two colors of hair for two years, and there's a redhead in Dana's ropers with a strawberry shake and a chocolate shake. The cake. That's the best small thing the chapter does in its first ten pages, and it does a lot of small things.
 
-And Vee went up in flames and *under the flames she had been pleased, absurdly pleased.* A corridor hot and bright around her and her face burning and *"Randi"* — and then the hug, and *she'd stood in the waxed hall with her arms around Randi and her chin in that dark hair and not let go when the hug would have let go — not that once, and not the beat after, Randi's head settling heavy on her chest, the bitter orange — because a hug was allowed, and Thursdays were gone, and you could hold your friend as long as you liked.*
+And then the shakes touch, and the mimosas arrive in her head, *the booth on Prices Fork at just about this hour on any Saturday since October* — *The mimosas would be on the table by now. Except they wouldn't be, because Vee wasn't there.* And she takes a long pull on the chocolate *and held it in her mouth until her teeth ached.*
 
-A woman who has just lost the last evening she could be seen with this girl in public, holding on a beat past the end of the hug, and the girl holding on longer than that, and both of them calling it a hug. And *no kiss. Thursdays had never had a kiss. That was for meals.* I've watched a lot of self-negotiating in this book and this is the prettiest, saddest rendition of it yet.
+Good. Good book. The girl didn't go to brunch, and she's not pretending it's nothing; she's sitting in a booth with her teeth aching and counting it. *It had been a week. She hadn't thought of it as a week until just this minute, and now she counted it, and it was.*
 
-And then the worst, most Vee thing of the chapter, and the thing the title is named for: she misses her. *That was all it was; that was a normal thing to feel.* And she's already laying out the diner for Tuesday — *she'd have loved this place, she would have* — the jukebox, the tin roof, *she'd have gotten the waitress's name inside a minute.* And then: **"See," she thought, and it was relief. "That's normal. That's what you do with your best friend. You save her the good parts."**
+And then the thing that made me put my hand over my mouth — she catches herself telling the double-wide to Randi. *She had the whole thing laid out for Tuesday, the order of it, where Randi would laugh.* And *See,* she thought, and it was relief. *That's normal. That's what you do with your best friend. You save her the good parts.*
 
-Fine. Fine. And then: *"Where'd you go?"* and *"Nowhere. I'm right here."*
+*You save her the good parts.* I have been reading that sentence for seventy-six chapters in one form or another and I have never heard it said so plainly. She's got a whole account system: the good parts are for Randi, the good parts *were always for Randi* — and she's just proving to herself that the account system still works, so that a week away is only a week. It works. It will go on working, and it's the thing that is going to kill her.
 
----
+Now the dressing, and the shirt.
 
-The keyhole shirt. She bought it herself, at a store she'd walked past for two years, *because Meg's had been a loan both times and she was tired of being lent things.*
+*She had bought it after the taproom with money she didn't have, at a store she had walked past for two years, because Meg's had been a loan both times and she was tired of being lent things.* I said something out loud. She bought her own keyhole shirt. She *bought her own.* Meg had lent it twice and she got tired of being lent things — a whole class of thing for Vee, a whole gesture of pride under it — and she *walked past the store for two years and went in.*
 
-I have to sit with that sentence. That's the last debt in this book being refused with a card and a purchase. Meg's keyhole shirt twice and she didn't want to be lent things anymore, so she bought the black one with her own money and the neckline is her own and she *folded it in tissue as if it might bruise.*
+*In October she had stood against a wall at the Rusty Nail and watched girls in shirts cut to there and called them names in her head. She had more than any of them. She had always had more than any of them; she had only never dressed like she knew it.*
 
-And then the shimmy of the whole thing: *In October she had stood against a wall at the Rusty Nail and watched girls in shirts cut to there and called them names in her head.* Yes. She told me about that in chapter twenty-seven, the bar, the blonde, the venom. *She had more than any of them. She had always had more than any of them; she had only never dressed like she knew it.* That's the cleanest sentence about this girl in the whole series. The body was always right; the knowing is new. *She looked at the strip of skin between the shirt and the jeans in the little mirror, and she liked it, and that was the whole of what she thought about it.* No mother in the room. No counting. She liked it.
+I want to frame that. That's the sort of sentence this reader came here for — the girl's shame about her own body sitting right in the same paragraph with the fact that she has *more than any of them* — and the *only never dressed like she knew it* is the exact thing a woman puts on and it's not shame anymore, it's information, and she likes the strip of skin between the shirt and the jeans. *And that was the whole of what she thought about it.* Not *is it too much*. Not *can I get away with it.* *She liked it.*
 
-Then he looked up with one boot in his hand and didn't put it down. *He sat there holding it.* And then *he set the boot on the floor very carefully, as though it were full of something.*
+Then he sets the boot on the floor *as though it were full of something* and says *"You take my breath away. I'm going to be the envy of that hall."* — and *it went into her like the first swallow of something strong on an empty stomach.* And then his hands on her bare waist and *"If we get there"* and her hand flat on his chest saying *"I can't make them jealous if they don't see me."*
 
-**"You take my breath away," he said. "I'm going to be the envy of that hall."**
+**My girl.** My girl standing in a den in a shirt she bought herself with her waist bare and telling a man he's going to have to wait. And the *picture* that arrives of its own accord — Randi seeing it, Randi's eyes going down the shirt and back up, *and then that smile, the one from the mixer, bright and wicked and conspiratorial, the one that came up just before let's put on a show.* *Randi would have had a word for it. Vee couldn't think what it was. She wanted to hear it.*
 
-I read that four times. That's the first time in seventy-six chapters this man has asked to be seen with her — not "you're always beautiful," not "important," not "may I choose" — *I'm going to be the envy of that hall.* And *it went into her like the first swallow of something strong on an empty stomach. Her face, her chest, the backs of her knees.* And she puts a hand on the doorframe, which is where this girl holds onto doorframes, and the room tips, and then *"If we get there,"* and she has to put a hand flat on his chest and say *I can't make them jealous if they don't see me.*
+Oh. Oh, the whole apparatus is in that. *She wanted to hear it.* The list of things this girl wants to bring to Randi and get a word back for has now got her own body on it, in a keyhole shirt, in the daylight, and I have to sit with the fact that this is one of the truest things about friendship in the book and also the thing that is going to break her open. She wants the *word* — from Randi, not from the man. Randi would have had a word for it.
 
-And *she thought — it came of its own accord — of Randi seeing this. Randi's eyes going down the shirt and back up, taking her time over it. And then that smile, the one from the mixer, bright and wicked and conspiratorial, the one that came up just before let's put on a show. Randi would have had a word for it. Vee couldn't think what it was. She wanted to hear it.*
+The Rusty Nail. *I belong to Pace* — no. *"Pace's girlfriend," she said. "Vee."*
 
-I underlined that. Because she's dressed for a room in a shirt cut for a woman who isn't going to be in it, and she knows exactly which smile she's dressing for, and she wants a word from the woman who once told her a kiss was a bit — and she *can't think what the word would be*, which is where this book is putting the actual ache now. Not the wanting. The not being able to hear the voice that would name it.
+I sat up. Because *she went and said it herself.* *It had come out so plain. No one had said it to her and she'd had to take it; she'd gone and said it herself, out loud, in this room, to a stranger.* And she forgot the woman's name immediately *because she was busy hearing her own voice.* And she said it to the second woman for the pleasure of it. *By the third she had stopped hearing it and was only enjoying herself.*
 
----
+That's the girl who asked in December, in the dark, at the wrong size, what she was to him — and now she's going *Pace's girlfriend* at strangers at a till for the pleasure of hearing it. The word has stopped being a wound and started being a coat. She's wearing it.
 
-The Rusty Nail, and *"Pace's girlfriend," she said. "Vee."*
+And Sheri. *"No stilts this time."* Going straight up the jeans and stopping dead at the bare strip of stomach and staying there, mouth round. And *Vee laughed — out loud, in the middle of the room. It was the same look. She'd lain awake on it. And she stood in it now with her stomach bare and the light on her, and let it go on, and liked it.*
 
-She did it first. The word she asked for in December and got handed six times in a roadhouse in January and couldn't ask for herself, and she put her hand out to a stranger and said it and *the stranger had shaken her hand as if it were the most ordinary word in the world.* *She said it to the second woman for the pleasure of it. By the third she had stopped hearing it and was only enjoying herself.* That's a girl getting a thing at last. I'm not going to be cool about it.
+The taproom was the one look she didn't know what to do with. And now she's laying awake on it and standing in it and likening it. I have come a long way with this girl.
 
-And then Sheri. *"No stilts this time."* The look straight up the jeans and *stopped dead at the bare strip of stomach and stayed there*, and her mouth going round, and *delighted.* And Vee *laughed out loud in the middle of the room.* She'd lain awake on that look, in chapters past, and tonight she stood in it with her stomach bare and let it go on and liked it. *"I'm told it's a dance," she said.* Excellent girl. Ten feet tall.
+Now the dancing and Keith, and I want to talk about Keith because Keith is the best scene in this whole chapter.
 
-Then the floor, and the thing I want most out of this whole book for this girl: *Somewhere in the second song she noticed she wasn't counting and smiled about it and went on not counting.*
+*"Keith. Over here."* — and she knows him. A folded bill on the bar by her glass, *Pace says take a cab,* and herself sliding it back across the wood without so much as looking at him. I have been carrying that man since chapter twenty-seven and I never thought he'd get a name. *He put his beer down with the resignation of a man who has heard his name called in this room before and knows what it costs.*
 
-The three-step was the lesson in chapter twenty-seven and it's now the thing her body does instead of the thing her body's being taught. And then a man in a straw hat swings his partner up over his shoulder, boot heels going over the top of the room, and comes down laughing.
+And then Keith tells it, and it's the best thing in this book since the taproom — *"So I wanted to learn... and there's women in here would've taught me, but I'm a grown man and I didn't want to be taught by a woman in front of the whole room. Pride. So he did it. Danced backwards, so I could see the feet. Did the girl's part and everything, for about a month, Thursdays."*
 
-**"Want to fly?"**
+A month of Thursdays. A big man who couldn't be taught by a woman in front of the room, and the man who was supposed to be making his girlfriend jealous and being overcome by a dance hall taught *him* the girl's part for a month of Thursdays. And the hall knows it — *someone whistled, the rail was clapping, Keith tucked his shirt back in and went back to his beer without a word.* I've got the cold place in my chest for this man and it hasn't entirely stopped, but this is a whole room of people who know him and clap for him. *Keith sat on his shoulders with his boots dangling at his chest, both of them facing the room, and Keith blinked out over everybody from up there like a man on a stepladder at the wrong party.*
 
-*The yes went through her body before anything else got to it — a lift under her breastbone like the top of a swing. She could feel it. Her boots coming off the floor.* And then the old thing: **"I'm too heavy," she said.**
+I laughed out loud. Repeatedly. On transit. I got looks.
 
-That's a sixth-grade sentence and it cost her six seconds of being nineteen. And here is what this man does with it, and it's the third or fourth time this book has made me swallow my own opinions about him: **He didn't argue. He didn't say no, you're not.** *He just nodded, as if she'd told him she didn't like cilantro, and went on leading her through the step.*
+*"We've met," he said.* And she starts *I am so —* and he waves it off, *Long time ago.* I have been waiting for seventy-six chapters to hear him get his line and it's four words and a wave and it's perfect.
 
-I love that. No speech, no reassurance, no "you're perfect" — because a woman who has believed a thing since sixth grade isn't going to be talked out of it, she's going to be *shown*, and the man who can't say a word knows a demonstration is a language. So he calls over Keith.
+And then — the part the whole chapter turns on. *"Want to fly?"* — and Vee's body *yes* and then *"I'm too heavy."* And he doesn't say *no, you're not* — *he just nodded, as if she'd told him she didn't like cilantro, and went on leading her through the step.* And it's Sheri who comes up to the rail with her longneck under her chin and her eyes shining: *"Oh. I love this part."* And then: *"They all say it. Every one. Girls smaller than me."*
 
-**Keith.** *A folded bill on the bar by her glass, "Pace says take a cab," and herself sliding it back across the wood.* I have been carrying that man since chapter twenty-seven and he's booked under *one more of them*, and he's the one who took the money and *didn't get the cab* because Pace has been dragging him up over head *the whole time?* — no. That's the second thing to land: Keith has been in this bar for two years and Pace has been demonstrating Supermans on him for two years, and *"Same deal?" / "Same deal."*
+**Girls smaller than Sheri said it. Every one.**
 
-And then Keith's story, and it's such a good, human bit of this book: *"there's women in here would've taught me, but I'm a grown man and I didn't want to be taught by a woman in front of the whole room. Pride. So he did it. Danced backwards, so I could see the feet. Did the girl's part and everything, for about a month, Thursdays."*
+*It was the truest thing she'd ever said about herself. She had been saying it in her head since sixth grade. And it was just — a thing girls said.* I sat with that. A woman has been carrying that in her head since sixth grade — the thing her mother's face had said about every second helping — and it turns out to be the category, the script, the thing every one of them says, and the only thing it took to lift it was a five-foot-one woman in a red shirt with a perm and a longneck who has lost her whole family and came out the other side with the *line*.
 
-*Thursdays.* I sat up. *Thursdays.* Randi's Thursdays got taken by a Standards committee and Pace's Thursdays got spent teaching a big shy man the girl's part so he wouldn't have to be shamed in front of a hall. I don't know if this book did that on purpose and I don't really care. Two people in this triangle spend their Thursday nights serving somebody's dignity, and neither of them says one word about it.
+I have no other way to say how much I love Sheri. She is the one who is supposed to be the competition and she has now: told Vee the truth twice, refused to give her the man's own story out of respect for him, told her *the whole tablecloth came off and nobody caught a dish,* and now handed her the sentence that frees her from sixth grade. *I'm not crying about it now, so don't you start either.* The fantasia of that line coming out of that woman in that room.
 
-And then the lift itself — the wrappings and the backbends and the fireman's carries and Keith lying across him like a rolled rug looking at the floor *with an expression of total peace*, and the thing I'll remember: **Pace didn't move.** *That was what Vee saw. He took the whole of that big man's weight and turned him over and set him down on the other side, and his feet stayed where he'd put them, and nothing in him shook.*
+Then the lift. The slow one and the fast one and the shoulder roll, and the moment where *she didn't reach.* *She was bent half over in front of everybody with her hands out like a diver who'd lost her nerve at the end of the board.* And **he didn't wait. He didn't look at her.** *Took her hands where they were and drew her back into the frame and danced her on through the next bar, as if this had been the step all along... and nobody at the rail had seen anything happen.*
 
-*She had just watched him do all of that with a man who must have outweighed her by a good deal.*
+*Nothing had happened. She could have stood there and cried with how much nothing had happened.*
 
-Yes. The book showed her the arithmetic before Sheri said the words. **"They all say it. Every one. Girls smaller than me."** *I'm too heavy*, pitched up prim and tragic, hand to chest, and *Vee burst out laughing. It came all the way up from her stomach and doubled her over.* And *it was the truest thing she'd ever said about herself. She had been saying it in her head since sixth grade. And it was just — a thing girls said. Girls smaller than Sheri said it. Every one.*
+I keep saying this about this man and he keeps making me say it. He is *not* a good man, exactly — I still have that cold place — but *nothing had happened* is the kindest thing I have ever seen a book do with a man's hands in a dance hall. There is no shaming, no *you're okay,* no *do you want to sit down.* He just takes her hands and dances her on. And then he throws her hands down again two bars later and lets her choose.
 
-I had to stop and put my hand over my face. That is the warmest thing that has ever happened in this series. A five-foot woman in a red western shirt with pearl snaps who lost a whole tablecloth to Jesus and her daddy retiring from the Marines, standing at a rail with a longneck, telling this girl her deepest shame is a *thing girls say.* And then "Okay, show me."
+And then she went over. And then up on his shoulders over the whole floor. *His arms were locked over her thighs. She wasn't holding on to anything. She didn't need to; he had her, all of her, her weight and her balance and the whole fact of her, and there was nothing left for her to do up there but be held.*
 
-And the lift.
+**His breath come warm through the denim, right there, once and then again, every breath he took** — and *she sat up straighter and let them look.* A woman in her own shame going straight to *let them look.* And then the flip off his shoulders and back up at him and the kiss in the middle of the floor *too hard for a public room,* and the sentence into his ear:
 
-*"Two," he said. "The side flip and the shoulder roll. Those are the easy ones for you. You don't have much to do, and nothing that can hurt you."* And *"I can do it slow."* And *she felt the whole length of his forearm against her and stopped breathing.*
+*"God. I'm soaking wet."*
 
-And she went over slow — *the room tilting, the ceiling going past, her boots going up where her head had been* — and she didn't feel him work at all. *"Again. Fast."* And then *her hair flew out around her in a great red swing* and she came down laughing with her hair in her mouth and said *"Oh, that's better."*
+*His hands tightened on her back. Once, hard.*
 
-Then the shoulder roll, and the exchange I'd write on a wall: *"Make up your mind. Together for that one, apart for this one. Together I know. My mother taught me that one."* And he says **"Your mother's way, you'd be sitting on my head."** *Let it happen and you end up where you belong.* **Belong** again, the chapter's own word, the second time in one chapter it's been handed to her as a thing she'd like — once by a man in a diner and once by the same man with her legs going over his head.
+I do not know who this girl is and I love her. A year ago she couldn't say *I'm sorry* out loud in a front hall. She just told a man in the middle of a room full of strangers *I'm soaking wet*, and then got turned into the next step on the beat.
 
-And she goes up. *"Up and up, with the whole room underneath her and her thighs open over his shoulders and his head between them and his arms locked over her legs, and she was sitting on top of the world."* And **she can't say anything, she just giggles,** with her hands in his hair. That's the most joy this book has given this girl. I want to bottle it.
+And then Sheri *cutting in* and being terrible and their hands up, and the last slow dance, and the boots coming off one at a time by a man on one knee, and the jeans being pulled down inch by tight inch. *"Keep pulling," she said.* And then:
 
----
+*"One more shoulder roll," she said.*
 
-And then the band goes into "Brand New Man" and the book does the single best thing it's done in this volume, which is the *failure.*
+*He looked at her. Then he lifted his eyes, slowly, to the ceiling — low and plaster, maybe a foot over his head if he stood up straight — and studied it like a man working out a sum.*
 
-*She didn't reach. She didn't decide not to. Her hands just stayed where they'd been thrown, out low in front of her, and her head wouldn't go down, and something in her chest had clenched up small and hard. All the faces. The whole room. She was bent half over in front of everybody with her hands out like a child playing at something.*
+*She let her knees fall open.*
 
-And then:
+And then the actual sex, which I read with the heat that comes of being held down by the fact of being held. *His arms were locked across her thighs, the same as they'd been on the floor with the whole hall watching, and when her hips tried to rise to his mouth they couldn't.* And the sentence I underlined:
 
-*He didn't wait. He didn't look at her. He took her hands where they were and drew her back up into the frame and danced her on through the next bar, the next, as if this had been the step all along, and there was nothing in his face, nothing at all, and nobody at the rail had seen anything happen, because nothing had.*
+**The part of her that always stood off to one side and watched — with her mother's eyes, with the eyes of every room she had ever walked into — had nothing to watch, because she wasn't doing anything. She was only being held. It let go of her, and the letting go went through her harder than his tongue did.**
 
-**Nothing had happened. She could have stood there and cried with how much nothing had happened.**
+There it is. The whole book, the mother's voice standing off to the side, and it hasn't been got rid of by willpower or by a discovery or by a glass of wine — it's got rid of by *she wasn't doing anything.* And the thing she wasn't doing anything *for* is a man who is required to hold her still and does it precisely, because he wants her, and because he will not let her hips answer for anything.
 
-I put the phone down flat on the bed and sat up. Because I have read this book for seventy-six chapters — I have watched a woman lay her shame in front of a man and get kissed with her own taste on his mouth and be told her body was *fine* and her plenty was the point — and *this* is the best piece of it. Not a reassurance. A man who didn't look at her. Who took her bent hands and put them back in the frame and danced her on into the next bar as if that had been the step all along. Nobody at the rail saw anything. Nothing had happened.
+And then the "you don't —" and the *that's wrong, that's not a thing you do* and the word that wouldn't go further than her teeth. **"Nothing," she said. "C'mere."** And the kiss and the taste of *almost nothing, of himself.* And her holding his face in both hands and kissing him anyway for a long time.
 
-He didn't say *it's okay, you don't have to*. He didn't say a word. He waited a bar and threw her hands down again.
+That's the whole relationship. A woman who almost says *you don't have to wipe that,* and can't, and kisses him anyway for a long time. And he doesn't push. He looks up at her, waiting. And then the back of his hand.
 
-And she reached. *Her head went down and she reached up between her own knees,* and he had her wrists, and she went over into the whole room.
+And then the Sunday.
 
-And then the image I'll be carrying for weeks: *She wasn't holding on to anything. She didn't need to; he had her, all of her, her weight and her balance and the whole fact of her, and there was nothing left for her to do up there but be held.*
+The tray. *The plain old tray from his kitchen with the handles worn pale.* The bread from the taproom morning, toasted, butter gone in and shiny. *The tea gone gold with far too much honey, the way she liked it and had never once told him.* (Of course.) And then:
 
-*Safely Held.* There's the title, from a book that never says the title. And then the whole hall looking up at her with her spread over his shoulders and the crotch of her jeans pressed to his face, and *she felt his breath come warm through the denim, right there, once and then again, every breath he took — and she felt it go through her in a long hot shudder, and she sat up straighter and let them look.*
+*And in a small glass vase, in the corner of the tray, one red rose.*
 
-Oh. I was got. Not by the breath through the denim — well, yes, by the breath through the denim, I'm not made of stone — but by *she sat up straighter and let them look.* That's a woman who spent the whole book calling herself too much, in front of a hall, on purpose, with his arms locked over her thighs so she didn't have to be the one doing anything.
+**Not a dozen. One.** *It stood up straight in the little vase with its leaves still on it, deep red, a single thing chosen with care and set down where she'd see it.*
 
-And then she jumps him and *kissed him too hard for a public room and didn't care*, and says *into his ear: "God. I'm soaking wet."* And *his hands tightened on her back. Once, hard.*
+I had to sit with that a minute, because that's the single most romantic thing this whole book has done with this man. Not a dozen. A dozen is picking up a phone and paying. One rose is a man who went into a shop and *decided* and *chose* and set it in a small vase in the corner of a tray. The man who does the doing over the saying, and this time the doing is a *single red rose* and it costs nothing and everything.
 
-*sOAKING* wet, said out loud, in a bar, to a man, in front of a room. I have watched this girl explain away a kiss on a sidewalk as French. She said that. She said it, and then he set her down on the beat and turned her into the next step and she danced the rest of the song with her face on fire and *every time he looked at her she couldn't stop smiling.*
-
-Keith asking her to dance gravely, like a man at a cotillion, and being a *fine* dancer and *nothing like Pace* — *"she found she was waiting the whole time for the little surprise that never came."* That's such a good, unfair, proprietary little thought and I love that the book let her have it.
-
-Sheri cutting in, terrible, signaling turns with her whole arm *like a woman flagging down a cab*, dancing backwards *steering by looking behind her*, and then *"I knew it! I was right about the motorboating!"* and a cackle that went to the rafters, and Vee laughing so hard she couldn't breathe. Chapter sixty-four was *you get to motorboat them things* and the man's ears going red and this is the payoff, delivered by a woman in pearl snaps in front of the whole rail.
-
----
-
-Home, and *Boots* and *Now these*, and the jeans coming two inches and sticking, and *"Keep pulling,"* and *he kept pulling* and she's laughing and helping not at all. And then his hands go higher and *"there was nothing she had to say about it. He found out for himself."*
-
-**"One more shoulder roll," she said.**
-
-I put my phone face-down on the mattress and said *oh, you're good, book.* A woman naming her own sex act by the name of the lift, in a bedroom, with a straight face, having invented a private language out of a physical skill she learned that afternoon in a bar. And he looks up at the ceiling — *slowly, low and plaster, maybe a foot over his head if he stood up straight, and studied it like a man working out a sum* — and I laughed, and then I stopped laughing, because it's one line about *not having room for it*, and the whole thing had just been a gag about a woman asking for his head between her legs in the language of a dance.
-
-And she let her knees fall open.
-
-The sex is good and the *interiority* is the good part. First his mouth through the panties — *he put his mouth on her through them* — the breath hot through the soaked cotton and *her hips came up off the bed into his face* and *please* out of her without any idea she was saying it. And then bare, and *he ran his tongue up the whole length of her, slow, from the opening of her to the top, and back down, gathering the slick of her as if he'd been waiting the whole night to do exactly this.*
-
-And then the passage that is the whole chapter, and I want to quote it at people:
-
-*She couldn't go anywhere. That was the thing. His arms were locked across her thighs, the same as they'd been on the floor with the whole hall watching, holding her exactly where he wanted her, and when her hips tried to rise to his mouth they couldn't, and when they tried to twist away from it they couldn't either. She was held. She could do nothing at all but lie there open and take what he was doing to her. And because she couldn't, none of it was hers to answer for: not the sounds, not her hips straining up at his face, not how wet she was. The part of her that always stood off to one side and watched — with her mother's eyes, with the eyes of every room she had ever walked into — had nothing to watch, because she wasn't doing anything. She was only being held. It let go of her, and the letting go went through her harder than his tongue did.*
-
-God. That's the best thing in this entire series. Because it's the book finally saying the thing it's been doing all along — that this girl can only be free of her own watcher when she's been made unable to *do* anything, and that the same grip that lifted her over a hall full of faces is the one that gets her off on a bed. And that's both beautiful and something I'd want to argue with, seriously, at length, at 1am. Because the *only* thing that has ever let her off the hook is being held still by somebody stronger. I've been reading a book about sex as consent for seventy-six chapters and *here's* the fine print: she can't give herself permission, so she borrows a man's arms.
-
-Ah, and she comes so hard she hears *a sound go out of her she'd have been ashamed of in any other room on earth, and in this one she let it go on as long as it wanted.*
-
-**And then the moment.**
-
-*She watched his hand come up — the back of it, the way it always came up — and something rose in her, fast, out of the soft wrung place where she was lying. You don't have to. She had it right there. She had the first word of it in her mouth.*
-
-**"You don't — "**
-
-*And it stopped. From the same place it always came from, flat and clean: that's wrong. That's not a thing you do. Her body was still asking. Her body wanted that mouth on hers just as it was. And the words wouldn't go any further than her teeth.*
-
-*He looked up at her, waiting.*
-
-***"Nothing," she said. "C'mere."***
-
-*He wiped his mouth with the back of his hand, and then he came up the bed to her, and she pulled him down and kissed him, and he tasted of almost nothing, of himself, and she held his face in both hands and kissed him anyway, for a long time.*
-
-I sat with that for a while, on a train, with my hand over my mouth. Because she got the first word out. One word and a syllable. That's new — that's the furthest that sentence has ever gotten in this entire series, and it got there without anybody's help, in the afterglow, watching the hand come up the way it always comes up. And it died at her teeth, and the man *waited*, and she said *nothing*, and he wiped his mouth, and she kissed him anyway and held his face in both hands and it tasted of almost nothing.
-
-*And she had the sentence now.* Which means Randi's *maybe you should tell him* from the booth last Saturday is now something Vee is carrying around with a first word on it. That is going to become a thing. And I know from the title of the next chapter never that it happens quietly.
-
----
-
-And then Valentine's Day.
-
-She wakes to something moving in her hair. *He was standing beside the bed, dressed in a T-shirt and boxers, and he was stroking her hair back off her face, slow, the whole length of it from her forehead over the crown of her head. He went on doing it.* And *"Good morning, Vee."*
-
-The tray. The plain old tray from his kitchen with the handles worn pale. Bread from the morning after the taproom, toasted and buttered so the butter had gone into it and made it shine. Eggs scrambled soft. **Tea gone gold with too much honey, "the way she liked it and had never once told him."**
-
-I stopped there for a while. *The way she liked it and had never once told him.* That's a man who has been watching her at a table for six months and learned how she takes tea without one question.
-
-And *one red rose. Not a dozen. One.* *It stood up straight in the little vase with its leaves still on it, deep red, a single thing chosen with care and set down where she'd see it.* I have complained about a great many things in this genre and I will complain about a dozen roses any day of the week. One rose, leaves on, in a vase the size of a shot glass, from a man who had to be told the words *I love you* twice by a friend and a diner waitress.
-
-And the card. Square, careful, *every letter made all the way, the hand he labeled his freezer bags in.*
+And then the card:
 
 *Vee, I miss you when you're not here. You make my world sweeter, sexier, and happier.*
 
-***Vee's Boyfriend***
+*Vee's Boyfriend.*
 
 *She read it twice. Boyfriend, with the capital. He'd signed it like a name.*
 
-I put the phone down and did not pick it up for a while. Because *Boyfriend* with a capital, in his own handwriting, where his signature would go. The word he said six times to strangers in a roadhouse is now a *name* he signs himself with. There is no *I love you*, and I noticed, and I'm not going to pretend I didn't. But he signed himself her boyfriend. That's a man who left his own name off a card and put the word she asked for in its place.
+**He signed it like a name.** I have been carrying the word *boyfriend* since chapter forty-six, the question in the dark, the wrong-size asking, the *I'd like to know what we are,* the word she couldn't get. And he has now signed it — a capital B — at the bottom of a Valentine's card, the way you'd sign *Dad* or *Peter.* A word he can't say out loud in a lit front hall but can write, *square, careful, every letter made all the way, the hand he labeled his freezer bags in.*
 
-And she read it twice and put her hand over her mouth *and then took it away because she was smiling too hard behind it.* And then said: **"Sexier, huh?"**
+*She put her hand flat over her mouth, and then she took it away because she was smiling too hard behind it.*
 
-She went straight for the *sexier*. She walked clean past *I miss you when you're not here*, which is the softest sentence this man has ever put in writing, and grabbed the word *sexier*, and laughed, and reached over and took hold of him through his boxers. I put a mark next to that. The plainest true thing he's ever written her is sitting on that tray and she took the sex line.
+There it is. There's the payoff to a question I've been carrying for twenty chapters. The word is not *I love you* and it's not a sentence and it's not said to her face — it's a sign-off, and a capital, and *"Sexier, huh?"* said out loud, and *I'm going to be the envy of that hall,* and a single red rose. She is *smiling too hard behind her hand.* I want to leave her there for a minute. I want this to be the chapter where the girl gets the thing she asked for and it is smaller than she wanted and it is *real* and she smiles so hard she can't keep her hand over it.
 
-Then the lotion. *She uncapped the bottle and squirted it into her palm, a lot, more than you'd ever need for your hands, and rubbed her palms together slowly to warm it.* Yes. That's the girl who carried it home like a pregnancy test — she warmed it in her palms first.
+I sat with that for a good while before I could go back to the sex.
 
-**"Is this what you were thinking about at midnight? My gorgeous tits?"**
+And then: she reaches over and takes hold of him through his boxers and says *"There's something I need before breakfast."* And the eggs go cold. And then the lotion, and the drugstore on Wednesday, and the bottle in the drawer, and *hair of it: the phrase the reader has been carrying since Tuesday —* she planned this.
 
-*The word was strange in her mouth and she said it anyway, plainly, as if she said it every day.* That's his word. She's using his word at him, in daylight, which he cannot do — *"I've never — " he said, and stopped. He was embarrassed.* *Midnight Pace would write it to her in the dark, but here it was in the daylight, said back to him, his own words, and he couldn't finish a sentence.* And she says: **"Said it out loud? I know. Your shy face is sweet. And sexy."**
+*"Is this what you were thinking about at midnight?" she said. "My gorgeous tits?"*
 
-I laughed out loud. She's got the goods on him now. The girl who couldn't say *wet* in a booth is telling a grown man his shy face is sweet.
+**The word was strange in her mouth and she said it anyway, plainly, as if she said it every day.** And *it went down her like a swallow of something hot.* Because this girl has spent the whole book unable to say a word a man typed to her in the dark, and now she's using his word back at him, in the daylight, in his bed, holding his own hardness. And his face — *a little crease came between his brows. "I've never —" he said, and stopped. He was embarrassed.* Midnight Pace could write it to her in the dark, but here it was in the daylight and he couldn't finish a sentence. *"Said it out loud?" She smiled down at him. "I know." And then, softer: "Your shy face is sweet. And sexy."*
 
-And the act itself — *she took her breasts in her two hands, the weight of them slick and warm and shining, and lowered herself, and laid him in the deep valley between them, and closed them around him. He made a sound she had never heard him make.*
+**And sexy.** She's giving him back the word *sexier* from the card and he's giving her back the shyness, and they're both giving each other back their own words. That's *communication*, and it's the sort the book does best — no therapy, no negotiation, just two people handing each other the vocabulary.
 
-I have read a great deal of sex in this genre and rarely anything that felt so much like a *woman's* fantasy — the timing, the not hiding, the looking. *It was what she had pictured in the top bunk in the dark, and it was better, because she could see him.* Yes. That's the sex-positive engine of this book: she had it planned in the top bunk with her hand on her own ache and did not finish, and this morning she got to see him.
+And then the breast-job, and it's hot and it's got the best image this series has ever given a woman: *she looked at him there for a moment, at what she'd done to him with a bottle of lotion and one word, and felt it go through her low and proud.* Proud. She's *proud*. Not ashamed, not shy about her chest, not *is this too much* — *proud.*
 
-**And then, in the middle of it: Tuesday.**
+But I have to note, and I did note, and I can't un-note it: **Randi comes in.** Mid-scene, mid-stroke, unbidden:
 
-*She looked down at herself, at the slick full weight of her breasts closed around him and moving, and Tuesday came up without asking. The white sweater in the lecture hall, no collar, nothing under it. How it would have lain on Randi. Randi's breasts were smaller, higher; on her it would look nothing like this. It would be some other thing altogether, the white fuzz moving on her every time she breathed, the shape of her under it, and Vee had sat beside that for an hour and a half on Tuesday and not let herself wonder what it looked like. Her nipples dragged hard on his thighs. The heat went through her low and fast with nowhere to put it, and she pressed her breasts tighter around him and moved faster, and he made the sound again, and she let the picture go under.*
+*Tuesday came up without asking. The white sweater in the lecture hall, no collar, nothing under it. How it would have lain on Randi. Randi's breasts were smaller, higher; on her it would look nothing like this. It would be some other thing altogether, the white fuzz moving on her every time she breathed, the shape of her under it, and Vee had sat beside that for an hour and a half on Tuesday and not let herself wonder what it looked like. Her nipples dragged hard on his thighs. The heat went through her low and fast with nowhere to put it, and she pressed her breasts tighter around him and moved faster, and he made the sound again, and she let the picture go under.*
 
-I put the phone down. Again. Because she is now picturing another woman, with her breasts in her own two hands and a man's cock between them, and she doesn't stop. She uses it. She *moves faster* on it. Seven chapters ago she couldn't close her own mouth on her own fingers, and now she's got the woman's sweater off in her head while she's giving a Valentine's Day titfuck to the man who signed a card *Vee's Boyfriend* — and *she let the picture go under* at the top, which is the most Vee sentence in the series. She doesn't act on it. She *files* it. Under the waves.
+**And she let the picture go under.** A woman having sex with her boyfriend, and the other woman comes into her head unbidden, and she goes *under* the picture, and she moves *faster.* And the sentence — *and Vee had sat beside that for an hour and a half on Tuesday and not let herself wonder what it looked like* — that's her one and only line of defense against it. *Not let herself wonder.* She's wondering. She's using the wondering. She's *mingling her own breasts with the other woman's under a white sweater* to get where she's going with a man.
 
-And then, after he comes on her breasts and up the side of her throat, she gets a warm washcloth and ***cleans him first, gently, all of him, the way he'd once cleaned her face.*** And then herself. And drops the cloth over the side of the bed and lies down against him and he holds her and *the light moved off one wall and onto the next* and nobody says anything for a long time.
+And then she cleans him up with a warm washcloth, *the way he'd once cleaned her face.*
 
-And then the last two lines of the chapter: *"Can you make me some hot eggs?" she said. "And then take me back to bed?"* And he smiled, and got up, and took the plate, and went.
+And then: *He kissed her. His arms came around her, and he held her. He held her for a long time. The light moved off one wall and onto the next... and she lay with her ear on his chest and listened to his heart slowing down under it, and didn't think about anything.*
 
-I love that. I love a chapter that ends with a man walking out to reheat eggs. I'd rather have that than any declaration on the table.
+That's the peaceful beat. *He held her for a long time,* no words. It's the man who cannot say it and can hold her, and the girl not thinking about anything, and the light moving off one wall and onto the next.
 
----
+And then the last two lines:
 
-But here's the thing I can't put down, and it's one line and it isn't even about the sex:
+*"Can you make me some hot eggs?" she said. "And then take me back to bed?"*
 
-*The little white tuft she'd breathed on lay on the pillow by her mouth all night.*
+*He smiled. He got up, and took the plate, and went.*
 
-She went to her boyfriend's house for Valentine's weekend. She packed a bag on Friday with the tight jeans and the tissue-folded shirt and a bottle of lotion she was ashamed to buy. She got lifted over a room full of strangers and screamed for a basketball team and let a hall look up at her. She slept with a man's arms locked around her and came so hard she didn't know her own name. She got a card with *Boyfriend* signed to it and one red rose and tea with the honey she'd never asked for.
+**She has settled in.** The whole chapter is a girl taking up residence. She bought the shirt herself, she said the word herself, she said *no, take me to bed* herself, she designed the Sunday, she used the drugstore. And she asked for hot eggs and asked to be taken back to bed. *She has a place at the table and she has stopped being a guest.* And I read that last line and felt the small cold hand on my back, because the last beat of chapter seventy-six is *she's happy and she's home* — and Randi has just lost Thursdays under a fiction Vee bought whole, and the girl has just used another woman's breasts to bring her boyfriend off, and the book is going to hand me the bill on chapter seventy-seven.
 
-And the whole time, on the pillow by her mouth, there was a bit of a white sweater she'd pulled out of her own hair and breathed on until it moved.
+HEAT 3. That's not even close — the floor at the Rusty Nail, *I'm soaking wet* in his ear and his hands tightening, the boot coming off, the jeans being worked down an inch at a time, *one more shoulder roll* and the feel of the plaster ceiling in his eyes, the ears locked across her thighs holding her where he wanted her, the "you don't—" and the swallow, the lotion and the "my gorgeous tits" and *proud.* I was got, and I was got the whole way through.
 
-**Safely Held.** Sure. Held by one of them, and holding the other one by the hair.
-
-HEAT 3. The shoulder roll asked for by name, the through-the-panties mouth, the locked arms, the sound she'd have been ashamed of in any other room, and a woman warming lotion in her palms and saying *my gorgeous tits* like she says it every day. And *"I'm soaking wet"* against a man's ear in a room full of people.
-
-ROMANCE 3. A single rose with the leaves still on. Tea gone gold with too much honey and nobody told him. The card signed like a name, *Boyfriend*, capital B. And a man who didn't look at her when she couldn't reach.
+ROMANCE 3. The card. The single rose. The tray with the tea and honey she'd never told him about. *He signed it like a name.* And a girl with her hand flat over her mouth and then taking it away because she was smiling too hard behind it.
 
 **GATE 76 — Safely Held**
 DECISION: CONTINUE
@@ -236,24 +176,25 @@ CAPTURE: 10
 NEXT: 10
 HEAT: 3
 ROMANCE: 3
-ALMOST-STOPPED: *"The chapter had piled more on her this semester and she couldn't do Thursdays after class anymore. Not this one. Not any of them."* — I sat with my jaw set. The verdict from the trial chair is being fed to this girl as an eye-roll at a busy chapter, and she said "That's okay," and then volunteered that she belonged to Pace for the weekend. I had to decide whether I could do ninety more pages of a bill being passed from hand to hand in front of me with no one at the table reading it. I stayed because the stone in the shoe gets noticed eventually and I want to be there when it does.
-WHY: A double-wide with a tin roof where a waitress put her pencil down, and a woman who hasn't counted since sixth grade going over a man's head in a bar with her hair flying and the whole room underneath her, and a hall of faces watching her sit up straighter. And then a man who didn't look at her when she couldn't reach, who threw her hands down again, and made her do it — and a woman who says *one more shoulder roll* in a bedroom and gets held still with her mother's eyes gone. And a card signed *Vee's Boyfriend*, capital B, with one rose, and a sentence with a first word on it that died at her teeth while a man waited.
+ALMOST-STOPPED: *She'd stood in the waxed hall with her arms around Randi and her chin in that dark hair and not let go when the hug would have let go — not that once, and not the beat after... because a hug was allowed, and Thursdays were gone, and you could hold your friend as long as you liked.* — I sat with my thumb on the page edge. She doesn't know the hour was taken off her by a committee for this. She thinks the chapter piled things on. And she's standing in a corridor hugging a woman as compensation for the thing she doesn't know she's lost, and it's a hug because the kiss is for meals. I stayed because I have to know how long that continues.
+WHY: A whole day of a woman who has stopped apologizing for herself — her own keyhole shirt bought with her own money, *Pace's girlfriend* said out loud to strangers for the pleasure of her own voice, *I'm too heavy* found out to be a script every girl says, and a room of people clapping for a big man in a dance hall while she flies. And then a single red rose chosen and set in a small vase, and a card signed *Vee's Boyfriend*, capital B, like a name — the word she asked for in December written down in the hand he labels his freezer bags in. And then a bottle of lotion she carried to the register *as if it were a pregnancy test,* and her own plan, and *proud* — with the other woman's breasts under a white sweater coming in mid-stroke and going under with her.
 
 LEDGER
-+ LOVE: Keith. *"Same deal?" / "Same deal."* Pace dancing the girl's part backwards on his Thursdays for a month, so a grown man wouldn't have to be taught by a woman in front of the whole room. And then Keith going over and over, his boots dangling, a big man on a stepladder at the wrong party.
-+ LOVE: *"They all say it. Every one. Girls smaller than me."* Sheri with her hand on her chest and her voice pitched up prim and tragic, and Vee laughing from the stomach and doubled over, and sixth grade letting go of her in one breath.
-+ LOVE: The failed shoulder roll. He didn't wait and he didn't look at her and he danced her on through the bar as if that had been the step all along, and *she could have stood there and cried with how much nothing had happened.* Randi's method for a girl's shame is a frame and a joke and a show for Harrison. This man's is not to notice, and then to throw her hands down again.
-+ LOVE: The card. *I miss you when you're not here. You make my world sweeter, sexier, and happier.* Signing himself **Vee's Boyfriend**, capital and all, where a name would go — the word she asked for in December, spent like his own signature. And one red rose with the leaves still on it, in a little vase the size of a shot glass, not a dozen.
-+ LOVE: My favourite line in this whole series: *the part of her that always stood off to one side and watched — with her mother's eyes, with the eyes of every room she had ever walked into — had nothing to watch, because she wasn't doing anything. She was only being held.*
-+ FEAR: *You don't —* and then *nothing*, and *c'mere*, and he wiped his mouth and tasted of almost nothing and she kissed him anyway for a long time. She has the first word of the sentence now. Randi told her to tell him. Next time it gets further.
-+ FEAR: She can only be free of her own watcher when somebody's arms are locked over her and there's nothing left for her to do. The grip that lifted her over a hall of faces is the grip that got her off on the bed. The only permission she has ever given herself is borrowed off a man's forearms — and I'd like to know what happens the day there aren't any.
-+ SUSPICION: *The little white tuft she'd breathed on lay on the pillow by her mouth all night.* She packed a bag for a Valentine's weekend with the good jeans and a bottle of lotion, and the thing against her mouth on the pillow was a piece of the other woman's sweater.
-+ SUSPICION: *She wanted a word for it, and she couldn't think what it was, and she wanted to hear it.* She dressed in a keyhole shirt and the smile that came to her was the one that came up just before *let's put on a show.* Then Tuesday's white sweater walked into a bedroom in daylight and she moved faster on it.
-+ SUSPICION: *"I belong to Pace this weekend anyway." Belong. Small and warm and pleasant, and she hadn't stopped to look at it.* The title, said by the girl in a corridor, and again by the man in the middle of a lift — *you end up where you belong* — and she hasn't looked at either one.
-+ WAITING: the softest sentence Pace has ever put in writing is *I miss you when you're not here*, and she read it twice and said *"Sexier, huh?"* and walked straight past it.
-~ F69.6 SHIFTED: the ask is no longer an absence. She got one word out of her mouth in the dark — *You don't* — and it stopped at her teeth. That's the beginning of a sentence, and she has it now.
-~ F65.4 SHIFTED: the window didn't open once. He built one. A double-wide on a county road with three trucks in the gravel and a pipe going out back, "Sheri's and mine," a jukebox nobody plays, a back booth he navigates in the dark, and a girl at the door saying hey, Pace like she'd waited all night.
-~ S64.6 DEEPENED: Sheri's back booth, Sheri's shake, Sheri's verdict on her outfit, and not one syllable about Randi in the whole weekend. The mile of road between the women who both say they love her is still a mile.
-~ F71.3 SHIFTED: she dressed for a woman who wasn't going to be in the room and had the time of her life with a man instead. The "sex pervert" conversation with herself is over. What's left is the thing with no name, and she's not dressing to cover it anymore — she's dressing for a smile she can't see.
-~ L7.2 DEEPENED: the pool gave her a body that isn't a problem; a dance floor gave her one that flies. *Her boots coming off the floor. She could feel it.* And the first thing her body said was yes and the first thing her mouth said was *I'm too heavy.*
-~ W75's Saturday ANSWERED: the boots, the keyhole shirt, the hall, the Supermans, the pencil stopping over a strawberry shake.
++ LOVE: The single rose. Not a dozen. *A single thing chosen with care and set down where she'd see it.* And *Vee's Boyfriend*, with the capital. *He'd signed it like a name.* The word she asked for in a dark room in December, come to her in his square careful handy on the back of a Valentine's card, the way a father signs *Peter* or *Dad*.
++ LOVE: Keith. *"I'm a grown man and I didn't want to be taught by a woman in front of the whole room. Pride. So he did it. Danced backwards so I could see the feet. Did the girl's part and everything — for about a month, Thursdays."* The man who can't say a word has been teaching a big man the follow for a month in this room, and the room knows it, and the room clapped.
++ LOVE: Sheri. *"They all say it. Every one. Girls smaller than me."* And her prim, tragic, pitched-up voice doing *I'm too heavy* — and Vee doubled over at the truest thing she'd said about herself since sixth grade. And *"I knew it! I was right about the motorboating!"* And *"Good. That's the half I don't."*
++ LOVE: *He didn't wait. He didn't look at her.* She was bent half over with her hands out like a diver who had lost her nerve and he took her hands where they were and danced her on through the next bar and *nothing had happened.* *She could have stood there and cried with how much nothing had happened.*
++ LOVE: The waitress's pencil stopping a quarter inch off the pad, and her eyes coming to Vee *as if Vee had walked in carrying a cake.* Two years of the back booth with Pace and the small woman with the longneck. Somebody's been counting the two of them.
++ LOVE: *The part of her that always stood off to one side and watched — with her mother's eyes, with the eyes of every room she had ever walked into — had nothing to watch, because she wasn't doing anything. She was only being held.* And the letting go went through her harder than his tongue did.
++ FEAR: "You don't —" — the first time she got the first word of that sentence out and then swallowed it. *Her body wanted that mouth on hers just as it was. And the words wouldn't go any further than her teeth.* One letter further than chapter fifty-five and still not out. And then *Nothing. C'mere.* And the kiss that tasted of almost nothing, of himself. They will keep doing this until one of them says it.
++ FEAR: Randi came into the middle of it. *Tuesday came up without asking.* The white sweater, no collar, nothing under it, and *Randi's breasts were smaller, higher. On her it would look nothing like this. It would be some other thing altogether, the white fuzz moving on her every time she breathed.* And Vee moved *faster.* A woman using her boyfriend and another woman's body to get to the same end, and *she let the picture go under.*
++ SUSPICION: Pace looked at the phone. *His eyes went past her, to the bedside table, where his phone lay face-down on its charger — once, and back. A little crease came between his brows.* It might be nothing. I've noted it. He is six weeks out from a woman with a folder on tab, and there's something in that room that could put a finger on him.
++ WAITING: the Thursdays. The house took the hour and covered it with a fiction that Vee bought whole, and Vee is at a Valentine's dinner in the fall of it, dancing on a floor where everybody knows the man, and the word *belong* went through her warm and pleasing and she didn't stop to look at it.
+~ F70.1 SHIFTED: the lie wasn't a lie this time. She told Randi she couldn't come on Thursday (true — nobody asked her to), and she told the man *nowhere, I'm right here* (true — she was), and the first dishonest thing she did all chapter was take a hug past the end of it and call it *allowed.* The lie has gone small and warm and structural. It has to be somebody's, and it isn't Vee's.
+~ S70.3 SHIFTED: the flicker on his face about Randi has stopped being a flicker I can see. The man's in a roadhouse with a woman he hasn't called since November, no Randi in any room, his phone face-down, and no crease anywhere I can find it. Whatever's underneath him, he's not showing me.
+~ F66.3 SHIFTED: "I belong to Pace this weekend." The *belong* went through her warm and pleasant and she didn't stop to look at it. She's now got a word for what she is to him that isn't love and isn't a name — it's possession, said cheerfully, in a corridor, to the other woman. And she likes the sound of it.
+~ F71.3 SHIFTED: the girl who dressed for the parents in December has bought a keyhole shirt and looked at the strip of bare skin and *liked it, and that was the whole of what she thought about it.* No arithmetic, no audit, no mother read the number. She's dressing like she knows it. It took seventy-six chapters and a taproom, and the thing that got her there was that she had more than any of them.
+~ S69.4 SHIFTED: Randi steered the shame into a show — "not my fault" — and *Vee*, unprompted, in the den, in the daylight, arranged a *let it be a show* of her own: *Randi would have had a word for it. Vee couldn't think what it was. She wanted to hear it.* The mechanism lives in her now. She's looking for the woman's approval of her own body.
+~ L48.2 FADED: the flannel doesn't get on her in this whole chapter. It's hard to remember she has one. The totem is finished, and the line that took its place is a card signed *Vee's Boyfriend* and a rose chosen on purpose.
+~ W75.4 ANSWERED: *"Pace's girlfriend," she said. "Vee."* She said it herself, out loud, to a stranger, for the pleasure of hearing her own voice, and then again for the pleasure of it, and by the third she'd stopped hearing it and was only enjoying herself. The word she couldn't say to a mother, a father, a mirror — she broke it loose on a till girl at a dance hall.
+~ G52.5 SHIFTED: I still have the cold place for a man who'll not call her for six weeks and leave a whole December on her. But this chapter I watched him take a two-hundred-pound man the size of a door over his shoulders and let him paddle at the air six feet up while he waited for him to be done, and stand still, and take it, and clap, and go back for the beer. I'm not settled on the man. But the not fighting is not a lack in him. The not fighting has a room in it, and the room has a dance floor in it, and I watched it clap.

@@ -1,48 +1,39 @@
-*capture-dag-v3-grounded · gate ch078 · claude-sonnet-5-5 · rom-grad-bicurious · prompt-sha 7dcecc918d97 · prose-sha 53008f904142 · dated · memory grounded: facts ck-ch070@consensus (audited, 11 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch071..ch077 · history ch001..ch077 · ledger as of ch070 ec560de368e3 · layout chat · 2026-12-23*
+*capture-dag-v3-grounded · gate ch078 · claude-sonnet-5-5 · rom-grad-bicurious · prompt-sha 7dcecc918d97 · prose-sha b9d09c688f85 · dated · memory grounded: facts ck-ch070@consensus (audited, 11 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch071..ch077 · history ch001..ch077 · ledger as of ch070 ec560de368e3 · layout chat · progress-v1 · 2026-12-24*
 
 REACTION
 
-Okay, this is a quiet, aching, beautifully shaped chapter, and I know what the reader knows and Vee doesn't. Pace and Randi spent Sunday crying in a bed and deciding she wants Vee too. Now Vee walks in glowing, tells Randi the dance story as a funny bit, and Randi just takes it. Randi's cover is now a performance on top of a confession, and every beat reads double.
+Okay, "Which one are we?" in the margin of her notebook. Avoidance or joking. I put my phone down for a second. Randi knows exactly what she's asking, and Vee draws a line between the two words and doesn't know what the line means. That's the whole book on one notebook page.
 
-The Brooke story, told as a brilliant comic bit ("loose and sloppy," the ballpoint folder), is Randi lying by omission with perfect charm. "The bitch." Vee laughs and doesn't know she's hearing a censored version of the worst night of Randi's year. And Vee's body dropping at "Thursdays" is the real tell.
+I read this whole chapter as a woman who knows what Randi knows. Randi sat in Pace's bed and heard "I wanted her mouth on me." Now she's across the table, bright and perfect, and she's playing it with her whole hand. She tells the Brooke story as a funny catty bit and leaves out the hearing, the probation, and the choice she made. I'd braced for that and it still stings. She also leaves out that she cried for an hour in Pace's arms. Then comes "And did you like it? Being danced with. By her." That's the flat voice again, and Vee says "It was funny, Randi." Randi folds the question up and puts it away, and Vee is grateful and doesn't know why. Randi has the confession in her pocket and she's still being patient.
 
-"Which one are we?" in the margin is the best line in the chapter. Avoidance or joking. Randi put the question on the page and Vee wouldn't answer it. I yelped.
+The gift is the knife. A teal harness with a crotchless triangle, all those fine straps, "I've seen you in a bra, baby," and "I picked it for how I imagined it would look on you." And then she says "Hold it up. Let me see it on you." Vee holds it against the sweater in an empty loft and Randi just looks. I'm pretty sure that's the 3 a.m. order. It's hot, and it's also very Randi: a gift that carries the giver, straight out of the hau lecture. Vee thinks it's for Pace, which is why the "For her boyfriend" ending hurts.
 
-Then the box. Teal, open-cup, all straps. Randi's order from the dark in Pace's bed, and now I know what it was. "I picked it for how I imagined it would look on you." "Hold it up. Let me see it on you." The empty loft, the held-up straps against the sweater, Randi's look. That's the hottest thing in a while and nobody touches anybody. Vee asks "Is it for Pace?" and Randi doesn't answer. Oh, honey, that silence is the whole book.
+Vee's lipstick is my other hurt. It's the dearest thing she's bought all year, and she says "to help you find the right man." Randi's face does something and she doesn't let Vee read it. Then she wipes her mouth bare, three prints on the napkin, and Vee sees her actual unpainted mouth for the first time. She paints Vee's red on and Vee can't stop looking. That's a real moment of undressing, done with a napkin. I loved it, and I loved Vee being caught staring too long.
 
-The lipstick is the knife and the best gift swap. Vee's present is Randi's wish in her own words: "to help you find the right man." Randi's face doing something, then blotting off the berry, three prints, the bare mouth, the red going on. Vee staring too long and knowing it. And then Randi, who knows everything now, ends the kiss at one press and walks away. That's Randi giving Vee the space she asked for, and withholding the second press as a quiet answer to the avoided corridor kisses. She wins by leaving. Vee in the mirror with Randi's red on her mouth and a hollow "a place that had never been empty before." Perfect last image.
+Then the kiss. One long press, then Randi pulls all the way back and doesn't give the second. It's the exact thing Vee did to her for two weeks, handed straight back. Vee stands there with her mouth open for a kiss that doesn't come. That's Randi deciding to teach her what wanting feels like, and it works. The hollow in the mirror, the red smeared on her mouth that she can't wipe off, Cassie's sleep-talking "Whoomp, there it is," and the harness in her hand in the top bunk. Vee still insists "for her boyfriend." Ha. Sure.
 
-Mild grudge: the dance retelling is a rerun of ch76 and I skimmed it.
+I've watched Vee almost say it for a hundred pages, and I'm out of patience with "sex brain" and the unnamed hollow. But the withheld second press is a new move and it lands. Pace and Randi are finally both in the room with what they know, and Vee is the only one who isn't. Nothing breaks open, and I'm fine with that for a volume ender. I want the next book right now.
 
 GATE 78 — Held Loosely
 DECISION: CONTINUE
 CAPTURE: 9
 NEXT: 10
-HEAT: 2
+ENDING: 8, because the withheld second kiss and "For her boyfriend" leave her aching and still lying to herself, with the harness, Randi's knowledge and Pace's secret all loaded. Nothing is resolved, but I'll open Book Four immediately.
+HEAT: 3
 ROMANCE: 3
-ALMOST-STOPPED: none. The nearest was Vee's full replay of the dance hall, which I'd just read.
-WHY: The teal bra held up in the empty loft, "Which one are we?", and Randi withholding the second kiss all land with what I know from Pace's bed. Vee is the one hollowed out now, which is the turn I wanted.
+ALMOST-STOPPED: none
+WHY: Randi, who now knows everything, plays it perfectly: the open-cup gift, the lipstick wiped and repainted, and the kiss pulled back before the second press. Vee gets her own withholding handed back to her and still calls the want "for her boyfriend."
 
 LEDGER
-+ LOVE: "Which one are we?" written in the margin under avoidance and joking.
-+ LOVE: The teal straps held up against the moss-green sweater in the empty loft, and Randi just looking.
-+ LOVE: Randi blotting the berry off in three prints and putting Vee's red on.
-+ LOVE: The single kiss, held, then withdrawn, and Vee's open mouth left waiting.
-+ LOVE: The hollow in the mirror, "a place that had never been empty before."
-+ SUSPICION: Randi's silence on "Is it for Pace?" means the teal is a message to Vee, and she means it.
-+ SUSPICION: Randi withholding the second press is a deliberate move to make Vee come to her.
-+ GRUDGE: Randi tells Vee the Brooke story as a joke and hides the real cost, again.
-+ WAITING: Vee wearing the teal, and for whom.
-~ W74.0 SHIFTED: Randi's rewards and withholdings are now deliberate, and Vee is the one starting to ache.
-~ F50.3 DEEPENED: Randi's friend cover is now a conscious performance with Pace in on it.
-~ F77.0 DEEPENED: Vee still doesn't know Pace and Randi both know her mouth confession, and she carries it as hers alone.
-~ G73.0 DEEPENED: Randi's hearing is still hidden from Vee behind a funny story.
-
-GATE 78 — Held Loosely
-DECISION: CONTINUE
-CAPTURE: 9
-NEXT: 10
-HEAT: 2
-ROMANCE: 3
-ALMOST-STOPPED: none. The nearest was Vee's full replay of the dance hall, which I'd just read.
-WHY: The teal bra held up in the empty loft, "Which one are we?", and Randi withholding the second kiss all land with what I know from Pace's bed. Vee is the one hollowed out now, which is the turn I wanted.
++ LOVE: Randi pulling back from the kiss before the second press, giving Vee her own withholding.
++ LOVE: Randi wiping her mouth bare on the napkin, then painting on Vee's red.
++ LOVE: "Which one are we?" in the margin, and Vee's hand flat over it.
++ LOVE: The teal harness held up over the moss sweater in the empty loft.
++ SUSPICION: The teal gift is Randi's 3 a.m. order, picked for how it would look on Vee and not for Pace.
++ GRUDGE: Randi again hides the hearing and her own heartbreak behind the funny Brooke story, and keeps Vee in the dark about Pace.
++ FEAR: Randi and Pace now hold Vee's "I wanted her mouth on me," and Vee doesn't know she's the one being played with.
++ WAITING: Book Four: Vee wearing the teal, and whoever finally says it out loud.
+~ W77.0 ANSWERED: Randi's purchase arrives, and the gift is the harness.
+~ F50.3 DEEPENED: Randi keeps "friend" in her voice while her actions say otherwise, and now she knows Vee wants her.
+~ G77.1 DEEPENED: Randi still hasn't told Vee about Standards or the shared secrets, and Vee has no idea they're lovers.
+~ L66.2 SHIFTED: Vee's too-fast "No" to "did you like it" turns into a smaller, shakier deflection, "It was funny."

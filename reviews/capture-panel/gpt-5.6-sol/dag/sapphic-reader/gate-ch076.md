@@ -1,124 +1,146 @@
-*capture-dag-v3-grounded · gate ch076 · gpt-5.6-sol · sapphic-reader · prompt-sha efc776a68c61 · prose-sha cf33e25923ab · dated · memory grounded: facts ck-ch070@consensus (audited, 11 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch071..ch075 · history ch001..ch075 · ledger as of ch070 e8806c748fe7 · layout chat · 2026-12-22*
+*capture-dag-v3-grounded · gate ch076 · gpt-5.6-sol · sapphic-reader · prompt-sha efc776a68c61 · prose-sha 2f5f5aad1ba5 · dated · memory grounded: facts ck-ch070@consensus (audited, 11 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch071..ch075 · history ch001..ch075 · ledger as of ch070 e8806c748fe7 · layout chat · progress-v1 · 2026-12-24*
 
 REACTION — Oh, Pace did not send the text.
 
 “I’ve never—”
 
-His eyes go straight to the phone. The crease appears between his brows. He begins to deny the words, and Vee lovingly finishes the wrong sentence for him: *said it out loud*. She hands him an explanation that protects the secret midnight version of Pace she has built from Randi’s first forgery, and Pace lets it stand.
+His eyes go straight to the phone. The crease appears. He starts to correct Vee, and then stops because she supplies the explanation for him: he has never said it aloud. She smiles at his “shy face,” he understands what she believes, and he lets the forged message become his.
 
-That glance confirmed everything for me. Randi sent “Touching myself thinking of your gorgeous tits.” Vee answered Randi with *keep going* and *Saturday they’re all yours*. Then she spent days planning an explicit sexual gift around words her boyfriend never wrote.
+So the suspicion is confirmed. Randi accessed Pace’s phone again, masturbated while thinking about Vee’s breasts, and wrote to her in Pace’s voice. Vee answered Randi directly:
 
-Randi did not merely impersonate Pace again. She shaped what Vee did with her body in Pace’s bed.
+*midnight you is my favorite you*
 
-I am furious with both of them. Randi stole Vee’s consent under Pace’s identity, and Pace recognizes the impossible quotation in real time and chooses silence. He knows Randi has accessed his phone before. He already connected the forged dress message to her. Now Vee repeats another midnight sentence he did not write, and instead of asking to see the thread or telling her the truth, he accepts the erotic scene built from the lie.
+*keep going*
 
-The sex remains Vee’s. That matters. She bought the lotion, preserved the ache, designed the morning, directed Pace to stay, said the unfamiliar word aloud, and took enormous pleasure in her own breasts and power. None of that belongs to Randi simply because Randi planted the message. But Vee had the right to know whom she was answering when she promised that body for Saturday.
+*saturday they’re all yours*
 
-And the violation is especially ugly because the scene is so joyful.
+Then she spent the week planning an entire sexual gift around that exchange and delivered it to the man who never asked for it.
 
-Vee has spent the book experiencing her breasts as too much—too visible, too sexual, too capable of making other people decide what she means. Here she deliberately makes their weight the whole method. She slicks them, closes them around Pace, controls his movement, watches herself overwhelm him, and feels proud. It is filthy, playful, and completely specific to her body. This is exactly the sort of sex I want: character rather than detachable reward.
+I feel sick.
 
-But Randi is inside it.
+This is more violating than the first impersonation because Vee did not merely receive stolen desire. She reciprocated it. She gave encouragement, promised her body, bought the lotion, kept herself aroused overnight, and constructed the scene in response to someone she believed was Pace. Randi obtained a sexual answer Vee is not yet able to give her knowingly, then allowed Pace to receive the embodied result.
 
-Vee pictures the white sweater on Randi while Pace is between her breasts. She imagines Randi’s smaller, higher breasts and the fuzzy fabric moving with her breath; the heat from that image goes directly into how tightly and quickly Vee works Pace. So the scene is erotically triangular even before I account for the forged text. Vee is using her body on Pace while desiring Randi’s body, and the woman she is imagining may be the person who secretly prompted the act.
+And now Pace knows enough to ask.
 
-The whole weekend keeps making the same point: Vee does not want Pace less because she wants Randi.
+The message uses words he has apparently never used. Vee quotes it exactly, says midnight, and his eyes go to the device Randi has previously accessed. He already knows the Halloween dress message was not his. He knows Randi’s voice, knows her fixation on Vee’s breasts, and knows Vee wants Randi. The evidence is sitting in front of him slick with lotion.
 
-She is almost painfully happy in his places. “Sheri’s and mine” gives her another ordinary piece of his life—the double-wide diner, the tired waitress, the usual, the strawberry shake. The waitress’s pencil stopping told me how rarely Pace changes this ritual and how significant bringing Vee must be. Vee sees the new recognition and feels as though she arrived carrying a cake. I loved that.
+He begins the correction and chooses silence.
 
-“This is the place” is Pace’s quiet form of admission. He does not deliver speeches about intimacy; he walks Vee into the booth he shares with his only friend and orders the meal that belongs to their history. She now knows him in another location, and each location expands the life she can imagine having with him.
+That is the chapter’s ugliest turn. Pace does not merely fail to notice. He recognizes the mismatch, sees the explanation Vee has built, and lets her continue because correcting it would open the whole concealed structure. Vee calls his confusion shyness, and he accepts the flattering misreading just as he has accepted every other beautiful conclusion built from selected facts.
 
-Then the shake glasses touch and Randi’s mimosas appear.
+Then she uses the forged desire to pleasure him while thinking about Randi.
 
-Of course they do. Pace gives Vee a new beloved table, and the sound immediately summons the table where Randi should be waiting. Vee misses her while sitting across from the man she loves, not because Pace’s company is insufficient, but because the saved good part has nowhere to go until Tuesday.
+The triangle is no longer only hidden around Vee. It is moving through her body in real time. Randi sends the message under Pace’s name. Vee plans for Pace in response. During the act, Randi’s bare body under the white sweater enters Vee’s mind and makes her press harder and move faster. Pace comes inside a sexual scene initiated by Randi’s deception and intensified by Vee’s desire for Randi, while Vee believes she has created a private Valentine’s gift for her boyfriend.
 
-Vee’s relief that saving the diner story is “normal” best-friend behavior hurt. She is still searching for innocent explanations after imagining Randi between her thighs and orgasming. The urge to tell Randi everything is normal friendship; the way Vee wants Randi to look at her while she tells it is not contained by that explanation anymore.
+All three people are present. Only Vee does not know the arrangement.
 
-And Randi has already begun hiding the punishment.
+And the sex was extremely hot, which makes me angrier. Vee taking the word *tits* into her own mouth, oiling her breasts, holding Pace inside their weight, controlling the pace, watching his composure disappear—this is exactly the confident, abundant sexuality I have loved watching her claim. Her breasts are no longer a problem to minimize or an accidental spectacle. She designs the whole act around having more than enough.
 
-She tells Vee chapter obligations have ended every Thursday dinner, leaving out the hearing, probation, witnesses, and demand that she renounce Pace and Vee. Vee hears scheduling pressure where the truth is that Randi chose her and paid for it.
+The sound Pace has never made, the pulse against her breastbone, Vee laughing when he thrusts helplessly, the pride of seeing what she can do to him: all of it belongs specifically to these people. It is excellent sex revealing character.
 
-Then Vee says, “I belong to Pace this weekend,” and Randi declares herself jealous loudly enough for strangers to hear.
+But the scene’s origin does not belong to the relationship Vee thinks she is enacting.
 
-That word—*jealous*—is doing the work Randi refuses to do directly. She can make it a flamboyant joke about Pace getting naked Vee, but the feeling is real. Thursdays have just been taken from her. Vee is going to spend the whole weekend with their shared lover. Randi has an explicit photograph of her body and has almost certainly just used Pace’s phone to ask for her breasts. Of course she is jealous.
+That contamination is devastating because the rest of the weekend is so tender.
 
-And Vee is delighted by it.
+Pace coming to collect her mattered. Vee always drives into his life; this time he appears at her curb and carries her into the weekend. Then he takes her to the diner that belongs to him and Sheri, the back booth he knows like his own bed, and the waitress understands the strawberry shake as evidence that something in Pace’s ordinary life has changed.
 
-She holds Randi longer because Thursdays are gone and a hug remains permitted. That broke my heart. Vee feels the loss without knowing it is punishment; Randi accepts the prolonged embrace without admitting how much has been taken. Each woman uses the hug to hold the grief they cannot explain to the other.
+Vee keeps counting the places where she knows him now. That made me ache. She has wanted a relationship that exists outside the house, and Pace is steadily giving her one: her friends, Sheri, the taproom, the diner, the dance hall. “This is the place” is his understated way of saying this part of me is yours to enter.
 
-Then the Rusty Nail gives Vee a public name of her own.
+And Vee immediately wants to tell Randi.
 
-“Pace’s girlfriend. Vee.”
+The two shake glasses become mimosas. The waitress’s pause becomes a story saved for Tuesday. Even inside a new place with Pace, Vee is already building the version she will carry to Randi because Randi is the person who receives the good parts. She misses her before she has consciously admitted that the Saturday ritual is gone.
 
-I loved that fiercely. Pace called himself her boyfriend at the roadhouse; now Vee claims the reciprocal word without waiting for him to offer it. She says it first to establish herself among the women who once made her feel interchangeable, then repeats it because she enjoys hearing it.
+Then Thursday comes into focus, and Randi has lied again.
 
-This is not Vee clinging desperately to heterosexuality after Randi. It is genuine happiness. Girlfriend fits her relationship with Pace. Wanting Randi does not make the word false. Again, bisexuality is already the simplest account of her life; she is the only one still treating the truths as mutually exclusive.
+“The chapter had piled more on her.” Not Standards punishment. Not an official consequence imposed because Randi refused to renounce Vee. Just vague sorority work, rolled eyes, nothing Vee should examine.
 
-Sheri’s gaze proves it. Vee recognizes the same openly queer appraisal she denied enjoying before, stands in it with her stomach bare, and likes it. No panic. No “not my thing.” The look does not demand anything beyond the pleasure of being seen by a woman who appreciates her.
+Vee believes she chose Tuesday’s separation and that Thursday’s loss is ordinary scheduling. She has no idea Randi sat in the accused chair, accepted probation, and chose Vee over the house. Randi is hiding perhaps the most romantic choice anyone has made in this book because admitting it would require saying what Vee is to her.
 
-Sheri remains wonderful. She does not turn Vee into a test of identity or a target she must pursue. She looks, delights, dances terribly, falls face-first into Vee’s breasts, and shouts about motorboating to the rafters. Her desire is frank and funny and leaves Vee freer rather than more confused.
+And the price is already larger than “only Thursdays.” Vee notices the week. She feels the missing ritual under her ribs. She holds Randi longer because dinners are gone and hugs remain permissible. The relationship is being narrowed by the sorority exactly as intended, and Randi is helping the narrowing remain invisible.
 
-The lifting sequence was gorgeous.
+“I belong to Pace this weekend” made both women reveal themselves. Vee feels the word drop warmly through her; Randi lights up and says she is jealous, loudly enough for strangers to hear. Vee treats that as teasing, but after the Standards hearing it is almost defiance. Randi has just been ordered not to be seen with Vee and responds by publicly claiming erotic jealousy over Vee’s weekend with Pace.
 
-Pace does not answer “I’m too heavy” with reassurance. He gives Vee evidence. Keith is larger than she is, and Pace flips, carries, rolls, shoulders, and presses him overhead without shaking. More importantly, Keith’s story reveals Pace once danced the woman’s part for a month so a grown man could learn without having his pride exposed.
+And Vee is pleased. Again, her body receives the truth her mind files as a joke.
 
-That made me love Pace. He did not mock the pride, lecture Keith about masculinity, or force him to accept instruction from a woman as moral improvement. He quietly became the partner Keith needed and absorbed the public absurdity himself.
+The dance hall was joyful. Vee introducing herself as Pace’s girlfriend, repeatedly, gave me the same rush as his public “Vee’s boyfriend.” This time she takes the word herself. She does not wait to be assigned a place; she names it and discovers the room accepts it without ceremony.
 
-And Keith flying overhead was hilarious. A huge man trying to achieve Superman posture while Pace waits beneath him like a table is exactly my kind of competency porn.
+That matters enormously. She is not using boyfriend only as a wall against Randi here. She genuinely wants this relationship, this man, and the public name. Her bisexuality is additive even if she still experiences it as contradiction.
 
-Sheri punctures Vee’s lifelong shame perfectly: tiny women all say they are too heavy. The belief Vee experiences as the deepest, truest fact of her body is also a stock sentence women have been trained to say regardless of their actual size. She laughs because the supposedly personal defect is suddenly revealed as social choreography.
+Sheri’s gaze proves that again. Vee remembers lying awake over it, stands openly inside it now, and admits she likes being wanted by a queer woman. No “not my thing,” no immediate denial. Sheri’s desire is safe enough that Vee can receive it as pleasure without believing it requires action or threatens Pace.
 
-Then Pace gives her the real choice. Two moves, their risks explained. Slow is possible but less comfortable. The shoulder roll cannot be done slowly. Legs together here, apart there. He tells her what will happen before it happens and waits for her answer.
+That is growth. She can enjoy a woman wanting her while standing beside her boyfriend. The concept is already living in her body even though she cannot apply it to Randi.
 
-That contrast with the waxing was almost pointed. Honest preparation does not diminish the erotic experience. It lets Vee say “slow,” discover she prefers fast, freeze during the public attempt, and try again without shame.
+And then Pace lifts Keith.
 
-When she fails to reach, Pace does not make failure visible. He turns the aborted move into dancing so smoothly nobody sees anything happen. “She could have stood there and cried with how much nothing had happened” got me. This is his attentiveness at its best: he does not decide her hidden yes matters more than the no her body has produced. He protects the choice until she can make another one.
+I laughed helplessly through that entire demonstration. Keith’s resigned “Same deal?”, the month of Pace dancing the woman’s part to protect another man’s pride, the fireman carry, the shoulder perch, the terrible Superman—it was absurd and affectionate and exactly the proof Vee needed.
 
-Then she reaches the second time.
+Pace does not tell Vee she is not heavy. He does not make her accept a compliment against decades of shame. He gives her evidence so decisive that the category collapses. Keith is much larger than she is, and Pace holds him overhead long enough for the joke to become funnier twice.
 
-Being high over the floor with her legs spread around his head could have sent her straight into shame. Instead his locked arms make her feel safely held. She has nothing left to manage—not her weight, balance, exposure, or other people’s eyes. She sits up and lets them look.
+Then Sheri tells her every woman says it. Women smaller than Sheri.
 
-That was scorching because the public display reveals character. Vee’s pleasure comes from being unable to apologize for existing. Pace takes the whole physical fact of her, and she gets to inhabit the top of the room without making herself lighter.
+Vee discovers that the truest, most private verdict she has carried since childhood is common enough to be a dance-hall routine. “I’m too heavy” is not objective knowledge about her body. It is something girls have been taught to say before asking to be held.
 
-Her jumping onto him afterward was pure joy. She does not wait to be returned to the dance frame. She launches, trusts he will catch her, kisses him too hard for public, and tells him exactly what the display did to her. No coyness. No euphemism. “I’m soaking wet” belongs to the same woman who once centered evidence in green satin as a gift, only now she can say the fact in his ear.
+That broke something open in me.
 
-The bedroom continuation worked beautifully. “One more shoulder roll” turns the public act into private erotic language. His arms lock around her thighs again; she is held open; the watcher inside her loses jurisdiction because she is not performing the sounds or wetness—she is receiving pleasure while securely contained.
+And Pace’s teaching was beautiful. He explains exactly what will happen, distinguishes which moves are safe, warns there is no slow version of the shoulder roll, waits for her to understand, and accepts no to Superman without persuasion. When Vee asks for the flip slowly, he tells her fast is more comfortable but gives her slow anyway. She experiences it, decides for herself that fast is better, and asks again.
 
-That distinction is psychologically exact for Vee. She loves agency, but sometimes her shame only releases when the responsibility for visible desire is taken out of her hands. Pace does not make her appetite smaller. He holds her steadily enough that she no longer has to defend it.
+That is what informed choice looks like. Pace does not conceal the awkward or frightening part to ensure she reaches the pleasure. He tells her how the move works, what her body must do, what he will do, and where the risk is. Her eventual delight does not need to retroactively justify anything because she knew the shape before she left the floor.
 
-Then the taste returns.
+The first failed shoulder roll was the chapter’s most romantic moment.
+
+Vee freezes in front of the whole room. Pace does not wait visibly, ask whether she is sure, expose the failure, or turn encouragement into another spotlight. He converts her stopped movement into the dance so seamlessly that nobody knows she refused.
+
+“Nothing had happened.”
+
+That is exquisite care. He gives her no a place inside the choreography without making it a scene. Then he keeps dancing, gives her time to return to her body, and offers the move again. The second time she reaches.
+
+That is Pace’s attentiveness without infallibility. He does not decide that because she wanted to fly, her frozen body means yes underneath. He treats the body he actually has in his hands as the answer, protects her socially, and leaves the next opportunity open.
+
+Then she goes up and lets herself be held.
+
+The title landed there for me. Pace has her weight, balance, thighs, fear, and public exposure; there is nothing left for her to manage. The hall looks up at her spread over his shoulders, his face between her legs, and instead of folding under the gaze she sits straighter.
+
+She lets them look.
+
+This is the riser, the induction stride, and the painted photograph becoming motion. Vee is not merely learning that Pace can lift her. She is learning that her full weight can be given and safely held without apology.
+
+Then he brings her down and she immediately launches herself at him. I loved that distinction. The choreographed lift requires instruction and careful consent. The kiss afterward is Vee’s uncontrolled answer, too public and too hard, because the experience has made her feel powerful enough to take him.
+
+“I’m soaking wet” in his ear on the dance floor—yes. This is the woman who once treated wetness as prosecutorial evidence saying it aloud in a public room with pride.
+
+The later shoulder-roll sex was inevitable and completely earned. His arms locking over her thighs recreate the public safety as erotic containment. Vee can let go because the holding makes her movements involuntary; the watching part of her loses jurisdiction. She is not performing surrender. She is physically unable to manage the evidence, and that becomes freedom.
+
+Then his wet mouth rises, and she nearly says it.
 
 “You don’t—”
 
-She nearly does it. She nearly tells Pace not to wipe his mouth. Her desire has finally reached language, but inherited prohibition cuts the sentence off after two words. Pace waits. Vee says nothing, and he honors the no he has rather than the yes he might correctly suspect.
+She is one word from asking him not to wipe her away. Pace waits. He does not complete the sentence for her, even though he may understand it. And Vee retreats.
 
-Again: he could probably read her. He does not use reading as permission.
+That hurt because it shows the exact difference between hidden desire and stated choice. Her body wants the kiss. Pace cannot ethically act on the body alone after she previously said no. He waits for language, and she cannot give it. So he wipes his mouth.
 
-That makes his silence over the forged text later even worse. Pace is capable of exquisite respect when the immediate bodily boundary is visible. His ethical failure appears when truth threatens the larger structure he wants.
+Randi would probably decide she knew what Vee meant and kiss her anyway. Pace does not. In this moment, his refusal to substitute accurate reading for an answer is the safer love.
 
-The Valentine card moved me enormously despite that anger.
+The Valentine’s card moved me and frustrated me at once.
 
-*I miss you when you’re not here.*
+“I miss you when you’re not here. You make my world sweeter, sexier, and happier.”
 
-He finally spends language. Not “important,” not “good together,” not another object requiring interpretation. He says absence hurts. He says she makes his world happier. He signs *Vee’s Boyfriend* as though the public word has become his proper name.
+That is beautiful. It answers the absence Vee has always feared he experiences as neutral. He tells her plainly that her presence changes his life and her absence registers. Then he signs *Vee’s Boyfriend*, capitalized like a proper name, giving her the public word she fought for and making it his chosen identity.
 
 But he still does not say love.
 
-I am not going to pretend “sweeter, sexier, and happier” answers the December wound. It is tender and real and significant. It is also another beautifully specific sentence built around the forbidden word. The jacket promised that she still waits for it, and she does—even if the capitalized boyfriend makes her too happy to notice the omission this morning.
+The jacket promised the word remains waiting, and it does. This is the warmest, clearest verbal proof Pace has offered, and I believe every bit of it. It is also another exquisitely constructed sentence that goes right up to the line and stops.
 
-And he has made the tea correctly without being told, which is vintage Pace: the exact act standing beside the word he still cannot spend.
+Vee is delighted, and I am delighted for her. I am not calling the card inadequate to what she wants today. But I have not forgotten “Vee, I l—,” and neither should he.
 
-I loved Vee cleaning him afterward. She does not merely receive care; she has learned its language and makes it reciprocal. Warm washcloth, him first, herself second, then her head over his heart. It is intimate without becoming imitation. She chooses what to do with the mess and treats his body with the same unceremonious gentleness he gives hers.
+Then the forged text enters the Valentine’s morning and turns this gorgeous private scene into another counterfeit overlap. Pace’s gaze at the phone is the crack. He can no longer honestly believe Vee’s relationship with Randi is unfolding independently of him or that concealment merely permits her free desire. Randi is actively using his identity to obtain sexual access to Vee, and Pace has now encountered the evidence directly.
 
-The ending was perfect Vee. The romantic breakfast has gone cold because she wanted sex first; then she asks for fresh eggs and to be taken back to bed. She does not force herself to eat the stiff eggs to preserve the beauty of the gesture. She asks Pace to renew the part that no longer works.
+If he does not check the thread, confront Randi, and tell Vee, then his silence is not restraint. It is participation.
 
-If only either of them could do that with the truth.
+The ending with the cold eggs was adorable despite everything. Vee makes Pace wait, makes him come, cleans him tenderly, lets herself be held without needing conversation, then asks for hot eggs and more sex. Desire does not replace appetite; appetite does not become shame. She wants breakfast remade and herself taken back to bed, and Pace smiles and goes.
 
-Because the chapter has now confirmed my worst suspicion. Pace knows the text is not his. He has another piece of evidence that Randi is entering his relationship through his phone. Vee has built a joyful, freely directed sexual act around the forgery. And Pace smiles instead of opening the message.
+I love them. That is the problem.
 
-The weekend is lovely. Their public claim is mutual. The dancing is exhilarating. The sex reveals Vee becoming powerful inside her own abundance. The card is a genuine turn in Pace’s language.
-
-And underneath all of it, Randi used his name to ask for Vee’s body, Vee gave it, and Pace recognized the theft while Vee was literally offering him the result.
+This relationship is real, specific, tender, verbally growing, publicly named, and sexually extraordinary. Vee’s desire for Randi is equally real. The tragedy is not that she wants both. It is that the two people she wants are already exchanging access to her desire through a structure she cannot see.
 
 GATE 76 — Safely Held
 DECISION: CONTINUE
@@ -127,18 +149,18 @@ NEXT: 10
 HEAT: 3
 ROMANCE: 3
 ALMOST-STOPPED: “I’ve never —”
-WHY: Vee publicly claims herself as Pace’s girlfriend, learns she can be lifted without becoming lighter, and directs sex that makes her abundant body the whole source of power. But Pace’s glance at the phone and aborted denial confirm he never sent the midnight text, and he knowingly lets Vee complete a sexual gift designed around Randi’s impersonation.
+WHY: Pace gives Vee informed, reversible choices on the dance floor and holds her full weight without ever turning fear into spectacle, while Vee publicly claims girlfriend and receives a Valentine naming what her presence does to his world. But his reaction confirms he did not send the midnight text, and he lets Vee enact Randi’s forged desire on his body rather than expose the impersonation.
 
 LEDGER
-+ GRUDGE: Pace recognizes another forged midnight message and lets Vee preserve it as his private voice instead of telling her Randi used his identity to solicit her body.
-+ LOVE: Pace turning Vee’s first failed shoulder roll into an ordinary dance step so completely that nobody—including Vee—has to experience the hesitation as failure.
-~ S75.1 CONFIRMED: Pace’s glance at the phone and “I’ve never—” confirm the midnight message was not his; Randi impersonated him again.
-~ F75.2 CONFIRMED: Vee builds Saturday’s breast sex around the promise elicited under Pace’s identity, while Randi’s white sweater enters the act through Vee’s fantasy.
-~ G26.1 DEEPENED: Randi’s second impersonation directly shapes Vee’s sexual behavior with Pace, and Pace now recognizes the forged language but preserves the lie.
-~ W54.3 DEEPENED: Pace finally writes that he misses Vee and that she makes his world happier, signing himself “Vee’s Boyfriend,” but still does not finish “I love you,” explain December, or disclose Randi.
-~ F1.1 SHIFTED: Pace handles Vee’s immediate bodily limits beautifully—explaining the lifts, disguising her aborted attempt, and waiting when she nearly asks for the wet kiss—but still trusts silence when the larger truth threatens his desired arrangement.
-~ F73.1 DEEPENED: Randi has now told Vee Thursdays are gone while concealing that the loss is punishment for refusing to renounce her; Vee holds her longer without knowing what Randi chose or paid.
-~ F35.1 DEEPENED: Vee openly enjoys Sheri’s queer gaze and explicitly fantasizes about Randi’s body during sex with Pace, while “girlfriend” remains genuinely joyful rather than disproving either desire.
-~ F3.1 DEEPENED: Vee’s shoulder-roll consent shows that full explanation, visible hesitation, and a freely renewed yes can intensify the experience; Pace and Randi’s concealed design has never required secrecy to remain erotic.
-~ L14.1 DEEPENED: Vee dresses to display the body she once carried as an apology, lets a room watch her held high and spread over Pace’s shoulders, and makes the full weight of her breasts the center of pleasure she controls.
-~ F70.1 CONFIRMED: Vee treats Pace’s acceptance and participation as proof the erotic situation is safe, while he knows Randi secretly prompted it and withholds that knowledge.
++ FEAR: Pace will recognize Randi’s second impersonation and preserve it anyway, making his silence active participation in sexual consent Vee directed to the wrong person.
+~ S75.1 CONFIRMED: Pace’s glance at his phone and unfinished “I’ve never—” confirm he did not send the midnight message; Vee supplies a false explanation, and he lets it stand.
+~ F75.2 CONFIRMED: Vee’s promise that her breasts were “all yours” becomes an elaborate sexual gift to Pace, while the desire that elicited the promise belonged to Randi.
+~ G26.1 DEEPENED: Randi’s impersonation now materially shapes Vee’s Valentine sex with Pace; Vee repeats the forged words, and Pace recognizes enough of the mismatch to begin correcting her before choosing silence.
+~ F1.1 SHIFTED: On the dance floor Pace’s attentiveness works ethically—he explains the lifts, accepts Vee’s frozen body as no, hides the failed move inside the dance, and offers another chance without assuming her underlying desire outranks her visible limit.
+~ F3.1 DEEPENED: Vee freely creates the Valentine scene in response to consent obtained under Pace’s stolen identity, while Pace now sees evidence of the concealed design and still does not tell her.
+~ W40.3 DEEPENED: Vee instinctively saves Pace’s diner for Randi and imagines her delight there, still unable to recognize that Randi’s understanding of Pace includes access to his phone and sexual voice.
+~ W54.3 DEEPENED: Pace gives Vee his clearest written declaration yet—he misses her and she makes his world happier—but signs “Vee’s Boyfriend” and still leaves love, December, and Randi unsaid.
+~ F73.1 DEEPENED: Randi disguises mandatory Standards as ordinary chapter workload, allowing the sorority to remove their Thursday dinners without Vee knowing Randi was punished for refusing to renounce her.
+~ L14.1 DEEPENED: Vee wears the revealing shirt she bought for herself, introduces herself publicly as Pace’s girlfriend, admits she enjoys Sheri’s gaze, and sits taller when the whole hall looks up at her.
+~ S70.2 DEEPENED: Vee’s private desire for Randi now enters sex with Pace explicitly: imagining Randi bare under the white sweater intensifies the act designed from Randi’s forged message.
+~ F74.1 DEEPENED: Pace models the opposite of Randi’s method by honoring Vee’s stopped body during the lift and her unfinished words after oral sex, even when he can likely read the desire underneath.
