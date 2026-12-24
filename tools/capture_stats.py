@@ -82,6 +82,8 @@ def load(model=None, persona=None) -> list[Gate]:
     out = []
     active = set(cold_read_config.capture_models(include_available=True))
     for gp in sorted(PANEL_ROOT.glob(f"*/{LANE_DIR}/*/gate-ch*.md")):
+        if not capture_gate.is_chapter_gate(gp.name):
+            continue
         mo, pe = gp.parts[-4], gp.parts[-2]
         # Retired history remains inspectable with --model, but cannot vote in
         # the current panel simply because its files still exist.

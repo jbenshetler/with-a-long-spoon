@@ -38,7 +38,7 @@ import volume_scenes  # noqa: E402  (same inventory; no reader/API dependencies)
 
 GATE_RE = re.compile(r"gate-ch(\d+)\.md$")
 TITLE_RE = re.compile(r"^\**GATE\s+\d+\s*[—\-–]\s*(.+?)\s*\**\s*$", re.M)
-HEADER_RE = re.compile(r"(· gate ch)\d+( ·)")
+HEADER_RE = re.compile(r"(· (?:gate|volume) ch)\d+( ·)")
 DELETE = "DELETE"
 
 # Model-mistyped `GATE n — Title` lines on gates that ARE in the correct slot.
@@ -97,7 +97,7 @@ def gate_files():
     for pat in LANES:
         model, persona = pat.split("/")
         for p in sorted(glob.glob(f"reviews/capture-panel/{model}/{TREE}/{persona}/gate-ch*.md")):
-            if "/.failed/" in p:
+            if "/.failed/" in p or not GATE_RE.fullmatch(os.path.basename(p)):
                 continue
             yield p
 
@@ -222,8 +222,22 @@ def validate(plan, retirements=None):
     return errs
 
 
+def vol_sibling(path):
+    """A volume close's volume file (gate-chNNN.vol.md) moves and dies with its gate."""
+    v = path[:-3] + ".vol.md"
+    return v if os.path.exists(v) else None
+
+
 def apply_plan(plan, retirements):
     """Apply an already validated plan without changing reader-written text."""
+    plan = dict(plan)
+    for path, want in list(plan.items()):
+        v = vol_sibling(path)
+        if v:
+            plan[v] = want
+            if path in retirements:
+                retirements = dict(retirements)
+                retirements[v] = retirements[path][:-3] + ".vol.md"
     tmp = []
     for path, want in sorted(plan.items()):
         if want == DELETE:
@@ -239,7 +253,8 @@ def apply_plan(plan, retirements):
                 os.remove(path)
     headers = 0
     for t, path, want in tmp:
-        dest = GATE_RE.sub("gate-ch%03d.md" % want, path)
+        dest = re.sub(r"gate-ch\d+(\.vol)?\.md$",
+                      lambda mm: "gate-ch%03d%s.md" % (want, mm.group(1) or ""), path)
         os.rename(t, dest)
         s = Path(dest).read_text(encoding="utf-8")
         head, separator, body = s.partition("\n")

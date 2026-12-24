@@ -122,7 +122,7 @@ def targets(what: str) -> list[tuple[Path, str]]:
     if what in ("all", "capture"):
         slugs = checkpoint_bundle.reader_slugs()
         for f in sorted((REPO / "reviews" / "capture-panel").glob("*/dag/*/gate-ch*.md")):
-            m = re.search(r"gate-ch(\d{3})", f.name)
+            m = re.fullmatch(r"gate-ch(\d{3})\.md", f.name)
             if not m:
                 continue
             i = int(m.group(1))

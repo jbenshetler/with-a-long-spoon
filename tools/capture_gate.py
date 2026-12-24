@@ -33,19 +33,30 @@ from __future__ import annotations
 
 import re
 
-FIELDS = ("DECISION", "CAPTURE", "NEXT", "ENDING", "HEAT", "ROMANCE", "ALMOST-STOPPED", "WHY")
-# ENDING appears only on a volume's last chapter, when progress is on (2026-12-24).
+FIELDS = ("DECISION", "CAPTURE", "NEXT", "ENDING", "VOLUME", "HEAT", "ROMANCE", "ALMOST-STOPPED", "WHY")
+# ENDING and VOLUME are the volume file's scores (gate-chNNN.vol.md, 2026-12-24).
 SCORES = ("CAPTURE", "NEXT", "HEAT", "ROMANCE")
 
 _EMPH = r"(?:\*\*|__|\*|_)?"
 LABEL_RE = re.compile(
     rf"^[ \t]*(?:[-*+][ \t]+)?{_EMPH}"
-    r"(DECISION|CAPTURE|NEXT|ENDING|HEAT|ROMANCE|ALMOST[- ]STOPPED|WHY)"
+    r"(DECISION|CAPTURE|NEXT|ENDING|VOLUME|HEAT|ROMANCE|ALMOST[- ]STOPPED|WHY)"
     rf"{_EMPH}[ \t]*:{_EMPH}[ \t]*(.*?)[ \t]*$")
 # Lines that close a field without being one: headings, rules, section heads.
 _BOUNDARY_RE = re.compile(
     r"^\s*(?:#|(?:[-*_][ \t]*){3,}$|\W*(?:LEDGER|NOTES)\W*$)")
 _LEAD_EMPH = re.compile(r"^[*_]*\s*")
+
+
+# A chapter gate is exactly gate-chNNN.md. A volume's last chapter also has a volume
+# file beside it, gate-chNNN.vol.md (author ruling 2026-12-24): it sorts right after
+# its gate, but it is not a chapter gate and must never be counted as one.
+CHAPTER_GATE_RE = re.compile(r"^gate-ch(\d{3})\.md$")
+VOLUME_FILE_RE = re.compile(r"^gate-ch(\d{3})\.vol\.md$")
+
+
+def is_chapter_gate(name: str) -> bool:
+    return bool(CHAPTER_GATE_RE.match(name))
 
 
 def _canon(label: str) -> str:

@@ -174,12 +174,71 @@ def is_volume_close(i: int) -> bool:
     return bool(pos) and pos[1] == pos[2]
 
 
-def ending_ask(i: int) -> str:
-    if not is_volume_close(i):
-        return ""
-    return (" This is the last chapter of the volume: in your gate block, directly after "
-            "NEXT, add the line ENDING: 0-10 for how well it lands as the end of a volume "
-            "and makes you open the next one, then a few words why on the same line.")
+def vol_path(d: Path, n: int) -> Path:
+    """The volume file beside a volume close's gate (author ruling 2026-12-24): a
+    separate call after the chapter gate, so the chapter reaction stays about the
+    chapter. `.vol.md` sorts right after its gate. Never carried forward into later
+    reads, never part of staleness, never counted as a chapter gate."""
+    return d / f"gate-ch{n:03d}.vol.md"
+
+
+def next_jacket(n: int) -> tuple[int, str]:
+    vol = checkpoint_bundle.volume_scenes.volume_of(slugs()[n - 1])
+    _opening, packet = checkpoint_bundle.volume_packet(vol + 1)
+    return vol + 1, packet
+
+
+def vol_ask(n: int) -> str:
+    vol = checkpoint_bundle.volume_scenes.volume_of(slugs()[n - 1])
+    nxt, packet = next_jacket(n)
+    parts = []
+    if packet:
+        parts.append(f"===== THE NEXT VOLUME'S JACKET =====\n\n{packet}\n")
+    parts.append(
+        f"You have finished Volume {_VOLUME_WORDS.get(vol, vol).title()}. This is not a "
+        "chapter gate. Write a VOLUME REACTION of about 200-400 words: how this volume "
+        "landed against its jacket's promise, which stretch carried you and which sagged, "
+        "and what does or doesn't pull you into the next volume"
+        + (", given its jacket above" if packet else "") + ". Then these two lines, and "
+        "nothing after them:\n"
+        "ENDING: 0-10, how well the last chapter lands as the end of this volume and makes "
+        "you open the next, then a few words why\n"
+        "VOLUME: 0-10, this volume as a whole, then a few words why")
+    return "\n".join(parts)
+
+
+VOL_SCORE_RE = {k: re.compile(rf"(?im)^\W*{k}\W*:\W*\d") for k in ("ENDING", "VOLUME")}
+
+
+def vol_problem(raw: str) -> str | None:
+    if len(raw.split()) < 60:
+        return "too short"
+    missing = [k for k, r in VOL_SCORE_RE.items() if not r.search(raw)]
+    return f"missing {', '.join(missing)}" if missing else None
+
+
+def run_volume_ask(d: Path, model_id: str, persona: str, agent_fn, n: int,
+                   read_sys: str, read_sha: str) -> None:
+    """The volume call: the same memory and chapter as the gate read, the reader's own
+    gate as her previous turn, then the next volume's jacket and the volume question."""
+    import cold_read
+    prompt, prov = read_prompt_v3(d, model_id, persona, n)
+    said = strip_header(gate_path(d, n).read_text(encoding="utf-8")).strip()
+    if LAYOUT == "chat" and MEMORY != "full":
+        prompt += (cold_read.TURN_MARK.format(role="assistant") + said
+                   + cold_read.TURN_MARK.format(role="user") + vol_ask(n))
+    else:
+        prompt += ("\n\n===== WHAT I SAID about that chapter =====\n\n" + said
+                   + "\n\n" + vol_ask(n))
+    label = f"{lane_name(model_id)}·{persona}·ch{n:02d}·vol"
+    raw = call_with_retry(agent_fn, read_sys, prompt, label, vol_problem, d, n, "volume")
+    nxt, packet = next_jacket(n)
+    write_doc(vol_path(d, n),
+              f"*{PROTOCOL_V3}-{MEMORY} · volume ch{n:03d} · {lane_name(model_id)} · {persona} · "
+              f"prompt-sha {read_sha} · prose-sha {chapter_sha(n)}{variant_tag()} · {prov} · "
+              f"{PROGRESS_ERA} · next jacket {'volume ' + str(nxt) if packet else 'none'} · "
+              f"{date.today().isoformat()}*", raw)
+    print(f"  volume {label} (~{len(prompt) // 4} tokens in)", flush=True)
 
 
 def chapter_block(i: int) -> str:
@@ -653,7 +712,7 @@ def chat_prompt_v3(d: Path, model_id: str, persona: str, n: int, b: int,
         return "\n".join(x for x in (
             jacket_block(i), "===== THE NEW CHAPTER =====\n", chapter_block(i),
             f"Read chapter {i} and produce your REACTION, then your single gate block, "
-            "then your LEDGER." + ending_ask(i)) if x)
+            "then your LEDGER.") if x)
 
     first = []
     if b:
@@ -740,7 +799,7 @@ def read_prompt_v3(d: Path, model_id: str, persona: str, n: int) -> tuple[str, s
     parts.append("===== THE NEW CHAPTER =====\n")
     parts.append(chapter_block(n))
     parts.append(f"Read chapter {n} and produce your REACTION, then your single gate "
-                 "block, then your LEDGER." + ending_ask(n))
+                 "block, then your LEDGER.")
     prompt = "\n".join(parts)
     hist = f"history ch001..ch{n - 1:03d}" if n > 1 else "history none"
     if borrowed:
@@ -959,6 +1018,8 @@ def run_reader_v3(model_id: str, persona: str, agent_fn, to_n: int,
                           f"{prov}" + (f" · {PROGRESS_ERA}" if progress_position(n) else "")
                           + f" · {date.today().isoformat()}*", raw)
             print(f"  gate {label} (~{len(prompt) // 4} tokens in)", flush=True)
+        if is_volume_close(n) and (not vol_path(d, n).exists() or n == fresh):
+            run_volume_ask(d, model_id, persona, agent_fn, n, read_sys, read_sha)
         if capture_gate.is_stop(capture_gate.parse_fields(gp.read_text())):
             return note_stop(stopped, model_id, persona, n)
     return f"{model_id}·{persona}: through ch{to_n}"

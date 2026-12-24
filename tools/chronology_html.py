@@ -674,6 +674,16 @@ def capture_reads(chapter_no, capture_root, scene_stamp=None, scene_commit=None,
             label = (f"{model_dir.name} — {dec or '?'} · {kind} · "
                      f"{_mtime_label(f)}")
             body = _strip_capture_header(text)
+            # A volume close's volume file (gate-chNNN.vol.md, author ruling 2026-12-24)
+            # is shown as part of that chapter's capture; it never sets staleness.
+            vf = persona_dir / fname.replace(".md", ".vol.md")
+            if vf.is_file():
+                vfields = capture_gate.parse_fields(vf.read_text(encoding="utf-8"))
+                scores = " · ".join(f"{k} {vfields[k].split()[0]}" for k in ("ENDING", "VOLUME")
+                                    if vfields.get(k))
+                label += f" · volume: {scores}" if scores else " · volume"
+                body += ("\n\n---\n\n**Volume reaction**\n\n"
+                         + _strip_capture_header(vf.read_text(encoding="utf-8")))
             out.append((persona_dir.name, label, body, stale))
     out.sort(key=lambda t: (t[0], t[1]))
     return out

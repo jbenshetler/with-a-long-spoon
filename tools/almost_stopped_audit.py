@@ -116,6 +116,8 @@ def is_none(value: str) -> bool:
 def collect(model: str | None, persona: str | None) -> list[dict]:
     rows = []
     for gate in sorted(PANEL.glob("*/dag/*/gate-ch*.md")):
+        if not capture_gate.is_chapter_gate(gate.name):
+            continue
         m, p = gate.parts[-4], gate.parts[-2]
         if (model and m != model) or (persona and p != persona):
             continue
