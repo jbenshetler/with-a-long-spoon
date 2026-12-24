@@ -44,7 +44,7 @@ He opened the basket and took out a thermos and unscrewed the cup and poured, in
 
 "Yes."
 
-She looked at him, and then down at the bowl, and then at him again. He had stood in his own kitchen and made this, and let it cool, and carried it up a mountain in a thermos so that it would still be hot for her on a freezing porch at the edge of nowhere. "What's in it?" she said. "It tastes like about nine things at once."
+She looked at him, and then down at the bowl, and then at him again. He had stood in his own kitchen that day, while she sat in class, and made this, and poured it straight from the pan into the thermos, and carried it up a mountain so that it would still be hot for her on a freezing porch at the edge of nowhere. "What's in it?" she said. "It tastes like about nine things at once."
 
 He named them for her then, drawn out of him by the asking; he gave it up plainly once you wanted it, like facts he was glad to be holding: garam masala, which was its own little crowd, cinnamon and cardamom and clove, cumin, coriander, black pepper; and turmeric over that, and more coriander and cumin, and a little chili for the heat; and under all of it yogurt and tomato and cream, and garlic and ginger.
 
