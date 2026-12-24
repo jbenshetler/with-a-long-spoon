@@ -1,0 +1,33 @@
+*capture-dag-v3-grounded · gate ch072 · deepseek-v4.1-flash-1214 · literary-erotica · prompt-sha b864adefd8ec · prose-sha c10b93dddd9c · dated · memory grounded: facts ck-ch070@consensus (audited, 11 non-fact sentence(s) dropped, 3 trimmed) (stale) + raw ch071..ch071 · history ch001..ch071 · ledger no seed d09b10925af8 · 2026-12-16*
+
+REACTION — Two pages, no sex, one box of cereal, and the book put its whole method down in a dorm room doorway and didn't raise its voice once.
+
+The first thing it did right: the coat. Nobody sits down. They stand there in the warm room with their outside still on, and the question sits between them "like a third person nobody had offered a chair" — that's the register this volume has earned over seventy-one chapters and it keeps spending it on ordinary rooms now. And Vee tries the version that fits — sorority thing, she's like that with everyone — and *she ran out. She never ran out.* That's the sentence I put my finger on. Not the lie; the running out. The old edit worked everywhere — over mimosas, at a washing machine, in a warm booth with a man you hadn't told — and here it runs dry in front of a girl with a book against her knees and a coat still on. The book has spent fifty chapters showing me this girl making a smaller, smoother story for every room, and tonight the towel gets to the bottom of the well and there's nothing in it.
+
+And then the plank. *"You don't like her."* I've been here. Chapter thirty-two, the robe, the face burning, *you're just jealous* — the cheapest thing in her, thrown at the person who saved her a seat. This chapter it comes back up with slightly better legs and Cassie steps over it without once looking down. That's the accurate eye learning not to answer the argument and not to make a speech. She only watches a moment longer and keeps her face the way she kept it over the skirt, and then does the thing nobody in this book ever does — she asks a plain question, *Is this what you want,* and doesn't annotate it.
+
+And here is the chapter's real event, and it's awful and it's right: Vee actually goes looking. Not a dodge, not an excuse — *she reached for it. There was a shape there, close and large, and she came up against the edge of it and stepped back off before she could make out its size.* Seventy-one chapters and this is the first time the girl has been asked the right question by a woman in her own room, and the answer is there, and she gets one hand on the corner of it and lets go. Her neck says yes. Her body has been saying yes all night, walking, on the stairs. And she files that under *that was the body, that was nothing, a thing skin did on its own* — the oldest filing system in this volume, the one her mother installed and Randi has been taught to run. I read that and I did not feel sorry for her. I felt the way I feel when a book shows me the exact place a person is going to be ruined and doesn't blink.
+
+So what's left in her hands is a want the size of a bowl. *"Do you want some of my Cocoa Pebbles?"* And the answer comes fast and whole — *yeah* — the first whole sentence out of her all night, "because here was a want she could find." I sat with that a long time. Because there is a woman in this book who has been asking her what she wants since October — in booths, on tables, at doors — and the only want she can answer in her own room, out loud, without hedging, is *yes, I want the cereal.* And, worse and better: Cassie didn't switch the subject. It is not the same as the question. It's the girl being handed, by the one person in her life who wants nothing from her, something she is allowed to have and does not have to be groomed for. I distrust warmth on the page and I have been holding a grudge against every mouth in this house, and I put it down at that box.
+
+What scared me: the lie has moved up in the world. At the door she turned her mouth away — not a stumble, a decision — and the illness came out *ready. She'd built it somewhere on the walk without knowing she was building it.* Last chapter she built a lie on the walk to keep the dinner off. This week she built one on the walk to keep the mouth off, and it worked, and the mouth landed on her neck anyway, and the sound got out of her, and *See? How do you like it?* handed the whole thing back to her as a joke. And then Thursday came out of the same hug — *Standards committee, somebody's been a bad girl* — said with a martyr's groan, mouth warm on her neck, while the reader knows a hearing is coming and the girl knows nothing. I've been carrying that since the last chapter and this chapter doesn't touch it, and the not-touching is loud.
+
+What turned me on: nothing, and I don't need anything; the neck is still live on the page and one word — *having* — arrived half a beat late and sat down on everything she has.
+
+GATE 72 — Some of Mine
+DECISION: CONTINUE
+CAPTURE: 7
+NEXT: 8
+HEAT: 1
+ROMANCE: 2
+ALMOST-STOPPED: "'You don't like her. That's what this is.'" — the closest I came, and it wasn't close; a re-run of the cheapest line in her, laid down as a plank to walk out on, and Cassie stepping over it without a glance.
+WHY: A two-page doorway put the plainest question in seventy-two chapters into the mouth of the one person who wants nothing, and the girl went looking for the answer and stepped back off it — and then took the only want she could find in her own hands, which was a bowl of cereal. Nothing happened and the ground moved.
+
+LEDGER
++ WAITING: for Thursday — the Standards committee is going to sit in a room and the woman who said it with her mouth on the girl's neck will be there, and Vee has heard nothing but a joke.
++ LOVE: "Do you want some of my Cocoa Pebbles?" — the one thing handed to her all night with no invoice in it, and the first want she answered in her own voice without hedging.
++ FEAR: that the lie is now built on the walk before she knows she's building it, and that the same trick got her out of a kiss she wanted more than anything and cost her nothing but the neck.
+~ S71.4 DEEPENED: a third lie in eight days, and this one was to Randi, at a door, to keep her mouth off — a fever invented out of nothing, ready-made, delivered whole.
+~ F71.1 DEEPENED: the cold she invented worked on the mouth and didn't work on the neck; the sound still got out of her, and the woman laughed and asked how she liked it.
+~ S67.3 DEEPENED: the thing she keeps off the record is now the thing she cannot answer her oldest friend about, standing in a coat, with the question sitting between them like a third person.
+~ G32.6 DEEPENED: "you're just jealous" came back with better legs, and it failed, and she used it anyway.

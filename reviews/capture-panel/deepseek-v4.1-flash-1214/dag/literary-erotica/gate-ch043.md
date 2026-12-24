@@ -1,0 +1,51 @@
+*capture-dag-v3-grounded · gate ch043 · deepseek-v4.1-flash-1214 · literary-erotica · prompt-sha b864adefd8ec · prose-sha a9348d090ce2 · dated · memory grounded: facts ck-ch040@consensus (audited, 8 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch041..ch042 · history ch001..ch042 · ledger no seed 6e06eef8b2da · 2026-12-16*
+
+REACTION
+
+They put the title down first. Chapter thirty-one set *outliers, two kinds* on a slide — the first kind you lift out and the line goes on like it never was there, the second kind *comes in through the part that carries forward, it's in everything that comes after* — and then chapter thirty-six handed the word out as a project, and the girl boxed "25%" and lost the rest of the sentence to a head on her shoulder. Now the book came back and put its title on the outlier, and there's no lecture hall. There's a glass-walled room on the fourth floor with a door that latches, and the room is the joke the book makes without winking: the one place a secret ought to be safe is made of glass.
+
+The aggregate does what Cassie has always said it does. The money goes up, the payrolls fall, county after county, and Cassie sits back with "the still, satisfied face of a person watching the world admit something she'd told it about itself." That is exactly the particular pleasure of being right in the way you can only be right about your own world, and it's not gloating and the book knows it isn't. The three of them leaned over the screen and "felt the particular pleasure of having made a thing that was both true and looked true" — a sentence that has been under this whole volume since chapter twenty-two, the Simpson's paradox lecture, the same numbers nobody touched one of, and which for the first time in forty-three chapters has *a model they built themselves* doing the touching.
+
+And then Randi leans in, driving. That's the sentence I put a pin in. She still means to show them what her father's loans did. This is *her* county, her family, her father's several businesses — she has been aiming the whole picture at this point since the first week of November, holding the bright counterexample up her sleeve to complicate Cassie's clean sad story with something real. She drives her own graph under her own father and the graph hands her a point off by itself in the white, the biggest one, alone — a county that took the loans and did not get the jobs. It is not the exception to Cassie's story. It is the *proof* of it. Randi built her own gallows and walked her own money onto it, and the book has been sacrificing her instrument, all volume, to the instrument of the girl who is building the model, one piece at a time.
+
+The tag reads MIRA. Four letters — her own shorthand — and then it opens and the first word is MIRANDA. *The long formal version of the name her parents had given her and then, with a sense of humor, shortened to something a person could stand to answer to.* And here it is in the small gray print of a government page. There could be no other Miranda. I sat with that a while: the woman who has spent forty-three chapters making herself into a shorter, simpler, more *standable* name is looking at the record of her family's money and it has her *long name* on it, and she cannot shorten it, and neither can I. The woman who has told anybody who would listen that nobody can know her just had her own laptop say the smallest true thing about her in the searchable small print of a public record, and the only person who saw it *is the girl she has been lying to since the ficus.*
+
+The breath. That's the best physical writing the chapter does and it doesn't have to be about a body at all. *She took a breath a beat too long and too level, a breath with work in it, and did not look away from the page.* No shriek, no scene, no stutter. She stays the whole time. She manages the breath. She holds the shape.
+
+Then *"Cheating bastards."* Low, to the screen, two words and nothing let out after them — "no *these*, no *that*, no clause to fold the plural down into something a person could hold" — and the book is doing its grammar for me and the grammar is the whole thing: she said cheating bastards in front of two friends and the two words are aimed too near to be meant for strangers, because the cheats have her own long name at the top of their record. Vee hears it land wrong. She says nothing.
+
+And then the swap the whole chapter has been building to and *the book does not put a finger on it.* "She turned from the screen and looked at Randi. She did it before she chose to." Not at the record, not at the number, not at the graph. At Randi. First. And "Randi had no idea she'd been looked at. Vee looked a moment longer." Every chapter this volume has put one person under the other's eyes and made me a tally of it, and always it was the girl being watched. Tonight the girl watched the woman who has been running every clock in the book, and the woman didn't feel it. And then Vee does the one useful thing and slides the laptop a few inches toward herself, and starts the write-up, and gets Randi into the logistics — *giving Randi somewhere to put her hands* — and keeps her in it, asks her the small questions she can answer, does not say the name. That is the first time in forty-three chapters that Vee has done the *handling*, and she does it right, and it's busywork, and no fuss, and no naming, and it's the kindest work in the chapter.
+
+And then the last paragraph, the one I'm going to be thinking about at one in the morning, and holding a grudge about.
+
+*Vee thought, not that she let herself think about it much, that Randi had been dealt a rotten thing by a man she'd had the luck to be the daughter of — no hand in it, none of it earned — and that the kindest thing a friend could do was not make her carry it in front of anyone.*
+
+It's the *human* reading. It's the reading I'd give a friend. Nobody chooses whose child they are. But it's exactly wrong about this woman, and the book does not correct it, and the woman walks out of that glass room with her own face back on — the color backs up somewhere in the hour, the jokes come back, being bright and proud of a picture on a screen again — and I'm holding a grudge against Vee for being kind about the wrong thing. The lagoon just got another acre, and it was surveyed by Vee's own instrument, and the survey got handed back to Randi with a compliment on the edges.
+
+*Behind them, on the closed laptop, the point went back to being one among a hundred thousand — the biggest one, off on its own in the white, easy to see if you knew to look for it, invisible if you didn't.* That's the volume. The instrument made the outlier, the girl looked, and the girl chose not to. I want the next chapter this minute.
+
+GATE 43 — The Outlier
+DECISION: CONTINUE
+CAPTURE: 9
+NEXT: 10
+HEAT: 0
+ROMANCE: 2
+ALMOST-STOPPED: "the kindest thing a friend could do was not make her carry it in front of anyone" — the closest I came, and it wasn't a doubt, it was a stop-and-look: the blessing is going to rebuild the lagoon, and the book is going to let it.
+WHY: The twenty-five percent project was the instrument this book built to check the one thing it has never let me check, and it has checked it, out loud, in a glass room, in front of two women who love her, and the name at the top of the record is her own long name, and she said *cheating bastards*, and the girl who saw it gave her the write-up and then gave her a blessing. *Easy to see if you knew to look for it, invisible if you didn't.*
+
+LEDGER
+
++ LOVE: "Cheating bastards." Low, to the screen, two words and no clause after them, "a thing being said for the first time, and aimed too near to be meant for strangers" — the first unsmoothed sentence Randi has said in forty-three chapters.
++ LOVE: Vee sliding the laptop a few inches across the glass table and starting the write-up — giving Randi somewhere to put her hands. The first time in this book Vee has done the holding, and she did it right and called no attention to it.
++ GRUDGE: "no hand in it, none of it earned." Vee reading Randi as a daughter dealt a rotten thing by a man she had the luck to be the daughter of — exactly wrong in the one way that matters, and calling not making her carry it the kindest thing a friend could do. The kindness is going to harden the lagoon and the book won't put a finger on it.
++ SUSPICION: Randi told Vee at a cafeteria table that her father's loans "kept people on," and her own graph now shows the payrolls fell anyway. Either she doesn't know what her father's companies did, or she has been telling a warmer story than the record supports.
++ FEAR: that Randi's own face went off and came back on inside that glass room, and Vee watched it happen, and the thing Vee did was slide a laptop toward her. No one in that room will ever look at the point again.
++ WAITING: for the write-up to go in — for the name MIRANDA to be typed into the professor's project, and for the outlier to be up on a slide.
++ SUSPICION: Vee looked at Randi before she chose to, and Randi didn't know she'd been looked at. The book has quietly handed the girl the looking and taken it off the woman with the band at her wrist.
+~ S36.1 CONFIRMED: the graph checked it. Her father's county is the biggest outlier, the loans didn't deliver, the name at the top of the record is Randi's own long name.
+~ W36.6 ANSWERED: the graph turned on the story Randi tells about her father and money. It's the point off on its own in the white.
+~ S4.3 CONFIRMED: the family story — Paris, Swiss school, engineering, the loans that kept people on — doesn't hold against the model she built herself.
+~ G28.5 DEEPENED: the lagoon has now been surveyed. The father's money has federal paper in it, several companies under each other, the payrolls fell anyway.
+~ F36.4 SHIFTED: the truth didn't have to come from Vee's mouth. Randi's own graph said it, in Cassie's confident voice, and Vee only had to look and give her friend the write-up.
+~ S22.3 DEEPENED: the aggregate became the argument — "that's not the exception, that's just the one that's easy to see" — and the outlier became the check.
+~ S31.6 DEEPENED: the second kind of outlier has finally turned up, and it is a county and a name and it is on Randi's own laptop.

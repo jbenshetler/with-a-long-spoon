@@ -1,0 +1,46 @@
+*capture-dag-v3-grounded · gate ch028 · deepseek-v4.1-flash-1214 · literary-erotica · prompt-sha b864adefd8ec · prose-sha 60e2e95b415a · dated · memory grounded: facts ck-ch020@consensus (audited, 6 non-fact sentence(s) dropped, 1 trimmed) (stale) + raw ch021..ch027 · history ch001..ch027 · ledger no seed 38faa8e56b80 · 2026-12-16*
+
+REACTION
+
+God, the shoes again — and this time reversed. In chapter twenty-two Randi went down on one knee on a shop floor and did up a buckle with two fingers, and here she does it three times over in a narrow room with the door shut, and this time it's her own shoes, her own ranked closet, and she's lifting Vee's bare foot into them while the skirt hides the whole thing. "Somebody kneeling to *tend* to her, and Vee left to stand there and be tended to and never watch it happen." The hand coming up under the hem to the outside of the thigh, cool, to steady her. The thumb in the hollow behind the knee on the way down. The breath doing something "she hoped wasn't out loud." That's the best stretch of this chapter — and I noticed that the book hasn't been told a thing about what I know, and it isn't going to say.
+
+And then the looking. "Randi's eyes went down and rested on Vee's bare feet on the carpet, and something moved in her face, there and gone, that Vee didn't have a name for and was too happy to go looking for." I sat up on that. Pace has told Randi her own feet are beautiful; Randi has never been told her own hands can do to her what they did to Vee here. The instrument goes round and round, and the woman kneeling at the bottom of the closet now has had her hands on Vee in the exact manner of chapter twenty-two's floor, and the girl on the riser of the long skirt doesn't know how many times a foot has stood in a room she was standing in.
+
+The thing that got in under my ribs, though, isn't the touching. It's the scarf. "Tension. It has to hold its shape or it'll go limp on you by the second drink." *That's all the difference there ever is* — dorm mixer to dinner in Paris. The woman in this book who constructs a Swiss school with a lake under its windows and a grandmother and an espresso on trams is teaching a girl by the hands. Randi's hands come over Vee's on the silk, cool over warm, and walk them through the loop and the cross and the tuck. Two people in a narrow room, and the lesson is the shape-holding. I don't know how many other readers saw it and I don't care; I saw it.
+
+And the kiss. "She hadn't braced. Hadn't tensed. Her mouth had just met Randi's. It was only what they did." Chapter fifteen, she explained a mouth on her mouth as a foreign habit and scanned the windows for witnesses. Now it's the thing they do at the door. *That's* the turn. Not the equipment and not the dress: the fact that she didn't flinch and didn't have to explain it and it had stopped being an event. And she leans into the Swiss school right after, and puts it "where she always put it, somewhere across an ocean," and the book doesn't correct her. Same little lie, told again, believed again, and now it costs more. She's been shown the real thing and keeps the lagoon. Well. She's not going to learn, and that's not what I'm asking for.
+
+The other thing, and it's the thing I'd text at one in the morning: *he won't text you, don't read it as a door closing.* Randi is describing Pace's waiting to Vee with total, warm confidence, and she's describing it accurately and she's describing it *wrong* — she doesn't know the man she's describing is the one who was in this bed a week ago and told her to wait too. He does leave the room. That's true. He does not sulk. That's true. And Randi doesn't know she's telling Vee her own reading of the man, and Vee takes it *whole*, the way she takes everything from that mouth. I want to know what happens when it turns out to be right and what happens when it doesn't.
+
+And "not today." The plan was hers, the timing is Randi's — a whole day, so it *reads like something you chose.* It is a beautiful thing to say to a woman who spent last night in a shirt she washed the smell out of. It's also the woman who has been setting the clock since chapter three, doing it again, and doing it perfectly, and the girl goes out the door and down the steps with a soft bag of somebody's shoes in her hand and a scarf folded over the top, "already planning."
+
+And the little wedges: Brooke at the door, coffee in one hand, "you're the stats friend," not a question. The house has a folder on her. And Randi's closet, her *whole life* described in one hand — bone to camel to oatmeal and ending on one deep oxblood like the last note of something, telling me about the woman, and telling me nothing, again.
+
+The comedy did its work. "You just straight-up Edna Mode'd me." Head back, throat to the ceiling, laughing in a cold bright room. And it was *spent*, the way the cookie story was spent in chapter eighteen — the best laugh in the chapter, spent to hold the girl on the plan and away from the question of whether she needed one.
+
+And "He took *you*. On a Thursday." Randi gives her the good reading of the fight — the accurate one, the one the bar woman gave her, and the second time in three chapters Randi has taken the truth off a stranger and handed it back warm to Vee, and Vee's clench let go "because Randi had said so." That is the fifth or sixth time now that sentence has been in this book, and the book still doesn't put a finger on it.
+
+And all the while the phone in her bag by the door — the thread that's still deleting itself — never once comes up. She sits on that bed for an hour with the worst night of her life and doesn't mention that the last thing Pace wrote to her arrived in a tone he never uses on her. She isn't hiding it. She forgot it. That's the whole thing.
+
+GATE 28 — broken-in
+DECISION: CONTINUE
+CAPTURE: 8
+NEXT: 9
+HEAT: 2
+ROMANCE: 3
+ALMOST-STOPPED: "'Not today.' Not a suggestion — an instruction, and Vee stopped." — the closest I came, and not close: a woman who has set the clock since chapter three, setting the clock again, perfectly, right down to the day the apology reads as chosen. I stayed because it was also the kindest thing in the chapter and I couldn't tell them apart.
+WHY: The kiss stopped being an event and started being the thing they do, and the girl is fully dressed by the woman who is in the lining. It's the warmest chapter in ten and it's a chapter about getting a woman ready to deliver an apology she didn't write to a man who is quietly missing a text, and every piece of the outfit she'll wear in there has somebody else's hand in it.
+
+LEDGER
++ LOVE: the scarf. "Tension. It has to hold its shape or it'll go limp on you by the second drink." Randi's hands over Vee's hands, teaching her to be a woman with a held shape at her throat — and *that's the whole difference between dorm mixer and dinner in Paris.*
++ FEAR: that tomorrow night Vee's apology walks through Pace's door in a black dress she was told to wear, cognac heels that are not hers, and a length of green silk knotted by somebody else's hands, and she will hand it over as hers — and it will be hers, which is worse.
++ SUSPICION: the feet. Randi's eyes rested on Vee's bare feet "and something moved in her face." She has now knelt to them, braced a forehead to a thigh, pressed a thumb behind a knee — the instrument was learned off the man in that house and she's running it on the girl and has not said a word about it.
++ SUSPICION: Brooke's folder. "Oh — you're the stats friend." Not a question. Vee has said nothing to that house in her life.
++ GRUDGE: "Dinner in Paris." The Swiss school now has a lake, a grandmother, and a small white cup on trams — the lie gets longer each time it's told, and Vee "put it where she always put it, somewhere across an ocean," and the book let the lagoon be warm.
++ WAITING: tomorrow night — the door, the black dress, the neckline down, whether he takes her back whole or leaves the room and looks at what she walked in wearing. And what comes up first: the apology or the thread.
+[S27.4] ANSWERED: the stranger's line walked into Randi's living room and put itself into Randi's hands, and came back as evidence — "you don't get that jealous over a man you don't care about" — and it worked, and Vee's clench let go over it.
+[W27.5] ANSWERED: what Randi did with the fight was not advice but a reading and a schedule: you're in this, he knows it, don't go today, go sure, and here is what you'll wear.
+[F27.1] DEEPENED: the mother's mouth got a diagnosis rather than a correction — "it's not in you, you'd have been bored" — and the whip was handed back to Vee as proof of love, and she took it.
+[W26.6] DEEPENED: she sat on that bed with the worst night of her life and never once said the thread was gone, or held up her phone, or asked Randi to look — she went past it entirely into the fight.
+[F26.1] DEEPENED: the only copy she is carrying is still in her bag and still unmentioned, and she is going to him tomorrow with an apology and not with it.
+[G26.4] DEEPENED: "Oh, honey. Come up." Same mouth, same murmur, same tenderest register in the volume — and it's the sound of a woman taking a plan in hand at the top of a staircase at nine in the morning.

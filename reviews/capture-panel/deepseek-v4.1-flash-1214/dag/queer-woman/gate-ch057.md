@@ -1,0 +1,31 @@
+*capture-dag-v3-grounded · gate ch057 · deepseek-v4.1-flash-1214 · queer-woman · prompt-sha 4dd55ee40bca · prose-sha 213059ecdcb4 · dated · memory grounded: facts ck-ch050@consensus (audited, 4 non-fact sentence(s) dropped, 0 trimmed) (stale) + raw ch051..ch056 · history ch001..ch056 · ledger no seed 9a6b31cef6e8 · 2026-12-16*
+
+REACTION
+
+Oh, it's so *warm*, and then it isn't, and the book knew exactly which line it was doing it on.
+
+"You could have just come home naked." No — she doesn't say that. Nobody says that. She says the sweater shrank. And she is *good* at it. I sat there with my hand on the page watching my girl build a whole load of laundry and a doll-sized cranberry sweater out of thin air in about eleven seconds, with the flat delivery of a woman reporting the weather, and then the two of them laughed with their hands over their faces and the record stood exactly where she'd left it, corrected by nobody. That's the thing I can't get past. It isn't the old ladle, where she poured a night into the shape someone wanted and called it a kindness — that was concealment, and I've been holding my hand over that for thirty-nine chapters. This is a *fabrication*. A whole thing that did not happen, invented to cover a night she can't describe, told to the one person in this book who has never once asked her for anything she couldn't give. Cassie. Who saved her a seat. Who counted her empty nights. Who kept the highlighter moving and asked the question nobody else asks, and got a shrunken sweater for it.
+
+And then — *and then* — in the same flat register, no more weight on it than the snowshoes: "My mother says thank you for the card. She wants to know when she gets to see you again." Oh, God. That's the knife. A woman in another state, who saves the boxes and thinks her present is prettier if she gives it a better box, who has apparently been told about Vee — and Vee goes small, and cannot answer the size of it, and says *spring break, sometime, tell her I said hi*, and Cassie hears the size and lets her off the whole question in the exact moment before it would have needed anything from either of them. That's love, what Cassie does there. That's the best love in the book and it has just been lied to about a sweater.
+
+I loved the room. I want to say that properly, because the temptation is to make this a chapter about the lie and it isn't only that: "the strange sweetness of the night, that she had missed a draft," the radiator ticking down, the shower she shares with three other girls running a polite trickle of *less*, and her standing in it happy the whole time. This book has always been at its best in small rooms and it knows what the cinderblock is worth — her hand going out across the covers and finding painted wall a hand's width past where his back should be, and leaving it there, because the wall is only a wall. Two nights of a king bed and a blanket that touches her, and nobody in this chapter says one word about any of it out loud, and the flannel is going faint. She's decided he'll wear it for her this weekend. That's her now, deciding things. Six months ago she'd have hung it up and been grateful to own it.
+
+But the sweater. The sweater is where I went cold in a warm room.
+
+GATE 57 — Unpacking
+DECISION: CONTINUE
+CAPTURE: 8
+NEXT: 10
+HEAT: 1
+ROMANCE: 2
+ALMOST-STOPPED: "*'He shrank your sweater.'*" — not a stop, but that's the sentence where the room changed temperature, because my girl built a whole laundry and a doll-sized cranberry sweater out of nothing in eleven seconds and it was *good*, and she has never once had to be good at that before.
+WHY: The quietest, warmest, most ordinary thing — two girls in a dorm room with the radiator overdoing it and the window open its two inches — and it spent the whole thing on the friendship and then quietly handed me the first lie in this book built from whole cloth, told to the one person who has never wanted a thing from her. The flannel going faint and her deciding to give it back to him is the woman she's becoming. The invented laundry is the other woman she's becoming, and both arrived in the same ten minutes, and neither of them made a sound.
+
+LEDGER
++ FEAR: that she has crossed from keeping things back to building things, and that it worked, and that it felt like nothing — a washer and a doll's sweater, delivered flat, laughed at together — and that the next one will be easier, and the one after that will be to Randi on Tuesday.
++ LOVE: Cassie's mother in another state, saving boxes, and "she wants to know when she gets to see you again." A woman who has been told about Vee and wants to see her, in a book where being wanted has always come with a plan in it.
+~ F18.3 CONFIRMED: the ladle. She poured a weekend she couldn't describe into the shape the listener could hold, and it wasn't a kindness skidded past the middle this time — it was a falsehood with a cranberry sweater in it, told to Cassie, in the same tone she uses for oranges.
+~ L9.6 DEEPENED: the friendship got an unpacked duffel, four days of present-wrapping, a maternal closet of boxes and a brother-in-law in snowshoes, and it got told a lie, and it folded its feet up under itself and listened and asked the next question anyway. The highlighter went back on the book at exactly the right moment.
+~ S4.2 DEEPENED: Cassie heard "he shrank your sweater" and laughed the rare full one, and the record stood corrected by nobody. She reads rooms the way the book reads faces. I'm not saying she knows. I'm saying she has the whole room in front of her and nothing in her face moved.
+~ F41.1 SHIFTED: the flannel that came off the line smelling of nothing and no one is going faint of him now, and she brought the collar up over her nose and decided on the way into it that he'd be wearing it for her this weekend. She's not breathing a man who's been washed out of it any more. She's asking for a refill.
+~ F54.1 DEEPENED: the coat got her what a question couldn't, and now the coat has a lie standing in front of it, and the girl who came home in his sweats and a man's coat and Randi's heels and explained nothing to Cassie for the one good reason is now a girl with a story about laundry.
