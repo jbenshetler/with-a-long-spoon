@@ -737,3 +737,5 @@ Raised at drafting; none acted on. Author to review.
 
 **{{Pillows}} re-read after the coda revision (2026-12-23):** all CONTINUE, CAPTURE 10 on seven lanes (sonnet rom-grad 9); capture_delta shows no movement (as expected for an ending edit). The new coda landed (deepseek sapphic quoted the purchase line). Sonnet again found the final sex long ("lingered past its point," both personas): three sonnet reads now flag it, one vendor; review with the filter-verb cluster above. The {{Boyfriend}}-confidence almost-stop recurred (ergo, helium, sol rom-grad; sol sapphic on "He had a thing in his keeping that was Vee's").
 
+**Lexicon breaches outside the chapters in hand (2026-12-24):** new error rules `male-anatomy-noun` and `thrust-sex` (`style/style-rules.toml`; `meta-note-erotic-register.md:69`, `:92`) found seven, logged rather than fixed while drafting to the end. {{My Pleasure}}: "cock" at `my-pleasure.md:51`, `:229`, `:245`, `:265`; "thrust up" at `:189`. {{Still Life}}: "one hard thrust" at `still-life.md:419`, "His next thrust" at `:425`. (Grace's two, `grace.md:265`, `:277`, were fixed 2026-12-24.)
+

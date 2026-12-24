@@ -2594,6 +2594,13 @@ text = "Her playlist was still going, low, down in the front rooms — Sade, smo
 note = "Canon: Randi's music-lane signature — the Art-Deco warmth-under-gloss (Sade)."
 
 [[ok]]
+fp   = "2dba62f5b5e1"
+rule = "a-small"
+file = "scenes/grace.md"
+text = "The form lay where it always lay, the deep green with the small white dots, row on row of them on the cardboard, a bare stretch along the top where she had been working them off one at a time since the fall and the worn ones dropped loose in the corner beside the little dish of her pins."
+note = "author 2026-12-24: kept"
+
+[[ok]]
 fp   = "d6a8c50cf311"
 rule = "filter-verbs"
 file = "scenes/grace.md"
@@ -2650,6 +2657,13 @@ text = "Let me see the whole of you again, all at once, the way I started.\""
 note = "Pace's dialogue — his cataloguing cadence as he names her body; voice, not narrative telling. Do not sanitize."
 
 [[ok]]
+fp   = "5e0a6fdf00ff"
+rule = "the-way"
+file = "scenes/grace.md"
+text = "He was full and hard against her thigh now, and her hand had already gone down over the warm length of him, still slippery from her, her mind running on ahead to the next thing, to having him again, so that the word came out of her easy and breathy and barely attended at all, the way you say yes to something small, and to something only fair: he had told her first, at midnight, in writing."
+note = "author 2026-12-24: kept (the-way cluster thinned to two; :307 echoes gesso.md:237)"
+
+[[ok]]
 fp   = "66b7e35f35bb"
 rule = "the-way"
 file = "scenes/grace.md"
@@ -2685,6 +2699,13 @@ text = "The way it goes in here, at the waist, and out again — there's no flat
 note = "Pace's dialogue — his cataloguing cadence as he names her body; voice, not narrative telling. Do not sanitize."
 
 [[ok]]
+fp   = "be0f520d6714"
+rule = "the-way"
+file = "scenes/grace.md"
+text = "Under it a mouth, coming up to her slow from between her thighs, the way his had."
+note = "author 2026-12-24: kept (the-way cluster thinned to two; :307 echoes gesso.md:237)"
+
+[[ok]]
 fp   = "ccd51b320f5e"
 rule = "the-way"
 file = "scenes/grace.md"
@@ -2692,11 +2713,32 @@ text = "It's the thing that makes all the rest of you read the way it does."
 note = "Pace's dialogue — his cataloguing cadence as he names her body; voice, not narrative telling. Do not sanitize."
 
 [[ok]]
+fp   = "a0bf69add64d"
+rule = "there-was-were"
+file = "scenes/grace.md"
+text = "He was right there across from her with his hands around his cup and the steam going up between them, and there was nothing anywhere in the room to be afraid of."
+note = "author 2026-12-24: kept"
+
+[[ok]]
+fp   = "e33d87b1208b"
+rule = "there-was-were"
+file = "scenes/grace.md"
+text = "\"Yes,\" she said, and swung her leg up over him and rose and took him in her hand and put him back where she wanted him, and the asking and the answer dissolved into the slow welcome of sinking down onto him in the dark, and the cabin held the two of them, and the fire burned itself low, and there was nowhere else in the world to be."
+note = "author 2026-12-24: kept"
+
+[[ok]]
 fp   = "c93fd3f93257"
 rule = "undone"
 file = "scenes/grace.md"
 text = "They came back up as the light went long and rose-red across the tawny grass, and the climb that would have undone her once only warmed her through, and she was glad of the cabin when its chimney showed over the rise."
 note = "re-ack after gold→rose-red recast at :105 (author 2026-11-05)"
+
+[[ok]]
+fp   = "1b326a4182b2"
+rule = "warm"
+file = "scenes/grace.md"
+text = "He was full and hard against her thigh now, and her hand had already gone down over the warm length of him, still slippery from her, her mind running on ahead to the next thing, to having him again, so that the word came out of her easy and breathy and barely attended at all, the way you say yes to something small, and to something only fair: he had told her first, at midnight, in writing."
+note = "author 2026-12-24: kept"
 
 [[ok]]
 fp   = "6f457c7bc67f"

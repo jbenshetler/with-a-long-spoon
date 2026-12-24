@@ -331,3 +331,24 @@ kind     = "regex"
 pattern  = '''(?i)\bcould(?:\s+not|n['’]t)\s+have\s+(?:said|told)\b'''
 severity = "warn"
 why      = "Signature 'she could not have said which/what/when/who' — the narrator's reflex for Vee's unnameable fused states (shame/heat, the two wantings). ~26 uses book-wide (author watch, 2026-11-07): load-bearing where the unnameable is the point, reflex elsewhere. Read the density; keep the earned ones, vary or cut the rest. Never swap in weaker prose to clear it."
+
+[[rule]]
+id       = "male-anatomy-noun"
+kind     = "regex"
+# The noun only: "cocked", "cocktail" fail the word boundary; the verb
+# ("cocks her head", "cock an eyebrow") is excluded by its object.
+pattern  = '(?i)\b(?:cocks?|penis(?:es)?|dicks?)\b(?!\s+(?:her|his|my|your|their|its|an?|the|one)\s+(?:head|eyebrow|brow|hip|ear|chin|gun|pistol|hammer|hat))'
+severity = "error"
+scope    = "scenes"
+why      = "LEXICON: his genitals are never given a noun (meta-note-erotic-register.md:69; author ruling 2026-12-24 made it an error). Render through pronoun + action or state: took him out, drove up into her, how hard he was."
+
+[[rule]]
+id       = "thrust-sex"
+kind     = "regex"
+# The sex sense: the noun forms, a modified "thrust", or "thrust" straight
+# into a direction. Leaves "thrust the box into her hands", "the thrust of
+# the argument" and "her chest thrust out" alone.
+pattern  = '(?i)\b(?:thrusts|thrusting|(?:a|one|the|each|every|his|her|hard|deep|slow|long|short)\s+(?:\w+\s+)?thrust(?!\s+(?:of|out|forward|back|upward)\b)|thrust\s+(?:up|into|inside|in|deep|deeper|harder|home|against))\b'
+severity = "error"
+scope    = "scenes"
+why      = "LEXICON: 'thrust' is absent from sex and stays absent (meta-note-erotic-register.md:92; author ruling 2026-12-24 made it an error). Use drive, breach, fill, seated, take him up into, strokes."

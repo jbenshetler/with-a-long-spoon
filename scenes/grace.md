@@ -4,6 +4,8 @@
 
 ---
 
+*Pack a bag for the weekend,* his text had said. *Wear shoes you can walk in. We're going outside.* Nothing else, and nothing more out of him when she asked. She drove out to his house on Friday afternoon and left her books on his table, and he had the truck packed already, and for two hours he took her up into the mountains with her music playing, the road going from paved to gravel to hardly a road at all.
+
 The gravel ran out the last of itself under the tires and the truck came up into a clearing, a meadow gone tawny and flat with winter, and at the top of it the cabin stood waiting for them.
 
 She hadn't known what to expect — something rented and charmless, maybe, a laminated card of rules tacked by the door — and it was not that. It was built board-on-board, the outer planks weathered to a soft silver-gray and gone darker, almost to pewter, along the seams where the damp sat longest; here and there a board stood a shade off from the ones around it, newer, set in at some point by a hand that had cared whether the place lasted. The wood had shrunk over its years, so that fine lines of shadow ran down between the boards, and a few of the edges had begun to check and splinter where the weather got at them. At the corners the battens were plain and square and true. A masonry chimney climbed one end of it. The windows were shuttered, blind. The whole of it had the particular dignity of a thing built well and plainly and then left to age into itself, and she thought, before she had quite decided to, that it was the sort of place he would choose — that it looked, somehow, like something he might have made.
@@ -260,7 +262,7 @@ She found his face with her hands and pulled him down to her mouth.
 
 He didn't finish it. He didn't seem able to. His hands were already moving her, lifting, and she came up off the floor with her thighs going around his waist and her heels finding the bare backs of his legs, pulling him in, and then he was inside her, all at once, with a sound low in his chest like something giving way.
 
-He held her up against nothing, his strength and the lock of her legs the only thing keeping her off the floor, and she let her head and her arms fall back into the dark and gave him the whole weight of her, and he took it. He could not move in her well like this and he did not care; the thrusts came short and frustrated and graceless, a man past doing anything well, and that told her more than anything he had said all evening what she had done to him. Then she felt him take her hand, the hand that had just been inside her, and bring it up to his mouth, and he sucked her fingers, one and then the next, slow, between the broken movements of his hips, cleaning her off himself, taking the taste of her like a man who had been waiting all night for just this, and she had no name for the sound he made against her own wet skin while he did it, low and grateful and undone.
+He held her up against nothing, his strength and the lock of her legs the only thing keeping her off the floor, and she let her head and her arms fall back into the dark and gave him the whole weight of her, and he took it. He could not move in her well like this and he did not care; the strokes came short and frustrated and graceless, a man past doing anything well, and that told her more than anything he had said all evening what she had done to him. Then she felt him take her hand, the hand that had just been inside her, and bring it up to his mouth, and he sucked her fingers, one and then the next, slow, between the broken movements of his hips, cleaning her off himself, taking the taste of her like a man who had been waiting all night for just this, and she had no name for the sound he made against her own wet skin while he did it, low and grateful and undone.
 
 She wanted, for the first time all evening, to see. She wanted her eyes back, wanted to watch his face while he came apart like this, the face she couldn't read, the man who never lost the thread of anything losing it against her. But both her hands were his now, one in his mouth and one fallen back into the dark, and her legs were holding her up, and there was nothing she could do but feel it; and feel, under the shame of being taken before she had half come down, under the raw oversensitive shock of it, a thing she could only call power. She had never in her life wanted anything as fiercely as she wanted that proof: she had taken the most careful man she had ever known and made him unable to wait for her.
 
@@ -272,7 +274,7 @@ They lay a long while without saying anything, and the dark came up full in the 
 
 "I really liked knowing that just thinking about me helps bring you pleasure," he said, into her hair, into the dark. "It makes me feel close to you."
 
-The heat came up her neck and into her face all over again, and she turned her face into his chest to hide it, the old reflex, and felt against her thigh his cock stir and thicken where it had lain quiet, and that, the proof of him, the helpless plain fact of what she did to him, turned the embarrassment into something warmer and steadier that she liked far too much.
+The heat came up her neck and into her face all over again, and she turned her face into his chest to hide it, the old reflex, and felt him stir against her thigh and thicken where he had lain quiet, and that, the proof of him, the helpless plain fact of what she did to him, turned the embarrassment into something warmer and steadier that she liked far too much.
 
 "You do that to me," she said, against his skin.
 
@@ -282,6 +284,52 @@ She laughed, low, still hidden against him. "Ha. After that? Certainly."
 
 His hand went on moving on her. "Would you share that pleasure with me? Would you tell me, when you touch yourself thinking of me?"
 
-He was full and hard against her thigh now, and her hand had already gone down over the warm length of him, still slippery from her, her mind running on ahead to the next thing, to having him again, so that the word came out of her easy and breathy and barely attended at all, the way you say yes to something small.
+He was full and hard against her thigh now, and her hand had already gone down over the warm length of him, still slippery from her, her mind running on ahead to the next thing, to having him again, so that the word came out of her easy and breathy and barely attended at all, the way you say yes to something small, and to something only fair: he had told her first, at midnight, in writing.
 
 "Yes," she said, and swung her leg up over him and rose and took him in her hand and put him back where she wanted him, and the asking and the answer dissolved into the slow welcome of sinking down onto him in the dark, and the cabin held the two of them, and the fire burned itself low, and there was nowhere else in the world to be.
+
+---
+
+Sunday they ate inside. The cold had come down hard in the night and left frost feathered in the corners of the panes, and he built the fire up and set the coffee and the last of the pastries out on the hearthstone, and they sat on the rug across from each other with their legs folded under them and the white light coming in on them sideways from the windows.
+
+The key had ridden in her jacket pocket since yesterday. This morning the strip of flannel had gone in with it. She had looked at it properly in the light, getting dressed: his flannel, the same as the shirt she slept in, cut from what had been left over when he made it, and hemmed along both long edges in small even stitches. He had sat at his machine and made her that, too. Her hand kept going into the pocket to find them, the cut edge of the key and the soft fold of the cloth around it, and staying there.
+
+He was telling her about the road down, the washout below the second switchback, what time they ought to leave to be off the gravel before dark. She was listening. Then she wasn't.
+
+*What are you thinking about?*
+
+It came back to her in his voice, in the dark, and her body went back before she did: the heat low in her, the held breath, the last shell breaking. And what had come up to her out of the dark.
+
+She had not looked. She had been so fast.
+
+The morning was very bright. He was right there across from her with his hands around his cup and the steam going up between them, and there was nothing anywhere in the room to be afraid of. She looked.
+
+A curtain of dark hair, falling forward. Under it a mouth, coming up to her slow from between her thighs, the way his had. Red. The red she had stood at a counter twenty minutes choosing, turning her wrist under the lights; the deep true red with blue under it, and the lower lip full, and the corner touched with the tip of a little finger.
+
+Her hand closed in her pocket over the key until its teeth bit.
+
+It wasn't a kiss at a party with a drink in her. And it wasn't the first time. She had known that last night too, somewhere under the roar.
+
+He had asked her what she was thinking about, and she had said *you.* She had said it over and over, and come on it.
+
+"—Vee?"
+
+"Huh?"
+
+He was looking at her with his head a little on one side. He had asked her something. She had no idea what. His face was fond, she thought, a little amused, the look he got when she drifted off on him in the middle of a sentence and he was content to wait for her to come back.
+
+"I said, do you want the last one?" He nudged the waxed paper an inch toward her.
+
+"Oh." She took her hand out of her pocket. "Yes. Please."
+
+She ate it, and it was good, and she told him so.
+
+---
+
+Monday she was late.
+
+She had meant to drive back to Vawter on Sunday night. She had said so in the truck coming down off the mountain, and again in his kitchen at eight with her car keys in her hand, the new brass one bright on the ring among them, and again at ten; and then it was morning, and his side of the bed was cool, and the light at the window was all wrong for the hour she'd meant to wake.
+
+She went down the hall to the bathroom at a run and pulled her drawer open. Her drawer: the top one, in his house. The form lay where it always lay, the deep green with the small white dots, row on row of them on the cardboard, a bare stretch along the top where she had been working them off one at a time since the fall and the worn ones dropped loose in the corner beside the little dish of her pins. She worked a new one free. She was proud of it every time she did this, and a little foolish about it, and every time she looked at what was left before she shut the drawer. Plenty left. More than she could go through in a long while yet.
+
+She put her hair up fast in the mirror, crooked, and didn't fix it. He was in the kitchen, and he had her coffee poured into the travel mug already, sugared past all reason, and he held it out to her at the door and pulled the face, and she kissed him with her keys in her other hand and ran for the car.
