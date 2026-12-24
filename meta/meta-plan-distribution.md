@@ -387,7 +387,8 @@ The three locked surfaces:
   content review strips the pairing on an erotica-classified title. **Erotica +
   romance stays ruled out** regardless of Vol 1's warm curtain — the tag is a
   series-destination promise the series' ending breaks (see `meta-blurb.md`,
-  never-romance).
+  never-romance). *(Superseded 2026-12-24: shelf moves to Polyamory Romance on the
+  reworked ending, `meta-blurb.md` Genre & positioning; §3a.)*
 - **Revisit CW-for-wide.**
 - **Investigate Bold Strokes Books as a market-intel channel (added 2026-09-07) —
   investigation only, NOT a publication channel** (author call, same date: their

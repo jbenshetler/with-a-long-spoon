@@ -1,6 +1,6 @@
 # Blurb / jacket copy
 
-External reader-facing copy for *With a Long Spoon* — marketing and positioning only, not part of the writing process. Deployment: the book self-selects the erotica reader, so retail copy is **explicit** — the premise legible in fifty words, warmth-first, never coy. (A blind-LLM shelving test, 2026-08-09, placed the book in the **erotica section only**; a non-explicit / literary-facing register buys nothing and is no longer maintained here — regenerate one fresh if a query or prize submission ever needs it.) **The threesome is a Volume Five payoff, not a Volume One–Four event** (author ruling 2026-08-09; volumes renumbered 2026-10-09): Vol. 1–4 copy foregrounds *the plan* — Randi and Pace choose Vee and draw her in — never a "third in the bed" this book has not yet delivered. Genre and craft discipline at the bottom.
+External reader-facing copy for *With a Long Spoon* — marketing and positioning only, not part of the writing process. Deployment (revised 2026-12-24, author): the shelf moves from erotica to **Polyamory Romance** (Kindle; see Genre & positioning). Retail copy is **explicit in premise, clean in words**: the premise legible in fifty words, warmth-first, never coy, nothing an ad reviewer flags (`meta-plan-distribution.md` §3a). **Every jacket promise is paid inside its own volume** (author 2026-12-24); the series payoff, the truth, comes in the last volume and is never promised. *(Superseded: "the book self-selects the erotica reader"; the 2026-08-09 blind-LLM shelving test placed it in the erotica section only, before the Polyamory Romance category was on the table.)* **The threesome is a Volume Five payoff, not a Volume One–Four event** (author ruling 2026-08-09; volumes renumbered 2026-10-09): Vol. 1–4 copy foregrounds *the plan* — Randi and Pace choose Vee and draw her in — never a "third in the bed" this book has not yet delivered. Genre and craft discipline at the bottom.
 
 ---
 
@@ -18,7 +18,7 @@ External reader-facing copy for *With a Long Spoon* — marketing and positionin
 >
 > Every yes was freely given. That was the problem.
 >
-> *Book One of* With a Long Spoon. *Literary erotica: contemporary, explicit, and psychologically exact.*
+> *Book One of* With a Long Spoon. *Polyamorous romance, warm and explicit, about the best year of a woman's life and what it cost the people who planned it.*
 
 ---
 
@@ -38,7 +38,7 @@ External reader-facing copy for *With a Long Spoon* — marketing and positionin
 >
 > She wanted every bit of it. Wanting was never the problem.
 >
-> *Book Two of* With a Long Spoon. *Literary erotica: contemporary, explicit, and psychologically exact.*
+> *Book Two of* With a Long Spoon. *Polyamorous romance, warm and explicit, about the best year of a woman's life and what it cost the people who planned it.*
 
 ---
 
@@ -56,7 +56,7 @@ External reader-facing copy for *With a Long Spoon* — marketing and positionin
 >
 > Every door opens at her choosing. She is still finding which room is hers.
 >
-> *Book Three of* With a Long Spoon. *Literary erotica: contemporary, explicit, and psychologically exact.*
+> *Book Three of* With a Long Spoon. *Polyamorous romance, warm and explicit, about the best year of a woman's life and what it cost the people who planned it.*
 
 ---
 
@@ -80,7 +80,7 @@ External reader-facing copy for *With a Long Spoon* — marketing and positionin
 >
 > Vee is a willing player in two games. She doesn't know there are three.
 >
-> *Book Four of* With a Long Spoon. *Literary erotica: contemporary, explicit, and psychologically exact.*
+> *Book Four of* With a Long Spoon. *Polyamorous romance, warm and explicit, about the best year of a woman's life and what it cost the people who planned it.*
 
 *The two alternates below are the 2026-08-21 runner-up drafts, kept as source material (the author judged both strong). They predate the split and still carry the old title, book number, "girl"/"girlhood," and the* Beauty *comp — never ship either as written.*
 
@@ -133,7 +133,7 @@ External reader-facing copy for *With a Long Spoon* — marketing and positionin
 >
 > She asked not to see. Everyone else already can.
 >
-> *Book Five of* With a Long Spoon. *Literary erotica: contemporary, explicit, and psychologically exact.*
+> *Book Five of* With a Long Spoon. *Polyamorous romance, warm and explicit, about the best year of a woman's life and what it cost the people who planned it.*
 
 ---
 
@@ -188,17 +188,19 @@ Deliberately absent: elevator pitch and unused taglines (query/ad material, not 
 
 ---
 
-## Genre & positioning (decided 2026-07)
+## Genre & positioning (decided 2026-07; shelf revised 2026-12-24)
 
-**Shelf: erotica / dark erotic fiction.** "Literary" is the differentiating adjective, never the category. The acquisition/retention split governs everything: **acquire like erotica** (cover, blurb, category, chapter one — chapter one is the delivery mechanism and needs no overclaiming), **retain like literature** (the word-of-mouth this book earns is "it's actually *written*"). The anti–Fifty Shades argument — consensual, meticulous, hot because of the relationship, not despite it — only works in front of that book's readers; shelving away from them defeats the corrective.
+**Shelf revised (author 2026-12-24): Polyamory Romance**, with Contemporary Romance as a second category. The author searched Amazon erotica and found nothing to be grouped with; the Polyamory Romance shelf is closer, and its readers held through Vol 1 (`poly-romance` capture persona: sol STOP at ch16 on Pace's *"I don't tell her"*, sonnet and deepseek through ch26). The series is about deception not being free: the game turns real, the trappers get trapped, and they pay a real price in Vols 2–3; the truth comes out in the last volume. Ad and category research: `meta-plan-distribution.md` §3a. The erotica-shelf reasoning below is kept for the record and superseded where it conflicts.
 
-**TODO — the tagline label (author 2026-11-28).** The tagline "*Literary erotica: contemporary, explicit, and psychologically exact*" (every volume) sells the wrong shelf. Literary erotica as readers know it is miserable and cruel — death or disgust inside the sex, sex held at arm's length, unpleasant and profoundly broken people. This book is warm, sex-positive, holds the sex close, gives the reader people they might want to spend time with or find attractive, and is longer. It also contradicts the shelf rule above ("literary" is the adjective, never the category). Options:
+**Shelf (superseded 2026-12-24): erotica / dark erotic fiction.** "Literary" is the differentiating adjective, never the category. The acquisition/retention split governs everything: **acquire like erotica** (cover, blurb, category, chapter one — chapter one is the delivery mechanism and needs no overclaiming), **retain like literature** (the word-of-mouth this book earns is "it's actually *written*"). The anti–Fifty Shades argument — consensual, meticulous, hot because of the relationship, not despite it — only works in front of that book's readers; shelving away from them defeats the corrective.
+
+**Tagline label — resolved 2026-12-24 (author): (b), adapted to the Polyamory Romance shelf:** "*Polyamorous romance, warm and explicit, about the best year of a woman's life and what it cost the people who planned it.*" (every volume's accepted copy; the cost is the trappers', paid in Vols 2–3). The original TODO follows. **TODO — the tagline label (author 2026-11-28).** The tagline "*Literary erotica: contemporary, explicit, and psychologically exact*" (every volume) sells the wrong shelf. Literary erotica as readers know it is miserable and cruel — death or disgust inside the sex, sex held at arm's length, unpleasant and profoundly broken people. This book is warm, sex-positive, holds the sex close, gives the reader people they might want to spend time with or find attractive, and is longer. It also contradicts the shelf rule above ("literary" is the adjective, never the category). Options:
 - (a) keep erotica as the category and drop "literary": "*Erotic fiction: contemporary, explicit, and psychologically exact.*"
 - (b) lead the differentiator with warmth: "*Erotic fiction, warm and explicit, about the best year of a woman's life and what it cost.*" **Author leans (b).**
 - (c) keep the phrase and reset what it means with warmer comps (*Call Me by Your Name*, *Outlander*, *Kushiel's Dart*, *Normal People* / *Acts of Service*).
 The comp shelf in `meta-orientation.md:91` (Gaitskill, Duras, Salter) carries the same mismatch; revisit it with the label. Evidence (2026-11-28, one lane: the `literary-erotica` capture persona on sol, Vol 1, `reviews/capture-panel/gpt-5.6-sol/dag/literary-erotica/`): no STOP in 26 chapters. She reads the book as her shelf with the cruelty moved from the sex into the structure (ch5 "Not the seduction—the substitution"; ch22 "Same gestures. Opposite result"). Her ALMOST-STOPPED lines fall on the warmth — ten chapters (8, 9, 10, 12, 13, 14, 18, 21, 22, 24) — each time "close to uncomplicated tenderness" or "romantic reassurance", held by the dramatic irony. So the warmth is her friction and the irony keeps her; the current label promises the cruelty is in the sex, and it is not. Supports (b), which names both the warmth and the cost. One model; sol scores near ceiling, so only the reactions count.
 
-**Never romance — including dark romance.** Romance carries a hard HEA/HFN reader contract (Happily Ever After / Happy For Now — the central couple survives the last page, however dark the middle); the closed ending violates it and that shelf punishes contract violations. Erotica licenses tragedy.
+**Never romance — including dark romance.** *(Superseded 2026-12-24 for Polyamory Romance, on the reworked ending, which is in workshop; dark romance stays ruled out.)* Romance carries a hard HEA/HFN reader contract (Happily Ever After / Happy For Now — the central couple survives the last page, however dark the middle); the closed ending violates it and that shelf punishes contract violations. Erotica licenses tragedy.
 
 **Amazon category strategy (recorded 2026-08-02): survive the classification, don't evade it.** The explicitness is beyond what the literary-fiction shelf carries (*Acts of Service* would pass a rated-R cut; this book would not), and Amazon re-categorizes on content review and reader reports — so plan for landing in the erotica classification regardless of shelving intent, and make the book **illegible as pulp within it** through packaging: literary trade-dress, the no-single-comp blurb, comp-line register. *Beauty* is the existence proof — decades in Amazon's erotica categories, confused with its shelf-neighbors by no one; category is where you are, packaging is what you are. **The ad/browse suppression cost of the erotica category is accepted, because category browse delivers nothing anyway:** the author ran the experiment (hours searching the Amazon erotica shelves, motivated ideal reader, ~2026-08 — found nothing worth a second visit and would have bounced in minutes; dated here because it will read as opinion later). Discovery for this book runs on **curation, not category**: the author found *Beauty* 35 years ago because a Texas university-bookstore buyer stocked it as fiction — the modern equivalents are the recommendation layer (Goodreads lists, subreddits, BookTok, "books like X but explicit" roundups) and the channels the author's own years-long search mapped (Literotica et al. — that search history is the market map of where these readers congregate and fail to find the thing). Amazon is fulfillment, not discovery. Open mechanics (currently permitted category pairs, adult-filter line in practice, browse-viable niches inside the erotica tree) belong to the ALLi-grade platform consult (`meta-plan-lawyer.md`, two-track team).
 

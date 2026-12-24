@@ -16,7 +16,7 @@
 # refresh this inline copy. Stamp before syncing the text and the packet will
 # serve stale copy while reporting "in sync."
 
-blurb_source_sha256 = "2a83fa20b0873957a395598f36641800362ee294943343c9e33e64821f609df2"
+blurb_source_sha256 = "f1279989b86be236c475c1473a97264d54ac0f97ff7b614c9bebd8d8487de11a"
 
 [volumes."1"]
 opening_slug = "the-bench"
@@ -34,7 +34,7 @@ The jacket / blurb page:
 >
 > Every yes was freely given. That was the problem.
 >
-> *Book One of* With a Long Spoon. *Literary erotica: contemporary, explicit, and psychologically exact.*'''
+> *Book One of* With a Long Spoon. *Polyamorous romance, warm and explicit, about the best year of a woman's life and what it cost the people who planned it.*'''
 
 # Volume 2 (fall-2, "A Warm Reception") — full jacket, accepted 2026-10-20 (the
 # copy under "## Volume 2 blurb" in meta/meta-blurb.md). Replaced the title-only
@@ -57,7 +57,7 @@ The jacket / blurb page:
 >
 > She wanted every bit of it. Wanting was never the problem.
 >
-> *Book Two of* With a Long Spoon. *Literary erotica: contemporary, explicit, and psychologically exact.*'''
+> *Book Two of* With a Long Spoon. *Polyamorous romance, warm and explicit, about the best year of a woman's life and what it cost the people who planned it.*'''
 
 # Volume 3 (spring-1, "A Place at the Table") — full jacket, accepted 2026-12-21
 # (the copy under "## Volume 3 blurb" in meta/meta-blurb.md).
@@ -77,7 +77,7 @@ The jacket / blurb page:
 >
 > Every door opens at her choosing. She is still finding which room is hers.
 >
-> *Book Three of* With a Long Spoon. *Literary erotica: contemporary, explicit, and psychologically exact.*'''
+> *Book Three of* With a Long Spoon. *Polyamorous romance, warm and explicit, about the best year of a woman's life and what it cost the people who planned it.*'''
 
 # Volume 4 (spring-2, "A Proper Serving") — full jacket, accepted 2026-10-23 (the
 # copy under "## Volume 4 blurb" in meta/meta-blurb.md). Replaced the pre-split copy
@@ -100,7 +100,7 @@ The jacket / blurb page:
 >
 > Vee is a willing player in two games. She doesn't know there are three.
 >
-> *Book Four of* With a Long Spoon. *Literary erotica: contemporary, explicit, and psychologically exact.*'''
+> *Book Four of* With a Long Spoon. *Polyamorous romance, warm and explicit, about the best year of a woman's life and what it cost the people who planned it.*'''
 
 # Volume 5 (summer, "A Hot Meal") — full jacket, recorded 2026-10-23 (the copy
 # under "## Volume 5 blurb" in meta/meta-blurb.md). Replaced the title-only card
@@ -123,4 +123,4 @@ The jacket / blurb page:
 >
 > She asked not to see. Everyone else already can.
 >
-> *Book Five of* With a Long Spoon. *Literary erotica: contemporary, explicit, and psychologically exact.*'''
+> *Book Five of* With a Long Spoon. *Polyamorous romance, warm and explicit, about the best year of a woman's life and what it cost the people who planned it.*'''
