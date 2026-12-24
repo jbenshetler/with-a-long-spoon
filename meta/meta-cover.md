@@ -81,6 +81,8 @@ Candidates as ranked during selection — all one `<filter>` swap in the same SV
 
 **No tagline on the front** — illegible at thumbnail, and it's the blurb page's closing beat (it lives at the end of the blurb, in ads, and on a print back cover). This resolves former open question 4.
 
+**On trial (author 2026-12-24): a fourth element, a short genre line** under the title, small caps like the series line: `A POLYAMOROUS ROMANCE`. Why: the shelf moved to Polyamory Romance (`meta-blurb.md`), and the brass-on-velvet cover reads fantasy/romantasy at thumbnail (`../cover/PLAN-contemporary.md`, item 2). The tagline stays off the front. The series line stays `BOOK ONE` (the "of four" count lives in the store's series field and the jacket). Built as an optional line: `text.genre` in a volume file (`../cover/volumes/fall-1-genre-trial.toml`), `TextGenre` in `cover_text.py` (`GENRE_BASE`, `GENRE_W` to tune). Test: render with and without, place both among the current top Polyamory Romance thumbnails at phone size. Adopt or drop on the author's view; if adopted, add `genre` to every volume file.
+
 Retail title field (metadata, not art): *A Polite Invitation (With a Long Spoon, Book 1)*.
 
 ---
