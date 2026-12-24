@@ -1,0 +1,64 @@
+{
+  "promise_checks": {
+    "C1": [
+      {"promise": "Pace gives Vee intimacy but no relationship name.", "status": "KEPT: the main plot."},
+      {"promise": "Vee becomes deeply involved with Pace and confides in Randi.", "status": "KEPT: the central configuration."},
+      {"promise": "Pace treasures Vee's body; further intimacy proceeds through her choices.", "status": "KEPT: the deepening erotic relationship and agency."},
+      {"promise": "Vee wants acknowledgment beyond their private intimacy and encounters silence.", "status": "KEPT: the claim-and-naming conflict."},
+      {"promise": "Randi draws out intimate confessions and helps Vee feel less ashamed.", "status": "KEPT: confiding functions as seduction."},
+      {"promise": "Goodbye kisses lengthen while Vee calls the relationship friendship.", "status": "KEPT: the women's delivered progression."},
+      {"promise": "Randi and Pace are lovers who jointly chose Vee; her disclosures circulate without her knowledge.", "status": "KEPT: the established plan."},
+      {"promise": "Randi's desire exceeds her intentions and Pace's feelings exceed his ability to name them.", "status": "KEPT: pressure-language hints at protected turns without declaring love."},
+      {"promise": "The game becomes real for all three, making warmth emotionally unsafe.", "status": "KEPT in its emotional-cost reading; the safety language risks suggesting physical danger or coercion."},
+      {"promise": "Vee wants the experiences; wanting itself is not the underlying problem.", "status": "KEPT as thematic framing, though 'every bit' flattens her ambivalence."},
+      {"promise": "A warm, explicit polyamorous romance whose planners incur costs.", "status": "KEPT: the current positioning and this volume's plan strand."}
+    ],
+    "C2": [
+      {"promise": "Pace offers intimacy while withholding a name for the relationship.", "status": "KEPT: the main plot."},
+      {"promise": "Vee experiences the relationship as exceptionally rich and feels seen by Pace.", "status": "KEPT: her deepening attachment."},
+      {"promise": "Vee freely chooses further erotic exploration.", "status": "KEPT: her agency within the relationship."},
+      {"promise": "Vee asks for a relationship name and does not receive it.", "status": "KEPT: the central conflict, without disclosing its resolution."},
+      {"promise": "Vee brings desire, confusion and Pace's silence to Randi.", "status": "KEPT: the brunch-confiding structure."},
+      {"promise": "Randi welcomes intimate disclosures; their goodbye kisses lengthen while Vee calls it friendship.", "status": "KEPT: the actual rung between the women."},
+      {"promise": "Randi and Pace are lovers who chose Vee together; her confidences travel beyond Randi.", "status": "KEPT: the established plan."},
+      {"promise": "The game becomes real for everyone, Randi wants more than intended, and the planners begin paying for it.", "status": "KEPT: permitted pressure-language and costs delivered within the volume."},
+      {"promise": "Vee wants the experiences; desire itself is not the problem.", "status": "KEPT as thematic framing, with the same overbroad 'every bit' qualification."},
+      {"promise": "A warm, explicit polyamorous romance whose planners incur costs.", "status": "KEPT: the current positioning and this volume's plan strand."}
+    ],
+    "C3": [
+      {"promise": "Vee finds deeply satisfying intimacy without a relationship name.", "status": "KEPT: the main plot."},
+      {"promise": "Pace makes Vee feel uniquely seen and treasures her body.", "status": "KEPT: the relationship's emotional and erotic appeal."},
+      {"promise": "Vee chooses each further step.", "status": "KEPT: her agency."},
+      {"promise": "Vee wants public acknowledgment and Pace will not name the relationship.", "status": "KEPT: the public-claim and naming conflict."},
+      {"promise": "Vee brings bodily discovery, desire and frustration to Randi's brunch table.", "status": "KEPT: confiding as seduction."},
+      {"promise": "Randi encourages disclosure and helps Vee take pride in her desire.", "status": "KEPT: Randi's affirming role."},
+      {"promise": "Goodbye kisses lengthen while Vee maintains the friendship explanation.", "status": "KEPT: the women's delivered progression."},
+      {"promise": "Randi and Pace are lovers who selected Vee together; her disclosures circulate.", "status": "KEPT: the established plan."},
+      {"promise": "Randi wants Vee beyond her intentions; the game becomes real and begins costing them.", "status": "KEPT: permitted hints, without naming protected turns."},
+      {"promise": "Vee wants the experiences; wanting is not itself the problem.", "status": "KEPT as thematic framing, although 'every bit' simplifies the conflict."},
+      {"promise": "A warm, explicit polyamorous romance whose planners incur costs.", "status": "KEPT: the current positioning and this volume's plan strand."}
+    ]
+  },
+  "ranking": ["C2", "C1", "C3"],
+  "notes": {
+    "C2": {
+      "strength": "The cleanest promise management. Pace remains central, the kisses specify the women's actual progression, and the cost explicitly reaches the planners. Warmth and agency attract the primary readers without advertising cruelty. Its directness best matches the previous jacket.",
+      "weakness": "The opening paragraph repeats the naming conflict three times. Randi's paragraph closes on the women's thread, giving it extra payoff weight. No sentence names all three principals. 'Sees her completely' asserts interiority more than it performs it. The brief cannot establish whether every phrase is fresh against the manuscript.",
+      "revise": "Replace the final naming repetition in the first paragraph with a sentence naming Vee, Pace and Randi together and connecting private intimacy to brunch confession.",
+      "unkept": []
+    },
+    "C1": {
+      "strength": "The most fluid introduction of the cast, including all three names in one sentence with clear roles. The movement from private tenderness to brunch disclosure has strong pull, and the kisses remain concrete without promising sex between the women.",
+      "weakness": "'Impossible to mistake for safety' introduces a threat register that can attract the dark-romance reader and undermine the promised tenderness. It also stacks menace onto the existing cost tagline. 'Losing herself' weakens the otherwise persuasive agency. The women's paragraph again ends on their thread.",
+      "revise": "Replace the safety clause with pressure that explicitly locates the growing cost in Randi and Pace.",
+      "unkept": []
+    },
+    "C3": {
+      "strength": "The brunch paragraph most clearly performs the mechanism: Vee keeps talking while Randi turns disclosure into affirmation. Pace's tenderness and Vee's choices remain legible, and no protected turn or threesome is disclosed.",
+      "weakness": "The opening repeatedly restates namelessness, while 'starving,' 'hungers' and 'appetite' explain the food metaphor instead of letting it work. 'Hands Vee's appetite back' feels composed for effect. 'It has begun to cost' withholds who pays, weakening the reassurance the polyamory reader needs. No sentence names all three principals, and the women's thread again receives a paragraph ending.",
+      "revise": "Rewrite the brunch paragraph around one concrete act of listening, removing its hunger abstractions and ending on Vee's unresolved question about Pace.",
+      "unkept": []
+    }
+  },
+  "lines": []
+}

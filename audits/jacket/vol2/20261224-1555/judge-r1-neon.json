@@ -1,0 +1,47 @@
+{
+  "ranking": ["C2", "C3", "C1", "C4", "C5"],
+  "notes": {
+    "C2": {
+      "strength": "Best series voice and tactile specificity: 'found what she was starving for' picks up Book One's cadence directly, while 'what her body does now' and 'hands Vee's appetite back to her as something to be proud of' sell explicit, warmth-first interiority and carry the food/hunger motif without clichés or quoted book lines. Tags all three principals cleanly, foregrounds Randi and Pace as lovers who chose her, warns off dark-romance readers, and softens the paragraph-three closing beat with 'and keeps talking' to pivot back to dramatic irony.",
+      "weakness": "The first two sentences above the fold repeat the unnamed-relationship beat ('a word for what they are' / 'has no name') without introducing Pace or Randi. Paragraph three still closes on the goodbye kisses and Vee's denial, and paragraph four names Randi's unplanned desire without a balancing beat for Pace, slightly tilting the slow-burn signal toward Randi; 'begun to cost' also reads clipped without an object.",
+      "revise": "Bring Pace into the second sentence above the fold, move paragraph three's closing line back onto Pace's silence or Vee's hunger for him so the women's thread does not hold the paragraph-closing slot, and add a brief Pace pressure-beat plus 'cost them' in paragraph four.",
+      "unkept": []
+    },
+    "C3": {
+      "strength": "Strongest above-the-fold architecture: sentence two names and tags Vee, Pace, and Randi together, establishing Pace as the erotic centre and Randi as confidante before the store fold. Balances paragraph four cleanly with 'Pace wants more than he can name' (hinting his shift without spending the ch52 reveal) and signals shame explicitly as a psychological engine ('gifts instead of shame').",
+      "weakness": "Ending paragraph four on 'its warmth is becoming impossible to mistake for safety' darkens the book's genuine tenderness into a dark-romance menace cue, drops the poly-romance 'cost' beat from the body, and promises a rupture in safety that Volume Two does not deliver (Vee finishes the book unaware and happy-for-now). 'Losing herself in Pace' and 'intoxicating detail' lean stock-romance, and paragraph three still closes on the women's goodbye kisses.",
+      "revise": "Replace 'its warmth is becoming impossible to mistake for safety' with what the real game has begun to cost all three, tighten 'losing herself' / 'intoxicating detail' into sharper bodily prose, and close paragraph three on Pace rather than the goodbye kisses.",
+      "unkept": [
+        "its warmth is becoming impossible to mistake for safety"
+      ]
+    },
+    "C1": {
+      "strength": "Strong warmth, shame/body interiority ('the body she has always hidden becomes the thing he treasures, and every step further is hers'), and a vivid Randi beat ('gives Vee's wanting back as a gift'). Tags all three principals clearly, hits the poly-romance premise and cost beat cleanly, and keeps the dark-romance warn-off intact.",
+      "weakness": "Breaks the fresh-lines rule by closely paraphrasing Pace's climactic ch52 signature line ('he tells her to believe what he does, and says nothing more'). Drops the brunch/appetite motif entirely, repeats forms of 'want' seven times in under 200 words, repeats the 'no name' beat across the two above-the-fold sentences without naming Pace or Randi, closes paragraph three on the women's kisses, and omits a balancing Pace beat in paragraph four.",
+      "revise": "Cut the 'believe what he does' paraphrase in favor of Pace's refusal to name them beyond his door, restore the brunch/hunger register while pruning the 'want' repetitions, and end paragraph three on Pace's pull rather than the goodbye kisses.",
+      "unkept": []
+    },
+    "C4": {
+      "strength": "Honest to the volume with zero quoted signature lines, clean legibility for all three principals, and a strong explicit-adjacent consent beat in 'In his bed, every new step is hers to take, and she takes them gladly.' Includes brunch and hunger and keeps the poly-romance cost beat in the body.",
+      "weakness": "Flat, repetitive prose with lower buy-pull for romance-graduate and Fifty Shades-refugee readers: 'has the richest thing in her life' is bland, Pace's refusal to name them is restated four times in the first 83 words, and the body/shame interiority engine is missing altogether. Randi's active elevation of Vee's desire is reduced to passive listening, paragraph three closes on the women's kisses, and paragraph four's dash ties 'begun to cost them' directly to Randi's desire with no Pace beat.",
+      "revise": "Cut the redundant 'won't name it' restatements to make room for Vee's hidden-body shame and Randi's active validation of her appetite, close paragraph three on Pace's hold over her, and give Pace his own pressure-beat in paragraph four.",
+      "unkept": []
+    },
+    "C5": {
+      "strength": "Paragraph three has a sharp, bodily brunch sentence anchoring Pace inside Vee's confiding ('the hungers Pace has awakened, what her body wants now, and what his silence costs her'), and keeps the consent and warmth cues free of dark-romance menace.",
+      "weakness": "Fails cold-reader legibility on two essentials: never identifies who Vee is (no 'college junior' tag) and never states that Randi and Pace are lovers (only 'chose her together'), obscuring both the poly premise and the dramatic irony. Closes both paragraph three ('seduction' + 'goodbye kisses') and paragraph four ('Randi wants Vee more than she meant to, more than their plan allows') on the women's thread, directly over-promising sapphic payoff for Volume Two. Prose is generic and listy ('something better than she imagined'; 'gives her tenderness, pleasure, and every freedom', framed as his granting rather than her agency; 'without flinching' and 'worthy of being spoken' feel clinical/therapy-speak), drops the 'cost' beat from paragraph four, and muddles Pace's conflict into 'cannot name what he gives her.'",
+      "revise": "Tag Vee as a college junior at first mention and explicitly state that Randi and Pace are lovers; rewrite consent as Vee's agency, cut 'without flinching' / 'worthy of being spoken', move the women's thread out of both paragraph-closing slots, and close paragraph four on the real game beginning to cost all three.",
+      "unkept": []
+    }
+  },
+  "lines": [
+    {
+      "id": "C4",
+      "line": "In his bed, every new step is hers to take, and she takes them gladly, then asks for a name he withholds."
+    },
+    {
+      "id": "C5",
+      "line": "Over brunch, Vee confides the hungers Pace has awakened, what her body wants now, and what his silence costs her."
+    }
+  ]
+}

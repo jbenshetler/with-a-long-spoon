@@ -352,7 +352,15 @@ def call(model: str, system: str, user: str, label: str, paid: bool,
 
 def clean(raw: str) -> str:
     m = re.search(r"<jacket>(.*?)</jacket>", raw, re.S)
-    return (m.group(1) if m else raw).strip()
+    t = (m.group(1) if m else raw).strip()
+    # Drop the series/tagline line if a drafter copies it in: it is fixed copy, not the
+    # jacket body, and in italics it tripped the quotation and length gates (2026-12-24).
+    lines = t.split("\n")
+    while lines and re.match(r"^[*_]*Book \w+ of\b", lines[-1].strip()):
+        lines.pop()
+        while lines and not lines[-1].strip():
+            lines.pop()
+    return "\n".join(lines).strip()
 
 
 DRAFT_SYS = ("You write jacket copy for a literary erotica series. You have read the "
@@ -369,7 +377,7 @@ RUBRIC = """Judge each candidate on:
    never from announcing a limit: a stated ceiling ("only kisses") gives away a reveal and
    counts against the copy (author 2026-12-21).
 2. Honesty: every promise is delivered by this volume (see the brief); nothing past it
-   is spent; the plan is foregrounded; no threesome promised before Book Five.
+   is spent; the plan is foregrounded; no threesome promised before the last book.
 3. Fresh lines: no quoting or near-quoting of the book's own signature lines.
 4. Voice: explicit, warmth-first, never coy; reads as prose, not a list.
 5. Series fit with the previous volume's jacket.

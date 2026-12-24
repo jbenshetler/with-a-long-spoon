@@ -1,0 +1,24 @@
+{
+  "ranking": ["C1", "C2", "C3"],
+  "notes": {
+    "C1": {
+      "strength": "Closest to Book One's crisp, unsentimental voice and the strongest execution of the bodily interiority and shame-to-pride arc ('what her body does now', 'hands Vee's appetite back to her as something to be proud of', 'Vee calls it friendship, and keeps talking'). Warmth leads without generic romance clichés, cleanly warning off dark-romance readers while pulling in romance-graduates, FSoG-refugees, and poly-romance readers, and it keeps the cost beat in paragraph 4.",
+      "weakness": "The first two sentences above the fold repeat the no-name beat ('a word for what they are' / 'it has no name', echoed a third time by 'won't name it') and leave Randi and Pace's role off the fold. Paragraph 3 closes on the goodbye kisses instead of returning to Pace (breaking the guard against giving the women's thread a paragraph-closing slot), paragraph 4 singles out only Randi's wanting without a parallel beat for Pace—risking over-promising Randi–Vee escalation to sapphic readers—and ends slightly clipped on 'begun to cost' without 'them.' 'What she is to him in public' is also mildly ambiguous syntactically.",
+      "revise": "Rebalance the Pace/Randi emphasis by closing paragraph 3 on a Pace beat (as Book One's jacket does) and adding a parallel Pace pressure line beside Randi's in paragraph 4, ending on 'it has begun to cost them.'",
+      "unkept": []
+    },
+    "C2": {
+      "strength": "Best macro-architecture of the three: sentence 2 gets Vee, Pace, and Randi all above the fold with clear tags for poly-romance browsers, 'when she asks what she is to him beyond his door, his silence follows her home' is the cleanest rendering of the A-plot, shame is named warmly ('gifts instead of shame'), and paragraph 4 pairs Randi's wanting with 'Pace wants more than he can name,' keeping Pace plainly centered.",
+      "weakness": "Replaces the cost-to-the-planners beat in paragraph 4 with 'its warmth is becoming impossible to mistake for safety,' which stacks a second dark cue onto the tagline, introduces an ominous/predatory chill that works against warmth-first positioning, and denies poly-romance readers reassurance in the body copy that the deception costs Randi and Pace. Sentence 2 also leans on stock romance-blurb phrasing ('losing herself', 'every intoxicating detail') that softens the Book One voice, and paragraph 3 closes on the women's goodbye kisses rather than pivoting back to Pace.",
+      "revise": "Replace 'its warmth is becoming impossible to mistake for safety' with a clear cost-to-the-planners beat ('and it has begun to cost them') so warmth leads without ominous overtones and poly-romance readers trust the planners pay for the deception.",
+      "unkept": []
+    },
+    "C3": {
+      "strength": "Honest to the volume's plot with zero spent turns, cleanly legible on all three principals, grounds the central romance with 'In his bed,' and retains 'it has begun to cost them' in paragraph 4.",
+      "weakness": "Four consecutive sentences repeat the exact same premise ('a word for what they are', 'will not say what she is to him', 'asks for a name he withholds', 'the silence where his word should be'), stalling the above-the-fold hook and omitting Randi from it. It drops Vee's bodily awakening and shame engine completely in favor of flat, generic phrasing ('the richest thing in her life', 'takes them gladly'), introduces a faint chill with 'as if nothing is too intimate to tell,' closes paragraph 3 on the women's thread, and singles out only Randi's wanting in paragraph 4 without a parallel beat for Pace.",
+      "revise": "Cut the redundant restatements of Pace's silence in paragraphs 2 and 3 and use that space to render Vee's bodily shame and awakening concretely while bringing Randi into the opening fold.",
+      "unkept": []
+    }
+  },
+  "lines": []
+}

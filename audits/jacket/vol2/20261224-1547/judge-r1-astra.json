@@ -1,0 +1,114 @@
+{
+  "ranking": ["C5", "C2", "C4", "C1", "C3"],
+  "notes": {
+    "C5": {
+      "promises": [
+        {"promise": "Vee experiences exceptional desire from Pace, with consent and agency.", "check": "Delivered."},
+        {"promise": "Pace leaves their relationship unnamed outside his house.", "check": "Delivered by the main plot."},
+        {"promise": "Vee confides intimate experiences and relationship uncertainty over brunch.", "check": "Delivered."},
+        {"promise": "Randi welcomes the confidences; goodbye kisses lengthen while Vee understands them as friendship.", "check": "Delivered; a concrete, appropriately scaled women's thread."},
+        {"promise": "Randi and Pace are lovers who jointly chose Vee and share her confidences.", "check": "Delivered setup; legitimate dramatic irony."},
+        {"promise": "Randi's kisses acquire personal meaning beyond the plan.", "check": "Delivered; this suggests desire without explicitly announcing her recognition of love."},
+        {"promise": "The game becomes emotionally real and costly for all three.", "check": "Delivered pressure, without specifying the decisive turns."},
+        {"promise": "Vee wants the experiences freely; wanting itself is not the central problem.", "check": "Consistent with her agency and the deception strand."},
+        {"promise": "Warm, explicit polyamorous romance, with costs borne by its planners.", "check": "Supported, although the category can still encourage expectations of an established triad."},
+        {"promise": "This is Book Two of four.", "check": "UNKEPT: the current series plan specifies five books."}
+      ],
+      "strength": "Best protection of the volume's discoveries. Pace remains central, consent feels active, and the women's actual rung is visible. The intimate brunch premise supplies warmth and pull without promising group sex.",
+      "weakness": "Much of its strongest language repeats the previous jacket, particularly the asking-and-taking sentence and Randi's pose. Pace receives his identifying tag only after his first mention. Ending the brunch paragraph on friendship gives the women's thread undue payoff emphasis. The plan arrives late.",
+      "revise": "Replace the recycled consent and brunch sentences with fresh language that places the joint plan within the opening fifty words.",
+      "unkept": ["Book Two of four in With a Long Spoon."]
+    },
+    "C2": {
+      "promises": [
+        {"promise": "Pace makes Vee feel exceptionally understood and gives her agency in an expanding erotic life.", "check": "Delivered."},
+        {"promise": "Pace offers devotion but leaves their public relationship unnamed.", "check": "Delivered."},
+        {"promise": "Vee brings intimate disclosures and her unanswered question to Randi's brunch table.", "check": "Delivered."},
+        {"promise": "Confiding becomes seductive; goodbye kisses lengthen.", "check": "Delivered."},
+        {"promise": "Vee understands the kisses as friendship while Randi recognizes another meaning.", "check": "Supported as attraction, but 'can no longer pretend' approaches the protected self-recognition turn."},
+        {"promise": "Randi and Pace jointly chose Vee and share her confidences without her knowledge.", "check": "Delivered setup."},
+        {"promise": "Pace loves Vee.", "check": "UNKEPT under the tournament rule: explicitly spends the protected late-volume revelation."},
+        {"promise": "Randi's desire increases and the game costs its planners.", "check": "Delivered pressure."},
+        {"promise": "Vee freely wants these experiences; the book offers warm, explicit polyamorous romance with consequences.", "check": "Supported, with residual established-triad expectations from the category."},
+        {"promise": "This is Book Two of four.", "check": "UNKEPT: five books are specified."}
+      ],
+      "strength": "The clearest articulation of this volume's distinctive selling point: the confidence itself becomes a seduction. Strong agency, readable progression, and warmth that discourages cruelty-seeking readers.",
+      "weakness": "Explicitly reveals Pace's love. Randi's paragraph-closing recognition invites the sapphic reader to expect further escalation. 'Cannot name it' also blurs his refusal to define the relationship with inability to recognize his feelings.",
+      "revise": "Replace the explicit declaration of Pace's love with pressure around how much the unnamed relationship is beginning to demand of him.",
+      "unkept": [
+        "Pace loves Vee and cannot name it",
+        "Book Two of four in With a Long Spoon."
+      ]
+    },
+    "C4": {
+      "promises": [
+        {"promise": "Vee finds exceptional happiness, bodily acceptance, and freely chosen pleasure with Pace.", "check": "Delivered."},
+        {"promise": "Pace leaves their relationship unnamed in public.", "check": "Delivered."},
+        {"promise": "Vee confides her desires and uncertainty to Randi, who welcomes intimate detail.", "check": "Delivered."},
+        {"promise": "Goodbye kisses lengthen while Vee calls the bond friendship.", "check": "Delivered; no explicit promise of sex between the women."},
+        {"promise": "Randi and Pace are lovers who chose Vee together and share her confidences.", "check": "Delivered setup."},
+        {"promise": "Randi has admitted her feelings to herself.", "check": "UNKEPT under the tournament rule: spends the protected recognition turn in context."},
+        {"promise": "Pace loves Vee.", "check": "UNKEPT under the tournament rule: spends the protected revelation."},
+        {"promise": "The game becomes real and costly for all three.", "check": "Delivered pressure."},
+        {"promise": "Vee's wanting is freely chosen; the romance is warm and explicit and costs its planners.", "check": "Supported."},
+        {"promise": "This is Book Two of four.", "check": "UNKEPT: five books are specified."}
+      ],
+      "strength": "The most fluent warmth-first prose among the candidates that reveal both turns. Bodily acceptance, pleasure she requests, and the missing relationship name connect character to erotic stakes.",
+      "weakness": "Its explanatory final paragraph cashes in both major emotional discoveries. The brunch paragraph also closes on Randi's appetite, heightening expectations for the women's payoff.",
+      "revise": "Replace both declarations of recognized love with one sentence showing the plan becoming harder for its makers to manage.",
+      "unkept": [
+        "Randi has admitted to herself what Vee is to her.",
+        "Pace loves Vee and will not say the word.",
+        "Book Two of four in With a Long Spoon."
+      ]
+    },
+    "C1": {
+      "promises": [
+        {"promise": "Vee experiences exceptional happiness, bodily acceptance, and growing boldness with Pace.", "check": "Delivered."},
+        {"promise": "Her further steps are freely chosen, while Pace refuses a public relationship name.", "check": "Delivered."},
+        {"promise": "Randi receives Vee's intimate disclosures without shame.", "check": "Delivered."},
+        {"promise": "Goodbye kisses lengthen while Vee sincerely calls the bond friendship.", "check": "Delivered."},
+        {"promise": "Randi and Pace are lovers who jointly chose Vee and share her confidences.", "check": "Delivered setup."},
+        {"promise": "Pace loves Vee and Randi has acknowledged what Vee means to her.", "check": "UNKEPT under the tournament rule: names both protected emotional turns."},
+        {"promise": "The game becomes real and costs its planners.", "check": "Delivered pressure."},
+        {"promise": "Vee wants these experiences freely; the romance is warm and explicit.", "check": "Supported."},
+        {"promise": "This is Book Two of four.", "check": "UNKEPT: five books are specified."}
+      ],
+      "strength": "Names and identifies all three in one sentence. The brunch paragraph conveys emotional hospitality, and Vee's sincere interpretation preserves useful dramatic irony.",
+      "weakness": "The long introduction dilutes the opening hook, and the final paragraph summarizes discoveries instead of creating pressure. 'Hands Vee's hunger back' explains the appetite metaphor rather than letting behavior carry it.",
+      "revise": "Rewrite the final paragraph around the increasing cost of the shared plan without stating either character's recognition of love.",
+      "unkept": [
+        "Pace loves her and will not name her",
+        "Randi has admitted what Vee is to her",
+        "Book Two of four in With a Long Spoon."
+      ]
+    },
+    "C3": {
+      "promises": [
+        {"promise": "Vee has an unexpectedly expansive erotic life and feels uniquely understood by Pace.", "check": "Delivered."},
+        {"promise": "Vee chooses each step while Pace leaves their public relationship undefined.", "check": "Delivered."},
+        {"promise": "Vee brings her desires and unanswered question to Randi, who wants intimate details.", "check": "Delivered."},
+        {"promise": "Goodbye kisses lengthen while Vee calls the bond friendship.", "check": "Delivered."},
+        {"promise": "Randi and Pace are lovers who chose Vee together and share her confidences.", "check": "Delivered setup."},
+        {"promise": "Pace loves Vee and Randi can no longer deny her feelings.", "check": "UNKEPT under the tournament rule: explicitly spends Pace's revelation and, in context, Randi's recognition."},
+        {"promise": "The game becomes real and costly for all three.", "check": "Delivered pressure."},
+        {"promise": "Vee freely wants the experiences; the romance is warm and explicit.", "check": "Supported."},
+        {"promise": "This is Book Two of four.", "check": "UNKEPT: five books are specified."}
+      ],
+      "strength": "Fast, clear, and economical. The missing name is immediately legible, and the kissing promise remains concrete.",
+      "weakness": "Compression produces a synopsis-like sequence of assertions, especially in the last paragraph. 'No name for it' initially makes the problem sound like classifying her erotic life. It spends both emotional discoveries while offering less distinctive warmth than the alternatives.",
+      "revise": "Replace the two sentences declaring recognized feelings with one concrete pressure sentence connecting the unnamed relationship to the brunch confidences.",
+      "unkept": [
+        "Pace loves her and will not say it.",
+        "Randi can no longer deny what Vee is to her.",
+        "Book Two of four in With a Long Spoon."
+      ]
+    }
+  },
+  "lines": [
+    {
+      "id": "C1",
+      "line": "So she tells Randi: the wanting, the shyness giving way, the silence where a word should be."
+    }
+  ]
+}

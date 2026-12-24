@@ -16,7 +16,7 @@
 # refresh this inline copy. Stamp before syncing the text and the packet will
 # serve stale copy while reporting "in sync."
 
-blurb_source_sha256 = "c2c5bcb07036e3f82a850026b67a7ab26f69cfec1bfcbba3aa5364d9e536f9d2"
+blurb_source_sha256 = "2bb39157a14c4555a31be6cbdad7479ea5dcb137103219310e94bc92215e779b"
 
 [volumes."1"]
 opening_slug = "the-bench"

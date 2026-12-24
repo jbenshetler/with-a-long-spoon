@@ -1,0 +1,56 @@
+{
+  "ranking": ["C1", "C2", "C3"],
+  "notes": {
+    "C1": {
+      "promises": [
+        {"promise": "Vee's relationship with Pace is deeply rewarding but unnamed.", "check": "Kept: the central conflict of strand A."},
+        {"promise": "Pace makes Vee feel seen; their physical relationship develops through her choices.", "check": "Kept: consistent with the stated relationship and consent framework."},
+        {"promise": "Vee asks for a relationship name that Pace withholds.", "check": "Kept: strand A; the resolution remains protected."},
+        {"promise": "Vee confides her desire and relationship uncertainty to Randi over brunch.", "check": "Kept: the volume's central confiding dynamic."},
+        {"promise": "The women's goodbye kisses lengthen while Vee calls their relationship friendship.", "check": "Kept: both beats are expressly documented."},
+        {"promise": "Randi and Pace are lovers who chose Vee together, and her confidences circulate beyond her knowledge.", "check": "Kept: the disclosed plan and strand C."},
+        {"promise": "The game becomes emotionally real for all three; Randi's desire exceeds her intentions and the planners begin paying a cost.", "check": "Kept: permitted pressure-language, without naming the protected turns."},
+        {"promise": "The story is warm, explicit and polyamorous, with freely chosen desire and consequential deception.", "check": "Kept as positioning: no completed triad or three-person encounter is promised."}
+      ],
+      "strength": "The strongest balance of warmth, agency and consequence. Pace remains the romantic centre, brunch makes the friendship inviting, and the concrete kissing beat signals female desire without promising sex. The cost falls visibly on the planners.",
+      "weakness": "The opening uses anonymous pronouns, and the required sentence naming all three arrives late. The plan consequently sits below the fold. The closing aphorism sounds polished but abstracts the specific emotional conflict. Explicitness beside the polyamorous label still leaves some risk of inflated expectations between the women.",
+      "revise": "Move the sentence naming Vee, Randi and Pace and their shared plan into the opening two sentences.",
+      "unkept": []
+    },
+    "C2": {
+      "promises": [
+        {"promise": "Vee finds a satisfying but unnamed relationship with Pace.", "check": "Kept: strand A."},
+        {"promise": "Pace makes Vee feel uniquely seen and treasures the body she has hidden, with each advance her choice.", "check": "The agency and attention are supported; the comprehensive history of hiding her body is not independently established by the supplied arc."},
+        {"promise": "Their intimacy takes place in Pace's house in the woods.", "check": "Not established by the supplied arc; verify the setting before publication."},
+        {"promise": "Vee asks Pace in public to name their relationship and he refuses.", "check": "The desire for public recognition and the naming conflict are supported; a literal public request is not established."},
+        {"promise": "Vee brings intimate disclosures to brunch and Randi helps her feel proud of her desire.", "check": "Kept: the confiding dynamic and Randi's affirming role."},
+        {"promise": "Their goodbye kisses lengthen while Vee continues calling it friendship.", "check": "Kept: explicitly documented."},
+        {"promise": "Randi and Pace chose Vee together, remain concealed lovers to her, and share her confidences.", "check": "Kept: the plan strand."},
+        {"promise": "Randi wants more than intended; the game becomes real for all three and begins costing them.", "check": "Kept: permitted hints that protect the specific turns."},
+        {"promise": "Warm, explicit polyamorous romance combines willing desire with costs to its planners.", "check": "Kept as positioning, without promising group sex or a completed relationship configuration."}
+      ],
+      "strength": "The most generous rendering of Randi's emotional appeal. It sells the pleasure of being listened to and desired, while the continuing friendship label and goodbye kisses give the women's thread a concrete shape.",
+      "weakness": "More explanatory and repetitive than C1: starving, hungers and appetite name the motif instead of letting brunch carry it. The public-question wording adds an unnecessarily specific event. The body-history and woodland details also need verification. The opening delays the plan.",
+      "revise": "Replace the public-question sentence with a statement of Vee's wish for public recognition, avoiding an unverified public confrontation.",
+      "unkept": []
+    },
+    "C3": {
+      "promises": [
+        {"promise": "Vee becomes increasingly absorbed in Pace while sharing intimate details with Randi.", "check": "Kept: the main relationship and confiding dynamic."},
+        {"promise": "Pace treasures Vee's previously hidden body in his woodland house, and further intimacy remains her choice.", "check": "Attention and agency are supported; the woodland setting and broad body-history claim require verification."},
+        {"promise": "Pace's silence about their relationship troubles Vee beyond their private intimacy.", "check": "Kept: strand A, without disclosing its resolution."},
+        {"promise": "Randi draws out Vee's confidences and helps transform shame into welcome desire.", "check": "Kept: consistent with Randi's affirming role."},
+        {"promise": "The women's goodbye kisses lengthen while Vee calls it friendship.", "check": "Kept: explicitly documented."},
+        {"promise": "Randi and Pace are concealed lovers who jointly chose Vee and exchange her confidences.", "check": "Kept: the open plan."},
+        {"promise": "Randi's desire exceeds the plan and Pace wants more than he can name.", "check": "Permissible pressure-language, although inability to name his feelings is less exact than his fearful refusal to name the relationship."},
+        {"promise": "The game becomes real and its warmth increasingly fails to provide safety.", "check": "The emotional entanglement and costs are supported; the safety formulation gives them a more threatening register than the supplied arc warrants."},
+        {"promise": "Warm, explicit polyamorous romance carries consequences for its planners.", "check": "Kept as positioning; no specific protected turn or group encounter is disclosed."}
+      ],
+      "strength": "Best early identification of the whole cast: one sentence establishes Vee, Pace and Randi and their relationships. The lingering kisses remain concrete, and the copy protects the actual ending.",
+      "weakness": "The long second sentence burdens the fold. 'Losing herself' weakens the agency signal, while the warmth-versus-safety formulation darkens the invitation and obscures the planners' cost. That combination risks attracting the dark-romance reader rather than distinguishing this book from that shelf.",
+      "revise": "Replace the warmth-versus-safety ending with a concrete pressure statement that places the growing cost on Randi and Pace.",
+      "unkept": []
+    }
+  },
+  "lines": []
+}

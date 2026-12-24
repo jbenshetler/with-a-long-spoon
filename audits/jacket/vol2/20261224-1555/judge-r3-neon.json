@@ -1,0 +1,32 @@
+{
+  "ranking": [
+    "C1",
+    "C3",
+    "C2"
+  ],
+  "notes": {
+    "C1": {
+      "strength": "Closest to Volume One's exact, understated, warmth-first voice and completely honest to Volume Two's arc with zero unkept promises or spent turns. Carries embodied erotic interiority and the shame-to-pride engine cleanly ('what her body does now', 'hands Vee's appetite back to her as something to be proud of') while phrasing consent positively as Vee's agency ('every step is hers') and clearly warning off dark-romance readers.",
+      "weakness": "Sentence two wastes the above-the-fold slot by repeating sentence one's unnamed-relationship beat ('it has no name') without introducing Pace or Randi. Paragraph three closes on the women's goodbye kisses (against the Vol 1-2 paragraph-closing guard, only partly softened by 'and keeps talking'), and paragraph four names only Randi's longing while omitting Pace's parallel emotional turn and clipping 'it has begun to cost' without 'them' (weakening reassurance to polyamory-romance readers that the planners pay). Minor imprecision in 'what she is to him in public' and the slight backward reach of 'always hidden'.",
+      "revise": "Rewrite sentence two to put Pace and the brunch confiding to Randi above the fold instead of repeating 'no name', and pair Randi's longing in paragraph four with Pace's inability to name what he feels—closing on 'cost them'—while shifting paragraph three's final beat off the goodbye kisses.",
+      "unkept": []
+    },
+    "C3": {
+      "strength": "Strongest above-the-fold architecture and legibility: sentence two cleanly introduces all three principals ('Vivienne “Vee” Thorne', Pace, Randi), their roles, and the confiding hook without repeating sentence one. Delivers the sharpest individual lines in the set ('beyond his door, his silence follows her home'; 'makes Vee’s new appetites feel like gifts instead of shame') and keeps Pace squarely central in paragraph four with 'Pace wants more than he can name.'",
+      "weakness": "Breaks faith with Volume Two's tone and the polyamory-romance shelf at the climax of paragraph four by dropping the planners' cost from the body copy and adding 'its warmth is becoming impossible to mistake for safety'—a sinister, thriller-coded threat the volume never delivers (Pace serves her safety, Vee never learns of the plan here, and the book ends happy-for-now), which also blurs the dark-romance warn-off. Sentence two slips into slightly pulpy, passive romance diction ('losing herself in Pace', 'every intoxicating detail') and recycles 'precisely' from Volume One's blurb; paragraph three ends flatly on the goodbye kisses / 'Vee calls it friendship', and the series line drops italics.",
+      "revise": "Replace 'its warmth is becoming impossible to mistake for safety' with a warmth-first beat showing the game has begun to cost the planners, and tighten 'losing herself in Pace' / 'every intoxicating detail' into active, sharper prose that matches Volume One's register.",
+      "unkept": [
+        "its warmth is becoming impossible to mistake for safety"
+      ]
+    },
+    "C2": {
+      "strength": "Cleanly names all three principals with required tags, stays within word count, avoids spending later turns, and explicitly signals that the planners pay ('it has begun to cost them') for the polyamory-romance reader.",
+      "weakness": "Repeats Pace's refusal to name the relationship four consecutive times across the opening four sentences, crowding out the embodied shame/body interiority that differentiates the book for romance graduates and Fifty Shades refugees. The prose is the flattest of the three ('the richest thing in her life', 'the hunger, the confusion'), sentence two leaves Randi below the fold, paragraph three closes on the women's kisses, paragraph four omits Pace's personal turn so Randi's desire carries the escalation, and 'What none of them planned' falsely implies Vee was one of the planners.",
+      "revise": "Cut the fourfold repetition of Pace withholding a name to restore concrete body-shame-to-pride interiority, fix 'What none of them planned' so Vee isn't grouped with the planners, and add Pace's own unnameable wanting to paragraph four so he remains the clear centre of the romance.",
+      "unkept": [
+        "What none of them planned"
+      ]
+    }
+  },
+  "lines": []
+}

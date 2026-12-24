@@ -1,0 +1,62 @@
+{
+  "ranking": [
+    "C1",
+    "C5",
+    "C2",
+    "C4",
+    "C3"
+  ],
+  "notes": {
+    "C1": {
+      "strength": "The only candidate that stays completely honest to the Do-Not-Spend list, holding Pace's and Randi's ch50–52 love reveals under pressure language rather than giving them away. Warmth, consensual agency, dramatic irony, and the dark cue land cleanly for poly-romance, rom-grad, and FSOG-refugee readers while warning off dark-romance and f/f-averse buyers without over-promising sex between the women.",
+      "weakness": "Recycles two full clauses verbatim from Volume 1's jacket ('asks before he takes and takes only what she gives' and 'Randi leans in, chin on her hands, and asks for more'), repeats 'for what they are' inside the first four sentences, delays Pace's tag by one sentence, closes paragraph three on the women's kisses (sapphic Guard 4), and implies in 'stopped pretending the kisses are only for the plan' that Randi's kisses started out staged for the scheme (rubbing against sapphic Guard 6).",
+      "revise": "Replace the two recycled Volume 1 clauses and the repeated 'for what they are' with fresh Volume 2 detail, end paragraph three on Vee's hunger or Pace's silence rather than the goodbye kisses, and reframe Randi's escalation as her own unruly wanting rather than kisses 'for the plan.'",
+      "unkept": []
+    },
+    "C5": {
+      "strength": "Sharpest prose, cadence, and retail pull of the field: fresh above-the-fold hook, active female consent ('every open door is a temptation and every step through it is hers'), crisp legibility at first mention, and sensual warmth that hooks FSOG-refugee, rom-grad, and poly-romance readers while signaling the trappers' cost ('The plan is costing them both'). Keeps Randi's escalation strictly as pressure language.",
+      "weakness": "Spends Pace's ch52 love reveal outright ('Pace loves Vee and cannot name it'). Also layers three escalating beats on the women's thread—'becomes its own seduction,' closing paragraph three on 'Randi can no longer pretend that is all they mean' (violating sapphic Guard 4), and rising desire in paragraph four—which risks priming the sapphic reader to expect Randi–Vee sex in this volume, and places Pace's house 'in the woods' instead of off the highway.",
+      "revise": "Cut 'Pace loves Vee and cannot name it' in favor of pressure language that preserves the ch52 turn, change 'in the woods' to 'off the highway,' and pull the paragraph-three closer off Randi's desire so the women's thread stays anchored to Vee's denial and lengthening goodbye kisses.",
+      "unkept": [
+        "Pace loves Vee and cannot name it"
+      ]
+    },
+    "C2": {
+      "strength": "Carries strong warmth, bodily shame without age-coded backstory ('the body she has always hidden becomes the thing he treasures'), and positive agency ('every step further is hers'), with clean character tagging and one-line naming of all three principals.",
+      "weakness": "Spends both late-volume turns on the Do-Not-Spend list (Pace's love and Randi's confession to herself). Repeats the opening hook's phrasing almost verbatim at the end of paragraph two ('everything but a word' / 'everything except a name'), scrambles chronology in paragraph three by jumping from goodbye kisses back to the brunch table, and gives that sensual Randi brunch line the paragraph-closing slot (violating sapphic Guard 4).",
+      "revise": "Replace both spent love-reveal sentences with pressure language about the game turning real and outgrowing their control, reorder paragraph three so brunch precedes the goodbye kisses without ending the paragraph on Randi's wanting, and cut the echo of the opening line at the end of paragraph two.",
+      "unkept": [
+        "Randi has admitted to herself what Vee is to her.",
+        "Pace loves Vee and will not say the word."
+      ]
+    },
+    "C4": {
+      "strength": "Warm, character-driven voice with two standout beats of interiority and shame-free appetite ('hands Vee's hunger back without shame' and 'Vee calls it friendship, and means it') that clearly warn off dark-romance readers and signal the slow burn honestly.",
+      "weakness": "Spends both late-volume turns (Pace loves her; Randi has admitted what Vee is to her). Crams all three character tags into an overloaded second sentence only to immediately repeat 'So she tells Randi,' weakens consent into male permission ('lets every step further be hers'), commits a logical stumble in paragraph four ('Randi and Pace... hear more of what she confides than she knows,' when Vee knowingly confides to Randi), and closes paragraph three on the goodbye kisses.",
+      "revise": "Split sentence two so Randi is introduced in paragraph three, change 'lets every step further be hers' to active agency, fix paragraph four so only Pace hears what travels beyond Randi, and pull back both explicit love/admission reveals to pressure language.",
+      "unkept": [
+        "Pace loves her and will not name her",
+        "Randi has admitted what Vee is to her"
+      ]
+    },
+    "C3": {
+      "strength": "Tight, legible, and hits the required word count and character tags cleanly, with one crisp sensual beat at the brunch table ('At brunch, Randi wants every detail, slowly.').",
+      "weakness": "Spends both Do-Not-Spend turns ('Pace loves her' and 'Randi can no longer deny what Vee is to her'). Reads like a clipped synopsis rather than warmth-first literary prose—repeating the 'no name / won't say' beat four times in 160 words, flattening Pace's intimacy into abstract summary ('an erotic life she never imagined,' 'devotion and silence') with no body, shame, or felt heat for rom-grad or FSOG-refugee buyers, and closing paragraph three on the goodbye kisses.",
+      "revise": "Expand paragraph two with concrete warmth, bodily vulnerability, and active consent instead of summary phrases, cut the repeated 'no name / won't say' echoes, and replace both spent ch50–52 reveals with pressure-only phrasing.",
+      "unkept": [
+        "Pace loves her and will not say it.",
+        "Randi can no longer deny what Vee is to her."
+      ]
+    }
+  },
+  "lines": [
+    {
+      "id": "C4",
+      "line": "Over brunch, Randi listens to everything and hands Vee's hunger back without shame."
+    },
+    {
+      "id": "C3",
+      "line": "At brunch, Randi wants every detail, slowly."
+    }
+  ]
+}

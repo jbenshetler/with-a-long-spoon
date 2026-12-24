@@ -1,0 +1,50 @@
+{
+  "promise_checks": {
+    "C1": [
+      {"promise": "Vee is a twenty-one-year-old college junior; Randi is her glamorous best friend; Pace is a young mathematician.", "status": "KEPT"},
+      {"promise": "Randi and Pace are lovers who chose Vee together; Vee does not know their plan.", "status": "KEPT"},
+      {"promise": "Both are trusted intimates drawing Vee in.", "status": "KEPT"},
+      {"promise": "Pace offers attentive, consensual intimacy but no relationship name; his silence troubles Vee.", "status": "KEPT"},
+      {"promise": "Vee confides over brunch; Randi listens and welcomes her desire without shame.", "status": "KEPT"},
+      {"promise": "Randi’s goodbye kisses last longer each week.", "status": "UNKEPT", "reason": "Lengthening kisses are delivered; a weekly progression is not established."},
+      {"promise": "Vee calls the kisses friendship while her central romantic difficulty remains Pace.", "status": "KEPT"},
+      {"promise": "Vee’s confidences reach Pace through Randi.", "status": "KEPT"},
+      {"promise": "Randi’s kisses acquire unplanned emotional significance.", "status": "KEPT", "reason": "Hints at pressure without naming her love revelation."},
+      {"promise": "The game becomes real for all three and begins costing them.", "status": "KEPT"},
+      {"promise": "Vee actively wants the intimacy; desire itself is not the underlying wrong.", "status": "KEPT"},
+      {"promise": "This is Book Two of five: warm, explicit polyamorous romance whose planners incur costs.", "status": "KEPT"}
+    ],
+    "C2": [
+      {"promise": "Pace gives Vee intimacy without naming their relationship.", "status": "KEPT"},
+      {"promise": "Vee is a twenty-one-year-old college junior experiencing exceptional desire from Pace, a young mathematician.", "status": "KEPT"},
+      {"promise": "Their intimacy proceeds through permission and Vee’s choices.", "status": "KEPT"},
+      {"promise": "Randi is Vee’s glamorous best friend and receptive brunch confidante about Pace and his silence.", "status": "KEPT"},
+      {"promise": "Goodbye kisses lengthen while Vee calls the relationship friendship.", "status": "KEPT"},
+      {"promise": "Randi and Pace are secretly lovers who jointly chose Vee; her confidences circulate beyond her knowledge.", "status": "KEPT"},
+      {"promise": "Randi has stopped pretending the kisses are only for the plan.", "status": "UNKEPT", "reason": "Asserts a specific completed change in her self-deception rather than hinting at growing desire. The supplied arc establishes love recognized privately, not this particular reckoning about instrumental kisses."},
+      {"promise": "The game becomes real for all three and begins costing them.", "status": "KEPT"},
+      {"promise": "Vee wants the intimacy; wanting is not itself the problem.", "status": "KEPT"},
+      {"promise": "This is Book Two of four.", "status": "UNKEPT", "reason": "The current series comprises five books."},
+      {"promise": "The series offers warm, explicit polyamorous romance and consequences for its planners.", "status": "KEPT"}
+    ]
+  },
+  "ranking": ["C1", "C2"],
+  "notes": {
+    "C1": {
+      "strength": "The clearest configuration and strongest volume-specific focus. Returning the paragraph to Pace’s silence keeps him central while the kisses honestly flag female attraction. Warmth, agency and costs invite the primary readers without selling cruelty or a consummated triad.",
+      "weakness": "The opening foregrounds machinery before warmth. Weekly escalation is unsupported, and 'her confidences travel back to Pace’s bed' can make the women’s intimacy sound appropriated for the couple. The repeated cost cues and final aphorism overwork the tightening. Kissing is concrete, but the polyamory label still leaves some risk of expecting female-female sex.",
+      "revise": "Replace 'Randi’s goodbye kisses last longer each week' with wording tied to successive goodbyes rather than a weekly schedule.",
+      "unkept": ["Randi’s goodbye kisses last longer each week"]
+    },
+    "C2": {
+      "strength": "The opening immediately sells this volume’s emotional problem. Brunch supplies warmth, the physical progression is concrete, and Vee’s agency makes the appeal distinct from dark romance.",
+      "weakness": "Too much repeats the previous jacket, especially the permission formula and Randi’s listening pose; repetition substitutes for fresh characterization. The opening repeats its unnamed-relationship premise, delays the plan, and introduces Pace before identifying him. Randi’s completed psychological change is asserted too firmly. The four-book series count is obsolete. No supplied manuscript establishes a signature-line violation, but recycled jacket language is conspicuous.",
+      "revise": "Replace 'Randi has stopped pretending the kisses are only for the plan' with pressure-language about her growing investment that leaves her realization undisclosed.",
+      "unkept": [
+        "Randi has stopped pretending the kisses are only for the plan.",
+        "Book Two of four in With a Long Spoon."
+      ]
+    }
+  },
+  "lines": []
+}

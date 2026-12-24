@@ -1,0 +1,98 @@
+{
+  "ranking": ["C1", "C4", "C3", "C2", "C5"],
+  "notes": {
+    "C1": {
+      "promises": [
+        {"promise": "Vee is a college junior whose relationship with young mathematician Pace is exceptionally fulfilling but unnamed.", "check": "KEPT: the main plot's pleasure and naming conflict."},
+        {"promise": "Pace's attention makes Vee feel seen; she freely chooses their sexual exploration.", "check": "KEPT: established characterization and continuing relationship."},
+        {"promise": "Vee asks for a relationship name that Pace withholds.", "check": "KEPT: the main plot, without revealing its resolution."},
+        {"promise": "Vee confides her desire and confusion to her glamorous best friend Randi over brunch.", "check": "KEPT: the confiding strand."},
+        {"promise": "Randi welcomes intimate disclosures; their goodbye kisses lengthen while Vee calls it friendship.", "check": "KEPT: the women's delivered progression and Vee's denial."},
+        {"promise": "Randi and Pace are lovers who jointly chose Vee; her confidences reach beyond Randi without her knowledge.", "check": "KEPT: the openly established plan."},
+        {"promise": "The game becomes emotionally real for all three; Randi wants Vee beyond her intentions, and the planners begin paying a price.", "check": "KEPT: permitted pressure-language for the plan strand."},
+        {"promise": "Vee's willing desire does not remove the underlying problem.", "check": "KEPT: thematic pressure without disclosing the ending."},
+        {"promise": "This is the second of four books in a warm, explicit polyamorous romance about extraordinary happiness and its cost to its planners.", "check": "KEPT: authorized packaging and positioning; no completed triad promised here."}
+      ],
+      "strength": "Best balance of clarity, warmth, agency and emotional cost. Pace remains central, all three receive useful introductions, and the plan is unmistakable. The cost explicitly reaches the planners, which matters particularly to the poly-romance target.",
+      "weakness": "The opening repeats its naming proposition three times before the brunch material advances it. The women's paragraph closes on their relationship, giving that thread more payoff emphasis than the brief permits. Naming kisses helps calibrate expectations, but the shared explicit-polyamory tagline still leaves some risk of readers expecting sex between the women.",
+      "revise": "Replace the final repetition of the naming conflict in the opening paragraph with a concrete, non-spoiling indication of Vee's growing public claim on Pace.",
+      "unkept": []
+    },
+    "C4": {
+      "promises": [
+        {"promise": "College junior Vee finds profound fulfillment with young mathematician Pace, who sees and treasures her.", "check": "KEPT: the central relationship."},
+        {"promise": "Vee freely chooses further intimacy but cannot get Pace to name their relationship publicly.", "check": "KEPT: the main plot's setup and pressure."},
+        {"promise": "Vee brings her new desires and Pace's silence to brunch with glamorous best friend Randi.", "check": "KEPT: the confiding strand."},
+        {"promise": "Randi welcomes the details and helps Vee experience desire with pride rather than shame.", "check": "KEPT: Randi's elevating and listening role."},
+        {"promise": "Their goodbye kisses lengthen while Vee maintains the friendship interpretation.", "check": "KEPT: the women's actual progression."},
+        {"promise": "Randi and Pace are lovers who chose Vee together, and Vee's disclosures travel beyond her knowledge.", "check": "KEPT: the plan."},
+        {"promise": "Randi's wanting exceeds her intentions; the game becomes real for all three and starts costing them.", "check": "KEPT: allowed hints of the plan strand's turn."},
+        {"promise": "Vee's desire is willing, while the relationship carries an underlying problem.", "check": "KEPT: thematic pressure."},
+        {"promise": "Book Two of four offers warm, explicit polyamorous romance, exceptional happiness and costs to its planners.", "check": "KEPT: authorized positioning and packaging."}
+      ],
+      "strength": "Strongest food imagery and an appealing sense of Randi actively relieving Vee's shame. Public acknowledgment gives the naming conflict a concrete social stake. The configuration and consent remain clear.",
+      "weakness": "The opening is repetitive, and 'it has begun to cost' is conspicuously unfinished: the poly-romance reader needs the planners' exposure, not an unspecified bill. 'Hands Vee's appetite back' sounds more composed than observed. The women's thread again occupies its paragraph's closing beat.",
+      "revise": "Make the final plan sentence explicitly assign the emerging cost to Randi and Pace.",
+      "unkept": []
+    },
+    "C3": {
+      "promises": [
+        {"promise": "College junior Vee is deeply absorbed in young mathematician Pace and shares intimate details with glamorous best friend Randi.", "check": "KEPT: the central configuration and confiding strand."},
+        {"promise": "Pace treasures the body Vee has hidden, and further intimacy proceeds through her choices.", "check": "KEPT: established characterization and agency."},
+        {"promise": "Pace's silence about their relationship troubles Vee outside his home.", "check": "KEPT: the main plot."},
+        {"promise": "Brunch confessions help Vee experience her desires as welcome rather than shameful.", "check": "KEPT: Randi's role."},
+        {"promise": "Goodbye kisses lengthen while Vee calls the relationship friendship.", "check": "KEPT: the delivered women's thread."},
+        {"promise": "Randi and Pace are lovers who selected Vee together; her disclosures travel without her knowledge.", "check": "KEPT: the plan."},
+        {"promise": "Both planners want beyond their original intentions, and the game becomes real for all three.", "check": "KEPT: permitted emotional pressure, without naming either love realization."},
+        {"promise": "Warmth increasingly exposes emotional danger rather than guaranteeing safety.", "check": "KEPT as thematic pressure, though its register exaggerates the menace of this volume."},
+        {"promise": "Willing desire coexists with trouble in a warm, explicit polyamorous romance, Book Two of four, with costs to the planners.", "check": "KEPT: thematic and authorized series framing."}
+      ],
+      "strength": "The first substantive sentence introduces all three principals economically. It conveys shame, pleasure and emotional consequence with the fullest psychological texture of the field.",
+      "weakness": "'Losing herself' weakens the otherwise strong agency signal. 'Impossible to mistake for safety' makes the welcome sound dangerous in a way that could recruit the dark-romance reader, then the separate closing couplet adds another dark cue. 'Pace wants more than he can name' blurs refusal with incapacity.",
+      "revise": "Replace the safety warning with a concrete hint that maintaining the plan is becoming costly for its planners.",
+      "unkept": []
+    },
+    "C2": {
+      "promises": [
+        {"promise": "Vee finds unexpected fulfillment with young mathematician Pace through tenderness, pleasure and freedom to choose.", "check": "KEPT: the central relationship."},
+        {"promise": "Pace gives Vee intimacy but no answer about their relationship beyond his house.", "check": "KEPT: the naming conflict."},
+        {"promise": "Vee confides desire and hurt to glamorous best friend Randi over brunch.", "check": "KEPT: the confiding strand."},
+        {"promise": "Randi welcomes Vee's desires, making disclosure itself seductive.", "check": "KEPT: the volume's distinctive relational mechanism."},
+        {"promise": "Their goodbye kisses grow longer while Vee calls them friendship.", "check": "KEPT: the women's delivered progression."},
+        {"promise": "Randi and Pace chose Vee together, and her disclosures travel farther than she knows.", "check": "KEPT: the plan, although their existing lover relationship is omitted."},
+        {"promise": "The game becomes real for all three; Randi wants beyond the plan, while Pace cannot name his relationship.", "check": "KEPT in broad arc terms; 'cannot' is a questionable interpretation of his refusal."},
+        {"promise": "Willing desire carries trouble; this is Book Two of four of a warm, explicit polyamorous romance with costs to its planners.", "check": "KEPT: authorized thematic and series framing."}
+      ],
+      "strength": "The brunch paragraph most directly sells the volume's distinctive attraction: speaking desire aloud becomes intimacy. Its warmth and affirmative consent should appeal to both the romance graduate and the Fifty Shades refugee.",
+      "weakness": "Vee receives no identifying tag, and the copy never establishes that Randi and Pace are lovers. Those omissions weaken both cold-reader legibility and honesty about the configuration. The body assigns the explicit cost to Vee; accountability for the planners is largely delegated to the tagline.",
+      "revise": "Rewrite the plan sentence to state explicitly that Randi and Pace are lovers who chose Vee together and are beginning to pay for that choice.",
+      "unkept": []
+    },
+    "C5": {
+      "promises": [
+        {"promise": "College junior Vee experiences unprecedented desire and recognition from young mathematician Pace.", "check": "KEPT: the central relationship."},
+        {"promise": "Pace treasures Vee's previously hidden body, and she chooses each further step.", "check": "KEPT: characterization and agency."},
+        {"promise": "When asked for public acknowledgment, Pace directs Vee toward his actions instead of supplying a name.", "check": "KEPT as an event, but expressed through a close paraphrase of a protected signature line."},
+        {"promise": "Vee confides her desires and Pace's silence to glamorous best friend Randi, who welcomes her wanting.", "check": "KEPT: the confiding strand."},
+        {"promise": "Goodbye kisses lengthen while Vee calls it friendship.", "check": "KEPT: the women's actual progression."},
+        {"promise": "Randi and Pace are lovers who selected Vee together; her disclosures travel beyond her knowledge.", "check": "KEPT: the plan."},
+        {"promise": "Randi wants beyond her intentions; the game becomes real for all three and begins costing them.", "check": "KEPT: permitted pressure-language."},
+        {"promise": "Vee's willing desire does not eliminate the problem; Book Two of four offers warm, explicit polyamorous romance and costs to the planners.", "check": "KEPT: authorized thematic and series framing."}
+      ],
+      "strength": "Clear configuration, recognizable series voice, strong agency and a restrained account of the women's physical progression. The final plan sentence effectively joins growing feeling to growing cost.",
+      "weakness": "'He tells her to believe what he does, and says nothing more' closely paraphrases the supplied signature line from Believe Me. That is a direct tournament violation even though the event is delivered. The copy also loses the concrete brunch setting and repeats the naming premise.",
+      "revise": "Replace the paraphrase of Pace's signature response with fresh pressure-language about Vee wanting acknowledgment beyond his house.",
+      "unkept": []
+    }
+  },
+  "lines": [
+    {
+      "id": "C2",
+      "line": "Randi listens without flinching, making every desire feel worthy of being spoken."
+    },
+    {
+      "id": "C2",
+      "line": "The confiding becomes its own seduction."
+    }
+  ]
+}

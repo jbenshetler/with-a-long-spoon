@@ -1,0 +1,70 @@
+{
+  "promise_audit": {
+    "C1": [
+      {
+        "promise": "Vee is twenty-one, a college junior; Randi is her glamorous best friend; Pace is a young mathematician.",
+        "check": "KEPT: consistent with the supplied characterization."
+      },
+      {
+        "promise": "Vee does not know Randi and Pace are lovers who chose her together and are drawing her in.",
+        "check": "KEPT: the established plan and dramatic irony."
+      },
+      {
+        "promise": "Randi and Pace are the two people Vee trusts most.",
+        "check": "Supported by the central relationships, though the absolute ranking of her trust is not established in the supplied arc."
+      },
+      {
+        "promise": "Pace gives Vee intimacy and attentive, consensual pleasure while withholding a relationship name.",
+        "check": "KEPT: the main plot; her agency matches the brief."
+      },
+      {
+        "promise": "The absence of a public relationship name troubles Vee beyond their private encounters.",
+        "check": "KEPT: the jealousy, public claim and naming strand."
+      },
+      {
+        "promise": "Vee brings her concerns to brunch; Randi listens and receives her desire without shame.",
+        "check": "KEPT: confiding is the volume's central mechanism of seduction."
+      },
+      {
+        "promise": "Randi’s goodbye kisses last longer each week; Vee calls it friendship.",
+        "check": "PARTLY UNKEPT: lengthening kisses and Vee's friendship interpretation are delivered; a weekly progression is not established."
+      },
+      {
+        "promise": "Pace remains the centre of Vee's romantic concern.",
+        "check": "KEPT: the paragraph returns to his silence, correctly prioritizing the main plot."
+      },
+      {
+        "promise": "Vee's confidences reach Pace through Randi, including their intimate encounters.",
+        "check": "KEPT: supported by the plan strand and the supplied jacket-promise table."
+      },
+      {
+        "promise": "Randi's kisses acquire feelings beyond the original plan.",
+        "check": "KEPT: permissible pressure-language; it does not explicitly disclose her recognition of love."
+      },
+      {
+        "promise": "The game becomes real for all three and begins costing them.",
+        "check": "KEPT: expressly permitted pressure-language for this volume."
+      },
+      {
+        "promise": "Vee wanted every bit of what happened.",
+        "check": "Overbroad: accurate for her freely chosen intimacy, but potentially includes the deception and painful withholding she neither knows nor welcomes."
+      },
+      {
+        "promise": "This is the second of five books, offering warm, explicit polyamorous romance and costs borne by its planners.",
+        "check": "KEPT as current series positioning. Five follows the updated brief despite the previous jacket's obsolete four-book count."
+      }
+    ]
+  },
+  "ranking": ["C1"],
+  "notes": {
+    "C1": {
+      "strength": "The naming conflict gives the volume a clear engine, and returning each paragraph to Pace keeps the romantic centre legible. Brunch, listening and lengthening kisses convey warmth and female attraction without promising sex between the women or a threesome. The planners' costs are explicit.",
+      "weakness": "The opening sells the machinery before the warmth and spends the fold recapping Book One. Pace's relationship to Vee is missing at first mention. Repeated silence, plan and cost language reduces momentum. The closing maxim is less convincing than the previous jacket's and leaves the scope of Vee's consent dangerously broad. Weekly kisses add an unsupported schedule. No identifiable signature-line theft is established by the supplied material.",
+      "revise": "Replace the opening recap with Vee's present conflict over naming her relationship with Pace, introducing him immediately as her lover and retaining the shared plan in the next sentence.",
+      "unkept": [
+        "Randi’s goodbye kisses last longer each week"
+      ]
+    }
+  },
+  "lines": []
+}

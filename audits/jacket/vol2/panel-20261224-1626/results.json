@@ -1,0 +1,1691 @@
+[
+ {
+  "persona": "poly-romance",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 2.0,
+   "current": 1.0
+  },
+  "why": "Randi and Pace secretly choosing Vee together—and sharing her intimate confidences—sounds like cheating with extra steps, not a polycule I can trust. A tempts me more because Randi’s desire feels real, but I’m not starting book two of an unfinished four-book deception arc.",
+  "nearly_put_off": "The unnamed public relationship, secret existing couple, and Vee being the only person who doesn’t know the plan."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 1.0,
+   "current": 1.0
+  },
+  "why": "Randi and Pace secretly choosing Vee and sharing her intimate confidences reads like cheating with extra steps, not polyamory. The explicit F/F tension tempts me, but I don’t trust this couple not to close ranks around the woman they manipulated.",
+  "nearly_put_off": "The four-book commitment and starting at book two, but the deception is the actual dealbreaker."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "gpt-5.6-sol",
+  "rep": 2,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 1.0,
+   "current": 2.0
+  },
+  "why": "They’re secretly a couple who selected her together and pass along her intimate confidences, which is exactly the closed-ranks, cheating-with-extra-steps setup I won’t buy. B tempts me more because it promises increasing heat and keeps the reader informed, but Vee is still being deceived.",
+  "nearly_put_off": "The four-book commitment and the possibility that the F/F relationship exists mainly to serve the couple’s plan."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "gpt-5.6-sol",
+  "rep": 3,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "current": 2.0,
+   "opus": 1.0
+  },
+  "why": "The heat and Randi/Vee slow slide tempt me, especially in A, but Pace and Randi secretly choosing Vee and sharing her intimate confidences is cheating-with-extra-steps couple-hunting-a-third territory. Starting at book two of an unfinished four-book series makes that an even easier no.",
+  "nearly_put_off": "The deception, unequal setup, and unfinished series stopped me outright."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "gpt-5.6-sol",
+  "rep": 4,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "current": 1.0,
+   "opus": 1.0
+  },
+  "why": "Randi and Pace secretly choosing Vee together and passing around her intimate confessions is cheating with extra steps, not a poly romance I can trust. The explicit F/F awakening tempts me, but this setup sounds designed to make the eventual triad feel contaminated.",
+  "nearly_put_off": "It’s also book two of an unfinished four-book series, and I haven’t read book one."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "current": 2.0,
+   "opus": 2.0
+  },
+  "why": "Randi and Pace picked Vee together and have been passing along everything she tells them, so she's being used. That's the couple-looking-for-a-third setup I leave one star for, and it's secrecy with extra steps. I also can't tell if all three actually end up together, and it's only book two of four, so I'd wait for the series to finish.",
+  "nearly_put_off": "The hidden plan between Randi and Pace, and the blurb never promising that the three of them end up together. B at least says Randi's pull toward Vee is real and has outrun the plan, so it's the one I'd peek at first. A's 'what it has begun to cost' sounds like heartbreak."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "current": 1.0,
+   "opus": 1.0
+  },
+  "why": "Pace and Randi chose her together and are passing along everything she confides, which is cheating with extra steps. It's a couple using a third and closing ranks, and I'd leave one star. The blurb also never says everyone ends up together, and it's only book two of four, so I'd wait for the series to finish anyway.",
+  "nearly_put_off": "The hidden-lovers setup was the dealbreaker in both. The Randi and Vee friendship slowly turning into something more is the only thing that tempted me. B at least says Randi wants her more than the plan allows, but not enough to make me buy it."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "claude-sonnet-5-5",
+  "rep": 2,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 2.0,
+   "current": 2.0
+  },
+  "why": "A couple secretly picked her and Randi passes along everything Vee confides. That's cheating with extra steps, and it's the couple-closing-ranks setup that gets a one-star from me. The blurb also never says everyone ends up together, and Pace refusing to name what they are makes me expect a long stretch of angst.",
+  "nearly_put_off": "The deception. Vee doesn't know Randi and Pace are lovers, and nothing in either blurb promises she'll become an equal partner with her own bonds to both of them. The F/F pull and the explicit heat kept me reading, and A's line about Randi wanting her more than the plan allows is the only thing that tempted me."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "claude-sonnet-5-5",
+  "rep": 3,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 2.0,
+   "current": 2.0
+  },
+  "why": "Randi and Pace are secretly running a plan on Vee and passing along what she confides, which is cheating with extra steps. The F/F is also staged as a setup, and Vee is the only one kept in the dark. It's also book two of four, so I'd wait to see whether it ends with everyone together, and the blurbs never say.",
+  "nearly_put_off": "The deception. Pace and Randi chose her together and hide it from her, and the blurb never says Vee ends up with both. B also explains the setup more clearly, but that only makes the secrecy more obvious."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "claude-sonnet-5-5",
+  "rep": 4,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "current",
+  "buy_position": 0,
+  "likelihood": {
+   "current": 3.0,
+   "opus": 2.0
+  },
+  "why": "Both are the same setup, and it's a secret-keeping couple who chose a woman together. That's a yellow flag for me, and the reader-is-ahead-of-Vee framing reads as 'cheating with extra steps'. A at least promises more heat and gives the three-way real stakes, with Randi and Pace both bonded to her. B's 'Randi wants her more than she meant to' hints at the F/F bond, but A's 'warmer and more explicit' wording sells it better.",
+  "nearly_put_off": "The deception: Randi and Pace are lovers who planned this and pass along her confidences. That's secrecy between partners, and the blurb doesn't say whether the grovel is real or whether everyone ends up together. Four books, with this one at book two, also makes me wait for the series to finish."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "current": 2.0,
+   "opus": 2.0
+  },
+  "why": "Neither. They're the same setup: two lovers pick her together and keep it from her while she spills everything at brunch, and that's secrecy between partners with extra steps. A couple unicorn-hunting with a plan and no grovel promised is a hard no for me.",
+  "nearly_put_off": "The 'they chose her together' and 'the people who planned it' lines, plus it being Book Two of four with the first book unread."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 1.0,
+   "current": 1.0
+  },
+  "why": "I’m out: it’s book two of four and the whole hook is Pace and Randi secretly planning Vee together, which is exactly the secrecy-between-partners thing I can’t stand. I don’t want to spend a series waiting for the grovel after they’ve already run a game on her.",
+  "nearly_put_off": "The F/F heat and 'warm and explicit' tag almost got me, and A makes Randi’s feelings sound a little less clinical, but the hidden plan and unfinished series killed it."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 2,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 2.0,
+   "current": 3.0
+  },
+  "why": "Book two of an unfinished four with book one unread, and the entire hook is a couple running a plan on her while keeping their own relationship secret — that's exactly the couple-looking-for-a-third setup I don't trust, and neither blurb promises she ends up an equal or that the two men ever touch each other. I'd wait for the series to hit four and check reviews for M/M and 'everyone together' before spending a night on it; if I caved, I'd go B, since it's the one that actually tells me the F/F is real and how explicit it gets.",
+  "nearly_put_off": "The planned deception ('they chose her together,' 'the people who planned it') reads like cheating with extra steps, and the tag block says polyamorous but nothing about the whole polycule."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 3,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "current": 2.0,
+   "opus": 1.0
+  },
+  "why": "A pitches the heat better, but both hinge on a couple secretly choosing her together and not telling her, which is exactly the secrecy-between-partners thing that kills a book for me. It’s also book two of four, so I’d wait for the series to finish anyway.",
+  "nearly_put_off": "The hidden Randi/Pace plan and the unfinished four-book series."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 4,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 2.0,
+   "current": 3.0
+  },
+  "why": "Both are the same book and both are the couple-recruiting-a-third-with-a-script plot, which is my least favorite thing: Randi and Pace hiding their relationship from Vee is secrecy between partners, i.e. cheating with extra steps, and it's book two of four so I'd be reading the manipulation with the grovel two books away. B at least tells me it's warmer and more explicit and gives me a line of actual voice instead of 'glamorous best friend,' so if I caved it'd be B.",
+  "nearly_put_off": "Series isn't finished, I haven't read book one, and the blurb openly admits the whole thing is a plan the two of them cooked up behind her back — that's the exact pattern where they use her and close ranks."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "glm-5.3",
+  "rep": 0,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "opus",
+  "buy_position": 1,
+  "likelihood": {
+   "current": 3.0,
+   "opus": 4.0
+  },
+  "why": "Same book, but B actually tells me Randi wants her too, which is the F/F content I'm scanning for, and the Randi/Pace lovers detail means the men touch. Secrecy plot worries me, but 'the game has turned real for all three' reads like it gets confessed and costs them, not swept under the rug.",
+  "nearly_put_off": "The whole setup is Vee being lied to by two people she trusts — that's 'cheating with extra steps' if the grovel doesn't deliver, and book two of four means I'm waiting on the series finishing anyway."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "glm-5.3",
+  "rep": 1,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "opus",
+  "buy_position": 1,
+  "likelihood": {
+   "current": 3.0,
+   "opus": 3.0
+  },
+  "why": "The planned-deception setup with Randi and Pace as secret lovers is exactly my catnip — secrets, longing, and it's clearly building to a real polycule where the women want each other. I'd want book one in my cart too so I'm not walking in mid-scheme.",
+  "nearly_put_off": "The fact that Vee doesn't know she's being played and everything she confides gets passed to Pace — if that deception drags past this book without a grovel, it's a one-star setup."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "glm-5.3",
+  "rep": 2,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "current",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 3.0,
+   "current": 4.0
+  },
+  "why": "They're clearly the same book, but B gives me more: the Randi dynamic actually reads like a real F/F thread, not two women being roommates, and it tells me up front who's involved with whom. That said, the whole 'they chose her together and she doesn't know' setup is basically deception, so the grovel better be epic.",
+  "nearly_put_off": "A couple grooming a third without her knowledge is my one-star trigger — the blurb is riding a hard line and only gets the benefit of the doubt because it admits the game 'turns real' and costs them."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "glm-5.3",
+  "rep": 3,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "current",
+  "buy_position": 0,
+  "likelihood": {
+   "current": 4.0,
+   "opus": 3.0
+  },
+  "why": "A gives me more of what I'm shopping for — the F/F heat with Randi is actually on the page instead of implied, and the brunch confession scenes sound like they'll pay off. B reads vaguer and younger, and vaguer means I'm guessing who ends up with whom.",
+  "nearly_put_off": "The whole 'they secretly orchestrated her and are passing her confidences around behind her back' setup is a big secrecy flag — I'd only trust it because the blurb says the game turns real and it's a fixed four-book series, but if the grovel doesn't come, one star."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "glm-5.3",
+  "rep": 4,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "opus",
+  "buy_position": 1,
+  "likelihood": {
+   "current": 4.0,
+   "opus": 4.0
+  },
+  "why": "Same book, but B tells me the shape of the polycule faster — Randi and Pace are already lovers and Randi's wanting her 'more than the plan allows' means the F/F is real, not staged. The 'best year of a woman's life and what it cost the people who planned it' hook has teeth.",
+  "nearly_put_off": "The whole premise is a couple secretly orchestrating a third and Vee not knowing she's being discussed — that's my 'cheating with extra steps' alarm, and I'd need the reveal and grovel to land hard."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "kimi-k3.1-pro",
+  "rep": 0,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 1.0,
+   "current": 1.0
+  },
+  "why": "The Vee/Randi kisses and explicit poly tag are absolutely my bait, but Randi and Pace secretly choosing her together and sharing her confidences is cheating with extra steps. I'd need reassurance that the deception gets exposed fast and the grovel is enormous—and I'd probably wait for all four books anyway.",
+  "nearly_put_off": "The secret-lovers setup and deliberate manipulation of Vee; both versions put that front and center."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "kimi-k3.1-pro",
+  "rep": 1,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "current",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 3.0,
+   "current": 4.0
+  },
+  "why": "B makes Vee and Randi’s attraction feel like its own urgent relationship—the intimate brunch confidences and lingering kisses do more for me than A’s quicker summary. ‘Warmer and more explicit’ plus the promise of escalating heat also tells me there’s an actual on-page payoff.",
+  "nearly_put_off": "Randi and Pace choosing Vee together and passing around her confidences is secret couple-conspiracy territory; if the deception drags on or they close ranks instead of making her an equal, I’m out. Being book two of four also makes me wish the series were already complete."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "kimi-k3.1-pro",
+  "rep": 2,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "current",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 3.0,
+   "current": 4.0
+  },
+  "why": "B’s brunch intimacy, the “hungry out loud” line, and those lengthening goodbye kisses give Vee and Randi a charge of their own, and it promises steadily escalating heat rather than vague “steamy” language.",
+  "nearly_put_off": "Randi and Pace choosing her together and sharing her confidences behind her back is secrecy-with-extra-steps territory; I’d need a reckoning, serious grovel, and Vee becoming a real equal rather than their toy."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "kimi-k3.1-pro",
+  "rep": 3,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 1.0,
+   "current": 2.0
+  },
+  "why": "Randi’s increasingly long goodbye kisses and B’s warmer, more explicit voice are exactly my catnip, but Randi and Pace secretly choosing Vee together and sharing her confidences is cheating with extra steps. “What it cost the people who planned it” also makes me suspect the deceived third won’t get the equality or grovel I’d need.",
+  "nearly_put_off": "B nearly tempted me on the F/F tension alone; the manipulative secrecy didn’t just nearly put me off, it killed the sale."
+ },
+ {
+  "persona": "poly-romance",
+  "model": "kimi-k3.1-pro",
+  "rep": 4,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 1.0,
+   "current": 1.0
+  },
+  "why": "An established couple secretly choosing her together and passing along her intimate confidences is exactly the used-third, secrecy-as-polyamory setup I avoid. “Warm and explicit” sounds good, but not good enough to jump into book two of four for that.",
+  "nearly_put_off": "The confession-sharing and coordinated deception—though starting mid-series with the series unfinished didn’t help either."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "current",
+  "buy_position": 0,
+  "likelihood": {
+   "current": 4.0,
+   "opus": 3.0
+  },
+  "why": "A feels more sensual and assured; the brunch confessions, lengthening kisses, and secret arrangement promise sex that actually changes the relationships. It also avoids B's immediate reminder that Vee is a college junior, which makes the setup feel younger than I want.",
+  "nearly_put_off": "Starting with book two, plus the possibility that the secret sharing and coordinated seduction will read as coercive rather than knowingly messy."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "current",
+  "buy_position": 0,
+  "likelihood": {
+   "current": 4.0,
+   "opus": 3.0
+  },
+  "why": "A has the sharper, more seductive voice, and Vee’s growing hunger—especially with Randi—feels like it will actually matter rather than decorate the plot. I’d sample it despite starting mid-series because the emotional mess sounds deliberate and the heat is promised plainly.",
+  "nearly_put_off": "Pace and Randi secretly choosing Vee and sharing her confidences edges dangerously close to coercion dressed up as sexy."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "gpt-5.6-sol",
+  "rep": 2,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "current",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 4.0,
+   "current": 5.0
+  },
+  "why": "B makes the wanting feel specific—the brunch confession, the longer goodbye kisses, that line about being hungry out loud—and I absolutely want to watch Vee’s attraction to Randi become impossible to misname. It also promises actual heat with emotional consequences, which is basically my weakness.",
+  "nearly_put_off": "Starting with book two, plus the secret lovers secretly choosing Vee could turn coercive fast if the book isn’t sharply aware of the betrayal."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "gpt-5.6-sol",
+  "rep": 3,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "current",
+  "buy_position": 0,
+  "likelihood": {
+   "current": 4.0,
+   "opus": 3.0
+  },
+  "why": "A feels more adult and emotionally precise, and the charged friendship with Randi is absolutely what would get my sample click. The secrecy is deliciously messy, but only if the book understands that choosing Vee together without her knowledge is a serious betrayal.",
+  "nearly_put_off": "Starting with book two, plus the consent problem lurking inside the secret plan."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "gpt-5.6-sol",
+  "rep": 4,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "current",
+  "buy_position": 0,
+  "likelihood": {
+   "current": 4.0,
+   "opus": 3.0
+  },
+  "why": "A feels more assured and sensuous, especially the charged friendship with Randi, and it explicitly promises that the heat arrives and matters. I’d sample it despite missing book one because the secret arrangement sounds genuinely messy rather than like another trope pileup.",
+  "nearly_put_off": "The deception has a questionable-consent edge, and starting with book two makes me hesitate."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "opus",
+  "buy_position": 1,
+  "likelihood": {
+   "current": 3.0,
+   "opus": 4.0
+  },
+  "why": "Both are the same hook, but B is tighter and tells me what I actually want to know: Randi wants her more than the plan allows, so the girl-on-girl thread is real and not decorative, and the game is going wrong for everyone. A's \"a step ahead of Vee\" dramatic-irony pitch is good, but it's wordier and reads like marketing.",
+  "nearly_put_off": "Book two of four, so I'd be dropped into the middle of a plan I haven't seen. The \"college junior\" detail and the secret-sharing setup could tip into a manipulation plot, though the voice seems to know what it's doing."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "current",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 3.0,
+   "current": 4.0
+  },
+  "why": "The setup is the same, but B gives me more voice and the dramatic irony: a courtly mathematician, the \"you're just finally hungry out loud\" line, and the promise of feeling the heat build while I'm a step ahead of her. I'd sample it for the brunch scene, then skip ahead to see whether the Randi kiss payoff is real.",
+  "nearly_put_off": "Book two of four, and the \"best year of her life... what it cost\" framing hints at a messy ending. The secret-plan setup could also turn into a manipulation story that isn't handled well. A is blunter and has a bit more of the woman-woman pull, but it reads flatter."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "claude-sonnet-5-5",
+  "rep": 2,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "current",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 3.0,
+   "current": 4.0
+  },
+  "why": "Same premise, but B gives me the dramatic irony, the reader a step ahead of Vee feeling the heat rise, plus the \"you're just finally hungry out loud\" line, which I'd reread. The Randi and Vee brunch tension is the part that interests me, and B sells it harder.",
+  "nearly_put_off": "Book two of four, and the 'best year of her life and what it cost' framing hints at a sad or messy ending. 'Courtly and exact' mathematician is also a bit much, but I'd still click the sample."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "claude-sonnet-5-5",
+  "rep": 3,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "current",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 3.0,
+   "current": 4.0
+  },
+  "why": "The dramatic irony hook (Randi and Pace secretly planning her, Vee oblivious) plus the brunch confession scenes and those kisses lingering longer is exactly my catnip, and B's 'you're just finally hungry out loud' line sold me. B also promises I'm a step ahead of Vee and feel the heat build, which is what I want from a middle book.",
+  "nearly_put_off": "Book two of four and I haven't read book one. The 'best year of a woman's life and what it cost' framing hints at a sad ending, and I want my payoff. A's 'the game has turned real... it has begun to cost' is a little blunter and less seductive, so it loses to B."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "claude-sonnet-5-5",
+  "rep": 4,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "current",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 3.0,
+   "current": 4.0
+  },
+  "why": "Dramatic irony with the reader a step ahead of Vee, a courtly mathematician and a best friend who wants her more than planned: that's the forced-closeness, slow-heat setup I can't resist. B has sharper voice, with the 'finally hungry out loud' line, and it promises the heat outright. A reads more like a summary.",
+  "nearly_put_off": "It's book two of four and I haven't read book one. The 'chose her together' manipulation could turn into coercion played as sexy. B's line about 'a step ahead of Vee' reads a little like a marketing pitch."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "opus",
+  "buy_position": 0,
+  "likelihood": {
+   "opus": 4.0,
+   "current": 3.0
+  },
+  "why": "A has the cleaner, sharper charge—Randi wanting her more than the plan allows—and the female desire feels central rather than decorative. B promises more heat, but the blurb reads more like ad copy and is basically the same premise.",
+  "nearly_put_off": "Book two of four and the college-junior setup almost made me scroll past, but the poly triangle and the 'what it cost the people who planned it' hook are distinctive enough to sample."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "current",
+  "buy_position": 0,
+  "likelihood": {
+   "current": 4.0,
+   "opus": 2.0
+  },
+  "why": "A is the one that actually promises the heat and the messy three-way tension I'd click for—explicit, charged, and I'm already a step ahead of Vee, which is exactly the kind of dread I like. B reads like the same book with the spice line sanded off and 'college junior' making it feel younger and less like the adult mess I want.",
+  "nearly_put_off": "It's book two in a four-book series and the whole setup is a triad keeping Vee in the dark, which could tip from deliciously questionable into coercion; I'd sample before committing."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 2,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "current",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 3.0,
+   "current": 4.0
+  },
+  "why": "B has the sharper voice and actually promises the heat and the dread—reader a step ahead, Randi handing Vee’s hunger back as a gift—instead of just describing the setup. The Vee/Randi pull is what I’d keep reading for, and it doesn’t sound decorative.",
+  "nearly_put_off": "It’s book two, and the Randi/Pace secret could tip from hot tension into Vee being managed without real consent; 'book two of four' also makes me worry about a long wait."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 3,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "current",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 3.0,
+   "current": 4.0
+  },
+  "why": "B has the sharper voice and actually promises the heat I want, plus the reader-a-step-ahead tension makes the secret feel charged instead of just messy. A is the same premise but reads more like a synopsis, and the phrasing is flatter.",
+  "nearly_put_off": "It's book two of four and I haven't read book one, and the hidden-lovers plan could turn into manufactured drama—but the tension and the explicit promise are enough to make me click sample."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 4,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "current",
+  "buy_position": 0,
+  "likelihood": {
+   "current": 4.0,
+   "opus": 3.0
+  },
+  "why": "Same book, two blurbs, and A's is the sharper, more confident pitch — the dramatic irony of being a step ahead of Vee while she keeps calling it friendship is exactly the tension I want, and 'warm and explicit' promises the payoff. B is clearly the rawer version and the prose is doing less work.",
+  "nearly_put_off": "Book Two of four in an unfinished series, so I'm joining mid-stream and might land on a cliffhanger; and 'warm' had me worried it's gentle when I want it to actually burn."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "glm-5.3",
+  "rep": 0,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "opus",
+  "buy_position": 1,
+  "likelihood": {
+   "current": 3.0,
+   "opus": 4.0
+  },
+  "why": "The premise is genuinely intriguing—dramatic irony where the reader knows about the Randi–Pace setup, and B gives me the stakes ('more than the plan allows') instead of just vibes. Also the Randi thing reads real, not decorative, which is the only way I'm interested.",
+  "nearly_put_off": "The whole 'they chose her together and she doesn't know' thing is a hair's width from voyeurism-without-consent dressed up as a kink, so it would live or die on whether the book knows that's a problem; also I'd be starting on book two of four, which I'd normally hate, but the blurb makes it feel like it stands alone."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "glm-5.3",
+  "rep": 1,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "current",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 3.0,
+   "current": 4.0
+  },
+  "why": "The Randi tension is exactly my catnip—the heroine confiding in the woman who's secretly sleeping with them both is delicious dramatic irony, and B's version actually tells me the heat is turned up. It's book two of a series I haven't started, which is the only thing holding me back from one-clicking.",
+  "nearly_put_off": "It's the second book in a four-book series I haven't read—I'd be lost, and the 'planned her' angle could tip into manipulation that isn't actually hot if the book doesn't know what it's doing."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "glm-5.3",
+  "rep": 2,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "current",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 3.0,
+   "current": 4.0
+  },
+  "why": "Same damn book, but B tells me the title and promises the heat level up front, and 'you're just finally hungry out loud' is a line I'd reread. The Randi thread is doing something for me I'm not examining too closely.",
+  "nearly_put_off": "It's book two of four and I haven't read book one, plus the whole 'they chose her together' scheme flirts with the kind of manipulation I usually DNF. But the blurb knowing it's a game and letting me in on it is what sells it."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "glm-5.3",
+  "rep": 3,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "current",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 3.0,
+   "current": 4.0
+  },
+  "why": "It's basically the same blurb twice, but B tells me the heat level and promises I'll be a step ahead of the heroine, and that slow dramatic-irony tension is exactly what gets me. The Randi thread—wanting her more than the plan allows—is the part that has me actually curious.",
+  "nearly_put_off": "It's book two of four in a series I haven't started, and 'what it cost the people who planned it' makes me nervous this ends messy or cliffhangered. The deception premise also skirts my 'coercion dressed as sexy' line, so I'd be checking reviews for how the reveal lands."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "glm-5.3",
+  "rep": 4,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "current",
+  "buy_position": 0,
+  "likelihood": {
+   "current": 4.0,
+   "opus": 3.0
+  },
+  "why": "The premise is deliciously messy—her confiding everything to the very woman who's secretly orchestrating it—and the blurb promises actual explicit heat without pretending to be tasteful. A reads slightly sharper and tells me the spice level up front, which is the review detail I'd be hunting for anyway.",
+  "nearly_put_off": "It's book two of four and I haven't read book one, plus the whole 'they chose her together and lied about it' setup skirts the coercion line—I'd want to be sure Vee's wanting stays in the driver's seat, not the plan."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "kimi-k3.1-pro",
+  "rep": 0,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "current",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 3.0,
+   "current": 4.0
+  },
+  "why": "B has the sharper voice and makes the dramatic irony feel like an actual engine, while Randi and those lingering goodbye kisses interest me more than Pace does. It promises escalating heat, emotional mess, and a real cost—not just four hundred pages of Vee being oblivious.",
+  "nearly_put_off": "Vee being the only one kept in the dark could easily curdle into manipulation dressed up as sexual liberation, and I’d normally hesitate to start with book two."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "kimi-k3.1-pro",
+  "rep": 1,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "current",
+  "buy_position": 0,
+  "likelihood": {
+   "current": 4.0,
+   "opus": 3.0
+  },
+  "why": "A makes the brunch confessions and Vee/Randi tension feel like an actual escalating scene, not just a premise, and being a step ahead of Vee promises exactly the wanting-and-dread slow burn I’ll inhale. It sounds explicit, emotionally messy, and like it knows its deception is part of the cost.",
+  "nearly_put_off": "The engineered seduction could curdle into coercion dressed up as heat, and starting with book two is annoying."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "kimi-k3.1-pro",
+  "rep": 2,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "current",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 4.0,
+   "current": 5.0
+  },
+  "why": "B has the sharper, more intimate voice, and Randi slowly turning brunch confidences and goodbye kisses into something else is exactly the kind of charged, woman-on-woman tension I'd pretend wasn't the reason I clicked buy. I also like knowing the deception upfront so I can anticipate the fallout instead of enduring a stupid third-act reveal.",
+  "nearly_put_off": "Randi and Pace choosing Vee together could easily become coercion dressed up as empowerment, and starting at book two is a gamble."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "kimi-k3.1-pro",
+  "rep": 3,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "current",
+  "buy_position": 0,
+  "likelihood": {
+   "current": 5.0,
+   "opus": 2.0
+  },
+  "why": "A sounds warmer, filthier, and more self-aware about the betrayal underneath the fantasy, with the charged brunch friendship giving me something genuinely distinctive. B feels like the thinner college-age version of the same pitch, so I'd take the one that promises more heat and consequences.",
+  "nearly_put_off": "Starting at Book Two, and Randi and Pace secretly choosing Vee together could easily become coercion dressed up as sexy rather than a cost the book actually handles."
+ },
+ {
+  "persona": "rom-grad-bicurious",
+  "model": "kimi-k3.1-pro",
+  "rep": 4,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "current",
+  "buy_position": 0,
+  "likelihood": {
+   "current": 5.0,
+   "opus": 3.0
+  },
+  "why": "A has the sharper, more assured voice, and Vee confiding in Randi while I know exactly where those confidences go is a genuinely nasty little tension engine. The F/F pull, dramatic irony, and promise of more explicit payoff make me willing to start at book two.",
+  "nearly_put_off": "Two people engineering her seduction and mining her private disclosures could easily become coercion dressed up as liberation; I’m buying on the faith that the book knows that betrayal has to cost them."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "opus",
+  "buy_position": 0,
+  "likelihood": {
+   "opus": 4.0,
+   "current": 3.0
+  },
+  "why": "A gets me with the hidden body becoming treasured, the appetite, and the dangerous tenderness of being chosen by two people before she understands the shape of it. It feels intense and morally messy without selling cruelty as heat.",
+  "nearly_put_off": "Starting with book two, and the fact that Pace and Randi share Vee’s confidences without her knowledge."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "current",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 4.0,
+   "current": 5.0
+  },
+  "why": "B gives me the same charged setup but makes the wanting feel more immediate: her hidden body treasured, her hunger spoken aloud, and three people getting caught in a game that turned real. I want to be one step ahead of Vee and feel the cost closing in.",
+  "nearly_put_off": "The secret-sharing arrangement comes perilously close to making her consent meaningless, and starting with book two gives me pause."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gpt-5.6-sol",
+  "rep": 2,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "current",
+  "buy_position": 0,
+  "likelihood": {
+   "current": 5.0,
+   "opus": 4.0
+  },
+  "why": "A makes me feel Vee’s awakening—the hidden body treasured, the hunger spoken aloud—and the secret arrangement promises an emotional cost instead of cruelty masquerading as heat. I want to know what happens when being extraordinarily wanted collides with the fact that she was chosen without knowing it.",
+  "nearly_put_off": "Starting with book two, and the possibility that Pace and Randi’s deception will make Vee’s desire feel manipulated rather than truly hers."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gpt-5.6-sol",
+  "rep": 3,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "current",
+  "buy_position": 0,
+  "likelihood": {
+   "current": 5.0,
+   "opus": 4.0
+  },
+  "why": "A makes me feel Vee’s awakening—the hidden body treasured, the hunger growing, the friendship turning charged—rather than merely explaining the setup. I want to know how something this intoxicating survives the betrayal underneath it.",
+  "nearly_put_off": "They secretly chose her together and pass along her intimate confidences; that could become an unforgivable violation if the book treats it too lightly."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "gpt-5.6-sol",
+  "rep": 4,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "current",
+  "buy_position": 0,
+  "likelihood": {
+   "current": 4.0,
+   "opus": 3.0
+  },
+  "why": "A gives me more of the pull I want: her hidden body treasured, her hunger growing, and those friendship kisses turning into something she cannot name. The deception has teeth, but the promise that her wanting is genuinely hers—and that the scheme costs all three of them—makes me want to risk it.",
+  "nearly_put_off": "Randi passing Vee’s intimate confidences to Pace; that could turn the whole setup from deliciously gray into a betrayal I can’t forgive."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "current",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 3.0,
+   "current": 4.0
+  },
+  "why": "An ordinary woman whose body she's always hidden becomes treasured by a courtly, exact man, and the best friend's kisses are getting longer. That's the pull I read for, and the secret game running underneath is gray in a way I'll follow. B's \"courtly and exact\" and the \"you're just finally hungry out loud\" line give me more voice and heat than A's leaner copy.",
+  "nearly_put_off": "The reader-a-step-ahead line in B and the \"chose her together\" setup hint that she's being managed. If her desire stops being her own, or the book treats her as a pawn to admire, I'm out. It's also book two of four, so I'd be jumping in late."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "opus",
+  "buy_position": 0,
+  "likelihood": {
+   "opus": 4.0,
+   "current": 3.0
+  },
+  "why": "A hooks me fast: an ordinary woman starving for something, a man who sees her, a body she's hidden becoming treasured, and a secret that the best friend and lover are running together. That's the gray steering I'll follow. B has nearly the same pull, but its closing pitch about the reader being 'a step ahead of Vee' reads like marketing.",
+  "nearly_put_off": "It's book two of four and I haven't read book one. The polyamory and the friend's hidden game could turn into manipulation for its own sake, but Randi 'wanting her more than she meant to' keeps me interested."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "claude-sonnet-5-5",
+  "rep": 2,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "current",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 3.0,
+   "current": 4.0
+  },
+  "why": "The hook is the draw: an ordinary woman who hides her body, seen and treasured by a man who wants all of her, with a secret game under it. B has more atmosphere ('courtly and exact', 'you're just finally hungry out loud') and promises dramatic irony, with me a step ahead of her.",
+  "nearly_put_off": "The polyamory and the best-friend betrayal, plus B's line about the reader feeling 'every degree of the heat come up', which sounds a bit like marketing. The secret planning also makes me wonder if she's being manipulated, but the stakes for all three keep me interested."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "claude-sonnet-5-5",
+  "rep": 3,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "opus",
+  "buy_position": 1,
+  "likelihood": {
+   "current": 3.0,
+   "opus": 4.0
+  },
+  "why": "B gives me the hook I'm after: an ordinary college junior whose hidden body is treasured, a man who sees her, and a glamorous best friend whose want has outrun the plan. The plot is tighter, and 'Randi wants her more than she meant to' puts the obsession in the blurb. A is warmer in tone, but it reads more like a pamphlet and it tells me the reader stays a step ahead of Vee.",
+  "nearly_put_off": "The secret scheme means Vee is being manipulated and has no idea. I'm wary of whether her desire stays her own, but the 'every step is hers' line and the feeling in the copy kept me in."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "claude-sonnet-5-5",
+  "rep": 4,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "current",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 3.0,
+   "current": 4.0
+  },
+  "why": "A college junior with a hidden body, a mathematician who treasures it, and a best friend who hands her appetite back to her as a gift all pull me in. The hook is that I'm a step ahead of her while the heat builds. B's \"courtly and exact\" Pace and the quoted line \"you're just finally hungry out loud\" give it more voice and pull.",
+  "nearly_put_off": "It's polyamorous, and the secret planning between Randi and Pace is manipulation. I'd need her desire to stay her own. B's line about a reader \"feeling every degree of the heat come up\" is a little like a pamphlet, but it didn't stop me."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "opus",
+  "buy_position": 0,
+  "likelihood": {
+   "opus": 4.0,
+   "current": 3.0
+  },
+  "why": "A gets me in Vee's mouth instead of selling me the book — the hunger she can't name, Randi handing it back to her as something to be proud of, and then 'the game has turned real for all three' means the wanting costs somebody something. That's the current I'm chasing: transgression with feeling still in it. B is the same story written at me instead of to me, and 'the reader, a step ahead of Vee' is the opposite of what I want — I want to be behind her eyes, not ahead of her.",
+  "nearly_put_off": "It's book two of four and the whole draw is the heroine being kept in the dark — 'keeps talking' is a promise I'd need to trust, because watching a woman be made a fool of while the two of them trade her like a secret is exactly the story I drop. If Pace and Randi's want is real and it costs them, I'm in. If Vee gets to stay hungry and hers, I'm very in."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "current",
+  "buy_position": 0,
+  "likelihood": {
+   "current": 4.0,
+   "opus": 3.0
+  },
+  "why": "A promises the exact pull I want: an ordinary woman being wanted hard by two people, her hunger handed back to her as a gift, secrets with real cost, and heat that's explicitly warmer and more explicit. The 'greed' and 'hungry out loud' language makes her desire feel like hers, not just something done to her.",
+  "nearly_put_off": "The fact that Pace and Randi chose her together and are steering her could tip into coercion if the book winks at it, and starting on book two always makes me wonder if I'm missing the buildup."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 2,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "current",
+  "buy_position": 0,
+  "likelihood": {
+   "current": 4.0,
+   "opus": 3.0
+  },
+  "why": "A is the fuller, warmer version and it keeps the heat tied to Vee’s own hunger, while the hidden arrangement gives me the secrets-and-steering pull I want without making her desire feel borrowed. B has the same hook, but it reads blunter and a little more like a pitch than a book I’d sink into.",
+  "nearly_put_off": "The planned three-way and Vee’s confidences traveling farther than she knows could tip into coercion if the book doesn’t keep her wanting genuinely hers, but A’s “every step further is hers” and “wanting was never the problem” just barely sold me."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 3,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "opus",
+  "buy_position": 0,
+  "likelihood": {
+   "opus": 4.0,
+   "current": 3.0
+  },
+  "why": "A keeps the charge on Vee's wanting and the secret setup without stepping outside the story to sell itself. The held-back word, the brunch confessions, and the kisses lasting longer each time give me exactly that humming undercurrent I read for.",
+  "nearly_put_off": "The 'chosen her together' setup could go cold or cruel if the cost turns into punishment rather than heat, and B's line about being 'a step ahead of Vee' read like marketing copy and cooled it."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 4,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "current",
+  "buy_position": 0,
+  "likelihood": {
+   "current": 5.0,
+   "opus": 4.0
+  },
+  "why": "A gives me the pull I'm after: an ordinary woman made hungry out loud, a man who sees her, and a secret setup where the heat keeps costing all three. The dramatic irony that I'm a step ahead of Vee makes the wanting hum instead of feeling like a plot trick.",
+  "nearly_put_off": "The premeditated three-way setup and 'what it cost the people who planned it' almost reads like the deception is the point, but her every step being hers and wanting never being the problem keeps me in."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "glm-5.3",
+  "rep": 0,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "current",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 4.0,
+   "current": 4.0
+  },
+  "why": "Same book, but B's copy has more of the pull: the brunch detail, the goodbye kisses, the reader knowing what Vee doesn't. An ordinary girl chosen and wanted, with obsession underneath and a cost coming—that's exactly the pull I'm hunting for.",
+  "nearly_put_off": "It's book two of four and I haven't read book one, so I'm committing to a series blind and would probably one-click book one first."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "glm-5.3",
+  "rep": 1,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "current",
+  "buy_position": 0,
+  "likelihood": {
+   "current": 4.0,
+   "opus": 3.0
+  },
+  "why": "The secrecy and the manipulation under the heat is exactly the pull — she's ordinary and suddenly wanted by two people who planned it, and I want to watch it turn real. A gives me more of the warmth and the wanting underneath the game.",
+  "nearly_put_off": "The fact that her confidences travel without her knowing — if the cruelty of the deception outweighs the heat, I'll bail fast."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "glm-5.3",
+  "rep": 2,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "current",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 4.0,
+   "current": 4.0
+  },
+  "why": "Same book either way, but B's copy moves me more—'hands Vee's greed back to her as a gift' and 'hungry out loud' is exactly the taken-hand-past-what-she-thought-she'd-do pull I'm hunting for, with the manipulation humming underneath. He treasures her body and every step further is hers: the heat is hers, that's the whole trick.",
+  "nearly_put_off": "The Randi-of-it-all: a friend gathering her secrets for a plan she doesn't know about edges toward the cruelty-as-courtship thing I left the genre over—but here the copy insists her wanting was always real and hers, so I'm trusting that tension instead of running."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "glm-5.3",
+  "rep": 3,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "opus",
+  "buy_position": 1,
+  "likelihood": {
+   "current": 3.0,
+   "opus": 3.0
+  },
+  "why": "The pull is real—ordinary, hungry girl seen and treasured, obsession humming under everything—but it's book two of four and they're near-identical; B's line about Randi wanting her 'more than the plan allows' gives the transgression a sharper edge.",
+  "nearly_put_off": "The deception at the heart of it—her confidences traveling without her knowing—brushes the coercion I fled the genre for, and I'd need the book to prove her wanting stays hers."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "glm-5.3",
+  "rep": 4,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "current",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 4.0,
+   "current": 5.0
+  },
+  "why": "This has everything I chase: an overlooked girl seen as extraordinary, heat that's hers and hers alone, and obsession running underneath the whole thing. The Randi twist gives it teeth—the wanting got real and it's costing them, which means the transgression has feeling in it.",
+  "nearly_put_off": "They planned her, and that's a hair away from the manipulation I've learned to run from—but she wanted every bit of it, and the copy keeps her hunger hers, so I'm trusting it."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "kimi-k3.1-pro",
+  "rep": 0,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "current",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 3.0,
+   "current": 5.0
+  },
+  "why": "B gives me the same charged setup but with more texture: Pace’s courtly precision, Randi’s intimate questions, and those lingering kisses make the pull feel immediate. I want to be a step ahead of Vee while the heat and the cost keep rising.",
+  "nearly_put_off": "Randi and Pace choosing her together without her knowing could tip into manipulative games, but her desire and agency are clear enough that I’d trust it."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "kimi-k3.1-pro",
+  "rep": 1,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "current",
+  "buy_position": 0,
+  "likelihood": {
+   "current": 4.0,
+   "opus": 3.0
+  },
+  "why": "A has the stronger pulse: the hidden body being treasured, the shameless brunch confidences, and those lingering goodbye kisses make the wanting feel specific, while Vee being a step behind me promises exquisite tension. It sounds warm, explicit, and emotionally costly rather than merely transgressive.",
+  "nearly_put_off": "Vee being chosen together and privately discussed behind her back; if her desire turns out to be engineered rather than truly hers, or the betrayal is waved away, I'm out."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "kimi-k3.1-pro",
+  "rep": 2,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "current",
+  "buy_position": 1,
+  "likelihood": {
+   "opus": 4.0,
+   "current": 5.0
+  },
+  "why": "B has the stronger pull: the brunch scene and “finally hungry out loud” make Vee’s wanting vivid, while knowing more than she does gives the whole setup an intimate, dangerous charge.",
+  "nearly_put_off": "Randi and Pace choosing her together could tip from seductive secrecy into exploitation, and starting at book two gave me pause."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "kimi-k3.1-pro",
+  "rep": 3,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "current",
+  "buy_position": 0,
+  "likelihood": {
+   "current": 5.0,
+   "opus": 4.0
+  },
+  "why": "A has the richer pull: Vee being seen and wanted, the dangerously intimate brunch confidences, and all three people getting in deeper than the plan allowed. I want the heat, but I especially want to watch the wanting turn real and start costing them.",
+  "nearly_put_off": "Pace and Randi choosing her together and passing along her intimate confidences could tip from thrilling secrecy into a betrayal I can't forgive."
+ },
+ {
+  "persona": "fsog-refugee",
+  "model": "kimi-k3.1-pro",
+  "rep": 4,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "current",
+  "buy_position": 0,
+  "likelihood": {
+   "current": 4.0,
+   "opus": 3.0
+  },
+  "why": "A gives me the ache as well as the heat: Vee being seen, her hunger handed back to her as a gift, and three people getting in deeper than their plan can hold. B has the same setup, but it reads flatter and more like a summary.",
+  "nearly_put_off": "Randi and Pace choosing Vee together and sharing her confidences could curdle from thrilling secrecy into manipulation."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "gpt-5.6-sol",
+  "rep": 0,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "current": 1.0,
+   "opus": 2.0
+  },
+  "why": "Polyamory and sharing kill the exclusive fixation I read romance for, and I’m not starting with book two of four. B is sharper and gets to the deception faster, but this sounds warm, complicated, and emotionally messy—not dangerous or possessive enough to override the dealbreakers.",
+  "nearly_put_off": "The planned seduction and secret-sharing briefly tempted me, but the ménage setup stopped me cold."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "gpt-5.6-sol",
+  "rep": 1,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "current": 2.0,
+   "opus": 2.0
+  },
+  "why": "The secret arrangement has teeth, but “warm” polyamory is not the exclusive, dangerous fixation I’m shopping for, and I’m not starting with book two of four. B is tighter, but neither gives me enough menace or chemistry to overcome that.",
+  "nearly_put_off": "The shared heroine, vague stakes, and missing first-book context."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "gpt-5.6-sol",
+  "rep": 2,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "current": 2.0,
+   "opus": 2.0
+  },
+  "why": "The secret selection-and-sharing setup has teeth, but polyamory dilutes the obsessive fixation I came for, and I’m not starting with book two of four. B is tighter, yet both sound more warm and complicated than dangerous or compulsively hot.",
+  "nearly_put_off": "The unfinished four-book arc and the possibility that Vee’s deception matters more than the promised heat."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "gpt-5.6-sol",
+  "rep": 3,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "current": 1.0,
+   "opus": 1.0
+  },
+  "why": "Polyamorous setup, deliberate deception, and book two of four when I haven't read book one? Absolutely not—the fixation is shared before I've even learned why I should want any of them.",
+  "nearly_put_off": "The lush, intimate voice almost sold A, but sharing is a hard no."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "gpt-5.6-sol",
+  "rep": 4,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "current",
+  "buy_position": 0,
+  "likelihood": {
+   "current": 4.0,
+   "opus": 2.0
+  },
+  "why": "A has more voice, more ache, and the secret arrangement sounds deliciously messy instead of generically “unhinged.” B loses me at “college junior” and feels like the flattened trope-list version.",
+  "nearly_put_off": "Book two of four when I haven't read book one, plus poly isn't usually my first click."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 2.0,
+   "current": 2.0
+  },
+  "why": "The hook line is good, but this is a polyamorous, female-female-adjacent bait setup where the best friend is secretly in on it. That's not the exclusive fixation on her that I buy these for, and it's book two of four, so I'd be committing to a series I haven't started. If I had to pick, A reads tighter and says up front that the heat turns real for all three.",
+  "nearly_put_off": "The best friend's kisses and the secret Randi-and-Pace pairing, so he isn't fixated on her alone. Also the 'Book Two of four' tag and the 'a step ahead of Vee' narration in B, which sounds like a marketing pitch."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "current": 2.0,
+   "opus": 2.0
+  },
+  "why": "Polyamorous with a best-friend triangle and no scary, possessive hero. Pace is courtly and a mathematician, and there's no villain or 'touch her and die'. Her friend is secretly his lover and they're manipulating her. That's a betrayal setup, close to sharing, which is a hard limit for me. I also haven't read book one, and 'book two of four' means I'd be buying into an unfinished series.",
+  "nearly_put_off": "The hook line 'He gives her everything but a word for what they are' nearly got me to click. Then the blurb turned out to be about a sweet, slow-burn threesome and not obsession. Pace comes across as a polite nerd, and I need menace. A is slightly better because it has more voice and explicit heat, but it also has more of the 'brunch girlfriend' talk. B is tighter, but it also says the heroine is a 'college junior', which isn't my thing."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "claude-sonnet-5-5",
+  "rep": 2,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "current": 2.0,
+   "opus": 2.0
+  },
+  "why": "It's a polyamorous, f/f-tinged triangle where the heroine is being played by her best friend and her lover, so it's not the possessive one-man fixation I buy for. Pace is 'courtly and exact' and won't even name her, which is the opposite of a hero who's obsessed. If I did click, it'd be B, since it's tighter and says outright that Randi wants her more than planned.",
+  "nearly_put_off": "Everything. It's book two of four, so I'd be starting mid-series and the cliffhanger risk is real. The Randi/Vee kissing isn't a flavor detail, it's central, and I'd feel bait-and-switched. A's 'a step ahead of Vee from the first page' and its lines about 'greed' and 'gift' read like AI-sounding writing."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "claude-sonnet-5-5",
+  "rep": 3,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 2.0,
+   "current": 2.0
+  },
+  "why": "The hook line is good, but this is polyamorous with the best friend as a woman who kisses her and secretly plots with the hero. That's a bait-and-switch on exclusive fixation for me, and the 'warm' tone isn't dark or menacing. It's also book two of four, and I haven't read book one.",
+  "nearly_put_off": "The best-friend-and-hero-are-lovers twist with a woman-on-woman kissing thread, plus no real menace and being stuck mid-series."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "claude-sonnet-5-5",
+  "rep": 4,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "current": 2.0,
+   "opus": 2.0
+  },
+  "why": "This is polyamorous with a best-friend triangle and the heroine is being manipulated by a couple, so the hero isn't exclusively fixated on her. That's not the possessive, terrifying-to-everyone man I buy for, and it's book two of four, so I'd have to commit to an unfinished series. The sweet, 'courtly' mathematician also reads more golden retriever than morally gray.",
+  "nearly_put_off": "The female-female attraction is a core part of the plot. I'd feel baited if I'd come for a male-female fixation. The polyamory and the unfinished series nearly sank both books. A also has a slower, more rambling blurb, while B's 'Randi wants her more than she meant to' reads like a cleaner hook. B is the one I'd sample if I sampled either."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 0,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 1.0,
+   "current": 1.0
+  },
+  "why": "I came for a dangerous man losing his mind over one woman, not a warm polyamorous four-book commitment where the twist is that the friends are all in on it together. The writing in B sounds a little sharper, but neither is my lane, and jumping into book two of an unfinished series with no KU badge or spice tag is a hard no.",
+  "nearly_put_off": "Second book in a four-book series, no dark hero, no obsession payoff, and 'warm and explicit' reads more literary polyamory than the possessive nightmare I actually want."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 1,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 1.0,
+   "current": 2.0
+  },
+  "why": "Neither one is dark romance; it's a warm polyamory book, second in a four-book series, and the whole secret-lovers-chose-her-together setup reads as betrayal with the heroine kept in the dark. B is slightly cleaner and promises more heat, but not enough to make me start mid-series.",
+  "nearly_put_off": "The identical blurbs, no trope or spice details, unfinished series, and the fact that the 'we chose you together' reveal would feel like cheating-adjacent bait rather than a possessive hero."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 2,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "current": 1.0,
+   "opus": 1.0
+  },
+  "why": "Neither is the dark, exclusive male-female fixation I’m actually here for; this sounds like warm polyamory with a woman as the hidden set-up, and I’m not buying into a four-book series at book two with no menace or possessive hero in sight.",
+  "nearly_put_off": "The polyamorous setup and the Randi/Vee kisses read like a bait-and-switch for what I want, plus it’s book two of four and pitched as 'warm,' which is pretty much the opposite of my current mood."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 3,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "current": 2.0,
+   "opus": 1.0
+  },
+  "why": "It's a warm, slightly sad poly relationship study where two people orchestrate a woman together — the 'chosen together, and now it's real' bit almost gets me, but Pace is courtly and precious and there's nobody possessive, nobody dangerous, nothing humming at the edges, and no trope list, spice level or warnings to sell it to me in thirty seconds. The goodbye kisses supposedly just 'friendship' also made me wonder if I'd been baited into a woman angle I didn't come for.",
+  "nearly_put_off": "Book two of four with a planned con, the friend-kissing that reads like bait-and-switch, and Pace having no menace in him at all — 'mathematician, courtly and exact' is the opposite of a reason to click."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "deepseek-v4.1-flash-1214",
+  "rep": 4,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "current": 1.0,
+   "opus": 2.0
+  },
+  "why": "Neither one has the thing I open these books for — no obsessed man who can't look away from her, just two people running a long con on a girl who's always a step behind, and I don't buy books where the payoff is watching a heroine get played. It's warm literary poly, second of four, no spice level, no warnings, no danger — that's the opposite of what I'm scrolling for.",
+  "nearly_put_off": "Honestly A's promise of 'warmer and more explicit' got a half-second of my attention, and B's line about Randi wanting her more than the plan allows is the only thing that sounded like real tension — but poly as the whole premise with the best friend as co-conspirator is a bait-and-switch for what I actually want, and 'second of four' where the first wasn't even needed kills it."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "glm-5.3",
+  "rep": 0,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 1.0,
+   "current": 1.0
+  },
+  "why": "The hero and the other woman are lovers who schemed her into a poly set-up — that's my hard no on sharing, dressed up as some slow-boiling manipulation. I want a man obsessed with ME, not a couple running a game on the heroine.",
+  "nearly_put_off": "Honestly everything: the sharing, the OM/OW energy with Randi, and I haven't even read book one."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "glm-5.3",
+  "rep": 1,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "current": 1.0,
+   "opus": 1.0
+  },
+  "why": "There's no dangerous man anywhere in this—the whole pitch is a brunch-and-feelings poly arrangement where the 'obsession' is a couple grooming her gently. I came for a man who's terrifying to everyone but her, not a mathematician being courtly in the woods.",
+  "nearly_put_off": "The 'they chose her together and she doesn't know it' angle is the only unsettling hook here, but it's wrapped in so much warm brunch intimacy that it reads cozy, not menacing—and the FFM framing as a surprise setup feels like the bait-and-switch I actively avoid."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "glm-5.3",
+  "rep": 2,
+  "error": "Expecting ',' delimiter: line 2 column 32 (char 47)"
+ },
+ {
+  "persona": "dark-romance",
+  "model": "glm-5.3",
+  "rep": 3,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 1.0,
+   "current": 1.0
+  },
+  "why": "Sharing is one of my hard limits, and the whole premise is two people conspiring to manage a heroine who doesn't know the deal — that's not a dangerous man fixated on me, that's a committee. Plus it's book two of four, so I'd be walking into the middle of a plot I have no stake in.",
+  "nearly_put_off": "The blurb tries to make the 'chosen together' thing feel warm, but the lying to Vee about what she is and where her confessions are going just reads as humiliation with a bow on it. Nothing here for the fixation I'm shopping for."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "glm-5.3",
+  "rep": 4,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "current": 1.0,
+   "opus": 1.0
+  },
+  "why": "This is warm poly fluff, not the dark possessive fixation I'm shopping for — no menace, no obsession, and the 'she doesn't know she was chosen by two people' setup reads more like a manipulation plot than a touch-her-and-die one.",
+  "nearly_put_off": "The Randi angle — another woman inserted into the romance dynamic is an instant no for me unless it's flagged as what I'm actually buying, and even then this whole thing is too soft."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "kimi-k3.1-pro",
+  "rep": 0,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "current": 1.0,
+   "opus": 1.0
+  },
+  "why": "The writing’s fine, but secret couple-plus-best-friend polyamory is sharing with extra deception, and I’m not buying brunch intimacy when I came for one man’s exclusive, unhinged fixation. Warm and explicit sounds pleasant; pleasant isn’t getting my KU borrow.",
+  "nearly_put_off": "The poly/sharing premise killed it immediately; being Book Two of four just made the swipe easier."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "kimi-k3.1-pro",
+  "rep": 1,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 1.0,
+   "current": 2.0
+  },
+  "why": "Neither: secretive, warm polyamory is not the exclusive, possessive obsession I came for, and “Randi and Pace are lovers… they chose her together” hits my sharing and humiliation-adjacent deception recoil before the spice can sell me. B has the more intimate, polished voice, but it’s still a hard no.",
+  "nearly_put_off": "The college-junior heroine and jumping into book two of four nearly put me off even before the hard limits; B’s “you’re just finally hungry out loud” was the only line that almost earned a sample."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "kimi-k3.1-pro",
+  "rep": 2,
+  "order": [
+   "opus",
+   "current"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "opus": 1.0,
+   "current": 1.0
+  },
+  "why": "Beautifully written, but a hard pass: polyamory isn’t what I came for, 'warm' sounds like exactly the soft, talky book I’d skim, and I’m not starting at Book Two.",
+  "nearly_put_off": "Nothing—the secret Randi/Pace relationship has intrigue, but no dark, exclusive obsession to make me override the no."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "kimi-k3.1-pro",
+  "rep": 3,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "none",
+  "buy_position": null,
+  "likelihood": {
+   "current": 2.0,
+   "opus": 1.0
+  },
+  "why": "A’s “courtly and exact” mathematician and the sharper prose almost earned a sample, but warm polyamorous longing isn’t the dangerous, exclusively obsessed M/F fixation I’m hunting. Starting at book two of four makes the pass even easier.",
+  "nearly_put_off": "Vee being the only one not in on the plan sounds more like being managed than being chosen, and there’s no menace or possessive edge here to make me overlook the polyamory."
+ },
+ {
+  "persona": "dark-romance",
+  "model": "kimi-k3.1-pro",
+  "rep": 4,
+  "order": [
+   "current",
+   "opus"
+  ],
+  "buy": "current",
+  "buy_position": 0,
+  "likelihood": {
+   "current": 3.0,
+   "opus": 2.0
+  },
+  "why": "A has a pulse: the brunch-table confessional and “hungry out loud” line promise intimacy, complicity, and consequences rather than generic spice. I’d take the warmer poly detour for the reader-ahead tension, though I’m side-eyeing the secrecy.",
+  "nearly_put_off": "Book two of a planned quartet, “warm” instead of my usual possessive-monster catnip, and Randi and Pace passing around Vee’s confidences skates dangerously close to humiliation."
+ }
+]

@@ -54,34 +54,51 @@
    "volume": 1,
    "picked": "r3-kimi-vol1seed",
    "model": "kimi-k3.1-pro"
+  },
+  {
+   "run": "20261224-1547",
+   "volume": 2,
+   "finalists": [
+    "r2-deepseek-vol2seed"
+   ]
+  },
+  {
+   "run": "20261224-1555",
+   "volume": 2,
+   "finalists": [
+    "r1-opus-vol2seed",
+    "r1-muse-vol2seed",
+    "r1-kimi-vol2seed"
+   ]
   }
  ],
  "models": {
   "deepseek-v4.1-flash-1214": {
-   "entered": 7,
-   "gate_fail": 0,
+   "entered": 11,
+   "gate_fail": 1,
    "promoted": {
-    "1": 1,
-    "2": 1
+    "1": 2,
+    "2": 2,
+    "3": 1
    },
-   "finalist": 0,
+   "finalist": 1,
    "picked": 0,
    "judge_points": {
     "gpt-6-astra": [
-     38,
-     9
+     48,
+     14
     ],
     "gemini-4-neon": [
-     37,
-     9
+     49,
+     14
     ],
     "ergo-1.0": [
      3,
      2
     ],
     "muse-wonder": [
-     11,
-     3
+     21,
+     8
     ]
    },
    "banked": 3
@@ -104,64 +121,65 @@
    }
   },
   "kimi-k3.1-pro": {
-   "entered": 12,
-   "gate_fail": 0,
+   "entered": 16,
+   "gate_fail": 2,
    "promoted": {
-    "1": 3,
-    "2": 4,
-    "3": 4
+    "1": 4,
+    "2": 5,
+    "3": 5
    },
-   "finalist": 6,
+   "finalist": 7,
    "picked": 2,
    "judge_points": {
     "gpt-6-astra": [
-     94,
-     17
+     101,
+     21
     ],
     "gemini-4-neon": [
-     86,
-     17
+     95,
+     21
     ],
     "ergo-1.0": [
      7,
      2
     ],
     "muse-wonder": [
-     56,
-     11
+     62,
+     15
     ]
    },
    "banked": 2,
    "adopted": 1
   },
   "claude-opus-5-5": {
-   "entered": 8,
-   "gate_fail": 0,
+   "entered": 12,
+   "gate_fail": 2,
    "promoted": {
-    "1": 1,
-    "2": 1
+    "1": 2,
+    "2": 2,
+    "3": 1
    },
-   "finalist": 1,
+   "finalist": 2,
    "picked": 0,
    "judge_points": {
     "gpt-6-astra": [
-     49,
-     9
+     59,
+     13
     ],
     "gemini-4-neon": [
-     55,
-     9
+     69,
+     13
     ],
     "muse-wonder": [
-     40,
-     7
+     53,
+     11
     ]
    },
    "banked": 6,
    "adopted": 1
   },
   "gpt-5.6-sol": {
-   "entered": 12,
+   "entered": 14,
    "gate_fail": 0,
    "promoted": {
     "1": 4,
@@ -172,27 +190,27 @@
    "picked": 0,
    "judge_points": {
     "gpt-6-astra": [
-     77,
-     17
+     83,
+     19
     ],
     "gemini-4-neon": [
-     86,
-     17
+     91,
+     19
     ],
     "ergo-1.0": [
      11,
      2
     ],
     "muse-wonder": [
-     43,
-     11
+     49,
+     13
     ]
    },
-   "banked": 4
+   "banked": 5
   },
   "seed": {
-   "entered": 3,
-   "gate_fail": 0,
+   "entered": 5,
+   "gate_fail": 2,
    "promoted": {},
    "finalist": 0,
    "picked": 0,
@@ -212,29 +230,31 @@
    }
   },
   "muse-wonder": {
-   "entered": 10,
-   "gate_fail": 0,
+   "entered": 14,
+   "gate_fail": 2,
    "promoted": {
-    "1": 3,
-    "2": 3,
-    "3": 2
+    "1": 4,
+    "2": 4,
+    "3": 3
    },
-   "finalist": 2,
+   "finalist": 3,
    "picked": 0,
    "judge_points": {
     "gpt-6-astra": [
-     53,
-     16
+     66,
+     20
     ],
     "gemini-4-neon": [
-     46,
-     16
+     52,
+     20
     ],
     "muse-wonder": [
-     60,
-     16
+     71,
+     20
     ]
-   }
+   },
+   "banked": 1,
+   "adopted": 1
   },
   "gemini-helium": {
    "entered": 2,

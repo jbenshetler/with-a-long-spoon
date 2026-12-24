@@ -1,0 +1,197 @@
+{
+ "volume": 2,
+ "candidates": {
+  "r1-seed-vol2seed": {
+   "drafter": "seed",
+   "model": "seed",
+   "text": "He gives her everything but a word for what they are.\n\nVivienne \"Vee\" Thorne has found the best thing in her life, and it has no name. Pace, a young mathematician, courtly and exact, sees her as no one ever has. In his house in the woods, the body she has always hidden becomes the thing he treasures, and every step further is hers. When she asks what she is to him out in the world, he tells her to believe what he does, and says nothing more.\n\nShe brings all of it to Randi: the new hungers, what her body does now, what she can't make sense of alone, and the silence where his word should be. Across a brunch table where nothing is too intimate to tell, Randi wants every detail, slowly, and hands Vee's greed back to her as a gift: *you're just finally hungry out loud.* The goodbye kisses last a little longer each time. Vee calls it friendship.\n\nWhat Vee cannot see is that Randi and Pace are lovers, that they chose her together, and that everything she confides travels farther than she knows. What none of them counted on is how real it has become for all three, and what it has begun to cost.\n\nWarmer and more explicit than the book before it, *A Warm Reception* lets the reader, a step ahead of Vee from the first page, feel every degree of the heat come up.\n\nShe wanted every bit of it. Wanting was never the problem.",
+   "gate": [
+    "length 254 words (target 150-200; hard bounds 130-230)",
+    "shares 6-word runs with the prose (quoting): the best thing in her life; you're just finally hungry out loud",
+    "italicized quotation: you're just finally hungry out loud."
+   ],
+   "angle": "author seed",
+   "warn": [
+    "5-word runs shared with the prose (common phrase, or near-quote?): best thing in her life; just finally hungry out loud; the best thing in her; you're just finally hungry out",
+    "retail-screen words to weigh: little, young"
+   ]
+  },
+  "r1-opus-vol2seed": {
+   "drafter": "opus",
+   "model": "claude-opus-5-5",
+   "text": "He gives her everything but a word for what they are.\n\nVee, a college junior, has never been happier than with Pace, a young mathematician who sees her as no one ever has. In his house, the body she has always hidden becomes the thing he treasures, and every step further is hers. When she asks what she is to him out in the world, he answers with everything except a name.\n\nSo she brings it all to Randi, her glamorous best friend: the new appetites, the pleasures she is learning to ask for, the silence where his word should be. The goodbye kisses last a little longer each time, and Vee calls it friendship. Across the brunch table, Randi wants every detail, slowly.\n\nWhat Vee cannot see is that Randi and Pace are lovers who chose her together, and that everything she confides travels farther than she knows. Randi has admitted to herself what Vee is to her. Pace loves Vee and will not say the word. The game they started has turned real for all three, and it has begun to cost them.\n\nShe wanted every bit of it. Wanting was never the problem.\n\nBook Two of four in With a Long Spoon. Polyamorous romance, warm and explicit, about the best year of a woman's life and what it cost the people who planned it.",
+   "gate": [],
+   "angle": "revision of seed vol2seed",
+   "warn": [
+    "retail-screen words to weigh: little, young"
+   ]
+  },
+  "r1-sol-vol2seed": {
+   "drafter": "sol",
+   "model": "gpt-5.6-sol",
+   "text": "He gives her everything but a word for what they are.\n\nVee, a college junior, has found something extraordinary with Pace, a young mathematician who sees everything she once tried to hide. In his house in the woods, every open door is a temptation and every step through it is hers. But when Vee asks what she is to him beyond those walls, Pace offers devotion without a name.\n\nShe brings the question to Randi, her glamorous best friend. Across Randi\u2019s brunch table, Vee confides what she wants, what she has dared, and what Pace still will not say. Randi listens so closely that telling her becomes its own seduction. Their goodbye kisses lengthen. Vee calls them friendship; Randi can no longer pretend that is all they mean.\n\nVee does not know that Randi and Pace are lovers, that they chose her together, or that every confidence travels farther than she intends. But their game has become real: Pace loves Vee and cannot name it, while Randi wants her more with every secret she hears. The plan is costing them both.\n\nShe wanted every bit of it. Wanting was never the problem.\n\nBook Two of four in With a Long Spoon. Polyamorous romance, warm and explicit, about the best year of a woman\u2019s life and what it cost the people who planned it.",
+   "gate": [],
+   "angle": "revision of seed vol2seed",
+   "warn": [
+    "retail-screen words to weigh: young"
+   ]
+  },
+  "r1-kimi-vol2seed": {
+   "drafter": "kimi",
+   "model": "kimi-k3.1-pro",
+   "text": "He gives her everything but a word for what they are.\n\nVee, a college junior, has an erotic life she never imagined\u2014and no name for it. Pace, a young mathematician, sees her as no one ever has; every step further is hers. Asked what she is to him in public, he answers with devotion and silence.\n\nShe brings all of it to Randi, her glamorous best friend: the new hungers, the word he won\u2019t say. At brunch, Randi wants every detail, slowly. Their goodbye kisses last longer each time. Vee calls it friendship.\n\nVee cannot see that Randi and Pace are lovers, that they chose her together, and that her confidences travel farther than she knows. Pace loves her and will not say it. Randi can no longer deny what Vee is to her. The game is real for all three now, and it has begun to cost them.\n\nShe wanted every bit of it. Wanting was never the problem.\n\nBook Two of four in With a Long Spoon. Polyamorous romance, warm and explicit, about the best year of a woman\u2019s life and what it cost the people who planned it.",
+   "gate": [],
+   "angle": "revision of seed vol2seed",
+   "warn": [
+    "retail-screen words to weigh: young"
+   ]
+  },
+  "r1-muse-vol2seed": {
+   "drafter": "muse",
+   "model": "muse-wonder",
+   "text": "He gives her everything but a word for what they are.\n\nVee, a college junior, has found with Pace, a young mathematician, the happiest months she has known, and brings all of it to Randi, her glamorous best friend. Pace treasures the body she has hidden and lets every step further be hers; in his house she grows bolder and hungrier. Out in the world, when she asks what she is to him, he will not say.\n\nSo she tells Randi: the wanting, the shyness giving way, the silence where a word should be. Over brunch, Randi listens to everything and hands Vee's hunger back without shame. Their goodbye kisses last a little longer each time. Vee calls it friendship, and means it.\n\nWhat she cannot see is that Randi and Pace are lovers, chose her together, and hear more of what she confides than she knows. The game has become real for all three: Pace loves her and will not name her, Randi has admitted what Vee is to her, and it has begun to cost the people who planned it.\n\nShe wanted every bit of it. Wanting was never the problem.\n\nBook Two of four in With a Long Spoon. Polyamorous romance, warm and explicit, about the best year of a woman's life and what it cost the people who planned it.",
+   "gate": [],
+   "angle": "revision of seed vol2seed",
+   "warn": [
+    "retail-screen words to weigh: little, young"
+   ]
+  },
+  "r1-deepseek-vol2seed": {
+   "drafter": "deepseek",
+   "model": "deepseek-v4.1-flash-1214",
+   "text": "He gives her everything but a word for what they are.\n\nVivienne \"Vee\" Thorne, a college junior of twenty-one, has never been wanted the way Pace wants her. The young mathematician asks before he takes and takes only what she gives, and in his house off the highway every step further is hers. Out in the world, he gives her no name for what they are.\n\nShe brings all of it to Randi, her glamorous best friend \u2014 what she does with Pace, and the silence where his word for them should be \u2014 across a brunch table where nothing is too intimate to tell. Randi leans in, chin on her hands, and asks for more. The goodbye kisses last a little longer every time; Vee calls it friendship.\n\nWhat Vee cannot see is that Randi and Pace are lovers, that they chose her together, and that everything she confides travels farther than she knows. Randi has stopped pretending the kisses are only for the plan. It was a game. It has become real for all three, and it has begun to cost them.\n\nShe wanted every bit of it. Wanting was never the problem.\n\nBook Two of four in With a Long Spoon. Polyamorous romance, warm and explicit, about the best year of a woman's life and what it cost the people who planned it.",
+   "gate": [],
+   "angle": "revision of seed vol2seed",
+   "warn": [
+    "retail-screen words to weigh: little, young"
+   ]
+  },
+  "r2-deepseek-vol2seed": {
+   "drafter": "deepseek",
+   "model": "deepseek-v4.1-flash-1214",
+   "text": "Vivienne \u201cVee\u201d Thorne, a college junior of twenty-one, has no idea that her glamorous best friend Randi and Pace, a young mathematician, are lovers \u2014 or that they chose her together. There is a plan, and the two people she trusts most are drawing her in.\n\nPace gives her everything but a word for what they are. In his house off the highway he asks before he touches her, and every step she takes is her own; out in the world, the silence where a name should be follows her home. She brings that silence to brunch, and Randi listens to every confidence and hands Vee\u2019s hunger back without shame. Randi\u2019s goodbye kisses last longer each week; Vee calls it friendship. It is Pace\u2019s silence she carries back to him.\n\nWhat Vee cannot see is where the plan reaches: her confidences travel back to Pace\u2019s bed, and Randi\u2019s kisses have begun to mean something the plan never accounted for. The game has turned real for all three, and it has begun to cost them. She wanted every bit of it. Wanting was never the problem.\n\nBook Two of five in With a Long Spoon. Polyamorous romance, warm and explicit, about the best year of a woman\u2019s life and what it cost the people who planned it.",
+   "gate": [],
+   "angle": "revision of seed vol2seed",
+   "warn": [
+    "retail-screen words to weigh: little, young"
+   ],
+   "parent": "r1-deepseek-vol2seed",
+   "adopted": {
+    "from": "r1-muse-vol2seed",
+    "model": "muse-wonder",
+    "line": "Over brunch, Randi listens to everything and hands Vee's hunger back without shame."
+   }
+  },
+  "r3-deepseek-vol2seed": {
+   "drafter": "deepseek",
+   "model": "deepseek-v4.1-flash-1214",
+   "text": "Vivienne \u201cVee\u201d Thorne, a college junior of twenty-one, is falling for Pace, a young mathematician who asks before he touches her and makes her feel seen \u2014 and she has no idea that Pace and her glamorous best friend Randi are lovers, and that they chose her together. There is a plan, and the two people she trusts most are drawing her in.\n\nPace opens doors and tempts her through them; every step toward him is hers. Out in the world, the silence where a name should be follows her home. She brings it to brunch, where Randi listens to every confidence and hands Vee\u2019s hunger back without shame. Randi\u2019s goodbye kisses keep lasting longer, and Vee calls it friendship; Pace is still the one she carries it back to.\n\nWhat Vee cannot see is how far the plan reaches: her confidences travel farther than she knows, and Randi\u2019s kisses have begun to mean something the plan never accounted for. The game has turned real for all three. She wanted every bit of it. Wanting was never the problem.\n\n*Book Two of five in* With a Long Spoon. *Polyamorous romance, warm and explicit, about the best year of a woman\u2019s life and what it cost the people who planned it.*",
+   "gate": [
+    "italicized quotation: Book Two of five in; Polyamorous romance, warm and explicit, about the best year of a woman\u2019s life and what it cost the people who planned it."
+   ],
+   "angle": "revision of seed vol2seed",
+   "warn": [
+    "retail-screen words to weigh: little, young"
+   ],
+   "parent": "r2-deepseek-vol2seed",
+   "adopted": null
+  }
+ },
+ "history": [
+  {
+   "round": 1,
+   "points": {
+    "r1-opus-vol2seed": 9,
+    "r1-sol-vol2seed": 12,
+    "r1-kimi-vol2seed": 3,
+    "r1-muse-vol2seed": 6,
+    "r1-deepseek-vol2seed": 15
+   },
+   "perjudge": {
+    "astra": {
+     "r1-deepseek-vol2seed": 5,
+     "r1-sol-vol2seed": 4,
+     "r1-opus-vol2seed": 3,
+     "r1-muse-vol2seed": 2,
+     "r1-kimi-vol2seed": 1
+    },
+    "neon": {
+     "r1-deepseek-vol2seed": 5,
+     "r1-sol-vol2seed": 4,
+     "r1-opus-vol2seed": 3,
+     "r1-muse-vol2seed": 2,
+     "r1-kimi-vol2seed": 1
+    },
+    "muse": {
+     "r1-deepseek-vol2seed": 5,
+     "r1-sol-vol2seed": 4,
+     "r1-opus-vol2seed": 3,
+     "r1-muse-vol2seed": 2,
+     "r1-kimi-vol2seed": 1
+    }
+   },
+   "promoted": [
+    "r1-deepseek-vol2seed"
+   ],
+   "bank": [
+    {
+     "from": "r1-muse-vol2seed",
+     "model": "muse-wonder",
+     "line": "Over brunch, Randi listens to everything and hands Vee's hunger back without shame.",
+     "noms": 2
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "points": {
+    "r1-deepseek-vol2seed": 3,
+    "r2-deepseek-vol2seed": 6
+   },
+   "perjudge": {
+    "astra": {
+     "r2-deepseek-vol2seed": 2,
+     "r1-deepseek-vol2seed": 1
+    },
+    "neon": {
+     "r2-deepseek-vol2seed": 2,
+     "r1-deepseek-vol2seed": 1
+    },
+    "muse": {
+     "r2-deepseek-vol2seed": 2,
+     "r1-deepseek-vol2seed": 1
+    }
+   },
+   "promoted": [
+    "r2-deepseek-vol2seed"
+   ],
+   "bank": []
+  },
+  {
+   "round": 3,
+   "points": {
+    "r2-deepseek-vol2seed": 3
+   },
+   "perjudge": {
+    "astra": {
+     "r2-deepseek-vol2seed": 1
+    },
+    "neon": {
+     "r2-deepseek-vol2seed": 1
+    },
+    "muse": {
+     "r2-deepseek-vol2seed": 1
+    }
+   },
+   "promoted": [
+    "r2-deepseek-vol2seed"
+   ],
+   "bank": []
+  }
+ ],
+ "judges": {
+  "astra": "gpt-6-astra",
+  "neon": "gemini-4-neon",
+  "muse": "muse-wonder"
+ }
+}
