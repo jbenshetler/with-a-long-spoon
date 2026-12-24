@@ -1608,3 +1608,12 @@ ch52 Missed a Spot (CAPTURE 10, NEXT 10; $0.19).
 
 
 **Pending experiment: ergo at moderate thinking (author 2026-12-21, deferred).** The author found helium (direct, default thinking) gives consistently correct craft and pacing notes, and hopes ergo can match it. First test, ch50–55 rom-grad-bicurious from ergo's own history (`split-experiments/ergo-medium/`, $0.43): `--effort medium` did not raise ergo's reasoning (low used more reasoning tokens in five of six chapters; Bedrock appears to ignore or remap the effort word), and medium gave fewer craft notes than low. To do: a fair comparison with helium on the same persona and history (helium reading ch50–55 as rom-grad-bicurious from ergo's history), and a probe of an explicit reasoning-token budget for ergo.
+
+
+## Volume progress and the ENDING score (author ruling 2026-12-24)
+
+A reader holding a book always knows where she is in it (an e-reader's percentage, a paperback's thickness), and that changes how she reads: a slow chapter at 20% gets patience it does not get at 95%, and a volume's last chapter is judged as an ending. Before this ruling the capture prompt gave no position, so a closer was read as one more chapter.
+
+- **Progress line.** For volumes listed in `[capture].progress_volumes` (`ensemble-config.toml`), every chapter block carries a line above its header: `===== VOLUME THREE · chapter 23 of 24 (96%) =====`. A volume's last chapter adds `· the last chapter of this volume`. On for Volumes 1–3; **off for Volumes 4–5**, which are still being drafted and would give a moving denominator. Add a volume to the list once it is drafted through.
+- **ENDING.** At a volume's last chapter only, the read asks for one extra gate line directly after NEXT: `ENDING: 0-10`, how well the chapter lands as the end of a volume and makes the reader open the next, with a few words why. `capture_gate.parse_fields` reads it; it is not a capture score and does not enter `capture_stats` means.
+- **Era tag.** A gate read with progress carries `progress-v1` in its header. The line is in the user prompt, so the system prompt-sha does not change; `capture_delta.py` folds the tag into the prompt identity, so a progress read is never counted as a test-retest pair with a pre-progress read. The first progress re-read of a chapter therefore mixes the edit with the prompt change: say so in the read-out.

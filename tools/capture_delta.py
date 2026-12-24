@@ -89,6 +89,10 @@ def parse_gate(text: str | None) -> dict | None:
     for k, pat in (("prose", r"prose-sha (\w+)"), ("prompt", r"prompt-sha (\w+)")):
         m = re.search(pat, text)
         out[k] = m.group(1) if m else None
+    # The volume-progress line (2026-12-24) changes the user prompt but not the system
+    # prompt's sha; a progress read is never a test-retest pair with a pre-progress one.
+    if out["prompt"] and "progress-v1" in text.split("\n", 1)[0]:
+        out["prompt"] += "+progress-v1"
     fields = capture_gate.parse_fields(text)   # the shared gate-field parser
     for k in METRICS:
         out[k] = capture_gate.score(fields.get(k))

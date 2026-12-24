@@ -134,9 +134,58 @@ def ck_path(d: Path, b: int) -> Path:
     return d / f"ck-ch{b:03d}.md"
 
 
+# Volume progress (author ruling 2026-12-24): a reader holding a book knows where she is
+# in it, and reads a slow chapter at 95% differently from one at 20%, and a volume's
+# last chapter as an ending. Volumes listed in [capture].progress_volumes show a
+# progress line above each chapter header; a volume's last chapter also asks for an
+# ENDING score. Off for volumes still being drafted (the denominator would move).
+PROGRESS_ERA = "progress-v1"
+_VOLUME_WORDS = {1: "ONE", 2: "TWO", 3: "THREE", 4: "FOUR", 5: "FIVE"}
+
+
+def progress_volumes() -> set[int]:
+    return set(cold_read_config.load_config()["capture"].get("progress_volumes", []))
+
+
+def progress_position(i: int) -> tuple[int, int, int] | None:
+    """(volume, chapter within volume, volume length) when progress is on, else None."""
+    s = slugs()[i - 1]
+    vol = checkpoint_bundle.volume_scenes.volume_of(s)
+    if vol not in progress_volumes():
+        return None
+    vs = [x for x in slugs() if checkpoint_bundle.volume_scenes.volume_of(x) == vol]
+    return vol, vs.index(s) + 1, len(vs)
+
+
+def progress_line(i: int) -> str:
+    pos = progress_position(i)
+    if not pos:
+        return ""
+    vol, k, t = pos
+    line = (f"===== VOLUME {_VOLUME_WORDS.get(vol, vol)} · chapter {k} of {t} "
+            f"({round(100 * k / t)}%)")
+    if k == t:
+        line += " · the last chapter of this volume"
+    return line + " =====\n"
+
+
+def is_volume_close(i: int) -> bool:
+    pos = progress_position(i)
+    return bool(pos) and pos[1] == pos[2]
+
+
+def ending_ask(i: int) -> str:
+    if not is_volume_close(i):
+        return ""
+    return (" This is the last chapter of the volume: in your gate block, directly after "
+            "NEXT, add the line ENDING: 0-10 for how well it lands as the end of a volume "
+            "and makes you open the next one, then a few words why on the same line.")
+
+
 def chapter_block(i: int) -> str:
     s = slugs()[i - 1]
-    head = f"===== CHAPTER {i}: {checkpoint_bundle.display_title(s)} =====\n\n"
+    head = (progress_line(i)
+            + f"===== CHAPTER {i}: {checkpoint_bundle.display_title(s)} =====\n\n")
     body = (checkpoint_bundle.reader_chapter_text(s) if DATED
             else checkpoint_bundle.clean_scene_text(s))
     return f"{head}{body}\n"
@@ -604,7 +653,7 @@ def chat_prompt_v3(d: Path, model_id: str, persona: str, n: int, b: int,
         return "\n".join(x for x in (
             jacket_block(i), "===== THE NEW CHAPTER =====\n", chapter_block(i),
             f"Read chapter {i} and produce your REACTION, then your single gate block, "
-            "then your LEDGER.") if x)
+            "then your LEDGER." + ending_ask(i)) if x)
 
     first = []
     if b:
@@ -691,7 +740,7 @@ def read_prompt_v3(d: Path, model_id: str, persona: str, n: int) -> tuple[str, s
     parts.append("===== THE NEW CHAPTER =====\n")
     parts.append(chapter_block(n))
     parts.append(f"Read chapter {n} and produce your REACTION, then your single gate "
-                 "block, then your LEDGER.")
+                 "block, then your LEDGER." + ending_ask(n))
     prompt = "\n".join(parts)
     hist = f"history ch001..ch{n - 1:03d}" if n > 1 else "history none"
     if borrowed:
@@ -907,7 +956,8 @@ def run_reader_v3(model_id: str, persona: str, agent_fn, to_n: int,
                 print(f"  note: {label} wrote no LEDGER", flush=True)
             write_doc(gp, f"*{PROTOCOL_V3}-{MEMORY} · gate ch{n:03d} · {lane_name(model_id)} · {persona} · "
                           f"prompt-sha {read_sha} · prose-sha {chapter_sha(n)}{variant_tag()} · "
-                          f"{prov} · {date.today().isoformat()}*", raw)
+                          f"{prov}" + (f" · {PROGRESS_ERA}" if progress_position(n) else "")
+                          + f" · {date.today().isoformat()}*", raw)
             print(f"  gate {label} (~{len(prompt) // 4} tokens in)", flush=True)
         if capture_gate.is_stop(capture_gate.parse_fields(gp.read_text())):
             return note_stop(stopped, model_id, persona, n)

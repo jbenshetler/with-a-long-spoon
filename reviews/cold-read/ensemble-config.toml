@@ -148,6 +148,10 @@ default_lanes = [
 # capture_stats and capture_delta all read this one setting.
 memory = "grounded"
 fact_checkpoint = "consensus"
+# Volume progress line above each chapter header, and an ENDING score at a volume's last
+# chapter (author ruling 2026-12-24). Only for volumes drafted through: a volume still
+# being drafted would give a moving denominator. Gates read with it carry "progress-v1".
+progress_volumes = [1, 2, 3]
 # Prompt layout and Gemini transport (author ruling 2026-12-20). Every capture lane,
 # existing ones included, reads with the chat layout from its next chapter on: each
 # decade as a conversation (chapter, her own reply verbatim, next chapter), the LEDGER

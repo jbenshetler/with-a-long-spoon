@@ -33,13 +33,14 @@ from __future__ import annotations
 
 import re
 
-FIELDS = ("DECISION", "CAPTURE", "NEXT", "HEAT", "ROMANCE", "ALMOST-STOPPED", "WHY")
+FIELDS = ("DECISION", "CAPTURE", "NEXT", "ENDING", "HEAT", "ROMANCE", "ALMOST-STOPPED", "WHY")
+# ENDING appears only on a volume's last chapter, when progress is on (2026-12-24).
 SCORES = ("CAPTURE", "NEXT", "HEAT", "ROMANCE")
 
 _EMPH = r"(?:\*\*|__|\*|_)?"
 LABEL_RE = re.compile(
     rf"^[ \t]*(?:[-*+][ \t]+)?{_EMPH}"
-    r"(DECISION|CAPTURE|NEXT|HEAT|ROMANCE|ALMOST[- ]STOPPED|WHY)"
+    r"(DECISION|CAPTURE|NEXT|ENDING|HEAT|ROMANCE|ALMOST[- ]STOPPED|WHY)"
     rf"{_EMPH}[ \t]*:{_EMPH}[ \t]*(.*?)[ \t]*$")
 # Lines that close a field without being one: headings, rules, section heads.
 _BOUNDARY_RE = re.compile(
