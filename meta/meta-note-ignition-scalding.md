@@ -1,5 +1,7 @@
 # Companion note — Ignition (`ignition-scalding`)
 
+> **Recolored (author 2026-12-25):** Pace keeps Vee's sheets for Randi — a gift, meant to bring her closer to Vee, mistaken or not; the sheets are the planned escalation, and Randi likes them. The taste is an accident: Pace wakes in his chair when she arrives, and Randi controls the striptease, keeping him from remembering he forgot to shower. The taste both excites and scalds her. From then on Pace never changes the sheets for Randi, but still does for Vee. Randi has gnosis, secret knowledge. Pace has known since {{The Pointing Game}} that the threesome is a dodge; Ignition takes it from conceptual to bodily. It still lights Randi's escalation with Vee, and pivots into the partner shopping. *Supersedes Pace leaving Vee on himself on purpose (`ignition-scalding.md:167`, revision owed).*
+
 Scene-specific design for `scenes/ignition-scalding.md`. Structure and craft authority for this chapter; defers to the Bible on character and to `meta-plan-chronology.md` on placement.
 
 ## Structure

@@ -92,6 +92,7 @@ Her body is named with increasing directness; his is withheld to the last. Prese
 - **Penetration:** *drive* (`{{Nothing Underneath}}`), *breach* (`{{Vee on the Bench}}`), *fill / seated / take him up into.* **`thrust` is absent — keep it absent.**
 - **Orgasm (intransitive):** *came, went over, went off, broke over her, came apart.* The involuntary interior cluster: *clenching and pulling and milking; clenched down on.*
 - **`fuck`:** used exactly *once* in the whole drafted corpus (`{{Nothing Underneath}}`, unremarkably, at the graceless reunion peak). Not forbidden — but it is a once-a-book word. If you reach for it, that had better be why.
+  *Updated (author 2026-12-25): no fixed count. The corpus now carries it several times (`remembrance.md:81`, `gesso.md:61`, `my-pleasure.md:77`, `barely-stings.md:53`, `gone.md:148`, `nothing-underneath.md:93`), and the merged final volume spends it at least twice ("Fuck Brooke" at {{Choices}}, the callback to `gone.md:148`; the "fuck-me pumps"). The test stands: every use deliberate — if you reach for it, that had better be why.*
 - **Spanking has its own cluster:** monosyllabic Anglo-Saxon — *hit, struck, came down, fell, landed, laid down* — always paired with the aftercare verb *soothed.* (Sexual touch gets the slower, varied verbs above; the strike gets the blunt ones. The contrast is the point.)
 
 ### Two non-verbal channels that carry the explicit

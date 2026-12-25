@@ -1,5 +1,7 @@
 # Condensed — The Drawer, First Visit (off-page event)
 
+> **Recolored (author 2026-12-25): the scrunchies are no longer a gaslight; they are a mystery the reader solves, and Randi's way to get closer to Vee.** Opportunity: in {{For You}} (Pace POV) Randi spends too long in the bathroom. She takes from the dish of *used* scrunchies, not the fresh ones on the form, because she wants something Vee has worn. Evidence: at {{Claim}} the used dish seems lower to Vee — a light touch. Sighting: a couple of Randi–Vee scenes after the break, Randi wears one and Vee is pleased; she reads it as closeness, and it is closeness, just stolen. Vee putting on her scrunchies is planted a couple of times in this volume. {{Grain #3 — The Restoration}} is cut; Vee's self-doubt is dropped; {{The Found Hair}} is cut. This doc describes the superseded gaslight design. See `meta-plan-volume-arcs.md`.
+
 > **Timing moved (author 2026-12-17):** the taking happens on Randi's {{For You}} visit (Mar 3–4), days after she learns at {{Cabin Debrief Brunch}} that Vee has a key — the final charge, after {{Inversion}}. Text below that places it "within days of {{Inversion}}" (mid-to-late February) is superseded in timing; grains follow in Volume Four.
 
 *EVENT · NOT A SCENE · never rendered · ~mid-to-late February, a weekday afternoon · no POV*

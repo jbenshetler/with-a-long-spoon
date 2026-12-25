@@ -1,5 +1,7 @@
 # Condensed — Grain #3 — The Restoration (The Loud One)
 
+> **Recolored (author 2026-12-25): the scrunchies are no longer a gaslight; they are a mystery the reader solves, and Randi's way to get closer to Vee.** Opportunity: in {{For You}} (Pace POV) Randi spends too long in the bathroom. She takes from the dish of *used* scrunchies, not the fresh ones on the form, because she wants something Vee has worn. Evidence: at {{Claim}} the used dish seems lower to Vee — a light touch. Sighting: a couple of Randi–Vee scenes after the break, Randi wears one and Vee is pleased; she reads it as closeness, and it is closeness, just stolen. Vee putting on her scrunchies is planted a couple of times in this volume. {{Grain #3 — The Restoration}} is cut; Vee's self-doubt is dropped; {{The Found Hair}} is cut. This chapter is cut; the doc is kept as history. See `meta-plan-volume-arcs.md`.
+
 *VIGNETTE (Vee POV, mirror-time) · Architecture complete, prose not drafted · April, after stakes/trust are high · slot TBD, deeper in*
 
 Vee has depleted the form to ~20. Randi returns ~4 (20 → 24) — the form goes **up**. In Vee's model of the world this is not improbable but impossible: the drawer is hers, he never touches it (the gift's whole grammar, founded at {{Above Him}}), and she never re-threads the form. Because she's been half-watching since the First Flicker and the base is low, +4 is unmissable. Direction beats magnitude: a small change in the impossible direction is louder than a large one in the plausible direction.

@@ -1,5 +1,7 @@
 # Condensed — Grain #2 — Worn in Plain Sight
 
+> **Recolored (author 2026-12-25): the scrunchies are no longer a gaslight; they are a mystery the reader solves, and Randi's way to get closer to Vee.** Opportunity: in {{For You}} (Pace POV) Randi spends too long in the bathroom. She takes from the dish of *used* scrunchies, not the fresh ones on the form, because she wants something Vee has worn. Evidence: at {{Claim}} the used dish seems lower to Vee — a light touch. Sighting: a couple of Randi–Vee scenes after the break, Randi wears one and Vee is pleased; she reads it as closeness, and it is closeness, just stolen. Vee putting on her scrunchies is planted a couple of times in this volume. {{Grain #3 — The Restoration}} is cut; Vee's self-doubt is dropped; {{The Found Hair}} is cut. This doc describes the superseded gaslight design. See `meta-plan-volume-arcs.md`.
+
 *Vignette-thread · Architecture complete, prose not drafted · first at the first Randi meeting after Spring Break, recurring after · seen only in Vee-POV scenes*
 
 Randi wears Vee's scrunchies around Vee — and Vee is **thrilled**: the glamour queen is mimicking *her* style. And not just the style — *her color*: the deep green that isn't in the local stores.

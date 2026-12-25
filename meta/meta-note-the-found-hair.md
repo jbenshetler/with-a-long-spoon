@@ -1,5 +1,7 @@
 # Notes — The Found Hair (spring trace)
 
+> **Recolored (author 2026-12-25): the scrunchies are no longer a gaslight; they are a mystery the reader solves, and Randi's way to get closer to Vee.** Opportunity: in {{For You}} (Pace POV) Randi spends too long in the bathroom. She takes from the dish of *used* scrunchies, not the fresh ones on the form, because she wants something Vee has worn. Evidence: at {{Claim}} the used dish seems lower to Vee — a light touch. Sighting: a couple of Randi–Vee scenes after the break, Randi wears one and Vee is pleased; she reads it as closeness, and it is closeness, just stolen. Vee putting on her scrunchies is planted a couple of times in this volume. {{Grain #3 — The Restoration}} is cut; Vee's self-doubt is dropped; {{The Found Hair}} is cut. This chapter is cut; the doc is kept as history. See `meta-plan-volume-arcs.md`.
+
 *A cross-scene thread: a single trace of another woman in Pace's house, found and waved off by Vee in the spring. Planted in `meta-note-above-him.md` (Sheri named as the safe woman); paid off — bookended — at the threesome reveal. This note owns the beat and its guards; the scrunchie campaign it complements lives in `meta-plan-scrunchie-gaslight.md` and chronology flag 3.*
 
 ---
