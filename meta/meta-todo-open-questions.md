@@ -743,3 +743,5 @@ Raised at drafting; none acted on. Author to review.
 
 **{{Grace}} capture re-read deferred (author 2026-12-24):** the ch79 gates predate the coda, the orientation paragraph and the blazon compression (`c9102652`); re-read when Volume Four drafting settles, to test whether the blazon drift complaints eased.
 
+**{{Known}} (`known.md`, first draft 2026-12-25):** 13 "the way" hits held for the author's judgement, two at a time (paused at items 1–2: `:55` Cassie's can label, `:87` the heat in the pipes); other lint ASK hits unreviewed. Capture first read (ch80, 8 lanes): all CONTINUE, CAPTURE 9–10, NEXT 10. Ergo fsog almost-stopped on "one sentence, and then she was allowed" ("she turned Pace's request into a permission slip"): Vee's own framing of the Telling (`meta-arch-vivienne.md:81`, tell not ask); one-word alternative on file ("and then it was hers"). Sonnet slow spots (one vendor): the pool and wardrobe stretch; the Kayla/Danny catalogue.
+
