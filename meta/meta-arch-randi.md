@@ -83,6 +83,12 @@ So the operation is **sadism on Vee and masochism on herself in one gesture** â€
 
 ---
 
+## Crying in front of Vee (author 2026-12-24)
+
+Since {{The Bench}} Randi has kept her tears out of sight (the locked bathroom). The first time Vee sees her cry is {{Known}}, over her father's loans (MIRA); no earlier chapter has it. Crying does not name her need, so it sits inside the Need Engine guard; Vee's "I know" is what she gets, not what she asked for.
+
+**She chooses her offenses (author 2026-12-25).** At {{Known}} she is less drunk than Vee reads her: "I can't go back to the house drunk like this" chooses the smaller violation and Vee's bunk, knowing Vee will take care of her. The tears are real; the helplessness is partly arranged. She admits it in the grovel after the threesome. At {{Choices}} (Sep 7, 2027) she chooses again, out loud and at full price: Vee over the house ("I chose.").
+
 ## Her love for Pace (author 2026-12-23)
 
 Randi loves Pace, with a different love from her love for Vee. **Vee is the love she will not risk:** the master need, aliveness itself, which she cannot have because she will not risk for it (the safe nothing chosen at {{Fairytale}}). **Pace is the love she has:** the one who sees her, the one room where she is not the queen; refuge, not longing. She has said it only deniably: "She's not the only one in love" (`my-pleasure.md:213`; the referent stays unresolved, `meta-note-my-pleasure.md:53`). Real and instrumental at once, as with Vee: the forgery uses him, and {{Pillows}} shows the love. The triangle is symmetrical: Pace and Randi each love the other second, both turned toward Vee. At the end they are apart (`meta-plan-volume-arcs.md`, Volume 5).

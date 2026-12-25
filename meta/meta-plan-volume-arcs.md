@@ -239,4 +239,6 @@ Cassie ({{Unpacking}}, {{Some of Mine}}, the game); the floor friends ({{Across}
 - **C:** the plan's endgame; to name.
 - **The ending (author 2026-12-23; working):** the book is one year, on campus, closed. Pace and Randi end apart, a tragedy for both, shown without Vee ever seeing either of them again; she learns it secondhand (e.g. from Cassie: Pace has left the university, Randi no longer lives in the house). How and when she learns it is open.
 
+  *Superseded (author 2026-12-25): the ending is now a happy ending, the three together, a polyamorous romance. This passage describes the old tragic ending; to be redesigned.*
+
 **The taste ladder across the series (author 2026-12-17):** Volume One, seen wanting → Volume Three, her wetness accepted when he takes it → Volume Four, tasting herself → Volume Five, a woman's taste. Each volume's body step is a new rung.

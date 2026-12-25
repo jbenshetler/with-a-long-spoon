@@ -225,6 +225,8 @@ By {{Cropped}}'s porch movement, he knows what Vee is offering, knows he loves h
 
 **The heartbreaks (author ruling 2026-11-18; amended 2026-12-23).** He says *I love you* three times in his life, to Daphne, to Randi and to Vee, and each time his heart is broken. The Vee break is Vee leaving after the threesome reveal; he and Randi end apart. Pace is never on the page after the reveal — he and Randi hid the structure from her for a year, and she gives them not one minute more — so the heartbreak is never rendered; the reader does the sum.
 
+*Superseded (author 2026-12-25): the ending is now a happy ending, the three together, a polyamorous romance. This passage describes the old tragic ending; to be redesigned.*
+
 The vow gives him his story afterward. *I was protecting myself. I did not lie.* He can know the immediate failure and still believe the silence limited the damage. He never sees that the vow was the wound.
 
 ---
@@ -299,6 +301,8 @@ Pace's long spoon is the method. He uses it correctly — each deed a declaratio
 ---
 
 ## The Future — Slow Attenuation
+
+*Superseded (author 2026-12-25): the ending is now a happy ending, the three together, a polyamorous romance. This passage describes the old tragic ending; to be redesigned.*
 
 *Unsettled (author 2026-12-23): this assumes Pace is rendered after the reveal, which may not happen. The book is one year, on campus, closed; a future state may not be rendered at all.*
 

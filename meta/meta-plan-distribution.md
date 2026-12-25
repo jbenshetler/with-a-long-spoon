@@ -205,6 +205,8 @@ B&N (2024-08-28).
     dangerous/morally-gray man; no-villain is its structural opposite. Do **not** court
     the "wreck me with a bad man" reader — wrong reader.
   - **Register is literary bittersweet** — tragic complicity among good people,
+
+    *Superseded (author 2026-12-25): the ending is now a happy ending, the three together, a polyamorous romance; this register line describes the old tragic ending.*
     ascendant through loss. Ending-valence reference (tone, not content): *Call Me By
     Your Name* (warm, interior, no villain, a love ending in loss that *enlarges* the
     protagonist).

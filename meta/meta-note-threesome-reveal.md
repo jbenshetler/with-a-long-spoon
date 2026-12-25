@@ -213,6 +213,8 @@ Shell-shocked and bitter; leaves soon. Reads Pace’s involvement as betrayal �
 - **Pace:** between them; never saw any of it; holding a consent architecture with a hole in it; about to discover the betrayal he committed without intending one.
 - **Nobody gets resolution. Everybody gets the truth.** Not happy, not tragic — true.
 
+  *Superseded (author 2026-12-25): the ending is now a happy ending, the three together, a polyamorous romance. This passage describes the old tragic ending; to be redesigned.*
+
 ### The exit — objects over people, the closed door
 
 She **integrates rather than breaks down** — a **half-minute of not breathing**, cold reconstruction, not a scene. She frees herself, removes the blindfold, sees Randi's face (above), then Pace's smiling, oblivious face (oblivious because she is integrating, not emoting). She pulls on just enough clothes, **ignores what Pace and Randi are saying**, and leaves looking at the **objects, not the people** — the closed door, the not-looking-back. Three fates, layered so it never reads as a symbol-inventory:

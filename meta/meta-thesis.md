@@ -2,6 +2,8 @@
 
 *Master statement of the novel's central claim. Companion to `meta-arch-pace.md`, `meta-arch-randi.md`, `meta-arch-vivienne.md`, and the Global Craft Rules in `meta-arch-bible.md`.*
 
+*Superseded in part (author 2026-12-25): the ending is now a happy ending, the three together, a polyamorous romance; the book has drifted from this thesis, and the destruction arc below no longer governs the ending. Passages on the ending ("It is not that they could not have chosen otherwise", the yes-with-data section, "The Cassie scene delivers the thesis") describe the old tragic design; to be redesigned.*
+
 *Novel title: **With a Long Spoon.***
 
 ## The Logline

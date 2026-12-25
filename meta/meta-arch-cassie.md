@@ -17,6 +17,8 @@ She is the **Cassandra device**: she sees clearly and is not believed. **Never n
 
 The **reconciliation with Cassie at the end may matter more than the one with Pace** — she is the only relationship in the novel built on actual mutuality. (She is also the thesis-delivery vehicle at the very end — the canonical line (author, 2026-08-21): *"A year of the closest friendship of your life, the best romance, the best sex of your life getting better each week. And you have a bad breakup at the end. Where do I sign up?"* — see `meta-arch-vivienne.md`, "The Cassie Scene." **Guard:** the line lands as genuine incomprehension, never callousness — she prices the year from outside, accurately, minus the one term she cannot see; Vee receives it without correcting her (the last mercy running the other direction). She is right within the available frame — she has the facts (Vee tells her everything) but not the lived loss, and the cost cannot be known until it is paid; Vee is right on hers; the reader holds both. Her yes has coin behind it: she has sampled the ordinary version (the dating history, above) and knows exactly how far above baseline the offer sits — seeded once, at the ~mid-May channel beat. The history stays off-page even here; the conviction carries it.)
 
+*Superseded in part (author 2026-12-25): the ending is now a happy ending, the three together, a polyamorous romance; the Cassie reconciliation stays, but no longer instead of Pace's. To be redesigned.*
+
 ---
 
 ## Look
