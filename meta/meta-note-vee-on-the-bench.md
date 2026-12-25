@@ -1,5 +1,7 @@
 # Note — Vee on the Bench (how to render)
 
+> **{{Vee on the Bench}} (author 2026-12-25):** full acceptance of her body and her taste; {{First Taste}} merges into it (which also clears the First Taste/Bench date conflict). Pace never names Randi; the bench ends on her taste accepted. *Supersedes the act-three design (Pace's fantasy proposals naming Randi; the off-bench naming), which risked landing as manipulation.* **The naming (author 2026-12-25; its own chapter or panel, ~mid-May, after the bench):** a very fun day with Randi ({{Ordinary Hang}}'s material) with real charge, ending unresolved on a goodbye-kiss rung; that night at Pace's, after sex (not rendered), tender, under the stars, Vee not sexually charged in the moment, she names Randi to Pace — in the frame of lust, in a voice too gentle for it. The want survives the discharge, so it cannot be only lust. Pace receives it and does not steer.
+
 *Companion to `meta-condensed-vee-on-the-bench.md`. How to write the chapter, not what goes in it.*
 
 ## The core move: re-render, don't skip
