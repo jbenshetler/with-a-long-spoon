@@ -741,3 +741,5 @@ Raised at drafting; none acted on. Author to review.
 
 **Volume Three as a volume (first volume read, 2026-12-24; `gate-ch078.vol.md`, eight default lanes):** ENDING 8–10 (mean 9.25), VOLUME 8–10 (mean 8.9); every lane opens Book Four. Carried: the mixer through Valentine's ({{On Her Floor}}, Cassie's question, {{Inversion}}, {{Gesso}}, {{Pillows}}). Sagged, four models: the middle's loop (Vee tells Randi, is aroused, masturbates, explains it through Pace; sol sapphic, both deepseek lanes, sonnet sapphic), "the same-denial chapters" ch59–66 (deepseek rom-grad), "the same realization told three ways" (sonnet sapphic); helium: ch57–58 as two dorm breathers right after Brooke. Sonnet sapphic names the Keith lift again (with the ch76 note above). Two lanes misplaced the sag in Volume Two (fixed in the volume question since).
 
+**{{Grace}} capture re-read deferred (author 2026-12-24):** the ch79 gates predate the coda, the orientation paragraph and the blazon compression (`c9102652`); re-read when Volume Four drafting settles, to test whether the blazon drift complaints eased.
+
