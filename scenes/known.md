@@ -8,11 +8,11 @@ Meg's door was open, two down, and the smell of popcorn was coming out of it int
 
 "There she is," Kayla said, before Vee was all the way in. "There she *is*. Meg, look who it is. Sit. Sit, you have to sit, you can't just stand in the door like the RA."
 
-Vee sat. Meg's bed took the three of them the way it always had, Meg at the head with her back to the wall and the bowl in her lap, Kayla cross-legged at the foot with her curls going everywhere, and Vee in the middle on the blanket she'd brought from her own room in September and never taken back. The radiator under the window was ticking. Somebody down the hall had music on, low, just the bass of it coming through the cinderblock.
+Vee sat. Meg's bed took the three of them, Meg at the head with her back to the wall and the bowl in her lap, Kayla cross-legged at the foot with her curls going everywhere, and Vee in the middle on the blanket she'd brought from her own room in September and never taken back. The radiator under the window was ticking. Somebody down the hall had music on, low, just the bass of it coming through the cinderblock.
 
 "I've been here," Vee said. "I live here."
 
-"You have not been here. You have been a rumor." Kayla took a handful of popcorn out of the bowl without looking at it. "Meg saw you running for the elevator this morning with your hair wet and your shoes in your hand. That's the first sighting in a week. And you never told us. You never *told* us."
+"You have not been here. You have been a rumor." Kayla took a handful of popcorn out of the bowl without looking at it. "Meg saw you running across the quad this morning with your hair coming down. That's the first sighting in a week. And you never told us. You never *told* us."
 
 "Told you what?"
 
@@ -30,7 +30,7 @@ Vee smiled. It came up in her before she'd decided anything, the whole weekend c
 
 "He looked nice," Meg said again, and ate a piece of popcorn, and that was the end of the subject from her side.
 
-Vee laughed. She laughed and leaned back against the wall beside Meg's shoulder and let Kayla go on, and under the laughing she was putting it in order, the way she would tell it when Kayla came up for air. The rose first. One red rose in a little glass vase on her desk, gone dark now at the edges, that she hadn't been able to throw out. The card, which she could say by heart and wouldn't, not to anybody, not even here. The weekend. You could tell them the weekend; she'd leave the shape of it and keep the rest, the way she always did, and they'd scream anyway. That was three. That was a good list.
+Vee laughed. She laughed and leaned back against the wall beside Meg's shoulder and let Kayla go on, and under the laughing she was putting it in order for when Kayla came up for air. The rose first. One red rose in a little glass vase on her desk, gone dark now at the edges, that she hadn't been able to throw out. The card, which she could say by heart and wouldn't, not to anybody, not even here. The weekend. You could tell them the weekend; she'd leave the shape of it and keep the rest, and they'd scream anyway. That was three. That was a good list.
 
 And Randi's.
 
@@ -46,7 +46,7 @@ Cassie had been up already. Cassie was always up already. The overhead light was
 
 "You dropped this."
 
-Vee opened her eyes. The room was cold the way it always was in the mornings, Cassie's window open its two inches, the radiator not yet awake, and the cold was on her, all down one side of her, her shoulder and her arm and more than that. She looked down. The flannel had come open in the night. It had come open and come halfway off, the way it did when she turned too many times, and the covers had gone down to her waist with it, and there she was in the lamplight, one whole side of her, a foot from Cassie's face.
+Vee opened her eyes. The room was cold, Cassie's window open its two inches, the radiator not yet awake, and the cold was on her, all down one side of her, her shoulder and her arm and more than that. She looked down. The flannel had come open in the night. It had come open and come halfway off, and the covers had gone down to her waist with it, and there she was in the lamplight, one whole side of her, a foot from Cassie's face.
 
 She got the covers. She got them up to her chin with one hand, fast, and with the other hand she reached, because Cassie was holding something up to her over the edge of the mattress and she knew what it was before she saw it.
 
@@ -80,7 +80,7 @@ Vee said yes, from the beginning. She said it was fine. She ate some popcorn. No
 
 ---
 
-That night she lay in the top bunk in his flannel, buttoned, and the radiators came up through the building after midnight the way they always did, knocking from pipe to pipe like somebody walking through the walls. Below her Cassie slept. The window let its thin line of cold across the room.
+That night she lay in the top bunk in his flannel and nothing else, and the radiators came up through the building after midnight, knocking from pipe to pipe like somebody walking through the walls. Below her Cassie slept. The window let its thin line of cold across the room.
 
 She had been at his house this morning. That was all. Last night she had been in his bed, and the two nights before that at the cabin, and her body had not caught up to the fact that she was here.
 
@@ -118,7 +118,7 @@ At four she swam.
 
 The pool was nearly empty. Two boys in the far lanes doing something with kickboards, and a woman her mother's age in the slow lane going up and back with her head out of the water like a swan, and the lifeguard in his chair with his chin in his hand. Vee took the lane by the wall. She pulled the cap down and fitted the goggles and pushed off, and the water closed over her, and there was the black line.
 
-The first lengths were nothing. They were always nothing; her shoulders arguing, her breath too fast, the cold getting into her. Then the body took over, the way it had since she was twelve, and her arms went over without being asked, and the water came over the back of her neck every third stroke, and her head started to go quiet.
+The first lengths were nothing. They were always nothing; her shoulders arguing, her breath too fast, the cold getting into her. Then the body took over, and her arms went over without being asked, and the water came over the back of her neck every third stroke, and her head started to go quiet.
 
 It went quiet. And then, in the quiet, it didn't.
 
@@ -150,21 +150,23 @@ Then the drill. Cap off. The rinse in the pool showers, the water lukewarm and h
 
 In her room she stood in front of the closet.
 
-She had meant to wear the green sweater. She had thought about it, a little, in the morning. The soft one, the moss one, the one that stopped at her collarbone. It was on its hanger. She looked at it.
+She had meant to wear the green sweater. The soft one, the moss one, the one that stopped at her collarbone and didn't pretend to be anything. It was on its hanger. She looked at it, and put it back.
 
-Then she took his flannel off the hook on the back of the door, where it lived in the daytime, and put it on over the T-shirt she was already wearing, and did up the buttons. All of them. All the way up to the one under her chin, which she never did, which nobody did. She kept the sweatpants on. She looked at herself in the little mirror over the sink, the one that quit at her chest, and her face looked back out of the top of his collar, scrubbed and pink from the pool, hair wet, nothing on her mouth.
+She had it under control. That was what she'd worked out in the water, somewhere around the fortieth length, before she lost the count. The mixer had been a party. Randi had said so herself, after: a performance, for a boy across the room, and they'd been good at it, and that was all. People played games at parties. It didn't mean you couldn't wear what you liked to a Tuesday class.
 
-It was fine. It was a class. Nobody dressed up for a Tuesday.
+So she dried her hair. Properly, all of it, with the dryer she hardly ever bothered with, until it came down past her shoulders dark and loose and full of the pool's weight. She put on the black sweater, the fitted one with the wide neck that showed her collarbones and stopped at her waist, and the good jeans, and the boots. The pearls. And at the little mirror over the sink, the one that quit at her chest, the tomato red, the one she wore with Randi. She pressed her lips together and looked.
+
+It was fine. She looked good. You were allowed to look good.
 
 She got her coat.
 
 ---
 
-Randi was there before her. Back third, on the aisle, the coat folded over the seat beside her. She looked up when Vee came down the row, and her eyes went over Vee once, quick, top to bottom, the wet knot and the flannel buttoned up to the chin and the sweatpants and the boots, and something happened at the corner of her mouth and was gone.
+Randi was there before her. Back third, on the aisle, the coat folded over the seat beside her. She looked up when Vee came down the row, and her eyes went over Vee once, top to bottom, the hair down and the black sweater and the red mouth, and came back up, and stayed a second on the mouth.
 
-"Hey, you," Randi said.
+"Hey, gorgeous," Randi said.
 
-"Hey."
+"Hey, you."
 
 Vee sat. Randi's knee didn't come over. Randi was sitting with both feet flat on the floor and her notebook open and her pen in her hand, and the pen was clicking. Click, and click. She didn't seem to know it was.
 
@@ -194,7 +196,7 @@ When Marsh let them go it was still there. Randi closed the notebook on it witho
 
 ---
 
-Outside it was cold enough to make Vee's wet hair ache at the roots. She pulled her coat tighter over the flannel. Randi came down the steps beside her and didn't take her arm.
+Outside it was cold enough to sting. Vee pulled her coat tighter over the sweater. Randi came down the steps beside her and didn't take her arm.
 
 At the bottom of the steps, where they always turned left for the loft, Randi stopped.
 
@@ -216,7 +218,7 @@ It was darker inside than out. A long bar down one side with the bottles lit fro
 
 On a Tuesday it was nearly empty. They took the last booth, the one by the back hall. Randi slid in and put her bag on the seat beside her and her coat over the bag, and Vee sat across from her, and a waitress came, a girl with a tired ponytail and a pen behind her ear.
 
-"Two vodka sodas," Randi said. "With lime. Please."
+"Two skinny margaritas," Randi said. "Rocks, salt. Please."
 
 The waitress looked at Vee.
 
@@ -226,7 +228,7 @@ The waitress looked at Vee.
 
 "I'm good," Randi said. "Thank you."
 
-The drinks came fast. Randi squeezed her lime in and dropped it to the bottom and drank, not a sip, a real drink, a third of the glass, and set it down, and looked across the booth at Vee with the full brightness of her face, the lamp of it, coming up all at once, as if somebody had found the switch.
+The drinks came fast, pale and cloudy, salt on the rims. Vee looked at the salt. Randi drank, not a sip, a real drink, a third of the glass, and set it down, and looked across the booth at Vee with the full brightness of her face, the lamp of it, coming up all at once, as if somebody had found the switch.
 
 "Okay," she said. "Tell me about the weekend. The mystery weekend. Where did he take you. I want all of it."
 
@@ -240,7 +242,7 @@ Randi laughed. "And he said?"
 
 "He said, 'It's rustic.'" She did his voice, flat and mild, and Randi laughed again, harder, with her hand at her throat.
 
-She told the porch. The thermos of tikka masala that he'd made that morning and carried up still hot. The cider. The lake on Saturday with the ice lacing the edge of it. She left out the plum, and the mirror, and what had happened on the rug in the clear gray light with her eyes covered. She left out what he'd made her a blindfold out of. Some things you didn't tell even Randi. Some things you didn't tell, she was finding, the more they mattered, and it surprised her a little, that she had a place now she didn't take Randi into.
+She told the porch. The thermos of tikka masala that he'd made that day and carried up still hot. The cider. The lake on Saturday with the ice lacing the edge of it. She left out the plum, and the mirror, and what had happened on the rug in the clear gray light with her eyes covered. She left out what he'd made her a blindfold out of. Some things you didn't tell even Randi. Some things you didn't tell, she was finding, the more they mattered, and it surprised her a little, that she had a place now she didn't take Randi into.
 
 "And Saturday morning," she said, "we were on the porch, with coffee. And he went inside. And he came back out with a box."
 
@@ -296,7 +298,7 @@ Randi was quiet a moment.
 
 "No," Vee said. "House." She didn't know why she'd told her that part. She hadn't meant to. "It doesn't matter. It's how he talks. He's very — exact."
 
-"He is," Randi said. "He's very exact." The waitress set down two more glasses and took the empty one away, and Randi squeezed the lime into one of the new ones and drank, and set it down, and smiled again, and the smile was a little smaller than before, but it was still a smile, and it was still for Vee. "It's beautiful, gorgeous. It really is."
+"He is," Randi said. "He's very exact." The waitress set down two more glasses and took the empty one away, and Randi pulled one of the new ones over and drank, and set it down, and smiled again, and the smile was a little smaller than before, but it was still a smile, and it was still for Vee. "It's beautiful, gorgeous. It really is."
 
 ---
 
@@ -352,15 +354,15 @@ Randi didn't move.
 
 Randi went still under her arm. Not the stillness of before; another kind. Vee could feel it all through her, through the coat and the sweater and the narrow shoulders, every part of her stopping at once, the way a person stops on a stair in the dark when there's one less step than they thought.
 
-Then she turned her face into Vee's shoulder, into the flannel, and cried.
+Then she turned her face into Vee's shoulder, into the black wool, and cried.
 
-She didn't make any noise at first. Vee only knew because the shoulders went, under her arm, and then the breath went, a long shaking breath in and a worse one out, and then there was noise, small and wet and terrible, muffled in the flannel, and Randi's hand came up and took hold of the front of Vee's coat and held on.
+She didn't make any noise at first. Vee only knew because the shoulders went, under her arm, and then the breath went, a long shaking breath in and a worse one out, and then there was noise, small and wet and terrible, muffled in the wool, and Randi's hand came up and took hold of the front of Vee's coat and held on.
 
 Vee had never seen her cry. Not once. Not in all of it. She'd seen Randi laugh until she cried, at Keith, two weeks ago, but that was laughing, that was the opposite. She had cried on Randi. In Randi's room in January she had cried on Randi for an hour, and Randi had held her. Randi had never once cried on her.
 
-She held her. She held her the way she'd been held: her arm around the shoulders and her chin down near the top of Randi's head, where the hair was smooth and smelled of the bitter orange, and her other hand coming up to the back of Randi's neck and staying there. She didn't say anything else. There wasn't anything else. She rocked a little, without meaning to, the way you would.
+She held her. She held her the way she'd been held: her arm around the shoulders and her chin down near the top of Randi's head, where the hair was smooth and smelled of the bitter orange, and her other hand coming up to the back of Randi's neck and staying there. She didn't say anything else. There wasn't anything else. She rocked a little, without meaning to.
 
-"I'm sorry," Randi said into the flannel, after a while.
+"I'm sorry," Randi said into her shoulder, after a while.
 
 "Don't."
 
@@ -368,7 +370,7 @@ She held her. She held her the way she'd been held: her arm around the shoulders
 
 "I don't care."
 
-"It's his shirt."
+"It's your good sweater."
 
 "I don't care," Vee said, and meant it, and held on.
 
@@ -418,7 +420,7 @@ She opened her eyes. Randi was looking at the burger.
 
 Vee held it out.
 
-She didn't think about it. She held it out the way she was holding it, in both hands, between them, and Randi looked at it, and then at Vee, and then leaned forward and took a bite of it out of Vee's hands.
+She didn't think about it. She held it out in both hands, between them, and Randi looked at it, and then at Vee, and then leaned forward and took a bite of it out of Vee's hands.
 
 A real bite. Not a polite one. Randi's mouth opened wide on it and closed and she pulled back with her cheeks full and her eyes shut, chewing, and a little grease on her chin, and the berry lipstick, what was left of it, printed on the bun at the edge of the bite.
 
@@ -434,7 +436,7 @@ Vee turned the burger in her hands. Randi's bite had taken a curve out of one si
 
 Then she put her own mouth there, where Randi's had been, and took the next bite.
 
-They ate the whole thing like that. Vee holding it, and the two of them taking turns, and the fries going down until there were only the little burnt ones at the bottom that Randi said were the best part and Vee said were a crime. Randi had two more vodka sodas. Vee had one. Somewhere in there the jukebox ran out of songs and nobody fed it, and the TVs went on showing basketball to no one, and the waitress came by and dropped the check without being asked and Randi paid it before Vee could see it, with a card she slid out of her coat without looking.
+They ate the whole thing like that. Vee holding it, and the two of them taking turns, and the fries going down until there were only the little burnt ones at the bottom that Randi said were the best part and Vee said were a crime. Randi had two more margaritas. Vee had one. Somewhere in there the jukebox ran out of songs and nobody fed it, and the TVs went on showing basketball to no one, and the waitress came by and dropped the check without being asked and Randi paid it before Vee could see it, with a card she slid out of her coat without looking.
 
 When there was nothing left in the basket Randi leaned her head back against the wood of the booth and closed her eyes.
 
@@ -464,7 +466,7 @@ The car let them out at the door of Vawter, under the light. Randi stood up out 
 
 "I'm completely fine."
 
-They got through the lobby, Vee's arm around her waist and Randi's arm around Vee's neck and the bag and the coat bumping between them. The girl at the desk looked up from her phone and down again. The elevator took its time, the way it always took its time, and when it came Randi leaned against the back wall of it with her eyes closed and her head tipped back and said, "Oh, I love elevators. Don't you love elevators. Nobody can get you in an elevator."
+They got through the lobby, Vee's arm around her waist and Randi's arm around Vee's neck and the bag and the coat bumping between them. The girl at the desk looked up from her phone and down again. The elevator took its time, and when it came Randi leaned against the back wall of it with her eyes closed and her head tipped back and said, "Oh, I love elevators. Don't you love elevators. Nobody can get you in an elevator."
 
 "Somebody could get on."
 
@@ -486,7 +488,7 @@ Vee stood over her with the bag and the coat. Randi smiled up at her from the fl
 
 "I'm not going anywhere."
 
-The door was ten feet down. Vee got her keys out, the four of them together, the brass one catching the light and then not, and found her room key, and fitted it, and the lock was stiff the way it always was, and she had to lean into it. The door stuck in its frame. She bumped it with her hip, twice, the way you had to, and it gave and swung in on the dark room and the cold coming off the window.
+The door was ten feet down. Vee got her keys out, the four of them together, the brass one catching the light and then not, and found her room key, and fitted it, and the lock was stiff, and she had to lean into it. The door stuck in its frame. She bumped it with her hip, twice, the way you had to, and it gave and swung in on the dark room and the cold coming off the window.
 
 She went back for Randi. Randi gave her both hands and Vee pulled, and Randi came up off the floor in one piece and leaned on her again, all the way, the last ten feet, and through the door.
 
@@ -494,15 +496,11 @@ Vee turned the lamp on. The room looked like itself. Cassie's bed made tight. Ca
 
 Randi stood in the middle of the floor and looked around at it.
 
-"This is your room," she said.
+"The last time I was in here," she said, "you were in that dress."
 
-"This is my room."
+"I remember."
 
-"I've never been in your room."
-
-"It's small."
-
-"It's perfect." Randi turned in a slow half circle, and Vee put a hand out in case. "It's so you. Look at it. It's so *you*."
+"You stood right there." Randi pointed at the floor in front of the closet, and turned in a slow half circle to do it, and Vee put a hand out in case. "Right there. In front of the mirror that stops." She smiled at the spot. "I remember everything about this room."
 
 "Sit down before you fall down."
 
@@ -512,31 +510,69 @@ Vee went to the dresser and got out sweats. Her own, the gray ones, the pants an
 
 "Here."
 
-Randi opened her eyes and looked at them, and at Vee, and took them. She stood up. She got her sweater up over her head, and it caught on her ponytail, and she stood there in the middle of the room with her arms up and her face inside the sweater, stuck, saying, "Help, help," into the wool, and Vee laughed and took the hem and pulled it the rest of the way up and off.
+Randi opened her eyes and looked at them, and at Vee, and didn't take them. She held out her foot instead.
+
+"I can't," she said.
+
+"You can't what?"
+
+"Boots. I can't do boots. I'll fall over." She looked at her foot as if it belonged to somebody else. "Please."
+
+So Vee knelt.
+
+She knelt on the cold floor in front of Cassie's chair, and Randi's hand came down on her shoulder and stayed there, for balance, light at first and then not light. The boots were black and tall and soft, and the zip ran up the inside of each one from the ankle to just under the knee. Vee found the tab. She drew it down, slow, because the zip caught, and the leather opened, and under it was Randi's leg, bare, cold from outside, the skin at the back of the knee and then the calf and then the ankle coming out under Vee's fingers one inch at a time, because there was no way to take off a boot like that without your hand going down the leg inside it.
+
+She eased the boot off over the heel. She set it down. Randi's foot was small and narrow and very cold, and Vee held it a second in her hand without meaning to, and then put it down on the floor.
+
+Randi's hand on her shoulder tightened, a little, and let go, and Vee did the other one.
+
+"Thank you," Randi said, above her.
+
+Vee stood up. Her knees had gone strange from the floor. She held out the sweatshirt again.
+
+Randi stood up too, and swayed, and put her arms straight up over her head, and waited.
+
+Vee looked at her.
+
+"I can't," Randi said, with her arms up.
+
+Vee took the hem of the sweater. She lifted it, and it came up, and her knuckles went up Randi's sides with it, there was nowhere else for them to go, over the silk of the camisole and then off the silk onto the skin where the camisole had ridden up, Randi's waist, the narrow bare ribs, cool and then not cool, and up under the arms, and the sweater caught on the ponytail and Randi said "Ow, ow," into the wool and laughed, and Vee worked it loose and pulled it the rest of the way up and off.
 
 Randi's hair came down out of it, half out of the tie.
 
-Under the sweater she was very small. Vee had known that, had always known it, from across tables, from beside her in the back third of a lecture hall, but she had not known it like this, a foot away, under the lamp. The narrow pale shoulders. The collarbones standing out. A camisole, ivory, silk, so fine it hardly counted. And freckles: a scatter of them across her chest, pale gold, and across the tops of her shoulders, that Vee had never seen because Randi had never once let them be seen.
+Under the sweater she was very small. Vee had known that, had always known it, from across tables, from beside her in the back third of a lecture hall, but she had not known it like this, a foot away, under the lamp. The narrow pale shoulders. The collarbones standing out. A camisole, champagne silk, so fine it hardly counted. And freckles: a scatter of them across her chest, dark brown, and across the tops of her shoulders, that Vee had never seen because Randi had never once let them be seen.
 
-Vee looked away. She looked at the window, at the two inches of dark, and held out the sweatshirt behind her without turning around.
+Vee's pulse was in her ears. She could hear it. She bunched the sweatshirt in her hands and held it up and open, and Randi ducked her head into it, and Vee pulled it down over her, the neck and then the arms, finding Randi's hands inside the sleeves and drawing them through, and tugged the hem down past her hips, and it was done, and she let go.
 
-Randi took it. Vee heard her get into it, the rustle of the cotton, a small grunt, and then, "Okay."
+"Skirt," Randi said. She turned around, slowly, holding out her arms for balance, and stood with her back to Vee. "There's a zip. I can't find it."
 
-When Vee turned back Randi was standing in the middle of the room in Vee's sweatshirt, and it came down over her hands and down past her hips, and the neck of it hung wide off one shoulder, and she was holding the sweatpants against her chest.
+It was at the back. It was a small zip, a hidden one, in the seam, and Vee found it with her fingers where it lay against the small of Randi's back, and drew it down. The skirt loosened. It slid, and stopped at the hips, and Randi made a small impatient sound and wriggled, once, and it went, all the way down, and lay in a ring around her bare feet on the floor.
 
-"These are enormous," she said.
+Vee looked.
 
-"They're normal."
+She hadn't meant to. It was there, at the height of her eyes as she started to kneel: the backs of Randi's legs, bare and pale all the way up, narrow and straight, a dancer's legs, the faint pink marks the boots had left at the knee, and where the sweatshirt stopped, a curve of champagne silk and the pale beginning of what it covered. Randi didn't move. She stood with her back to Vee and her arms out a little for balance and let her look, or didn't know, or didn't care.
 
-"They're enormous. I'm swimming." She held the hands out, the cuffs dangling empty past her fingers, and looked at them, delighted. "Look at me. I'm drowning."
+Vee looked at the cracked white letters across Randi's shoulders instead, the university's name, and knelt with the sweatpants held open low in front of her, the way you'd hold them for anybody, and said, "Step."
 
-"Put the pants on."
+Randi's hand came down on her head. On top of it, on her hair, and stayed there, the fingers spread. She stepped, one foot and then the other, into the legs of the sweatpants, and Vee drew them up. Up the calves, up past the knees, carefully, keeping her hands on the cotton, and then Randi squirmed, a little wriggle to help them over her hips, and the cotton went sideways and Vee's knuckles went with it, straight up the backs of Randi's thighs, bare skin, cool and smooth and then not cool at all.
 
-Randi put the pants on. She did it facing the closet, with her back to Vee, and her skirt came down and puddled at her feet and she stepped out of it, and the sweatpants went up and up and she had to roll the waist three times, and Vee looked at the floor, and at the rose, and at the ceiling, and at the box on the desk, until it was done.
+Randi giggled.
 
-Then Randi turned around, rolled and cuffed and drowned in gray cotton, her face bare and scrubbed pink, her hair down, and stood there in the lamplight looking at Vee.
+It came out of her high and sudden, a sound Vee had never heard her make, and her hand tightened on Vee's head and she squirmed again, worse, and said, "That *tickles*," and Vee said, "Hold *still*," and got the waistband up the last of the way to her hips, and let go of it there, fast, and Randi's hand slid off her hair.
 
-Vee had seen her mouth bare once, at the loft. She had never seen the rest of it. Bare, Randi's face was younger, and plainer, and stranger, and there was a scatter of freckles across her nose that Vee had never known were there. Her eyebrows were lighter than they looked when they were done. Her lashes, without anything on them, were pale at the tips.
+Randi rolled the waist over herself, twice, and pushed up the sleeves.
+
+She looked down at herself, at the gray cotton and the cracked white letters, and giggled again.
+
+"I'm wearing your PJs," Randi said, delighted, holding out her arms to show her. "Vee. Look. I'm wearing your *PJs*."
+
+Vee stayed on her knees a second on the floor, with nothing in her hands.
+
+Then she got up, and went to the sink, and ran the water, and didn't do anything with it.
+
+When Vee turned off the tap, Randi was standing in the middle of the room in the gray sweats, her face bare and scrubbed pink, her hair half out of its tie, looking at her.
+
+Vee had seen her mouth bare once, at the loft. She had never seen the rest of it. Bare, Randi's face was softer, and plainer, and stranger, and there was a scatter of freckles across her nose that Vee had never known were there. Her eyebrows were lighter than they looked when they were done. Her lashes, without anything on them, were pale at the tips.
 
 "What?" Randi said.
 
@@ -546,11 +582,31 @@ Vee had seen her mouth bare once, at the loft. She had never seen the rest of it
 
 "You don't look like a potato."
 
-"I look like a little potato in a sack."
+"I look like a little potato."
 
-"You look—" Vee stopped. "You look fine. Come on. Bed."
+"You look—" Vee stopped. "You look fine."
 
-Randi looked at the bunk. At Cassie's on the bottom, made tight, the pillow squared. At the ladder. At Vee's up top, the covers thrown back the way she'd left them that morning.
+Randi put her hand up to the back of her head, to the tie, half out, and tugged at it, and winced, and gave up.
+
+"Let me," Vee said. "You can't sleep on that. Sit."
+
+Randi looked at her. Then she nodded, and sat down on the edge of Cassie's chair, and turned it so her back was to Vee, and bowed her head a little, and waited.
+
+Vee stood behind her. The tie was one of the plain black ones, wound three times, caught now in a knot of fine black hair where the sweater had dragged it. She worked it with her fingertips. She went slowly, because she didn't want to pull, and because the hair was so fine it slid out of her fingers as soon as she had it, and because Randi's neck was right there under her hands, bent, pale, with the small hairs at the nape that had come loose of everything. The tie came free. She put it on the desk.
+
+The hair came down. It came down all at once, heavy and straight and black, past Randi's shoulders, smelling of the bitter orange and the cold and the bar, and Vee put her hands into it.
+
+She meant only to loosen it. To shake out the crease the tie had left so it wouldn't pull in the night. She drew her fingers through it from the scalp, slowly, and it ran through them like water, cool, so fine she could hardly feel it except as weight, and Randi's head came back an inch into her hands.
+
+Vee did it again. From the crown, back over the skull and down, her fingertips on the scalp and then the hair pouring through her fingers to the ends. Randi's eyes closed. Vee could see it in the little mirror over the sink, past Randi's shoulder: her bare face tipped back and her eyes shut and her mouth a little open.
+
+Somewhere at the back of Vee's own head, at the base of the skull, she could feel a hand closing in her hair. She hadn't thought about that. She didn't think about it now. She drew her fingers through again, and again, longer than the tie needed, longer than the crease needed, until Randi made a sound in her throat, very low, hardly a sound at all.
+
+Vee took her hands away.
+
+"There," she said. Her voice came out wrong, and she cleared it. "Bed."
+
+Randi looked at the bunk. At Cassie's on the bottom, made tight, the pillow squared. At the ladder. At Vee's up top, the covers still thrown back from the morning.
 
 "Up there?"
 
@@ -568,7 +624,7 @@ Vee stood at the bottom of the ladder with her hand still out.
 
 Good, she thought. Good. She'd been afraid she'd fall.
 
-She turned off the lamp. She took off her coat, and her boots, and stood in the dark a second in the sweatpants and his flannel, buttoned all the way up, and thought about changing, and didn't. She brushed her teeth at the little sink by feel. Then she went up the ladder, and swung her leg over, and lay down.
+She turned off the lamp. In the dark she took off her boots and the jeans and the black sweater and her bra, and took his flannel down off the hook on the back of the door. She slept in it with nothing under it. She always had. She stood a second holding it, and then she got her other sweatpants out of the drawer, the old ones with the paint on the knee, and put those on first, and then the flannel, and did up the buttons. All of them, up to the one under her chin, which she never did, which nobody did. She brushed her teeth at the little sink by feel. Then she went up the ladder, and swung her leg over, and lay down.
 
 There wasn't room. There had never been room; the bunk was exactly one girl wide. Randi was against the wall and Vee was on the edge and there was nothing between them, not an inch, Randi's whole side along her whole side under the covers. Vee lay on her back with her arms down straight and her hands flat on the mattress and looked at the ceiling.
 
@@ -580,7 +636,7 @@ There wasn't room. There had never been room; the bunk was exactly one girl wide
 
 "I know. Go to sleep."
 
-And Randi did. Vee felt her go. It took no time at all. The breath beside her ear lengthened and slowed and caught once, a small hitch at the top, the last of the crying, and then evened out and went long and deep and regular, and her body beside Vee's went heavy and loose all at once, the way a body goes at the end of a long drive.
+And Randi did. Vee felt her go. It took no time at all. The breath beside her ear lengthened and slowed and caught once, a small hitch at the top, the last of the crying, and then evened out and went long and deep and regular, and her body beside Vee's went heavy and loose all at once.
 
 Vee didn't sleep.
 
@@ -602,7 +658,7 @@ The window was gray. The room was gray, everything in it the same color, the des
 
 Randi's arm was over her.
 
-It lay across her, over the flannel, heavy, the way an arm lies when its owner is asleep and has no idea where it is. The cuff of Vee's sweatshirt had fallen back from the wrist. Randi's hand was open on the mattress on the far side of her, palm up, the fingers a little curled. Her forearm lay across Vee's stomach, just under her ribs, and moved when Vee breathed.
+It lay across her, over the flannel, heavy. The cuff of Vee's sweatshirt had fallen back from the wrist. Randi's hand was open on the mattress on the far side of her, palm up, the fingers a little curled. Her forearm lay across Vee's stomach, just under her ribs, and moved when Vee breathed.
 
 Vee didn't move.
 
