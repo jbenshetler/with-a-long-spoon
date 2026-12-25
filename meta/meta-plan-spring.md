@@ -65,6 +65,8 @@ Working sequence: {{Grace}} (key + Telling + the word) → {{Cabin Debrief Brunc
 
 ## The dinner — the spring counterpart to `served`
 
+*Cut (author 2026-12-25): the spring dinner is cut; its room-by-room tour, the naming of the bench (now after {{Vee on the Bench}}: Randi names it knowing Vee bloomed where she broke) and the key/keyless irony move into {{Served}}. The crisis is now Vee's, not Randi's envy.*
+
 The spring dinner is Vee hosting Randi in her domestic bliss at Pace's house — a **spring counterpart to the summer dinner** (`served`, currently Volume Five, post-Agreement). The two **bracket the Agreement**: spring plants Randi's envy (pre-Agreement); summer is the bomb with dinner service (the signed third at the table). No second tour is needed in summer — Randi is *already at home* in those rooms because we watched her catalogue them in spring.
 
 The spring dinner runs as a **duel in a language Vee can't hear**:
