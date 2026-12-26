@@ -221,7 +221,7 @@ Cassie ({{Unpacking}}, {{Some of Mine}}, the game); the floor friends ({{Across}
 
 **Must not spend:** the key; the Telling; the forgeries and {{Pillows}} (the confrontation); {{Inversion}}; the realization itself. **Sapphic guard:** Randi and Vee do not consummate until Volume Five; nothing may imply sex between them in this volume. **Nor may the jacket announce the ceiling** ("only kisses", "stops at kissing"): that gives away a reveal. Draw the reader in with the pressure; let the book keep its answers (author 2026-12-21).
 
-## Volume 4 — *A Proper Serving* — working, to refine
+## Volume 4 — *A Hot Meal* (was *A Proper Serving*) — working, to refine
 
 *Approved decisions, clean and in order (including the September order after the reveal): `meta-plan-volume-4.md`. This section and the next keep the reasoning and the superseded versions; where they differ, that doc wins.*
 

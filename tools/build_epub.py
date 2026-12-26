@@ -128,7 +128,7 @@ PACKAGING = {
         # The final volume: merged with the old summer volume 2026-12-25. Jacket
         # copy (2026-10-23) predates the merge; rewrite owed.
         "blurb_heading": "## Volume 4 blurb",
-        "stem": "a-proper-serving",
+        "stem": "a-hot-meal",
         "cover": _cover("spring-2"),
     },
 }

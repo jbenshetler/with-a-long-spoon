@@ -16,7 +16,7 @@
 # refresh this inline copy. Stamp before syncing the text and the packet will
 # serve stale copy while reporting "in sync."
 
-blurb_source_sha256 = "e0b5a234d107d8ed91852370516bc9aac17b66f57c7c9a6d932e44f9714efc7c"
+blurb_source_sha256 = "70e341e5ec4eeb46630a373c31ce07bc78efbefc7430056e89856c847bd76449"
 
 [volumes."1"]
 opening_slug = "the-bench"
@@ -79,12 +79,12 @@ The jacket / blurb page:
 >
 > *Book Three of four in* With a Long Spoon. *Polyamorous romance, warm and explicit, about the best year of a woman's life and what it cost the people who planned it.*'''
 
-# Volume 4 (spring-2, "A Proper Serving") — full jacket, accepted 2026-10-23 (the
+# Volume 4 (spring-2, "A Hot Meal"; was "A Proper Serving" until 2026-12-25) — full jacket, accepted 2026-10-23 (the
 # copy under "## Volume 4 blurb" in meta/meta-blurb.md). Replaced the pre-split copy
 # written when this content was Book Two.
 [volumes."4"]
 opening_slug = "grace"
-packet = '''On the cover: the series line **WITH A LONG SPOON · BOOK FOUR**, the volume title **A PROPER SERVING**, and the author **Helen Rivers**. (No tagline on the front — it is the blurb page's closing beat.)
+packet = '''On the cover: the series line **WITH A LONG SPOON · BOOK FOUR**, the volume title **A HOT MEAL**, and the author **Helen Rivers**. (No tagline on the front — it is the blurb page's closing beat.)
 
 The jacket / blurb page:
 
@@ -96,7 +96,7 @@ The jacket / blurb page:
 >
 > What Vee does not know is that Randi and Pace chose her together, before she was anything to either of them. What none of them counted on was how far it would carry them: the two who moved her have fallen every bit as far.
 >
-> *A Proper Serving* is warmer and more explicit than the book before it.
+> *A Hot Meal* is warmer and more explicit than the book before it.
 >
 > Vee is a willing player in two games. She doesn't know there are three.
 >

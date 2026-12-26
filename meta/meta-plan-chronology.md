@@ -389,7 +389,7 @@ She balks at the lifts (*too heavy*); he offers and waits at the consent line. *
 
 **◆ VOLUME FOUR — Spring, second book**  ·  *the Middle — the apparatus at full extraction; the bloom before the souring*
 
-## Spring, second book (Book 4 — the final volume, {{Grace}} to the end; working title A Proper Serving)
+## Spring, second book (Book 4 — the final volume, {{Grace}} to the end, A Hot Meal)
 
 ### [SCENE] Grace
 *Fri Feb 26 – Mon Mar 1* · Draft complete; coda drafted 2026-12-24 (planned 2026-12-17; replanned 2026-12-24) · `grace.md` · [detail](meta-condensed-grace.md) · [craft](meta-note-grace.md) · days: Fri Feb 26 | Sat Feb 27 @ "Saturday came up clear" (quiet) · slug: grace · present: Vee, Pace

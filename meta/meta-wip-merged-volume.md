@@ -4,7 +4,7 @@
 
 ## To decide
 
-1. **Title and summary** ("A Proper Serving" / "A Hot Meal"; a working summary is in `meta-volumes.toml`; the five-phase dinner ramp drops to four), and the **jacket rewrite** (`meta-blurb.md`, `volume-packets.toml`).
+1. **The jacket.** The Volume 4 copy in `meta-blurb.md` and `volume-packets.toml` covers only the first half of the merged volume; rewrite as *A Hot Meal* (`/wals-jacket-tournament`). The cover needs checking too.
 
 ## Parked for drafting
 

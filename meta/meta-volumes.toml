@@ -110,18 +110,20 @@ control, and her nerve that meets it and gives orders of its own."""
 tag = "spring-2"
 ordinal = 4
 season = "Spring into Summer"
-title = "A Proper Serving"
-status = "working"           # title and summary open; "A Hot Meal" is the other candidate
+title = "A Hot Meal"
+status = "decided"
 decided = "2026-12-25"
 first = "grace"
 last = "choices"
-summary = """Vee wants Randi and tells herself she only wants a woman. She learns to ask
-Pace for what she wants, and asks for a threesome; Randi and Pace, sure the truth
-will free all three, let her find out who the woman is when the blindfold comes
-off. She leaves them both. Pace and Randi each give up what mattered most, and
-own what they did, and the three find their way back to one another."""
+summary = """Vee wants Randi, calls it lust, and tells herself any woman would do.
+Pace finally says he loves her, and she grows brave enough to ask for what she
+wants: a threesome, blindfolded, with a woman he will choose. When the blindfold
+comes off, the woman is Randi, and Vee learns they planned her from the start. She
+leaves them both. Alone, each gives up the life they had built. Then they have to
+tell her the truth, and she has to decide what she wants with her eyes open."""
 # Volumes Four and Five merged into one final volume (author 2026-12-25), so the
-# series is four books. The old Volume Five (tag "summer", "A Hot Meal",
-# ignition-scalding -> choices) no longer exists. `last` moves to the final scene
-# (the three in the kitchen) once it has a chronology entry. Summary is a working
-# draft from meta-plan-volume-arcs.md, for the author to revise.
+# series is four books. Renamed from "A Proper Serving" the same day: "meal" is
+# Vee's own word (cropped.md:85, the crackers and the meal), the series ends with
+# Pace cooking for both of them, and the four titles run invited, welcomed, seated,
+# fed. "A Proper Serving" carried a comeuppance that suited the old tragic ending.
+# `last` moves to the final scene (the kitchen) once it has a chronology entry.

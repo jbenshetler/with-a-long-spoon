@@ -18,8 +18,7 @@ with `--allow-missing` while drafting; unwritten chapters are left out and liste
 | 1 | `build/a-polite-invitation.epub` | own | complete |
 | 2 | `build/a-warm-reception.epub` | own | complete |
 | 3 | `build/a-place-at-the-table.epub` | own | drafted chapters only |
-| 4 | `build/a-proper-serving.epub` | own | drafted chapters only; jacket copy to revise |
-| 5 | `build/a-hot-meal.epub` | own | drafted chapters only; jacket copy to revise |
+| 4 | `build/a-hot-meal.epub` | own | drafted chapters only; jacket copy to revise |
 
 - **Covers** are read in place from the cover repo
   (`../cover/output/<tag>/apple_1707x2560.jpg`), not copied in. The build

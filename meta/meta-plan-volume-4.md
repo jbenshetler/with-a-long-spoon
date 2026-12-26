@@ -1,6 +1,6 @@
 # Volume 4 — approved plan (the final volume)
 
-*Author-approved decisions for the merged final volume ({{Grace}} to the end; working title A Proper Serving). A decision moves here from `meta-wip-merged-volume.md` when the author approves it; open questions stay there. Scene order, dates and per-scene entries: `meta-plan-chronology.md`. Fuller reasoning and superseded versions: `meta-plan-volume-arcs.md`. All rulings below are author 2026-12-25 unless dated otherwise.*
+*Author-approved decisions for the merged final volume ({{Grace}} to the end; *A Hot Meal*). A decision moves here from `meta-wip-merged-volume.md` when the author approves it; open questions stay there. Scene order, dates and per-scene entries: `meta-plan-chronology.md`. Fuller reasoning and superseded versions: `meta-plan-volume-arcs.md`. All rulings below are author 2026-12-25 unless dated otherwise.*
 
 ## The volume
 
