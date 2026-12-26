@@ -35,6 +35,10 @@ Working suggestions, not rulings: keep it short; don't describe the room again; 
 
 In panel one she thinks the word easily. In Pace's bed she tells the bunk as lust; he asks *are you thinking about her mouth on you?*; she begins the wrong sentence, *"I—"*, and stops. He waits. *"I can't wait for you to get the threesome you deserve."* She keeps the *I* and changes the rest. **She gets no closer than *"I—"*:** the word is neither said nor taken back. Pace hears the gap and doesn't ask.
 
+## How panel two opens (author 2026-12-26)
+
+**Cut straight from the arm to sex already underway, hard, because Randi asked for it that way.** No drive, no arrival. Pace is on top. It is her cover, not his mood: he would happily go slowly; she can hide in rough and in talk. He notices one thing: in {{Pillows}} she never looked away from him, and tonight her eyes are shut or her face is turned. He gives her what she asked for. Then *"I slept in her bed last night."* **Guard:** hard and fast and nothing more, warm throughout; no punishment, nothing from the closet, which belong to {{In Her Place}}.
+
 ## The last image (author 2026-12-26)
 
 **Pace closes the bathroom drawer the last inch with two fingers. End of chapter.** A light touch, not a flare: no thought attached, no explanation, no lingering bathroom visit, no repair, and nothing about it in {{Claim}}. It repeats the gesture at `four.md:329`, and the reader does the rest. What Randi took is the worn scrunchies, which lie loose in the corner of Vee's drawer beside the dish of pins (`grace.md:333`).
