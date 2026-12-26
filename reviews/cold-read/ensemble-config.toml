@@ -109,7 +109,8 @@ models = [
 # gemini-4-neon added 2026-12-12 (author request): borrowed-history trial on Vol 3,
 # `--lane gemini-4-neon:romance-graduate --borrow-from gpt-5.6-sol`, gates under
 # gemini-4-neon-on-gpt-5.6-sol/ (SPEC "Borrowed history for new-model trials").
-available = ["glm-5.3", "gemini-3.8-flash", "gemini-4-argon", "muse-wonder", "claude-opus-5-5", "gemini-4-carbon", "kimi-k3.1-pro", "claude-fable-5-1", "gemini-4-neon"]
+# mistral-5-flash added 2026-12-26 (author request): on-demand, paid OpenRouter lane.
+available = ["glm-5.3", "gemini-3.8-flash", "gemini-4-argon", "muse-wonder", "claude-opus-5-5", "gemini-4-carbon", "kimi-k3.1-pro", "claude-fable-5-1", "gemini-4-neon", "mistral-5-flash"]
 # THE DEFAULT LANES (author ruling 2026-11-21; supersedes the 2026-10-10 "Standing
 # TWO" persona default). A bare `capture_dag.py` run reads exactly these
 # (model:persona) pairs: every [capture].models reader as `default_persona`. Any other
@@ -424,6 +425,18 @@ provider_model = "deepseek/deepseek-v4.1-flash-1214"
 # floor FOR THIS READER so Cloudflare is reachable; the hard pin (allow_fallbacks=false)
 # keeps the 4-bit resellers (Relace fp4) out, as with ergo-1.0.
 provider_order = ["inference-net/fp8", "featherless/fp8", "cloudflare"]
+allow_fallbacks = false
+quantizations = []
+
+[readers."mistral-5-flash"]
+vendor = "mistral"
+provider_model = "mistralai/mistral-5-flash"
+# Added 2026-12-26 (author). Author-quoted price: $0.105/M in, $0.30/M out, $0.0125/M
+# cache read. Only first-party Mistral serves it, quantization "unknown", so the fp8/bf16
+# floor is lifted FOR THIS READER (quantizations=[]). PINNED to the zero-data-retention
+# endpoint, the quoted price; the cheaper "contributor" endpoint is excluded so manuscript
+# text is not retained (2026-12-26).
+provider_order = ["mistral/zdr"]
 allow_fallbacks = false
 quantizations = []
 

@@ -29,6 +29,7 @@ import argparse
 import hashlib
 import re
 import sys
+import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 from pathlib import Path
@@ -899,6 +900,25 @@ def mint_problem(raw: str) -> str | None:
     return None
 
 
+_TRANSIENT = re.compile(r"Error code: (429|500|502|503|504)\b")
+_TRANSIENT_WAITS = (15, 45, 120, 300)   # seconds; ~8 min in all before the lane gives up
+
+
+def _transient_retry(agent_fn, system: str, prompt: str, label: str) -> str:
+    """Provider-side transient errors (rate limit 429, overload 5xx) wait and retry
+    the same call (2026-12-26: mistral's single endpoint returned 429 then 503 and
+    ended the lane). Any other exception, or the last failure, propagates."""
+    for wait in (*_TRANSIENT_WAITS, None):
+        try:
+            return agent_fn(system, prompt, label)
+        except Exception as e:  # noqa: BLE001
+            code = getattr(e, "status_code", None)
+            if wait is None or not (code in (429, 500, 502, 503, 504) or _TRANSIENT.search(str(e))):
+                raise
+            print(f"  WAIT {label}: provider {code or str(e)[:40]} — retrying in {wait}s", flush=True)
+            time.sleep(wait)
+
+
 def call_with_retry(agent_fn, system: str, prompt: str, label: str,
                     check, d: Path, n: int, kind: str) -> str:
     """One call, and exactly one retry if `check` rejects it. A second rejection
@@ -906,7 +926,7 @@ def call_with_retry(agent_fn, system: str, prompt: str, label: str,
     it has no usable gate for (her later reactions would be read without it).
     Each rejected response is kept under .failed/ for diagnosis."""
     for attempt in (1, 2):
-        raw = (agent_fn(system, prompt, label) or "").strip()
+        raw = (_transient_retry(agent_fn, system, prompt, label) or "").strip()
         problem = check(raw)
         if problem is None:
             if attempt == 2:

@@ -69,7 +69,7 @@ JUDGES = {"astra": "gpt-6-astra", "neon": "gemini-4-neon", "ergo": "ergo-1.0",
 # output cap reasoning in two of three rounds); muse judges, and drafts in glm's place.
 DEFAULT_DRAFTERS = ["opus", "sol", "kimi", "muse", "deepseek"]
 DEFAULT_JUDGES = ["astra", "neon", "muse"]
-VENDOR = {"muse": "meta", "seed": "seed", "claude": "anthropic", "gpt": "openai", "kimi": "moonshot", "glm": "zhipu",
+VENDOR = {"muse": "meta", "seed": "seed", "claude": "anthropic", "gpt": "openai", "kimi": "moonshot", "glm": "zhipu", "mistral": "mistral",
           "deepseek": "deepseek", "gemini": "google", "ergo": "amazon"}
 ANGLES = [
     "Lead with the want: what Vee wants this volume, and who wants her.",
