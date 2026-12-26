@@ -1,0 +1,12 @@
+{
+ "model": "minimax-m4",
+ "boundary": 30,
+ "parsed": 1027,
+ "on_page": 996,
+ "consensus": 678,
+ "recall_hits": 559,
+ "candidate": 959,
+ "agree_hits": 559,
+ "matcher": "claude-opus-5-5",
+ "date": "2026-12-26"
+}

@@ -1,0 +1,12 @@
+{
+ "model": "muse-ember-1.1",
+ "boundary": 30,
+ "parsed": 1027,
+ "on_page": 942,
+ "consensus": 678,
+ "recall_hits": 477,
+ "candidate": 907,
+ "agree_hits": 488,
+ "matcher": "claude-opus-5-5",
+ "date": "2026-12-26"
+}

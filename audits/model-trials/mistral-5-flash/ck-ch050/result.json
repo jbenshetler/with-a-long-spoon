@@ -1,0 +1,13 @@
+{
+ "model": "mistral-5-flash",
+ "boundary": 50,
+ "parsed": 1078,
+ "on_page": 1007,
+ "consensus": 750,
+ "recall_hits": 608,
+ "candidate": 951,
+ "agree_hits": 614,
+ "matcher": "claude-opus-5-5",
+ "effort": "medium",
+ "date": "2026-12-26"
+}

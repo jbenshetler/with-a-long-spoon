@@ -1,0 +1,621 @@
+# deepseek-v4.1-flash-1214 — facts through ch50 vs consensus ck-ch050 (2026-12-26)
+
+- on-page: 452/461 = 98.0%
+- recall (consensus facts it found): 269/750 = 35.9%
+- agreement (its claims matching a consensus fact): 269/397 = 67.8%
+- matcher: claude-opus-5-5 · extraction effort: medium
+
+## Consensus facts it missed
+
+- ch1 [WHO] Randi is petite.
+- ch1 [WHO] Randi has blue eyes that people notice first.
+- ch1 [WHO] Randi has black hair.
+- ch1 [WHO] Randi lived in Kentucky until she was nine.
+- ch1 [WHO] Randi is twenty-one.
+- ch1 [WHO] Randi did a decade of dance and cheer.
+- ch1 [WHO] Daphne had a past relationship with Pace.
+- ch1 [REL] Pace and Randi are lovers, and he calls himself her boyfriend in her view.
+- ch1 [KNOW] Randi decides she will never let Pace see her true self again.
+- ch1 [KNOW] Pace does not know what Randi resolved in the bathroom.
+- ch1 [STORY] Pace wrapped Randi in the cashmere blanket she had brought.
+- ch1 [STORY] Randi arrives early, having left a sorority event.
+- ch1 [STORY] Pace showed Randi the uncovered bench in his bedroom.
+- ch1 [STORY] Pace undresses Randi slowly while kneeling.
+- ch1 [STORY] Randi cries after she comes.
+- ch1 [STORY] Randi agrees to stay the night.
+- ch1 [WHO] Pace built the furniture in his house.
+- ch1 [STORY] Pace made Randi orgasm on the bench.
+- ch1 [STORY] Randi locked herself inside Pace's bathroom.
+- ch2 [WHO] Randi sits on the sorority board as Standards.
+- ch2 [STORY] Pace is a math PhD student.
+- ch2 [STORY] Randi lies about her whereabouts to Brooke.
+- ch2 [KNOW] Randi denies being in any section Pace teaches.
+- ch2 [STORY] Randi lies on her bed in her clothes and shoes.
+- ch2 [WHO] Pace drives a white pickup.
+- ch3 [STORY] Randi comes hard at the question.
+- ch3 [WHO] Vee is tall with dark red hair and freckles.
+- ch3 [STORY] Randi stages a collision with the redhead.
+- ch3 [STORY] Randi gives a girl on the library steps a maybe.
+- ch2 [KNOW] Pace took Randi for a walk across campus.
+- ch3 [REL] Randi asks Pace whether Vee will like the bench.
+- ch3 [STORY] Randi notices the restored table and asks Pace for something different.
+- ch4 [WHO] Cassie attends statistics with Vee.
+- ch4 [WHO] Cassie speaks few words.
+- ch4 [WHO] Meg lives on Vee's floor.
+- ch4 [REL] Randi sat beside Vee in statistics.
+- ch4 [STORY] Cassie introduced herself to Randi with one word.
+- ch4 [STORY] Vee went to Chi Latte with Randi.
+- ch4 [STORY] Randi called Vee a fox.
+- ch4 [STORY] Randi told Vee she loved her.
+- ch4 [STORY] Randi entered through the back of the lecture room.
+- ch4 [WHO] Randi has an accent Vee cannot place.
+- ch5 [STORY] Pace shows Vee how to use Euler's formula.
+- ch5 [STORY] Vee gives Pace her phone number.
+- ch5 [STORY] Pace texted Vee twenty minutes after leaving.
+- ch5 [STORY] Pace invited Vee for frozen yogurt.
+- ch5 [STORY] Pace paid for both frozen-yogurt cups.
+- ch5 [REL] Vee told Pace his kindness mattered to her.
+- ch5 [STORY] Randi encouraged Vee to date Pace.
+- ch5 [STORY] Pace listened while Vee described her research interest.
+- ch5 [STORY] Vee solved the problem using Pace's suggestion.
+- ch5 [STORY] Vee could not solve a challenge problem.
+- ch6 [STORY] Randi arrives aroused.
+- ch6 [KNOW] Pace keeps Vee's confession from Randi.
+- ch6 [REL] Randi and Pace have sex while she asks about Vee.
+- ch6 [MOTIF] Randi feeds Pace wine from her mouth.
+- ch6 [STORY] Pace said Vee ate all her frozen yogurt.
+- ch6 [STORY] Randi imagined undressing Vee with Pace.
+- ch6 [STORY] Pace said Vee was easy to listen to.
+- ch6 [STORY] Randi entered Pace's house without greeting him.
+- ch7 [WHO] Vee did synchronized swimming at sixteen.
+- ch7 [STORY] Cassie protects Vee from catcallers.
+- ch7 [STORY] Vee floats underwater and finds peace.
+- ch7 [STORY] Vee remembered Pace asking her to dinner.
+- ch7 [STORY] Pace had instructed Vee not to answer that night.
+- ch7 [STORY] Vee considered Pace odd and appealing.
+- ch7 [STORY] Vee debates whether to respond to Pace's text.
+- ch8 [STORY] Pace picks Vee up in her dorm lobby.
+- ch8 [STORY] Pace walked Vee to a Middle Eastern restaurant.
+- ch8 [STORY] Pace orders the meal for Vee.
+- ch8 [STORY] Vee eats without watching herself.
+- ch8 [WHO] Pace is a competitive powerlifter.
+- ch8 [WHO] Pace's best competition finish is third.
+- ch8 [WHO] Pace writes six hours a day.
+- ch8 [STORY] Pace holds Vee's hand walking back.
+- ch8 [STORY] Mint tea comes in glasses in brass holders.
+- ch9 [WHO] Pace lives off route 614 west of town.
+- ch9 [REL] Randi held Vee's hand in front of Brooke.
+- ch9 [STORY] Six days later Randi takes Vee to the Smoothie Bird.
+- ch9 [STORY] Randi tells a story about a self-absorbed date.
+- ch9 [STORY] Vee told Randi she had kissed Pace.
+- ch9 [STORY] Randi suggests Pace ravish Vee on the hike.
+- ch9 [STORY] Brooke and a taller sister approach Randi.
+- ch9 [STORY] Vee said she initiated the kiss sober.
+- ch9 [STORY] Vee told Cassie Pace had invited her hiking.
+- ch9 [MOTIF] Randi's hand makes Vee feel chosen.
+- ch10 [STORY] Vee hikes in Meg's boots.
+- ch10 [STORY] They eat sandwiches and cherries at the summit.
+- ch10 [STORY] Pace picks up Vee's cherry pit.
+- ch10 [STORY] Vee described an unaffordable russet silk dress.
+- ch10 [STORY] Vee is being inducted into an honor society.
+- ch10 [STORY] Pace stands in the rain so Vee can change.
+- ch10 [STORY] Vee tells Cassie she kept the shirt.
+- ch10 [STORY] Pace adjusted his speed to Vee's experience.
+- ch11 [STORY] Randi took Pace directly to the bedroom.
+- ch11 [STORY] Pace tells Randi Vee's stomach is soft.
+- ch11 [STORY] Randi says she wants them both.
+- ch11 [STORY] Randi refuses food and leaves.
+- ch11 [STORY] Pace described the chlorine scent in Vee's hair.
+- ch11 [REL] Pace was hurt that Randi did not want to stay.
+- ch11 [STORY] Randi locks the deadbolt on arrival.
+- ch12 [WHO] Danny is Meg's boyfriend.
+- ch12 [STORY] Vee recounted the rain and Pace's shirt.
+- ch12 [STORY] Vee says Pace asks before he acts.
+- ch12 [STORY] Kayla told Vee to bring a change of clothes.
+- ch12 [REL] Vee said she and Pace had kissed once.
+- ch12 [STORY] Vee told them Pace was a mathematics doctoral student.
+- ch12 [STORY] Vee told them Pace was a powerlifter.
+- ch12 [STORY] Vee has never visited Pace's house before.
+- ch13 [WHO] Pace licenses a patent.
+- ch13 [WHO] Pace's parents are not rich.
+- ch13 [REL] Pace stops their kiss at the door.
+- ch13 [KNOW] Pace left his bedroom door closed during the tour.
+- ch13 [STORY] Vee kissed Pace at the door.
+- ch13 [STORY] Pace explains error-correcting codes.
+- ch13 [STORY] Pace showed Vee his woodworking shop.
+- ch13 [STORY] Vee says yes to the dress.
+- ch13 [STORY] Pace described his MRI signal-processing patent.
+- ch14 [STORY] Vee strips to her underwear for measuring.
+- ch14 [STORY] Vee removed her bra in the sun porch.
+- ch14 [STORY] Pace cuts the silk while Vee sits with tea.
+- ch14 [STORY] Pace smiles up at Vee without looking down.
+- ch14 [STORY] Pace worked around Vee on his knees.
+- ch14 [STORY] Pace told Vee to keep still.
+- ch14 [REL] Vee felt seen without being found wanting.
+- ch14 [STORY] Vee straightened under Pace's admiring smile.
+- ch15 [STORY] Randi drives a dark green Mercedes.
+- ch15 [WHO] Randi's band is white gold.
+- ch15 [STORY] Vee tells Randi about the fitting.
+- ch15 [STORY] Randi picks Vee up for Sunday lunch.
+- ch15 [STORY] Randi took Vee to an expensive restaurant.
+- ch15 [STORY] Randi coaxes Vee to admit the fitting was hot.
+- ch15 [STORY] Randi cuts off Vee's confession.
+- ch15 [STORY] Vee pays her own check.
+- ch15 [STORY] Vee worries someone saw the kiss.
+- ch15 [STORY] Vee described the riser Pace had built.
+- ch15 [STORY] Vee told Cassie Pace had warmed the house for her.
+- ch15 [STORY] Vee describes the riser, warm house, and bra-free fitting.
+- ch15 [STORY] Vee said standing above Pace felt right.
+- ch15 [STORY] Vee admitted the house was hot.
+- ch16 [STORY] Randi wants to be Vee's first woman.
+- ch16 [KNOW] Pace keeps the fitting details from Randi.
+- ch16 [STORY] Randi knows Vee was aroused telling her.
+- ch16 [STORY] Pace had worked late on Vee's dress.
+- ch16 [STORY] Randi asks how Pace will tell Vee about them.
+- ch16 [STORY] Randi leaves so Pace can sleep.
+- ch16 [STORY] Oyster lining fabric waits uncut.
+- ch16 [STORY] Randi arrived while Pace packed.
+- ch16 [KNOW] Vee does not know Randi and Pace are lovers.
+- ch16 [REL] Vee does not know Pace and Randi have been lovers since August.
+- ch17 [STORY] Vee saw a large scar on Pace's inner thigh.
+- ch17 [WHO] Pace has birthmark skin down his side.
+- ch17 [MOTIF] Vee hears floozie in her mother's voice.
+- ch17 [STORY] Pace texts dinner Friday from Chicago.
+- ch17 [STORY] Pace asks before going down on her.
+- ch17 [STORY] Pace cooks fra diavolo afterward.
+- ch17 [STORY] Pace prepared fra diavolo and Chianti.
+- ch17 [STORY] Pace performed oral sex on Vee.
+- ch17 [STORY] Vee orgasmed while standing.
+- ch18 [WHO] Vee is a Leo.
+- ch18 [KNOW] Randi cannot attend Vee's induction.
+- ch18 [STORY] Vee mentions the table in Pace's bedroom.
+- ch18 [STORY] Vee comes home Saturday with no bag.
+- ch18 [STORY] Cassie notices Vee's painted toenails.
+- ch18 [STORY] Vee attended brunch with Randi.
+- ch18 [STORY] Vee described Pace cooking while she wore his sheet.
+- ch18 [STORY] Vee invites Randi to her induction.
+- ch18 [STORY] Randi tells a burnt cookie story for Rho Kap.
+- ch18 [STORY] Vee admitted buying new underwear for Pace.
+- ch19 [KNOW] Randi tells Pace Vee told her about Friday.
+- ch19 [KNOW] Pace does not know what he did wrong.
+- ch19 [STORY] Randi watches Pace shower.
+- ch19 [STORY] Randi pours her own wine.
+- ch20 [KNOW] Randi had never come to Pace's office.
+- ch20 [STORY] Pace replies in double entendre.
+- ch20 [STORY] Pace cuffs Randi with cuffs he sewed.
+- ch20 [STORY] Randi chose Brooke as the stop word.
+- ch20 [STORY] Randi described undressing and kissing Vee.
+- ch20 [STORY] Randi admitted the sorority girl's seduction was genuine.
+- ch20 [STORY] Pace and Randi had sex while discussing Vee.
+- ch20 [STORY] Pace removed the cooled wax from Randi's body.
+- ch20 [STORY] Randi masturbated while imagining Vee.
+- ch20 [STORY] Randi leaves before dawn.
+- ch21 [STORY] Vee cries at the dress.
+- ch21 [STORY] Vee put on the dress without a bra.
+- ch21 [STORY] Vee removes her underwear to clear the slit.
+- ch21 [STORY] Vee removes her underwear and walks to Pace in the dress.
+- ch21 [STORY] They continue in the bedroom.
+- ch21 [STORY] Pace cleaned Vee's fingers with his mouth.
+- ch22 [STORY] Vee wears shoe size seven like Randi.
+- ch22 [REL] Vee feels she owes Randi.
+- ch22 [STORY] Randi touches Vee's plum toenail.
+- ch22 [STORY] Vee leaves Pace's at eight on a Friday.
+- ch22 [STORY] Vee modeled the burgundy dress for Randi.
+- ch22 [STORY] They clown in a discount shoe store.
+- ch22 [STORY] Randi knelt to put black heels on Vee.
+- ch22 [STORY] Vee told Cassie and Randi the dress was finished.
+- ch22 [STORY] Randi took Vee to an expensive boutique.
+- ch22 [REL] Vee hugged Randi in gratitude.
+- ch22 [MOTIF] Randi's shoes complete Pace's dress.
+- ch23 [STORY] Randi described shoe shopping with Vee.
+- ch23 [STORY] Pace and Randi had sex again.
+- ch23 [STORY] Randi wears Pace's undershirt from his drawer.
+- ch23 [STORY] Pace cooked chicken, couscous and asparagus.
+- ch23 [STORY] Pace's grandsupervisor attended his Chicago talk.
+- ch24 [STORY] Vee is from Ohio.
+- ch24 [WHO] Vee's mother is a nurse.
+- ch24 [WHO] Vee's father works on jet engines.
+- ch24 [WHO] Vee has an older brother in the Army.
+- ch24 [WHO] Pace's father works in a chemical plant.
+- ch24 [REL] Pace and Daphne were together two years.
+- ch24 [STORY] Pace's supervisor's baby came early.
+- ch24 [STORY] Vee described her Ohio upbringing and family food.
+- ch24 [STORY] Pace entered college at fifteen.
+- ch24 [STORY] Pace's teacher made him sit in the hall.
+- ch24 [STORY] Pace explains why he lifts.
+- ch24 [STORY] Vee's mother calls her Vivienne.
+- ch24 [STORY] Pace explained why mathematics was beautiful to him.
+- ch24 [STORY] Pace said Daphne left when he was seventeen.
+- ch25 [STORY] Vee finds a gift receipt with no price.
+- ch25 [KNOW] Pace did not know Vee was naked beneath the dress.
+- ch25 [MOTIF] Plum nails at the induction.
+- ch25 [STORY] Cassie walks Vee to the induction.
+- ch25 [STORY] Vee's parents cannot afford to fly in.
+- ch25 [STORY] The dress slit opened to Vee's hip onstage.
+- ch25 [STORY] Vee received a scroll at the induction.
+- ch25 [STORY] Vee attended without her parents.
+- ch26 [STORY] Randi collected Pace from the airport.
+- ch26 [STORY] Randi missed the induction for an executive board meeting.
+- ch26 [STORY] Randi sends the photograph to herself.
+- ch26 [KNOW] Pace does not know Randi used his phone.
+- ch26 [STORY] Pace tells Randi that Vee sent him a photograph.
+- ch26 [STORY] Randi drove Pace home.
+- ch26 [STORY] Pace and Randi have sex.
+- ch26 [STORY] Randi waited for Pace to fall asleep.
+- ch26 [STORY] Randi took Pace's phone from its charger.
+- ch26 [STORY] Vee replied immediately to the message.
+- ch26 [MOTIF] Randi's phone keeps the stolen photograph.
+- ch27 [STORY] Pace offered to teach Vee if she wanted.
+- ch27 [STORY] Pace taught Vee to maintain a firm dance frame.
+- ch27 [STORY] Vee learned to follow Pace's lead without counting.
+- ch27 [STORY] Women at the Rusty Nail greeted Pace warmly.
+- ch27 [STORY] Vee picks a fight with Pace at the bar.
+- ch27 [REL] Vee rejects his help and walks away from him.
+- ch27 [STORY] Pace leaves alone.
+- ch27 [STORY] Vee refuses Pace's cab money.
+- ch27 [STORY] The bartender explained Pace protected intoxicated women.
+- ch27 [STORY] Vee takes an expensive cab home.
+- ch27 [STORY] Vee realized she had hurt a good man.
+- ch27 [STORY] Vee decides to go to Randi.
+- ch28 [STORY] Randi lent Vee cognac heels.
+- ch28 [KNOW] Randi predicts Pace will not text.
+- ch28 [MOTIF] Randi kisses Vee goodbye.
+- ch28 [STORY] Vee washed and repaired her makeup.
+- ch28 [STORY] Vee tells Randi about the fight.
+- ch28 [STORY] Vee compares Randi to Edna Mode.
+- ch28 [STORY] Vee walked to Randi's sorority house.
+- ch28 [STORY] Vee removed her top so Randi could style her.
+- ch28 [STORY] Randi selected a black dress, scarf and shoes for Vee.
+- ch29 [WHO] Sheri is Pace's cycling friend.
+- ch29 [WHO] Sheri is small and faster on climbs.
+- ch29 [STORY] Pace trues tenons for a bookcase.
+- ch29 [STORY] Randi describes touching Vee's legs.
+- ch29 [STORY] Pace rides with Sheri Saturday.
+- ch29 [STORY] Sheri reports Vee sat alone at the bar.
+- ch29 [REL] Randi says she has not stopped thinking about Vee.
+- ch29 [KNOW] Sheri knows Vee does not yet know about Randi.
+- ch29 [STORY] Sheri said she watched Vee after Pace left the Rusty Nail.
+- ch29 [KNOW] Sheri knows about Randi and Vee.
+- ch30 [STORY] Vee apologizes to Pace.
+- ch30 [STORY] Vee brings a labeled humble pie.
+- ch30 [STORY] Vee is taller than Pace in the heels.
+- ch30 [STORY] Pace told Vee to leave the heels on.
+- ch30 [STORY] Vee stays two nights.
+- ch30 [STORY] Vee prepared to apologize at Pace's house.
+- ch30 [STORY] Vee asked Pace to return to bed.
+- ch30 [STORY] Vee smacked Pace's backside after he tickled her.
+- ch30 [STORY] Vee's body reacted strongly to the swat.
+- ch30 [STORY] Vee stays the whole weekend.
+- ch30 [STORY] Vee panicked about reaching class on time.
+- ch31 [STORY] Vee tells Randi about the kitchen spanking.
+- ch31 [STORY] Vee stopped herself from masturbating.
+- ch31 [STORY] Vee returned Randi's cognac heels.
+- ch31 [STORY] Randi said she had counted each strike aloud.
+- ch31 [STORY] Randi described arousal during spanking.
+- ch31 [STORY] Vee became visibly and physically aroused.
+- ch31 [STORY] Randi left before Vee returned.
+- ch31 [REL] Vee missed Randi's usual goodbye kiss.
+- ch32 [STORY] Vee complains about the cold room.
+- ch32 [STORY] Cassie says she saved Vee a seat.
+- ch32 [STORY] Vee could not remember that classmate's name.
+- ch32 [STORY] Vee stays at the library until late.
+- ch32 [STORY] Vee returned to the dorm still aroused.
+- ch32 [STORY] Vee defended Randi as her friend.
+- ch32 [STORY] Vee remembered ignoring an unpopular classmate in high school.
+- ch32 [STORY] Vee concluded Randi genuinely liked her.
+- ch33 [STORY] Vee chooses wings with Cassie over Randi.
+- ch33 [STORY] Cassie orders twenty hot wings.
+- ch33 [STORY] Vee texts Pace first.
+- ch33 [STORY] Vee pants Pace.
+- ch33 [STORY] Vee flashes Pace.
+- ch33 [STORY] Pace spanked Vee's bare bottom.
+- ch33 [STORY] Pace cooks curry Saturday.
+- ch33 [STORY] Vee arrived at three.
+- ch33 [STORY] Pace removed Vee's wrap skirt.
+- ch33 [STORY] Pace spanked Vee over her underwear.
+- ch33 [STORY] Pace asks whether Vee wants to continue.
+- ch33 [STORY] Vee undressed slowly while keeping her heels on.
+- ch33 [STORY] Pace soothed and kissed Vee between strikes.
+- ch33 [STORY] Pace and Vee had sex afterward.
+- ch33 [STORY] Vee falls asleep feeling treasured.
+- ch34 [STORY] It is Halloween at Pace's house.
+- ch34 [STORY] Vee brought the dress in her car.
+- ch34 [STORY] Pace looks shy.
+- ch34 [REL] Vee lets Pace look without covering herself.
+- ch34 [KNOW] Vee believes Pace wrote the dress text.
+- ch34 [KNOW] Vee does not know Randi sent that text from Pace's phone.
+- ch35 [KNOW] Vee cannot determine whether Randi guessed what she did.
+- ch35 [MOTIF] Randi's goodbye kiss.
+- ch35 [STORY] Randi calls Pace vanilla.
+- ch35 [STORY] Vee says she pantsed Pace.
+- ch35 [STORY] Vee goes to the bathroom aroused and stops.
+- ch35 [STORY] Randi takes one bite of a pastry.
+- ch35 [STORY] Vee met Randi for brunch.
+- ch35 [STORY] Vee described stripping to only her heels.
+- ch35 [STORY] Vee described being positioned facedown on the bed.
+- ch35 [STORY] Randi says she was willing to masturbate in the stranger's bedroom.
+- ch35 [STORY] Randi's story aroused Vee intensely.
+- ch36 [STORY] Randi's father took PPP loans for several businesses.
+- ch36 [STORY] The three form a group.
+- ch36 [STORY] Cassie proposed studying PPP loans.
+- ch36 [STORY] Randi leaves for a chapter matter.
+- ch36 [STORY] Cassie agreed to collect the data.
+- ch36 [REL] Cassie and Randi expressed opposing beliefs about their fathers.
+- ch36 [STORY] Randi disagrees with Cassie's thesis.
+- ch37 [STORY] Pace was away in Boston a week.
+- ch37 [STORY] Pace cooks salmon with dill.
+- ch37 [STORY] Vee calls Randi's kiss French.
+- ch37 [KNOW] Vee does not know Pace and Randi know each other.
+- ch37 [STORY] Vee loves Pace.
+- ch37 [STORY] Vee whispers Peter while Pace sleeps.
+- ch37 [STORY] Pace silently accepted Vee's bathroom clutter.
+- ch37 [STORY] Vee told Pace about her friendship with Randi.
+- ch37 [STORY] Cassie observed Vee rarely slept in the dorm.
+- ch37 [STORY] Swimming quieted Vee's questions about Pace.
+- ch37 [KNOW] Vee realizes she loves Pace but hasn't told him.
+- ch38 [STORY] Pace aired the house before Randi's arrival.
+- ch38 [STORY] Vee told Pace about Cassie's team win.
+- ch38 [STORY] Vee described Randi's sweater.
+- ch38 [STORY] Randi never told Pace about the mouth kisses.
+- ch38 [STORY] Pace remembered Vee describing Randi's mouth kisses.
+- ch38 [STORY] Pace plans to be present when Randi first has Vee.
+- ch38 [REL] Pace wants both women in his house.
+- ch38 [MOTIF] The bench table stands against the wall.
+- ch39 [STORY] Pace promises never to share Vee's photo.
+- ch39 [STORY] Pace gives Vee a bathroom drawer.
+- ch39 [STORY] Pace rests his head on Vee's breast.
+- ch39 [STORY] Pace posed Vee on the bed.
+- ch39 [STORY] Pace poses and photographs Vee.
+- ch39 [STORY] Pace cooks lemon caper chicken.
+- ch39 [STORY] Pace says he does not go back.
+- ch39 [STORY] Vee asks whether Pace will visit his parents for Thanksgiving.
+- ch39 [REL] Pace compressed his belongings to make space for Vee.
+- ch40 [STORY] Vee pays both checks.
+- ch40 [STORY] Brooke remarks on Randi's nails.
+- ch40 [STORY] Randi reassures Mallory.
+- ch40 [STORY] Randi touches herself thinking of Vee then stops.
+- ch40 [STORY] Randi thinks Pace would not fit at a formal.
+- ch40 [STORY] Randi admits Pace sees her.
+- ch40 [REL] Vee prolongs the goodbye kiss.
+- ch40 [STORY] Randi and Vee sign up for anthropology together.
+- ch40 [MOTIF] Randi's toes touch Vee's leg.
+- ch40 [STORY] Vee showed Randi a cropped nude photograph.
+- ch40 [STORY] Randi immediately agreed.
+- ch40 [STORY] Randi keeps her nails bare.
+- ch41 [STORY] Vee joins Meg and Kayla watching Titanic.
+- ch41 [STORY] Kayla smells the flannel.
+- ch41 [STORY] Pace read Alice in Wonderland.
+- ch41 [STORY] Vee joked that she and Pace stayed in bed all weekend.
+- ch41 [STORY] Vee put Pace's flannel against her bare skin.
+- ch41 [WHO] Kayla cries openly during Titanic.
+- ch41 [STORY] Meg noticed Vee's discomfort with the word boyfriend.
+- ch41 [REL] Meg asks if Pace has said he loves Vee.
+- ch42 [REL] Randi admits she wants Vee.
+- ch42 [STORY] Pace promised to be careful with Randi.
+- ch42 [STORY] Randi admitted kissing Vee on the mouth.
+- ch42 [STORY] Randi described seeing Vee after a night with Pace.
+- ch42 [STORY] Pace insists on Vee's consent.
+- ch42 [STORY] Randi finds Vee's green panties in Pace's drawer.
+- ch42 [STORY] Pace returns the panties to the drawer.
+- ch42 [MOTIF] Pace recalls Daphne.
+- ch42 [STORY] Pace and Randi had sex three times before nine.
+- ch42 [STORY] Pace told Randi Vee's face had said yes.
+- ch42 [STORY] Randi told Pace about Vee's happiness and sexual appetite.
+- ch42 [STORY] Randi admitted Vee had prolonged the latest kiss.
+- ch42 [STORY] Pace asked whether Randi liked kissing Vee.
+- ch42 [STORY] Randi used Vee's panties during sex with Pace.
+- ch42 [STORY] Pace told Randi Vee treasured their brunches.
+- ch43 [STORY] The aggregate supports Cassie's thesis.
+- ch43 [KNOW] Cassie does not see what is on the screen.
+- ch43 [KNOW] Randi does not know Vee watched her.
+- ch43 [STORY] Vee redirects to the write-up.
+- ch43 [STORY] Vee understood the outlier involved Randi's father.
+- ch43 [REL] Vee concealed her discovery to protect Randi.
+- ch43 [KNOW] Cassie did not see the name on Randi's screen.
+- ch44 [STORY] Vee's thong lands on the bench table.
+- ch44 [STORY] Vee took four nights off to study.
+- ch44 [STORY] Vee undresses down the hall.
+- ch44 [STORY] Pace makes pizza from scratch.
+- ch44 [STORY] Vee had requested study time away from Pace.
+- ch44 [STORY] Pace accepted Vee's request without protest.
+- ch44 [STORY] Vee and Pace have urgent sex.
+- ch44 [STORY] Vee explained that she slept in the flannel when away.
+- ch44 [MOTIF] The flannel becomes a renewable carrier of Pace's scent.
+- ch44 [REL] Pace promised to return the flannel smelling like him.
+- ch45 [STORY] Vee's parents saw only a cropped photo.
+- ch45 [KNOW] Vee concealed that Pace sewed the dress.
+- ch45 [STORY] Vee's mother said Vee got thin.
+- ch45 [STORY] Pace answers Vee's crackers line without saying love.
+- ch45 [STORY] Vee knows Pace did not say what she needed him to say.
+- ch45 [STORY] Pace said he had never experienced Vee's bodily responses before.
+- ch45 [STORY] Vee tells Cassie about Thanksgiving at home.
+- ch45 [STORY] Vee prepared a metaphorical confession instead of saying she loved Pace.
+- ch46 [STORY] Vee asks if they are just sex.
+- ch46 [STORY] Vee asked whether they would appear in public again.
+- ch46 [STORY] They go to Chili's.
+- ch46 [STORY] Vee chose Chili's for nachos.
+- ch46 [STORY] Vee disliked the nachos she had once enjoyed.
+- ch46 [STORY] Vee accuses Pace of punishing her.
+- ch46 [STORY] Pace and Vee have intense sex.
+- ch46 [STORY] Pace became urgent during penetration.
+- ch46 [REL] Vee knew she belonged to Pace.
+- ch46 [STORY] Vee lies awake unsatisfied.
+- ch46 [MOTIF] The unnamed relationship continues to trouble Vee.
+- ch47 [STORY] They sing a duet in the car.
+- ch47 [STORY] Vee buys antlers and noses.
+- ch47 [STORY] Randi picks a smaller sweater for Vee.
+- ch47 [STORY] Santa takes photos of them as reindeer.
+- ch47 [STORY] Randi kissed Vee outside the dorm.
+- ch47 [STORY] Randi buys Vee a sweater.
+- ch47 [STORY] Randi said the man kept the inside warmer than outside.
+- ch47 [STORY] Vee became aroused after the goodbye.
+- ch48 [STORY] Pace invited Vee for short ribs.
+- ch48 [STORY] Vee realized the mall outing had been their last meeting before January.
+- ch48 [STORY] Vee studied through the evening.
+- ch48 [STORY] Vee lies awake in the flannel.
+- ch48 [STORY] Vee considered texting Pace about their relationship.
+- ch48 [STORY] Vee put Pace's shirt directly against her bare skin.
+- ch48 [STORY] Vee realized the shirt's warmth came from her own body.
+- ch49 [REL] Pace refuses to name the relationship.
+- ch49 [STORY] Vee pushes her flight to stay a last night.
+- ch49 [STORY] Vee refuses Pace's kiss at the door.
+- ch49 [STORY] Pace asks if her friends have better relationships.
+- ch49 [STORY] Vee arrived without bringing her overnight bag inside.
+- ch49 [STORY] Pace had prepared heat, wine, food and music.
+- ch49 [STORY] Vee demanded a public name for their relationship.
+- ch49 [STORY] Vee rejects the comparison and repeats her question.
+- ch50 [WHO] Randi's mother eats egg-white omelette.
+- ch50 [REL] Randi sleeps with John.
+- ch50 [REL] Randi decides not to tell Vee her feelings.
+- ch50 [STORY] Randi's parents hear invented boys.
+- ch50 [STORY] Randi gives Vee the fairytale version.
+- ch50 [MOTIF] Randi's white-gold bracelet.
+- ch50 [STORY] They ski black runs.
+- ch50 [STORY] John invites Randi to a New Year's ball.
+- ch50 [STORY] Randi buys a pale blue dress.
+- ch50 [STORY] John is a better dancer than Pace.
+- ch50 [STORY] They ride a sleigh.
+- ch50 [STORY] Randi admits she loves Vee.
+- ch50 [WHO] Randi's father works in business.
+- ch50 [STORY] Randi and John invented three children.
+- ch50 [STORY] John proved a better skier than Randi.
+- ch50 [STORY] Randi attended the white-tie ball with John.
+- ch50 [STORY] John led Randi through formal dances.
+- ch50 [STORY] John kissed Randi at midnight.
+- ch50 [STORY] Randi allowed John to take her to his room without asking.
+- ch50 [STORY] Randi judged John to represent the approved life available to her.
+- ch50 [STORY] Vee texted Randi from Ohio on New Year's Eve.
+- ch50 [STORY] Randi returned to John's bed despite feeling nothing.
+- ch50 [STORY] Randi imagined John as the father of a future daughter.
+- ch50 [STORY] Randi and John ski together all morning.
+
+## Its claims outside the consensus (not errors; read for misreadings)
+
+- ch24 [WHO] Vee is twenty-one and a junior. — "I'm twenty-one and a junior. How?"
+- ch43 [WHO] Randi's formal name is Miranda. — "the first word of the name was MIRANDA"
+- ch27 [WHO] Cassie shares Vee's dorm room. — "Cassie's side of the room was dark, her breathing slow and even."
+- ch39 [WHO] Sheri cycles with Pace. — "Sheri's coming over," he said. "We cycle together."
+- ch26 [WHO] David is Pace's supervisor. — "David, whose baby had come early"
+- ch40 [WHO] Caroline is a sorority sister. — "Caroline or Kinsey would love to go with you this week"
+- ch27 [WHO] Dana on Third has ropers. — "Dana on Third has ropers."
+- ch41 [WHO] Danny is Meg's boyfriend. — "Danny is going to hear about this."
+- ch40 [WHO] Wardy taught Cassie's humanities elective. — "with that oddball Wardy"
+- ch9 [REL] Randi calls Vee her dear friend. — "Vee's my dear friend," Randi said."
+- ch18 [REL] Vee admits she wanted Randi's kiss. — "I wanted it," she said."
+- ch21 [REL] Vee sees the finished dress. — "I need to try it on."
+- ch45 [REL] Vee tells Pace she had eaten crackers her whole life. — "I had been eating crackers my whole life," she said."
+- ch49 [REL] Vee asks Pace what they are doing. — "Pace," she said. "What are we doing?"
+- ch50 [REL] Randi thinks Vee is her best friend. — "Vee was the best friend she had ever had."
+- ch16 [KNOW] Vee does not know Randi and Pace talked about her before knowing her. — "We talked about you before you knew either of us."
+- ch42 [KNOW] Vee does not know Randi found and wore Vee's green panties. — "The green was on the sheet where it had slid from her hand."
+- ch1 [MOTIF] Pace says there you are to Randi. — "There you are, Randi."
+- ch17 [MOTIF] Vee buys green lingerie. — "The green called to her."
+- ch17 [MOTIF] Vee chooses frosted plum nail polish. — "a frosted plum she chose without thinking too hard about why"
+- ch39 [MOTIF] Vee's green scrunchies are in the top drawer. — "It held her form of green scrunchies"
+- ch42 [MOTIF] Vee's green panties are on the sheet. — "The green was on the sheet where it had slid from her hand."
+- ch44 [MOTIF] Vee tells Pace the flannel is still her shirt. — "This is still my shirt."
+- ch1 [STORY] Pace asks Randi to stay the night. — "Stay tonight," he said."
+- ch3 [STORY] Pace asks Randi the same question again after sex. — "Do you actually want to taste another woman?"
+- ch3 [STORY] Pace takes Randi to eat. — "Let's go feed you," he said."
+- ch4 [STORY] Randi arrives at the end of Vee's row. — "*There* you are."
+- ch5 [STORY] Pace introduces himself to Vee. — "I'm Pace," he said."
+- ch5 [STORY] Vee gives Pace her full name and nickname. — "Vivienne Thorne. V.T. Yes, like the university."
+- ch6 [STORY] Randi locks the deadbolt before Pace gets off the couch. — "The deadbolt went over before he had got up off the couch."
+- ch6 [STORY] Pace tells Randi that Vee built a cup like no one told her to stop. — "She built a cup," he said, "like nobody had ever told her when to stop."
+- ch6 [STORY] Randi asks whether Vee ate all of it. — "Did she eat all of it?"
+- ch6 [STORY] Pace says Vee is fun. — "She's fun," he said, into her hair."
+- ch7 [STORY] Cassie says the bleacher guys will never know the love of a woman. — "They will never know the love of a woman."
+- ch8 [STORY] Cassie says Pace is a man. — "That's not a boy," she said. "That's a man."
+- ch8 [STORY] Pace says he found the restaurant because he was hungry and it smelled like that. — "I was hungry," he said, "and it smelled like this."
+- ch8 [STORY] Pace meets Vee's kiss fully. — "This time he met her all the way."
+- ch9 [STORY] Cassie asks for Pace's name. — "What's his name, so I know what to tell the state troopers"
+- ch9 [STORY] Randi tells Vee her love life is a disaster. — "My love life is a disaster."
+- ch9 [STORY] Brooke asks who Vee is. — "And who's your new friend?"
+- ch9 [STORY] Randi says bye to Vee outside the smoothie shop. — "Bye, babe," Randi said."
+- ch10 [STORY] Pace says they take nothing and leave nothing. — "We take nothing and leave nothing," he said."
+- ch10 [STORY] Cassie greets Vee when she returns to the dorm. — "You're alive," Cassie said."
+- ch11 [STORY] Pace comes home in his wet shirt and heats the house. — "He had driven home in the wet shirt"
+- ch11 [STORY] Randi arrives and presses against Pace in the kitchen. — "Her perfume first, the sharp citrus and the cold thing under it."
+- ch11 [STORY] Randi asks Pace to tell her about Vee during sex. — "She came down over him, her hair falling black on either side of his face, her mouth at his ear."
+- ch11 [STORY] Pace notices Randi did not ask how the hike was. — "She had asked him how it was."
+- ch12 [STORY] Kayla calls Pace's message a ransom note. — "That's not a message, that's a ransom note."
+- ch12 [STORY] Vee says she kept Pace's shirt. — "He didn't ask for it back."
+- ch14 [STORY] Pace begins measuring Vee gently at the top. — "He started at the top, and he started gently"
+- ch16 [STORY] Randi asks Pace to tell her about Vee during sex. — "Tell me," she said."
+- ch16 [STORY] Randi bites Pace's shoulder and he stops her. — "He felt her jaw set and begin to close"
+- ch16 [STORY] Pace leaves before dawn for Roanoke. — "In the truck, with the engine running and the heater not yet doing anything"
+- ch17 [STORY] Vee kisses Pace and thanks him for the shirt. — "I never thanked you for the shirt," she said."
+- ch17 [STORY] Pace asks whether Vee would be bothered if he was too hard. — "Would you be bothered if I was too hard?"
+- ch17 [STORY] Vee makes herself say no. — "and made herself say it so it was true"
+- ch17 [STORY] Pace accepts the folded panties. — "He took them. Something in his shoulders was private"
+- ch18 [STORY] Vee tells Cassie that her night with Pace was good. — "That good?" Cassie said."
+- ch18 [STORY] Randi asks Vee what she wore for Pace. — "What did you have on?"
+- ch18 [STORY] Vee tells Randi she wanted it. — "I wanted it," she said."
+- ch19 [STORY] Pace has been cooking chicken and potatoes since three. — "The pot had been on since three."
+- ch20 [STORY] Stephen says his street-lamp drawing is beautiful. — "That's beautiful. Tell me that's not beautiful."
+- ch20 [STORY] Pace tells Randi to let her heroine see the path. — "Let her see the path," he said. "Then make it the path she wants."
+- ch20 [STORY] Pace tells Randi the cuffs are only if she wants them. — "Only if you want to," he said, softer."
+- ch20 [STORY] Pace gives Randi Yellow as the slow word. — "Yellow means slow," he said into her hair."
+- ch22 [STORY] Cassie notices Vee's bed was not slept in. — "Your bed's made," said Cassie."
+- ch22 [STORY] Randi says Vee has planned the whole outfit. — "I'll bet you've had the whole outfit planned since the second you got it on."
+- ch22 [STORY] Randi tells Vee she loves her. — "Love you, girl,"
+- ch23 [STORY] Randi tells Pace that Vee is something. — "That redhead is something," Randi said, against his chest."
+- ch23 [STORY] Pace says Vee is ashamed of her body. — "She's ashamed." He said it low, certain, without heat."
+- ch24 [STORY] Pace falls asleep before Vee. — "He went to sleep before she did."
+- ch25 [STORY] Vee puts on the burgundy dress for the induction. — "The dress was on."
+- ch26 [STORY] Randi welcomes Pace home as Professor. — "Welcome home, Professor," she said."
+- ch26 [STORY] Randi tells Pace she has a fresh wax. — "I've got a fresh wax," she whispered."
+- ch26 [STORY] Pace asks Randi whether she got to Vee's induction. — "Did you get to Vee's thing?" he said. "The induction."
+- ch28 [STORY] Randi tells Vee not to go to Pace today. — "Not today." Not a suggestion — an instruction, and Vee stopped."
+- ch28 [STORY] Randi says see you soon to Vee. — "See you soon, gorgeous," Randi said."
+- ch29 [STORY] Pace says he is glad Vee went to Randi. — "I'm glad it was you," he said."
+- ch29 [STORY] Sheri asks whether Vee is short for something. — "That short for something, or just the letter?"
+- ch29 [STORY] Pace tells Sheri that Vee could not take her heat. — "She couldn't take your heat."
+- ch30 [STORY] Vee puts on Randi's heels at Pace's door. — "Leave them on," he said."
+- ch30 [STORY] Vee says she wants to say something before losing her nerve. — "I want to say something," she said."
+- ch30 [STORY] Vee says please during sex after the swat. — "Please," she said. Small, wrecked, attached to nothing"
+- ch32 [STORY] Vee returns to her cold dorm room. — "Why does our room *always* have to be so cold?"
+- ch32 [STORY] Cassie crosses the room and closes the window. — "Then she got up and crossed the room"
+- ch32 [STORY] Vee climbs to her bunk with Randi's note. — "She climbed the ladder with the note in her hand"
+- ch33 [STORY] Vee hears music from Pace's house before she gets out of the car. — "She heard it from the gravel"
+- ch33 [STORY] Pace asks Vee whether she wants to play that. — "You want to play that?"
+- ch33 [STORY] Vee finds green scrunchies in Pace's bathroom. — "On the counter she found the scrunchies"
+- ch34 [STORY] Pace says the heels complete the dress. — "They complete it," he said."
+- ch35 [STORY] Randi reacts to Vee's story. — "Randi went still. Then her mouth opened. "He did *not*."
+- ch35 [STORY] Vee says Pace checked her. — "and she said them anyway. "He checked."
+- ch35 [STORY] Randi says Sticky fingers to Vee after the bathroom. — "Randi glanced up and said, "Sticky fingers?"
+- ch35 [STORY] Randi tells Vee she is her best friend. — "You're my best friend in the whole world, you know that?"
+- ch35 [STORY] Randi gathers Vee into a hug. — "Randi gathered her in, the whole warm length of her"
+- ch36 [STORY] The project is worth twenty-five percent. — "It was worth twenty-five percent, he said."
+- ch36 [STORY] Randi says they will see about the loans. — "We'll see," she said, and let it go, certain."
+- ch36 [STORY] Cassie says Randi already knows how the project comes out. — "She already knows how it comes out," Cassie said."
+- ch37 [STORY] Vee says Randi comes back and does it again. — "And then she comes back and does it again."
+- ch37 [STORY] Pace's grin spreads and then leaves. — "His grin spread, and then it left"
+- ch37 [STORY] Vee wakes with her hair holding the night. — "In the morning her hair had kept the whole night in it."
+- ch37 [STORY] Vee answers maybe. — "Maybe," she said. "I think so."
+- ch39 [STORY] Vee thinks Pace is all hers. — "He's all mine," she thought."
+- ch39 [STORY] Pace says Vee does this to him. — "You do this to me," he said, against her."
+- ch39 [STORY] Vee says she is flying home for Thanksgiving. — "I'm flying home for Thanksgiving," she said."
+- ch39 [STORY] Vee looks in Pace's top drawer. — "She opened the top drawer to look."
+- ch40 [STORY] Vee suggests the anthropology night section. — "They just opened a night section of Anthro for spring."
+- ch40 [STORY] Randi sends Vee a message and turns the phone facedown. — "and sent it, and turned the phone facedown."
+- ch41 [STORY] Kayla asks whether the flannel is Pace's shirt. — "Is that it? Is that your boyfriend's shirt?"
+- ch41 [STORY] Meg asks Vee whether everything is okay. — "Meg kept her voice down under the credits. "Is everything okay?"
+- ch41 [STORY] Meg asks whether Vee wants Pace to say boyfriend. — "Do you want him to?"
+- ch42 [STORY] Randi tells Pace she had stats with Vee that morning. — "I had stats with her this morning," she said."
+- ch42 [STORY] Pace tells Randi she does not have to do it for him. — "You don't have to do it for me," he said."
+- ch42 [STORY] Randi says that is more than three. — "That's more than three."
+- ch43 [STORY] The semester project has been running since early November. — "The project had been running since the first week of November"
+- ch43 [STORY] Cassie says that one company is the whole thing. — "That's the whole thing, right there," Cassie said."
+- ch44 [STORY] Vee returns to Pace after five days away. — "It had been five days, and her own doing"
+- ch44 [STORY] Vee tells Pace the flannel is still her shirt. — "No," she said, too quick. "No. This is still my shirt. You don't get to keep it."
+- ch45 [STORY] Vee asks Cassie how Thanksgiving was. — "How was it?" Vee asked."
+- ch45 [STORY] Pace says he loves how good they are together. — "I love how good we are together."
+- ch45 [STORY] Vee thinks she does not know what just happened. — "I do not know what just happened."
+- ch47 [STORY] The Santa sign requires pets for photographs. — "PET PHOTOS WITH SANTA. Saturdays 10–2. Pets Required."
+- ch47 [STORY] Randi says everyone will want to pet the reindeer. — "Everybody's going to want to pet the reindeer."
+- ch47 [STORY] Santa says a reindeer can be a pet. — "I suppose a reindeer is a pet."
+- ch47 [STORY] Randi says see you soon to Vee. — "See you soon, gorgeous."
+- ch50 [STORY] John asks Randi her name on the chairlift. — "What's your name, my dear wife?" he asked."
+- ch50 [STORY] John begins a line of poetry at the ball. — "She walks in beauty," he started, and couldn't finish it."
+- ch50 [STORY] Randi is warm only where she touches John. — "She was warm only where she touched him."

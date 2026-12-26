@@ -425,6 +425,10 @@ vendor = "minimax"
 provider_model = "minimax/minimax-m4"
 # Added 2026-12-26 (author). Quoted $0.80/$3.10. First-party MiniMax and Fireworks at that
 # price, quantization "unknown", so the floor is lifted FOR THIS READER; Modal (nvfp4) excluded.
+# Author assessment 2026-12-26 (Vol 1 rom-grad-bicurious capture, medium, $0.52): excellent
+# for accuracy and tone; nuance second only to gemini-helium at moderate; reads differently
+# from the anthropic/openai lanes, whose text has a sameness (muse, helium and minimax do
+# not). Facts trial (audits/model-trials/): 97.7% on-page at ch50, the steadiest at length.
 provider_order = ["minimax", "fireworks"]
 allow_fallbacks = false
 quantizations = []

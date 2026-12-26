@@ -1,0 +1,12 @@
+{
+ "model": "claude-sonnet-5-5",
+ "boundary": 10,
+ "parsed": 172,
+ "on_page": 167,
+ "consensus": 357,
+ "recall_hits": 183,
+ "candidate": 152,
+ "agree_hits": 134,
+ "matcher": "claude-opus-5-5",
+ "date": "2026-12-26"
+}

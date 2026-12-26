@@ -1,0 +1,12 @@
+{
+ "model": "hy4-flash",
+ "boundary": 30,
+ "parsed": 598,
+ "on_page": 560,
+ "consensus": 678,
+ "recall_hits": 413,
+ "candidate": 526,
+ "agree_hits": 375,
+ "matcher": "claude-opus-5-5",
+ "date": "2026-12-26"
+}

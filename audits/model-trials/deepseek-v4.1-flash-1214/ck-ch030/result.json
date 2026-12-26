@@ -1,0 +1,12 @@
+{
+ "model": "deepseek-v4.1-flash-1214",
+ "boundary": 30,
+ "parsed": 506,
+ "on_page": 496,
+ "consensus": 678,
+ "recall_hits": 342,
+ "candidate": 461,
+ "agree_hits": 350,
+ "matcher": "claude-opus-5-5",
+ "date": "2026-12-26"
+}

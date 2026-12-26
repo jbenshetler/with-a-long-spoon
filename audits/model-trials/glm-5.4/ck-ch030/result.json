@@ -1,0 +1,12 @@
+{
+ "model": "glm-5.4",
+ "boundary": 30,
+ "parsed": 49,
+ "on_page": 34,
+ "consensus": 678,
+ "recall_hits": 0,
+ "candidate": 0,
+ "agree_hits": 0,
+ "matcher": "claude-opus-5-5",
+ "date": "2026-12-26"
+}
