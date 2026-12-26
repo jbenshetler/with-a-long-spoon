@@ -1,5 +1,7 @@
 # Condensed — The Night Cluster (the engine that never quits)
 
+> *Beats 2–3 cut (author 2026-12-25): beat 1 stays as {{Known}}'s Monday-night panel; the one narrated act stays in {{Postcard}}.*
+
 *VIGNETTE CLUSTER · Unwritten (concept) · beats 1–3 threaded between {{Grace}} and Spring Break, interleaved between the staged scenes · **Vee's POV — close third***
 
 ## Concept & Function
