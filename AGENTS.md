@@ -58,6 +58,12 @@ Never use the AskUserQuestion tool (or any popup/questionnaire UI) with the
 author. Ask decisions and approvals in the regular text flow — numbered or
 lettered options in prose, answered in their reply. (Author ruling 2026-07-28.)
 
+### "Walk" means one at a time
+
+When the author says **walk** ("walk me through these"), present one item, stop, and
+wait for their feedback before the next. Never the whole list at once. (Author
+ruling 2026-12-26.)
+
 ### The Prime Rule
 
 **Never answer a factual question about the novel from memory or context.**

@@ -31,7 +31,7 @@
 ## Plants owed
 
 - **Mrs. Brown in Volume 3** (`Prose-Scope: plant (<slug>→<payoff>)`): Pace bakes an extra banana bread, wrapped; "Mrs. Brown has always looked out for me. She loves banana bread." Chapter not chosen. Refresh early in this volume (near {{Claim}} / {{Massage Table}}): she knows of Vee.
-- **Scrunchies:** Vee putting hers on, a couple of times; the bathroom beat in {{For You}}; the used dish in {{Claim}}; the sighting at the whiskey night.
+- **Scrunchies:** Vee putting hers on, a couple of times; the drawer closing {{For You}}; the worn ones in the drawer's corner in {{Claim}}; the sighting at the whiskey night.
 - **Mallory:** two or three light recurrences after {{The Heating Pad}}; Randi noticing her in {{Randi — Social Price #2}}.
 - ***Gorgeous* lines** across all four volumes (`meta-note-randi-apology.md`); Randi calls Mallory *babe* in {{The Heating Pad}}.
 - **{{Sort}}** (Volume 2, to write): Randi advises Mallory about her friend from home; *"Call her"* depends on it.

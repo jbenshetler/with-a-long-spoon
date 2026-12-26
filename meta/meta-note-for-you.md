@@ -15,6 +15,14 @@ The pivot of Randi's spring: the Pace/Randi bed scene where the fixation reaches
 1. **Randi asks: *what's her mouth like on your cock?*** — routing her want for Vee's mouth through *his* pleasure (the laundering intact). Consent-clean: it's about a **consented past event** (the {{A Clean Plate}} blowjob), not a fantasy imposed on Vee.
 2. **Pace flips it: *are you thinking about her mouth on you?*** — naming Randi's *own* want (Vee going down on her). A straight rhyme of {{The Pointing Game}}'s originating question (*"would you like to taste another woman?"*) — Pace naming Randi's want for a woman again, so she can have it without owning it; but now it's Vee, and it's her own sex. Pure fantasy — consent-clean.
 
+## What the crack is (author 2026-12-26)
+
+**She wants to be wanted back.** Wanting Vee is no longer the news: in {{My Pleasure}} she already says *"I want her to know exactly what she does to me"* (`my-pleasure.md:153`). *Her mouth on you* means Vee choosing her, and that is what she almost says for herself before she hands it back to Pace. It comes the night after {{Known}}, when Vee looked after her and she woke in Vee's bunk.
+
+## The last image (author 2026-12-26)
+
+**Pace closes the bathroom drawer the last inch with two fingers. End of chapter.** A light touch, not a flare: no thought attached, no explanation, no lingering bathroom visit, no repair, and nothing about it in {{Claim}}. It repeats the gesture at `four.md:329`, and the reader does the rest. What Randi took is the worn scrunchies, which lie loose in the corner of Vee's drawer beside the dish of pins (`grace.md:333`).
+
 ## The crack — near-owned (ruling 2026-08-29)
 
 For one beat Randi **almost says it as hers** — the *"for Pace"* frame drops, the want naked — and she **re-wraps at the edge**, folds it back into the plan. The deepest the need surfaces before {{In Her Place}}. **Ruling A:** Pace *sees* the near-owning and the hiding, and gives her the room — his asking is loving facilitation (he wants her to have Vee), never cold extraction; he does not force the owning. Tender, not managing.
@@ -32,6 +40,7 @@ For one beat Randi **almost says it as hers** — the *"for Pace"* frame drops, 
 4. The crack — Randi near-owns, re-wraps at the edge. Pace sees, allows.
 5. Peak.
 6. Short afterglow tag — the frame re-sealed but visibly strained; the pivot toward {{In Her Place}}.
+7. The drawer, two fingers, the last inch (see above).
 
 ## Guards
 
@@ -44,5 +53,5 @@ For one beat Randi **almost says it as hers** — the *"for Pace"* frame drops, 
 ## Continuity
 
 - **Rung 2/3 of Randi's fixation ladder** (breasts @ {{My Pleasure}} → mouth here → taste, summit at {{Scalding Jealousy Ignition}}).
-- **Placement:** Randi's weeknight days after she hears the word from Vee ({{Cabin Debrief Brunch}}), before she leaves for her own break trip, and before {{Claim}}, where Vee strips these white sheets. It is the pivot into {{In Her Place}}.
-- **Randi's answer to the word.** She has just heard that Pace said *I love you* to Vee. **Guard:** she does not say the word here (no pre-running {{In Her Place}}'s comparison-fishing); it sits under the mouth question, unspoken. Pace does not know she knows.
+- **Placement:** Randi's weeknight days after she hears about the key from Vee ({{Known}}), before she leaves for her own break trip, and before {{Claim}}, where Vee strips these white sheets. It is the pivot into {{In Her Place}}.
+- **Randi's answer to the key** (author 2026-12-17; was the word). She has just heard, in {{Known}}, that Vee has a key. **Guard:** she does not say so here (no pre-running {{In Her Place}}'s comparison-fishing); it sits under the mouth question, unspoken. Pace does not know she knows.
