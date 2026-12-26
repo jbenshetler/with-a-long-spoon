@@ -181,6 +181,7 @@ The corpus accreted across numbered "Sessions" and document versions. **Version 
 Authoritative-by-domain (each doc owns its subject; don't relitigate it elsewhere):
 
 - `meta/meta-plan-chronology.md` — **current scene order and inventory**. Story order = list order. Carries live `[NEW]` beats and a "continuity flags to resolve" section at the bottom — check it before placing or reordering scenes.
+- `meta/meta-plan-volume-4.md` — the author-approved plan for the final volume. As the author approves a decision, move it there from `meta/meta-wip-merged-volume.md`, which holds open items only.
 - `meta/meta-arch-bible.md` — authoritative on character, best phrasings to preserve, and the **Global Craft Rules** (the non-negotiables below live here in full).
 - `meta/meta-thesis.md` — see `meta-orientation.md` for the summary; authoritative in full.
 - `meta/meta-arch-pace.md`, `meta/meta-arch-randi.md`, `meta/meta-arch-vivienne.md` — deep per-character architecture (the *why*); each has a `meta/meta-craft-*.md` companion for voice/craft/surface rendering.

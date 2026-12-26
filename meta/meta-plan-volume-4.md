@@ -1,0 +1,77 @@
+# Volume 4 — approved plan (the final volume)
+
+*Author-approved decisions for the merged final volume ({{Grace}} to the end; working title A Proper Serving). A decision moves here from `meta-wip-merged-volume.md` when the author approves it; open questions stay there. Scene order, dates and per-scene entries: `meta-plan-chronology.md`. Fuller reasoning and superseded versions: `meta-plan-volume-arcs.md`. All rulings below are author 2026-12-25 unless dated otherwise.*
+
+## The volume
+
+- **Four books.** Volumes Four and Five are one volume with **one arc**. Its question: will Vee let herself have Randi? {{Vee on the Bench}} is the midpoint.
+- **A happy ending,** a polyamorous romance: all three are lovers, and will live together.
+- **Pace and Randi both align first to Vee.** It is through her that they come to say they love each other.
+- **The spring crisis:** Vee admits she wants Randi, calls it "base lust" and decides she just wants a woman. She is wrong: it is Randi, and it is love. Misfiling → self-acceptance (the bench) → re-routing (the first weekend of summer, the partner shopping) → love.
+- **After the reveal,** Pace and Randi each give up what mattered most, alone, and each owes a real apology. **Real sacrifice and real apology are both required,** and neither ever offers Vee the sacrifice: she hears of each from a third person.
+
+## Chapters, in order
+
+*D = drafted.*
+
+| Chapter | When | What is settled |
+|---|---|---|
+| {{Grace}} **D** | Feb 26 – Mar 1 | The key |
+| {{Known}} **D** | Mar 1–3 | Vee looks after Randi |
+| {{For You}} | Mar 3–4 | Randi too long in the bathroom; she takes worn scrunchies from the used dish |
+| {{Claim}} | Mar 5 | **Stands alone.** First solo use of the key; the green sheets; the used dish a little low |
+| {{Postcard}} **D** | Mar 6–12 | The photo |
+| {{The Meg Beat}} | mid-March | Cassie, then Meg's "it's just sex, right?" |
+| {{The Burn}} **D** | Mar 18–21 | |
+| {{The Heating Pad}} (working title) | Mon Mar 22 | Randi brings Vee a heating pad, Mallory brings Chinese; Randi shows Mallory the burgundy dress while Vee watches. Mallory admires Vee for a couture dress made by her boyfriend; no one else has that |
+| {{Massage Table}} | late March | Ends on the scar story |
+| Whiskey and Wine, with {{Secret Plans — The Ask}} | early April | "What do I taste like?", then the princess game asked for |
+| Whiskey with Randi | early April | Randi in Vee's scrunchie, ordering whiskey after her |
+| The adventure, told at brunch | Sat Apr 10 | Off the page until Vee tells it |
+| {{In Her Place}} **D** | Apr 10–11 | |
+| {{Randi — Social Price #2}} | ~April | Start of Randi's road out of the house; she notices Mallory |
+| {{The Roof}} (working title) | Sat May 1 | **Pace tells Vee he loves her,** on a blanket on his roof, under the stars; {{Rock}} without its darkness. She asks for something special and leaves the choice to him; he says to give him the week |
+| {{Vee on the Bench}} **D** | May 3–7 | Her body and taste accepted; Pace never names Randi |
+| {{Vee Tells Randi About the Bench}} | Sun May 9 | Short, on Randi; the cause of *"I can't wait to taste her"* |
+| {{Cassie — May}} | mid-May | |
+| {{Scalding Jealousy Ignition}} **D** | May 16–18 | Vee's first week at the dig, an early start at her site. Randi knows Pace has told Vee he loves her, and doesn't mention it |
+| The first weekend of summer (two chapters) | May 21–23 | Sunburn, the boutique; permission for *a* woman; Randi turns it into a threesome |
+| The partner shopping | June–July | Randi guides; Vee keeps steering toward women like Randi |
+| {{The Threesome — Agreement}} | mid-July | Vee asks Pace to choose: "I trust you" |
+| {{Served}} | mid-to-late July | Ends on the peaches: Vee won't taste them, Randi eats hers |
+| {{The Peaches}} | late July | **Removable.** Drafted at full heat; no later chapter relies on anything found only here |
+| The peaches telling | late July | Vee tells Randi, their last meal before the blindfold; it carries what the reader needs |
+| {{Excavations}} | late July / early August | Its own short two-hander |
+| {{The Threesome and Reveal}} | early August | |
+| The fight, and the resignation | August | "I wish I'd never met you"; Pace resigns from his PhD |
+| {{The Cassie Scene — Thesis Delivery}} | Sun Sep 5 | Vee believes it is over |
+| {{Choices}} | Sep 7 | *"Fuck Brooke"*; Randi leaves the house |
+| Mallory tells Vee | September | Randi's *"I chose"* lands |
+| Vee and Randi reconcile | September | Randi's apology; Vee says she loves her |
+| Vee and Pace reconcile (two days) | September | `meta-note-pace-apology.md` |
+| Vee and Randi, in Randi's apartment | a later day | Explicit, loving, eyes open. Never merged with the apology |
+| Vee brings Randi and Pace back together | September | **He tells Randi he loves her** |
+| The final scene | September | Pace cooks while the two of them laugh at something he missed; the addition is framed; POV rotates. He makes the peaches again and she eats them |
+
+**Held in reserve, not planned:** {{The Deep End}}, {{Sheri — Spring Ride}}, {{Into the Dark}}, {{Randi on Vee}}, {{Ordinary Hang}}.
+
+## Pace's apology
+
+Two days; full design in `meta-note-pace-apology.md`. The wrong is that he approached her under false pretenses from the beginning, kept sleeping with Randi without telling her, and put the plan above her. He was never cruel, and he loved her, but he wasn't honest. Vee doesn't forgive him that day; she comes back the next. *"Do you love Randi?"* She tells him plainly that Mrs. Brown hasn't processed his resignation.
+
+## Randi's apology
+
+**The center:** she made herself Vee's best friend in order to deliver her to Pace, and then used everything Vee confided. With Pace, Vee lost a lover's honesty; with Randi, she lost the one person she would have gone to about it. The smaller admissions sit under that: she was less drunk in {{Known}} than Vee thought, she was the hidden woman, and she invented her men (confirmed in {{Choices}}).
+
+## The house: drawers and the basket
+
+- **Randi gets the second bathroom drawer,** at the reconciliation. Vee has had the top one since {{Above Him}}, when Pace pressed everything of his into the one below. It makes Randi a first-class member of the house.
+- **The scrunchies come home there:** Vee opens Randi's drawer and finds her missing scrunchies.
+- **Pace gets a basket,** which he carries in and out until the expansion is finished.
+
+## Facts to hold
+
+- **Vee and Randi wear the same shoe size** (`sorority.md:145`); Randi's loans are a running motif.
+- **The two dig sites keep different schedules,** so one woman can have an early start when the other doesn't.
+- **Randi's offcut stays in the lining of the burgundy dress, never found** (`meta-note-colors.md`).
+- **Mrs. Brown** is the math department's graduate coordinator, never a secretary; she has looked out for Pace since he was eighteen.
