@@ -9,6 +9,7 @@
 - **Pace and Randi both align first to Vee.** It is through her that they come to say they love each other.
 - **The spring crisis:** Vee admits she wants Randi, calls it "base lust" and decides she just wants a woman. She is wrong: it is Randi, and it is love. Misfiling → self-acceptance (the bench) → re-routing (the first weekend of summer, the partner shopping) → love.
 - **After the reveal,** Pace and Randi each give up what mattered most, alone, and each owes a real apology. **Real sacrifice and real apology are both required,** and neither ever offers Vee the sacrifice: she hears of each from a third person.
+- **Length: 150k words** is the target for the finished volume. Draft long, then trim. About 61k is drafted (~54k once {{Vee on the Bench}} comes down to 10k).
 
 ## Chapters, in order
 
@@ -47,9 +48,9 @@
 | {{The Cassie Scene — Thesis Delivery}} | Sun Sep 5 | Vee believes it is over |
 | {{Choices}} | Sep 7 | *"Fuck Brooke"*; Randi leaves the house |
 | Mallory tells Vee | September | Randi's *"I chose"* lands |
-| Vee and Randi reconcile | September | Randi's apology; Vee says she loves her |
+| Vee and Randi reconcile | September | `meta-note-randi-apology.md`; Vee says she loves her |
 | Vee and Pace reconcile (two days) | September | `meta-note-pace-apology.md` |
-| Vee and Randi, in Randi's apartment | a later day | Explicit, loving, eyes open. Never merged with the apology |
+| Vee and Randi, in Randi's apartment | a later day | Explicit, loving, eyes open. Never merged with the apology. The texts Randi sent as Pace come out here |
 | Vee brings Randi and Pace back together | September | **He tells Randi he loves her** |
 | The final scene | September | Pace cooks while the two of them laugh at something he missed; the addition is framed; POV rotates. He makes the peaches again and she eats them |
 
@@ -61,13 +62,17 @@ Two days; full design in `meta-note-pace-apology.md`. The wrong is that he appro
 
 ## Randi's apology
 
-**The center:** she made herself Vee's best friend in order to deliver her to Pace, and then used everything Vee confided. With Pace, Vee lost a lover's honesty; with Randi, she lost the one person she would have gone to about it. The smaller admissions sit under that: she was less drunk in {{Known}} than Vee thought, she was the hidden woman, and she invented her men (confirmed in {{Choices}}).
+**The center:** she made herself Vee's best friend in order to deliver her to Pace, and then used everything Vee confided. With Pace, Vee lost a lover's honesty; with Randi, she lost the one person she would have gone to about it. Randi loses her charm and Vee drives. *"How can I even know what was true?"* *"Every time I called you gorgeous."* That, and knowing from Mallory what Randi gave up, win Vee back. Full design: `meta-note-randi-apology.md`. The smaller admissions sit under that: she was less drunk in {{Known}} than Vee thought, she was the hidden woman, and she invented her men (confirmed in {{Choices}}).
 
 ## The house: drawers and the basket
 
 - **Randi gets the second bathroom drawer,** at the reconciliation. Vee has had the top one since {{Above Him}}, when Pace pressed everything of his into the one below. It makes Randi a first-class member of the house.
 - **The scrunchies come home there:** Vee opens Randi's drawer and finds her missing scrunchies.
 - **Pace gets a basket,** which he carries in and out until the expansion is finished.
+
+## Prep across the series
+
+- **The *gorgeous* lines:** while drafting, touch this volume's earlier chapters and the earlier volumes so there is a good variety of emotional *gorgeous* lines, always to Vee, always true. The apology then needs only a few.
 
 ## Facts to hold
 

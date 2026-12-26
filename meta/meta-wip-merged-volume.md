@@ -4,11 +4,9 @@
 
 ## To decide
 
-1. **Randi's apology, the scene.** Its center is settled (`meta-plan-volume-4.md`); the shape is not.
-2. **{{Randi — Social Price #2}}** as the start of Randi's road out of the house: it must be earned.
-3. **Title and summary** ("A Proper Serving" / "A Hot Meal"; a working summary is in `meta-volumes.toml`; the five-phase dinner ramp drops to four), and the **jacket rewrite** (`meta-blurb.md`, `volume-packets.toml`).
-4. **Length.** 120k was the trim target. ~61k is drafted (~54k with the bench at 10k), and about 30 chapters remain; at Volume 3's average (~4,300) that is ~185k. Proposed, not ruled: a 150k target, ~165k ceiling, chapters sized before drafting, cuts taken before {{Vee on the Bench}}. History: revision added ~27% over first drafts, trims took ~3%.
-5. **Order in September:** Vee and Randi in the apartment, before or after Pace's two days.
+1. **{{Randi — Social Price #2}}** as the start of Randi's road out of the house: it must be earned.
+2. **Title and summary** ("A Proper Serving" / "A Hot Meal"; a working summary is in `meta-volumes.toml`; the five-phase dinner ramp drops to four), and the **jacket rewrite** (`meta-blurb.md`, `volume-packets.toml`).
+3. **Order in September:** Vee and Randi in the apartment, before or after Pace's two days.
 
 ## Parked for drafting
 
@@ -41,6 +39,7 @@ The partner shopping; the first weekend of summer (two chapters; carried on the 
 - **Mrs. Brown in Volume 3** (`Prose-Scope: plant (<slug>→<payoff>)`): Pace bakes an extra banana bread, wrapped; "Mrs. Brown has always looked out for me. She loves banana bread." Chapter not chosen. Refresh early in this volume (near {{Claim}} / {{Massage Table}}): she knows of Vee.
 - **Scrunchies:** Vee putting hers on, a couple of times; the bathroom beat in {{For You}}; the used dish in {{Claim}}; the sighting at the whiskey night.
 - **Mallory:** two or three light recurrences after {{The Heating Pad}}; Randi noticing her in {{Randi — Social Price #2}}.
+- ***Gorgeous* lines** across all four volumes (`meta-note-randi-apology.md`); Randi calls Mallory *babe* in {{The Heating Pad}}.
 - **Evidence against "base lust":** {{The Heating Pad}}, and one more over the spring (cf. {{Known}}).
 
 ## Housekeeping
