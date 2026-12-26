@@ -33,7 +33,19 @@ Working suggestions, not rulings: keep it short; don't describe the room again; 
 
 **Randi has never told Pace she loves Vee.** She has been toeing that line, hiding love as lust. In {{Pillows}} she tells him nearly everything around it and says *"I want her too"*; the nearest she comes to the word is *"She's not the only one in love"* (`my-pleasure.md:213`), referent open. So wanting Vee, being wanted, and being happy with her are not news to him.
 
-In panel one she thinks the word easily. In Pace's bed she tells the bunk as lust; he asks *are you thinking about her mouth on you?*; she begins the wrong sentence, *"I—"*, and stops. He waits. *"I can't wait for you to get the threesome you deserve."* She keeps the *I* and changes the rest. **She gets no closer than *"I—"*:** the word is neither said nor taken back. Pace hears the gap and doesn't ask.
+In panel one she thinks the word easily. In Pace's bed she can't say it.
+
+**The bunk, told as lust.** She invents almost nothing; she changes the light on it. *"She undressed me." "She got on her knees."* And *"She had her hands on my thighs"*: nearly true (knuckles, by accident, `known.md:557`), and a reversal of {{Space}}, where she told Pace *"I had my hands on her legs"* and pressed his hand high on her own thigh, *"Here"* (`space.md:87–93`). She leaves out the crying, her father and the key, and **she keeps Vee's hands in her hair to herself.** No one remarks on it.
+
+**The beat:**
+1. *"What's her mouth like on your cock?"* He answers. Then he **slows down** to ask, for real: *"Are you thinking about her mouth on you?"* He apologized in {{Pillows}} for letting her go in November without asking; he is trying to do better.
+2. *"I—"*
+3. He stops. His fingers spread into her hair, where Vee's were (he can't know). *"I'm here."* Not *"Tell me"*: that is Randi's, and she has used it steering him.
+4. Her eyes open, and for a second she is there, as in {{Pillows}}.
+5. *"I can't—"* (her words in {{Pillows}}, when he said *"Tell her"*).
+6. The long slow roll of her hips, her heels drawing him in: *"—wait for you to get the threesome you deserve."* The same move as `remembrance.md:133`, when he said he could just tell Vee.
+
+She never says the word and never takes it back. He knows what she is doing; he tried, and he goes with her. *"I'm here"* returns at `in-her-place.md:87` as a dodge.
 
 ## How panel two opens (author 2026-12-26)
 
