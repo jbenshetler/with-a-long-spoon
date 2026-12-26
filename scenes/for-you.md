@@ -122,7 +122,7 @@ It was a good story. She had told it in order, with the stops in the right place
 
 "And then she got in with me." Her hips rolled under him. "And I was good. I was so good, Pace. I lay there and I was good all night."
 
-He bent and put his mouth to her throat. The pulse was going hard in it. He could taste salt, and the bitter orange, and he felt her swallow.
+He bent and put his mouth to her throat. The pulse was going hard in it. The citrus was there, sharp, and the cold thing under it, and then the salt of her, and he felt her swallow.
 
 "What's her mouth like?" she said, over his head. "On you?"
 
@@ -180,7 +180,7 @@ He reached down to the foot of the bed for the cashmere and brought it up and pu
 
 She let out a long breath. He felt the shivering slow down and stop.
 
-Her hair was all over the pillow, clean, with the bitter orange in it. He breathed it in and settled his arms.
+Her hair was all over the pillow. It smelled of her shampoo, clean and expensive, and below it, off the back of her neck, came the last of the citrus. He breathed her in and settled his arms.
 
 She was facing the wall. After a time a hand worked its way out of the blanket and took hold of his forearm.
 
