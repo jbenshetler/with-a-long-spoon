@@ -111,7 +111,8 @@ models = [
 # gemini-4-neon-on-gpt-5.6-sol/ (SPEC "Borrowed history for new-model trials").
 # mistral-5-flash added 2026-12-26 (author request): on-demand, paid OpenRouter lane.
 # muse-ember-1.1 added 2026-12-26 (author request): on-demand, paid OpenRouter lane.
-available = ["glm-5.3", "gemini-3.8-flash", "gemini-4-argon", "muse-wonder", "claude-opus-5-5", "gemini-4-carbon", "kimi-k3.1-pro", "claude-fable-5-1", "gemini-4-neon", "mistral-5-flash", "muse-ember-1.1"]
+# hy4-flash added 2026-12-26 (author request): on-demand, paid OpenRouter lane.
+available = ["glm-5.3", "gemini-3.8-flash", "gemini-4-argon", "muse-wonder", "claude-opus-5-5", "gemini-4-carbon", "kimi-k3.1-pro", "claude-fable-5-1", "gemini-4-neon", "mistral-5-flash", "muse-ember-1.1", "hy4-flash"]
 # THE DEFAULT LANES (author ruling 2026-11-21; supersedes the 2026-10-10 "Standing
 # TWO" persona default). A bare `capture_dag.py` run reads exactly these
 # (model:persona) pairs: every [capture].models reader as `default_persona`. Any other
@@ -393,6 +394,17 @@ provider_model = "meta/muse-ember-1.1"
 # fp8/bf16 floor is lifted FOR THIS READER; pinned to those three (Meta first) so a
 # later reseller cannot take the traffic.
 provider_order = ["meta", "azure", "google-vertex/global"]
+allow_fallbacks = false
+quantizations = []
+
+[readers."hy4-flash"]
+vendor = "tencent"
+provider_model = "tencent/hy4-flash"
+# Added 2026-12-26 (author). Author-quoted price $0.035/M in, $0.1405/M out: the Fireworks
+# spot endpoint (quantization "unknown", so the fp8/bf16 floor is lifted FOR THIS READER).
+# Fallbacks: Featherless fp8 ($0.039/$0.1435), DeepInfra fp8 ($0.07/$0.281). Pearl Research
+# and Fireworks on-demand left out of the pin.
+provider_order = ["fireworks/spot", "featherless/fp8", "deepinfra/fp8"]
 allow_fallbacks = false
 quantizations = []
 
