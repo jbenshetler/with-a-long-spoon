@@ -46,15 +46,20 @@
 | {{The Threesome and Reveal}} | early August | |
 | The fight, and the resignation | August | "I wish I'd never met you"; Pace resigns from his PhD |
 | {{The Cassie Scene — Thesis Delivery}} | Sun Sep 5 | Vee believes it is over |
-| {{Choices}} | Sep 7 | *"Fuck Brooke"*; Randi leaves the house |
+| {{Choices}} | Sep 7 | Brooke, back as an alumna, offers Randi her single and a senior year on the board. *"Fuck Brooke"*; Randi leaves the house |
 | Mallory tells Vee | September | Randi's *"I chose"* lands |
 | Vee and Randi reconcile | September | `meta-note-randi-apology.md`; Vee says she loves her |
-| Vee and Pace reconcile (two days) | September | `meta-note-pace-apology.md` |
-| Vee and Randi, in Randi's apartment | a later day | Explicit, loving, eyes open. Never merged with the apology. The texts Randi sent as Pace come out here |
-| Vee brings Randi and Pace back together | September | **He tells Randi he loves her** |
-| The final scene | September | Pace cooks while the two of them laugh at something he missed; the addition is framed; POV rotates. He makes the peaches again and she eats them |
+| Vee and Randi, in Randi's apartment | a later day, back to back | Explicit, loving, eyes open. A separate chapter from the apology, so it doesn't read as forgiveness traded for sex. The texts Randi sent as Pace come out here, as comedy |
+| Vee and Pace reconcile, and make love (two days) | September | `meta-note-pace-apology.md`. Quiet, no games, nothing withheld |
+| Vee brings Randi and Pace back together | September | **He tells Randi he loves her.** No love scene of their own |
+| The honest threesome | September | Eyes open, joyful: the blindfold repaired |
+| The final scene | September | The kitchen: Pace cooks while the two of them laugh at something he missed, with the plans to expand the house; POV rotates. He makes the peaches again and she eats them |
 
 **Held in reserve, not planned:** {{The Deep End}}, {{Sheri — Spring Ride}}, {{Into the Dark}}, {{Randi on Vee}}, {{Ordinary Hang}}.
+
+## The September order
+
+Reconcile and sex with Randi → reconcile and sex with Pace → Vee brings Randi and Pace together → the honest threesome → the kitchen. Vee owes Pace nothing about her love life after the betrayal; when she says *"So do I. I told her,"* she is telling him a fact, not confessing. The three love scenes each differ in kind.
 
 ## Pace's apology
 

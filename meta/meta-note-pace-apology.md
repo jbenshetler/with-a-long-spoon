@@ -7,6 +7,7 @@
 - **The wrong.** He violated her trust: he approached her under false pretenses from the very beginning, and he kept sleeping with Randi without telling her. The plan was off the rails by the dress, and he knew he loved her by her crackers-and-a-meal speech and didn't tell her. He didn't tell her what he knew in {{Boyfriend}}. He was never cruel, and he did love her, but he wasn't honest, and he put the plan above her.
 - **What complicates it for Vee:** she had already said yes to another woman, but only *while she was present*.
 - **Vee does not forgive him that day.** She leaves and comes back the next day.
+- **Vee comes to him from Randi** (author 2026-12-25): the reconciliation and the love scene with Randi come first. She owes him nothing about her love life after the betrayal.
 - **Vee's side.** The lie in {{Boyfriend}} is too small to apologize for. The thing large enough is that she fell in love with someone else: she kept going to Randi despite the kisses, and lied to herself to get the love she wanted.
 - **"Do you love Randi?"** She asks it knowing, from Randi, that Randi and Pace aren't talking.
 - **The resignation is told plainly:** *"Mrs. Brown hasn't processed your resignation,"* or an approved rephrase. Never "it's in a drawer": Vee's own drawer at his house is a plot point ({{Above Him}}).
@@ -18,7 +19,7 @@
 
 **Day one: what he did to her.** She knocks. He apologizes. He never mentions the resignation, and she notices; she doesn't tell him she knows. He sees the key and understands why she came: *"You can leave it on the table."* She looks at the table, and goes, and takes the key with her.
 
-**Day two: what the three of them are.** She lets herself in with it. *"Do you love Randi?"* *"Yes."* No stall and no explanation. *"So do I. I told her. Have you?"* He hasn't. She tells him the truth about Randi, without *sorry*: she knew what the kisses were, and she kept going. Last, she tells him Mrs. Brown hasn't processed his resignation.
+**Day two: what the three of them are.** She lets herself in with it. *"Do you love Randi?"* *"Yes."* No stall and no explanation. *"So do I. I told her. Have you?"* He hasn't. She tells him the truth about Randi, without *sorry*: she knew what the kisses were, and she kept going. She tells him Mrs. Brown hasn't processed his resignation **before they go to bed**, so she isn't the one keeping something back (author 2026-12-25). Then they make love: quiet, no games, nothing withheld. The chapter can end on her drawer in his bathroom, everything in it as she left it.
 
 Her question comes on day two because she has just used the key, so he has hope again and *yes* could cost him it. Asked at the end of day one, it would look as if she left over Randi. It is also the porch over again: the truth asked for, when he is afraid of losing her, and this time he gives it.
 

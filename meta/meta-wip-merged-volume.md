@@ -5,8 +5,6 @@
 ## To decide
 
 1. **Title and summary** ("A Proper Serving" / "A Hot Meal"; a working summary is in `meta-volumes.toml`; the five-phase dinner ramp drops to four), and the **jacket rewrite** (`meta-blurb.md`, `volume-packets.toml`).
-2. **Order in September:** Vee and Randi in the apartment, before or after Pace's two days.
-3. **{{Choices}}:** does Brooke's offer from {{Inversion}} come back, now that Vee is already lost? Proposed yes (chronology entry).
 
 ## Parked for drafting
 
@@ -16,7 +14,7 @@
 
 ## Chronology entries still to add
 
-The partner shopping; the first weekend of summer (two chapters; carried on the Sheer Dress Brunch entry); the peaches telling; the Vee–Pace fight and resignation; Mallory telling Vee; the reconciliation with Randi; the reconciliation with Pace; the Vee–Randi scene; Vee bringing Randi and Pace back together; the final scene (then move `last` in `meta-volumes.toml` to it). Then retire or relabel the merged or cut entries: {{Cabin Debrief Brunch}}, {{First Taste}}, {{Grain #3 — The Restoration}}, {{The Found Hair}}, {{The Falling Out and Repair}}, {{The Scar}}, {{Cassie — Spring}}, the Secret Plans panels, {{Sunburn}}, {{With You}}.
+The partner shopping; the first weekend of summer (two chapters; carried on the Sheer Dress Brunch entry); the peaches telling; the Vee–Pace fight and resignation; Mallory telling Vee; the reconciliation with Randi; the reconciliation with Pace; the Vee–Randi scene; Vee bringing Randi and Pace back together; the honest threesome; the final scene (then move `last` in `meta-volumes.toml` to it). Then retire or relabel the merged or cut entries: {{Cabin Debrief Brunch}}, {{First Taste}}, {{Grain #3 — The Restoration}}, {{The Found Hair}}, {{The Falling Out and Repair}}, {{The Scar}}, {{Cassie — Spring}}, the Secret Plans panels, {{Sunburn}}, {{With You}}.
 
 ## Redesigns owed
 

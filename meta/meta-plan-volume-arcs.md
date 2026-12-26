@@ -223,7 +223,7 @@ Cassie ({{Unpacking}}, {{Some of Mine}}, the game); the floor friends ({{Across}
 
 ## Volume 4 — *A Proper Serving* — working, to refine
 
-*Approved decisions, clean and in order: `meta-plan-volume-4.md`. This section and the next keep the reasoning and the superseded versions; where they differ, that doc wins.*
+*Approved decisions, clean and in order (including the September order after the reveal): `meta-plan-volume-4.md`. This section and the next keep the reasoning and the superseded versions; where they differ, that doc wins.*
 
 - **A (working):** Vee trying to save her friendship with Randi. **Body strand:** tasting herself fully — the whiskey-and-wine chapter; the full self-taste near the end, which sets up peaches in Volume Five.
 - **C (working):** Randi learns Vee has a key to Pace's house → the grains, which put Vee's self-doubt close to the threesome and turn the desire she thought she read in Randi into projection.
