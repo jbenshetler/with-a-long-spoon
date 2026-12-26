@@ -206,8 +206,8 @@ retired = [
 # decade; the first seeded boundary's slug must equal that chapter or
 # checkpoint_plan fails closed. A boundary with no entry fails closed too
 # ("no explicit checkpoint seed policy") — add the next boundary here when
-# reads past it are wanted (Volume Five, from ch072, seeds from Volume Four's
-# last drafted chapter).
+# reads past it are wanted (Volume Four, the final volume, seeds from Volume
+# Three's last drafted chapter).
 #
 # Cut over 2026-09-26 from `not-enough` (ch051) to `nothing-underneath` (now
 # ch053). Every shipped ck-ch060 (seed-boundary 50) is therefore stale until

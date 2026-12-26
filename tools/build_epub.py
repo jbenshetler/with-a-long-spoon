@@ -125,17 +125,11 @@ PACKAGING = {
         "cover": _cover("spring-1"),
     },
     "spring-2": {
-        # Jacket copy accepted 2026-10-23 for the whole spring; to be trimmed to
-        # the second half.
+        # The final volume: merged with the old summer volume 2026-12-25. Jacket
+        # copy (2026-10-23) predates the merge; rewrite owed.
         "blurb_heading": "## Volume 4 blurb",
         "stem": "a-proper-serving",
         "cover": _cover("spring-2"),
-    },
-    "summer": {
-        # Jacket copy recorded 2026-10-23.
-        "blurb_heading": "## Volume 5 blurb",
-        "stem": "a-hot-meal",
-        "cover": _cover("summer"),
     },
 }
 
@@ -813,7 +807,7 @@ def main():
                          "several builds of different drafts side by side")
     ap.add_argument("--volume", default="fall-1",
                     help="which volume to build: a tag (fall-1, fall-2, spring-1, "
-                         "spring-2, summer) or an ordinal (1..N). Resolved through "
+                         "spring-2) or an ordinal (1..N). Resolved through "
                          "meta/meta-volumes.toml. Volumes still drafting "
                          "need --allow-missing")
     ap.add_argument("--list", action="store_true",

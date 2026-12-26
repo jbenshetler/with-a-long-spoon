@@ -2,6 +2,8 @@
 
 > **Recolored (author 2026-12-25):** Pace keeps Vee's sheets for Randi — a gift, meant to bring her closer to Vee, mistaken or not; the sheets are the planned escalation, and Randi likes them. The taste is an accident: Pace wakes in his chair when she arrives, and Randi controls the striptease, keeping him from remembering he forgot to shower. The taste both excites and scalds her. From then on Pace never changes the sheets for Randi, but still does for Vee. Randi has gnosis, secret knowledge. Pace has known since {{The Pointing Game}} that the threesome is a dodge; Ignition takes it from conceptual to bodily. It still lights Randi's escalation with Vee, and pivots into the partner shopping. *Supersedes Pace leaving Vee on himself on purpose (`ignition-scalding.md:167`, revision owed).*
 
+> **Randi knows about the word (author 2026-12-25):** Pace told Vee he loves her on May 1 ({{The Roof}}) and has not said it to Randi; she knows from Vee and does not mention it. Pace does not learn here that she knows.
+
 Scene-specific design for `scenes/ignition-scalding.md`. Structure and craft authority for this chapter; defers to the Bible on character and to `meta-plan-chronology.md` on placement.
 
 ## Structure
@@ -39,7 +41,7 @@ Authoring scaffolding was leaking to the blind cold-readers (and into the epub) 
 
 ## Placement / calendar
 
-Re-dated from the provisional October to **~June** (present timeline), and moved to the **first drafted summer-volume slot — right after {{Vee on the Bench}}** (author ruling 2026-08-23). Blacksburg still drops into the 30s at night this early in the summer, so the physical cold — and the camel coat, the denim jacket, the cold-outside/warm-inside apparatus — is preserved; only the month label and the origin interval changed (origin = {{The Pointing Game}}, that September; ~8 months back). Prose kept season-neutral ("May / late spring"). Chronology present-cast now reads Pace, Randi, **Vee** (Vee at the Tuesday goodbye only). **Downstream to resolve:** {{The Sheer Dress Brunch + The Dressing Room}} is dated ~early June and now sits *after* this ~June entry — its date/order wants a look at summer-drafting.
+**Now Sun May 16 and Tue May 18 (author 2026-12-25)**, in Vee's first week at the dig; she leaves early because her site starts early Wednesday (Randi's does not), so "early class" at `ignition-scalding.md:77` is owed a change. *Earlier dating:* Re-dated from the provisional October to **~June** (present timeline), and moved to the **first drafted summer-volume slot — right after {{Vee on the Bench}}** (author ruling 2026-08-23). Blacksburg still drops into the 30s at night this early in the summer, so the physical cold — and the camel coat, the denim jacket, the cold-outside/warm-inside apparatus — is preserved; only the month label and the origin interval changed (origin = {{The Pointing Game}}, that September; ~8 months back). Prose kept season-neutral ("May / late spring"). Chronology present-cast now reads Pace, Randi, **Vee** (Vee at the Tuesday goodbye only). **Downstream to resolve:** {{The Sheer Dress Brunch + The Dressing Room}} is dated ~early June and now sits *after* this ~June entry — its date/order wants a look at summer-drafting.
 
 ## Pending at the next revision — the Tuesday goodbye vs the Pace POV rule
 

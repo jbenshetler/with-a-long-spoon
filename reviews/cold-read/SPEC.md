@@ -358,10 +358,10 @@ tools/checkpoint_extract.py --reader-sequence \
   --out reviews/cold-read/<model-id>/checkpoints/ck-ch060.md
 ```
 
-Volume 5 follows the same rule: every in-volume checkpoint uses the frozen final
-Volume 4 native checkpoint plus raw Volume 5 prose from its opening through the
-target boundary. It is not rebuilt from the complete raw manuscript, and it
-does not use an earlier Volume 5 checkpoint as its seed.
+Volume 4 (the final volume) follows the same rule: every in-volume checkpoint uses
+the frozen final Volume 3 native checkpoint plus raw Volume 4 prose from its opening
+through the target boundary. It is not rebuilt from the complete raw manuscript, and
+it does not use an earlier Volume 4 checkpoint as its seed.
 
 Every newly minted checkpoint records the seed checkpoint identity and hash
 (when seeded), the exact raw-range/source-bundle fingerprint, cleaner version,

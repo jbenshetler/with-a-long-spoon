@@ -102,25 +102,6 @@ The jacket / blurb page:
 >
 > *Book Four of* With a Long Spoon. *Polyamorous romance, warm and explicit, about the best year of a woman's life and what it cost the people who planned it.*'''
 
-# Volume 5 (summer, "A Hot Meal") — full jacket, recorded 2026-10-23 (the copy
-# under "## Volume 5 blurb" in meta/meta-blurb.md). Replaced the title-only card
-# (author ruling 2026-08-23) it carried until a summer blurb existed.
-[volumes."5"]
-opening_slug = "ignition-scalding"
-packet = '''On the cover: the series line **WITH A LONG SPOON · BOOK FIVE**, the volume title **A HOT MEAL**, and the author **Helen Rivers**. (No tagline on the front — it is the blurb page's closing beat.)
-
-The jacket / blurb page:
-
-> As much as Vee wants Randi, she won't risk the friendship. She asks Pace to help her find another woman, and to be there to make her feel safe.
->
-> Summer strips the campus down to the three of them. Vee and Randi dig all week for Dr. Marsh at separate sites, and the van ride out is the only time they have alone. Vee all but lives at Pace's house. Everything buried is coming up: the word Pace still won't say, the want neither woman will name, the fights about anything else.
->
-> She thinks she has arranged it so she will never have to know who the woman is. Randi and Pace have known from the start.
->
-> They believe the truth, when it comes, will set all three of them free. They have loved her for a year, and she has loved them both.
->
-> *A Hot Meal* is the hottest book of the series.
->
-> She asked not to see. Everyone else already can.
->
-> *Book Five of* With a Long Spoon. *Polyamorous romance, warm and explicit, about the best year of a woman's life and what it cost the people who planned it.*'''
+# The Volume 5 packet was removed 2026-12-25: Volumes Four and Five merged. Its copy
+# stays in meta/meta-blurb.md. The Volume 4 jacket above predates the merge and
+# covers only its first half; rewrite owed.

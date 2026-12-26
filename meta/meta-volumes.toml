@@ -35,6 +35,9 @@ schema = 1
 # meta/meta-plan-volume-arcs.md (author 2026-12-17).
 
 # ---------------------------------------------------------------------------
+# Four books (author 2026-12-25: Volumes Four and Five merged; the phases below are
+# the 2026-10-09 five-book scheme, kept as history until the ramp is re-ruled).
+#
 # Decided 2026-10-09: the fall splits in two and the dinner runs to five phases.
 #
 # invitation -> reception -> the table -> the serving -> the eating
@@ -106,37 +109,19 @@ control, and her nerve that meets it and gives orders of its own."""
 [[volume]]
 tag = "spring-2"
 ordinal = 4
-season = "Spring, second book"
+season = "Spring into Summer"
 title = "A Proper Serving"
-status = "decided"
-decided = "2026-10-09"
+status = "working"           # title and summary open; "A Hot Meal" is the other candidate
+decided = "2026-12-25"
 first = "grace"
-last = "vee-on-the-bench"
-summary = """Under a Hallmark romance that runs on BDSM, Vee lies to herself and to
-Pace about wanting Randi, holds back out of guilt at perverting their friendship,
-and pushes the sex harder to drive Randi out of her head, until she says the want
-aloud, to Pace alone. Randi, all sweetness and heat, goes hungry as the plan's
-bills come due."""
-# Took the title held as Volume Three's alternate. Its recorded gloss — "a
-# portion, the act of service, a comeuppance dealt" — is the content here, and it
-# keeps the manners bookend (polite … proper) inside the set while freeing
-# "A Hot Meal" for the summer outright.
-
-[[volume]]
-tag = "summer"
-ordinal = 5
-season = "Summer"
-title = "A Hot Meal"
-status = "decided"
-decided = "2026-10-09"
-first = "ignition-scalding"
 last = "choices"
-summary = """Wanting a woman and unable to let that woman be Randi, Vee asks Pace for a
-threesome on her own terms: not told the night, blindfolded, the woman silent
-until it's over. Randi steers her from Pace watching to Pace joining in, and
-plays the pointing game with her until she is hungry for it. Pace and Randi
-believe the reveal will be cathartic for all three. It devastates Vee, who
-leaves knowing everything, and in the coda tells Cassie the whole story, and
-Cassie would sign up anyway."""
-# Decided outright 2026-10-09; the long-standing fork with "A Proper Serving"
-# closes, that title having gone to the spring.
+summary = """Vee wants Randi and tells herself she only wants a woman. She learns to ask
+Pace for what she wants, and asks for a threesome; Randi and Pace, sure the truth
+will free all three, let her find out who the woman is when the blindfold comes
+off. She leaves them both. Pace and Randi each give up what mattered most, and
+own what they did, and the three find their way back to one another."""
+# Volumes Four and Five merged into one final volume (author 2026-12-25), so the
+# series is four books. The old Volume Five (tag "summer", "A Hot Meal",
+# ignition-scalding -> choices) no longer exists. `last` moves to the final scene
+# (the three in the kitchen) once it has a chronology entry. Summary is a working
+# draft from meta-plan-volume-arcs.md, for the author to revise.

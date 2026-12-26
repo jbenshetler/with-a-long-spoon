@@ -1,6 +1,8 @@
 # Condensed — Vee Tells Randi About the Bench
 
-*SCENE · Unwritten · ~late June (post-Ignition) · SATC · Vee POV*
+> **Moved and shortened (author 2026-12-25):** Sun May 9, two days after the bench and a week *before* {{Scalding Jealousy Ignition}}; ~2,500 words, on Randi's questions and what she can't hide, not a retelling. Anything below that depends on Randi already being wrecked by Ignition is superseded. Current design: the chronology entry.
+
+*SCENE · Unwritten · Sun May 9 (before {{Scalding Jealousy Ignition}}) · SATC · Vee POV*
 
 > **Pairs with `meta-condensed-vee-on-the-bench.md` (the scene retold) and `meta-plan-satc-tracks.md` (the lunch track, the goodbye-kiss staircase).** The retelling lags the scene (late May) on purpose — placed for the scald, not the cadence.
 
