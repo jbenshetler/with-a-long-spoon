@@ -36,23 +36,25 @@ She was careful, always. People took it for the same thing as safe, and so had s
 
 She got up on her elbow, an inch at a time, to look.
 
-Vee lay flat on her back with her arms at her sides, on the outside six inches of her own bed, buttoned to the chin. Every button. She looked like somebody's great-aunt on a tomb. It was his flannel, and it smelled of him, sawdust and soap, and of Vee over that, and Randi breathed the two of them and the laugh nearly got her again.
+Vee lay flat on her back with her arms at her sides, on the outside six inches of her own bed, buttoned to the chin. Every button. She looked like somebody's great-aunt. It was his flannel, and it smelled of him, and of Vee over top, and Randi breathed the two of them and the laugh nearly got her again.
 
-And above the collar there was all that hair. It had dried however it liked. It was over the pillow and over the collar and down the edge of the mattress, and some of it had been under Randi's cheek. The light had taken the color out. She saw it red anyway.
+And above the collar there was all that hair. It had spread however it liked. It was over the pillow and over the collar and down the edge of the mattress, and some of it had been under Randi's cheek. The light had taken the color out. She saw it red anyway.
 
 She had looked at this face across so many tables, and it had always been looking back. It had been listening, or blushing, or about to say something. Now it wasn't doing anything for anybody. Whatever Vee had put on it for class was gone, and there was the nose, tipped up at the ceiling, and the freckles running over it and out along the tops of her cheeks as far as they felt like going. Her mouth had come open a little. There was a line between her brows, very faint, as if even asleep she was being fair to someone.
 
+The ache was everywhere. It was in her throat and her breasts and low in her belly, and in her hands, up inside the sleeves, and it was so mixed up with being happy that she didn't try to get one out from under the other.
+
 She was gorgeous. Randi had been telling her so for months, and had been understating it.
 
-The ache was everywhere. It was in her throat and her breasts and low in her belly, and in her hands, up inside the sleeves, and it was so mixed up with being happy that she didn't try to get one out from under the other. She could have put her mouth on that freckle there, the last one, out by itself near the ear. She looked at it for a long time.
+There was one freckle out by itself on her cheek, darker than the rest. Randi bent her head and kissed it, ever so gently, her lips barely brushing the skin. How could she not?
 
 She loved her. It was easy to think, up here.
 
-She wanted to stay. She wanted this mattress, and these terrible sweatpants, and Cassie snoring, if Cassie snored, and Vee's whole warm side against her under the covers, and to feel like this, and for it never to be any later than it was. She wished the morning would just not bother.
+She wanted to stay. She wanted this mattress, and these terrible sweatpants, and Vee's whole warm side against her under the covers, and to feel like this, and for it never to be any later than it was. She wished the morning would just not bother.
 
 Down in the building a pipe knocked, once, and quit.
 
-She lay back down. She fitted herself in along Vee where she had been, her knees and her hip and her cheek at the edge of the pillow, in the hair. Then she drew her arm up out of the covers. She held it over Vee a moment, the empty end of the sleeve hanging, and brought it down across her, over the flannel, under the ribs. She did it by degrees, a little of the weight and then a little more, until Vee had all of it.
+She lay back down and fitted herself in along Vee where she had been, her knees and her hip, and her cheek at the edge of the pillow, in the hair. Under the covers she slid her arm across her, over the flannel, just below the ribs. She did it by degrees, a little of the weight and then a little more, until Vee had all of it.
 
 Vee breathed in, and the arm went up. Vee breathed out.
 
@@ -60,13 +62,19 @@ Randi closed her eyes.
 
 ---
 
-"Harder," Randi said.
+"Don't stop," Randi said.
 
-He gave it to her harder. She was under him on the white sheets with her knees drawn up along his ribs and her hands flat to the headboard, bracing against him, and the bed he had built took it without a sound. The lamp was on. Out in the front rooms something of hers was playing, low, a slow machine pulse with a woman's voice laid over it.
+He had eased, to make it last. She was under him on the white sheets with her knees drawn up along his ribs, and her heels dug into him, and her hips took it up where he had let it go, quicker than he had been, and then quicker, until he caught her and stayed with her. The lamp was on. Out in the front rooms something of hers was playing, low, a slow machine pulse with a woman's voice laid over it.
 
-"Harder than that."
+He would have gone slowly. He had been ready to, out on the couch, with the music low and the wine half drunk and Randi on his lap, a knee to either side of him, where she liked to be. She'd had her glass in one hand and the other at the back of his neck, and she had asked him if he was going anywhere for spring break.
 
-He would have gone slowly. He had been ready to, from the minute she came in; he had wanted to stand in the kitchen and be told about her week. She hadn't wanted the kitchen. She had thrown the bolt and taken him by the front of his shirt, and what she wanted since, she had asked for in one word at a time, and it was good. It was very good. She was slick and tight around him and her heels dug at him when he eased, and every time he drove down into her the breath jumped out of her in a small hoarse sound that made him want the next one.
+"No," he'd said. He had put his own glass down first, so that he had both hands to hold her with. "I'll be here. Vee's staying the week."
+
+He had felt her thighs set against his.
+
+"You'll have such a nice time," Randi had said, and kissed him, and drunk what was left in her glass, and reached past him to put it down. Then she had kissed him again, and that one hadn't stopped. He had carried her down the hall with her legs around him.
+
+Now every time he slowed to look at her the heels came again, and it was good. It was very good. She was slick and tight around him, and the breath jumped out of her at the bottom of every stroke in a hoarse little sound that made him want the next one.
 
 But her eyes were shut.
 
@@ -74,19 +82,17 @@ She had her face turned to the side, into the pillow. He could see her cheek and
 
 "I slept in her bed last night," Randi said.
 
-It went through him, and he lost the stroke. She felt him lose it. The corner of her mouth curved against the pillow.
+It went through him, and he lost the stroke. Her hips didn't let him rest. The corner of her mouth curved against the pillow.
 
-"Don't stop."
+"Vee's?"
 
-He didn't stop. "Vee's?"
+"Mm. You've never been up there, have you?"
 
-"Mm."
+He hadn't.
 
-"The bunk?"
+"She has the top bunk. You go up a ladder." She was taking her time with it. "Cassie sleeps with the window open, in March, and it's freezing. And your rose is on her desk. It's gone dark at the edges, and she won't throw it out." Her breath caught as he filled her, and she went on over it. "That bed is one girl wide, Pace. There were two of us in it."
 
-"The top one. There's only room for one in that bed, Pace." Her breath caught as he filled her, and she went on over it. "There were two of us in it."
-
-He had never been in that room. He had it from Vee, the ladder and the cold window, and now he had the two of them in it, the red hair and the black on one pillow, and the heat of it ran down his back and he drove into her and she cried out and pushed up to meet it.
+He had the whole room at once, the ladder and the cold and the red hair and the black on one pillow, and the heat of it ran down his back and he drove into her and she cried out and pushed up to meet it.
 
 Then the rest of him caught up. "All night? Randi, the house. They'll have—"
 
@@ -98,15 +104,17 @@ He let her tell it.
 
 "Did she?"
 
-"I put my arms up over my head, and she took my sweater off me. She went so slowly." Her hands came down from the headboard and went to his shoulders and held on. "And before that my boots. She got on her knees for them. On that cold floor, right down in front of me, and she took the zipper down, and her hand came down the inside of my leg behind it. All the way to my foot. Then she did the other one."
+"I put my arms up over my head, and she took my sweater off me." Her own hands went to her waist and came up her sides, and up, and over her breasts, and closed there. "She went so slowly," she said.
 
-He knew this story. He had been told it on his back, in the fall, with Randi above him and her hair around his face: Vee standing, and Randi kneeling, and the long skirt, and a pair of shoes.
+He watched the hands. For as long as they moved, they were Vee's.
 
-"That was you," he said. "You did that to her."
+"And then she had her hands on my thighs."
 
-"I did." Her eyes stayed shut. "And then she had her hands on my thighs."
+He stopped.
 
-She let go of his shoulder. She found his hand where it was braced beside her head and pulled it loose and drew it down between them and around, and put it on the back of her own thigh, high up, where the muscle ran into the curve of her, and pressed it there.
+In the fall it had been the other way around. *I had my hands on her legs,* she had told him, in this bed, sitting over him with her hair around his face.
+
+"She got down on her knees for it," Randi said. "On that cold floor. All the way up, Pace." She let go of her breast and found his hand where it was braced beside her head, and pulled it loose and drew it down, and put it on the back of her own thigh, high, where the muscle ran into the curve of her, and pressed it there.
 
 "Here," she said.
 
@@ -116,9 +124,15 @@ It was a good story. She had told it in order, with the stops in the right place
 
 "What did you sleep in?" he said.
 
-"Her sweats." And there it was, at the edge of her mouth, a real one, quick and crooked. She turned her face farther into the pillow and when it came back it was gone. "They were enormous."
+"Her sweats." And there it was, at the edge of her mouth, a real one, quick and crooked. She turned her face farther into the pillow, and when it came back it was gone. "There was so much room in them," she said. "A hand could go right up."
 
-"And then?"
+He drove into her, and again, harder, and the breath went out of her each time, and the third time it was very nearly a laugh.
+
+"No buttons," she got out. "No zipper. There wasn't one thing on me to undo."
+
+He said something. It wasn't a word.
+
+"And then?" he said, when he could.
 
 "And then she got in with me." Her hips rolled under him. "And I was good. I was so good, Pace. I lay there and I was good all night."
 
@@ -136,7 +150,7 @@ It was hardly a voice. He raised his head. She had taken her hand off his arm, a
 
 He slowed.
 
-In November she had shaken on his chest, in this bed, and told him it was hormones, and he had known it for a lie and had let her have it, and she had gone nine weeks. He had told her he was sorry for that. He had meant it. But it seemed to him that sorry was mostly a thing you said about the next time.
+*Hormones,* she had said in November, shaking on his chest, and he had let her.
 
 He slowed until he was barely moving in her.
 
@@ -162,23 +176,23 @@ He waited. He would have waited until morning. In the front rooms the song finis
 
 Then her lashes came down, and she moved. It was one long slow roll of her hips up off the bed, and her heels found the backs of his thighs and drew him in. She closed around him, all the way up. When her lashes lifted she was smiling at him, and Kentucky was gone.
 
-"—wait," she said, "for you to get the threesome you deserve."
+"I can't wait," she said, "for you to get the threesome you deserve."
 
 He knew it. She had moved like that under him in October, on top of his packing, when he had been about to say something too. He had known then what she was doing. He knew now.
 
 "Randi," he said.
 
-She put her hand around the back of his neck and pulled him down and kissed him, deep, with her tongue in his mouth and her hips already going, and whatever else there had been to that sentence, she had it, and it was hers. He had asked. He kissed her back. He kept his hand where it was, in her hair.
+She put her hand around the back of his neck and pulled him down and kissed him, her tongue in his mouth and her hips already going. He had asked. He kissed her back, and kept his hand in her hair.
 
-It didn't take long after that. She wrapped her legs around him and set her teeth together and worked for it, and he gave her his weight and all the rest of him, and when it started in her she turned her face hard into the side of his neck. So he heard it, and felt it, her whole small body clenching on him, and clenching, and her breath coming in sobs against his skin, and didn't see it. He went over holding on to her. He said her name again and this time it was only her name.
+Her legs locked around him. She was close, the grip of her coming and going on him, her breath short in his mouth, and he gave her his weight and drove into her, and she tore her mouth away and pushed her face hard into the side of his neck. He tried to lift his head to see her. Her arm tightened and kept him there. Then she went, clenching on him, and clenching, her breath coming in sobs, hot under his ear, and he said her name into her hair and spilled into her and held on.
 
 ---
 
 The chill took her, as it always did. It started in her shoulders.
 
-He reached down to the foot of the bed for the cashmere and brought it up and put it around her. He put it all the way around, over her shoulders and under her feet, until there was no edge left for the cold to get in at. Then he got both his arms around that and pulled her back against his chest, the whole soft bundle of her, and put his nose in her hair.
+He reached down for the cashmere and brought it up and wrapped it around her, and pulled the comforter up over them both. Then he got both his arms around her and drew her back against his chest, the whole soft bundle of her, and put his nose in her hair.
 
-She let out a long breath. He felt the shivering slow down and stop.
+She let out a long breath. The shivering slowed down and stopped.
 
 Her hair was all over the pillow. It smelled of her shampoo, clean and expensive, and below it, off the back of her neck, came the last of the citrus. He breathed her in and settled his arms.
 
@@ -192,20 +206,22 @@ She was facing the wall. After a time a hand worked its way out of the blanket a
 
 "Stay."
 
-"Two nights running?" Her thumb went back and forth on his arm. "They'd have it in the minutes by breakfast."
+"Two nights running?" Her thumb went back and forth on his arm. "They'd have it in the minutes by breakfast." She laughed, short.
 
 He didn't say anything to that. He held her. It was a good deal longer than a minute. He thought she might have gone to sleep, and then she turned over inside his arms and patted his chest twice, like the flank of a horse, and sat up out of the blanket into the lamplight.
 
-She dressed with her back to him. By the time she had her skirt fastened and her hair up she was humming, and she came around the bed and put a knee on it and kissed him, lightly, and wiped her lipstick off his mouth with her thumb.
+She dressed facing him, and she took her time over it, the camisole first, and then the skirt, up over her hips with more hip than the skirt needed. She was humming. She did her hair last, both arms up, watching him watch her, and kept them up there a little longer than the tie took. He was meant to enjoy it, and he did.
 
-"Be good over break, Professor."
+She took her purse down the hall with her. The bathroom door closed, and the tap ran, and he found his jeans and a shirt. She came out with her face on, all of it, the eyes and the mouth, ready for whoever was still up in the front room of that house.
 
-"You, too."
+He walked her out. It was cold on the gravel, and clear. At her car she came up on her toes and kissed him, lightly, and wiped her lipstick off his mouth with her thumb.
 
-"Never," said Randi.
+"Be good to our girl over the break, Professor."
 
-She went down the hall. The bathroom door closed; the tap ran; the door opened. Her heels crossed the kitchen. He heard the bolt go back, and the front door, and then her car on the gravel, going down to the road.
+"Have a great time in paradise."
 
-He put on his sweatpants and turned off the music and locked up. He went down the hall to brush his teeth.
+"Always," said Randi.
+
+He stood in the yard until her lights had gone down to the road. Then he went in and locked up, and turned off the music, and went down the hall to brush his teeth.
 
 Vee's drawer stood out from the cabinet an inch. He pushed it shut with two fingers.

@@ -35,6 +35,8 @@ Working suggestions, not rulings: keep it short; don't describe the room again; 
 
 In panel one she thinks the word easily. In Pace's bed she can't say it.
 
+**Why she hides it as lust (author 2026-12-26):** to Randi, love is vulnerability and lust is independence. The love leaks into the story anyway, as romance: first the rose (Vee keeps his, dark at the edges, and won't throw it out), last the *"I—"*.
+
 **The bunk, told as lust.** She invents almost nothing; she changes the light on it. *"She undressed me." "She got on her knees."* And *"She had her hands on my thighs"*: nearly true (knuckles, by accident, `known.md:557`), and a reversal of {{Space}}, where she told Pace *"I had my hands on her legs"* and pressed his hand high on her own thigh, *"Here"* (`space.md:87–93`). She leaves out the crying, her father and the key, and **she keeps Vee's hands in her hair to herself.** No one remarks on it.
 
 **The beat:**
@@ -49,11 +51,11 @@ She never says the word and never takes it back. He knows what she is doing; he 
 
 ## How panel two opens (author 2026-12-26)
 
-**Cut straight from the arm to sex already underway, hard, because Randi asked for it that way.** No drive, no arrival. Pace is on top. It is her cover, not his mood: he would happily go slowly; she can hide in rough and in talk. He notices one thing: in {{Pillows}} she never looked away from him, and tonight her eyes are shut or her face is turned. He gives her what she asked for. Then *"I slept in her bed last night."* **Guard:** hard and fast and nothing more, warm throughout; no punishment, nothing from the closet, which belong to {{In Her Place}}.
+**Cut straight from the arm to sex already underway, hard, because Randi asked for it that way.** **What set her off (author 2026-12-26):** on the couch, straddling him over wine, she asked if he was going anywhere for spring break; he told her, carefully, that he'd be here and Vee was staying the week; she kissed him and it didn't stop. *"Harder"* is cut (it read flat, like porn): she urges him on with her heels and hips, *"Don't stop."* No drive, no arrival. Pace is on top. It is her cover, not his mood: he would happily go slowly; she can hide in rough and in talk. He notices one thing: in {{Pillows}} she never looked away from him, and tonight her eyes are shut or her face is turned. He gives her what she asked for. Then *"I slept in her bed last night."* **Guard:** hard and fast and nothing more, warm throughout; no punishment, nothing from the closet, which belong to {{In Her Place}}.
 
 ## How the night ends (author 2026-12-26)
 
-After they come, he wraps her in the blanket, then wraps both his arms around her and pulls her back against his chest, his nose in her hair. She stays a few minutes and goes home that night: she was out all of Tuesday night, and she is on probation ({{Pillows}}). She goes down the hall to the bathroom; the tap runs, with no long quiet after it. The front door, her car on the gravel. Then the drawer, which carries it alone.
+After they come, he wraps her in the blanket, then wraps both his arms around her and pulls her back against his chest, his nose in her hair. She stays a few minutes and goes home that night: she was out all of Tuesday night, and she is on probation ({{Pillows}}). She dresses facing him, a show: the disguise is already back on. She takes her purse into the bathroom and comes out with her face on, for the house; the worn scrunchies leave in the purse, which nobody remarks on. The tap runs, with no long quiet after it. He walks her to her car (*"Be good to our girl over the break, Professor."* / *"Have a great time in paradise."* / *"Always."*). Then the drawer, which carries it alone.
 
 ## The last image (author 2026-12-26)
 
