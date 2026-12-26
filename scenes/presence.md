@@ -140,7 +140,7 @@ The table stood against the wall where it always stood, halfway to the door, the
 
 Randi had asked him that on the quad with her cheek on his chest, watching Vee walk away up the path. He lay there with the question and did not answer it.
 
-He thought of kissing them. Not the curb now. His own mouth on Vee's, the gardenia at her throat and lower, the musk under it, the warm plain taste of her mouth that he knew. Then Randi's, the bitter orange and the green and the cold thing under it. He knew each of them by the mouth. He knew them in the dark.
+He thought of kissing them. Not the curb now. His own mouth on Vee's, the gardenia at her throat and lower, the musk under it, the warm plain taste of her mouth that he knew. Then Randi's, the citrus and the green and the cold thing under it. He knew each of them by the mouth. He knew them in the dark.
 
 He got up and got the lotion from the bathroom, and lifted his phone off the charger on the night table, and lay back down.
 

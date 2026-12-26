@@ -68,7 +68,7 @@ He didn't say anything. She kissed him, up on her toes in the gravel, her mouth 
 
 The front door was locked. He had locked it going out; he had not been expecting anyone. He got his key into it in the dark with her pressed along his back, and the door gave, and she went past him into the warm and the deadbolt went over behind them before he had his coat off. First thing, before anything else. He had known the sound of it for half a year.
 
-She dropped her coat on the arm of the couch. The dress was red the whole way down, thin as a slip, and nothing under it, and the bracelet shone at her wrist. The bitter orange came up off her in the warm room, and the cold green under it.
+She dropped her coat on the arm of the couch. The dress was red the whole way down, thin as a slip, and nothing under it, and the bracelet shone at her wrist. The citrus came up off her in the warm room, and the cold green under it.
 
 "Give me a minute," he said.
 
@@ -456,7 +456,7 @@ He kissed her forehead. Salt. Her eyelids, one and then the other, wet and swoll
 
 She was breathing hard. He could hear it, close, and feel it under his hands. Her small ribs rising.
 
-He kissed her collarbone. The freckles across her chest, lightly, each one. The salt was there too, where the tears had fallen, and under it the bitter orange and the green and under that only her, warm, her own skin. He kissed between her breasts where the lotion had been, and it had gone into her skin, and she tasted of nothing now but herself.
+He kissed her collarbone. The freckles across her chest, lightly, each one. The salt was there too, where the tears had fallen, and under it the citrus and the green and under that only her, warm, her own skin. He kissed between her breasts where the lotion had been, and it had gone into her skin, and she tasted of nothing now but herself.
 
 Her breasts were small and high under his mouth. He kissed them slowly. Her nipples were drawn up dark and hard and he put his mouth on each one in turn, gently, only his lips, and she made a sound and her hand came into his hair and held him there.
 
