@@ -38,7 +38,7 @@ In panel one she thinks the word easily. In Pace's bed she can't say it.
 **The bunk, told as lust.** She invents almost nothing; she changes the light on it. *"She undressed me." "She got on her knees."* And *"She had her hands on my thighs"*: nearly true (knuckles, by accident, `known.md:557`), and a reversal of {{Space}}, where she told Pace *"I had my hands on her legs"* and pressed his hand high on her own thigh, *"Here"* (`space.md:87–93`). She leaves out the crying, her father and the key, and **she keeps Vee's hands in her hair to herself.** No one remarks on it.
 
 **The beat:**
-1. *"What's her mouth like on your cock?"* He answers. Then he **slows down** to ask, for real: *"Are you thinking about her mouth on you?"* He apologized in {{Pillows}} for letting her go in November without asking; he is trying to do better.
+1. *"What's her mouth like? On you?"* (no noun for him: `meta-note-erotic-register.md`) He answers. Then he **slows down** to ask, for real: *"Are you thinking about her mouth on you?"* He apologized in {{Pillows}} for letting her go in November without asking; he is trying to do better.
 2. *"I—"*
 3. He stops. His fingers spread into her hair, where Vee's were (he can't know). *"I'm here."* Not *"Tell me"*: that is Randi's, and she has used it steering him.
 4. Her eyes open, and for a second she is there, as in {{Pillows}}.
