@@ -30,7 +30,7 @@
 | Whiskey with Randi | early April | Randi in Vee's scrunchie, ordering whiskey after her |
 | The adventure, told at brunch | Sat Apr 10 | Off the page until Vee tells it |
 | {{In Her Place}} **D** | Apr 10–11 | |
-| {{Randi — Social Price #2}} | ~April | Start of Randi's road out of the house; she notices Mallory |
+| {{Randi — Social Price #2}} | ~April | Mallory has dropped her friend from home on Randi's advice, and thanks her. Randi: *"Call her."* |
 | {{The Roof}} (working title) | Sat May 1 | **Pace tells Vee he loves her,** on a blanket on his roof, under the stars; {{Rock}} without its darkness. She asks for something special and leaves the choice to him; he says to give him the week |
 | {{Vee on the Bench}} **D** | May 3–7 | Her body and taste accepted; Pace never names Randi |
 | {{Vee Tells Randi About the Bench}} | Sun May 9 | Short, on Randi; the cause of *"I can't wait to taste her"* |
@@ -64,7 +64,14 @@ Two days; full design in `meta-note-pace-apology.md`. The wrong is that he appro
 
 **The center:** she made herself Vee's best friend in order to deliver her to Pace, and then used everything Vee confided. With Pace, Vee lost a lover's honesty; with Randi, she lost the one person she would have gone to about it. Randi loses her charm and Vee drives. *"How can I even know what was true?"* *"Every time I called you gorgeous."* That, and knowing from Mallory what Randi gave up, win Vee back. Full design: `meta-note-randi-apology.md`. The smaller admissions sit under that: she was less drunk in {{Known}} than Vee thought, she was the hidden woman, and she invented her men (confirmed in {{Choices}}).
 
-## The house: drawers and the basket
+## Randi's road out of the house
+
+- **What she leaves** is the only life she has ever known, one she was bred and trained for since she was small. It is the approved life, the one she found hollow in {{Fairytale}}. She is fearful, so leaving is a real sacrifice.
+- **What gets her out** is Vee. Vee's freedom is what drew Randi in {{The Pointing Game}}; she finds the strength to reach for her own by emulating Vee.
+- **The ladder:** Vee's scrunchie → Vee's whiskey → *"Call her"* ({{Randi — Social Price #2}}) → *"Fuck Brooke"* ({{Choices}}). No one names it.
+- **It depends on {{Sort}}** (Volume 2, not yet written), where Randi gives Mallory the advice she later reverses.
+
+## Pace's house: drawers and the basket
 
 - **Randi gets the second bathroom drawer,** at the reconciliation. Vee has had the top one since {{Above Him}}, when Pace pressed everything of his into the one below. It makes Randi a first-class member of the house.
 - **The scrunchies come home there:** Vee opens Randi's drawer and finds her missing scrunchies.

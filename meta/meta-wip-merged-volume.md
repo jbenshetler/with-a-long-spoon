@@ -4,9 +4,9 @@
 
 ## To decide
 
-1. **{{Randi — Social Price #2}}** as the start of Randi's road out of the house: it must be earned.
-2. **Title and summary** ("A Proper Serving" / "A Hot Meal"; a working summary is in `meta-volumes.toml`; the five-phase dinner ramp drops to four), and the **jacket rewrite** (`meta-blurb.md`, `volume-packets.toml`).
-3. **Order in September:** Vee and Randi in the apartment, before or after Pace's two days.
+1. **Title and summary** ("A Proper Serving" / "A Hot Meal"; a working summary is in `meta-volumes.toml`; the five-phase dinner ramp drops to four), and the **jacket rewrite** (`meta-blurb.md`, `volume-packets.toml`).
+2. **Order in September:** Vee and Randi in the apartment, before or after Pace's two days.
+3. **{{Choices}}:** does Brooke's offer from {{Inversion}} come back, now that Vee is already lost? Proposed yes (chronology entry).
 
 ## Parked for drafting
 
@@ -40,6 +40,7 @@ The partner shopping; the first weekend of summer (two chapters; carried on the 
 - **Scrunchies:** Vee putting hers on, a couple of times; the bathroom beat in {{For You}}; the used dish in {{Claim}}; the sighting at the whiskey night.
 - **Mallory:** two or three light recurrences after {{The Heating Pad}}; Randi noticing her in {{Randi — Social Price #2}}.
 - ***Gorgeous* lines** across all four volumes (`meta-note-randi-apology.md`); Randi calls Mallory *babe* in {{The Heating Pad}}.
+- **{{Sort}}** (Volume 2, to write): Randi advises Mallory about her friend from home; *"Call her"* depends on it.
 - **Evidence against "base lust":** {{The Heating Pad}}, and one more over the spring (cf. {{Known}}).
 
 ## Housekeeping
