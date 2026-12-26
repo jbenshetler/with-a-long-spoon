@@ -112,7 +112,9 @@ models = [
 # mistral-5-flash added 2026-12-26 (author request): on-demand, paid OpenRouter lane.
 # muse-ember-1.1 added 2026-12-26 (author request): on-demand, paid OpenRouter lane.
 # hy4-flash added 2026-12-26 (author request): on-demand, paid OpenRouter lane.
-available = ["glm-5.3", "gemini-3.8-flash", "gemini-4-argon", "muse-wonder", "claude-opus-5-5", "gemini-4-carbon", "kimi-k3.1-pro", "claude-fable-5-1", "gemini-4-neon", "mistral-5-flash", "muse-ember-1.1", "hy4-flash"]
+# glm-5.4, minimax-m4, qwen3.8-flash, qwen3.8-27b added 2026-12-26 (author request): on-demand
+# candidates for the cheaper-reader trial (see ensemble notes); paid OpenRouter lanes.
+available = ["glm-5.3", "gemini-3.8-flash", "gemini-4-argon", "muse-wonder", "claude-opus-5-5", "gemini-4-carbon", "kimi-k3.1-pro", "claude-fable-5-1", "gemini-4-neon", "mistral-5-flash", "muse-ember-1.1", "hy4-flash", "glm-5.4", "minimax-m4", "qwen3.8-flash", "qwen3.8-27b"]
 # THE DEFAULT LANES (author ruling 2026-11-21; supersedes the 2026-10-10 "Standing
 # TWO" persona default). A bare `capture_dag.py` run reads exactly these
 # (model:persona) pairs: every [capture].models reader as `default_persona`. Any other
@@ -407,6 +409,43 @@ provider_model = "tencent/hy4-flash"
 provider_order = ["fireworks/spot", "featherless/fp8", "deepinfra/fp8"]
 allow_fallbacks = false
 quantizations = []
+
+[readers."glm-5.4"]
+vendor = "zhipu"
+provider_model = "z-ai/glm-5.4"
+# Added 2026-12-26 (author). Quoted $1.40/M in, $4.40/M out, $0.26/M cache read: the
+# first-party z-ai fp8 endpoint. Pinned to fp8 endpoints at that price (z-ai, Baseten,
+# Parasail); the fp4/nvfp4 resellers (cheaper, down to $0.24/$1.00) stay out under the
+# fp8/bf16 floor, the failure mode that cost the 2026-09-17 remint.
+provider_order = ["z-ai/fp8", "baseten/fp8", "parasail/fp8"]
+allow_fallbacks = false
+
+[readers."minimax-m4"]
+vendor = "minimax"
+provider_model = "minimax/minimax-m4"
+# Added 2026-12-26 (author). Quoted $0.80/$3.10. First-party MiniMax and Fireworks at that
+# price, quantization "unknown", so the floor is lifted FOR THIS READER; Modal (nvfp4) excluded.
+provider_order = ["minimax", "fireworks"]
+allow_fallbacks = false
+quantizations = []
+
+[readers."qwen3.8-flash"]
+vendor = "alibaba"
+provider_model = "qwen/qwen3.8-flash"
+# Added 2026-12-26 (author). Quoted $0.15/$0.47. Alibaba only, quantization "unknown";
+# floor lifted FOR THIS READER.
+provider_order = ["alibaba", "alibaba/us-east-1"]
+allow_fallbacks = false
+quantizations = []
+
+[readers."qwen3.8-27b"]
+vendor = "alibaba"
+provider_model = "qwen/qwen3.8-27b"
+# Added 2026-12-26 (author). Quoted $0.035/$1.50 is DarkBloom fp4 -- excluded (fp4 is the
+# known malformed-output failure). Pinned to fp8 endpoints at about the same price instead:
+# NEAR AI ($0.04/$1.35), Chutes ($0.075/$1.56), DeepInfra ($0.15/$1.875). 262k context.
+provider_order = ["near-ai/fp8", "chutes/fp8", "deepinfra/fp8"]
+allow_fallbacks = false
 
 [readers."ergo-1.0"]
 vendor = "amazon"
