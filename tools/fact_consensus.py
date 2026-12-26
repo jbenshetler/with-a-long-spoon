@@ -62,6 +62,7 @@ CLAIM_RE = re.compile(r"^\W*(POV|WHO|REL|KNOW|MOTIF|STORY)\s*\|\s*ch\s*(\d+)\s*\
                       re.I)
 GROUP_TOKEN = re.compile(r"\b([A-D])(\d+)\b")
 OR_MAX_OUTPUT = 80000
+OR_EFFORT = "medium"   # reasoning effort for OpenRouter slots (model_trial.py may lower it)
 # Sections whose facts carry the page's own words beneath them (gestures, objects, people,
 # relationships: where the specifics carry the meaning). STORY stays bare; it is the bulk.
 QUOTED_SECTIONS = {"MOTIF", "WHO", "REL"}
@@ -87,7 +88,7 @@ def call(model: str, system: str, prompt: str, label: str) -> str:
         if not key:
             raise RuntimeError("OPENROUTER_API_KEY not set")
         fn = cold_read.make_openrouter_agent_fn(
-            system_prompt=system, api_key=key, policy="capture", effort="medium",
+            system_prompt=system, api_key=key, policy="capture", effort=OR_EFFORT,
             timeout=3600, max_output_tokens=OR_MAX_OUTPUT)
         # A cut-off response is a failure, not a thin slot: argon at ch70 returned 146
         # lines ending mid-sentence with in=0 out=0 billed. Retry once, then fail the slot.
