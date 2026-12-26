@@ -10,7 +10,7 @@ She was on her side with the cinderblock at her back. She had on gray sweatpants
 
 *I look like a little potato.*
 
-She had said that. She had stood in the middle of this floor with her face scrubbed off and held out her arms and said it, and Vee had looked her up and down and told her she did not look like a potato, in the voice of someone who had been asked to rule on it.
+She had said that. She had stood in the middle of this floor with her face scrubbed off and held out her arms and said it, and Vee had looked her up and down and told her she did not look like a potato, in the voice of someone who was charmed.
 
 Randi smiled in the dark. Then she was laughing, on her breath, hardly any sound to it, and it went out of her and stirred the hair at Vee's temple and she let it. It came again. She couldn't think when she had last been funny by accident.
 
