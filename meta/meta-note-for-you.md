@@ -51,6 +51,10 @@ She never says the word and never takes it back. He knows what she is doing; he 
 
 **Cut straight from the arm to sex already underway, hard, because Randi asked for it that way.** No drive, no arrival. Pace is on top. It is her cover, not his mood: he would happily go slowly; she can hide in rough and in talk. He notices one thing: in {{Pillows}} she never looked away from him, and tonight her eyes are shut or her face is turned. He gives her what she asked for. Then *"I slept in her bed last night."* **Guard:** hard and fast and nothing more, warm throughout; no punishment, nothing from the closet, which belong to {{In Her Place}}.
 
+## How the night ends (author 2026-12-26)
+
+After they come, he wraps her in the blanket, then wraps both his arms around her and pulls her back against his chest, his nose in her hair. She stays a few minutes and goes home that night: she was out all of Tuesday night, and she is on probation ({{Pillows}}). She goes down the hall to the bathroom; the tap runs, with no long quiet after it. The front door, her car on the gravel. Then the drawer, which carries it alone.
+
 ## The last image (author 2026-12-26)
 
 **Pace closes the bathroom drawer the last inch with two fingers. End of chapter.** A light touch, not a flare: no thought attached, no explanation, no lingering bathroom visit, no repair, and nothing about it in {{Claim}}. It repeats the gesture at `four.md:329`, and the reader does the rest. What Randi took is the worn scrunchies, which lie loose in the corner of Vee's drawer beside the dish of pins (`grace.md:333`).
