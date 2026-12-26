@@ -12,10 +12,6 @@
 - The dressing room: the burn-edge charge, the tweak as a joke, or both.
 - Whether the addition is where "home" is said aloud.
 
-## Chronology entries still to add
-
-The partner shopping; the first weekend of summer (two chapters; carried on the Sheer Dress Brunch entry); the peaches telling; the Vee–Pace fight and resignation; Mallory telling Vee; the reconciliation with Randi; the reconciliation with Pace; the Vee–Randi scene; Vee bringing Randi and Pace back together; the honest threesome; the final scene (then move `last` in `meta-volumes.toml` to it). Then retire or relabel the merged or cut entries: {{Cabin Debrief Brunch}}, {{First Taste}}, {{Grain #3 — The Restoration}}, {{The Found Hair}}, {{The Falling Out and Repair}}, {{The Scar}}, {{Cassie — Spring}}, the Secret Plans panels, {{Sunburn}}, {{With You}}.
-
 ## Redesigns owed
 
 - {{The Threesome and Reveal}} and {{The Ending Sequence}} for the happy ending (`meta-note-threesome-reveal.md`, `meta-condensed-ending-sequence.md` still tragic).

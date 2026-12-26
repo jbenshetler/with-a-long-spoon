@@ -24,6 +24,8 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 CHRONOLOGY = REPO / "meta" / "meta-plan-chronology.md"
+# Cut or merged chapters: still nameable in older docs, never scheduled.
+RETIRED = REPO / "meta" / "meta-chronology-retired.md"
 
 HEADING_RE = re.compile(r"^###\s+\[(SCENE|VIGNETTE|EVENT)\]\s+(.*)$")
 MARK_RE = re.compile(r"\{\{([^}]+)\}\}")
@@ -127,6 +129,11 @@ def main():
     if not CHRONOLOGY.exists():
         sys.exit(f"chronology not found: {CHRONOLOGY}")
     all_titles, chapters = load_titles(CHRONOLOGY)
+    retired = load_titles(RETIRED)[0] if RETIRED.exists() else set()
+    both = all_titles & retired
+    if both:
+        sys.exit("title(s) both live and retired: " + ", ".join(sorted(both)))
+    all_titles |= retired
     orphan = {a: t for a, t in ALIASES.items() if t not in all_titles}
     if orphan:
         sys.exit("alias target(s) missing from the chronology (rename drift?): "
@@ -135,7 +142,7 @@ def main():
 
     if args.list:
         for t in sorted(all_titles):
-            print(t)
+            print(f"{t}  (retired)" if t in retired else t)
         for a in sorted(ALIASES):
             print(f"{a}  (alias -> {ALIASES[a]})")
         return

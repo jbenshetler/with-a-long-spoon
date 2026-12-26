@@ -114,7 +114,7 @@ title = "A Hot Meal"
 status = "decided"
 decided = "2026-12-25"
 first = "grace"
-last = "choices"
+last = "kitchen-tbd"
 summary = """Vee wants Randi, calls it lust, and tells herself any woman would do.
 Pace finally says he loves her, and she grows brave enough to ask for what she
 wants: a threesome, blindfolded, with a woman he will choose. When the blindfold
@@ -126,4 +126,3 @@ tell her the truth, and she has to decide what she wants with her eyes open."""
 # Vee's own word (cropped.md:85, the crackers and the meal), the series ends with
 # Pace cooking for both of them, and the four titles run invited, welcomed, seated,
 # fed. "A Proper Serving" carried a comeuppance that suited the old tragic ending.
-# `last` moves to the final scene (the kitchen) once it has a chronology entry.
