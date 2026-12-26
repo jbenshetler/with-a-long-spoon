@@ -1,6 +1,6 @@
 # Notes — For You
 
-*Companion to the planned scene. **Beat 2 (the middle) of the spring Pace/Randi staircase** — {{My Pleasure}} (apex) → **For You** (the crack) → {{In Her Place}} (abjection) → taste (summit at {{Scalding Jealousy Ignition}}, Vol 5). Pace POV.*
+*Companion to the planned scene. **Beat 2 (the middle) of the spring Pace/Randi staircase** — {{My Pleasure}} (apex) → **For You** (the crack) → {{In Her Place}} (abjection) → taste (summit at {{Scalding Jealousy Ignition}}, Vol 5). Two panels (author 2026-12-26): Randi POV in Vee's bunk, then Pace POV in his bed.*
 
 *Title (author-set 2026-08-29; was working title "On You"). **"For You"** — surface: tender, a love-gift (warm, fits the volume). Charge (reread): the laundering in two words — Randi can voice the want only as *for you* (Pace), never *for me*; the one word she can't say is *me*. Lands on the closing line (*"I can't wait for you to get the threesome you deserve"*). Names a frame (a dedication), not the act. **Title-chain with {{My Pleasure}}:** two courtesies masking the same want — *my pleasure* (it's hers, hidden in graciousness) → *for you* (deflected to Pace); the want never once claimed as *mine*.*
 
@@ -15,15 +15,31 @@ The pivot of Randi's spring: the Pace/Randi bed scene where the fixation reaches
 1. **Randi asks: *what's her mouth like on your cock?*** — routing her want for Vee's mouth through *his* pleasure (the laundering intact). Consent-clean: it's about a **consented past event** (the {{A Clean Plate}} blowjob), not a fantasy imposed on Vee.
 2. **Pace flips it: *are you thinking about her mouth on you?*** — naming Randi's *own* want (Vee going down on her). A straight rhyme of {{The Pointing Game}}'s originating question (*"would you like to taste another woman?"*) — Pace naming Randi's want for a woman again, so she can have it without owning it; but now it's Vee, and it's her own sex. Pure fantasy — consent-clean.
 
-## What the crack is (author 2026-12-26)
+## Panel one: Vee's bunk (author 2026-12-26)
 
-**She wants to be wanted back.** Wanting Vee is no longer the news: in {{My Pleasure}} she already says *"I want her to know exactly what she does to me"* (`my-pleasure.md:153`). *Her mouth on you* means Vee choosing her, and that is what she almost says for herself before she hands it back to Pace. It comes the night after {{Known}}, when Vee looked after her and she woke in Vee's bunk.
+**Randi POV, the small hours of Wed Mar 3, while Vee sleeps** (the same night as the end of {{Known}}). It holds the hard line on her POV the way {{Colors}}, {{Nachtmusik}} and {{Pillows}} do once Pace is asleep. It is Randi happy: warm, connected, cherished, unguarded. The love is said plainly in her interior; {{Fairytale}} was two volumes ago.
+
+- **The potato** (`known.md`): a smile and a breathy laugh, nothing hidden.
+- **Vee's hands in her hair,** as Randi felt them.
+- **Vee's face, bare, the red hair all around it.** The first time Randi's POV has Vee in front of her and not in memory. She gazes; she doesn't count or catalogue, which is what Vee does at the end of {{Known}}.
+- **Vee knew about MIRA,** since November, and it cost Randi nothing. Randi feels safe with her.
+- **She wishes she could stay here, feeling like this, forever.**
+- **Last image: the arm.** Awake, she chooses to put it over Vee. In {{Known}} Vee wakes under it and takes it for sleep.
+- **Leave out:** the burger (just shown), John, any guilt or near-confession.
+
+Working suggestions, not rulings: keep it short; don't describe the room again; don't raise how drunk she was, which is saved for her apology.
+
+## The crack is the word (author 2026-12-26)
+
+**Randi has never told Pace she loves Vee.** She has been toeing that line, hiding love as lust. In {{Pillows}} she tells him nearly everything around it and says *"I want her too"*; the nearest she comes to the word is *"She's not the only one in love"* (`my-pleasure.md:213`), referent open. So wanting Vee, being wanted, and being happy with her are not news to him.
+
+In panel one she thinks the word easily. In Pace's bed she tells the bunk as lust; he asks *are you thinking about her mouth on you?*; she begins the wrong sentence, *"I—"*, and stops. He waits. *"I can't wait for you to get the threesome you deserve."* She keeps the *I* and changes the rest. **She gets no closer than *"I—"*:** the word is neither said nor taken back. Pace hears the gap and doesn't ask.
 
 ## The last image (author 2026-12-26)
 
 **Pace closes the bathroom drawer the last inch with two fingers. End of chapter.** A light touch, not a flare: no thought attached, no explanation, no lingering bathroom visit, no repair, and nothing about it in {{Claim}}. It repeats the gesture at `four.md:329`, and the reader does the rest. What Randi took is the worn scrunchies, which lie loose in the corner of Vee's drawer beside the dish of pins (`grace.md:333`).
 
-## The crack — near-owned (ruling 2026-08-29)
+## The crack — near-owned (ruling 2026-08-29; what she nearly says is now settled above)
 
 For one beat Randi **almost says it as hers** — the *"for Pace"* frame drops, the want naked — and she **re-wraps at the edge**, folds it back into the plan. The deepest the need surfaces before {{In Her Place}}. **Ruling A:** Pace *sees* the near-owning and the hiding, and gives her the room — his asking is loving facilitation (he wants her to have Vee), never cold extraction; he does not force the owning. Tender, not managing.
 
@@ -31,7 +47,7 @@ For one beat Randi **almost says it as hers** — the *"for Pace"* frame drops, 
 
 {{My Pleasure}}: Randi on top, in control. **For You: Pace on top / driving** — the staircase's physical descent (on top → under him → abject at {{In Her Place}}). Her body less in control as her frame cracks.
 
-## Structure (sketch)
+## Structure (sketch, panel two)
 
 *Pace's bed · weeknight, white sheets · Pace close third.*
 1. Sex underway, Pace driving (inverted from {{My Pleasure}}).

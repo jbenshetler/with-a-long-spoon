@@ -19,7 +19,7 @@
 |---|---|---|
 | {{Grace}} **D** | Feb 26 – Mar 1 | The key |
 | {{Known}} **D** | Mar 1–3 | Vee looks after Randi |
-| {{For You}} | Mar 3–4 | The crack: Randi wants to be wanted back. Last image: Pace closes Vee's bathroom drawer the last inch with two fingers. Randi has taken worn scrunchies from its corner |
+| {{For You}} | Mar 3–4 | Two panels. Randi POV: awake in Vee's bunk, happy, loving her, her arm going over Vee. Pace POV: she tells it as lust and nearly says the word, *"I—"*; she has never told him she loves Vee. Last image: Pace closes Vee's bathroom drawer the last inch with two fingers. Randi has taken worn scrunchies from its corner |
 | {{Claim}} | Mar 5 | **Stands alone.** First solo use of the key; the green sheets; the worn scrunchies in the drawer's corner a little low |
 | {{Postcard}} **D** | Mar 6–12 | The photo |
 | {{The Meg Beat}} | mid-March | Cassie, then Meg's "it's just sex, right?" |
