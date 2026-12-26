@@ -36,7 +36,7 @@ She was careful, always. People took it for the same thing as safe, and so had s
 
 She got up on her elbow, an inch at a time, to look.
 
-Vee lay flat on her back with her arms at her sides, on the outside six inches of her own bed, buttoned to the chin. Every button. She looked like somebody's great-aunt. It was his flannel, and it smelled of him, and of Vee over top, and Randi breathed the two of them and the laugh nearly got her again.
+Vee lay flat on her back with her arms at her sides, on the outside six inches of her own bed, buttoned to the chin. Every button. She looked like someone being very, very good. It was his flannel, and it smelled of him, and of Vee over top, and Randi breathed the two of them and the laugh nearly got her again.
 
 And above the collar there was all that hair. It had spread however it liked. It was over the pillow and over the collar and down the edge of the mattress, and some of it had been under Randi's cheek. The light had taken the color out. She saw it red anyway.
 
@@ -210,7 +210,7 @@ She was facing the wall. After a time a hand worked its way out of the blanket a
 
 He didn't say anything to that. He held her. It was a good deal longer than a minute. He thought she might have gone to sleep, and then she turned over inside his arms and patted his chest twice, like the flank of a horse, and sat up out of the blanket into the lamplight.
 
-She dressed facing him, and she took her time over it, the camisole first, and then the skirt, up over her hips with more hip than the skirt needed. She was humming. She did her hair last, both arms up, watching him watch her, and kept them up there a little longer than the tie took. He was meant to enjoy it, and he did.
+She dressed facing him, and she took her time over it, the camisole first, and then the skirt, up over her hips with more hip than the skirt needed. She was humming. She did her hair last, both arms up, watching him watch her. He was meant to enjoy it, and he did.
 
 She took her purse down the hall with her. The bathroom door closed, and the tap ran, and he found his jeans and a shirt. She came out with her face on, all of it, the eyes and the mouth, ready for whoever was still up in the front room of that house.
 
