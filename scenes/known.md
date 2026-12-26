@@ -360,7 +360,7 @@ She didn't make any noise at first. Vee only knew because the shoulders went, un
 
 Vee had never seen her cry. Not once. Not in all of it. She'd seen Randi laugh until she cried, at Keith, two weeks ago, but that was laughing, that was the opposite. She had cried on Randi. In Randi's room in January she had cried on Randi for an hour, and Randi had held her. Randi had never once cried on her.
 
-She held her. She held her the way she'd been held: her arm around the shoulders and her chin down near the top of Randi's head, where the hair was smooth and smelled of the bitter orange, and her other hand coming up to the back of Randi's neck and staying there. She didn't say anything else. There wasn't anything else. She rocked a little, without meaning to.
+She held her. She held her the way she'd been held: her arm around the shoulders and her chin down near the top of Randi's head, where the hair was smooth and smelled of expensive shampoo, and her other hand coming up to the back of Randi's neck and staying there. She didn't say anything else. There wasn't anything else. She rocked a little, without meaning to.
 
 "I'm sorry," Randi said into her shoulder, after a while.
 

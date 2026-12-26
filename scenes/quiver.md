@@ -100,7 +100,7 @@ Then it all came up in her face at once, bright as a lamp.
 
 Space, that was all. A little space, and whatever had got into her since the mixer would wear itself out — hormones, the weekend, too much of everything at once — and she would be fine. She'd be able to hug Randi hello and mean only hello. Next week, then. By next week she'd be normal. She was almost sure of it.
 
-Out in the corridor, floor wax and radiator heat, the last of the class was pushing out into the cold. Randi stopped short of the doors to say goodbye, and Vee didn't wait for her. She stepped into the hug herself, quick and warm, her coat still open, both arms around the white where it showed above the buttons, Randi's cheek against her collarbone and the bitter orange coming up off her hair. Good. It was good. It was always good.
+Out in the corridor, floor wax and radiator heat, the last of the class was pushing out into the cold. Randi stopped short of the doors to say goodbye, and Vee didn't wait for her. She stepped into the hug herself, quick and warm, her coat still open, both arms around the white where it showed above the buttons, Randi's cheek against her collarbone and the pricey shampoo and bitter orange coming up off her hair. Good. It was good. It was always good.
 
 She came out of it before Randi's hand could find her jaw, and she kissed her. One press, firm, nothing soft in it. A friend's kiss, the kind you could do in a corridor with people going by. And she was back out of reach, settling her bag on her shoulder, before there was anything for a second one to press into.
 
