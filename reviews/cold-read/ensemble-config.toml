@@ -539,7 +539,12 @@ moonshot = ["ergo-1.0", "kimi-k3.1-pro"]
 # No muse-spark-1.3 (author ruling 2026-11-18): on the ck-ch040 test only
 # 161/282 claims verified against the page (glm and kimi 92%). Both candidates
 # are OpenRouter: PAID.
-diversity = ["glm-5.3", "muse-wonder"]
+# deepseek-v4.1-flash-1214 leads the slot from 2026-12-26 (author), glm-5.3 and muse-wonder
+# as fallbacks: on the model_trial runs (audits/model-trials/) it wrote 496 verified claims
+# at ch30 and 452 at ch50 (98% on the page) against glm-5.3's 370 and 280 in the live
+# builds, the thinnest slot; with 44% of ck-ch050's facts on exactly two votes, the
+# weakest slot limits what reaches consensus. About $0.02 a build.
+diversity = ["deepseek-v4.1-flash-1214", "glm-5.3", "muse-wonder"]
 
 # RETIRED 2026-11-02 (author ruling): replaced by the slot-consensus memory
 # ([facts], tools/fact_consensus.py). Kept so its history stays readable; no reader uses it.
