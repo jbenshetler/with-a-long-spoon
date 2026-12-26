@@ -46,7 +46,7 @@ She was gorgeous. Randi had been telling her so for months, and had been underst
 
 The ache was everywhere. It was in her throat and her breasts and low in her belly, and in her hands, up inside the sleeves, and it was so mixed up with being happy that she didn't try to get one out from under the other. She could have put her mouth on that freckle there, the last one, out by itself near the ear. She looked at it for a long time.
 
-She loved her. It was easy to think, up here. It didn't even have *girl* on the end of it.
+She loved her. It was easy to think, up here.
 
 She wanted to stay. She wanted this mattress, and these terrible sweatpants, and Cassie snoring, if Cassie snored, and Vee's whole warm side against her under the covers, and to feel like this, and for it never to be any later than it was. She wished the morning would just not bother.
 
@@ -112,7 +112,7 @@ She let go of his shoulder. She found his hand where it was braced beside her he
 
 His hand remembered it. He closed it on her, and used the hold, and lifted her into him. Her head went back. He gave her what she wanted, hard and deep and one on top of the other, until the talk went out of her and there were only the sounds, hers and his and the wet sound the two of them made, and her fingers biting into his arm.
 
-It was a good story. She had told it in order, with the stops in the right places, and he was as hard for it as she had meant him to be. She hadn't laughed. He could not think of a time she had told him about Vee and hadn't laughed.
+It was a good story. She had told it in order, with the stops in the right places, and he was as hard for it as she had meant him to be.
 
 "What did you sleep in?" he said.
 
@@ -180,7 +180,7 @@ He reached down to the foot of the bed for the cashmere and brought it up and pu
 
 She let out a long breath. He felt the shivering slow down and stop.
 
-Her hair was all over the pillow. It smelled of bitter orange, and under that, faintly, of a kitchen, somebody's fryer. She hadn't washed it since yesterday. That wasn't like her. He breathed it in and settled his arms.
+Her hair was all over the pillow, clean, with the bitter orange in it. He breathed it in and settled his arms.
 
 She was facing the wall. After a time a hand worked its way out of the blanket and took hold of his forearm.
 
