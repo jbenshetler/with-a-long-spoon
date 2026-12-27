@@ -16,8 +16,9 @@ Vee opens his house with her own key and makes his bed hers, less than a day aft
 4. **The turn.** She notices where she is. She strips the bed and puts on the green sheets, laundered and folded in the dorm: *"She had washed them last night in the basement, by themselves. There'd been room in the machine."*
 5. **She showers,** so it is only her. The worn scrunchies in the corner of her drawer seem a little low: a light touch.
 6. **Pace comes home:** surprised, then happy.
-7. **The shirt** (below). Then the game, and the green bed. She sleeps nude with him.
+7. **The shirt, then the game** (both below), on the green sheets. She puts the shirt on before they have sex, so she brings Randi into their bed, literally between them.
 8. **Afterward:** *"She was having a hard time."* He asks if Randi is all right, and learns what Randi left out. She doesn't mention the crying or Randi's father.
+9. **The end** (below): one more night left in the shirt.
 
 Recalled from Wednesday: Randi was gone when Cassie's sounds woke Vee; she had slept in, and made her first class with no breakfast. A Cassie moment from that morning is recalled a little later.
 
@@ -79,6 +80,44 @@ He turned the shirt over in his hands. "And this is what you had on," he said. "
 - **"It landed low in her" is its own sentence.** She sees it land in him; she feels something in herself.
 - **The game is a second round** of `not-in-your-bed.md:41–59` (*"Not **that** kind of French"*; *"I'll pretend it was"*). *(Suggestion: "Not **that** kind of sleepover.")*
 
+## The game
+
+Vee offers to pretend it was that kind of sleepover, and casts it. She is scared: she is trying to reclaim the heterosexuality she questioned in {{Boyfriend}}, and fear comes out as humor. If she is "asleep," none of it is her doing. It goes further in, then **she** makes the switch, when it has stopped being funny.
+
+```text
+"You be Randi," said Vee. She pointed. "I was on this side. You go there."
+
+He went there. She got in on the edge in the shirt and lay down on her back, and shut her eyes.
+
+"I'm asleep," she said.
+
+"You're buttoned to the neck."
+
+"That's your problem."
+
+He laughed. Then he didn't, and she felt his fingers at her throat. He was careful. He got the first one through and stopped, as if to see whether she'd stir.
+
+"Shh," said Vee. "You'll wake me."
+
+The second one. The third. The air got in. She'd been smiling, and she found she'd stopped.
+```
+
+Around the fourth button: eyes shut, someone undoing her very slowly, and she has told herself who it is. She is wet before he has touched her anywhere that counts, and it frightens her.
+
+```text
+"Pace," she said.
+
+"Who?" he said, very quietly.
+
+She opened her eyes. "You," she said. "Be you."
+```
+
+He is, at once: the two of them, eyes open, her in the open shirt. She thinks she has proved something. The reader saw how far she got first. *(Reread only: three weeks earlier Randi pretended to be Pace to reach Vee.)*
+
+## The end
+
+They wash the shirt between chargings. He asks, *"Do you want me to charge it?"* She says there's one more night left in it; tomorrow she'll wash it, and then he can. She sleeps in it, the one night she doesn't sleep nude with him. *(Suggestion, the last image: she turns with her back against him and pulls his arm over her; she hasn't done up the buttons.)*
+
 ## Guard
 
-*(Suggestion.)* The game stays a game: she is in control and laughing, and it is Pace she is with when she comes. {{Postcard}} is where Randi takes over and Vee can't stop it (*"it wasn't you"*); don't pre-run it.
+The game stays hers: she starts it, she stops it, and it is Pace she is with when she comes. {{Postcard}} is where Randi takes over and Vee can't stop it (*"it wasn't you"*); don't pre-run it.
