@@ -55,11 +55,12 @@
 | The honest threesome | September | Eyes open, joyful: the blindfold repaired |
 | The final scene | September | The kitchen: Pace cooks while the two of them laugh at something he missed, with the plans to expand the house; POV rotates. He makes the peaches again and she eats them |
 
-**Held in reserve, not planned:** {{The Deep End}}, {{Sheri — Spring Ride}}, {{Into the Dark}}, {{Randi on Vee}}, {{Ordinary Hang}}.
+**Held in reserve, not planned:** {{Sheri — Spring Ride}}, {{Into the Dark}}, {{Randi on Vee}}, {{Ordinary Hang}}.
 
 ## Postcard and the spring (author 2026-12-27)
 
 - **The idyll.** They have a wonderful week, played as such. Nothing is missing: she wants Randi *anyway*. Supersedes *"It should have been the best week of her life. It was very close."*
+- **The pool** ({{The Deep End}}, absorbed here): the one played scene of the idyll. Pace is tactless about synchronized swimming; she takes him to the campus pool, nearly deserted over break (open for the story's sake), and teaches him. She is the expert, he is hopeless, and it ends in helpless laughter. Playful, never sexual (`water-wings.md:9`).
 - **Three nights, a pattern.** Tuesday: the photo arrives, rendered in full. Wednesday: recalled briefly, with one new thing in it. Thursday: she has barely started when Pace wakes.
 - **The photo.** The caption becomes *thinking of you. wish you were here.* On second look Randi is wearing Vee's green scrunchie; Vee takes it that Randi borrowed one from her dorm room the night she slept over, and is thrilled. The reader remembers the drawer. This is now the first sighting; the whiskey night is the first in person.
 - **No pay-for-pleasure.** Vee is too exposed here, and in {{Pillows}} Pace regrets that her last confession was *"torn out of her"* (`pillows.md:377`). The kissed fingers and *"But it wasn't you"* stay. He stops and asks for nothing; she tells him because she wants to.

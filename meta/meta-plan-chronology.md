@@ -425,7 +425,7 @@ The crisis instigator (`meta-plan-spring.md`): the two apart over break (they do
 
 ### [SCENE] The Deep End
 *~early to mid March* · Unwritten · slug: deep-end · present: ?
-**Held in reserve, not planned (author 2026-12-25).**
+**Absorbed into {{Postcard}} (author 2026-12-27)** as the played scene of the idyll; not a chapter of its own.
 A conversation about sports turns tactless: Pace calls synchronized swimming dumb. Vee did eight years of it. She's insulted; she invites him to the pool to show him. She demonstrates; he attempts it; total failure. The power dynamic briefly inverts — she's the expert, he's the clumsy beginner. The laughter dissolves the insult without requiring contrition he doesn't quite feel. Playful register; earns the dark before the next escalation. His remark is behavioral-portrait: strong opinions organized by his own criteria, stated without checking who's in the room. Title: literal deep end + Pace **in over his head** — out of his depth against her expertise, his mouth the thing that got him there.
 
 ### [SCENE] The Meg Beat (working title TBD)
