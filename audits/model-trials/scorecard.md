@@ -25,3 +25,5 @@ Screens only; the author's read decides (`tools/model_trial.py`).
 | minimax-m4 | ch50 | 97.7% (984/1007) | 75.9% | 64.2% | 2026-12-26 | `audits/model-trials/minimax-m4/ck-ch050/report.md` |
 | mistral-5-flash | ch50 | 93.4% (1007/1078) | 81.1% | 64.6% | 2026-12-26 | `audits/model-trials/mistral-5-flash/ck-ch050/report.md` |
 | minimax-m4 | rom-grad-bicurious | 1 | 3/5 | 0.68 | 9.27 / 0.65 | claude-sonnet-5-5, deepseek-v4.1-flash-1214, ergo-1.0, gemini-3.8-flash, gemini-4-argon, glm-5.3, gpt-5.6-sol | 2026-12-26 |
+| minimax-m4 | fsog-refugee | 1 | 3/5 | 0.73 | 9.00 / 0.78 | claude-sonnet-5-5, deepseek-v4.1-flash-1214, ergo-1.0, gpt-5.6-sol | 2026-12-26 |
+| ergo-1.0 | fsog-refugee | 1 | 4/5 | 0.45 | 8.88 / 0.80 | claude-sonnet-5-5, deepseek-v4.1-flash-1214, gpt-5.6-sol | 2026-12-26 |
