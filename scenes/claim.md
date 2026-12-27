@@ -36,7 +36,7 @@ He liked it like this. He ran like a stove. She thought of him at the counter wi
 
 He'd been roasting. He had been roasting for her since last fall, and he'd never said one word about it.
 
-She could see where the dial was, on the wall by the hall, and she went over in her coat and looked at it. There was a tick on the plate, in pencil, up past seventy, as neat as the ones he put on cloth. That was her. That was where he turned it to.
+She could see where the dial was, on the wall by the hall, and she went over in her coat and looked at it. There was a tick on the plate, in pencil, at seventy-nine, as neat as the ones he put on cloth. That was her. She'd told Randi he did it so she would wear less, and been very pleased with herself. She hadn't stopped to think what it was like for the person at the stove in his jeans.
 
 It would have been nice of her to leave it. She thought about that for a moment, with her thumb on the dial. But Dr. Marsh said there were two ways to insult a person with a gift, and one of them was not to take it. Vee turned it up to the mark. Down under the floor the furnace considered it, and caught.
 
@@ -300,7 +300,19 @@ He made her the eggs. She rolled the cuffs back before she touched them, two tur
 
 "You take your socks off," said Pace.
 
-Vee looked at the end of the bed, where her feet were. They were bare. They were always bare, here. She put one of them on top of one of his, and ate some toast, because she didn't altogether trust her voice.
+"My *socks*," said Vee.
+
+He ate some egg.
+
+"Nobody needs it at seventy-nine for socks. You could raise orchids."
+
+"You walk around," he said.
+
+"I walk around *how*?" She had him. She could feel herself grinning.
+
+He thought it over, as he did anything you asked him. "Happily," said Pace.
+
+She'd had something all ready to say, and it went. She had spent most of her life crossing rooms with her arms folded. She put one of her bare feet on top of one of his, and ate some toast, because she didn't altogether trust her voice.
 
 One of the cuffs had come down. She held out her arm to him, and he put his plate on the blanket and began to turn it back for her, as neat as a hem.
 
