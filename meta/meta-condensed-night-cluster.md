@@ -1,6 +1,6 @@
 # Condensed — The Night Cluster (the engine that never quits)
 
-> *Beats 2–3 cut (author 2026-12-25): beat 1 stays as {{Known}}'s Monday-night panel; the one narrated act stays in {{Postcard}}.*
+> *Beats 2–3 cut (author 2026-12-25; Thursday confirmed 2026-12-27, when Vee is at Pace's for {{Claim}}): beat 1 stays as {{Known}}'s Monday-night panel; the one narrated act stays in {{Postcard}}.*
 
 *VIGNETTE CLUSTER · Unwritten (concept) · beats 1–3 threaded between {{Grace}} and Spring Break, interleaved between the staged scenes · **Vee's POV — close third***
 
@@ -28,7 +28,7 @@ A handful of short chapters dramatizing the Telling operating on Vee night after
 
 ## Placement
 
-Beats 1–3 run compact in the {{Grace}}→Spring Break window (the Telling installs at {{Grace}}; never retroactive); beat 2's *brunch she just had* is {{Cabin Debrief Brunch}}, and beat 3 lands before the break. *Placement updated (author 2026-12-25): the debrief is merged into {{Known}}; beat 1 is Known's Monday-night panel (Mar 1); beat 2 is Wednesday night (Mar 3), Vee alone while Randi is at Pace's ({{For You}}), on Tuesday's dinner — kept on the dinner, not on Randi's body, so {{Postcard}} keeps the first time the material becomes Randi; beat 3 is Thursday (Mar 4) *(needs a new place or cutting: Vee is at Pace's that night, author 2026-12-26)*.* {{Grace}} stays before the break because the cluster needs solo nights and fresh brunch material, both absent inside it. The beats are interleaved between the staged escalations so the rising solo line runs between the peaks — the escalation is not only in the big scenes but in the nights between them. The one narrated act lives inside {{Postcard}} (`meta-plan-chronology.md`). The valve opening late is what makes March combustible: the rule just installed, the ache newly banked, then the separation and the photo.
+Beats 1–3 run compact in the {{Grace}}→Spring Break window (the Telling installs at {{Grace}}; never retroactive); beat 2's *brunch she just had* is {{Cabin Debrief Brunch}}, and beat 3 lands before the break. *Placement updated (author 2026-12-25): the debrief is merged into {{Known}}; beat 1 is Known's Monday-night panel (Mar 1); beat 2 is Wednesday night (Mar 3), Vee alone while Randi is at Pace's ({{For You}}), on Tuesday's dinner — kept on the dinner, not on Randi's body, so {{Postcard}} keeps the first time the material becomes Randi; beat 3 was Thursday (Mar 4).* **Both cut; do not schedule them.** {{Grace}} stays before the break because the cluster needs solo nights and fresh brunch material, both absent inside it. The beats are interleaved between the staged escalations so the rising solo line runs between the peaks — the escalation is not only in the big scenes but in the nights between them. The one narrated act lives inside {{Postcard}} (`meta-plan-chronology.md`). The valve opening late is what makes March combustible: the rule just installed, the ache newly banked, then the separation and the photo.
 
 ## Craft guards
 
