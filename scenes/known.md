@@ -252,7 +252,7 @@ Randi's glass stopped on its way to her mouth.
 
 She reached into her coat, on the seat beside her, and got out her keys, and held them up.
 
-There were four of them on the ring. The Corolla, and her room, and the little one for the mailbox she never checked. And the new one, brass, brighter than the others, its teeth still sharp from the cutting.
+There were four of them on the ring. The Corolla, and her room, and her parents' front door. And the new one, brass, brighter than the others, its teeth still sharp from the cutting.
 
 Randi put her glass down.
 
