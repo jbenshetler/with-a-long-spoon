@@ -92,7 +92,11 @@ It looked like hers. She put her hand over her mouth. It looked like a place whe
 
 She took a shower, so it would only be her.
 
-She did her hair twice. She stood in his glass box with the hot coming down on her and used his soap, everywhere, and turned around and used it again. When she got out the mirror was solid white, and the cold came in under the door and found her ankles, and she stood on his mat and put her wrist to her nose, and then the ends of her hair. Soap. That was better. That was just clean.
+She had brought her own things for it, shampoo and conditioner in travel bottles from the drugstore, and her own soap. Before, she'd always used his, and gone around all weekend smelling like him, and liked it. But tonight she wanted him to put his face in her neck and get Vee.
+
+He had one bottle on the shelf, and one bar in the tray. She slid the bottle over and stood her shampoo next to it, and the conditioner next to that. The tray was only made for the one. She tried it a couple of ways, and then she propped his soap up on its edge, and propped hers up on its edge beside it, and they just fit.
+
+She did her hair twice. She stood in his glass box with the hot coming down on her and washed, everywhere, and turned around and washed again. When she got out the mirror was solid white, and she stood on his mat and put her wrist to her nose, and then the ends of her hair. That was better. That was just her.
 
 She opened her drawer.
 
@@ -298,31 +302,27 @@ He made her the eggs. She rolled the cuffs back before she touched them, two tur
 
 Vee looked at the end of the bed, where her feet were. They were bare. They were always bare, here. She put one of them on top of one of his, and ate some toast, because she didn't altogether trust her voice.
 
-One of the cuffs had come down. She held out her arm to him, and he put his plate on the blanket and turned it back for her, two turns, as neat as a hem, and then he went on holding it.
+One of the cuffs had come down. She held out her arm to him, and he put his plate on the blanket and began to turn it back for her, as neat as a hem.
 
-"Why did she stay over?" he said.
+"I was being funny, before," said Vee. "About Randi. She was having a hard time."
 
-"Hm?"
+His hands stopped. "She was?"
 
-"Randi. On a Tuesday."
+"She was sad. We went and had margaritas, and she had a couple more than she meant to. She couldn't go home to that house like that. They're horrible about it. So I took her home with me, and I got her into some sweatpants." It was Randi's, the rest of it, and she left it where it was. "She was all right by the end. She was funny. She went out like a light."
 
-"Oh." Vee got some egg onto her toast. "She was having a hard time."
+He'd got the cuff wrong. He undid it and started over. "Is she all right?" It came out too loud for the bed.
 
-He didn't say anything. He still had her by the cuff.
+"I think so. She'd gone when I woke up. I think she might've been embarrassed." She ate the last of her toast. "She leaves tomorrow, for her island. She'll lie in the sun. It'll be good for her."
 
-"She was sad," Vee said. "We went and had margaritas, and she had a couple more than she meant to. She couldn't go home to that house like that. They're horrible about it. So I took her home with me, and I got her into some sweatpants." It was Randi's, the rest of it, and she left it where it was. "She was all right by the end. She was funny. She went out like a light."
+"Good," said Pace. "No. Not good. I mean I'm glad she had you." He had folded the cuff four times. It was up past her elbow.
 
-"Is she all right now?" said Pace.
+"You're so kind," said Vee. "You've met her about five times."
 
-He was looking at the cuff. He'd asked it so carefully. He had met her, what, four times? Five? It was just how he was. If you told him about a bird that hit a window he would want to know how the bird was.
+"I'm not, actually."
 
-"I think so," she said. "She'd gone when I woke up. I think she might've been embarrassed." She leaned over and put her head on his shoulder. "She leaves tomorrow, for her island. She'll lie in the sun. It'll be good for her."
+"You are."
 
-He put his arm around her. His hand went up into her hair, and stayed there, and for a while he didn't move it.
-
-"I'm glad she had you," he said.
-
-He did mean it. She could hear how much. She thought she had never in her life known anybody so kind.
+"Vee, I'm really not," he said. He'd gone red all down his neck. She kissed him on the shoulder. He never could take a compliment.
 
 He took the plates. She heard him run the water, and heard the washer stop, and heard him stand there, and open the lid, and move his white sheets over to the dryer. The house was ticking all around her, letting out its boards. She had ten more nights. She lay and looked at the ceiling, with her arms over her head, and stretched until her feet came out the bottom.
 
