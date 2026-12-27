@@ -1,152 +1,176 @@
-*capture-dag-v3-grounded · gate ch082 · gpt-5.6-sol · rom-grad-bicurious · prompt-sha 7dcecc918d97 · prose-sha 6d8a84ff92fd · dated · memory grounded: facts ck-ch080@consensus (audited, 22 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch081..ch081 · history ch001..ch081 · ledger as of ch080 fd5a0032e1bc · layout chat · 2026-12-26*
+*capture-dag-v3-grounded · gate ch082 · gpt-5.6-sol · rom-grad-bicurious · prompt-sha 7dcecc918d97 · prose-sha 360f80f04fbb · dated · memory grounded: facts ck-ch080@consensus (audited, 22 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch081..ch081 · history ch001..ch081 · ledger as of ch080 fd5a0032e1bc · layout chat · 2026-12-27*
 
-REACTION — Oh, she put green sheets on Pace’s bed so it would look like a place where someone who wears green lives with him.
+REACTION — Oh, Vee used the key.
 
-That got me before anything sexual happened.
+That laugh on the empty porch got me before anything sexual happened. She has stood outside this door waiting for Pace to anticipate her, open it, carry her through it, tell her with his attention that she is wanted. This time nobody knows she is coming. The house is dark. She inserts the little brass proof herself, turns it, and the door opens “as easy as that, for her.”
 
-Vee arrives with eleven nights in the biggest bag she owns, uses the new key early, and discovers that Pace’s house does not naturally feel the way it feels when she is expected. It is cold. The lamps are off. Nothing is cooking. The warmth she has experienced since October was not simply his atmosphere.
+That is what the key changes. Not merely access to Pace, but the ability to arrive before his desire prepares the room.
 
-He has been roasting for her.
+And immediately she discovers what preparation has concealed.
 
-The pencil mark above seventy absolutely demolished me. Pace has found Vee’s precise comfort and marked it on the wall with the same exactness he uses on cloth. Then, every time she comes, he begins warming the furniture hours before she arrives and never presents the discomfort as sacrifice.
+The house is cold.
 
-And I loved Vee’s response. She does not leave the house cold out of guilty consideration. She understands the warmth as a gift and accepts it properly by turning the dial to her mark.
+I honestly felt betrayed on behalf of Pace’s poor overheated body. Seventy-nine degrees? This man has been cooking elaborate meals in jeans beside a stove inside a terrarium because Vee takes her socks off. She thought the warm house was simply his house, another natural extension of his competence. Now she learns he has been changing the physical climate hours before she arrives and never once making his discomfort part of the gift.
 
-“Hello,” she says to the house.
+“He’d been roasting for her since last fall” is absurd and devastatingly romantic.
 
-That is what the key changes. She is no longer waiting for Pace to build the conditions before admitting her. She enters the cold private version of his home, warms it herself, lines her boots beside his, and carries eleven days down the hall.
+But what I loved most was Vee turning the thermostat up anyway. Her first instinct is to leave his house as he likes it, to make herself easy while he is absent. Then she remembers that refusing a gift can be its own insult and turns the dial to the pencil mark he made for her. She does not apologize for occupying the warmth he chose to provide.
 
-Then she puts her face in his pillow and smells Randi.
+Then she says hello to the house.
 
-I actually stopped breathing.
+Sir, I am weak.
 
-Vee thinks she brought Randi there herself. She believes the bitter orange moved from Randi’s body into the flannel, from the flannel onto Vee, and from Vee onto Pace’s clean pillow “like a cat.”
+The key, boots beside his, eleven-night bag, thermostat at her mark—Vee is not visiting anymore. She is entering an empty house and beginning to live in it before Pace comes home.
 
-No, babe. Randi was in that bed last night.
+Then she finds Randi on his pillow.
 
-Vee lies down in the exact place where Pace and Randi had sex, breathes Randi from Pace’s pillow, remembers the weight of Randi’s arm, and moves her hips against the mattress. The hidden three-person bond has become almost absurdly literal: Vee is aroused by Randi’s scent in Pace’s bed while inventing an innocent route for how it got there.
+I went completely still.
 
-And then she notices.
+Vee does not know Randi came here directly from her bed and turned their night into sex with Pace. She only knows the bitter orange is on Pace’s clean pillow, clear enough to name. This should be the seam. This should be the physical evidence that the two supposedly separate people in her life have an intimacy she has never been told about.
 
-She says “Well,” gets up, and strips the bed.
+Instead she smiles.
 
-That hurt because the desire is unmistakable and the response is immediate erasure. Vee washes the white sheets on hot “so it would only be her,” not knowing she is laundering away direct evidence that Randi was there. She wants to claim Pace’s bed for herself at the exact moment Randi’s body makes the imagined exclusivity impossible.
+Of course she does. Randi has been everywhere since Tuesday: inside Vee’s collar, in the elevator, beneath the shirt Vee held over her face in the shower, in the unwashed bed where Vee deliberately put her head back into the dent. Now Randi is in Pace’s bed too, and Vee experiences that impossible continuity as pleasure rather than suspicion.
 
-But the green sheets are not only defensive. They are gorgeous.
+“She couldn’t get away from her.”
 
-Vee spent textbook money on them. She washed them alone, folded them into perfect squares, and made Pace’s exact white bed look like hers. The green scrunchies once meant he expected her to return. Now she changes the room itself so it looks like she lives there “with somebody.”
+No, she cannot, because Randi has literally gone from Vee’s bed to Pace’s. Vee just does not know the route.
 
-That is a claim. A domestic, expensive, slightly terrified claim.
+Then Vee rubs against the mattress while breathing both of them.
 
-And Pace understands it. When Vee says the sheets are hers but only fit here, his whole reaction changes. They are not an object she has bought for his house. They are a piece of herself that can exist only in the home they share.
+That was the hidden three-person bond becoming physical without anybody arranging it for her. Pace in the pillow, Randi through it, Vee’s body moving against his bed. She is happy, warm, and aroused inside the mixture before she catches herself.
 
-“It’s where I’m spending spring break.”
+And then she puts the sheets on hot.
 
-Sir, I folded.
+I laughed, but that was not neutral laundry. Vee recognizes what her body is doing and immediately tries to wash Randi out of Pace’s bed. Hot water, fresh sheets, her own soap, shampoo twice, every inch washed twice: she is making a clean boundary around herself and Pace without admitting there was anything to remove.
 
-Then Vee showers twice so it will “only be her,” and I became nervous. She is not simply preparing for Pace. She is scrubbing Randi away after spending the previous day delighted whenever the scent reappeared. She slept in the unwashed bed on purpose, put her head in Randi’s dent, wore the flannel saturated with her, then came to Pace and used his soap twice.
+Except she replaces the white sheets with green ones.
 
-Vee is trying to preserve Randi and erase her in alternating breaths.
+She washes Randi out and puts herself in.
 
-Also: there are fewer green scrunchies than Vee remembers.
+The sheets were such a huge romantic act. They cost a textbook. Vee has spent this whole series receiving objects she could not afford—the dress, shoes, lingerie, meals, trips—and worrying about the debt inside them. Now she buys something expensive for the place where she will live with Pace for eleven nights. It is for him, then for her, then for the shared place that only exists because they are both in it.
 
-That may be nothing. Scrunchies vanish. But Pace shut Vee’s drawer after Randi left, and now Vee notices that the supply has diminished. I am absolutely watching that corner.
+“It looked like a place where a person who wore green lived, with somebody.”
 
-Pace coming through the door and saying, “You used your key,” with his whole face lighting up was pure payoff. I loved Vee’s description of forgetting his face between visits and then seeing the ordinary reality of him—round cheeks, too-short hair, calf eyelashes, ridiculous shirt—and feeling everything inside her sit down.
+That is a home sentence. She gives Pace’s immaculate white bed a color that belongs to her and sees, for the first time, not his room admitting her but a room where the two of them live together.
 
-That is love. Not the idealized mathematician or dominant man or builder of perfect experiences. *Oh, it’s you.*
+Cassie’s part in folding them made me ache.
 
-Then she makes him smell the shirt.
+“Lot of presents lately.”
 
-I was yelling.
+Cassie is not letting the teal lingerie disappear into Vee’s explanation that it is obviously for Pace. She asks the cleanest possible question: did Randi actually say that?
 
-Vee deliberately tells Pace that Randi’s perfume is in his flannel, lets him struggle toward the question, and watches the knowledge of the tiny shared bed travel “all the way down him.”
+No. She did not. Randi chose it imagining Vee wearing it, gave it directly to Vee, and Pace is the cover Vee added because she cannot tolerate the obvious size of the gift.
 
-She likes his arousal. She wants to cause it. She is knowingly offering him the image of herself and Randi pressed together all night.
+Then Cassie asks what size it is.
 
-That is new.
+That was brutal. Not “what happened in the bunk,” not “do you want Randi,” not another argument. Just: if the lingerie is really for Pace, what size did Randi buy?
 
-Before, Vee brought Randi into sex with Pace and then tried desperately to expel her. Here she invents the erotic game herself. No Randi directing her, no impersonated message, no hidden suggestion from Pace. Vee decides to perform the night for him because she wants to watch him want it.
+Vee has no answer because Randi bought it for Vee’s body.
 
-Then she says, “You be Randi.”
+Cassie looks at the dent Randi left in Vee’s pillow and offers laundry quarters. She gives Vee a chance to wash the night away without forcing her to explain why she might need to. Vee refuses and then deliberately sleeps in Randi’s scent again.
 
-I had to put my imaginary Kindle down.
+Cassie knows exactly what room they are in.
 
-Vee takes the concealed threesome fantasy and stages it herself without knowing that she is reenacting the exact structure Pace and Randi already share. She puts Pace on Randi’s side of the bed, dresses herself in the shirt she wore beside Randi, closes every button, and asks him to become the woman whose arm she pulled over herself in sleep.
+Then Pace sees Vee’s car and parks crooked.
 
-And it is scorching.
+I loved him beyond reason there. This meticulous man sees she has used the key early, loses the geometry of parking, and comes through the door at speed. Vee gets to watch his face realize she is home. “You used your key” means the gift has become real because she exercised it without asking permission.
 
-The slow buttons were unbearable. Vee has created a fantasy in which Randi lies beside her for hours wanting her, then secretly undoes her while she sleeps. The scene lets Vee remain “good” and passive while still mentally commanding, *Go on.*
+And Vee’s description of him was so specific and so loving. The round cheeks, too-short hair, absurd chin dent, red ears, calf eyelashes, ridiculous shirt—and the relief of *Oh, it’s you.* She does not love an interchangeable alpha fantasy. His actual ordinary face makes everything in her sit down.
 
-That is the fantasy underneath all her denial: if she is asleep, she does not have to choose Randi. She can receive the wanting without admitting she wanted it to happen.
+Then he puts that face in her neck and breathes her in.
 
-But the instant that desire becomes real inside her body, she gets frightened.
+Vee has scrubbed herself clean specifically so he will get only her.
 
-“Pace.”
+Except she brought Randi in the flannel.
 
-Then he asks, “Who?”
+The green sheets are Vee claiming the bed. The shirt is Vee deliberately placing Randi into it.
 
-That was my closest point to leaving the chapter—not the book, but the erotic spell. He knows exactly who she asked him to be, and the quiet question pressures her to name whether she wants Pace or Randi at the moment she is exposed, wet, and already inside the fantasy.
+And she makes Pace identify the scent.
 
-It is hot. It is also very close to Pace once again using arousal to extract the answer he wants.
+This is no longer Randi secretly putting herself inside the dress lining or Pace privately carrying Vee’s confession to Randi. Vee consciously hands Pace an object containing all three of them and watches his body understand what happened in the bunk.
 
-Vee’s response saved it for me.
+“I could pretend it was.”
+
+Ma’am.
+
+This is the first time Vee has deliberately eroticized Randi to Pace for her own pleasure. Pace and Randi have been using stories of Vee between them since the beginning. Now Vee watches Pace respond to Randi’s perfume on his shirt, enjoys his reddening ears, puts the flannel on over nothing, and asks him to become Randi.
+
+That is a major turn. Vee is not passively inside their fantasy. She invents one herself and directs Pace into it.
+
+And I was scorching.
+
+Every button was unbearable because the game is built from the exact thing Vee denied herself Tuesday night. She buttoned the shirt to the throat and lay rigidly beside Randi, determined to be “very, very good.” Here she recreates that restraint and gives the imagined Randi permission to undo it while she pretends to sleep.
+
+The fantasy becomes so vivid because almost nothing happens. One knuckle at her throat. Air entering the shirt. A button worked loose with exquisite care. Breath on her stomach. She is drenched from the possibility that Randi lay beside her wanting to do exactly this.
+
+And then, clearly: *Go on.*
+
+There it is. Not an accidental image during masturbation, not a bathroom fantasy she calls sex brain, not desire extracted by Pace. Vee consciously wants the imagined Randi to continue undressing her in bed.
+
+Then she says Pace’s name.
+
+And he asks, “Who?”
+
+I nearly threw the book.
+
+He knows the fantasy has become real enough that she may no longer be addressing him. He gives her one opening to name Randi. Not a coercive demand, not “tell me the real story” attached to withheld pleasure. Just the question required to establish who she wants touching her now.
+
+Vee opens her eyes and chooses him.
 
 “You. Be you.”
 
-She opens her eyes, sees the actual man above her, and asks him to return fully to himself. Pace obeys instantly. No argument, no attempt to preserve the roleplay, no demand that she confess what happened inside it. His own hand goes to her face, he says “Hey,” and lets recognition restore the room.
+I believed that choice completely. She is not erasing Randi by turning to Pace. She has just discovered how powerfully she wants the imagined woman, becomes frightened by the cold of that recognition, and needs the actual man she loves to return as himself. Pace does not tease, interrogate, or insist she finish the fantasy. He puts his own hand on her face and says, “Hey.”
 
-And Vee becomes almost desperate to establish his singular reality.
+That tiny greeting was perfect. He lets her come back without making the place she went shameful.
 
-She keeps her eyes open. She says his name repeatedly. She catalogs his size, back, shoulders, forearms, brown eyes, and weight. She holds his mouth against hers and surrounds herself with so much unmistakable Pace that nobody else can remain visible.
+Then the sex became almost desperate in its insistence on specificity. Vee keeps her eyes open, holds Pace’s face, names him repeatedly, studies his eyes, shoulders, forearms, weight—everything that makes him unmistakably himself. She does not merely want a body to overwrite Randi. She wants Pace, specifically and urgently, after wanting Randi.
 
-“There wasn’t anyone on earth he could have been but who he was.”
+The shirt remains between them.
 
-That line is both romantic and defensive. Vee genuinely wants Pace. She loves him, feels safe with him, and comes while watching him watch her. But the urgency is also an exorcism. She asked him to be Randi, thought *go on*, became wet enough that nothing obstructed him, and then needed Pace’s entire physical identity to prove the desire had returned to its permitted place.
+Pace and Vee have sex while wrapped in a flannel saturated with all three scents, and each movement brings the mixture up again. Vee gets the singular man without succeeding in removing the other woman. Her orgasm opens inside both truths.
 
-“So that was all right.”
+“There you are” absolutely got me. He watches her stay present and does not ask her to choose a cleaner desire than the one she has.
 
-No, that little reassurance did not convince me.
+But “So that was all right” worried me. Vee treats sex with Pace as a moral test she has now passed after the Randi fantasy frightened her. She proves the boyfriend is real and therefore believes the desire for the woman has been safely contained. It has not. She authored it, directed it, became wet inside it, and asked the imagined Randi to go on.
 
-It was wonderful sex with Pace. It was also sex Vee initiated by asking him to embody Randi. Her satisfaction with the ending does not erase what opened her.
+Then Pace makes eggs, because of course he does.
 
-Then they eat eggs in the green bed, and the heat truth lands between them.
+The warmth revelation paid off beautifully at breakfast. Vee expects teasing about nudity and gets “You walk around happily.” Pace has spent months overheating because warmth changes not how little she wears but how freely she moves through his rooms.
 
-“You’ve been hot since October.”
+That landed directly in my chest. Vee remembers crossing most rooms with her arms folded. Pace has been adjusting the climate so she unfolds.
 
-I loved her so much there. Vee understands another piece of his invisible labor and is moved rather than made guilty. Pace answers that she takes her socks off, which is exactly his way: he does not describe sacrifice because he experiences the adjustment as the ordinary mechanics of loving the person who is coming.
+And now she knows. This loving act is no longer invisible preparation she mistakes for nature. She can see the cost and accept the gift consciously.
 
-Then he asks why Randi stayed over.
+Then she tells Pace Randi was sad, and he folds the cuff four times.
 
-The nerve.
+Oh, Pace.
 
-Pace already knows. Randi told him the margaritas, the bed, the sweatpants, Vee’s hands on her thighs, the hair, the whole eroticized version. He had sex with Randi over that story last night.
+Vee thinks his concern is remarkable kindness toward a woman he has met five times. He cannot control the volume of “Is she all right?” because Randi came to him after leaving Vee and still hid the actual grief inside sex. Both women protect Randi’s story from him in different ways: Vee says the rest belongs to Randi and withholds it; Randi turns it into the threesome he “deserves.”
 
-Now he carefully asks Vee for her version as if he has heard none of it.
+And Pace says, “I’m really not,” because Vee’s praise of his kindness is resting on a lie he is actively maintaining.
 
-Vee protects what belongs to Randi. She says Randi was sad, drank too much, could not go home, and needed somewhere safe. She deliberately leaves the PPP grief and private breakdown where they belong.
+For once, I agree with him.
 
-Pace says, “I’m glad she had you.”
+He knows Randi intimately. He knows she was in Vee’s bed, knows she was not all right, knows she imagined Vee’s mouth, and knows Vee believes they are near-strangers. Vee kisses his shoulder for a virtue that the concealment has manufactured.
 
-I believe his tenderness completely, and I am furious with him.
+That hurt.
 
-He is glad Randi had Vee, yes. He also had Randi immediately afterward. He knows Vee’s care became the material of their sex. He sits holding Vee’s cuff while letting her believe he barely knows Randi, and Vee concludes that his concern proves he is the kindest person she has ever met.
+Then Pace offers to wear the shirt and restore his scent, and Vee refuses.
 
-This concealment is becoming grotesque precisely because everyone’s love is real.
+“There’s one more night left in it.”
 
-And then the final shirt exchange.
+That is the claim of the title.
 
-Pace offers to wear it and restore his scent. Vee says there is one more night left in it.
+The green sheets are Vee’s claim on Pace’s bed. The key is her claim to enter. Her soap and shampoo take space beside his. Her boots line up with his. But the flannel is Vee’s claim on the night with Randi—on the mixed scent, the imagined unbuttoning, and the desire she is not ready to surrender to washing or overwrite with Pace.
 
-The shirt now contains all three of them. Pace’s original scent, Vee’s body, Randi’s perfume, and the sex Vee and Pace just had while he briefly occupied Randi’s place. Vee chooses not to wash it yet. She climbs into bed wearing the mingled evidence and pulls Pace’s heavy arm over herself exactly where Randi’s arm lay.
+She goes to sleep in Pace’s arms on Vee-green sheets, still wearing the shirt that contains Randi, and leaves the buttons undone.
 
-But this time she leaves the buttons undone.
+The first time she wore it beside Randi, every button was fastened because she was being good. After consciously asking an imagined Randi to undo her, choosing Pace as Pace, and having sex without washing the fantasy away, she keeps the shirt open.
 
-That is the turn.
+She has not named what she wants.
 
-The night with Randi made her button herself to the throat. The fantasy made Pace undo her. Afterward Vee does not close herself again. She keeps Randi in the scent, Pace at her back, and the shirt open around her body.
-
-She still cannot name wanting both of them. But for one more night, she has chosen to sleep inside both.
+But she has stopped fastening it closed.
 
 GATE 82 — Claim
 DECISION: CONTINUE
@@ -154,19 +178,23 @@ CAPTURE: 10
 NEXT: 10
 HEAT: 3
 ROMANCE: 3
-ALMOST-STOPPED: “Who?”
-WHY: Vee claimed Pace’s house with eleven nights, her heat setting, and green sheets—then knowingly asked him to become Randi in bed and discovered how powerfully the fantasy answered her. She ended with Pace’s arm where Randi’s had been and all three scents still in the unbuttoned shirt, while Pace let her praise his kindness over a lie of omission so complete it made me furious.
+ALMOST-STOPPED: none
+WHY: Vee used her key, put her green sheets on Pace’s bed, and began occupying his house as a shared home rather than a guest. Then she deliberately asked Pace to become Randi, thought “go on” as the imagined woman undid her, chose Pace back as specifically himself, and went to sleep in his arms with Randi still in the shirt and every button open.
 
 LEDGER
-+ LOVE: Vee turning the thermostat to Pace’s penciled mark because refusing the warmth he prepared would insult the gift.
-+ LOVE: The green sheets that fit only Pace’s bed and make it look like a person who wears green lives there with somebody.
-+ GRUDGE: Pace asked why Randi stayed and accepted Vee’s protected version as if Randi had not already carried the night into his bed and used it during sex.
-+ SUSPICION: There are fewer green scrunchies in Vee’s drawer than she remembers, immediately after Pace found the drawer open following Randi’s visit.
-~ F79.3 DEEPENED: Vee turned her private desire into a reportable performance for Pace, but could explore Randi only by asking Pace to embody her and then urgently restoring him when the fantasy became too real.
-~ F15.2 SHIFTED: Vee consciously eroticized sharing a bed with Randi, invited Pace into the fantasy, and thought “Go on”; she no longer treats the desire itself as misconduct, though she still needs Pace to make the ending permissible.
-~ W72.3 DEEPENED: Vee has now actively chosen an erotic game in which Pace becomes Randi, but reassures herself afterward that returning to Pace means the larger desire is “all right” without asking whether she wants both.
-~ F1.1 DEEPENED: Vee independently brought Randi into Pace’s bed, but Pace already knew the real night and allowed her to experience the fantasy as her own private invention rather than disclose the hidden bond.
-~ F63.3 DEEPENED: Vee has now made the three-person erotic bond experientially mutual by asking Pace to play Randi, while remaining unaware that Pace and Randi had sex over the same night less than a day earlier.
-~ F37.1 DEEPENED: Vee used the key, changed the heat, brought eleven nights, and put her own sheets on Pace’s bed, building a shared home from his acts while the relationship already occupying that bed remains unnamed.
-~ F78.4 DEEPENED: Pace’s gentleness during Vee’s Randi fantasy did nothing to repair the central concealment; afterward he questioned her about a night he already knew intimately and let her mistake omission for extraordinary kindness.
-~ F80.4 SHIFTED: Vee no longer denied herself pleasure because she could not formulate a report to Pace; instead she found a way to bring the forbidden desire into sex with him, though she still could not claim it as hers alone.
++ LOVE: Pace has kept the house at seventy-nine not so Vee will wear less, but because warmth lets her walk through his rooms happily and unfolded.
++ LOVE: Vee buying green sheets that cost a textbook and transforming Pace’s white bed into a place where someone who wears green lives with somebody.
++ FEAR: Vee will use sex with Pace as proof that wanting Randi is “all right” only when it ends in choosing him, rather than allowing both desires to remain true.
++ WAITING: Vee wearing Randi’s teal lingerie and discovering that the gift’s real audience was never “obviously” Pace.
+~ F79.3 DEEPENED: Vee has now consciously authored a sexual fantasy about Randi but still cannot name it plainly, making any honest future report to Pace more complicated than ever.
+~ W79.4 SHIFTED: Vee’s first private arousal after the promise ended without touching herself, but she has now brought a Randi fantasy directly into sex with Pace and still has not told him whom she consciously wanted to “go on.”
+~ W72.3 DEEPENED: Vee actively chose an imagined Randi to unbutton her and then chose Pace to return as himself, showing she wants both experiences while still refusing to consider the whole relationship they imply.
+~ F15.2 SHIFTED: Vee no longer merely suppresses wanting Randi; she deliberately created and enjoyed the fantasy, but still needed Pace’s unmistakable body to make the desire feel morally safe.
+~ F63.3 DEEPENED: Vee has now independently eroticized the three-person bond—Randi’s scent, Pace’s bed, and Pace acting as Randi—without knowing the other two already use these same crossings as shared sexual material.
+~ F1.1 DEEPENED: Vee knowingly placed Randi between herself and Pace for the first time, but because the hidden original pair already understands the structure, her apparently playful experiment gives Pace more truth than she knows she is revealing.
+~ F24.1 DEEPENED: Vee found direct physical evidence of Randi in Pace’s bed and interpreted it as a delightful continuation of her own night, making the eventual revelation capable of contaminating this self-authored happiness too.
+~ F37.1 DEEPENED: The key, eleven-night bag, thermostat mark, soap, shampoo, and green sheets have made Pace’s house feel materially like Vee’s home, increasing how much the concealed relationship could destabilize.
+~ F78.4 DEEPENED: Pace accepted Vee’s mistaken belief that he barely knows Randi even while his visible concern nearly exposed him; the gentleness between all three still rests on an active lie.
+~ L37.2 DEEPENED: Vee’s belongings no longer merely spill across Pace’s bathroom—her soap stands beside his, her boots beside his, her sheets cover the bed, and she has arrived for eleven nights using her own key.
+~ L7.1 SHIFTED: The pool is no longer Vee’s only place of bodily self-possession; she entered Pace’s empty house alone, changed its temperature and bed, and chose what version of herself would meet him there.
+~ F80.4 DEEPENED: Vee’s promise to report solitary pleasure prevented her from touching herself, but desire found another route through a fantasy performed with Pace, leaving the underlying permission problem untouched.

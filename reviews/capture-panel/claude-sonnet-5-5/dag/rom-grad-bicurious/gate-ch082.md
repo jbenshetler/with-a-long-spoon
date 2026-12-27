@@ -1,31 +1,32 @@
-*capture-dag-v3-grounded · gate ch082 · claude-sonnet-5-5 · rom-grad-bicurious · prompt-sha 7dcecc918d97 · prose-sha 6d8a84ff92fd · dated · memory grounded: facts ck-ch080@consensus (audited, 22 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch081..ch081 · history ch001..ch081 · ledger as of ch080 95deac6a246a · layout chat · 2026-12-26*
+*capture-dag-v3-grounded · gate ch082 · claude-sonnet-5-5 · rom-grad-bicurious · prompt-sha 7dcecc918d97 · prose-sha 360f80f04fbb · dated · memory grounded: facts ck-ch080@consensus (audited, 22 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch081..ch081 · history ch001..ch081 · ledger as of ch080 95deac6a246a · layout chat · 2026-12-27*
 
 REACTION
 
-Okay, Vee with the key. Opening the door herself and laughing alone on the step is exactly the small payoff I wanted. The cold house, the pencil tick on the dial, and "He'd been roasting for her since last fall" are lovely. It's a quiet, specific kind of love, and I got a lump. The new green sheets are a bit much, but I'll allow it. She's nesting.
+Oh, this is a gorgeous, quietly devastating chapter, and the cold house is the thing that got me. She walks in, it's freezing, and she works out that he's been roasting for her since October and never said a word. "Happily," he says, when she asks how she walks around. That line wrecked me. A man who gives and never mentions the cost, and a woman finally noticing. The key turning in the lock and her laughing alone on the step is the best small joy in the book.
 
-Then I felt the knife. The pillow smells like Randi, her shirt is full of Randi, and she's lying there with her hips moving against his mattress. She catches herself. "Well." Yes, honey. Everything in this chapter is Randi wearing a Pace costume.
+Then the pillow. She puts her face in his bed and gets Randi, bitter orange all through him, and her hips move before she catches herself. I felt that in my own body. The washing-machine stripping of the bed, the green sheets, Cassie folding the corners and asking "What size is it?" with Vee's mouth empty. Cassie is the best person in this book. "Lot of presents lately."
 
-The roleplay is the real event. She tells Pace outright that Randi slept in her bed, and she's watching his face. It lands low in her, and she knows it. She buttons the flannel up so he can undo it. "You be Randi." And mid-undressing she thinks *Go on* and goes cold, and says "Be you." That's the best, most honest beat she's had. She can't keep the fantasy and the man separate, and she makes herself keep her eyes open to hold on to him. I'm hot and sad together.
+The roleplay is the hot center and it's also the knife. She tells him about Randi in her bed, half-true, and then makes him be Randi, buttoned to the throat, and he undoes her one button at a time. She thinks "Go on" to a hand that isn't his, and it goes through her cold. "Who?" he says, very quietly. Then "You. Be you." And she keeps her eyes open the whole time, making herself look at him. That's the promise from the cabin, half-kept, half-run-from. The sex is hot and sad at once, and I loved that it knows what it's doing.
 
-And I'm reading this with the previous chapter in my head. Pace was inside Randi on Wednesday, hearing the same night as a dirty story. Now Vee hands him the clean version, with a straight face, and he asks "Is she all right now?" so carefully. He knows more than she does, and the kindness is doing a lot of work. "I'm glad she had you." Oof. It's the second lie by omission, and she's not even lying. She just can't see.
+And the sheer irony: Pace says "Is she all right?" too loud for the bed, and folds the cuff four times. He knows the whole other half of that night. Vee calls him kind and he says "I'm not, actually." I'm aching for him. The dread of her telling him the real thing is huge. She hasn't, and the last line, the unbuttoned shirt, is her leaving the door ajar.
 
-Gripe: the sheet-laundering and the shower stretch ran long, and I skimmed some. The sex scene is good, but the "who's in the bed" beat has the same shape as earlier ones.
+Small gripe: the opening house-cold reasoning ran a bit long, and the laundry business slowed me.
 
 GATE 82 — Claim
 DECISION: CONTINUE
-CAPTURE: 8
+CAPTURE: 9
 NEXT: 10
 HEAT: 3
 ROMANCE: 3
-ALMOST-STOPPED: none. The nearest was the long sheets, shower and washer stretch before Pace got home.
-WHY: Vee opening the door with her own key and then roleplaying Randi's sleepover into his bed is hot and quietly devastating. Her *Go on* turning cold is the truest beat she's had, and Pace's gentle questions sit on top of everything he knows.
+ALMOST-STOPPED: none. The nearest was the sheet-folding and laundry logistics before the shower.
+WHY: The cold house, "Happily," and the roleplay where she thinks "Go on" to the wrong hand are the best use of her split yet. Pace's too-loud "Is she all right?" and "Who?" make me ache for both of them.
 
 LEDGER
-+ LOVE: Vee finding the pencil tick on the thermostat and understanding he'd been roasting for her.
-+ LOVE: "You be Randi." Vee thinking *Go on*, going cold, and saying "Be you."
-+ FEAR: Vee is bringing Randi into Pace's bed as a game, and eventually the game will say something she can't take back.
-+ SUSPICION: Pace is listening to Vee's clean account of the sleepover with Randi's dirty version still fresh, and he's waiting for her to say it herself.
-~ F79.4 DEEPENED: Vee is still thinking of Randi in the middle of sex with him, and she knows it.
-~ F80.6 DEEPENED: She half-confesses with the sleepover roleplay but still won't say the sentence she promised.
-~ L79.2 DEEPENED: She uses the key herself and sets up the house for herself.
++ LOVE: Vee finally realizing he's run hot and cold-housed himself for her, and "Happily."
++ LOVE: Cassie holding the sheet corners and asking "What size is it?"
++ LOVE: The key turning for her, and laughing alone on the step.
++ LOVE: Pace's quiet "Who?" and Vee's "You. Be you."
++ SUSPICION: Pace is carrying Randi's night and Vee's lie both, and one of them will crack at the cabin-promise.
+~ F80.6 DEEPENED: She hasn't told him, and the roleplay showed what she'd be confessing.
+~ F79.4 DEEPENED: The "Go on" to a wrong hand is the very thing she promised to report.
+~ W80.8 ANSWERED: Vee has now told Pace a trimmed version of Randi's sleepover.
