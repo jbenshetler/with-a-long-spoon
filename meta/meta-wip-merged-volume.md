@@ -33,7 +33,7 @@
 
 ## Plants owed
 
-- **For {{Postcard}}:** one light mention, before the break, of a new man of Randi's (Vee already says *"I know you don't have any trouble finding men,"* {{Held Loosely}}).
+- **Randi's men** (`Prose-Scope: plant (<slug>→postcard)`): one each in {{Held Loosely}} (before the lipstick) and {{Known}} (at the bar, early). Vee asks; each invented man lacks something Vee has. See `meta-plan-volume-4.md`.
 - **Mrs. Brown in Volume 3** (`Prose-Scope: plant (<slug>→<payoff>)`): Pace bakes an extra banana bread, wrapped; "Mrs. Brown has always looked out for me. She loves banana bread." Chapter not chosen. Refresh early in this volume (near {{Claim}} / {{Massage Table}}): she knows of Vee.
 - **Scrunchies:** Vee putting hers on, a couple of times; the drawer closing {{For You}}; the worn ones in the drawer's corner in {{Claim}}; the sighting at the whiskey night.
 - **Mallory:** two or three light recurrences after {{The Heating Pad}}; Randi noticing her in {{Randi — Social Price #2}}.
