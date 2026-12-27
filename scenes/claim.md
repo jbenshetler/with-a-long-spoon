@@ -284,7 +284,7 @@ There, she thought. She had her nose in his neck. *There.* So that was all right
 
 ---
 
-He made her the eggs. She ate them in bed, in the shirt, on her green sheets, with toast, and he sat against the headboard next to her with a plate of his own and the covers down around his hips.
+He made her the eggs. She rolled the cuffs back before she touched them, two turns each, well up out of the way. She ate them in bed, in the shirt, on her green sheets, with toast, and he sat against the headboard next to her with a plate of his own and the covers down around his hips.
 
 "It's warm in here," said Pace, as if somebody had just told him.
 
@@ -298,6 +298,8 @@ He made her the eggs. She ate them in bed, in the shirt, on her green sheets, wi
 
 Vee looked at the end of the bed, where her feet were. They were bare. They were always bare, here. She put one of them on top of one of his, and ate some toast, because she didn't altogether trust her voice.
 
+One of the cuffs had come down. She held out her arm to him, and he put his plate on the blanket and turned it back for her, two turns, as neat as a hem, and then he went on holding it.
+
 "Why did she stay over?" he said.
 
 "Hm?"
@@ -306,13 +308,13 @@ Vee looked at the end of the bed, where her feet were. They were bare. They were
 
 "Oh." Vee got some egg onto her toast. "She was having a hard time."
 
-He didn't say anything, and when she looked over he had put his fork down.
+He didn't say anything. He still had her by the cuff.
 
 "She was sad," Vee said. "We went and had margaritas, and she had a couple more than she meant to. She couldn't go home to that house like that. They're horrible about it. So I took her home with me, and I got her into some sweatpants." It was Randi's, the rest of it, and she left it where it was. "She was all right by the end. She was funny. She went out like a light."
 
 "Is she all right now?" said Pace.
 
-He was looking at his plate. He'd asked it so carefully. He had met her, what, four times? Five? It was just how he was. If you told him about a bird that hit a window he would want to know how the bird was.
+He was looking at the cuff. He'd asked it so carefully. He had met her, what, four times? Five? It was just how he was. If you told him about a bird that hit a window he would want to know how the bird was.
 
 "I think so," she said. "She'd gone when I woke up. I think she might've been embarrassed." She leaned over and put her head on his shoulder. "She leaves tomorrow, for her island. She'll lie in the sun. It'll be good for her."
 
