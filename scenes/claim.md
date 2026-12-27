@@ -122,7 +122,7 @@ Cassie took the sheet out of her hands and finished it, down to a perfect square
 
 "Okay," said Cassie, and picked up her book.
 
-She shook the bottom one out over the bed, and it went up and filled and came down slowly, all that green, in the gray light, and settled.
+Vee shook the bottom one out over Pace's bed, and it went up and filled and came down slowly, all that green, in the gray light, and settled.
 
 It took her three tries to get the corners like his. She did the pillows. She put the cream blanket back across the foot and smoothed it, and stepped away to the door to see.
 
