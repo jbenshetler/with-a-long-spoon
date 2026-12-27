@@ -376,7 +376,7 @@ He'd got the cuff wrong. He undid it and started over. "Is she all right?" It ca
 
 "Vee, I'm really not," he said. He'd gone red all down his neck. She kissed him on the shoulder. He never could take a compliment.
 
-He took the plates. She heard him run the water, and heard the washer stop, and heard him stand there, and open the lid, and move his white sheets over to the dryer. The house was ticking all around her, letting out its boards. She had ten more nights. She lay and looked at the ceiling, with her arms over her head, and stretched until her feet came out the bottom.
+He took the plates. She heard him run the water, and then she heard him at the washer. He stood there. She heard him open the lid, and move his white sheets over to the dryer. The house was ticking all around her, letting out its boards. She had ten more nights. She lay and looked at the ceiling, with her arms over her head, and stretched until her feet came out the bottom.
 
 When he came back he stood by the bed with his hand on the lamp and looked down at her. He was looking at the shirt.
 

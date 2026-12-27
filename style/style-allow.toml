@@ -1635,6 +1635,20 @@ text = "\"I know,\" Randi said, not modest about it."
 note = "Broken In line-edit pass 2026-08-07: author sign-off. Filter verbs are inside Vee's spoken confession and Randi's reply (speech, not narration); the-way hits are ruled keepers (:7, :55) or literal/idiomatic (:99, :183); a-small keepers ruled (:47 room-as-intimacy, :123 small regal spiral); there-was-were mostly dialogue plus the deliberate 'there was only the feel' in the fitting; warm hits load-bearing or literal temperature (:189 cool over warm); x-not-y at :173 previously accepted in triage."
 
 [[ok]]
+fp   = "36ef1173e77f"
+rule = "filter-verbs"
+file = "scenes/claim.md"
+text = "She heard him open the lid, and move his white sheets over to the dryer."
+note = "author-approved edit 2026-12-27: Pace at the washer, heard by Vee"
+
+[[ok]]
+fp   = "4c5facb6b423"
+rule = "filter-verbs"
+file = "scenes/claim.md"
+text = "She heard him run the water, and then she heard him at the washer."
+note = "author-approved edit 2026-12-27: Pace at the washer, heard by Vee"
+
+[[ok]]
 fp   = "d26018b6f9ca"
 rule = "filter-verbs"
 file = "scenes/claim.md"
