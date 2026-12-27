@@ -1,0 +1,25 @@
+# Cold read (grounded) — Nachtmusik
+
+*scene: scenes/nachtmusik.md · model: mistral-5-flash · memory: consensus ck-ch020@00038169c5fa + raw ch021..ch025 · reader-protocol: v3-grounded-checkpoint*
+
+## Reader reaction
+
+My body went hot before my mind went cold. Randi’s airport kiss, the oxblood wrap coming open under Pace’s hands, “I’ve got a fresh wax,” and the hard, quick sex all landed with real force; her looking up at him while she takes him in her mouth is especially hot. Then she starts describing Vee’s body while servicing Pace, and the charge changes texture. I could still feel it, but now I was watching Randi’s hands rather than surrendering to the scene.
+
+My feeling about Randi has moved from suspicion to something much more definite. Pace says of the induction photograph, “It’s hers,” and respects that; later, while he sleeps, she unlocks his phone, studies the picture, and sends Vee a sexual message pretending to be him: “The way that dress hugs your tits makes me wish I was a dress.” That is the moment that turned my stomach. Not the explicit language itself, but Vee answering a man she trusts while someone else is wearing his name. Randi then deletes *PACE*, *who are you*, and *I’m keeping this forever*, restoring everything so carefully that “It was exactly as she had found it.” I felt betrayed for Vee first, and for Pace too: he tucks the cashmere around Randi, sleeps with his arm over her, and never knows she has been through his private messages.
+
+Vee is absent, but she has never felt more present to me. Her breathless “Oh, yes” over the dress, the photograph she sends Pace, and her warm, teasing response make her trust almost painfully tangible. Pace’s “Exquisite. I wish I’d been there,” answered by “Me too,” gave me a genuine little swoon before I understood what Randi was doing with it. Randi’s tears and her final “Oh, honey,” in Kentucky, keep her from becoming simple to me; I don’t know whether she wants Vee, wants to be Vee in Pace’s desire, wants the intimacy Vee has with him, or some mixture she cannot name. I’m leaving that ajar. The last image of her bag by the door, her own phone dark “over what it was keeping,” made me want to keep reading and dread what she does next.
+
+There is tenderness here that I don’t think is fake—Pace’s care, Randi’s gladness at seeing him, even some real affection between Randi and Vee—but this chapter makes tenderness and violation occupy the same bed. My guess from here is that Vee or Pace will eventually discover the message or the phone; I also expect Randi’s impatience to push her toward acting rather than merely watching.
+
+**Nachtmusik** means more to me now: night music, the low Pet Shop Boys and cool voice in the house, and finally an after-midnight serenade delivered in a stolen voice. It gave nothing away before reading; afterward it feels quietly nasty. The cover-board line, **WITH A LONG SPOON · BOOK ONE — A POLITE INVITATION**, had seemed to promise desire governed by asking and choosing. Randi’s forged invitation recolors that promise sharply. No separate cover tagline is supplied. I wasn’t bored or confused; the airport and sex material felt familiar after the recent chapters, but the long, meticulous phone sequence held me completely.
+
+**Cast present (in person):** Randi and Pace; briefly, an unnamed valet and a woman steering a stroller.  
+**Mentioned-only:** Vee, who appears through a photograph and messages but is not physically present; Brooke; David.  
+**Heat:** 3 — the reunion sex is explicitly hot, and the violating after-midnight message keeps erotic wanting at the center even as dread overtakes it.  
+**Romance:** 2 — real reunion tenderness and Vee and Pace’s “Exquisite… Me too,” both compromised by Randi’s impersonation.  
+**Motifs & images:** The deadbolt, cashmere, Randi’s citrus scent, blue toenails, music playing low, and her bag on the foyer chair all recur. The dress photograph repeats the slit, burgundy silk, and black ankle buckle from *Sorority* and *The Induction*; the hidden strip from *Colors* has gone across the stage inside it. The magnetic charger’s small click is new and recurs within the chapter. Randi’s Kentucky accent returns at the end.  
+**Symbolism:** The photograph means different things to its viewers: Pace has “seen a dress,” while Randi sees Vee’s breasts, arousal, and secret lining. Restoring the phone “exactly as she had found it” echoes the covered bench and sheeted dress—respectable surfaces put back over appetite.  
+**Characterization:** Randi deepens into someone more dangerous without losing her warmth, humor, or pain. Pace remains tender and trusting, and his blindness hurts rather than making him thin. Vee, though offstage, lands vividly through her openness.  
+**Pace — within the chapter:** The reunion and sex move briskly; the unlocking, reading, typing, and deletion are slow and suspenseful, and earn their length.  
+**Pace — chapter to chapter:** A sharp escalation after the warmth of *Rock* and Vee’s triumph in *The Induction*; momentum is building, with the familiar Randi–Pace sex beat taking on an entirely different charge.

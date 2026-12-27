@@ -184,7 +184,7 @@ def memory_line(model_id: str, n: int, decade: int) -> str:
     b = boundary(n, decade)
     source = cold_read_config.checkpoint_provenance(model_id, b) if b > 0 else ""
     if b > 0 and ALLOW_STALE_CHECKPOINT and checkpoint_path(model_id, b).exists() \
-            and checkpoint_staleness(model_id, b):
+            and graded_staleness(model_id, b):
         source += " (STALE, allowed)"
     if b > 0 and b < n - 1:
         return f"{source} + raw ch{b + 1:03d}..ch{n - 1:03d}"
@@ -259,6 +259,24 @@ def checkpoint_staleness(model_id: str, b: int) -> str | None:
     return None
 
 
+def graded_staleness(model_id: str, b: int) -> str | None:
+    """checkpoint_staleness, graded (author ruling 2026-12-20; default since 2026-12-26):
+    a checkpoint whose covered chapters changed only by cosmetic or local edits or spent
+    plants is current for facts, with a printed notice. A revision, an unlabelled edit,
+    or a plant paid off later still makes it stale."""
+    stale = checkpoint_staleness(model_id, b)
+    if not stale:
+        return None
+    import prose_scope
+    p = checkpoint_path(model_id, b)
+    ch = prose_scope.changed_since_file(checkpoint_bundle.reader_slugs()[:b], p)
+    if ch and not any(prose_scope.affects_facts(a, b) for a in ch):
+        print(f"  facts ok: {p.relative_to(REPO)} — changes since are cosmetic, local or "
+              f"spent plants ({prose_scope.summarize(ch)})", file=sys.stderr)
+        return None
+    return stale
+
+
 def load_checkpoint(model_id: str, b: int) -> str:
     """The checkpoint body (its `---`-delimited header stripped), or '' if b == 0."""
     if b <= 0:
@@ -283,18 +301,7 @@ def load_checkpoint(model_id: str, b: int) -> str:
         name = source.split(":", 1)[1]
         import checkpoint_ensemble
         checkpoint_ensemble.check(name, b)
-    stale = checkpoint_staleness(model_id, b)
-    if stale and not ALLOW_STALE_CHECKPOINT:
-        # Graded staleness (author ruling 2026-12-20, applied here 2026-12-26 to match
-        # capture_dag): a checkpoint is refused only if a chapter it covers changed by a
-        # revision, an unlabelled edit, or a plant whose payoff is after it. Cosmetic and
-        # local edits and spent plants leave its facts true.
-        import prose_scope
-        ch = prose_scope.changed_since_file(checkpoint_bundle.reader_slugs()[:b], p)
-        if ch and not any(prose_scope.affects_facts(a, b) for a in ch):
-            print(f"  facts ok: {p.relative_to(REPO)} — changes since are cosmetic, local or "
-                  f"spent plants ({prose_scope.summarize(ch)})", file=sys.stderr)
-            stale = None
+    stale = graded_staleness(model_id, b)
     if stale and not ALLOW_STALE_CHECKPOINT:
         raise SystemExit(f"refusing: stale checkpoint. {stale}.\nRemint it, or pass "
                          "--allow-stale-checkpoint only if the author has approved this run.")
@@ -1271,7 +1278,7 @@ def main() -> None:
                     load_checkpoint(model_id, b)
                     status = "valid"
                 else:
-                    why = checkpoint_staleness(model_id, b)
+                    why = graded_staleness(model_id, b)
                     status = f"STALE ({why})" if why else "current"
             print(
                 f"{status}  ck-ch{b:03d}  {p.relative_to(REPO)}  source={source}"

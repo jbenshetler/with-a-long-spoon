@@ -174,7 +174,7 @@ def main() -> None:
     g.ALLOW_STALE_CHECKPOINT = args.allow_stale_checkpoint
     if b > 0 and not cold_read_config.checkpoint_path(model_id, b).exists():
         g.load_checkpoint(model_id, b)  # raises with the mint command
-    stale = g.checkpoint_staleness(model_id, b)
+    stale = g.graded_staleness(model_id, b)
     if stale and not args.allow_stale_checkpoint:
         raise SystemExit(f"refusing: stale checkpoint. {stale}.\nRemint it, or pass "
                          "--allow-stale-checkpoint only if the author has approved this run.")

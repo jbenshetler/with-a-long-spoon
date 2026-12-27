@@ -623,8 +623,8 @@ def main() -> None:
     ap.add_argument("--reextract", action="store_true",
                     help="also call every slot model again (paid for OpenRouter slots)")
     ap.add_argument("--if-needed", action="store_true",
-                    help="skip a stale checkpoint whose changes are all cosmetic, local or "
-                         "spent plants (tools/prose_scope.py); print the verdict")
+                    help="(the default since 2026-12-26; kept for old scripts) skip a stale "
+                         "checkpoint whose changes are all cosmetic, local or spent plants")
     ap.add_argument("--readings", action="store_true",
                     help="build ck-ch<B>.readings.md (Impression, Symbolism, Open questions; "
                          "competing readings kept) instead of the facts")
@@ -637,7 +637,10 @@ def main() -> None:
     if args.readings:
         build_readings(args.to, args.reextract)
         return
-    if args.if_needed and not (args.force or args.reextract):
+    # Graded by default (author 2026-12-26): changes that are cosmetic, local or spent
+    # plants leave the facts true, so the checkpoint is kept with a notice. --force or
+    # --reextract re-mints anyway.
+    if not (args.force or args.reextract):
         need, why = needs_remint(args.to)
         print(f"  ck-ch{args.to:03d}: {'RE-MINT — ' if need else 'keep — '}{why}", flush=True)
         if not need:
