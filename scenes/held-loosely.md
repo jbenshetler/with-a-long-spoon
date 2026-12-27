@@ -156,6 +156,26 @@ Her face was going. She felt it climb.
 
 Randi looked at her a moment longer. Then she smiled, a different smile, softer, and set her glass down, and let it go. Vee felt her let it go. She felt the question go out of the air between them as if Randi had reached up and taken it down and folded it and put it away, and she was so grateful she could have cried, and she didn't know what she was grateful for.
 
+"You haven't told me about one of yours in ages," Vee said, to be saying something. It was true, now that she'd said it. All fall she'd hardly had her coat off before there was some poor boy. "You're holding out on me."
+
+"Am I?"
+
+"*Randi*."
+
+"Oh, God. All right." Randi turned her glass by the stem. It took her a second. "A soccer player. The calves on him, Vee. You could have served drinks off them."
+
+"And?"
+
+"And nothing. We had dinner." She lifted one shoulder and let it fall. "He didn't make me laugh."
+
+Vee waited. There was always more than that.
+
+"That's *it*?"
+
+"That's it," Randi said.
+
+"You used to be so much meaner," said Vee, and passed her the bread.
+
 ---
 
 "There's one more thing," Vee said. "And then you can stop me."

@@ -2811,6 +2811,20 @@ text = "He would not have sat in a single class with one person his own age — 
 note = "Deliberate anaphora ('not one room, not one hour') — intended emphasis, not tic. Author-approved 2026-08-23."
 
 [[ok]]
+fp   = "cbd2b71263f5"
+rule = "there-was-were"
+file = "scenes/held-loosely.md"
+text = "All fall she'd hardly had her coat off before there was some poor boy."
+note = "author-approved plant 2026-12-27: Randi's invented men"
+
+[[ok]]
+fp   = "d6c6e3a71dc5"
+rule = "there-was-were"
+file = "scenes/held-loosely.md"
+text = "There was always more than that."
+note = "author-approved plant 2026-12-27: Randi's invented men"
+
+[[ok]]
 fp   = "307ec8bd8058"
 rule = "a-small"
 file = "scenes/hills-and-valleys.md"
@@ -3376,6 +3390,13 @@ rule = "held-past"
 file = "scenes/kernel.md"
 text = "Meg thought about that, a beat longer than anyone else would have."
 note = "author 2026-12-14: Meg's slower beat stands"
+
+[[ok]]
+fp   = "7776fa96b8f5"
+rule = "there-was-were"
+file = "scenes/known.md"
+text = "She drank, and looked at the rim, and turned the glass around to where there was still some salt."
+note = "author-approved plant 2026-12-27: Randi's invented men"
 
 [[ok]]
 fp   = "0b522636dc4f"

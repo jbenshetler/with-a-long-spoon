@@ -304,7 +304,21 @@ Randi was quiet a moment.
 
 Vee's food hadn't come. She could smell the fryer from the kitchen door at the end of the back hall, and her stomach had started to make itself heard over the jukebox, and she put her arm across it and laughed and said she was sorry, she'd swum seventy-five minutes, she could eat the booth.
 
-"Your turn," she said. "How was your week? Tell me something. You've been somewhere else all night."
+"Your turn," she said. "Who is he this week? And don't make me drag it out of you like the last one."
+
+Randi had her glass halfway up. "An MBA student," she said.
+
+"*And?*"
+
+"He had a very nice watch." She drank, and looked at the rim, and turned the glass around to where there was still some salt. "I don't know. He couldn't see the real me."
+
+She didn't do a voice for it. She didn't do anything with it at all.
+
+"Well, he's an idiot," Vee said.
+
+"Mm," said Randi.
+
+"How was your week, then? Tell me something. You've been somewhere else all night."
 
 "Have I?"
 
