@@ -6,6 +6,9 @@
 
 1. **The jacket.** The Volume 4 copy in `meta-blurb.md` and `volume-packets.toml` covers only the first half of the merged volume; rewrite as *A Hot Meal* (`/wals-jacket-tournament`). The cover needs checking too.
 
+2. **The summer calendar (author direction, 2026-12-27; dates not set).** The blindfolded threesome no longer has to be in August. Move it earlier, make August the time Vee is away, and start the reconciliations in late August. Mallory comes back early to help with bid week. This shortens the time Pace knows. Touches: the partner shopping, {{Served}}, {{The Peaches}} (peach season), {{Excavations}}, both dig sites' end dates, {{The Cassie Scene — Thesis Delivery}} and {{Choices}} (now Sep 5 and 7), and the idea of the threesome on Vee's August birthday.
+3. **{{Massage Table}}: move or cut (author open to either, 2026-12-27).** It holds the scar story, which the resignation needs, and introduces restraint.
+
 ## Parked for drafting
 
 - Where Randi lives over the summer; where the Friday lotioning happens.
@@ -18,7 +21,7 @@
 - {{The Cassie Scene — Thesis Delivery}}: Vee believes it's over; does "Where do I sign up?" survive?
 - {{The Threesome — Agreement}}: Vee asks Pace to choose ("I trust you"); drop "not fair to leave Pace wanting".
 - {{Served}}: absorbs the spring dinner (room-by-room tour, naming the bench after Vee bloomed on it, key/keyless) and ends on the peaches.
-- {{In Her Place}}: does its erasure coda (Randi cleaning him, Pace speed-washing the green) need recoloring for the happy ending?
+- {{In Her Place}} **reads too dark; rework (author 2026-12-27).** A strong, dangerous idea, as is {{Scalding Jealousy Ignition}}. By this point Pace is Hugh Grant, not Sean Connery. Also: does its erasure coda (Randi cleaning him, Pace speed-washing the green) need recoloring for the happy ending?
 - Old consequences written for the word at {{Grace}} (`meta-plan-spring.md`, `meta-arch-eros-ladder.md`).
 - `meta-thesis.md` and the arch docs carry dated supersession notes; how much of the thesis survives is open.
 
@@ -30,6 +33,7 @@
 
 ## Plants owed
 
+- **For {{Postcard}}:** Vee keeps green scrunchies in her dorm room; Randi tells Vee about a new man every week or so.
 - **Mrs. Brown in Volume 3** (`Prose-Scope: plant (<slug>→<payoff>)`): Pace bakes an extra banana bread, wrapped; "Mrs. Brown has always looked out for me. She loves banana bread." Chapter not chosen. Refresh early in this volume (near {{Claim}} / {{Massage Table}}): she knows of Vee.
 - **Scrunchies:** Vee putting hers on, a couple of times; the drawer closing {{For You}}; the worn ones in the drawer's corner in {{Claim}}; the sighting at the whiskey night.
 - **Mallory:** two or three light recurrences after {{The Heating Pad}}; Randi noticing her in {{Randi — Social Price #2}}.

@@ -21,7 +21,7 @@
 | {{Known}} **D** | Mar 1–3 | Vee looks after Randi |
 | {{For You}} **D** | Mar 3–4 | Two panels. Randi POV: awake in Vee's bunk, happy, loving her, her arm going over Vee. Pace POV: she tells it as lust and nearly says the word, *"I—"*; she has never told him she loves Vee. Last image: Pace closes Vee's bathroom drawer the last inch with two fingers. Randi has taken worn scrunchies from its corner |
 | {{Claim}} **D** | Thu Mar 4 | **Stands alone.** First solo use of the key: the week is agreed, but she comes a day early, skipping Marsh, and is there before he is; she smells Randi in his bed and thinks she brought her in herself; she changes the sheets, then showers; the green sheets; the worn scrunchies in the drawer's corner a little low |
-| {{Postcard}} **D** | Mar 6–12 | The photo |
+| {{Postcard}} **D, to be rebuilt** | Mar 6–12 | The best week of her life, and she wants Randi anyway; three nights with the photo; she tells Pace it's "women" (see *Postcard and the spring*, below) |
 | {{The Meg Beat}} | mid-March | Cassie, then Meg's "it's just sex, right?" |
 | {{The Burn}} **D** | Mar 18–21 | |
 | {{The Heating Pad}} (working title) | Mon Mar 22 | Randi brings Vee a heating pad, Mallory brings Chinese; Randi shows Mallory the burgundy dress while Vee watches. Mallory admires Vee for a couture dress made by her boyfriend; no one else has that |
@@ -56,6 +56,17 @@
 | The final scene | September | The kitchen: Pace cooks while the two of them laugh at something he missed, with the plans to expand the house; POV rotates. He makes the peaches again and she eats them |
 
 **Held in reserve, not planned:** {{The Deep End}}, {{Sheri — Spring Ride}}, {{Into the Dark}}, {{Randi on Vee}}, {{Ordinary Hang}}.
+
+## Postcard and the spring (author 2026-12-27)
+
+- **The idyll.** They have a wonderful week, played as such. Nothing is missing: she wants Randi *anyway*. Supersedes *"It should have been the best week of her life. It was very close."*
+- **Three nights, a pattern.** Tuesday: the photo arrives, rendered in full. Wednesday: recalled briefly, with one new thing in it. Thursday: she has barely started when Pace wakes.
+- **The photo.** The caption becomes *thinking of you. wish you were here.* On second look Randi is wearing Vee's green scrunchie; Vee takes it that Randi borrowed one from her dorm room the night she slept over, and is thrilled. The reader remembers the drawer. This is now the first sighting; the whiskey night is the first in person.
+- **No pay-for-pleasure.** Vee is too exposed here, and in {{Pillows}} Pace regrets that her last confession was *"torn out of her"* (`pillows.md:377`). The kissed fingers and *"But it wasn't you"* stay. He stops and asks for nothing; she tells him because she wants to.
+- **"Women."** She doesn't name Randi as the one she wants. She says she thinks about women and can't stop, which takes back January's *"I'm not gay."* Pace, looking at the photo: *"Tell her"* (his words to Randi, `pillows.md:259`). Vee slips first and covers second: *"I can't… She isn't like that. She's got all these guys, a different one every week"*, then *"it's not just her. It's just women."* Pace knows who the guys are. *"Vee—"* / *"Hm?"*, and he lets it go. The December 25 ruling stands: she never names Randi to him before the reveal.
+- **It is a lie she then lives in,** and the start of the re-routing. The spring tests it and it keeps failing: {{The Meg Beat}} (*"it's just sex, right?"*, believed, with relief); {{The Burn}} (she looks at the women in the gym and feels nothing much, a line or two); {{The Heating Pad}} (she wants Randi's hand on her neck, and it isn't sex); Whiskey and Wine (*"What do I taste like?"* now also asks what a woman would taste like); the whiskey night (the scrunchie, in person). In May she asks to *do* something about it. In the shopping, every woman she picks is Randi.
+- **Pace holds two "I can't"s** and tells neither woman what he knows.
+- **The ending stays:** the text she can't answer, and Tuesday coming.
 
 ## The September order
 
