@@ -11,7 +11,7 @@ Vee opens his house with her own key and makes his bed hers, less than a day aft
 ## Beats
 
 1. **The step.** The biggest bag she has ever brought; *her* key in the lock. Terribly excited: grown up, and part of him. The week is agreed (Thu Mar 4 to Mon Mar 15); she is a day early, skipping Marsh, and will get the notes from Randi.
-2. **The cold house.** He isn't expecting anyone. She works out that every time she walked into that warmth he had made it for her, hours before, and never said so. A few lines. *(Suggestion: she doesn't turn the heat up.)*
+2. **The cold house.** She already knows he brings the heat up before she comes (`believe-me.md:7`). What she doesn't know is that cold is how he lives: she has found it cold only once, in January ({{Nothing Underneath}}), with the door banging open, and took it for his misery. Now he is happy and just out for the afternoon, and it is cold anyway. She leaves the heat alone.
 3. **The bed.** She lies down in it first, to breathe him in, with her own hair on the pillow. She smells Randi, and is pleased, as she has been since Wednesday: in class, in the elevator, starting the shower. She chose not to change her own sheets and won't admit why; on Wednesday night her head was where Randi's had been. She has every reason to think she brought the scent in.
 4. **The turn.** She notices where she is. She strips the bed and puts on the green sheets, laundered and folded in the dorm: *"She had washed them last night in the basement, by themselves. There'd been room in the machine."*
 5. **She showers,** so it is only her. The worn scrunchies in the corner of her drawer seem a little low: a light touch.
