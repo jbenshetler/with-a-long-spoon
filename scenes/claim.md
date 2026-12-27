@@ -32,7 +32,7 @@ Oh, she thought.
 
 She had known about the heat. She had worked it out last fall, that he turned it up before she came, hours ahead, so it would have time to get into the furniture. She'd thought he took it from warm to warmer. It had never once crossed her mind to wonder what he turned it up from.
 
-He liked it like this. He ran like a stove. She thought of him at the counter with his sleeves shoved up over his forearms, and going around in his bare feet in December, and the covers down around his hips every single night. She had thought that was just how he was. She'd been so happy about the forearms.
+He liked it like this. He ran hot. She thought of him at the counter with his sleeves shoved up over his forearms, and going around in his bare feet in December, and the covers down around his hips every single night. She had thought that was just how he was. She'd been so happy about the forearms.
 
 He'd been roasting. He had been roasting for her since last fall, and he'd never said one word about it.
 
@@ -60,7 +60,7 @@ Vee smiled into the pillow.
 
 She couldn't get away from her. It had been like this since yesterday. She had sat down in her first class with no breakfast in her and her hair in a knot, late, a little sick still from the margaritas, and bent to get her notebook out, and there was Randi, coming up out of her own collar. She'd sat there with the pen in her hand, pleased, and missed the first problem. It got her again in the elevator, with two boys and somebody's bicycle, and she had looked at the numbers over the door so as not to be a person smiling at a bicycle. And last night, getting into the shower, she had pulled her shirt off over her head, and there she was, right there, all down the inside of it. Vee had stood on the tile with the water running and the shirt over her face a good deal longer than it took to get a shirt off.
 
-And then she'd gone and washed, and gone back down the hall in her towel, and climbed up into it again. Because she hadn't changed the bed. She had meant to. Cassie, who changed hers on Sundays like a soldier, had looked at it, and looked at her. Randi had been gone by the time Cassie's drawers woke her up on Wednesday; there was only the dent. Vee had got in last night and put her head down where the dent was. She had lain there for hours. It was no wonder. It was in her hair, it was in her skin, it was in the flannel, which was in the bag, and she had walked in here and rubbed it all over his nice clean pillow like a cat.
+And then she'd gone and washed, and gone back down the hall in her towel, and climbed up into it again. Because she hadn't changed the bed. She had meant to. Randi had been gone by the time Cassie's drawers woke her up on Wednesday; there was only the dent. Vee had got in last night and put her head down where the dent was. She had lain there for hours. It was no wonder. It was in her hair, it was in her skin, it was in the flannel, which was in the bag, and she had walked in here and rubbed it all over his nice clean pillow like a cat.
 
 She turned her face and breathed in on the other side. There, too.
 
@@ -80,7 +80,47 @@ She stripped the bed. She did it fast, both pillows, the corners popping off one
 
 Then she unzipped the bag.
 
-They were on top. She had found them two weeks ago and gone back twice to look, and they'd cost what a textbook cost, and they were green, a deep dark bottle green, like looking down into something. Nobody had seen them but the girl at the register. She had washed them last night in the basement, by themselves. There'd been room in the machine. She had sat on the dryer with her stats open while they went around, and carried them upstairs hot, and folded them on her desk into perfect squares, which was not how she folded anything.
+They were on top. She had found them two weeks ago and gone back twice to look, and they'd cost what a textbook cost, and they were green, a deep dark bottle green, like looking down into something. She had washed them last night in the basement, by themselves. There'd been room in the machine. She'd carried them up hot, and then it had turned out that one person couldn't fold them. She'd been into the fitted one up to the elbows when Cassie put down her book and held out her hands for two of the corners.
+
+They'd had to back up almost to the walls to get it flat.
+
+"Is your bed bigger than mine?" said Cassie.
+
+"They're a present. For Pace."
+
+"Mm." They walked their corners in, and Cassie gave hers over, and they backed up again. "Lot of presents lately."
+
+She meant the pouch. She didn't say so.
+
+"Girls give each other presents," said Vee.
+
+Cassie didn't seem to have anything against that. She waited for her corner.
+
+"And it's for Pace, really. That one."
+
+"Did she say that?"
+
+Vee had asked. She remembered asking. "That's who it's *for*," she said. "Obviously."
+
+One of Cassie's eyebrows went up a little, and stayed there. She snapped the sheet flat between them. She hadn't said a word about Tuesday. She'd come in late and there had been too many feet in the top bunk, and in the morning there had been the usual number, and she'd eaten her cereal.
+
+"That thing on the steps, with Randi, was *weeks* ago," said Vee. "It was a slip. It's not a big deal."
+
+"Okay."
+
+"It's *not*."
+
+"What size is it?" said Cassie.
+
+She'd asked it exactly as she'd asked about the bed. They had walked the last fold in, and they were standing with their knuckles together and all that green between them, and Vee opened her mouth, and there wasn't anything in it.
+
+Cassie took the sheet out of her hands and finished it, down to a perfect square, with corners like a hospital, and put it on the stack. Then she looked up at Vee's bunk, at the covers thrown back and the dent in the pillow.
+
+"I've got quarters," she said, "if you want to do yours."
+
+"They're okay," said Vee.
+
+"Okay," said Cassie, and picked up her book.
 
 She shook the bottom one out over the bed, and it went up and filled and came down slowly, all that green, in the gray light, and settled.
 
