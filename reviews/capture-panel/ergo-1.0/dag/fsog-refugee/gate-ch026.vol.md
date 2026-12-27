@@ -1,0 +1,12 @@
+*capture-dag-v3-grounded · volume ch026 · ergo-1.0 · fsog-refugee · prompt-sha 9df7469f396c · prose-sha 668c8376b587 · dated · memory grounded: facts ck-ch020@consensus (audited, 7 non-fact sentence(s) dropped, 8 trimmed) (stale) + raw ch021..ch025 · history ch001..ch025 · ledger as of ch020 eeb1b9677a7c · layout chat · progress-v1 · next jacket volume 2 · 2026-12-26*
+
+The jacket promised an ordinary, starving woman being chosen so precisely that every yes became erotic—and two planners losing control of their own design. It delivers that, but the best part isn’t the design. It’s Vee refusing to stay a blank space inside it. The returned pencil, the truck, the fitting, the dress: her shame never magically disappears; it just stops getting the final word. She laughs, initiates, stops Pace with both feet, takes her own underwear off, and walks to him. Randi is the other great pull. “Her,” the untouched bowl, asking to be fed, “Look at me” in an empty room—I kept waiting for the polish to crack, and when it did, there was somebody starving underneath.
+
+The middle sagged when Randi and Pace kept having exquisite versions of the same conversation while calling Vee’s ignorance her timing. I also got impatient with Pace’s competence parade, though *Rock* finally gave it a wound and made the math feel like intimacy rather than another trophy. The dress and shoe sequences luxuriate, but they pay off in the mirror and that long second step across the stage.
+
+*Nachtmusik* is a nasty, effective ending: Pace says “It’s hers,” and Randi waits until he’s asleep. The stolen photograph, the forged message, Vee’s delighted answer, the wiped thread—she doesn’t merely want Vee anymore; she manufactures a private moment and then erases herself from it. It’s almost too much, but it makes the next volume necessary rather than just more explicit.
+
+Book Two’s jacket pulls me because Randi’s goodbye kisses and Vee’s unnamed relationship are now loaded with an actual trespass. I need consequences, not another hundred pages of beautiful people calling manipulation patience. Let Vee learn the frame and discover her wanting survives it. Let Randi ask for something as herself. I’m absolutely opening it.
+
+ENDING: 9/10 — a queasy, propulsive point of no return; Vee’s answer makes Randi’s violation impossible to dismiss as a game.
+VOLUME: 9/10 — lavish, intelligent heat with a heroine who keeps her appetite and a plan that curdles into something genuinely costly.
