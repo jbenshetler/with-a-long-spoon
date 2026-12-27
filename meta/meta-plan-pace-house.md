@@ -232,8 +232,8 @@ the woodshop); **The fitting plays here.** On the page (`scenes/a-round.md`, the
 so he can take his time without anyone being cold ("his too-warm house"). **For
 himself alone he keeps the house chilly** — not merely ordinary; the warmth is a made
 thing, manufactured for her, ahead of her (origin: the first night she took her top
-off under his roof). **Vee's discovery of this is a planned page beat, placement
-open:** an unannounced visit finds the house cold, and she works out, without his
+off under his roof). **Vee's discovery of this is a planned page beat, placed in
+{{Claim}} (author 2026-12-26):** an unannounced visit finds the house cold, and she works out, without his
 ever saying it, that he warms the place for her comfort before she's even there to
 feel it. Deliberately kept **out of {{Not in Your Bed}}** (adoration register, no room
 for analysis — author ruling 2026-07-28); there the warmth appears only as ambience
