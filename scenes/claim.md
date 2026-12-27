@@ -8,7 +8,7 @@ It was the biggest bag she had ever brought here. It was the biggest bag she own
 
 The drive was empty. The porch light was off. The door was shut, and nobody was coming to open it.
 
-There were four keys on the ring. She had been able to find the brass one by feel since Sunday, and she looked for it anyway, and held it up. He'd be on campus until five at least; Thursdays he saw his supervisor. She was supposed to be there tomorrow. Where she was supposed to be tonight at seven was in Dr. Marsh's class, next to Randi, and she had thought about that at some length over lunch, and what she had thought was that half the room would be gone already, and that Randi took beautiful notes.
+There were four keys on the ring. There was her parents' house, and the car, and her room at Vawter. She had been able to find the brass one by feel since Sunday, and she looked for it anyway, and held it up. He'd be on campus until five at least; Thursdays he saw his supervisor. She was supposed to be there tomorrow. Where she was supposed to be tonight at seven was in Dr. Marsh's class, next to Randi, and she had thought about that at some length over lunch, and what she had thought was that half the room would be gone already, and that Randi took beautiful notes.
 
 She put the key in the lock. It went in with a little rasp. It was so new.
 
@@ -30,13 +30,17 @@ He wasn't sad now. He'd kissed her goodbye on Monday with a coffee in his hand, 
 
 Oh, she thought.
 
-She had known about the heat. She had worked it out last fall, that he turned it up before she came, hours ahead, so it would have time to get into the furniture. She'd thought it was sweet of him. She had thought he took it from warm to warmer. It had never once crossed her mind to wonder what he turned it up from. He sat in here by himself in this with a pencil behind his ear, and then he looked at the clock, and got up.
+She had known about the heat. She had worked it out last fall, that he turned it up before she came, hours ahead, so it would have time to get into the furniture. She'd thought he took it from warm to warmer. It had never once crossed her mind to wonder what he turned it up from.
 
-Every time. He'd never said one word about it.
+He liked it like this. He ran like a stove. She thought of him at the counter with his sleeves shoved up over his forearms, and going around in his bare feet in December, and the covers down around his hips every single night. She had thought that was just how he was. She'd been so happy about the forearms.
 
-Vee stood there in her coat with her throat gone tight. She could see where the dial was, on the wall by the hall. She left it alone. She wanted it to be his house, the way it was when it was only his, with her in it.
+He'd been roasting. He had been roasting for her since last fall, and he'd never said one word about it.
 
-"Hello," she said, to try it.
+She could see where the dial was, on the wall by the hall, and she went over in her coat and looked at it. There was a tick on the plate, in pencil, up past seventy, as neat as the ones he put on cloth. That was her. That was where he turned it to.
+
+It would have been nice of her to leave it. She thought about that for a moment, with her thumb on the dial. But Dr. Marsh said there were two ways to insult a person with a gift, and one of them was not to take it. Vee turned it up to the mark. Down under the floor the furnace considered it, and caught.
+
+"Hello," she said, to the house.
 
 It didn't seem to mind.
 
@@ -124,25 +128,15 @@ It went on rather a long time.
 
 "I couldn't wait. I skipped Marsh. I'll get the notes from Randi."
 
-He set her down. He kept hold of her by the elbows, and then he had hold of her hands. "Vee, you're freezing."
+He set her down. He kept hold of her by the elbows, and looked at her, and laughed, and couldn't seem to think of anything to say.
 
-"I'm not. I had a shower."
+"I did something," said Vee. "Come and see if you like it."
 
-"It's like a barn in here." He was already past her, still in his boots, which he never was; he went to the dial on the wall and turned it, and she heard the furnace think about it, down under the floor, and catch. "Why didn't you turn it up?"
+"What did you do?"
 
-"I liked it."
+"Come and *see*."
 
-"You liked it?"
-
-"I'd never seen it," Vee said.
-
-He turned around with his hand still on the dial. He knew what she meant. She saw him know, and saw the red go from his ears down into his collar.
-
-"Nobody was coming," he said.
-
-"I know." She went over and kissed him, on the mouth, not long. "I did something," she said. "Come and see if you like it."
-
-She took him down the hall by two fingers, and at the bedroom door she got behind him and pushed.
+She took him down the hall by two fingers. He came along a step behind, in his boots, which he never wore past the mat, and he'd gone quiet. He was being good about it. He was wonderful about surprises. At the bedroom door she got behind him and pushed.
 
 He stopped just inside.
 
@@ -150,21 +144,33 @@ He looked at the bed. The lamp was on; she had thought of the lamp. The green to
 
 "If you don't—" she said.
 
-"No," said Pace. "No. Vee." He went over to it. He put his palm flat on the top sheet, and then he turned back the hem and looked at the stitching, because he was who he was, and ran it through his fingers. "You've washed them."
+"No," said Pace. "No. Vee." He hadn't moved. "Where are the white ones?"
 
-"So they'd be ready."
+"In the washer. I put them in on hot, I hope that's right."
 
-"You did this?" he said. "Today?"
+"That's right," he said, and let out his breath. It was so like him, to worry about the laundry.
 
-"Just now. I did the corners three times."
+Then he went over to it. He put his palm flat on the top sheet and moved it, slowly, as he would have on a bolt of something, and stopped. "You've washed them."
 
-"Where are the white ones?"
+"How can you tell?"
 
-"In the washer. I just put them all in on hot, I hope that's right."
+"They come stiff. There's sizing in them." He turned back the hem and ran it between his fingers. "These are good."
 
-He stood there with the green hem in his hand. "That's right," he said. Then he let go of it and came and put both his arms around her, and his chin on top of her wet head, and held her against him, hard. "Thank you," he said.
+"They're for you." She thought about it. "They're for me. But I can't use them, I've got a bunk. They only fit here."
 
-It was a lot of thank-you for some laundry. She shut her eyes and leaned on him, and was so glad she'd come.
+He looked up at her when she said that. Then he looked at the hem again. "They were expensive," he said.
+
+"It's where I'm spending spring break," said Vee.
+
+She'd meant it to sound practical. She listened to it, and felt her face go.
+
+"All of it?" said Pace.
+
+"There'll be meals."
+
+He laughed. He let go of the hem and came and put both his arms around her, and his chin on top of her wet head, and held her against him, hard, and the laugh went out of him a little at a time. "Thank you," he said.
+
+It was a lot of thank-you, for sheets. She shut her eyes and leaned on him, and was so glad she'd come.
 
 ---
 
@@ -278,7 +284,19 @@ There, she thought. She had her nose in his neck. *There.* So that was all right
 
 ---
 
-He made her the eggs. She ate them in bed, in the shirt, on her green sheets, with toast, and he sat against the headboard next to her with a plate of his own, and it had gotten so warm in the house that he had the covers down around his hips.
+He made her the eggs. She ate them in bed, in the shirt, on her green sheets, with toast, and he sat against the headboard next to her with a plate of his own and the covers down around his hips.
+
+"It's warm in here," said Pace, as if somebody had just told him.
+
+"I turned it up."
+
+"When?"
+
+"When I came in. I did it to where you do it." She looked at him. He was shining. "You're *hot*," she said. "You've been hot since October."
+
+"You take your socks off," said Pace.
+
+Vee looked at the end of the bed, where her feet were. They were bare. They were always bare, here. She put one of them on top of one of his, and ate some toast, because she didn't altogether trust her voice.
 
 "Why did she stay over?" he said.
 

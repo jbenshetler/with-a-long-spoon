@@ -233,7 +233,7 @@ so he can take his time without anyone being cold ("his too-warm house"). **For
 himself alone he keeps the house chilly** — not merely ordinary; the warmth is a made
 thing, manufactured for her, ahead of her (origin: the first night she took her top
 off under his roof). **Vee's discovery of this is a planned page beat, placed in
-{{Claim}} (author 2026-12-26):** *(Corrected: she has known since the fall that he pre-heats for her, `believe-me.md:7`; what she learns in {{Claim}} is that cold is how he keeps it for himself, always, and not only when he is unhappy.)* an unannounced visit finds the house cold, and she works out, without his
+{{Claim}} (author 2026-12-26):** *(Corrected: she has known since the fall that he pre-heats for her, `believe-me.md:7`; what she learns in {{Claim}} is that cool is how he likes it. He runs hot; the warm house is a sacrifice he chooses for her, not a lonely man's economy.)* an unannounced visit finds the house cold, and she works out, without his
 ever saying it, that he warms the place for her comfort before she's even there to
 feel it. Deliberately kept **out of {{Not in Your Bed}}** (adoration register, no room
 for analysis — author ruling 2026-07-28); there the warmth appears only as ambience

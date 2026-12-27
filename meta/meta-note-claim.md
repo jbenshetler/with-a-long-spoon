@@ -11,13 +11,13 @@ Vee opens his house with her own key and makes his bed hers, less than a day aft
 ## Beats
 
 1. **The step.** The biggest bag she has ever brought; *her* key in the lock. Terribly excited: grown up, and part of him. The week is agreed (Thu Mar 4 to Mon Mar 15); she is a day early, skipping Marsh, and will get the notes from Randi.
-2. **The cold house.** She already knows he brings the heat up before she comes (`believe-me.md:7`). What she doesn't know is that cold is how he lives: she has found it cold only once, in January ({{Nothing Underneath}}), with the door banging open, and took it for his misery. Now he is happy and just out for the afternoon, and it is cold anyway. She leaves the heat alone.
+2. **The cool house.** She already knows he brings the heat up before she comes (`believe-me.md:7`). What she learns is that cool is how he likes it: he runs hot, and has been too warm every evening since the fall for her sake, by choice, not from sadness and not to save money (she had put January's cold down to his misery). She turns the heat up to his pencil mark: refusing the gift would hand it back (Marsh on gifts). She feels both good and indebted; the sheets are her return.
 3. **The bed.** She lies down in it first, to breathe him in, with her own hair on the pillow. She smells Randi, and is pleased, as she has been since Wednesday: in class, in the elevator, starting the shower. She chose not to change her own sheets and won't admit why; on Wednesday night her head was where Randi's had been. She has every reason to think she brought the scent in.
 4. **The turn.** She notices where she is. She strips the bed and puts on the green sheets, laundered and folded in the dorm: *"She had washed them last night in the basement, by themselves. There'd been room in the machine."*
 5. **She showers,** so it is only her. The worn scrunchies in the corner of her drawer seem a little low: a light touch.
-6. **Pace comes home:** surprised, then happy.
+6. **Pace comes home.** Joy (*"You used your key"*); then alarm, going quiet as she leads him to the bedroom, where the last he knew Randi's scent was in the sheets; Vee thinks he is being good about a surprise. He asks **first** where the white ones are (*"In the washer. On hot."*), and only then can take in the gift: washed (he knows by touch), *"They only fit here,"* expensive, *"It's where I'm spending spring break,"* *"There'll be meals,"* his *"Thank you."*
 7. **The shirt, then the game** (both below), on the green sheets. She puts the shirt on before they have sex, so she brings Randi into their bed, literally between them.
-8. **Afterward:** *"She was having a hard time."* He asks if Randi is all right, and learns what Randi left out. She doesn't mention the crying or Randi's father.
+8. **Afterward:** **he notices the heat only now,** with everything else off his mind. *"You've been hot since October."* *"You take your socks off."* Then *"She was having a hard time."* He asks if Randi is all right, and learns what Randi left out. She doesn't mention the crying or Randi's father.
 9. **The end** (below): one more night left in the shirt.
 
 Recalled from Wednesday: Randi was gone when Cassie's sounds woke Vee; she had slept in, and made her first class with no breakfast. A Cassie moment from that morning is recalled a little later.
