@@ -60,7 +60,14 @@
 ## Postcard and the spring (author 2026-12-27)
 
 - **The idyll.** They have a wonderful week, played as such. Nothing is missing: she wants Randi *anyway*. Supersedes *"It should have been the best week of her life. It was very close."*
-- **The pool** ({{The Deep End}}, absorbed here): the one played scene of the idyll. Pace is tactless about synchronized swimming; she takes him to the campus pool, nearly deserted over break (open for the story's sake), and teaches him. She is the expert, he is hopeless, and it ends in helpless laughter. Playful, never sexual (`water-wings.md:9`). Tuesday at four, her usual pool hour.
+- **The pool** ({{The Deep End}}, absorbed here; beats author 2026-12-27): the one played scene of the idyll, all on Tuesday.
+  1. **Breakfast.** Pace asks the mathematician's question: *What's a sport?* Billiards? Darts? Marbles? He is thorough, not sneering, and it walks him into saying that silly sports like rhythmic gymnastics and synchronized swimming don't belong in the Olympics. He has no idea she did it. She doesn't tell him; she lets it go.
+  2. **Later** she invites him to swim. He knows he can't do laps with her. *"Other stuff. We'll play around."*
+  3. The campus pool, nearly deserted over break (open for the story's sake). *"Watch."* The pointed toe; she lifts herself high out of the water. He knows he's busted and tries to apologize.
+  4. *"Now you,"* she orders, and films it. One try: it is like teaching someone pointe in an hour. He sinks; the lifeguard stands up. She makes him watch himself do one percent of what she can do. Being filmed is part of the penance.
+  5. Powerlifting has judges too, three of them (`may-i-choose.md:101`), and it isn't in the Olympics.
+  6. He apologizes. She kisses him, laughing. Only then: *"I'm not going to show this to anybody."* *"I know."* He had trusted her without its being said.
+  7. She goes up on his shoulders and the lifeguard takes the picture, the last photo on her phone before Randi's.
 - **The froyo,** after, hair still wet, about half a page: the shop from the first date. Vee orders for him and pays. *"There's a system"* (`substitution.md:273`) is hers now: tart on the bottom is very good, but he needs to try strawberry and chocolate swirled. No one remarks on two flavors at once.
 - **Vee's own text sets off the photo.** From the shop she sends Randi the lifeguard's picture (Vee on Pace's shoulders, arms out, **in her green scrunchie**; of Pace only the eyes and forehead) and *he SANK* / *Randi. like a SAFE* / *the lifeguard stood up*. Randi answers quickly and is funny, then nothing until 11:41. Her photo answers theirs; her *you* could be one of them or both. Vee never wonders whether the picture hurt her; the reader does. Replaces the ten-past-seven clock.
 - **Three nights, a pattern** (rooms, then what she imagines). The rooms take more of a decision each time; the images climb from lust to love while she calls it lust. She needs the photo less each night.
