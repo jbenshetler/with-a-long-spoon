@@ -14,10 +14,15 @@ Randi tells Pace the night in {{Known}} as lust. **Every divergence below is des
 | *"There was so much room in them. A hand could go right up."* / *"There wasn't one thing on me to undo."* | True of the sweats. No hand went anywhere |
 | *"I was so good, Pace… I was good all night"* | Panel one: she kissed Vee's cheek and put her arm over her |
 | *"We had drinks. It got late."* | She cried over her father's loans, and said she couldn't go back to the house drunk |
+| *"You'll have such a nice time"* (when he says Vee is staying the week) | Her thighs set against his as she says it. Good manners over the hurt |
 
 **What she leaves out** is also designed: the crying, MIRA, the key, the potato, and Vee's hands in her hair.
 
 **She never says she loves Vee.** *"I—"* and *"I can't—"* are as close as she comes. Panel one says it plainly in her interior; the gap is the point.
+
+## Fact audit (2026-12-26, gpt-5.6-sol)
+
+Facts half, Volumes 1–4: no contradictions. Statements half, **Volume 4 only** (the whole-book run exceeded the model's output limit): no drift; two shifts, both listed above as designed. Randi's lines were not machine-checked against {{Pillows}} or {{Space}}.
 
 ## Left standing
 
