@@ -26,5 +26,5 @@ Facts half, Volumes 1–4: no contradictions. Statements half, **Volume 4 only**
 
 ## Left standing
 
-- **"I'm here"** returns at `in-her-place.md:87` as a dodge. Designed.
+- **"I'm here"** returns in {{Claim}}, to Vee, and at `in-her-place.md:87` as a dodge. Designed.
 - **The drawer** (last lines) repeats `four.md:329`. Designed; nothing is explained.

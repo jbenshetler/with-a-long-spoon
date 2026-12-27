@@ -308,11 +308,11 @@ It wasn't funny. She didn't know when it had stopped being funny.
 
 "Pace," she said.
 
-"Who?" he said, very quietly.
+The hand stopped. "I'm here," he said.
 
 She opened her eyes. There was the ceiling, and the lamp, and there he was, up on his elbow, with his round face gone dark and his eyelashes and the dent in his chin. It was only him. She could have cried, she was so glad to see him.
 
-"You," she said. "Be you."
+"Be you," she said.
 
 He was. He didn't ask her anything. He put his hand on the side of her face, his own hand, wide and rough at the base of the fingers, and he said, "Hey," and she said, "Hey," and got him by the back of the neck and pulled him down on top of her, all of him, as heavy as he was.
 

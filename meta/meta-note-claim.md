@@ -109,10 +109,12 @@ Around the fourth button: eyes shut, someone undoing her very slowly, and she ha
 ```text
 "Pace," she said.
 
-"Who?" he said, very quietly.
+The hand stopped. "I'm here," he said.
 
-She opened her eyes. "You," she said. "Be you."
+She opened her eyes. "Be you," she said.
 ```
+
+*(Author 2026-12-27; replaces "Who?" / "You. Be you.", which read as Pace still playing Randi.)* She is frightened and says his name; he answers, out of the game at once, and asks her nothing. The same words he gave Randi in this bed the night before (`for-you.md:167`): Randi hides, Vee asks for him. Unremarked on the page. The third use, `in-her-place.md:87`, is the dodge.
 
 He is, at once: the two of them, eyes open, her in the open shirt. She thinks she has proved something. The reader saw how far she got first. *(Reread only: three weeks earlier Randi pretended to be Pace to reach Vee.)*
 
