@@ -1,0 +1,84 @@
+# Notes — Claim
+
+*Companion to the planned chapter. Vee POV; present: Vee, Pace. Thu Mar 4, the afternoon and evening, the day after {{For You}}. All rulings author 2026-12-26 unless marked as a suggestion. Where this differs from `meta-note-in-her-place.md` or older chronology text, this wins.*
+
+## What it does
+
+Vee opens his house with her own key and makes his bed hers, less than a day after Randi was in it. It shows how risky a game Pace is playing. She isn't hiding Randi from Pace; she is hiding her from herself, and nothing on the page says so.
+
+**The mirror with {{For You}} (never pointed at):** Randi told him the night in the bunk truthfully as lust, to hide love. Vee tells him the same night truthfully as a game, to hide lust.
+
+## Beats
+
+1. **The step.** The biggest bag she has ever brought; *her* key in the lock. Terribly excited: grown up, and part of him. The week is agreed (Thu Mar 4 to Mon Mar 15); she is a day early, skipping Marsh, and will get the notes from Randi.
+2. **The cold house.** He isn't expecting anyone. She works out that every time she walked into that warmth he had made it for her, hours before, and never said so. A few lines. *(Suggestion: she doesn't turn the heat up.)*
+3. **The bed.** She lies down in it first, to breathe him in, with her own hair on the pillow. She smells Randi, and is pleased, as she has been since Wednesday: in class, in the elevator, starting the shower. She chose not to change her own sheets and won't admit why; on Wednesday night her head was where Randi's had been. She has every reason to think she brought the scent in.
+4. **The turn.** She notices where she is. She strips the bed and puts on the green sheets, laundered and folded in the dorm: *"She had washed them last night in the basement, by themselves. There'd been room in the machine."*
+5. **She showers,** so it is only her. The worn scrunchies in the corner of her drawer seem a little low: a light touch.
+6. **Pace comes home:** surprised, then happy.
+7. **The shirt** (below). Then the game, and the green bed. She sleeps nude with him.
+8. **Afterward:** *"She was having a hard time."* He asks if Randi is all right, and learns what Randi left out. She doesn't mention the crying or Randi's father.
+
+Recalled from Wednesday: Randi was gone when Cassie's sounds woke Vee; she had slept in, and made her first class with no breakfast. A Cassie moment from that morning is recalled a little later.
+
+## The shirt
+
+She brings the flannel, unwashed, for him to recharge. Vee is playful and wicked: she starts innocent, leads him to the question, and wants to watch him squirm. She already knows whose scent it is, and thinks she knows more than he does. He heard it all from Randi last night. Each holds something the other doesn't.
+
+```text
+"I need you on this," said Vee, and gave him the shirt. She'd been working on it since the shower. "The smells got mixed up."
+
+"Mixed up with what?"
+
+"See if you can tell."
+
+He put his face in it. She waited, with her hands in the pockets of his robe, looking helpful.
+
+"That's you," he said.
+
+"Mm-hm."
+
+"And me. Not much of me."
+
+"That's why I need you on it."
+
+He took his time over the rest. "And something with citrus in it."
+
+"That's Randi's perfume."
+
+She let it sit there, and watched his face. He was deciding whether to ask. She counted, and got to four.
+
+"How did Randi's perfume get on it?"
+
+"I was in it."
+
+A line came between his brows. It wasn't an answer, and she let him find that out, and smiled at him.
+
+"She slept over," Vee said. "Tuesday. It's a small bed." She thought about it. "It's a *very* small bed."
+
+There. She saw it reach him, and go all the way down him.
+
+It landed low in her.
+
+"How did you both fit up there?"
+
+"We didn't. That's how she got on it."
+
+He turned the shirt over in his hands. "And this is what you had on," he said. "This."
+
+"I did up the buttons."
+
+"Which ones?"
+
+"Every one." She'd meant it for the funny part, but he didn't laugh. He looked at her, and her face went hot. "Well," she said, "one of us had to behave."
+```
+
+- **"Up there" is his slip.** He could guess a dorm has bunks; only Randi told him Vee has the top. Vee doesn't notice.
+- **She leaves out the sweatpants.**
+- **The buttons** answer Randi's *"No buttons. No zipper."* from the night before. Leave it alone.
+- **"It landed low in her" is its own sentence.** She sees it land in him; she feels something in herself.
+- **The game is a second round** of `not-in-your-bed.md:41–59` (*"Not **that** kind of French"*; *"I'll pretend it was"*). *(Suggestion: "Not **that** kind of sleepover.")*
+
+## Guard
+
+*(Suggestion.)* The game stays a game: she is in control and laughing, and it is Pace she is with when she comes. {{Postcard}} is where Randi takes over and Vee can't stop it (*"it wasn't you"*); don't pre-run it.
