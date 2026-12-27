@@ -236,9 +236,9 @@ There was a swimming pool, at night. There was nobody in it. It was lit from dow
 
 She'd put the flower in her hair. That was the first thing Vee saw, and she smiled; she'd told her to, and she had. The hat was gone, and the sunglasses. Her hair was all down, loose and wet, and there was the orange flower over one ear. She was laughing at something, or she had been a second ago.
 
-And she had on the red.
+And her mouth was red.
 
-It was *the* red. Vee would have known it across a football field; she had stood at that counter for twenty minutes, with her wrist turning colors. *You were supposed to SAVE that,* she thought. She was honestly a little put out. She was supposed to be saving it for the right person, she'd said so, and here she was wearing it to the *pool*. She'd had on the berry this afternoon. So she'd gone upstairs and taken one off and put the other one on. Vee wondered who was down there that was worth it.
+It was *the* red. Vee would have known that lipstick across a football field; she had stood at that counter for twenty minutes, with her wrist turning colors. *You were supposed to SAVE that,* she thought. She was honestly a little put out. She was supposed to be saving it for the right person, she'd said so, and here she was wearing it to the *pool*. She'd had on the berry this afternoon. So she'd gone upstairs and taken one off and put the other one on. Vee wondered who was down there that was worth it.
 
 And then she saw the rest, because it had been there the whole time.
 
