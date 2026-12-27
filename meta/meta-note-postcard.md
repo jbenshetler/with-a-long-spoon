@@ -4,7 +4,7 @@
 
 Randi is away. A photograph arrives in the middle of the night. Vee masturbates to it in the bed she shares with Pace, is interrupted before she finishes, and inside the next hour hands her best friend's naked body to a man — voluntarily, out of love, to correct a hurt that was never there.
 
-> **To be rebuilt (author 2026-12-27).** The approved shape is in `meta-plan-volume-4.md`, *Postcard and the spring*. It supersedes, below: the five stalls and all rationing (cut), the one-night structure (now three), the caption, naming Randi aloud to Pace, and the re-walling as the ending's turn. What stays: the interruption, the dry hand and the wet hand, *"But it wasn't you,"* the turned screen, his pulse, the unsent reply. *"I wanted to be the one doing it"* moves into Vee's own thoughts on the first night. Beats are being walked with the author.
+> **To be rebuilt (author 2026-12-27).** The approved shape is in `meta-plan-volume-4.md`, *Postcard and the spring*. It supersedes, below: the five stalls and all rationing (cut), the one-night structure (now three), the caption, naming Randi aloud to Pace, and the re-walling as the ending's turn. What stays: the interruption, the dry hand and the wet hand, *"But it wasn't you,"* the turned screen, his pulse, the unsent reply. *"I wanted to be the one doing it"* moves into Vee's own thoughts on the second night. Beats are being walked with the author.
 
 ---
 
