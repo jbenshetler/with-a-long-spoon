@@ -34,6 +34,33 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from cold_read_batch import FALL_SCENES, has_valid_review, run_batch, parse_response  # noqa: E402
 
+
+# ---------------------------------------------------------------- spend ledger
+# Every paid call is appended here as well as printed (author 2026-12-26): the printed
+# `cost` lines vanish with the terminal. One JSON line per call, one file per month and
+# per machine, so clones never conflict when they merge. Summed by tools/spend.py.
+SPEND_DIR = Path(__file__).resolve().parent.parent / "audits" / "spend"
+
+
+def record_spend(**row) -> None:
+    import fcntl
+    import json
+    import socket
+    from datetime import datetime, timezone
+    now = datetime.now(timezone.utc)
+    row = {"ts": now.isoformat(timespec="seconds"),
+           "tool": Path(sys.argv[0]).stem if sys.argv and sys.argv[0] else "?", **row}
+    try:
+        SPEND_DIR.mkdir(parents=True, exist_ok=True)
+        host = socket.gethostname().split(".")[0] or "host"
+        path = SPEND_DIR / f"{now:%Y-%m}.{host}.jsonl"
+        with open(path, "a", encoding="utf-8") as f:
+            fcntl.flock(f, fcntl.LOCK_EX)       # parallel lanes append safely
+            f.write(json.dumps(row, ensure_ascii=False) + "\n")
+            fcntl.flock(f, fcntl.LOCK_UN)
+    except OSError as e:                        # a ledger failure must never fail a paid call
+        print(f"  spend ledger: not written ({e})", file=sys.stderr, flush=True)
+
 AGENT_DEF = REPO / ".claude/agents/blind-reader.md"
 PRICING_TOML = Path(__file__).resolve().parent / "cold_read_pricing.toml"
 MODEL_ALIASES = {
@@ -327,6 +354,9 @@ def make_google_agent_fn(*, system_prompt, policy, effort=None, timeout=None,
         print(f"  cost {label} google/{model} in={in_tok} out={out_tok} reasoning={reasoning} "
               f"cached={cached} cache_write=0 usd~={cost if cost is not None else 'unknown'} "
               f"finish={finish}/direct", file=sys.stderr, flush=True)
+        record_spend(label=label, model=f"google/{model}", route="google-direct", input=in_tok,
+                     output=out_tok, reasoning=reasoning, cached=cached, cache_write=0,
+                     usd=cost, usd_estimated=True, finish=finish)
         return {"output": (resp.text or "").strip(), "id": label,
                 "usage": {"input": in_tok, "output": out_tok, "reasoningTokens": reasoning,
                           "cacheRead": cached, "cacheWrite": 0, "cost": cost,
@@ -435,6 +465,9 @@ def make_openrouter_agent_fn(*, system_prompt, api_key, policy,
               f"cached={cached_tok} cache_write={cache_write_tok} "
               f"usd={cost if cost is not None else 'unknown'} "
               f"finish={finish_reason}/{native_finish}", file=sys.stderr, flush=True)
+        record_spend(label=label, model=model, route="openrouter", input=in_tok, output=out_tok,
+                     reasoning=reasoning_tok, cached=cached_tok, cache_write=cache_write_tok,
+                     usd=cost, usd_estimated=False, finish=f"{finish_reason}/{native_finish}")
         return {
             "output": text,
             "id": getattr(response, "id", None) or label,
