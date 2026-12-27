@@ -1,5 +1,4 @@
-Below is a STATEMENTS LEDGER derived from the whole volume, then any recorded
-AUTHOR RULINGS for this chapter, then ONE chapter.
+Below is a STATEMENTS LEDGER derived from the whole volume, then ONE chapter.
 
 Find every place in the chapter where a character's statement shifts: it is
 incompatible with something that character SAID earlier (ledger), or with what
@@ -13,8 +12,6 @@ For each item:
 - **AUDIENCE** — SAME or DIFFERENT listener.
 - **READING** — DESIGNED (audience differs, or the chapter frames it as a
   cover), DRIFT (same audience, no framing), or UNCLEAR. One sentence why.
-- **RULED** — if the AUTHOR RULINGS below already settle this shift, write
-  ALREADY RULED and cite the ruling. Otherwise NEW.
 
 List DRIFT and UNCLEAR items first. Then a separate section:
 
@@ -25,10 +22,6 @@ If nothing shifts, say so plainly and give only the NOTED section.
 ===== STATEMENTS LEDGER =====
 
 {{LEDGER}}
-
-===== AUTHOR RULINGS FOR THIS CHAPTER =====
-
-{{RULINGS}}
 
 ===== THE CHAPTER UNDER AUDIT =====
 

@@ -56,7 +56,6 @@ import volume_scenes  # noqa: E402
 
 AUDIT_ROOT = REPO / "audits" / "fact-audit"
 PROMPTS = AUDIT_ROOT / "prompts"
-META = REPO / "meta"
 
 # Two lanes share this harness. "fact" is the original pass. "statements"
 # (--statements, author ruling 2026-11-15) tracks what characters SAY, to whom,
@@ -92,14 +91,6 @@ def ledger_path(model_id: str, volume: int, lane: str = "fact",
 def report_path(model_id: str, slug: str, lane: str = "fact") -> Path:
     sub = LANES[lane]["report_dir"]
     return (out_dir(model_id) / sub if sub else out_dir(model_id)) / f"{slug}.md"
-
-
-def chapter_rulings(slug: str) -> str:
-    """The chapter's triage doc, so a shift the author already ruled is marked
-    ALREADY RULED instead of resurfacing. Rulings on a statement shift go in
-    the triage doc of the chapter where the shift is reported."""
-    p = META / f"meta-triage-{slug}.md"
-    return p.read_text(encoding="utf-8") if p.exists() else "(none recorded)"
 
 
 def volume_prose(volume: int, through: bool = False) -> str:
@@ -319,7 +310,6 @@ def check_chapter(agent_fn, model: str, model_id: str, slug: str, n: int,
     reply is still kept beside the report for the same reason."""
     prompt = (load_prompt(LANES[lane]["check"])
               .replace("{{LEDGER}}", ledger)
-              .replace("{{RULINGS}}", chapter_rulings(slug))
               .replace("{{CHAPTER}}", chapter_block(slug, n, volume)))
     r = agent_fn(prompt=prompt, model=model, label=f"{lane}-{slug}")
     body = (r.get("output") or "").strip()

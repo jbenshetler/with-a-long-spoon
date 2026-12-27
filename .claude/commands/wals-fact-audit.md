@@ -61,9 +61,10 @@ shows: `tools/fact_audit.py --statements --model gpt-5.6-sol --slugs <slug>`.
 Own ledger (`<model>/statements-vol<N>.md`) and reports
 (`<model>/statements/<slug>.md`); the fact ledger, fact reports and rulings on
 them are never touched. Each shift is reported with both quotes, the AUDIENCE
-(same/different listener) and a READING (DESIGNED / DRIFT / UNCLEAR); the
-chapter's `meta-triage-<slug>.md` is fed in, so a ruled shift comes back
-ALREADY RULED. Per edit, run it on the chapters you
+(same/different listener) and a READING (DESIGNED / DRIFT / UNCLEAR). **Both
+lanes read cold (author ruling 2026-12-26):** the auditor is never shown the
+triage doc, which would tell it what to excuse; settled items are dropped
+afterwards, in review step 1. A lie repeated in a later chapter is raised again. Per edit, run it on the chapters you
 just edited; rule only DRIFT/UNCLEAR items, in that chapter's triage doc.
 
 Restartable: existing reports are skipped unless `--fresh`. The ledger is
