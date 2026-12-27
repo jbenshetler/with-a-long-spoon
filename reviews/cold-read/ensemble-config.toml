@@ -42,7 +42,8 @@ checkpoint_source = "consensus"
 # claude-opus-5-5 (author ruling 2026-11-03): REVISION READS. After a substantive
 # revision, run it on the rewritten chapter(s) (`--models claude-opus-5-5`); its
 # line-level criticism is the panel's best. Routine reads use sonnet.
-available = ["claude-opus-5-5", "gemini-4-argon"]
+# mistral-5-flash on demand 2026-12-26 (author request): cold-read trial, Vol 1.
+available = ["claude-opus-5-5", "gemini-4-argon", "mistral-5-flash"]
 # Enforced by cold_read_grounded.py (author ruling 2026-11-21): a review run on an
 # on-demand reader needs `--on-demand` (pass it only when the author named that model
 # for the run), a retired reader is refused, and any OpenRouter reader needs

@@ -285,6 +285,17 @@ def load_checkpoint(model_id: str, b: int) -> str:
         checkpoint_ensemble.check(name, b)
     stale = checkpoint_staleness(model_id, b)
     if stale and not ALLOW_STALE_CHECKPOINT:
+        # Graded staleness (author ruling 2026-12-20, applied here 2026-12-26 to match
+        # capture_dag): a checkpoint is refused only if a chapter it covers changed by a
+        # revision, an unlabelled edit, or a plant whose payoff is after it. Cosmetic and
+        # local edits and spent plants leave its facts true.
+        import prose_scope
+        ch = prose_scope.changed_since_file(checkpoint_bundle.reader_slugs()[:b], p)
+        if ch and not any(prose_scope.affects_facts(a, b) for a in ch):
+            print(f"  facts ok: {p.relative_to(REPO)} — changes since are cosmetic, local or "
+                  f"spent plants ({prose_scope.summarize(ch)})", file=sys.stderr)
+            stale = None
+    if stale and not ALLOW_STALE_CHECKPOINT:
         raise SystemExit(f"refusing: stale checkpoint. {stale}.\nRemint it, or pass "
                          "--allow-stale-checkpoint only if the author has approved this run.")
     if stale:
