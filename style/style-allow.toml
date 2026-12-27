@@ -1635,6 +1635,20 @@ text = "\"I know,\" Randi said, not modest about it."
 note = "Broken In line-edit pass 2026-08-07: author sign-off. Filter verbs are inside Vee's spoken confession and Randi's reply (speech, not narration); the-way hits are ruled keepers (:7, :55) or literal/idiomatic (:99, :183); a-small keepers ruled (:47 room-as-intimacy, :123 small regal spiral); there-was-were mostly dialogue plus the deliberate 'there was only the feel' in the fitting; warm hits load-bearing or literal temperature (:189 cool over warm); x-not-y at :173 previously accepted in triage."
 
 [[ok]]
+fp   = "d26018b6f9ca"
+rule = "filter-verbs"
+file = "scenes/claim.md"
+text = "She stood with her hand on the lid until she felt it fill."
+note = "author-approved edit 2026-12-27: Vee slows after the washer"
+
+[[ok]]
+fp   = "18eaa1518769"
+rule = "there-was-were"
+file = "scenes/claim.md"
+text = "Then there was nothing she had to do."
+note = "author-approved edit 2026-12-27: Vee slows after the washer"
+
+[[ok]]
 fp   = "4b26962450c4"
 rule = "filter-verbs"
 file = "scenes/clean-plate.md"

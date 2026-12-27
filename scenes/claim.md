@@ -78,9 +78,9 @@ She had the new sheets. That was the thing. That was the whole reason she'd come
 
 She stripped the bed. She did it fast, both pillows, the corners popping off one after another, until it was down to the pad. She bundled the whole white armload against her chest with her chin up out of it and marched it down the hall to the washer and pushed it in, and put in the soap, and she turned the dial past warm, to hot.
 
-Then she unzipped the bag.
+She stood with her hand on the lid until she felt it fill. Then there was nothing she had to do. It wouldn't be five for a long time yet. She went back up the hall in her socks, trailing her fingers along the wall, and looked in at his office, just because she could, and sat down on the bedroom floor and pulled the bag over between her knees and unzipped it.
 
-They were on top. She had found them two weeks ago and gone back twice to look, and they'd cost what a textbook cost, and they were green, a deep dark bottle green, like looking down into something. She had washed them last night in the basement, by themselves. There'd been room in the machine. She'd carried them up hot, and then it had turned out that one person couldn't fold them. She'd been into the fitted one up to the elbows when Cassie put down her book and held out her hands for two of the corners.
+The sheets were on top. She had found them two weeks ago and gone back twice to look, and they'd cost what a textbook cost, and they were green, a deep dark bottle green, like looking down into something. She had washed them last night in the basement, by themselves. There'd been room in the machine. She'd carried them up hot, and then it had turned out that one person couldn't fold them. She'd been into the fitted one up to the elbows when Cassie put down her book and held out her hands for two of the corners.
 
 They'd had to back up almost to the walls to get it flat.
 
