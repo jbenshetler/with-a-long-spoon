@@ -6,7 +6,7 @@
 
 The strange thing about the week was how easy it was.
 
-She had brought out a duffel on Saturday and by Monday it was empty, because there was a drawer, and the drawer took everything she had brought and did not fill. She got up when he got up. She read on the couch with her feet under his leg while he worked at the long table with a pencil behind his ear, and the house made its small noises around them, the furnace coming on and going off, the trees doing whatever trees did out there in the wind. She learned where he kept the good knife. She learned that he made coffee at six whether or not anyone was going to be awake to drink it, and that if she came out at seven it would still be hot, because he had put it in a thermos, because of her.
+She had brought out a duffel on Thursday and by Monday it was empty, because there was a drawer, and the drawer took everything she had brought and did not fill. She got up when he got up. She read on the couch with her feet under his leg while he worked at the long table with a pencil behind his ear, and the house made its small noises around them, the furnace coming on and going off, the trees doing whatever trees did out there in the wind. She learned where he kept the good knife. She learned that he made coffee at six whether or not anyone was going to be awake to drink it, and that if she came out at seven it would still be hot, because he had put it in a thermos, because of her.
 
 It should have been the best week of her life. It was very close.
 

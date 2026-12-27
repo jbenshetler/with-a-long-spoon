@@ -33,7 +33,7 @@ Sheri's hair is **bleached blonde (dark roots, dark underlayer) and permed (but 
 - **Never the forensic examination** — she does not hold it to the light and compare it to Sheri's blonde. Body before mind (`meta-arch-bible.md` global rule). The not-looking is the beat.
 - **Resolve warm.** It waves off into a *fond* thought (*Sheri — they're close; that's sweet*), not a chill. A lingering doubt would shadow the spring and tip suspicion; it must close, quickly, warm.
 - **Single, light instance.** Not a recurring "traces" motif — the density would read as suspicion, and suspicion kills arousal. One hair, once.
-- **Not a scent.** A scent trace would collide with the reveal's scent-swap (Randi wears a different perfume at the threesome so Vee can't place her; flag 17). Keep it a hair or an object, never smell.
+- **Not a scent.** A scent trace would collide with the reveal's scent-swap (Randi wears a different perfume at the threesome so Vee can't place her; flag 17). Keep it a hair or an object, never smell. *Superseded (author 2026-12-26) for {{Claim}}: Vee smells Randi in his bed and thinks she brought her in herself. It supports the scent-swap: Vee would know bitter orange anywhere.*
 
 ## The bookend
 
