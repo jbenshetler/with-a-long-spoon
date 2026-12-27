@@ -1,287 +1,703 @@
 # Postcard
 
-*Vee's POV, at Pace's house, inside spring break. Randi is away; Cassie is home for the week. Title provisional. See `meta/meta-note-postcard.md`.*
+*Vee's POV, at Pace's house and the campus pool, inside spring break: Tuesday, Wednesday, Thursday. Randi is away and appears by text and photograph only. Present: Vee, Pace. See `meta/meta-note-postcard.md`.*
 
 ---
 
-The strange thing about the week was how easy it was.
+It was the best week of her life, and she knew it while it was going on, which hardly ever happens.
 
-She had brought out a duffel on Thursday and by Monday it was empty, because there was a drawer, and the drawer took everything she had brought and did not fill. She got up when he got up. She read on the couch with her feet under his leg while he worked at the long table with a pencil behind his ear, and the house made its small noises around them, the furnace coming on and going off, the trees doing whatever trees did out there in the wind. She learned where he kept the good knife. She learned that he made coffee at six whether or not anyone was going to be awake to drink it, and that if she came out at seven it would still be hot, because he had put it in a thermos, because of her.
+The duffel had been empty since Monday. There was a drawer, and the drawer took everything she'd brought and had room left over. She got up when he got up. She read on the couch with her feet under his leg while he worked with a board on his knee and a pencil behind his ear, and the furnace came on and went off, and every so often he reached down without looking and held on to her ankle. She learned where he kept the good knife. There was no class, and no Cassie, and no radiator, and nobody was going to need the room. When it got dark they noticed it together.
 
-It should have been the best week of her life. It was very close.
+"What's a sport?" said Pace, on Tuesday, over the eggs.
 
-On Tuesday she was standing at the counter with a dish towel when she looked up at the clock and found it was ten past seven, and something in her went sideways and dropped, and it took her a second to locate what it was: that at seven o'clock on a Tuesday she sat down in a warm cluttered room on the second floor of a building on the other side of the county with Randi beside her, and had done since January, and that there was no class this week, and would not be for another one after that.
+"Is this a joke?"
 
-She put the towel down. She checked her phone for no reason and there was nothing on it, and she put it face-down on the counter and went and sat on the arm of Pace's chair and read over his shoulder until he pulled her down into his lap.
+"No, I was wondering." He had his fork in the air. He'd been at his proof since six, and he got like this at breakfast, with his mind still going around after he'd got down off it, like the wheel of a bike. "Billiards. Is billiards a sport?"
 
-The texts came in clumps, at wrong hours. Randi had gone somewhere with a time difference — she had said the name of the island twice and Vee had not retained it, only that the water was the color of a cleaning product and that the man at the desk had called her *madam* — and so Randi's day ran alongside Vee's at a slant, and the phone would be dead all afternoon and then go off four times in a row while Vee was brushing her teeth. *this drink has a FLOWER in it.* *a whole flower Vee. what am I supposed to do with the flower.* Vee wrote back with her mouth full of toothpaste and stood there grinning at the screen with foam on her chin until Pace said her name from the other room.
+"It's on TV."
 
-By Thursday she had stopped setting the phone face-down.
+"Cooking's on TV. Darts?"
 
----
+"Darts is a game."
 
-She woke because of the light.
+"So's football." He ate some egg. He was perfectly happy. "Say you've got to sweat. Then darts is out. But so is archery, and they've had archery in the Olympics on and off for a hundred years."
 
-It came through her eyelids first, that hard little rectangle of it off the nightstand, and her hand went out and found the phone before she was properly anywhere, and she pulled it in under the edge of the quilt and squinted the brightness down and the room came back around her in pieces — the dark shape of the chest of drawers, the window going gray at the bottom where the blind didn't quite meet the sill, Pace asleep on his side with his back to her, the long slow lift of him, out.
+"Marbles," said Vee, to help.
 
-11:41. Which was some other hour entirely where Randi was.
+"Marbles is very *hard*." He gave marbles its due. "I'll tell you where I'd draw it. I think you ought to be able to tell who won without asking anybody. Somebody was faster. It went in, or it didn't. Once you need a row of people at a table to tell you who was prettiest, I don't know what that is, but I wouldn't give it a medal. The one with the ribbons. Rhythmic gymnastics. Or, what is it, synchronized swimming, with the nose clips, and they all smile." He shook his head over it, quite kindly. "It's silly. It's a very wet parade."
 
-The first picture was the view. A rail, and past the rail a swimming pool lit up turquoise from underneath, and past that black water and a sky with nothing in it, and in the near corner of the frame a glass with something pink in it and, yes, a flower, jammed in at the rim, ridiculous.
+Vee buttered her toast, all the way out to the edges.
 
-Vee smiled at it in the dark and felt the smile on her own face and did not do anything about it.
+"Hm," she said.
 
-The second picture came in under the first and moved it up the screen.
+He went back to his eggs.
 
-She was on a lounger. She had the phone up over herself and a little to the side, so the shot ran the length of her at an angle, foreshortened, her feet small and far away at the bottom of it and her shoulder near and wide at the top. She had her sunglasses pushed up into her hair. She was laughing at something, or had been, a beat before — her mouth was still open on it and her chin was tipped back and the light off the pool had got up under her jaw and was doing something moving and blue there. She had nothing on above the waist. Below it she had almost nothing, two triangles and a string, the tan lines running white and startling where the light found them.
+She'd done it for eight years. She had stood in cold water at six in the morning with gelatin in her hair, and she'd had bruises in the shape of other girls' heels, and in her bedroom in Ohio there was a shelf of little gold girls with their arms up. It had just never happened to come up.
 
-Vee looked at it.
+She was lovely to him all day. She brought him his coffee. She asked how the proof was. Around three she came and hung over the back of his chair with her arms around his neck.
 
-Her face went hot before anything else did, before she had got as far as a thought, the heat coming up her throat and into her cheeks in the dark where no one could see it, and she lay very still under the quilt and looked at the picture of her friend.
+"I was going to go for a swim," she said. "Come with me."
 
-The third thing was the words.
+He looked up at her with some alarm. "I can't swim laps with you. I've seen your shoulders. I'd be a hazard."
 
-*wish you were here*
-
-She read it, and read it again, and the second time she read it her hips had already moved, once, small, against the sheet.
-
-She put the phone face-down on her chest.
-
-*Okay,* she told the ceiling. She lay there with her heart going under the phone, and she thought about a great many perfectly reasonable things: that it was eleven forty at night and she had to be up, that she was in a bed with a man in it, that it was a joke, that Randi sent her everything, that this was what Randi was like, that Randi had once sent her a nine-second video of a dog in a raincoat at two in the morning with no message attached.
-
-Then she turned the phone back over.
-
-She did not go straight there. She looked at the pool first, the stupid turquoise of it, and at the flower in the glass, and she went back up to the top of the thread and read *what am I supposed to do with the flower* again like a person doing something innocent. She came down the thread slowly. She had the brightness low and her arm tucked in against her side and the screen angled away from the sleeping shape of him, and she came down the thread the way you come down a stair in the dark in somebody else's house, and then she was looking at it again and this time she did not pretend she was going anywhere else.
-
-The tan lines. That was the thing. Not the rest of it — the rest of it she had half expected, had known was under there in the general way you know what is under a friend's dress — but the white of her where the sun had not been, the hard bright edge of it against the brown, the fact of a boundary. Somebody had drawn a line on Randi with the sun and Vee could see exactly where it was.
-
-Her hand had gone down before she had put it there, already warm, already flat against herself over the fabric.
-
-She was slick. She had been since the second picture, and she had not noticed the arrival of it, only that when her fingers got there it was already done, the fact of her waiting for her.
-
-She thought, clearly, with her hand where it was: *this is my best friend.*
-
-And then she did it anyway, and the *anyway* was most of it. That was the part that got her — not the picture, not the tan lines, but that she had looked at the thing and known exactly what it was and gone ahead. She lay in the dark in the bed she had put her own sheets on, in the house she had a key to, with the man who had made the key asleep a foot away, and touched herself over a photograph of Randi Sloane, and the shame came up under it and lifted it and drove the whole thing along faster.
-
-Somewhere in the middle of it Pace surfaced.
-
-Not the real Pace, the one breathing beside her. The idea of him, arriving in the dark the way a face does — his hands, the specific weight of them — and with him, instantly, like a bell going off in another room, the sentence. *When you do that, thinking of me, tell me.* It came up whole, in his voice, in the dark of the cabin with the fire gone down, and she felt the size of what it would cost to wake him and say it.
-
-Then the picture came back and she went with it, and the bell stopped, because he was not in it.
-
-Nothing was owed. There was nothing to say and no one to say it to. She noticed that, briefly, at the edge — the clean emptiness where the toll should have been, how free the whole thing was, how *fine* — and she did not look at it, because looking at it would have meant standing still, and she did not want to stand still.
-
-She wanted a mouth. That was what she had got to. Not being touched; she was past that. She had Randi's chest in front of her with the blue light moving on it and she wanted her mouth on it, wanted the small dark point of her between her own lips, wanted to be the one leaning down — and she was nearly there, the whole of her gathering up toward it—
-
-Pace moved.
-
-It was nothing. He turned over in his sleep the way anyone turns over, a shift and a sigh and the mattress taking him differently, and her hand stopped as if it had been caught in a door.
-
-She lay there. Her pulse went on without her. The phone had gone dark against her ribs and the room was only the room again, the gray line under the blind, the furnace not running.
-
-"You're awake," he said.
+"Not laps," said Vee. "Other stuff. We'll play around."
 
 ---
 
-"Couldn't sleep." It came out of her easily, in a voice she had not consciously selected, low and unbothered and a little amused at itself. She rolled toward him and got a hand on his chest. "Ugh. Hours. I've been lying here for *hours*." That was not true either. "Glad you're up. You can do something about it."
+There was nobody there. The whole school had gone home, and the pool lay flat and green from end to end under the big lights with not a mark on it. The lifeguard was up in his chair with his chin in his hand. He looked at them as if they'd come to the wrong party.
 
-She felt him smile in the dark more than she saw it.
+Pace came out of the men's side in a pair of navy trunks. He had ironed them.
 
-She did not want to be talked to. She was wound to a pitch that had nowhere to go and there was a perfectly good man in the bed, warm and unhurried and already hard by the time her hand got down to him, and she got over him and got him where she wanted him and sank down and the relief of it went all the way up through her and came out of her as a sound she did not bother to keep quiet.
+"It's very big," he said, "with nobody in it," and it said it back to him off the far wall.
 
-For a while that was all it was. His hands came up under her and took her at the hips and helped, the way they always did, lifting and setting her, doing half the work of it so she could ride longer than her legs would have carried her, and she put her palms flat on his chest and let her head hang and moved on him, and the picture stayed where it was in the back of her head and she let it stay, because it was hers and it was in the dark and it was not hurting anybody.
+She'd put her hair up in the green scrunchie, and she hadn't brought a cap. She took his hand and walked him down the steps, and out along the slope of the floor until the water was at his chest, and stood him there and let go.
 
-She was talking. She had not decided to. That was how it went when she was like this — the words came out on the same current as everything else, half of them nonsense, and he liked it, he had told her he liked it. She was saying something about the week, about Thursday, about how she'd nearly fallen asleep on the couch at four in the afternoon like an old woman.
+"Watch," said Vee.
 
-"Give me your hand," he said.
+She let her feet come up. She lay back on it, all the way out, and it took her, as it always had, and her hands found the old small shape down by her hips. She looked at the ceiling. Then she pointed her toe, and brought up one leg.
 
-She laughed. "What?"
+It went up straight. It went up until it stood out of the water from the hip like something planted there, with the toe aimed at the lights and the water running down it, and it stayed. She counted four. She brought the other up next to it and folded at the waist and went down headfirst after herself without a sound, and it was green, and quiet, and upside down, and she knew exactly where everything was. She turned, once around, slowly, with the air on her ankles. She heard nothing whatever from Pace. She let herself sink until the water closed over her toes.
 
-"Your hand." His own came up and found her wrist in the dark and drew it down off his chest, unhurried. "May I kiss your fingers?"
+Then she got her legs going under her, wide and hard, round and round, the part nobody ever sees, and she came up. She kept on coming. She came up out of that water to the waist and threw both arms over her head, and held it, streaming, and gave him the smile. She gave him all the teeth.
 
-Something in her went over sideways, small and thrilling.
+Four counts. She sank back down to her chin.
 
-And her other hand — the one that had been where it had been, the one that was still, whatever else was true, not dry — closed itself into a fist in the dark against her thigh, and she gave him the left one.
+Pace was standing where she'd put him, with his hands flat on top of the water.
 
-He took it. He brought it up to his mouth and turned it a little in his own hand and kissed the first finger, the pad of it, unhurried, and then the second, and then the third, going along them one by one with his lips and the edge of his teeth, taking his time over each, and it was the most absurdly courtly thing, and she made a small noise and stopped moving on him to feel it.
+"Oh, no," he said.
 
-He got to the last one and kissed the tip of it and held her hand there against his mouth.
-
-She let her breath out.
-
-It had passed. Whatever it had been, it had come up and gone by her in the dark like a car on a country road, and she was still here, still on him, still warm, and the ridiculous little ceremony of it had been only what it was, and she loved him so much in that second that it was almost uncomfortable. She shifted on him and started to move again.
-
-"Now let me kiss your other fingers," he said, against her palm. "So they don't feel left out."
-
-She did not move.
+"Eight years," said Vee. She was only a little out of breath.
 
 "Vee."
 
-He was not asking for anything. His voice was exactly as it had been. His hand came out and found her right forearm where it lay clenched against her own leg, and did not pull; only rested there, warm, waiting, the whole patient weight of him under her and around her and inside her, and there was no version of the next ten seconds where she got out of it, and she knew that, and some part of her had known it since he said *give me your hand.*
+"It's silly, though."
 
-She unclosed her fist.
+"Vee, I had no idea you—"
 
-He brought it up and took the first finger into his mouth, and it was not a kiss this time, and she felt his tongue go slow along the length of it, and she heard the sound he made, low, and the shame came up her body in one clean sheet from her feet to her scalp and she was so wet around him that she could feel it.
+"It's a very wet parade."
 
-"I—"
+"I'm sorry. I was wrong. I was being an idiot, I was completely—"
 
-He did not stop.
+"Now you," said Vee.
 
-"But it wasn't you," she said.
+He stopped.
 
-It came out fast, all in one piece, scrambling, and she heard it land in the dark between them and go on lying there.
+"Now *you*," she said, and swam to the side and got out, and got her phone from inside her rolled towel. She sat down on the edge with her feet in and held it up. "On your back. One leg. Point your toe. I'll count."
 
-Something crossed his face. She was looking right at him and the room had come up enough that she could see the shape of him, and something went over it, there and gone, faster than she could put a hand on.
+He looked at the phone. He looked at her. He could have said no, and it didn't seem to cross his mind. He nodded, like a man who has been read the charge and finds it fair, and he turned around and lay down on the water.
 
-He did not stop. He had the second finger now, and he was taking his time with it, and his other hand had come to rest on her thigh, and she understood — with a warmth that ran right through the middle of her mortification and made a mess of it — that he was not angry. He was not jealous. He was not even surprised. He was working through her hand like a man with nowhere to be.
+He could pick her up over his head and hold her there. He had shoulders like the back of a couch. There wasn't one single part of him that floated.
 
-And she went still.
+He did everything right. He'd been watching her hands, and he had them down by his hips, going like flippers, with his tongue between his teeth. His toes came up. "Point it," said Vee, and he pointed it. Then he lifted the leg. It rose about ten inches into the air, very red and very determined, and as it did, the rest of him went straight down. He didn't splash. He went under looking thoughtful. For a second there was only the foot. Then the foot went, too, still pointed, and some bubbles came up.
 
-Not because he had asked. He had not asked; his hands were doing nothing to hold her. She stopped moving on him and sat there full of him and rigid in the dark because of the four words she had just put in the air and the fact that she could not take them back, and because in the silence after them she was hearing them the way he must have heard them.
+The lifeguard stood up.
 
-*It wasn't you.*
+Pace arose at the wall with his hair in his eyes, holding on to the gutter.
 
-Out of a mouth on top of him. In the middle of the night, in his house, in his bed, on her own sheets, in the middle of a week he had spent making her coffee she wasn't awake for.
+"Was that it?" he said, when he could.
 
-She had told him he had not been in the room.
-
-And there was a hole in the sentence, and she heard exactly what shape it was, and she knew, in the way you know a thing has already happened, what a person lying in the dark would put in a hole like that.
-
-"It's not—" The voice had gone. The easy one, the one she'd been using, was not available anymore; what came out was smaller and younger and stripped of everything. "Pace, it's not a—" She could not finish that either. *A man.* She could not even say the word to deny it; saying it would build the picture.
-
-So she did the only thing there was.
-
-She reached out sideways in the dark and got the phone off her own chest where it had slid, and woke it, and the light came up on both their faces.
-
-"It was this," she said.
-
-And turned it around.
+She couldn't tell him. She'd lain down flat on the tile. She had the phone clutched to her chest and she was making the terrible noise, the shriek one, that she didn't let people hear, and it was going all over that enormous room and coming back to her.
 
 ---
 
-He looked at it.
+She made him watch it. She sat him on the edge beside her with a towel around his neck, dripping, and held the phone where he could see it, and when it was over she played it again.
 
-He did not take it from her; she had it, held up and turned, her arm out straight, her hand not steady. He looked at the screen for a long moment, and she watched his face in the light coming off it, and his face did not do anything at all.
+"That's about one percent," said Vee.
 
-And then he pulsed inside her. Once, hard, the whole length of him, something she felt in the root of herself and had no more warning of than he did.
+"Of what?"
 
-The relief that went through her was enormous.
+"Of what I did."
 
-Because that was all it was. That was a man being shown a photograph of two — of a woman, a topless woman — and reacting the way a man reacts, and she had seen it a hundred times, had *used* it, that easy greedy thing that lit up in them at the mention of two girls doing anything at all. It was the most ordinary thing in the world. It was practically boring. It was, she thought, going warm all over with the ordinariness of it, a relief to be with somebody so *simple* about it.
+"I know," said Pace humbly.
 
-He took his mouth off her hand.
+"How do you win at powerlifting?"
 
-"When did she send it?"
+He looked surprised. "You lift the most."
 
-"Just now." Her voice had come partway back. "Tonight. I mean — a few minutes ago, it's the middle of the day where she—"
+"And who says you lifted it?"
 
-He lifted her.
+He saw it coming. She watched him see it, all the way from the other end of the pool.
 
-It was not rough and it was not fast. His hands, which had been resting, took her weight and drew her up the length of him in one long slow pull until she was off all but the last of him, and held her there, and did not let her down.
+"There are judges," said Pace.
 
-She pushed against his hands. She got nothing. And the sound that came out of her was disappointed and then, a half-second behind it, was not disappointed at all.
+"How many?"
 
-"*Again?*" she said, and heard her own voice go throaty on it.
+"Three."
 
-"What did she say?"
+"We had more than that. What do they look at?"
 
-"She said—" and she stopped, because she had been going to skip it, and she understood, with the whole ache of herself hanging an inch off him, that skipping it was not going to be a thing she was allowed to do. She shut her eyes in the dark. "She said, *wish you were here.*"
+"Whether you went low enough. Whether it was…" He wiped his face with the end of the towel. "Whether it was a good one."
 
-He let her down an inch.
+"Whether it was *pretty*," said Vee. "Is it in the Olympics? Powerlifting?"
 
-And the inch did it. It made her hear the sentence a second time, out loud, in her own voice, in his bed — *wish you were here* — and she understood that she had just said it to him, and what it sounded like, and the heat came up over her face in the dark.
+The water slapped a little in the gutter.
 
-"What were you looking at?"
+"No," said Pace.
 
-"The picture." She said it fast.
+She let him have that one for as long as she could stand to.
 
-Nothing. The hands did not move. The stillness went on and on, and the stillness was worse than any question he could have put to her, because there was nothing in it to argue with, and it turned her around and made her look at the thing she had just smoothed over. *The picture.* As though she had been studying a pool.
+"I was showing off for some toast," he said. He'd turned around to say it to her face. "I said something stupid about a thing you worked at for eight years, and I'd never even seen it. It's a sport. I think it might be the hardest thing I ever saw anybody smile through. I'm sorry, Vee."
 
-"Her chest," she said. "I was looking at her — her breasts. Where the sun hadn't got to her. There's a line."
+He was, too. He had water in his eyelashes. She took hold of the two ends of the towel and pulled him in by it and kissed him, and she was still laughing, so it was mostly teeth.
 
-He gave her three inches for that, slow, and she took them with her whole body and made a sound.
+"I'm not going to show this to anybody," she told him.
 
-"What were you doing?"
+"I know," said Pace.
 
-"You *saw.*"
+He was only drying his ears. He wasn't being nice about it. He'd lain down on the water and let her film him, and it had never once occurred to him to wonder. She looked at the side of his face, and something went over in her chest, gently, like a boat.
 
-Nothing again. And she was made to hear that one too, the pertness of it, the way she had held up the evidence so she would not have to make the words with her mouth, and she thought — with something cold going through the middle of all that heat — *I have done this before.*
+"There's one thing I can do in a pool," he said.
 
-She shoved it down. It went.
+He slid back in. He held his breath and went down, and she felt his hands close around her shins, and then she was going up, dripping, on his shoulders, up under the lights with nothing to hold on to but his hair. He walked out into the deep with her. He walked until she shrieked at him to stop. "You guys want a picture?" called the lifeguard, who'd come down off his chair by then and plainly hadn't had this much to do all week.
 
-"I had my hand—" Her voice cracked in the middle and she started again, smaller. "I had my fingers inside myself. Looking at it." And then, because the stillness stayed, because she could feel exactly which part she had left out: "And I was going to finish. I was nearly there. You moved and I stopped."
-
-He drew her down a long way for that, most of the length of him, and she folded forward over him and took it with her forehead against his collarbone and a sound in her throat she did not recognize.
-
-Then he stopped again, and held her, and asked nothing.
-
-She waited. She did not know what she had done wrong. She had told him the truth; she had told him the specific and humiliating truth, and there had been no reward in it, and she cast back over the last minute looking for the tidy thing, the smoothed thing, the place she had gone around —
-
-"Her," she said. "Randi. I was looking at Randi."
-
-And he let her all the way down onto him, all of it, slow, until she was seated and full and her thighs were flat against him, and she shuddered on him and said his name.
-
-"What did you want?"
-
-And there it was, the last of it, the thing she had been carrying since before she woke him, and she could feel that he was not going to move again until she had put it down.
-
-"I wanted her mouth—" She stopped. That was not it. That was the old one, the January one, the one she had already spent and paid for and walked out of; that was a thing done to her, that was her lying there having it happen, and it was not what she had been doing in the dark ten minutes ago with her hand between her legs and the picture on her chest. "No. I wanted—"
-
-She could not.
-
-He waited. His hands held her exactly where she was, and he was all the way in her, and he did not move at all, and the waiting went on being gentle and went on being total.
-
-"I wanted to be the one doing it," she said.
-
-It came out of her in pieces and once it started it did not stop. "I wanted her — I wanted her *in my mouth.* Her nipple. I wanted to lean down and take it in my mouth and hear the noise she'd make. I wanted to be the one — I wanted to *do* it to her, I wanted her—"
-
-He drove up into her.
-
-It went through the end of the sentence and broke it, and then he was moving under her for the first time all night, long and full and unhurried, and she rode it with her mouth open and no words left anywhere in her, and it built so fast that she was over before she had understood it was coming, folding down onto his chest with her hands fisted in the sheets she had bought him and the whole of it going out of her at once.
-
-He held her hips down and came up into her and finished a moment later with his face turned into her hair.
+It was a wonderful picture. She was on top of the world in it, with her arms straight out and her mouth wide open and her hair coming down out of the green. Under her, exactly level with the water, there was a forehead, and two eyes. They were looking up at her. That was all there was of Pace.
 
 ---
 
-They lay there, and the room went on being a room.
+It was dark by the time they got to the froyo place, and she had wet hair, and it was still the same dusty ivy and the same pink neon buzzing in the window. He got out his wallet.
 
-Her heart came down slowly. She was still on top of him, her cheek on his chest, his hand moving on her back, and the green sheets were wrecked under her knees and the phone had gone dark again somewhere in the bed and there was a patch of gray under the blind that was a little wider than before.
+"I've got it," said Vee.
 
-She wanted to say something. The pressure had gone out of her and the other thing was coming into where it had been, and she reached, without looking at what she was reaching for, for the thing that had worked in January.
+"You don't have to—"
 
-"God," she said, into his chest. "That's — my sex brain, honestly. It's a whole separate organ. I get like this on Thursdays, apparently." She laughed and it came out with a hole in it. "It's a *picture,* Pace. She's my best friend and she's on a beach with a flower in her drink and I was lying here half asleep and—"
+She just looked at him. He put it back.
 
-She stopped.
+He went to stand in front of the little signs, with his hands behind him. "I haven't been here since you," he said.
 
-She could not get the rest of it out, and it took her a second to understand why: because she had said *it wasn't you* out loud in this room, and it was still in here with them, and it did not fit under any of that. You could not put *my sex brain* over the top of it. She had built something in January out of exactly these materials — *I was keyed up, that's all, my body just missed you* — and it had held, it had held beautifully, it had held so well that she had slept the night in his arms inside it. And it would not hold this.
+"There's a system," said Vee.
 
-"Okay," he said. His hand went on moving on her back.
+It made him smile. She'd done his; she'd done it that first day, and it held up. "Tart on the bottom is very good," she said, "I'm not saying it isn't. But you need to try the strawberry and the chocolate. *Swirled*."
 
-She wanted more of that. She wanted him to build the wall himself, out of his own words, and hand it to her finished, and he did not, and it was not unkind; he only lay there under her with his hand going up and down, entirely present, giving her nothing to be afraid of and nothing to hide behind either.
+"Together?"
 
-"I don't want you to think—" she said.
+"There's a handle for it."
 
-"I don't," he said.
+She pulled his before she pulled her own. She did it properly, with her tongue between her teeth, around and around, and when it got to where a person would stop she kept going. She put cherries on it. She put on some of the crumbled things. She handed it to him and started on hers, and made it just the same.
 
-She lay still for a while after that.
+He took it from her in both hands.
 
-And it came up out of the quiet on its own, with nothing pulling at it, with no hands on her and nothing being withheld and no question anywhere in the room: the memory of a night in January, in this bed, on the white sheets, when he had asked her, easy, idle, like a man clearing the last small thing off a table, whether there was anything else she wanted to tell him about Randi. And how it had sorted itself before it reached her mouth. And how she had said *no,* level as a countertop, with her own hand only hours behind her in the dark of her own room and Randi's name in her head while it moved.
+"It's leaning," said Pace.
 
-The same hand. The same name. The same man lying under her waiting to be told.
+"It's supposed to lean."
 
-She did not say it.
+"What's the system?"
 
-She lay on his chest and listened to his heart and did not say it, and she felt the not-saying settle into her somewhere and take up a small permanent amount of room, and she understood that this was different from the last time, because the last time she had not had to decide.
+"That's it. That's the system. You keep going."
 
-His breathing lengthened out under her cheek. She stayed where she was a long while after it did.
+He considered this. He bent down and took a bite out of the side of it, where it looked worst. He was quiet for some time.
+
+"Huh," said Pace.
+
+She knew what that was worth. She was so happy that she had to go and stand by the napkins.
+
+He'd taken it over to the window, to deal with it under a better light. It was getting ahead of him. There was some on his good jacket. He was turning the cup around and around, eating first one side and then the other, like somebody trying to keep a fence up in the wind, and she leaned there with her spoon in her mouth, looking at him, and got out her phone. She sent the video first.
+
+*he SANK*
+
+*Randi. like a SAFE*
+
+*the lifeguard stood UP*
+
+Then she sent the other one, so Randi could see how it came out.
+
+She'd told him she wouldn't show anybody. But showing Randi didn't count. It was only Randi.
+
+It took about a minute.
+
+*I am on the FLOOR*, said Randi. *you DROWNED him.* And then: *vee look at your FACE.* And then a picture.
+
+It was the most Randi thing in the world. She was under an umbrella in a straw hat the size of a bicycle tire, and sunglasses, and some kind of white floating cover-up that had probably cost what the Corolla did, with her berry mouth pushed out at the camera and a coconut in her hand. There was a flower stuck in the coconut, a big orange one. You could just about see that there was sea.
+
+*this drink has a FLOWER in it vee. what am I supposed to do with the flower*
+
+*put it in your hair*, wrote Vee, with her left thumb.
+
+She looked at it again. The white thing had slipped a little on one side. Randi was so pale; she was like the inside of a shell. And there it was already, across the top of her shoulder and down along her collarbone, just warmed, like something that had been held near a lamp.
+
+*you're PINK*
+
+*go put something ON*
+
+She waited, but that was all there was. Randi had probably gone to do as she was told.
+
+"I think I've got it under control," said Pace, from the window. He had chocolate on his chin. She went over and got it off with her thumb, and ate it.
 
 ---
 
-Later — an hour, she didn't know — she slid her arm out and felt around in the bedding until she found the phone.
+They fell into bed at ten, still smelling of the pool. He told her he'd be gone when she woke up; there was a farmers' market, Wednesdays, and he wanted to get there before the good things went. He'd set the coffee up. All she had to do was push the button. "The one on the—" said Pace, and was asleep.
 
-The thread was where she had left it. The pool. The flower. The long foreshortened length of her friend on a lounger with her chin tipped back and her mouth open on a laugh, and the white of her where the sun had not reached, and under it three words with no capital letter at the front.
+She lay there and listened to him, grinning at the ceiling. Then she must have gone, too.
 
-Vee put her thumb on the box at the bottom and the cursor came up, patient, blinking.
+It was the light that woke her. It came through her eyelids, a hard little square off the nightstand, and her hand went out and got it and pulled it in under the edge of the covers, so it wouldn't get in his eyes.
 
-She looked at it for a while.
+11:41. It was Randi.
 
-Then she turned the phone face-down on the nightstand and lay back in the dark with her hand on Pace's chest, and out past the blind the gray went on getting wider, and Tuesday was only days off, and she did not know yet what her face was going to do.
+There was a swimming pool, at night. There was nobody in it. It was lit from down inside itself, bright turquoise, and past it everything was black. And at the edge of the pool, with the light coming up under her, there was Randi.
+
+She'd put the flower in her hair. That was the first thing Vee saw, and she smiled; she'd told her to, and she had. The hat was gone, and the sunglasses. Her hair was all down, loose and wet, and there was the orange flower over one ear. She was laughing at something, or she had been a second ago.
+
+And she had on the red.
+
+It was *the* red. Vee would have known it across a football field; she had stood at that counter for twenty minutes, with her wrist turning colors. *You were supposed to SAVE that,* she thought. She was honestly a little put out. She was supposed to be saving it for the right person, she'd said so, and here she was wearing it to the *pool*. She'd had on the berry this afternoon. So she'd gone upstairs and taken one off and put the other one on. Vee wondered who was down there that was worth it.
+
+And then she saw the rest, because it had been there the whole time.
+
+Randi was just out of the water. It was all over her. It stood on her in drops, on her shoulders and her throat and her arms, and every drop had a crumb of blue light in it. She didn't have anything on. She had something at the bottom of the picture, a string, a bow. She didn't have anything on above that. The pink came down over her collarbones, and stopped. There was an edge. It was as clean as if somebody had ruled it. And then it was just white, and white, and the small dark points of her, tight from the cold.
+
+*thinking of you,* it said, underneath. *wish you were here*
+
+Vee put the phone face down on her chest.
+
+Her face was burning. She looked at the ceiling. She thought about several perfectly reasonable things. It was almost midnight. It was a joke; it was what people put on postcards. Randi sent her everything. Randi didn't have any more idea of clothes than a cat did, and she'd grown up in Switzerland, practically, and it was a different thing there. Down on the other side of the bed Pace breathed in, and breathed out, and Vee's hips moved.
+
+He was sleeping so well. She didn't want to wake him up.
+
+She got out from under his arm an inch at a time and went down the hall in the dark with nothing on, with the phone shut up against her, and went into the bathroom, and closed the door. She turned the lock over quietly, so it wouldn't bother him. She left the light off. The fan came on with the light, and it was loud.
+
+Then she turned the phone over, just to look at it.
+
+It lit the whole room. It was only a phone, but it was so blue, and it came up under her, under her chin and her breasts, and there was somebody in the mirror. She was tall and bare and her mouth was open. Vee turned her back on her. Then the counter was behind her, cold, and she turned around again, and put the phone down beside the tap, and leaned over it on one hand. She looked at the drops. There was one on the pink, up by the bone. There was another one farther down that had got over the edge and was out on the white all by itself. It was just about to go. She thought, it's just about to go, and she followed where it would, and when she got there her other hand was between her legs.
+
+She was slick. She'd been like that since the bed. She had walked down the hall like that.
+
+*This is my best friend,* thought Vee.
+
+It ought to have stopped her. She stood there and gave it a chance. This was the person who'd let her cry all over the good pillows in January. She was going to sit next to her on Tuesday. And it went through her, how bad it was, it went all the way down, hot, and got in with the rest of it, and there wasn't any difference between them, and her fingers had already started again.
+
+She shut her eyes. It didn't go away. It got better. It was all there, the blue and the black and the water running down, and then the red mouth moved.
+
+*Wish you were here,* said Randi.
+
+It was her real voice, the low one, the one that took its time. She said it as if Vee had walked in on her. She put up a hand and wiped the water off her eyes, and laughed, and the laugh went into the water, and she went after it, down, and Vee felt hands on her thighs.
+
+And with that there came another voice, from the dark of another room, with a fire going. *When you do that, thinking of me, tell me.*
+
+Everything in her stopped to listen for him. But he wasn't in it. He wasn't anywhere in it. If it had been him, she could have told him. She'd have hated it, she'd have gone scarlet, but there was a thing you did, and you did it, and then it was all right. There wasn't anything you did about this.
+
+She set her feet farther apart on his mat.
+
+Randi came up. She came up out of the dark between Vee's knees with her face streaming and that flower still in her hair, and the red all gone at the edges, and she was laughing. She looked so happy. She'd got her breath, and she looked up the whole length of Vee and found her face, and kept hold of it, and put her mouth back where it had been.
+
+Vee got her teeth shut on it. She had one hand flat on the counter, and the edge of it was cutting into her, and her knees went, and she held on, and held on, and it came up through her in long hard pulls with no noise at all but her breath whistling in her nose. She was looking right at her. She went on looking at her until it was over.
+
+And it was over. It went out of her all at once, like water out of a sink.
+
+There was a bathroom. It was cold. The phone had gone dark by itself. She could make out the two bars of soap, up on their edges in the shower, side by side.
+
+She turned on the cold tap and held her wrists under it. That was what she did; she'd done it in a lot of different places. She always had something to tell herself by then. It had been about Pace, really, or it had been the wine. She stood there with the water running and waited for it to come. It had been the nicest day she'd ever had. He'd lain down and *drowned* for her. He was thirty feet away on the green sheets, with his arm over the place where she was supposed to be.
+
+*Never again,* she told the girl in the mirror. She could only see the edge of her. *That's it. I mean it. Never again.*
+
+She did mean it. She washed her hands twice.
+
+Then she thought that she ought to answer. It would look strange if she didn't. She found the place, and put in, *you were supposed to save that.* It had been so funny, an hour ago. She looked at it for a while, and she took it out again, a letter at a time.
+
+He didn't wake up. When she lifted the covers he lifted his arm, in his sleep, and she got in under it. He was so warm. She got hold of his hand and pulled the whole arm around her, tight, and then tighter, and shoved herself back against him until there was nowhere farther to go. He made a contented sort of sound and put his face in her hair.
+
+She held on to him as hard as she could.
+
+---
+
+She pushed the button, and it worked.
+
+She stood in his kitchen in his robe, with the sun coming in, and the coffee ran down into the pot and smelled wonderful, and for about as long as that took she was entirely happy.
+
+Then she remembered.
+
+She hadn't answered. That was all it was. It was rude; you couldn't leave a person hanging like that, on vacation. She took her cup back to bed, and sat up against the pillows, and opened it, to answer.
+
+It was a funny thing. It was smaller than she'd thought. It was just a picture. It didn't move. The drop was still sitting there, out on the white, and hadn't gone anywhere, and Randi was laughing at whatever it was. Vee turned it off. She put it on the nightstand and lay back with her coffee going cold on her stomach, and shut her eyes to think what to say.
+
+*There* she was. She'd got up. She was standing at the end of the pool chair with the water coming off her elbows, wringing out her hair in both hands. She let go of it. She looked around for somebody, and saw who it was, and started to walk.
+
+A truck door slammed. It was nine o'clock. Vee hadn't written a thing.
+
+He came in with the cold all over him and a paper sack in each arm. It had been pretty thin, he said. It was March. It was mostly turnips, and a man with some honey. But somebody had a hothouse, and he had got the last box. He wouldn't let her get up. She heard the good knife going on the board, and then he came down the hall with a plate. There was an apple on it, cut so fine that you could see the blue of the china through it, and he'd laid strawberries all around that, sliced, one leaning on the next, in a ring, like something in a church window.
+
+"They're not much," said Pace. "It's early for them."
+
+He held one out to her. She ate it off his fingers. It wasn't very sweet, and it was cold from the truck, and her eyes filled up.
+
+"That good?" he said, delighted.
+
+"Get in here," said Vee.
+
+"I've got my boots on."
+
+"I don't *care*," she said, and got him by the belt.
+
+He did take off his boots. It took a while, because she wouldn't let go of him, and he fell over against the chest of drawers and said a word she'd never heard him use. She'd got the giggles. She had them the whole time; she had them with her legs around him and her hands up the back of his shirt, and he'd start to be serious, and she would feel it coming up again, and then he had it, too. She hadn't known that you could. She came laughing. It surprised them both so much that they had to stop and look at each other. There was a strawberry under her shoulder blade. He found it with his mouth.
+
+---
+
+Then he had his shower.
+
+She could hear it through the wall. She lay in the wreckage with her knees up, sticky, pleased with everything. It did cross her mind that Randi might have written again.
+
+She hadn't.
+
+Vee put the phone down. She'd only wanted to know. She listened to the water. It ran, and it ran down, and it was in the room. There were wet footprints coming across his floor from the door to the bed, small ones. Randi stood there dripping on the rug with the flower over her ear. She was looking at the plate. *Oh, he's good,* said Randi. She picked up a slice of strawberry, and tipped her head back, and that red mouth opened.
+
+The water stopped. The pipe knocked once in the wall.
+
+"Do you want to go for a walk?" called Pace.
+
+"*Yes*," said Vee.
+
+It was one of those days that March gives you by mistake. There was a path of sorts, out past the woodpile, that went down through the trees to the creek. He held the branches for her. The ground was all mud and light. He showed her where the owl lived, or at any rate where the owl threw things. He told her what the trees were, and she got them wrong when he tested her, and he was very decent about it. She had on his second-best coat.
+
+He put his hand out and stopped her.
+
+She didn't see it. Then she did. It was on the far bank, down where the roots were, wet through, about the size of a loaf of bread. It had a twig. It was holding the twig in both hands and turning it around and around, with great attention, like Pace with his cup.
+
+"It's a baby," Vee breathed.
+
+"I think it's probably last year's," said Pace, right in her ear. "They have them in the spring. It would be nearly—"
+
+"It's a *baby*."
+
+He thought about it.
+
+"It's a baby," he agreed.
+
+They watched it for half an hour. They stood in the mud with her back against his front, inside his coat, with his chin on her head, and neither of them said one more word. When it had finished with that twig it went and got another. At last it slid down into the water, and they saw the little brown head go off upstream, pushing a V in front of it, very busy, all by itself.
+
+"Well," said Pace. He sounded quite moved.
+
+She held his hand the whole way up the hill. They'd come out by the woodpile before it struck her that she hadn't thought about Randi in more than an hour. She'd forgotten all about her. She was so pleased; and then, of course, she was thinking about her.
+
+---
+
+He made a chicken. It had to have forty minutes, and he put the radio on, and they danced while it had them, in their socks, around the table and out into the hall and back again. He kept one eye on the stove. Every time they came around that side he'd lean out and look, without losing the step, and she started leaning with him, and it turned into part of the dance. They opened the wine. He burned the beans, and he was so shocked that she had to hold on to the counter. She told him about the girl on her team who'd lost her suit in front of the whole state of Ohio and finished the routine. He told her about the time he had locked himself out of his own house in a towel. They got candle wax on the table. She couldn't remember ever having laughed so much with her mouth full.
+
+"What did Randi say?" said Pace. "About the picture."
+
+He'd got up to give her the last of the potatoes.
+
+"She said I'd drowned you," said Vee.
+
+The spoon stopped. "You showed her the video."
+
+"Randi doesn't count."
+
+He put down the dish. He looked at her, and she looked straight back at him, with her chin up, and then his whole face went, and he laughed until he had to sit. "No," said Pace, wiping his eyes. "I suppose she doesn't."
+
+She'd owned right up to it. She felt very honest. She was reaching for her glass when it moved, there, just beyond the candle, red, and wet, and in no hurry. *Wish you were here.*
+
+"What?" said Pace.
+
+"Nothing," she said. "I'm just happy."
+
+It was perfectly true.
+
+He took a long time over her that night. He didn't seem to want anything else in the world. The lamp was on, and she watched his face. She kept her hands on it; she'd learned it by heart, the round cheeks and the dent, and she held on to it and looked, and he moved in her so slowly that she could feel every inch of him going and every inch of him coming back, and she thought, *you, you, you.* It was him when she came. It was only him. She'd have sworn to that anywhere.
+
+And then he turned the lamp out, and lay on his back beside her, and found her hand. He was wide awake. He was just lying there being happy. She could tell; she could practically hear it. His thumb went back and forth over her knuckles. An owl said something, down by the creek.
+
+It was quiet.
+
+The phone was on the other side of the room, on top of the chest of drawers. She'd put it there on purpose. It didn't make any difference. The mattress went down a little on her side. There was a smell of wet hair and bitter orange. She didn't have any reason this time. She hadn't even been thinking about anything. She lay with her hand in Pace's hand and looked at the dark, and somebody leaned down over her, dripping, and waited to see what she would do. Vee could feel her breath on her mouth.
+
+Pace's thumb slowed down. It stopped, and then it remembered, and went on.
+
+*Go to sleep,* Vee thought.
+
+She heard herself think it. It went through her like ice. She lay there holding his hand, and counted his breaths, and waited for him to drop off.
+
+---
+
+The porch was as far as you could get from the bed and still be in his house.
+
+It was cold out there. The heat was off for the night, and there was glass on three sides, with the yard in it, and the black line of the ridge. She'd come the whole way in the dark with her hand on the wall. She had gone past the bathroom. She'd stopped, and looked at that door, and she had promised that door, and so she had kept on walking.
+
+She got down on the couch and pulled his quilt off the back of it and over her head. It smelled of him so much that she had to shut her eyes. She hadn't brought the phone. She didn't need it.
+
+She was right there. She was kneeling up over her with a knee on either side, and the water was dripping off the ends of her hair, onto Vee's throat, onto her chest. She wasn't laughing now. She only looked at her. She wasn't going to do one thing about it. She'd come as far as she was going to come.
+
+So it was Vee who sat up. Nobody made her. She put her hands around that little cold wet back and pulled her in, and she opened her mouth and took her nipple into it.
+
+It was hard, and cold from the water, and then it was warm. It was such a small thing to have in your mouth. She could feel it change. She heard the noise that Randi made, and it was she who'd made her make it; she put her tongue there, and did it again, and heard it again, and there was a hand in her hair, holding her there, and she thought, *I'm doing this. It's me. I'm the one who's doing it,* and she'd hardly touched herself, she'd only just got her hand there, and it was already happening, with her face pushed into the arm of his couch and her mouth open on his quilt.
+
+Afterward she lay there in a ball with her heart banging. The glass had gone white where she'd breathed on it. Her feet were like stone.
+
+What kind of a person got up out of that bed?
+
+---
+
+On Thursday, over lunch, she asked him what it was about.
+
+"Your proof," said Vee. "Really. Pretend I'm stupid."
+
+"You're not stupid," said Pace. But he'd put down his sandwich. He was already looking around the table for something to do it with.
+
+He used the salt, and the pepper, and a lemon. The salt was one kind of space, and the lemon was another kind, and what everybody wanted to know was whether you could get from the one to the other without tearing anything. He moved them around. He was so happy. He'd got pink in the ears. He was leaning across the table to her, showing her with his big careful hands how you'd have to go about it, and she had her chin on her fist, and she was looking right at him. She was looking right at his mouth. It was moving, and it was the wrong mouth. It didn't have any red on it. It didn't have anything on it at all. It was pale, and a bit uneven, over on the left, and it wasn't saying anything to her. It was asleep.
+
+"Does that make sense?" said Pace.
+
+"Yes," said Vee.
+
+He had the lemon in his hand. He looked at it, and at her, and he set it down next to the salt.
+
+"I'm boring you," he said, "aren't I?"
+
+"*No!*"
+
+It was a good deal too loud for a lemon.
+
+"It's all right. It bores most people. And you've had nothing but me since last Thursday." He was smiling at her, a little ruefully. "It's a lot of one person."
+
+"You're not boring me. You could never. I *asked* you." She'd got up. She went around the table and climbed into his lap, on top of everything, and took his face between her hands. She thought that if she held on to it hard enough it would stay there. "Tell me again," she said. "Start from the salt."
+
+He started from the salt. She listened to every word he said, that time, as if somebody was going to come around afterward and test her on it. You couldn't get there without tearing something. That was what he'd found out. That was the whole proof.
+
+She was drying a plate, later on, when it came. He'd gone out to see to the truck. There was nobody in the kitchen but her. It was one of the blue plates; it might have been the strawberry one. She'd been going around and around it with the cloth for a long time, and she had her hips against the edge of the sink, and it was not an accident that she did, and she heard it, quite distinctly, in her mother's voice.
+
+*Base.*
+
+It wasn't *floozie.* Her mother said *floozie* about girls on television. Her mother had only ever said this one a couple of times, and she'd put her hand up to her collarbone when she said it, and lowered her voice.
+
+Vee set the plate in the rack. It was so clean that it squeaked.
+
+They made dinner. They made it together, bumping hips, and he let her do the garlic. She talked all through it. She told him the plot of an entire movie. When there was a hole in the conversation she got up and put something into it, and when they'd washed up she put music on, and when that stopped she took him by the front of his shirt, and walked backward down the hall, and pulled him down on top of her. She wanted him so much. She did, she wanted him there, and there, all of him, she wanted him to fill her up until there wasn't a corner left over for anybody. And he did. There was nothing in the world the matter with it. He was everything a person could want. She held on to him with her arms and her legs, and came, and he said her name, and she thought, *there, now. That's enough. That's enough for anybody.*
+
+It was. That was the horrible part. It was enough, and it didn't make any difference.
+
+---
+
+She did try to go to sleep.
+
+She lay on her back. He was next to her, on his side, with his face toward her, breathing. She'd gone through the state capitals. The furnace had shut off. There was a gray line along the bottom of the blind where there was some moon.
+
+She wasn't going to get up. She'd promised that about the porch, too. So she stayed where she was.
+
+There wasn't any pool. She noticed that. There wasn't any water, or any flower. It was only dark, and a window open two inches, and pipes. She was in her own bunk. She was on the edge of it, on her back, with every button done up to the chin, being so good. And beside her in the dark Randi had got up on her elbow.
+
+She didn't have a thing on, and she didn't have a thing on her face. She had the freckles, and the dent on her cheek from the pillow. Her hair was in her eyes. She didn't look like anybody. She looked like herself. She wasn't posing for it; there was nobody to pose for. She undid the button at Vee's throat, and then the next one, as if they were just something that was in the way. She did them all. She opened the shirt, and she didn't stop to look, she just got in. She got right inside it with her. She pulled the flannel around behind her, around the both of them, and lay down, and she was warm. She was warm the whole way down. She was so small, and there was so much of her, her breasts and her stomach and her cold feet, and the whole length of her fitted. And she put her mouth on Vee's, bare, that soft crooked mouth, and kissed her.
+
+She didn't draw back. She always drew back. Vee waited for it, and it didn't come. She was just kissing her. She wasn't teaching her anything, it wasn't goodbye, it wasn't for anyone across a room. It went on, and it went on, and Vee's hand was between her legs, hardly moving, it hardly had to, and she kissed her, and she kissed her, and it was so quiet, and nobody was ever going to stop—
+
+Pace turned over.
+
+It was more that he fell. He came down against her, all along her side, heavy and hot and three-quarters asleep, and got an arm across her, and shoved his face into her neck. "Mm," he said. "Hi."
+
+Vee lay with her eyes wide open.
+
+Her hand was still there. It was the right one, and it was on his side. He was lying on the arm. He had it pinned from the shoulder to the wrist between the two of them, and she couldn't move it a quarter of an inch without his knowing exactly where it had been.
+
+"You're awake," he said into her neck.
+
+"Couldn't sleep," said Vee.
+
+It came out in a sort of croak. She reached over with her other hand, quickly, and put it in his hair. That was all right. That was a natural thing to do. She rubbed his head. She did behind his ear, and he liked that; and she couldn't very well just stop there, so she went on and did his forehead. She did both his eyebrows. She walked two fingers down his nose. She could feel her own pulse going, down there, against the heel of the hand that wasn't doing anything. She did his cheeks, and the dent. She drew a little circle in the dent. She had never been so interested in a person's chin.
+
+He'd started to laugh.
+
+"What are you *doing*?" said Pace.
+
+"Nothing. I like your face."
+
+"I like yours." He was coming awake. She could feel him doing it, all down her leg. He caught the hand as it went by for another turn at the eyebrows. "May I kiss them?"
+
+"What?"
+
+"These," said Pace, and kissed the first one.
+
+He did them all. He went along them in order, the tips and then the insides, taking his time, being silly about it, and giving each one a look before he did it. He did the thumb. He turned it over and kissed the palm and folded her fingers shut on it to keep. It was so sweet, and she lay there as stiff as a plank.
+
+"There's another one somewhere," he said. "It's going to feel left out."
+
+"No," said Vee. "It's fine. It's asleep."
+
+"I'll wake it up."
+
+He'd lifted himself off it. He put his hand down between them and found her elbow, and went along from there. And she could have made a fist. She could have said something, she could have had a cramp. She thought of all of it afterward. He got her by the wrist and brought it up, out into the dark between their faces, and there wasn't anything to be done, and he put the first two fingers into his mouth.
+
+He went still.
+
+Then he made a sound, low, down in his chest, and she felt it go right up her arm. He didn't ask. He pulled them in deeper, and she felt his tongue go around them and down between, slowly, to get it all. He was hard against her hip. He took them out and did the next one.
+
+"You could have woken me," Pace said against her hand. She could hear that he was smiling.
+
+He thought it was him. Well, of course he did. Why wouldn't he? He was so happy about it.
+
+"It wasn't you," said Vee.
+
+---
+
+It just lay there in the dark.
+
+"Okay," said Pace. He kissed the knuckle.
+
+She'd heard it by then. She'd heard it as he must have heard it.
+
+"It's not another guy," she said.
+
+He didn't say anything.
+
+"There's no *guy*, Pace. I swear. There isn't anybody."
+
+"Okay," he said again. It took him a little bit longer.
+
+She heard the little bit longer. She thought of the lemon.
+
+"And it's not *you*. It's not that you're… you're not boring me. This is the best week I've ever had in my whole life." It was true, and it sounded awful. "It isn't you," she told him. "It isn't you *at all*."
+
+He had laid her hand down flat on his chest, and he'd put his own on top of it. She could feel him thinking.
+
+"You don't have to tell me," said Pace.
+
+He meant it. He would leave it right there, if she wanted him to. He'd go back to sleep. She lay and looked at where his face was, and it came to her that she couldn't stand to have him wonder, not for one night, and it came to her right behind that that she couldn't stand to be by herself with it for one more minute, and that that one wasn't for him. He'd been so good, before. It was in this bed. She'd told him the worst thing she had, and he had pushed the hair back off her face. *It's all right,* he'd said. *I don't mind.*
+
+*There isn't anybody.* She'd said that. She'd said, I swear.
+
+"That's not entirely true," said Vee.
+
+She had to climb over him for the phone. It was on the chest of drawers, and the floor was freezing. She got back in, and sat up, and held it in both hands until it came on. It was still open to that. She hadn't looked at it since yesterday morning. There she was, with her lipstick on. It wasn't even who it had been. It hadn't been anything like that. But it was all she had to show him.
+
+"It was this," she said, and turned it around.
+
+The light came up on his face. He'd got up on his elbow. She couldn't look at him, and she watched him the whole time.
+
+He looked at it. He took a good look. She'd still got her knee against him, under the covers, and she felt him jump.
+
+She nearly laughed. She was so relieved; it was so *ordinary*. It was a naked girl, and he was a boy. His hand had come around her hip and drawn her in against him, and he wasn't sorry about it in the least.
+
+"She's beautiful," said Pace, in the plain voice that he had for things that were so.
+
+"I know," said Vee miserably.
+
+His thumb was going back and forth, on her hip. He was still looking. He'd got down to the bottom, where the words were.
+
+The thumb stopped.
+
+"That's Randi," he said.
+
+"It's Randi. But it's not *Randi*. I mean she just sent it, it's a joke, she's like that, she'd send it to anybody." That was the telling, wasn't it? She had thought that would be the telling. She'd thought that once he had seen it she could lie down. It was still in there. It hadn't moved an inch. "It isn't *about* her. It could be anyone, it could be a, a magazine, it's…" She could hear herself going, and she couldn't find the brake. "It's women. I think it's just women, Pace. It's my stupid sex brain. It doesn't even care who it is. It's just this low, *base*…"
+
+And there it was, out of her own mouth. She put her hand up to her collarbone.
+
+"Vee," he said.
+
+"I have to tell you. I *have* to, I can't… you made me *dinner*."
+
+He waited.
+
+"You cut up strawberries. You cut them so you could *see* through them. And I was lying right there, on Tuesday, I got up out of this bed, and I went and stood in your bathroom, and I told myself that was it, and then last night you were *asleep*, you were holding my *hand*, I was waiting for you to go to sleep so I could… I went out on the porch. In the cold. I got under your quilt." She couldn't get a breath to go to the bottom. She was shaking; the phone was shaking, all over his chest. "And I can't *stop*. I was drying a plate. I was just drying a *plate*. You were telling me about the lemon, and you were so nice, and I wasn't even… what kind of person does that? You were right *there*. There's something wrong with me."
+
+"There isn't," said Pace.
+
+"There *is*."
+
+"No," he said. "There isn't." He took the phone away from her and laid it on the blanket. He wasn't looking at it any more. He wasn't thinking about it, either; that was all gone off him. He got both his arms around her and brought her down, and she went, all elbows, and he pulled the covers up over her back. "There's nothing the matter with you."
+
+"I said I wasn't gay."
+
+"You did say that."
+
+"I said it like *that*."
+
+"You were scared," said Pace. "Okay? It's okay."
+
+And she lay there and waited for the rest of it, the part where it cost something, and it didn't come. He had his hand spread out between her shoulder blades. He wasn't in any hurry for her to stop. She cried all over him. She cried until she got the hiccups. He smelled of garlic, and himself. She'd told him, and the roof was still on.
+
+She had told him nearly all of it.
+
+---
+
+The phone had stayed on. It lay there on the blanket, making a little blue tent.
+
+"Tell her," said Pace.
+
+She didn't ask him who.
+
+"I can't."
+
+"Vee. I think that you could—"
+
+"I *can't*, she isn't like that. You don't know her. She'd be so nice about it." It was the worst thing she could think of. She wiped her nose on the back of her wrist. "She likes *men*. She's always had about a hundred of them. And I know what she wants, too, because I've been hearing about it all year. She tells me. She just wants somebody who makes her laugh. That's all it is, she isn't even picky, she had this poor soccer player, and he was gorgeous, and he couldn't make her laugh. She wants somebody who'll look at her and see who she really *is*. And they never do! They're all such idiots. And I gave her that lipstick, Pace. That's mine, that I got her. She said she was going to save it for the right person. And look at her. She's got it *on*."
+
+He was looking.
+
+"So she's met him," said Vee. "She's down there right now with some guy who's funny." Her voice cracked down the middle. "And I'm really, really happy for her."
+
+He'd gone so still that she lifted her head up to see. He had an odd look on his face. He looked like someone who has come down in the night for a glass of water, and there's a person standing in his kitchen.
+
+"There might not be that many guys," said Pace.
+
+"You've met her about five times."
+
+He opened his mouth. She saw him do it. She could see that there was something in there, right behind his teeth, and she waited, to be polite.
+
+"What?" she said.
+
+He shut it again. A dark red had come up his neck.
+
+"Nothing," said Pace. "Okay."
+
+He picked up the phone and turned it over on its face, and it was dark.
+
+---
+
+She could hear his heart. It was going a lot faster than you'd have thought.
+
+She felt so peculiar. She felt scraped out and light, as you do when you've been sick and it's over. *Women.* She'd said that. She had said it right out loud, in a house, to a man, and here they both were. She tried it again, only in her head. It was like putting your foot out over the edge of the high board. Everything in her swooped.
+
+"You really don't mind?" said Vee.
+
+"No."
+
+"You're not just saying it?"
+
+"I don't mind," said Pace. "I never did." He said it to the top of her head, and it was a little rough, and she believed him.
+
+She got up on her elbow. She couldn't see much, just the shape of him, and some shine where his eyes were. She was scared to death. She was all lit up; she could feel it in her hands. She'd never in her life wanted to be so close to anyone. She put her mouth down on his, and she kissed him.
+
+And she didn't stop.
+
+He'd started to say something, and she kissed that, too. His arms came around her. She got herself up against him, front to front, her whole length down his whole length, her breasts and her stomach and her cold feet, and he hauled the covers up over the both of them like a tent, and it was dark in there, and it was warm the whole way down. She got her knee over his hip. She didn't have to take her mouth away to do it. He was right there, and she tilted, and he came into her, slowly, all the way, and neither of them went anywhere after that. They hardly moved. They lay there on their sides, wrapped around each other as tight as they could get, and rocked, and kissed.
+
+She'd kept her eyes open last week. She had hung on to his face like a railing. She could feel them wanting to close, now, and she let them.
+
+And there she was. Of course she was. She'd been waiting. She was bare-faced and warm, with her hair in her eyes, and she got in under the covers with them, as if there had always been room.
+
+*Oh,* thought Vee.
+
+It ought to have been one or the other. It had always been one or the other; she had run back and forth between them until she was worn out. She lay quite still inside it, with her heart going like mad. Nobody was taking anybody's place. It was his mouth, she knew his mouth, she knew the scratch of his chin, and it was his big back under her hands, and the good thick weight of him moving in her. And it was that soft breath on her cheek. It was all just going on at once. She was so frightened. She'd never been so happy. She kissed him, and kissed him, and it went on, and nobody drew back, and nobody turned over, and this time nothing on earth was going to stop it. When it came it wasn't even like coming. It was like being let in somewhere. It opened, and it kept on opening, and she cried out right into his mouth, and he held her, and she heard him groan and felt him go, deep, a long way up inside her, with his mouth still on hers.
+
+They stayed like that. She didn't know how long. They'd run out of air, and they kept it up anyway, a bit at a time.
+
+After a while he rolled onto his back and brought her with him. He put her head down on his chest, where it went. He got his hand into her hair, right in, down against the scalp, and spread it out, and held her there.
+
+She was crying again, a little. It wasn't anything. It was only running out.
+
+"I'm here," said Pace. "Right here."
+
+He said it as if somebody had asked him. She pushed her face into him. She had never felt so safe in her life.
+
+---
+
+He slept. It took him a long time to get there, longer than it ever did. But then he was off, with his hand still in her hair.
+
+Vee didn't. She wasn't trying to. She lay and listened to him. She'd told him, and he hadn't minded. It was only women. There were a lot of women; there were, what, four billion of them. It was a very big category. You could be perfectly calm about a thing that size.
+
+The gray under the blind had got a little wider.
+
+She put her arm out, and felt around in the covers until she had the phone.
+
+She turned it down as low as it would go. She didn't look at the picture. She went right past it, with her eyes half shut, to the box at the bottom. It had been two days. They'd never gone two days. Randi must think that she'd fallen down a well. *you were supposed to save that*, she put. She looked at it. It wasn't funny, and it wasn't what she meant, and she didn't know what she meant. She took it out.
+
+The box was empty. The little line stood there blinking.
+
+Then, on the other side, the dots came up.
+
+Vee stopped breathing.
+
+There were three of them, gray, going up and down, one after the other. It was nearly five in the morning. It must be nearly five there, too, or six. She was awake. She was down there in the dark with her phone in her hand, right now, writing something. Vee held on, and watched them go.
+
+They stopped.
+
+She waited. There was only the picture, up above, and the empty box. And they came up again. They went for a long time. It must be a whole paragraph. It would be about him. He'd be some guy with a boat. Vee got all ready to be glad.
+
+They stopped, and nothing came.
+
+She watched the place until the screen went dark by itself. Then she reached over, carefully, so she wouldn't wake him, and put it down on its face. She lay back under his hand. The window was going gray, and he was warm, and somewhere down the hill that owl was still at it. Tuesday was only days off, and she did not know yet what her face was going to do.
