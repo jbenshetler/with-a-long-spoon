@@ -55,8 +55,50 @@ Chapters 6, 11, 16, 19, 20, 23, 26 (seven of 26).
 ### 2. Retelling Vee's dates
 The hike told three or four times ({{Leave No Trace}}'s second movement, {{What to Wear}},
 {{Swim Lanes}}); the dinner told again in {{Dear}}'s Saturday.
-- **{{What to Wear}} → a closet raid** in Meg's room, Kayla judging, trying on clothes for his
-  house; the invitation lands mid-try-on; no hike recap.
+- **{{What to Wear}} → a diptych: the text, then getting ready for {{Two Towels}}** (refined with
+  the author, 2026-12-28; about the current length, ~1,500 words). The closet raid split in two.
+  - *Panel 1 — Thursday, the athletic-dorm dining hall (~650 words).* Keep the room and Theo, the
+    powerlifter seed in two lines, the text ("would you come to my house Saturday. Two o'clock."),
+    "ransom note," "His house." / "For what.", "Bring a change of clothes," and Kayla's "We're doing
+    hair Saturday." Cut the hike retelling (`what-to-wear.md:53–79`) and "He asks me first. The
+    small things" (`:91`, the courtship pattern). "Twelve" may stay.
+  - *Panel 2 — Saturday late morning, Vee's room (~850 words).* Cassie is away (one line). Beats
+    (author-tuned 2026-12-28):
+    1. Kayla arrives talking, a caddy of hair things: "This is happening."
+    2. Kayla takes the pins out of Vee's curls ("It gets big." / "Big is the point. Give the man
+       something to put his hands in."); talks the whole time (guesses about the house, her own
+       catastrophic first visit to a guy's place). Pays off at the door: his hand goes into that
+       hair.
+    3. Kayla: "Wear the good underwear. Something that'll make him drop a barbell on his foot. I'm
+       just saying. Good ones." Vee: "It's an afternoon. It's not—" Kayla: "Two o'clock, Vee.
+       There's no meal at two."
+    4. Meg arrives, sits on Cassie's bed: "What do you want him to think when he opens the door?"
+    5. From Vee's own closet, each option with a verdict: the too-conservative dress (Vee: "I
+       wasn't going to do all the buttons." Kayla: "How many buttons are we not doing?" Meg:
+       "It's the church dress, Vee."); the skirt (Meg: "You'll spend the whole afternoon thinking
+       about the skirt." Kayla: "So will he. That's the point."); jeans and the soft pullover (Meg:
+       "That one. You look like yourself." Kayla, for once, only: "Yeah.").
+    6. Meg lends her own jacket (the one he hangs). Kayla: "Walk for us." Meg: "Text me when you
+       get home." Kayla: "Or if you're spending the night." Vee: "It's an afternoon." Meg, to
+       Kayla, after a look at the hair: "She's not spending the night. Probably." Vee doesn't
+       answer; Kayla points at her on the way out, no whoop.
+    7. Alone: the drawer, everyday cotton or the pale satin with lace; she changes anyway; the
+       hair stays loose in the mirror; keys, out.
+    Cassie already asks about his address ({{Dear}}'s Saturday), so no one asks again. Rungs:
+    {{Fed}}'s bought "campaign" stays a step up; Kayla's admiration stays at hair and cheering
+    ({{Nothing Underneath}} keeps her plain verdict).
+  - Must land on what {{Two Towels}} and {{A Round}} show: jeans, a pullover, a jacket he hangs,
+    the pale satin lace-edged panties "she'd chosen with hope" (`a-round.md:28–30`), and his hand
+    going into her hair at the door (`two-towels.md:17`).
+  - Registers: Kayla, the relentless cheerleader with no filter (loud, delighted, says the thing);
+    Meg, grounded guidance (short, level, a question that makes Vee look at herself; "Do you want
+    him to?", "Smell popcorn. Knock." in {{Kernel}}).
+  - **Avoid {{Lesson}}'s beat.** {{Lesson}} (Volume 2) already has Meg sourcing borrowed clothes
+    from the floor for a Pace date, a borrowed top on Vee's chest ("The keyhole had stopped
+    suggesting"), and "That's settled." Panel 2 dresses Vee from her own closet; the floor's
+    clothes economy stays {{Lesson}}'s.
+  - Chronology: diptych *Thu Oct 1 | Sat Oct 3*; panel 2 the morning of {{Two Towels}}. Prose
+    scope: `revision`.
 - **{{Leave No Trace}}'s Cassie movement → Vee alone:** she sleeps in the no-tag shirt and tells
   no one; keeping it is the scene.
 
