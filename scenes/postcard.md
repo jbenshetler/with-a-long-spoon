@@ -688,7 +688,7 @@ There wasn't any man. There was a girl beside a swimming pool who had put on Vee
 
 She had lain right here on Valentine's night, with her face in the same place. *I can't,* she'd said. She hadn't told him that so he could hand it on. It was hers. It might be the only thing she had that nobody had ever dressed up for her, and when Vee got it, she ought to get it from Randi.
 
-So he kept it. He had a good many things by now that he was keeping for the two of them.
+So he kept it. He'd given away something of Vee's once already, to Randi, in this bed, and he still didn't know whether he'd been right to.
 
 A curl had got into his mouth. He turned his head, carefully, and got it out. They were both so sure, and they were both wrong, and there was nothing in the world between them but a few words and some water. They'd get there. They only needed time. He lay in the dark with Vee's whole weight on him and ached for her, and for the other one, and after a while he noticed that he was hoping.
 
