@@ -1,6 +1,6 @@
 # Postcard
 
-*Vee's POV, at Pace's house and the campus pool, inside spring break: Tuesday, Wednesday, Thursday. Randi is away and appears by text and photograph only. Present: Vee, Pace. See `meta/meta-note-postcard.md`.*
+*Vee's POV, at Pace's house and the campus pool, inside spring break: Tuesday, Wednesday, Thursday; one section of Pace's POV near the end, while Vee sleeps. Randi is away and appears by text and photograph only. Present: Vee, Pace. See `meta/meta-note-postcard.md`.*
 
 ---
 
@@ -676,9 +676,29 @@ He said it as if somebody had asked him. She pushed her face into him. She had n
 
 ---
 
-He slept. It took him a long time to get there, longer than it ever did. But then he was off, with his hand still in her hair.
+She went to sleep on top of him.
 
-Vee didn't. She wasn't trying to. She lay and listened to him. She'd told him, and he hadn't minded. It was only women. There were a lot of women; there were, what, four billion of them. It was a very big category. You could be perfectly calm about a thing that size.
+He felt it happen. She'd been crying, and then she was only breathing, and then the hand that had hold of his side let go, a finger at a time, and all the rest of her came down on him, warm and loose and heavier than she would ever have let herself be awake. Her face was stuck to his chest. His arm had gone under her shoulder, and there was no feeling in it below the elbow. He left it where it was.
+
+She had been so frightened. She had brought it to him like something of his that she'd broken, the strawberries and the plate and the cold porch, all laid out in order, and then she'd waited for him to be angry, and there was nothing in it anywhere to be angry at. She wanted someone, and she was ashamed of it. He would have given a great deal to take that off her. He had told her there was nothing the matter with her. He'd said it twice, and he didn't think she had believed him either time.
+
+*And I'm really, really happy for her.* It had cracked down the middle.
+
+There wasn't any man. There was a girl beside a swimming pool who had put on Vee's lipstick and written seven words, and he knew what it had cost her, and he could have said so. He'd had his mouth open. Vee would have asked him how he knew. He thought about that for a moment, and then he thought about Randi.
+
+She had lain right here on Valentine's night, with her face in the same place. *I can't,* she'd said. She hadn't told him that so he could hand it on. It was hers. It might be the only thing she had that nobody had ever dressed up for her, and when Vee got it, she ought to get it from Randi.
+
+So he kept it. He had a good many things by now that he was keeping for the two of them.
+
+A curl had got into his mouth. He turned his head, carefully, and got it out. They were both so sure, and they were both wrong, and there was nothing in the world between them but a few words and some water. They'd get there. They only needed time. He lay in the dark with Vee's whole weight on him and ached for her, and for the other one, and after a while he noticed that he was hoping.
+
+His arm had begun to hurt. He didn't move it.
+
+---
+
+When she woke up his hand was still in her hair, but it was only lying there. He'd gone to sleep. She had drooled on him a little. She slid off onto the sheet, and he got his arm back without knowing it, and sighed.
+
+Vee lay and listened to him. She'd told him, and he hadn't minded. It was only women. There were a lot of women; there were, what, four billion of them. It was a very big category. You could be perfectly calm about a thing that size.
 
 The gray under the blind had got a little wider.
 
@@ -700,4 +720,4 @@ She waited. There was only the picture, up above, and the empty box. And they ca
 
 They stopped, and nothing came.
 
-She watched the place until the screen went dark by itself. Then she reached over, carefully, so she wouldn't wake him, and put it down on its face. She lay back under his hand. The window was going gray, and he was warm, and somewhere down the hill that owl was still at it. Tuesday was only days off, and she did not know yet what her face was going to do.
+She watched the place until the screen went dark by itself. Then she reached over, carefully, so she wouldn't wake him, and put it down on its face. She lay back against him. The window was going gray, and he was warm, and somewhere down the hill that owl was still at it. Tuesday was only days off, and she did not know yet what her face was going to do.
