@@ -116,7 +116,7 @@ models = [
 # hy4-flash added 2026-12-26 (author request): on-demand, paid OpenRouter lane.
 # glm-5.4, minimax-m4, qwen3.8-flash added 2026-12-26 (author request) for the cheaper-reader
 # trial (audits/model-trials/); minimax-m4 became a default lane, the rest were dropped.
-available = ["gemini-3.8-flash", "gemini-4-argon", "muse-wonder", "claude-opus-5-5", "gemini-4-carbon", "kimi-k3.1-pro", "claude-fable-5-1", "gemini-4-neon", "mistral-5-flash", "muse-ember-1.1", "hy4-flash"]
+available = ["gemini-3.8-flash", "gemini-4-argon", "muse-wonder", "claude-opus-5-5", "gemini-4-carbon", "kimi-k3.1-pro", "claude-fable-5-1", "gemini-4-neon", "mistral-5-flash", "muse-ember-1.1", "hy4-flash", "gpt-6.2-sol"]
 # THE DEFAULT LANES (author ruling 2026-11-21; supersedes the 2026-10-10 "Standing
 # TWO" persona default). A bare `capture_dag.py` run reads exactly these
 # (model:persona) pairs: every [capture].models reader as `default_persona`. Any other
@@ -628,6 +628,12 @@ provider_model = "moonshotai/kimi-k3"
 [readers."glm-5.3"]
 vendor = "zhipu"
 provider_model = "z-ai/glm-5.3"
+
+[readers."gpt-6.2-sol"]
+vendor = "openai"
+# Added 2026-12-27 (author request): Codex subscription lane (ChatGPT account), never
+# OpenRouter: no provider_model, so the id routes to codex. The installed CLI (0.179.0)
+# accepts the id.
 
 [readers."gpt-6-sol"]
 vendor = "openai"
