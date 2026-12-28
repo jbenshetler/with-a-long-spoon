@@ -1,72 +1,76 @@
-*capture-dag-v3-grounded · gate ch083 · ergo-1.0 · fsog-refugee · prompt-sha 9df7469f396c · prose-sha 71bfc94fb0c9 · dated · memory grounded: facts ck-ch080@consensus (audited, 22 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch081..ch082 · history ch001..ch082 · ledger as of ch080 42d4c6060ff6 · layout chat · 2026-12-27*
+*capture-dag-v3-grounded · gate ch083 · ergo-1.0 · fsog-refugee · prompt-sha 9df7469f396c · prose-sha ceab95fe5a17 · dated · memory grounded: facts ck-ch080@consensus (audited, 22 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch081..ch082 · history ch001..ch082 · ledger as of ch080 42d4c6060ff6 · layout chat · 2026-12-27*
 
-That pool date is going straight into the little glass cabinet where I keep the scenes that make me forgive a book everything.
+The pool nearly made me forgive every man alive.
 
-Pace is so confidently wrong about synchronized swimming, and Vee doesn’t deliver a speech or sulk. She butters her toast to the edges, says **“Hm,”** and then takes him to the water and shows him. Eight years of six-in-the-morning practices and heel-shaped bruises come out through her pointed toe. Then she makes him try. He irons his navy trunks, lies down on the water with his tongue between his teeth, lifts one determined leg, and sinks without a splash.
+That is the best kind of romantic scene: Vee doesn’t tell Pace he was wrong. She takes him somewhere she has belonged since before either of them had any claim on her. One leg, then the other, straight into the green quiet, and she comes up smiling with all her teeth. **“It’s a very wet parade.”** He apologizes without making the apology her job. Then she puts him on his back with a phone in her hand and one leg in the air, and his entire enormous body sinks like a safe while the lifeguard stands up.
 
-The shriek-laugh echoing around that empty pool was pure joy. And he doesn’t defend himself. **“I was showing off for some toast.”** He apologizes to her face. He calls it the hardest thing he ever saw anybody smile through. He can be ridiculous without being humiliated, and he can be wrong without making her pay for correcting him. That is so much of why she loves him.
+I laughed until I had to put the Kindle down.
 
-Then comes **“I’m not going to show this to anybody.” “I know.”**
+And then she trusts him with the video. **“I know,” said Pace.** Not “please don’t,” not “I’d better check.” He has just let her film him at his most ridiculous, and it never occurs to him that she would use it against him. Her saying “Randi doesn’t count” is cute in the froyo shop and becomes the whole problem by midnight. Randi is the one exception that eats the rule. He laughs too, because of course he knows exactly why Randi doesn’t count.
 
-He means it. It never occurs to him to wonder whether she’ll keep the video private. And she immediately sends it to Randi because **“Randi doesn’t count.”**
+The froyo made me feel twenty-one again. Tart on the bottom, chocolate and strawberry swirled, cherries, the lean, **“the system is you keep going.”** She pays. He lets her. He gets it on his good jacket and keeps turning the cup like a man trying to hold up a fence. Their best week is real: the ankle under his hand, the owl, the ridiculous dance around the chicken, the burned beans. She knows she is happy while it’s happening. I needed that, because the rest of this chapter would be unbearable if the book pretended Pace wasn’t enough.
 
-That made my stomach drop. There it is. Randi is the exception to every promise, every category, every boundary, and Vee doesn’t even hear herself say it. Pace laughs later instead of asking why Randi is exempt. I understand why—it’s funny, and he has his own reasons—but that little sentence is the whole architecture in four words.
+He is enough. That is the horrible part.
 
-And this week with Pace is not a consolation prize. That matters to me.
+Randi’s picture is not subtle, but Vee’s response is so painfully human that I can’t roll my eyes. The flower first—Randi listened. Then the saved lipstick, and Vee’s immediate jealous little story about the funny man who must have earned it. Then the bare skin, the string, the sunburn line, the one drop just about to go. Vee gets out of Pace’s bed, locks the bathroom, stands in blue phone-light with her hand between her legs, and thinks: **my best friend.**
 
-The froyo system. The transparent apple. The strawberries under her shoulder blade. Laughing so hard during sex that they have to stop and look at each other. Standing in the mud for half an hour while a small animal turns a twig around like Pace with his froyo cup. Dancing in socks and burning the beans. She is not grimly enduring the wrong man while she waits for Randi. She is having the best week of her life, and she knows it while it’s happening.
+And the shame does not stop her. It gets in with the rest of it and makes it hotter.
 
-So when she wants Randi anyway, it cannot be because Pace has failed to be enough.
+I was right there, and also whispering *oh no, oh no* into the dark. She calls up Randi’s real voice, the low unhurried one, and Randi comes up out of the water between her knees looking happy. Not performing. Not extracting. Just looking at Vee and laughing and putting her mouth back where it had been. Vee comes silently in her boyfriend’s bathroom with the picture still lit.
 
-**“It was enough, and it didn’t make any difference.”**
+Then she turns on the cold tap and says **never again.**
 
-That line went straight through me.
+That was the first place I wanted to close the book for a minute—not because she feels guilty, but because I can feel the purity bargain starting again. If she can’t say it cleanly, she doesn’t get to want it. If she wants it, she must be base. She washes her hands twice and crawls back under Pace’s arm as if she can hold herself inside his life by force.
 
-Randi’s picture is the first wanting she has sent Vee entirely in her own name. No forged message. No boy across the room. No goodbye script. She put Vee’s flower in her hair and Vee’s lipstick on her mouth, got into a lit pool at night, and wrote *thinking of you, wish you were here.* It is still a postcard instead of a sentence in daylight. It still lands in Vee’s hands while she’s lying beside Pace. But Randi is finally the one reaching, with no audience to blame it on.
+But she doesn’t stop.
 
-It knocked me flat. It knocked Vee flat too.
+The next night she leaves the phone across the room on purpose. It doesn’t matter. Wet hair and bitter orange arrive anyway. She thinks **go to sleep** at Pace, and hears herself think it. That line went through me like ice too. She is starting to experience his presence as the obstacle to her wanting. I don’t think that makes her love false. I think it makes her terrified.
 
-The bathroom scene is filthy and miserable and completely recognizable. She locks the door, leaves the light off, tries **“This is my best friend”** as a brake, and discovers that even the badness of it has become part of the charge. Then she comes, washes her hands twice, and tells the mirror **“Never again.”** She can make herself do it. She cannot yet let herself want it without turning it into a crime.
+On the porch she finally stops pretending it’s only something happening to her.
 
-But the porch is different.
+**“I’m doing this. It’s me. I’m the one who’s doing it.”**
 
-No phone. No picture. No wine. No Pace touching her. Randi doesn’t even move in the fantasy; she just waits. Vee is the one who sits up, pulls her in, and thinks, **“I’m doing this. It’s me. I’m the one who’s doing it.”**
+That is enormous. She sits up under his quilt, pulls Randi in, takes her nipple into her mouth, listens to the sound she makes, and does it again. No audience, no alcohol, no game, no borrowed boyfriend-hands. Just Vee choosing. Her mother’s voice can only manage *base* afterward, collarbone and all. She has crossed a line and there is no way to uncross it by being good at dinner.
 
-That’s the sentence I’ve been waiting for. Not drunk. Not costumed. Not dared. Not watching herself be wanted. Vee wants, and she acts, even if the action is still happening inside her own head on Pace’s cold porch.
+The next day she tries to fill every corner with Pace. Garlic, movie plot, music, sex, **there, now, that’s enough for anybody.**
 
-And the bunk fantasy afterward tells me it isn’t only the pool body she wants. Randi is barefaced, pillow-creased, with no audience and nothing to teach. She unbuttons Vee, gets under the flannel, and kisses her without drawing back. **“It wasn’t goodbye. It wasn’t for anyone across a room.”** That may be the most exposing fantasy in the whole book. Vee wants the woman from the top bunk. She wants the kiss that stays.
+It is enough. It doesn’t make any difference.
 
-Then Pace catches her hand and thinks it was him.
+Then the bunk fantasy broke my heart. No pool, no lipstick, no performance. Randi bare-faced with a pillow dent, taking off the buttons because they’re in the way, getting under the flannel and fitting the whole warm length of herself against Vee. No goodbye. No lesson. No one across the room. She just keeps kissing her. That is what Vee actually wants: not a threesome as a clever arrangement, not a hot stranger in a picture. Randi staying.
 
-**“It wasn’t you.”**
+Pace rolling over and catching her hand is pure bedroom farce until it isn’t. She starts petting his eyebrows like she’s never been so interested in a chin. Then he finds her fingers and thinks, of course, that it was him. **“You could have woken me.”** He is smiling. He is happy.
 
-Brutal. Necessary. And his answer is so tender I could cry: he doesn’t interrogate her, doesn’t make her produce a category before he’ll touch her, doesn’t punish her for the best week of her life not being sufficient. **“There isn’t”** anything wrong with her. **“You were scared.”** He holds her while she hiccups and waits for the part where it costs something.
+And Vee says, **“It wasn’t you.”**
 
-That part doesn’t come from him. Not then.
+I actually said “oh, baby” out loud.
 
-But I am furious at him anyway.
+Her confession is a complete mess and completely hers. She offers him the picture like evidence at her own trial. She tells him about the bathroom, the porch, the plate, the strawberries, waiting for him to fall asleep. She calls it her stupid sex brain, then *base*, with her hand at her collarbone. She thinks she has broken something of his by wanting someone else.
 
-He knows Randi. He knows she wants Vee. He knows Vee is constructing a whole tragic story about Randi liking men and wearing that lipstick for some funny man with a boat. He even says, **“There might not be that many guys.”** His mouth opens. Something is right there behind his teeth.
+He doesn’t make her pay. He doesn’t turn it into a game. He doesn’t ask for a demonstration. He says **there’s nothing the matter with you**, wraps her up, and lets her cry until she hiccups. That is the man I fell for. Whatever else he’s withholding, he gives her this cleanly: she is not filthy, she is not broken, and wanting women is not a debt she owes him.
 
-**“Nothing,” said Pace. “Okay.”**
+Then she says **“I’m really, really happy for her”** about the imaginary funny man, and her voice cracks.
 
-That was the closest I came to putting the book down. He tells Vee to tell Randi while withholding the one fact that would make that risk informed. He lets her prepare to be gently rejected by a straight best friend when he knows Randi has been aching over her for months. He lets **“You’ve met her about five times”** stand. Again. His tenderness is real, and so is the old architecture: he manages what she knows and calls the resulting courage hers.
+Pace knows there is no man. His mouth opens. I could see the whole true sentence behind his teeth: *There isn’t any man. She loves you. She was here. I was with her. We chose you.*
 
-I also can’t ignore that he gets hard looking at the picture. His acceptance is not disinterested. He wants Vee, he wants Randi, and some part of this is his own fantasy arriving early. That doesn’t make his arms around her false. It makes his silence more dangerous, because now his desire has a reason to call itself kindness.
+And he closes it.
 
-And then Vee closes her eyes during sex and stops using his face as a railing.
+He tells himself it belongs to Randi. Some of that is even honorable. Randi’s *I can’t* was hers; Vee should get the wanting from Randi, not as a report from him. But he is also keeping the beginning, the messages, the relationship, and every other fact that would let Vee understand what she’s actually standing inside. **“They’d get there. They only needed time.”**
 
-**“Nobody was taking anybody’s place.”**
+No, Pace. They need the truth. Time is what you use when you’re hoping everybody arrives at your preferred answer without you having to risk giving them the whole question.
 
-Finally. Pace’s mouth, Pace’s back, Pace’s weight—and Randi’s soft breath under the same covers. Vee doesn’t have to run back and forth between them for one entire minute. **“It was like being let in somewhere.”** That is the emotional and erotic payoff the whole book has been circling. Her body understands before her language does: loving Pace is not the thing preventing her from wanting Randi, and wanting Randi does not erase what Pace gives her.
+And still, the sex after the confession is one of the most beautiful things this book has done.
 
-She still hasn’t said the whole sentence, though. She has told him nearly all of it. She has not said *Randi was in this bed with us.* She has not said *I started it.* She is still hiding behind **“women”** and **“base”** and **“it isn’t about her.”** Pace is still hiding behind considerably more.
+Vee kisses him because she has said *women* out loud in a house and the roof stayed on. She lets her eyes close. Randi gets under the covers with them, bare-faced and warm, and **nobody is taking anybody’s place.** It’s Pace’s mouth, his back, his weight; it’s also Randi’s breath on her cheek. Vee doesn’t split herself in half to make it decent. She lets both be true and it opens like being let in somewhere.
 
-Those typing dots at five in the morning wrecked me. Randi writes a paragraph and deletes it. Twice. She is awake too. She is not just the cool woman in the pool sending a perfect picture; she has something she cannot make herself send.
+That is the fantasy I have been reading toward for eighty-three chapters. Not two people using her. Vee wanting both, with her own desire intact, and nobody disappearing to make the arithmetic work.
 
-Tuesday needs faces now. No lipstick message. No performance. No Pace supplying the safe interpretation. Randi saying **“It was for you.”** Vee saying **“I know”** or **“I want you.”** And Pace telling the truth before Vee walks into that room thinking she’s the only one taking a risk.
+Then the dots.
 
-My 1 a.m. text: *He called her sport a wet parade and then sank like a safe and apologized like a grown man. Then Randi sent THE lipstick photo and Vee lost her entire mind, told Pace “it wasn’t you,” and he held her and said nothing was wrong. Then he almost told her everything and said “Nothing.” I am screaming into a pillow. Tuesday. NOW.*
+Randi awake before dawn, writing and deleting, writing and deleting. Vee ready to be glad about a man with a boat. Nothing arrives. Tuesday is coming, and neither of them knows what her face is going to do.
+
+I’m desperate for Tuesday and absolutely done with almost. Randi needs to send the true sentence or say it in person. Pace needs to stop confusing his patience with innocence. And Vee needs to keep what she found in that last scene: wanting Randi did not make Pace less real, and loving Pace did not make Randi a symptom.
+
+My 1 a.m. text: *He called synchronized swimming a wet parade and she made him do one leg in the pool and he SANK and I screamed. Then Randi sent the red-lipstick pool picture and Vee came in the bathroom and then on the porch and then told Pace EVERYTHING. He was perfect. He also almost told her the truth and didn’t. Then she had both of them in the same bed in her head and nobody disappeared and I ascended. THE DOTS RANDI. SEND IT.*
 
 GATE 83 — Postcard
 DECISION: CONTINUE
@@ -74,25 +78,27 @@ CAPTURE: 10
 NEXT: 10
 HEAT: 3
 ROMANCE: 3
-ALMOST-STOPPED: “Nothing,” said Pace. “Okay.”
-WHY: The pool, the porch, and “nobody was taking anybody’s place” had me completely; Vee’s wanting is finally hers, and Pace’s tenderness is real. But he is still curating the truth while she prepares to risk herself blind, and Tuesday cannot come fast enough.
+ALMOST-STOPPED: “They only needed time.”
+WHY: The pool, Vee’s owned wanting, Pace’s clean reception, and the final scene where nobody replaces anybody are enormous payoffs. But Pace closes his mouth on the truth again, and Randi’s typing dots are one more almost; Tuesday has to cost somebody something.
 
 LEDGER
-~ L33.2 DEEPENED: Air-guitar Pace now sinks on camera, burns beans, dances in socks, and apologizes without defending himself; his uncomposed self is as lovable as his attention.
-~ W70.19 SHIFTED: Vee wants Randi without alcohol, costume, dare, or Pace’s hand, and she initiates the porch fantasy herself. She still cannot say it to Randi.
-~ W70.26 SHIFTED: For one scene she wants both without either replacing the other. Awake, she still hides that turn inside “women” and “base.”
-~ W79.9 SHIFTED: She tells Pace about the picture and what her body did, but not that Randi was in bed with them or that she initiated the fantasy.
-~ F79.7 SHIFTED: “Only him” collapses when she says “It wasn’t you” and lets Randi stay. The new official story is “women,” not yet Randi.
-~ F80.7 SHIFTED: She can no longer file the whole thing under friendship and caretaking; “base” and “it isn’t about her” are the new hiding places.
-~ F38.2 DEEPENED: Pace’s acceptance is real and his own desire is visibly in it; he still keeps Vee uninformed while encouraging her to speak.
-~ W78.4 DEEPENED: He opens his mouth on the whole truth and says “Nothing,” leaving Vee to approach Randi without the facts he already has.
-~ S49.4 DEEPENED: His near-confession confirms that the honest answer is still trapped behind Randi and the arrangement.
-~ W79.11 SHIFTED: “Women” is a true sentence with clothes on, but the whole truth—Randi, and Pace’s own history—remains unsaid.
-+ LOVE: Vee’s “I’m doing this. It’s me.” The porch fantasy belongs to her appetite, not to seduction, alcohol, or an audience.
-+ LOVE: Pace’s “There isn’t” and his arms around her while she cries; he does not make her shame perform for him.
-+ LOVE: Vee and Pace laughing in bed, and “nobody was taking anybody’s place.” Their bond does not have to die to make room for Randi.
-+ GRUDGE: “Randi doesn’t count.” Vee exempts Randi from a privacy promise without noticing, and Pace laughs instead of asking why.
-+ GRUDGE: Pace tells Vee to tell Randi while letting her believe Randi is straight, unavailable, and probably already charmed by somebody else.
-+ SUSPICION: Randi’s typing-and-deleting means the postcard was not casual; she has a direct sentence she still cannot send.
-+ FEAR: Tuesday will become another polished performance of “fine,” with Randi accepting it because being wanted directly would cost too much.
-+ WAITING: Tuesday with no picture and no script—Randi saying “It was for you,” Vee saying “I want you,” and Pace no longer the only person holding the facts.
+~ L7.2 DEEPENED: The pool gives Vee back her oldest belonging and competence; she isn’t only desired there, she is magnificent and funny and known.
+~ L8.1 DEEPENED: She pays for the froyo, teaches the system, and lets herself be happy in public without shrinking.
+~ W70.19 DEEPENED: Vee wants Randi without alcohol, costume, dare, or Pace’s hand pricing it; on the porch she sits up and does it herself.
+~ W69.5 DEEPENED: In the bunk fantasy Randi keeps kissing with no audience and no performance, and Vee finally wants the staying rather than the excuse.
+~ W70.26 DEEPENED: In the last bed scene Vee lets Pace and Randi be true at once; neither desire cancels the other.
+~ F75.2 DEEPENED: The video travels to Randi despite Vee’s promise, but the deeper issue is that Randi remains the exception to every rule Vee thinks she has.
+~ L33.2 DEEPENED: Drowning, froyo, burned beans, and dancing Pace are gloriously uncomposed; he can be ridiculous and ordinary and still adored.
+~ G79.5 SHIFTED: The reporting request becomes the thing Vee cannot bear, but she tells him anyway; he receives the confession without making her perform it.
+~ F70.31 DEEPENED: He receives her whole confession and still gives no equivalent truth of his own; the open mouth closes again.
+~ F24.4 DEEPENED: The staged beginning is now the missing fact inside Vee’s most vulnerable disclosure; his silence is no longer passive.
+~ W77.9 DEEPENED: He has another chance to tell Vee what he knows and calls the delay time.
+~ W78.4 DEEPENED: “I love you” is still unsaid, but now the larger failure is refusing the frame that would make her new self-knowledge intelligible.
+~ G80.1 SHIFTED: Vee stops treating the sentence as permission; she tells Pace the messy truth even while ashamed, though she still calls the wanting base.
+~ L62.2 DEEPENED: Vee owns the mess and the doing: on the porch she says “It’s me,” even while the old purity bargain tries to take it back.
++ LOVE: Pace’s pool humiliation, froyo incompetence, and “there’s nothing the matter with you”; he can be ridiculous and safe in the same chapter.
++ GRUDGE: Pace knows there is no man and lets Vee invent one rather than disclose what he and Randi are.
++ SUSPICION: His “this belongs to Randi” is partly respect and partly another way to keep the arrangement intact until everybody arrives where he wants.
++ FEAR: Vee will turn “base” into a new purity test and treat the wanting as proof she is damaging the best week of her life.
++ WAITING: Tuesday’s face—and Randi sending the true message instead of the paragraph she keeps deleting.
++ WAITING: For Vee to keep the last scene’s knowledge: Pace and Randi can both be present without either one being the price of the other.
