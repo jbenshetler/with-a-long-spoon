@@ -14,11 +14,7 @@ Across the room Theo lifted a hand at her, tray balanced, and she lifted hers ba
 
 "So what's Pace do, then?" Kayla said, Theo already forgotten. "He's older. He's got to actually do something with himself."
 
-"He must be. He's getting his doctorate. Math." Vee didn't bother keeping the pride out of it. "Almost finished already, which is obnoxious. I asked him once what a person like that even does with a whole day. He lifts in the morning, first thing, before anything. Says it clears his head. Then he writes for six hours and stops." She gave them his voice for the last of it, flat and certain. "'My writing's no good after that.'"
-
-"Lifts," Kayla said.
-
-"He's a powerlifter. An actual one." Vee shrugged like it was nothing, and it was not nothing. "You don't expect it off a man who does math for a living. Then again, I'd just spent a whole mountain climbing up behind him, so I'd had the time to believe it."
+"He must be. He's getting his doctorate. Math." Vee didn't bother keeping the pride out of it. "Almost finished already, which is obnoxious. And he's a powerlifter. An actual one." She shrugged like it was nothing, and it was not nothing.
 
 Her phone buzzed on the table, faceup, and her eyes were on it before she chose to look. His name. She read it, read it again, and the fry in her hand was just a thing in her hand now.
 
@@ -66,9 +62,9 @@ Meg was already asking what she even owned that said his house without saying tr
 
 ---
 
-Cassie had a game at ten and was gone by nine, her cleats knotted together over her shoulder, and at ten past eleven Kayla came down the hall already talking.
+At ten past eleven Kayla came down the hall already talking.
 
-"—and I brought the good cream, not the drugstore one, the one my sister sends me, so you're welcome." She came through the door with a plastic caddy on her hip and her own curls piled on top of her head, bouncing. "Sit. Sink. This is happening."
+"—and I brought the good cream, not the drugstore one, the one my sister sends me, so you're welcome." She came through the door with a plastic caddy on her hip and her own curls piled on top of her head, bouncing, and stopped at the sight of Cassie on her bed with a textbook and a highlighter. "Oh, good, you're a judge. Sit. Sink. This is happening."
 
 Vee sat on the desk chair in front of the little mirror over the sink, the one that gave her face and shoulders and quit at her bust, with a clip in her hand to put it all up neat for him, and Kayla took the clip out of her hand.
 
@@ -76,7 +72,7 @@ Vee sat on the desk chair in front of the little mirror over the sink, the one t
 
 "Big is the point." The clip went into the caddy. "Give the man something to put his hands in."
 
-The heat went up Vee's face all at once, to the roots, and she watched it happen in the glass. If Kayla saw, she loved it. She worked the cream through a hank at a time, scrunching up from the ends, and talked the whole while, a bright stream with no gaps in it. The house would be a cabin, definitely, with a dog. Last spring a boy's roommate's python had got loose while Kayla was in his bathroom, and she had spent forty minutes on the kitchen counter with her knees up while two grown men searched the vents. Vee laughed until Kayla told her to hold still.
+The heat went up Vee's face all at once, to the roots, and she watched it happen in the glass. If Kayla saw, she loved it. She worked the cream through a hank at a time, scrunching up from the ends, and talked the whole while, a bright stream with no gaps in it. The house would be a cabin, definitely, with a dog.
 
 The curls came up under Kayla's hands, each one separate for once instead of the one warm tangle Vee usually let it be, the red going to copper where the window found it. Vee looked at it and almost didn't know it.
 
@@ -90,7 +86,7 @@ The curls came up under Kayla's hands, each one separate for once instead of the
 
 "Two o'clock, Vee." A last scrunch, and Kayla stepped back to look. "There's no meal at two."
 
-Meg knocked on the open door with one knuckle and sat down on Cassie's bed with her coffee. She looked at the hair and said nothing about it, which from Meg was a compliment.
+Meg knocked on the open door with one knuckle and sat down on the foot of Cassie's bed with her coffee, and Cassie moved her feet. She looked at the hair and said nothing about it, which from Meg was a compliment.
 
 "So," she said. "What do you want him to think when he opens the door?"
 
@@ -98,11 +94,13 @@ Vee opened her mouth and found nothing in it.
 
 "Yeah." Meg drank her coffee. "Okay. Show us."
 
-The first was the navy dress her mother had bought her, buttoned from the hem to the collar. Vee held it up against herself and watched it land on both their faces.
+The first was the navy dress her mother had bought her, buttoned from the hem to the collar. Vee held it up against herself and watched it land on all three of their faces.
 
 "I wasn't going to do all the buttons."
 
 "How many buttons are we not doing?" Kayla said.
+
+"I'd wear that to meet a boy's parents," Cassie said.
 
 Meg didn't look up from her coffee. "It's the church dress, Vee."
 
@@ -122,6 +120,8 @@ Meg looked at her a long moment. "That one. You look like yourself."
 
 And Kayla, who had an opinion about everything and three about most things, said only, "Yeah."
 
+Over Kayla's arm Vee found Cassie's eyes. Cassie had capped her highlighter and laid the book face down on her knee, which was as dressed-up as Cassie got about anything, and it went straight through Vee, all the way down.
+
 Vee reached for the denim jacket on the hook, and then past it to the other one, the faux leather from the outlet that photographed like the real thing.
 
 "Not that one," Meg said. "He'll be standing close enough to tell." She went out and came back from two doors down with her own, brown suede gone pale at the elbows, and held it out.
@@ -130,25 +130,25 @@ Vee reached for the denim jacket on the hook, and then past it to the other one,
 
 "Bring it back."
 
-"Walk for us," Kayla said, and Vee walked the length of the room, three steps and a turn, and Kayla cheered as if it were a runway.
-
 At the door Meg said, "Text me when you get home."
 
 "Or if you're spending the night," Kayla said.
 
 "It's an afternoon," Vee said.
 
-Meg looked at her a moment longer, at the hair. "She's not spending the night," she told Kayla. "Probably."
+Meg looked at her a moment longer, at the hair. "She's not spending the night," she told Kayla.
+
+Cassie didn't look up from her book. "Probably."
 
 Vee didn't answer that. Kayla pointed at her with both hands on the way out, and then they were gone, Kayla's voice going on down the hall until a door shut on it.
 
-She opened the top drawer. The everyday cotton lay in its folded rows, white and gray and the black she counted on. At the back, under all of it, were the pale ones. Satin, lace along the edge, that she had never yet had a reason to put on.
+Cassie had gone back to her highlighting. Vee opened the top drawer with her back to the room. The everyday cotton lay in its folded rows, white and gray and the black she counted on. At the back, under all of it, were the pale ones. Satin, lace along the edge, that she had never yet had a reason to put on.
 
 Nobody was going to see them. It was an afternoon. She had said so twice.
 
-She took them out. She knew exactly what she was doing, and she did it anyway, standing at the drawer with her face hot and nobody there to see that either.
+She took them out. She knew exactly what she was doing, and she did it anyway, with her face hot and Cassie's highlighter squeaking behind her, and closed them in her hand, and took them into the bathroom, and shut the door.
 
-The satin went on cool and was warm by the time she had the jeans buttoned over it. She stood still in the middle of the room and felt it there, a decision nobody had watched her make.
+The satin went on cool and was warm by the time she had the jeans buttoned over it. She stood still on the bath mat and felt it there, a decision nobody had watched her make.
 
 At the mirror she reached for the clip in Kayla's caddy, and found Kayla had taken the caddy with her.
 
