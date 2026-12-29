@@ -100,9 +100,9 @@ The heat came up in her throat. Her hands went flat on her thighs and pressed do
 
 "She's keeping those," Randi told the girl. "Can you just do her the massage instead? The long one." The girl capped the bottle and set it away and took Vee's foot in both hands, and Vee did the arithmetic on the board without meaning to and found that it came out about even, and let it.
 
-"Natural on mine," Randi said, to the girl at her own basin, and lifted one hand and turned it, the nails bare as they always were. "And the toes — not that." She pointed down the wall of bottles. "Darker. Darker than that one. Yeah."
+"The toes — not that," Randi said, to the girl at her own basin, and pointed down the wall of bottles. "Darker. Darker than that one. Yeah." She lifted one hand and turned it, the nails bare as they always were. "Just natural on these."
 
-The girl with Vee's foot glanced up at Vee's hands. "And for you?"
+The girl with Vee's foot glanced up at Vee's hands. "Your hands?"
 
 Vee looked at Randi's fingers on the arm of the chair, clean and pale and finished, and at her own. "The same," she said. "Same as hers."
 
