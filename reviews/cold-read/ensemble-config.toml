@@ -17,7 +17,7 @@ version = 1
 # ===========================================================================
 [panel]
 models = [
-  "gpt-5.6-sol",
+  # gpt-5.6-sol retired 2026-12-28 (author): Codex refuses it on the ChatGPT account.
   "glm-5.3",
   # Replaces gemini-4-argon and deepseek-v4-pro-0813 on the panel (author ruling
   # 2026-11-19): argon's safety refusals bill the input; deepseek failed repeatedly
@@ -29,7 +29,7 @@ models = [
   # and over-explanation catches. Opus is on demand for revision reads.
   "claude-sonnet-5-5",
 ]
-fast = ["gemini-4-argon", "gpt-5.6-sol"]
+fast = ["gemini-4-argon"]  # gpt-5.6-sol dropped 2026-12-28 (Codex refuses it)
 # Every panel reader's memory (author ruling 2026-11-02): the slot-consensus checkpoint,
 # tools/fact_consensus.py → fact-consensus/ck-ch<B>.reader.md (audited facts + agreed
 # readings). A reader block may still override `checkpoint_source`. Replaces per-model
@@ -73,7 +73,7 @@ available = ["claude-opus-5-5", "gemini-4-argon", "mistral-5-flash"]
 # (ck-ch010/050/060) still hash against it.
 # deepseek-v4-pro-0813 retired 2026-12-14 (author ruling): superseded by
 # deepseek-v4.1-flash-1214.
-retired = ["claude-opus-4-8", "claude-opus-5", "claude-sonnet-5", "gpt-5.6-terra", "qwen3.8-max-0902", "glm-5.3-flash", "claude-fable-5", "kimi-k3", "gpt-5.5", "deepseek-v4-pro-0813"]
+retired = ["claude-opus-4-8", "claude-opus-5", "claude-sonnet-5", "gpt-5.6-terra", "qwen3.8-max-0902", "glm-5.3-flash", "claude-fable-5", "kimi-k3", "gpt-5.5", "deepseek-v4-pro-0813", "gpt-5.6-sol"]
 
 [capture]
 # Panel rebuilt 2026-12-22 (author ruling), from a read of the reaction BODIES of 12
@@ -88,7 +88,7 @@ retired = ["claude-opus-4-8", "claude-opus-5", "claude-sonnet-5", "gpt-5.6-terra
 # trial; claude-fable-5-1 on demand 2026-11-21; claude-opus-5-5 on demand 2026-11-03
 # (reinstated 2026-10-05 with memory bootstrapped from claude-fable-5-1).
 models = [
-  "gpt-5.6-sol",
+  # gpt-5.6-sol retired 2026-12-28 (author): Codex refuses it on the ChatGPT account.
   "claude-sonnet-5-5",
   "gemini-helium",
   "deepseek-v4.1-flash-1214",
@@ -134,12 +134,10 @@ default_persona = "rom-grad-bicurious"
 # pacing and repetition signal). Sapphic: the distinct view, with helium as the paid
 # Gemini lane. ergo on fsog-refugee for the consent lens.
 default_lanes = [
-  "gpt-5.6-sol:rom-grad-bicurious",
   "claude-sonnet-5-5:rom-grad-bicurious",
   # minimax-m4 replaces deepseek on rom-grad-bicurious (author 2026-12-26): nuance second only
   # to gemini-helium at moderate, a different voice, about a quarter of helium per chapter.
   "minimax-m4:rom-grad-bicurious",
-  "gpt-5.6-sol:sapphic-reader",
   "claude-sonnet-5-5:sapphic-reader",
   "gemini-helium:sapphic-reader",
   # gemini-helium also reads rom-grad-bicurious (author 2026-12-28): the subtlest reader on the
@@ -186,6 +184,7 @@ fact_auditor = "claude-opus-5-5"
 # gpt-6-astra was a one-day trial replaced by gpt-6-sol; gpt-6-sol was itself
 # retired 2026-09-26 and its gates erased.
 retired = [
+  "gpt-5.6-sol",  # 2026-12-28 (author): Codex refuses it on the ChatGPT account; gates stay on disk
   # Retired 2026-10-25 (author ruling): not different enough from
   # claude-opus-5-5. Gates stay on disk until the author rules on them.
   "claude-opus-4-8",
@@ -535,7 +534,7 @@ matcher = "claude-opus-5-5"
 
 [facts.slots]
 anthropic = "claude-opus-5-5"
-openai = "gpt-5.6-sol"
+# openai slot (gpt-5.6-sol) dropped 2026-12-28 (author): Codex refuses it. Quorum 2 of the remaining slots.
 # No Gemini in memory building (author ruling 2026-11-18): gemini-4-argon refused
 # ck-ch040 with finish=SAFETY, and a refusal still bills the input. kimi-k3.1-pro
 # fills the slot; on the ck-ch030 test it verified 870/918 claims ($0.71) against

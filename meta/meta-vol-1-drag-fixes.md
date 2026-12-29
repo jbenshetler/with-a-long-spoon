@@ -37,24 +37,29 @@ all four), {{Nachtmusik}} (the airport and the drive), {{Tannin}} (opens in Rand
 | Pace withholds Vee's words; reads Randi's want, misses the jealousy | {{Tannin}}, {{Swim Lanes}} ("He sees, and chooses") | the same withholding beat each evening |
 | Vee's shame turning into heat | {{Leave No Trace}}, {{A Round}} | re-explaining it |
 | Randi converting shame into pride | {{How It's Done}}, {{Fed}} | a second full conversion |
-| Food as relationship (thin apples, untouched stew) | {{The Bench}}, {{Swim Lanes}}, {{Portion}} | payoff only ({{Gone}}'s clean plate) |
+| Food as relationship (thin apples, untouched stew) | {{The Bench}}, {{Swim Lanes}}, {{Portion}} | payoff only ({{Gone}}'s clean plate, which stays) |
 | Cassie's warning | {{See You Later}}, {{Dear}} | another warning scene |
 
 ## Proposals
 
 ### 1. The Pace–Randi evenings
-Chapters 6, 11, 16, 19, 20, 23, 26 (seven of 26).
-- **{{Swim Lanes}} → the university strength room.** Randi spots him between sets; "Tell me"
-  between reps; his withholding made physical. Keeps the two things he gives, "I want us," and
-  her leaving.
-- **{{Gone}} → a Randi-only chapter at the house.** Brooke asks what time she'll be back;
-  "Fuck Brooke"; she eats at the chapter table. The truce reaches Pace and the reader only through
-  what she does next: arrives, eats his plate clean, stays. Also fills strand S3's 2→9 gap.
+Chapters 6, 11, 16, 19, 20, 23, 26 (seven of 26). No structural change is proposed; any drag in
+them should be found in the lines first.
+- **{{Swim Lanes}} and {{Gone}} stay as drafted (withdrawn 2026-12-28; the proposals were made from
+  reader complaints and chronology summaries, not the prose).** {{Swim Lanes}} depends on the hike
+  night and the house: the wet shirt, the deadbolt and the empty chair, "How was it?" taken back
+  off his tongue, her first leaving, him eating alone. It does not retell the hike: "She had asked
+  him how it was. He had never got to that." {{Gone}} carries what only works told to Pace in his
+  bed: the embellished shoe-store account, "I didn't think I'd like her this much," the threesome
+  images, the lamp speech and her stillness, staying and sleeping. "Fuck Brooke" is already there.
+  In both the ritual (deadbolt, "Tell me," the chill) is the baseline the drama breaks: she skips
+  the afterglow and leaves; she stays down, asks to be fed, sleeps. Cut it only where it is merely
+  repeated.
 - Keep {{Remembrance}}, {{Portion}}, {{Colors}}, {{Nachtmusik}} (each already varies the frame).
 
 ### 2. Retelling Vee's dates
-The hike told three or four times ({{Leave No Trace}}'s second movement, {{What to Wear}},
-{{Swim Lanes}}); the dinner told again in {{Dear}}'s Saturday.
+The hike told again in {{Leave No Trace}}'s second movement and {{What to Wear}} ({{Swim Lanes}}
+pointedly never tells it); the dinner told again in {{Dear}}'s Saturday.
 - **{{What to Wear}} → a diptych: the text, then getting ready for {{Two Towels}}** (refined with
   the author, 2026-12-28; about the current length, ~1,500 words). The closet raid split in two.
   - *Panel 1 — Thursday, the athletic-dorm dining hall (~650 words).* Keep the room and Theo, the
@@ -198,6 +203,6 @@ Outfits, rooms, shoes, cooking steps: line-level, per chapter (`wals-description
 - **Jacket promises** (`meta-plan-volume-arcs.md`, Volume 1 table): the kiss at {{How It's Done}},
   the lap-telling at {{Tannin}}, {{Swim Lanes}}, {{Remembrance}}.
 - **Do not spend:** "I don't tell her" stays in {{Remembrance}}; the forgery in {{Nachtmusik}}.
-- **Strand gaps:** strand C's longest gap is chapters 6–11; moving {{Swim Lanes}} keeps it
-  covered, cutting it would not.
+- **Strand gaps:** strand C's longest gap is chapters 6–11; {{Swim Lanes}} covers it. Brooke's
+  longest early gap (chapters 2→9) stands; {{Dear}} closes it.
 - Before any rewrite: `tools/praise_check.py` on what the move cuts.
