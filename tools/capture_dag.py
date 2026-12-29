@@ -916,6 +916,21 @@ def gate_problem(raw: str) -> str | None:
     return None
 
 
+# The v3 chapter frame's split fields (author 2026-12-29). Lanes whose history holds only
+# old-format gates copy that format and drop them (deepseek and helium on the ch18 trial),
+# so a v3 gate missing one is retried like a missing score line.
+V3_FIELD_RE = {k: re.compile(rf"(?im)^\W*{k}\W*:\W*\S") for k in ("DRAG", "AGAIN", "PEAK")}
+
+
+def gate_problem_v3(raw: str) -> str | None:
+    """gate_problem, plus the v3 frame's DRAG, AGAIN and PEAK lines."""
+    problem = gate_problem(raw)
+    if problem:
+        return problem
+    missing = [k for k, rx in V3_FIELD_RE.items() if not rx.search(raw)]
+    return f"incomplete (no {'/'.join(missing)} line)" if missing else None
+
+
 def mint_problem(raw: str) -> str | None:
     if not raw:
         return "blank"
@@ -1060,7 +1075,7 @@ def run_reader_v3(model_id: str, persona: str, agent_fn, to_n: int,
             label = f"{lane_name(model_id)}·{persona}·ch{n:02d}·{MEMORY}"
             prompt, prov = read_prompt_v3(d, model_id, persona, n)
             raw = call_with_retry(agent_fn, read_sys, prompt, label,
-                                  gate_problem, d, n, "gate")
+                                  gate_problem_v3, d, n, "gate")
             if not LEDGER_HEAD_RE.search(raw):
                 print(f"  note: {label} wrote no LEDGER", flush=True)
             write_doc(gp, f"*{PROTOCOL_V3}-{MEMORY} · gate ch{n:03d} · {lane_name(model_id)} · {persona} · "

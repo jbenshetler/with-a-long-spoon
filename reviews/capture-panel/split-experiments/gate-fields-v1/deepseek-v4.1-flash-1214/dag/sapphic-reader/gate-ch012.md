@@ -1,0 +1,48 @@
+*capture-dag-v3-grounded · gate ch012 · deepseek-v4.1-flash-1214 · sapphic-reader · prompt-sha efc776a68c61 · prose-sha 766e2fde3595 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch011..ch011 · history ch001..ch011 · ledger as of ch010 2f26aaf81c45 · layout chat · progress-v1 · 2026-12-28*
+
+**REACTION**
+
+Vee's back, and the relief of it is physical — I've had two chapters in that warm house and a man's kitchen and a woman leaving without her blanket, and now I'm in a dining hall that goes gold at six o'clock and three girls are shouting about a text message, and my shoulders came down about an inch.
+
+And it's the right chapter, too, because this is the house. Eleven chapters of *Pace's house, off six-fourteen, the gravel, the cut* — and she has never once been through his door, and now there's a door and a Saturday behind it and "not one word about what it was for." I've been reading toward this since chapter six and the book has been careful to keep me exactly as ignorant as she is, which is a strange thing to be grateful for.
+
+The text: *would you come to my house Saturday. Two o'clock.* Nothing else. Kayla's right, it's a ransom note — a man who asks what you want for dinner and waits for the real answer, and here he doesn't ask anything, doesn't tell her what to wear, doesn't say for what. He doesn't need to. And she's read it a thousand times. I know that read. That's the read where you examine a text so hard it stops being language.
+
+But the chapter is *what to wear*, and the answer it gives is so much better than a dress. It's the three women in that room reading her out loud. Meg — "What do you want him to think when he opens the door?" — and Vee opens her mouth and *nothing is in it.* Because nobody has ever asked her that. She's spent the book with the mother's voice on the outside of every outfit; nobody's asked her to say the thing herself. And she can't. And the church dress lands on all three faces at once without a word spoken about it — that's the mother somewhere three feet from the drawer. "How many buttons are we not doing?" Kayla is a joy, a whole unbroken bright stream of a friend. Meg saying "that one. You look like yourself" and Kayla, who has an opinion about everything and three about most things, saying only "yeah" — *that's* the moment. Two girls agree that the correct garment for a Saturday afternoon with the man who fed her in a brass cage of tea is *herself*, in a soft gray pullover with the wide neck that slides if she lets it. And then Meg's jacket off her own back, "Bring it back," because she works for her clothes and she knows what a jacket says.
+
+And then Meg's other sentence, which I put in my pocket: *"Everybody's different at the start. I said it about Danny. Word for word, I think. He's different. Sometimes they even are."* Meg is the calm one, dark-haired and level, the girl who lets a sentence finish. And Vee let it go by. "It didn't catch on anything." I know what it is to be the friend who has already said that sentence about somebody. And I also know the second half of what Meg said, *sometimes they even are* — and he is, he *is* different in the places that cost him nothing, and I've got mountains of evidence, and the sentence that's still hanging in the air over the whole afternoon is that she has never been through his door.
+
+And Cassie. Cassie capped her highlighter and laid the book face down on her knee, which from Cassie is as dressed up as anything gets, and it went through Vee all the way down, and I *felt* it go through. "I'd wear that to meet a boy's parents." Flat, correct, no flattery. And then the last word of the chapter's first half: Kayla said "or if you're spending the night," and Vee said "it's an afternoon" twice, and Meg told Kayla, "She's not spending the night," and Cassie said, without looking up, **"Probably."** One word. The mirror is still standing and it's still the one that reads a thing flat and correct, and it has just said the truest sentence in the chapter without raising its voice. She's going to spend the night. Or something is going to happen that means *probably* — and the mirror doesn't know what I know, which is what's in that bedroom under the tabletop.
+
+Then the drawer. The pale ones, satin, lace along the edge, at the back under the white and gray and the black she counts on — "that she had never yet had a reason to put on." And "Nobody was going to see them. It was an afternoon. She had said so twice. She took them out." And *she knew exactly what she was doing, and she did it anyway.* Face hot, Cassie's highlighter squeaking behind her, into the bathroom, the door shut. Satin cold and then warm by the time the jeans button over it. "A decision nobody had watched her make."
+
+That's the best thing in the book so far and it's a girl and her underwear. Because it's *hers*. Nobody arranged that. There's no Randi in this chapter, no man with a palm out, no hand on a bottle cap, no recording; three women and a drawer and a clip that gets left behind. She is buying her own want and she is the only one who knows the color of it, and after ten chapters of a machine on either side of her this is the first thing in the book she has done that nothing planned. Twelve days since one kiss and she's putting on the good satin and *lying to her friends about it.* The kinked hair — Kayla took the clip and left the caddy, and the hair is going down over her shoulders in copper and *big*, the way it gets big, which is the exact thing she's been hiding all book — the cardigan, the church buttons, the dimensions of the small mirror over the sink. She's going over there with her hair down, in her own soft gray, in another woman's jacket, in underthings she's never had a reason for. I want to be behind the wheel of whatever she's driving.
+
+What I'm carrying into the next chapter with both hands and my heart going quick: the bench. There's a table in that house with a top on it, and a girl in pale satin and good jeans and jeans buttoned over satin is going to walk through that door on a Saturday at two in the afternoon. Kayla's already said *there's no meal at two, he's not asking you over to eat.* Meg's already said *what do you want him to think when he opens the door.* Nobody in the room knows what's on the other side, and now the hairdresser's standing there with her mouth open on *bring a change of clothes* and the man is standing somewhere warm waiting to see who walks in.
+
+Please let Randi be in that house or not be in that house. Either way, I'm going to be reading in one sitting.
+
+**GATE 12 — What to Wear**
+DECISION: CONTINUE
+CAPTURE: 8
+NEXT: 10
+HEAT: 2
+ROMANCE: 2
+ALMOST-STOPPED: "It didn't catch on anything." — Meg's *sometimes they even are* went past Vee and I sat with that, and I'm the friend who has said that sentence out loud, and it was one small beat, and then the drawer opened.
+WHY: The first chapter in the whole book where nobody is arranging her — three women in a room, a mirror that quits at her bust, and Meg asking the one question no one has ever asked Vee. And then the pale satin, a want that belongs to nobody but her, and the hair left down. HEAT is the drawer, not a body: the charge of a decision nobody watched her make.
+
+**LEDGER**
++ LOVE: Kayla and Meg. "There's no meal at two." "What do you want him to think when he opens the door?" Meg's suede jacket, gone pale at the elbows, "Bring it back." Vee has a room, and the room is the healthiest thing in this book.
++ LOVE: the drawer. The pale satin at the back under the black she counts on, and "she knew exactly what she was doing, and she did it anyway." The first want in the book with no hand and no plan on the other end of it.
++ FEAR: she's going through the door in the afternoon, sure of nothing, and the thing I know and she doesn't is sitting in that bedroom with a tabletop on it.
++ SUSPICION: Cassie's "Probably." The mirror has said what's going to happen, flat and correct, without one bit of information the rest of them have.
++ WAITING: the house. The door at two o'clock. Whether Randi is in it.
++ GRUDGE: I can't believe the book is still holding the bench over my head at 46%.
+~ [S1.1] SHIFTED: nobody is directing this afternoon. The door opens Saturday and there's no date-shaped plan in it you could recognize from chapter one — he didn't say what to wear, didn't say for what. That's the plan shape I trust least.
+~ [F1.2] SHIFTED: the face isn't the mask anymore — the clothes are. The church dress went back on its hanger, and something else went into a drawer instead.
+~ [F8.2] SHIFTED: the boundaries are crumbling differently: the church buttons and the mother got shut away in a bath mat, and she did it herself, no hand out.
+~ [F9.2] SHIFTED: the mirror is standing, and it got the last word of the half — "probably" — with its book face down. Vee reached past the denim to the faux leather and Meg stopped her; someone else is making her less small.
+~ [W10.7] FADED: the sentence the siren took hasn't come up since. The phone is faceup on the table now and what's in it is *Saturday, two o'clock.*
+~ [W10.8] SHIFTED: the flannel was on her pillow at this exact hour, and she still doesn't have a reason to put it on, and Pace has invited her into the house anyway.
+~ [L8.1] DEEPENED: the brass cages, the dog-eared single page, and now a Saturday at two with a girl choosing what to wear who has never been through his door.
+~ [W8.5] DEEPENED: the bench is in the house and the girl is going to the house. That's the whole countdown now.
