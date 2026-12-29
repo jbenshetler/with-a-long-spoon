@@ -6,6 +6,22 @@
 # Entries for findings not currently flagged are KEPT on purpose; only --prune-allow removes them.
 
 [[ok]]
+fp     = "ed00e5e88475"
+slug   = "fed"
+term   = "thousand"
+text   = "The flute came cold and beading and she touched the stem and did not think about the number again. She rolled her jeans the way Randi's were rolled and put her feet down into water hot enough to make her breathe in, and sat back. She had seen this a thousand times on her phone, girls with their feet in the water and a mimosa in one hand and the other hand held up to the camera, a whole Sunday spent on being looked after. She had admired every one of them, and never let herself want it. She did her own, at her desk, in the good light. The plum of her toes came up at her through the water, dark and then bright."
+cut_by = "2e63b299"
+note   = "author 2026-12-29: new ordinary use in the salon first-time paragraph ('seen this a thousand times on her phone'), not the cut ordering line"
+
+[[ok]]
+fp     = "7736e5c7edc8"
+slug   = "fed"
+term   = "thousand times"
+text   = "The flute came cold and beading and she touched the stem and did not think about the number again. She rolled her jeans the way Randi's were rolled and put her feet down into water hot enough to make her breathe in, and sat back. She had seen this a thousand times on her phone, girls with their feet in the water and a mimosa in one hand and the other hand held up to the camera, a whole Sunday spent on being looked after. She had admired every one of them, and never let herself want it. She did her own, at her desk, in the good light. The plum of her toes came up at her through the water, dark and then bright."
+cut_by = "2e63b299"
+note   = "author 2026-12-29: new ordinary use in the salon first-time paragraph ('seen this a thousand times on her phone'), not the cut ordering line"
+
+[[ok]]
 fp     = "c53f60b25041"
 slug   = "leave-no-trace"
 term   = "rock at"
