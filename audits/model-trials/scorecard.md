@@ -27,5 +27,5 @@ Screens only; the author's read decides (`tools/model_trial.py`).
 | minimax-m4 | rom-grad-bicurious | 1 | 3/5 | 0.68 | 9.27 / 0.65 | claude-sonnet-5-5, deepseek-v4.1-flash-1214, ergo-1.0, gemini-3.8-flash, gemini-4-argon, glm-5.3, gpt-5.6-sol | 2026-12-26 |
 | minimax-m4 | fsog-refugee | 1 | 3/5 | 0.73 | 9.00 / 0.78 | claude-sonnet-5-5, deepseek-v4.1-flash-1214, ergo-1.0, gpt-5.6-sol | 2026-12-26 |
 | ergo-1.0 | fsog-refugee | 1 | 4/5 | 0.45 | 8.88 / 0.80 | claude-sonnet-5-5, deepseek-v4.1-flash-1214, gpt-5.6-sol | 2026-12-26 |
-| gpt-6.2-sol | ch30 | 99.7% (580/582) | 63.7% | 72.4% | 2026-12-27 | `audits/model-trials/gpt-6.2-sol/ck-ch030/report.md` |
-| gpt-6.2-sol | ch50 | 99.3% (884/890) | 70.8% | 61.9% | 2026-12-27 | `audits/model-trials/gpt-6.2-sol/ck-ch050/report.md` |
+| gpt-6.2-sol | ch30 | 99.7% (580/582) | 63.7% | 72.4% | 2026-12-27 | (report not kept) |
+| gpt-6.2-sol | ch50 | 99.3% (884/890) | 70.8% | 61.9% | 2026-12-27 | (report not kept) |
