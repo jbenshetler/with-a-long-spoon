@@ -156,6 +156,17 @@ Author-approved cuts, close third on Vee (what she senses, thinks or feels; no n
   together." The rooms-full-of-uniform-sorority-girls description recurs by design here;
   check later SATC settings for a third pass in the same register.
 
+## Author ruling 2026-12-28 — Smoothie Bird room read cut (overrides 2026-11-03 for `:97` only)
+
+- `:97` room read cut to two sentences (leggings, cardigan, walls out; "dressed in the same room"
+  kept for `:145`). The rest of the 2026-11-03 ruling stands.
+- `:101` the shelf stands: it sets up Vee learning to be looked at, "a thing the room could turn
+  and look at," turned at `:203`. Only the hanging feet are cut (a {{See You Later}} repeat; `:165`
+  keeps them) and the sweating drink, which appears once, at `:165`, as the setup for Randi's
+  "cool and a little damp" hand (`:177`).
+- `:199–203` the 2026-11-22 goodbye stands: the hug escalates the goodbye staircase from
+  {{See You Later}}'s. Only "held her a second by the arms" is cut (the {{See You Later}} gesture).
+
 ## SATC template pass — 2026-11-22
 
 Cross-chapter copies of the Randi–Vee meal narration, ruled item by item (`audits/structural/vol1-2/satc-template-grid.md`, Rulings; vol1 C5 in `audits/structural/rulings.md`). Line numbers before the edit.

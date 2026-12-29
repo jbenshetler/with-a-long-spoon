@@ -121,23 +121,14 @@ the meaning.
 Sit-down Vee–Randi brunches in Volume 1 go from three to one; the next, {{One Bite}}, is at a new
 place.
 
-**3a. Fold {{Dear}}'s Brooke encounter into {{See You Later}}, at the end of the hour.**
-- The two chapters stage the same scene (a high window table in a sorority café); merging removes
-  that repeat.
-- Not too fast: Randi already says "Love you, girl" after one hour; Brooke's "who's your new
-  friend?" lands best when Vee is new; "Vee's my dear friend" becomes Randi's visible overclaim.
-  The hand needs the table: across a table it can pass as platonic, on a walk it cannot.
-- Mechanics: "oh no, I have a meeting" becomes Brooke and the tall sister arriving; "We missed you
-  Thursday" (chapter night) stands; Randi takes Vee's hand on the tabletop, then leaves with them
-  for chapter; the sidewalk hug and "See you later" happen in front of the sisters.
-- Brooke's longest Volume 1 gap shrinks from chapters 2→9 to 2→4.
-- {{Dear}}'s Saturday movement (Vee tells Cassie, "I did it. Me.") stays as its own short chapter;
-  the title loses its "dear friend" referent (title decision is the author's).
-- {{Dear}}'s Friday extraction ("You let him choose for you. And you liked it."; "your man"; "Ask
-  and then ravish"): cut, or fold the best lines into {{How It's Done}}'s Sunday.
-- References to update: `broken-in.md:29` ("Randi's sister from the smoothie shop"),
-  `on-her-floor.md:125` (Brooke: "And the smoothie shop—"), `how-its-done.md:199` ("the smoothie
-  place still to set against the doubt").
+**3a. Keep {{Dear}}'s Friday; cut its re-staging of {{See You Later}} (author 2026-12-28; done).**
+The fold was withdrawn. {{See You Later}} (Sep 9) comes before Vee meets Pace ({{Substitution}},
+Sep 17), so the Friday's heat ("You let him choose for you. And you liked it."; "Because of him.";
+the no-bra lift; "Ask and then ravish") could not move there, and the hand in front of Brooke needs
+the two weeks of friendship behind it. Instead the café's room read was cut to two sentences, with two small
+repeats out of the shelf and the goodbye (`meta-triage-dear.md`, 2026-12-28). The shelf and the
+both-arms hug stand: the first sets up Vee learning to be looked at, the second is a step on the
+goodbye staircase.
 
 **3b. Keep {{How It's Done}}'s Sunday as the booth brunch.** Its conversation needs a still,
 private table (the extraction, the water-glass tell, "You don't have to tell me"), and it carries
