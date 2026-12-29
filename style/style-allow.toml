@@ -2195,6 +2195,13 @@ text = "He put his mouth to her, a kiss first, low on the soft swell of her, the
 note = "propulsive appositive in the bench register; existential reads as intended"
 
 [[ok]]
+fp   = "1e990ac30a26"
+rule = "a-small"
+file = "scenes/fed.md"
+text = "She did the small arithmetic, the kind that ended in Thursday, and found that Thursday would survive it."
+note = "author sign-off 2026-12-29, Fed salon redraft"
+
+[[ok]]
 fp   = "3bd177e26b85"
 rule = "filter-verbs"
 file = "scenes/fed.md"
@@ -2223,6 +2230,13 @@ text = "Randi was already at a table against the glass, sunglasses pushed up int
 note = "author: stands (2026-11-06)"
 
 [[ok]]
+fp   = "73bda273c31c"
+rule = "filter-verbs"
+file = "scenes/fed.md"
+text = "Randi was already up in the chair at the end with her jeans rolled to the knee and her feet in the water, and she did the thing where she saw Vee and her whole face opened, as if Vee arriving were the good news she'd been waiting on all weekend."
+note = "author sign-off 2026-12-29, Fed salon redraft"
+
+[[ok]]
 fp   = "87a266ec6564"
 rule = "filter-verbs"
 file = "scenes/fed.md"
@@ -2244,6 +2258,13 @@ text = "She heard herself reaching for it and reached anyway."
 note = "self-aware reach ('She heard herself reaching for it') doing intentional work; keep"
 
 [[ok]]
+fp   = "c39bc99c548e"
+rule = "filter-verbs"
+file = "scenes/fed.md"
+text = "She was still watching when she noticed that she was, and the heat came up her face, and she made herself look up — and found Randi watching her."
+note = "author-approved stare beat 2026-12-29; the noticing is the beat (she catches herself)"
+
+[[ok]]
 fp   = "01c1e7609741"
 rule = "the-way"
 file = "scenes/fed.md"
@@ -2256,6 +2277,13 @@ rule = "the-way"
 file = "scenes/fed.md"
 text = "She said it the way you hand someone a coat they'd left behind."
 note = "scene review 2026-07: author accepted; load-bearing 'the way' simile, keep"
+
+[[ok]]
+fp   = "2be8dcb83297"
+rule = "the-way"
+file = "scenes/fed.md"
+text = "Vee didn't look down the street for who might have seen them, the way she had the first time."
+note = "author sign-off 2026-12-29, Fed salon redraft"
 
 [[ok]]
 fp   = "3b9aad1caa44"
@@ -2291,6 +2319,13 @@ rule = "the-way"
 file = "scenes/fed.md"
 text = "Vee laughed again, glowing, caught all the way through."
 note = "Re-armed by author-approved 26a edit (2026-11-22); 'all the way through' is the literal idiom, previously accepted (meta-triage-fed.md)"
+
+[[ok]]
+fp   = "b380ffd5f842"
+rule = "the-way"
+file = "scenes/fed.md"
+text = "She rolled her jeans the way Randi's were rolled and put her feet down into water hot enough to make her breathe in, and sat back."
+note = "author sign-off 2026-12-29, Fed salon redraft"
 
 [[ok]]
 fp   = "bd0e61fea34d"
@@ -2342,11 +2377,25 @@ text = "Like there was no clock."
 note = "near-dialogue 'like there was no clock'; keep"
 
 [[ok]]
+fp   = "2c9420e9013d"
+rule = "there-was-were"
+file = "scenes/fed.md"
+text = "Sunday's salon was a long narrow room off Main, a row of big padded chairs down one wall with a basin at the foot of each, and across from them a wall of little bottles, every color there was, ranked by shade like a paint store."
+note = "author sign-off 2026-12-29, Fed salon redraft"
+
+[[ok]]
 fp   = "e1f81bd5e9a1"
 rule = "there-was-were"
 file = "scenes/fed.md"
 text = "Like there was no clock anywhere in the world.\""
 note = "Dialogue ('Like there was no clock anywhere in the world'), and reader-praised by gpt-5.6-terra and gpt-5.6-sol as the positive image against Randi's hurried invented lover."
+
+[[ok]]
+fp   = "208ce664d37a"
+rule = "warm"
+file = "scenes/fed.md"
+text = "\"Good,\" Randi said, and laid her hand over Vee's again, and left it there, warm, and Vee felt the word settle into her and stay."
+note = "author sign-off 2026-12-29, Fed salon redraft"
 
 [[ok]]
 fp   = "22af139847ff"
@@ -2375,6 +2424,13 @@ rule = "warm"
 file = "scenes/fed.md"
 text = "\"Good,\" Randi said, and reached across and laid her hand over Vee's, and left it there, warm, and Vee felt the word settle into her and stay."
 note = "Literal skin temperature on the chapter's closing gesture; four cold readers logged this hand. Sole owner of 'warm' in the closing movement."
+
+[[ok]]
+fp   = "f1e3a49aeec4"
+rule = "warm"
+file = "scenes/fed.md"
+text = "When the massage was done, a second girl brought a little tray across the armrest and a bowl of warm water, and took Vee's fingers one at a time, and the plum came off them onto the cotton."
+note = "author sign-off 2026-12-29, Fed salon redraft"
 
 [[ok]]
 fp   = "739b82a7a3eb"

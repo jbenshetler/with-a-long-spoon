@@ -1,6 +1,6 @@
 # Portion
 
-*[SCENE] · Pace's POV, close third · Sunday evening, the day of Randi's brunch with Vee · Pace's kitchen, then his bed. The woman is **Randi**; Vee does not appear — they talk about her.*
+*[SCENE] · Pace's POV, close third · Sunday evening, the day of Randi's salon morning with Vee · Pace's kitchen, then his bed. The woman is **Randi**; Vee does not appear — they talk about her.*
 
 ---
 

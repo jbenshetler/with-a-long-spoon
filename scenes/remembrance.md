@@ -100,7 +100,7 @@ It came at his ear, the way it always came, and he knew what she wanted, and he 
 
 He did not ask what else Vee had told her. He moved in her and she made a sound and her heels pressed into the backs of his thighs.
 
-"Sunday," Randi said. "Lunch." Eyes still shut. "Girl things."
+"Sunday," Randi said. "Nails." Eyes still shut. "Girl things."
 
 He let that be girl things.
 
