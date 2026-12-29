@@ -1,34 +1,38 @@
-*capture-dag-v3-grounded · gate ch018 · claude-sonnet-5-5 · rom-grad-bicurious · prompt-sha 7dcecc918d97 · prose-sha 6cb1633e3832 · dated · memory grounded: facts ck-ch010@consensus (audited, 3 non-fact sentence(s) dropped, 3 trimmed) (stale) + raw ch011..ch017 · history ch001..ch017 · ledger no seed d7d624d87781 · 2026-12-19*
+*capture-dag-v3-grounded · gate ch018 · claude-sonnet-5-5 · rom-grad-bicurious · prompt-sha 5dcb675ea050 · prose-sha 5ea71571ed51 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch011..ch017 · history ch001..ch017 · ledger as of ch010 2cd414e1b140 · layout chat · progress-v1 · 2026-12-29*
 
-Oh, Vee. You gave her the table.
+REACTION
 
-Everything in me tightened at "this one table in his bedroom... ungainly." Vee has no idea what she's describing. She's calling it the first thing he ever designed, before he knew what he was doing. It's the bench, the one Randi lay facedown on, and she's describing it to Randi over mimosas like it's a quirk. Randi's eyes go bright, then she says "hold that thought, babe" and bolts. I don't think she went to the bathroom to cry. I think she went to text him, or to stand somewhere with her knuckle in her teeth. Either way I'd kill for that scene. The book keeps shutting me out of her head right when I most want in.
+Oh, that's a gut-punch dressed as a spa day. The first half is pure joy. Vee grinning, no bag, her hair "its own wild country," and the ladle line, lifting the middle out of the story so the surface closes without a hole. Then the zipper stopped halfway because she gave her panties away and can't undress in front of Cassie. That's the funniest, most honest beat in the chapter. And Cassie reading the grin and saying "Don't wait up, lover" with no idea what she's said. "You need to get your brain back from your boyfriend." I love her and I'm scared for her.
 
-The brunch is also uncomfortable in a new way. Randi's lie is a sad ex-boyfriend who was "in a hurry," and I know she spent Friday night alone, hearing this very night get lived somewhere else. Her Kentucky is leaking too: the esses running long, the eyes going liquid on one mimosa. Vee reads it as "a little drunk" and moves on. She keeps moving on. "You're lucky, not caught" is the cruelest kind-sounding line yet. Randi is blessing the thing that's hurting her, and she's doing it with her hand over Vee's.
+The salon is where I got chills. Randi has changed. It's still the warm interrogation, but now she's dosing it: "Did you do anything to get ready for him?" and then the toenails, "You did them for him." She stops the pedicure and sends the girl away so she can look at Vee's feet. Then the polish. Vee copies Randi's dark blue "Same as hers," and Randi has her whole attention on Vee's hands. The esses running long, the Kentucky leaking up with no wine in her. That's the tell I've been waiting for, and Vee decides it's a mimosa.
 
-The honor society ask got me, because it was so small. "Will you come?" And then "Brooke has the officers in a meeting," the phone turned face down, the delight draining out from under the smile. I believe the Brooke excuse and I don't. Vee takes it and says "Really." I wanted Randi to just show up.
+Then the table. "There's this one table in his bedroom. Ungainly." Randi's foot jumps and the blue runs. THE BENCH. Vee described the bench to Randi as an ugly table, and Randi sat there with her toe jerking and said "In his bedroom" bright as a bell. It's the first time those two have touched the same object from opposite sides. I nearly dropped my phone. And Vee still doesn't know what it is, which is almost worse.
 
-The kiss is longer now, and Vee doesn't look for witnesses anymore. That's the turn. "Your man Pace doesn't know how lucky he is, gorgeous" made my stomach drop in a good way.
+The cookie story is a lovely cover-up, and the honor society hurt: Randi can't come, "Brooke has the officers," the one thing Vee asked for. It rings true and false at once. Does she really have a meeting, or can't she stand to watch Vee in Pace's dress? Then the second kiss, longer, and Vee doesn't look for who's watching. "Your man Pace doesn't know how lucky he is." Oof. Vee's drifting toward her without noticing.
 
-Cassie is the quiet ache. "Get your brain back from your boyfriend" is wrong and kind, and Vee lets it stand. The bare-under-the-skirt moment is a nice small beat, her editing herself in front of her best friend. But Vee has now ladled the middle out of the story twice, for two different listeners, and the only one who got it all is a man holding a pair of folded green panties. I'm waiting for the bill on that.
-
-Gripes: no Pace head, and heat is mostly memory. The ID and zodiac bit and the cookies story were fun but ran long.
+Gripes: the salon is long, and I skimmed the price-arithmetic and the Leo bit. But the table paid it all off.
 
 GATE 18 — Fed
 DECISION: CONTINUE
-CAPTURE: 8
-NEXT: 9
-HEAT: 1
-ROMANCE: 2
-ALMOST-STOPPED: none. Mild drag in the Rho Kap cookie story.
-WHY: Vee hands Randi the bench-table detail without knowing what it is, and Randi's Kentucky and her bolt from the table are the best dramatic irony in a while. The longer kiss and the honor-society snub keep the dread climbing.
+CAPTURE: 9
+NEXT: 10
+HEAT: 2
+ROMANCE: 3
+ALMOST-STOPPED: none
+DRAG: The price-board arithmetic and Leo-horoscope stretch early in the salon.
+AGAIN: Another brunch-style interrogation of Vee by Randi (ch15). It built: she's closer, hungrier and less disguised this time.
+PEAK: "Except there's this one table in his bedroom... It's sort of… awkward. Ungainly."
+WHY: Vee describing the bench to Randi as an ugly table, with Randi's foot jerking and the blue polish running, is the best dramatic-irony beat yet. The longer kiss and the missed induction have me desperate for the next chapter.
 
 LEDGER
-+ FEAR: Vee described the "ungainly" walnut table to Randi, and Randi bolted. The bench is now out of the bedroom and into the plan.
-+ SUSPICION: Randi's old-boyfriend story is a cover for a lonely Friday night. She wasn't with anyone.
-+ SUSPICION: Randi's Brooke excuse for skipping the induction may be real, or may be her pulling back from Vee in public.
-+ WAITING: Randi's face after she leaves the table, and what she does with "the table in his bedroom."
-~ F15.3 SHIFTED: Vee again withheld the middle from Randi, and Randi again didn't push.
-~ F4.1 DEEPENED: Cassie only gets the sanded-down version, and Vee lets her think "boyfriend."
-~ S4.2 DEEPENED: Randi's Kentucky vowels leak in over one mimosa, and Vee reads it as drunk.
-~ W15.5 ANSWERED: The kiss came again, longer, and Vee welcomed it without scanning for witnesses.
++ LOVE: Vee describing the bench as "ungainly" while Randi's toe jumps and the polish runs.
++ LOVE: The zipper stopped halfway because Vee has no panties and can't undress in front of Cassie.
++ FEAR: Randi skipping the induction means Vee's big night in Pace's dress will have neither friend watching, and I suspect Randi's reason isn't Brooke.
++ SUSPICION: Randi's Kentucky vowels leak when she's wanting, and Vee keeps blaming wine.
++ WAITING: Vee finding out what the "table" is.
++ WAITING: Randi hearing Pace's version of Friday, and what Pace gives her.
+~ F4.1 DEEPENED: Cassie is told only the edited version and calls Pace "your boyfriend" without knowing.
+~ F9.1 SHIFTED: Brooke is now the stated reason Randi can't come, and I doubt it.
+~ S9.3 DEEPENED: Randi's real voice leaks more, and Vee reads it as drink.
+~ F5.3 DEEPENED: Randi's steady face is slipping in public now, not only in bed.
+~ F13.1 DEEPENED: Vee handed Randi the bench itself without knowing it.

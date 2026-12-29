@@ -964,8 +964,9 @@ def call_with_retry(agent_fn, system: str, prompt: str, label: str,
     raises, which ends this reader's run: the lane never proceeds past a chapter
     it has no usable gate for (her later reactions would be read without it).
     Each rejected response is kept under .failed/ for diagnosis."""
+    ask = prompt
     for attempt in (1, 2):
-        raw = (_transient_retry(agent_fn, system, prompt, label) or "").strip()
+        raw = (_transient_retry(agent_fn, system, ask, label) or "").strip()
         problem = check(raw)
         if problem is None:
             if attempt == 2:
@@ -974,6 +975,14 @@ def call_with_retry(agent_fn, system: str, prompt: str, label: str,
         saved = save_raw(d, n, label, raw, attempt=attempt)
         if attempt == 1:
             print(f"  RETRY {label}: {kind} {problem} — {saved}", flush=True)
+            # A reader whose history holds only old-format gates copies that format
+            # (2026-12-29: minimax and deepseek dropped DRAG/AGAIN/PEAK twice on an
+            # identical resend). Name what was missing on the retry.
+            m = re.search(r"\(no ([A-Z/-]+) line\)", problem)
+            if m:
+                ask = (prompt + "\n\n(Your gate block must include every line of the "
+                       f"format, including {m.group(1).replace('/', ', ')}; "
+                       "\"none\" is a complete answer for any of them.)")
     raise RuntimeError(f"{kind} for {label} failed twice ({problem}) — {saved}")
 
 

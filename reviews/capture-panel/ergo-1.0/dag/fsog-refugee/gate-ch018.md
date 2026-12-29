@@ -1,31 +1,36 @@
-*capture-dag-v3-grounded · gate ch018 · ergo-1.0 · fsog-refugee · prompt-sha 9df7469f396c · prose-sha 6cb1633e3832 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 2 trimmed) + raw ch011..ch017 · history ch001..ch017 · ledger as of ch010 9815a0704fe7 · layout chat · 2026-12-20*
+*capture-dag-v3-grounded · gate ch018 · ergo-1.0 · fsog-refugee · prompt-sha 67478bef8a74 · prose-sha 5ea71571ed51 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch011..ch017 · history ch001..ch017 · ledger as of ch010 fbc83523c698 · layout chat · progress-v1 · 2026-12-29*
 
-Black walnuts and benches—oh, I *knew* that thing! Randi did too. She knew before she heard where it was. The black walnut, the "full," the awkward body of it, the old self that won't stay buried? That was the same woman who got off riding Pace in ch11 while telling him about another woman. And Vee innocently offering up her own not-knowing—a bench disguised as a table?—I just watched her walk straight into the room where Randi keeps her most loaded object. That made me sit up.
+Cassie saw the seam and didn’t pull it. That half-second look, and then she matches Vee’s grin anyway. Thank you. After all the people trying to get a story out of Vee, Cassie lets her keep one. And what a morning-after: no bag, hair a disaster, bare under the skirt, smiling at red lights. She is so happy it made me happy before I remembered to be suspicious. She still edits out the middle and can’t unzip in front of Cassie, so shame hasn’t packed its bags. But the mother-word can come and she doesn’t much mind it this morning. That’s new.
 
-But Randi got everything this brunch and still got nothing. She took the mimosas and the easy money, the Leo card, the Leo card with her thumb—you love to be looked at—and somehow she turned getting dressed into a campaign, dinner into a painting, and then Vee says it: "I wanted it. And I took it. For once." I felt that in my stomach. Randi’s little squeeze of *good* could almost be a blessing. She’s the one who keeps pushing Vee to let go, be naughty, stop managing—but when Vee actually chose something real, something hers, Randi's eyes went liquid and she had to leave the table.
+Randi saving the plum toenails got me. She sees exactly what they mean and doesn’t make Vee ridiculous for it. The long massage, “you’re lucky,” the hand over hers—she can be so tender it feels like being known. Then she refuses to let Vee tell the night as something Pace did: *What did you do to get ready? Why are you telling me like it’s a confession?* And Vee says, “I wanted it. And I took it. For once.” Randi’s “Good” went all the way through me. That’s the hell of her: it’s real permission, and it’s also an expert lock opening. She can bless Vee’s appetite and collect every word of it in the same breath.
 
-The toe thing is filthy and awful. "For him" to Randi's thumb, painting—he knows where she was looking, he knows she left herself a little trail. Vee thinks she's confessing. Randi hears Vee wanting Pace and uses it to turn the knife. I don't think Randi meant every question as a cruelty; some of it is a real hand over hers, a real *you're lucky*, a real inability to let Vee be ashamed. That’s what gets me. Her tenderness and her hunger keep making the same moves. She gets Vee to say her own yes, then has to leave the room.
+The bench made me sit straight up. One “ungainly” bedroom table and Randi’s foot jumps, polish streaking everywhere. She knows exactly what Vee saw. For once her body tells on her before she can arrange the room. Then she misses the induction and within minutes has Vee laughing so hard the disappointment disappears. That’s care. It’s also control. Both, always both with her.
 
-That invitation wrecked me. Vee finally asks for something huge and ordinary: *please come see me*. Randi can't, because Brooke owns that afternoon. And then she repairs it with that ridiculous cookie story—and it works. Vee laughs until her glass has to go down. I love that Randi can make the afternoon hers again without giving Vee what she asked for. I hate how much I loved it. Vee got laughter and no witness to her actual induction, and I’m not supposed to notice that?
+And the kiss is different. Vee meets it, lets it go on, doesn’t check the street. That part is hers. Then: “Your man Pace doesn’t know how lucky he is.” Randi. You don’t get to take an extra taste and hand him back to her like a hall pass. She knows exactly what she’s withholding. My stomach flipped and my skin crawled.
 
-And the goodbye. No window-checking this time. Vee meets it, Randi takes a little more, and there it is. That’s a turn. But "Your man Pace"—oh, Randi. Claiming the kiss and marking the fence in the same breath. Vee drove home light. I sat there suspicious and aching, because Randi gave her back the feeling of being lucky and still didn’t give her the truth.
+Next, please: the induction, the burgundy dress, and one question Randi can’t turn into a story. My 1 a.m. text would be: *Randi saved the toenails and gave her “Good” and I still want to shake the truth out of her. Also, THE BENCH JUST ENTERED THE CHAT.*
 
 GATE 18 — Fed
 DECISION: CONTINUE
 CAPTURE: 9
-NEXT: 9
-HEAT: 2
+NEXT: 10
+HEAT: 1
 ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: Vee finally said "I wanted it. And I took it" and then met the second kiss without checking the windows. Randi can love her wanting and still leave her un-witnessed; that contradiction is killing me.
+DRAG: none
+AGAIN: Randi drawing Vee’s confession out over a treat, as in ch15’s “How It’s Done” — it builds: this time she also gives Vee real permission, and the bench makes Randi lose her own composure.
+PEAK: “I wanted it... And I took it. For once.”
+WHY: Vee owning the wanting is the payoff I’ve been reading toward, and Randi’s “Good” is both real tenderness and another hook. The smeared polish and “your man Pace” keep the whole lovely afternoon rotten underneath; I need Vee to see the frame.
 
 LEDGER
-~ W10.3 SHIFTED: Vee now says the quiet part to Randi — "I wanted it. And I took it. For once." Randi hears it, answers "Good," and then leaves the table. The first yes is said, but what Randi does with the whole story remains the test.
-~ F6.1 DEEPENED: Randi can bless Vee's wanting and still flinch from the evidence of its being directed at Pace; her liquid eyes and sudden bathroom exit give her away.
-~ G9.2 SHIFTED: Randi now makes Vee name her own preparation and wanting rather than rewriting it as helplessness — but she still turns each admission into evidence for her own case.
-~ S9.4 SHIFTED: The kiss deepens and Vee meets it without checking the windows; Randi's immediate "Your man Pace" keeps the fence between them intact.
-+ LOVE: Vee's bare "I wanted it. And I took it. For once" — no apology, no costume, just ownership.
-+ GRUDGE: Randi can't attend the induction and immediately makes Vee laugh the hurt away; comfort and deflection are the same move with her.
-+ SUSPICION: Randi knows what that bedroom "table" is. The walnut and the "full" design set off more than casual interest.
-+ WAITING: The induction. I want somebody to witness Vee's actual achievement, not just her appetite — and I want to see what Randi does with the bench.
-~ L9.3 FADED: Cassie is offscreen for the big yes now, and Vee's editing means Cassie no longer gets the whole story; my grudge is going quiet because Cassie is simply being left out of the room.
+~ L9.2 DEEPENED: Cassie sees the edit and doesn’t pull at it; she lets Vee keep the happiness and the private middle.
+~ W10.3 ANSWERED: Randi hears Vee claim the wanting and says “Good”; she doesn’t rewrite this one, whatever it costs her.
+~ G9.3 SHIFTED: This time Randi refuses the passive version and makes Vee name the campaign and the taking. I still don’t trust what she’ll do with it.
+~ F9.1 SHIFTED: Vee can own wanting in front of Randi now; the new risk is that Randi’s permission becomes another reason to hand her the pen.
+~ F6.1 SHIFTED: Randi can bless Vee taking what she wants, but “that gone on somebody” still makes her accent and eyes give her away; sharing Vee’s body is easier than sharing Vee’s heart.
+~ S9.4 DEEPENED: Vee meets the longer kiss and doesn’t look for witnesses; Randi still hides behind “your man Pace.”
++ LOVE: Randi’s clean “Good” — for one second she blesses Vee’s appetite instead of making it a confession.
++ GRUDGE: “Your man Pace” — Randi takes the longer kiss and still hands Vee the story that keeps herself invisible.
++ SUSPICION: Randi is more gone than she admits: the accent, the liquid eyes, the smeared polish, and the kiss all tell on her.
++ WAITING: The induction — the burgundy dress, who shows up, and whether Randi’s absence costs her anything.
++ WAITING: Vee connecting the “ungainly” bedroom table to Randi and asking one question Randi can’t smooth over.

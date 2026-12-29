@@ -82,7 +82,18 @@ applies them and does not restate them:
    *building*, and a designed rhyme with BUILT support stands.
 6. **Retired lanes are evidence but cannot be re-checked.** Weight a retired model's lone
    note (e.g. gpt-5.6-sol's "courtship pattern") as one reader.
-7. **Smallest fix first.** Line before chapter before structure; within structure, change
+7. **A before/after compares like with like.** When a revision is judged by re-reading,
+   the baseline is the old prose read under the *same* prompt (a split experiment,
+   `capture_dag.py --experiment`), never the old gate if the prompt has changed since.
+   Worked case: {{Fed}} (ch18), 2026-12-29, first compared against old-prompt gates;
+   the same-prompt bistro reads (`split-experiments/gate-fields-v1/`) are the baseline.
+8. **A Sonnet DRAG alone is never actionable.** The gate's DRAG field gives Sonnet 5.5 a
+   slot it always fills: on {{Fed}} both Sonnet lanes named a drag on both the bistro and
+   the salon read (4 of 4), each time a different passage, and flagged the Leo exchange
+   only on the second read though it was word for word the same; no other vendor named
+   any drag on either. Act on a DRAG only when a second vendor names the same passage.
+   Sonnet's AGAIN and PEAK held up against the other vendors; read those.
+9. **Smallest fix first.** Line before chapter before structure; within structure, change
    an instance in place (elide the recount, keep the reception) before moving or merging
    chapters.
 

@@ -278,10 +278,13 @@ def load_models() -> list[str]:
         return list(tomllib.load(fh)["capture"]["models"])
 
 
-def gather(chapter: int, models, personas, old_rev, new_rev, revs):
+def gather(chapter: int, lanes, old_rev, new_rev, revs, old_experiment=None, missing=None):
+    """lanes: (model, persona) pairs. old_experiment: read the OLD gate from
+    split-experiments/<name>/ (worktree) instead of git, so a re-read under a changed
+    prompt is compared with the old prose read under the SAME prompt (author 2026-12-29)."""
     rows, first, same = [], [], []
-    for m in models:
-        for p in personas:
+    for m, p in lanes:
+        if True:
             path = f"{PANEL}/{m}/{LANE_DIR}/{p}/gate-ch{chapter:03d}.md"
             if new_rev:
                 new_t = batch_show([f"{new_rev}:{path}"])[0]
@@ -290,8 +293,14 @@ def gather(chapter: int, models, personas, old_rev, new_rev, revs):
                 new_t = fp.read_text() if fp.exists() else None
             new = parse_gate(new_t)
             if not new:
+                if missing is not None:
+                    missing.append(f"{m}/{p}")
                 continue
-            old_t = batch_show([f"{old_rev or 'HEAD'}:{path}"])[0]
+            if old_experiment:
+                op = ROOT / PANEL / "split-experiments" / old_experiment / m / LANE_DIR / p / f"gate-ch{chapter:03d}.md"
+                old_t = op.read_text() if op.exists() else None
+            else:
+                old_t = batch_show([f"{old_rev or 'HEAD'}:{path}"])[0]
             if old_t == new_t:
                 same.append(f"{m}/{p}")
                 continue
@@ -307,8 +316,14 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=(__doc__ or "").split("\n\n")[0],
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--chapter", type=int, required=True, help="reader-sequence number")
-    ap.add_argument("--models", nargs="*", help="default: [capture].models")
-    ap.add_argument("--personas", nargs="*", default=["romance-graduate", "fsog-refugee"])
+    ap.add_argument("--models", nargs="*",
+                    help="with --personas, every model x persona; default: the configured "
+                         "default lanes ([capture], cold_read_config.capture_default_lanes)")
+    ap.add_argument("--personas", nargs="*",
+                    help="narrow to these personas (default: the default lanes' own)")
+    ap.add_argument("--old-experiment", metavar="NAME",
+                    help="OLD gates from reviews/capture-panel/split-experiments/NAME/ "
+                         "(same-prompt baseline) instead of git")
     ap.add_argument("--old-rev", help="git rev for the OLD gates")
     ap.add_argument("--new-rev", help="git rev for the NEW gates (default: worktree)")
     ap.add_argument("--pool-k", type=float, default=10.0,
@@ -319,20 +334,39 @@ def main() -> int:
 
     revs = gate_history()
     pairs = mine_null(revs)
-    models = a.models or load_models()
+    # Lanes (author 2026-12-29): the old default personas (romance-graduate,
+    # fsog-refugee) predate the era-2 roster, so a bare run paired almost nothing.
+    if a.models or a.personas:
+        import cold_read_config
+        base = cold_read_config.capture_default_lanes()
+        models = a.models or sorted({m for m, _ in base} | set(load_models()))
+        personas = a.personas or sorted({p for _, p in base})
+        lanes = [(m, p) for m in models for p in personas]
+    else:
+        import cold_read_config
+        lanes = list(cold_read_config.capture_default_lanes())
     old_rev, new_rev = a.old_rev, a.new_rev
-    if not old_rev and not new_rev:
+    if a.old_experiment:
+        if old_rev:
+            raise SystemExit("--old-experiment and --old-rev are exclusive")
+    elif not old_rev and not new_rev:
         dirty = git("status", "--porcelain", "--", f"{PANEL}/*/{LANE_DIR}/*/gate-ch{a.chapter:03d}.md").strip()
         if not dirty:   # nothing pending: the most recent committed re-read of this chapter
             last = git("log", "-1", "--format=%H", "--", f"{PANEL}/*/{LANE_DIR}/*/gate-ch{a.chapter:03d}.md").decode().strip()
             old_rev, new_rev = f"{last}^", last
             print(f"(no uncommitted gates; comparing the last re-read commit {last[:8]} with its parent)")
-    rows, first, same = gather(a.chapter, models, a.personas, old_rev, new_rev, revs)
+    missing: list[str] = []
+    rows, first, same = gather(a.chapter, lanes, old_rev, new_rev, revs,
+                               a.old_experiment, missing)
+    if a.old_experiment:
+        print(f"(OLD = split-experiments/{a.old_experiment}/, same-prompt baseline)")
+    if missing:
+        print(f"no NEW gate for this chapter (excluded): {', '.join(missing)}")
 
     print(f"ch{a.chapter:03d} re-read · {len(rows)} paired lanes · "
           f"null: {sum(1 for p in pairs if p[0] == 'CAPTURE')} test-retest pairs from git")
     if first:
-        print(f"first reads (excluded): {', '.join(first)}")
+        print(f"no OLD gate to pair with (excluded): {', '.join(first)}")
     if same:
         print(f"not re-read between the revs (excluded): {', '.join(same)}")
     if not rows:
