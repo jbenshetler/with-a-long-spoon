@@ -1,28 +1,26 @@
-*capture-dag-v3-grounded · gate ch012 · ergo-1.0 · fsog-refugee · prompt-sha 9df7469f396c · prose-sha a689ab7686f9 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 2 trimmed) + raw ch011..ch011 · history ch001..ch011 · ledger as of ch010 9815a0704fe7 · layout chat · 2026-12-20*
+*capture-dag-v3-grounded · gate ch012 · ergo-1.0 · fsog-refugee · prompt-sha 9df7469f396c · prose-sha 33cba1cfdbf9 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch011..ch011 · history ch001..ch011 · ledger as of ch010 9815a0704fe7 · layout chat · progress-v1 · 2026-12-28*
 
-I was prepared to be impatient with a chapter that went back over the shirt and the kiss—I was *there*, I remember—and then Vee left out the part I haven’t stopped thinking about, and I was paying attention all over again. With Cassie it was “Me. On purpose.” Here it’s hypothermia, a police car, two almost-kisses. Oh, sweetheart. She’s building the version that proves Pace never pushes. But I don’t think she owes Kayla and Meg her most exposed moment, and privacy isn’t automatically self-erasure. She still claims backing him into a tree. Her wanting isn’t gone; it’s just easier to display when it fits inside *we made out walking home*.
+Oh, I liked this. A whole chapter of Vee being a person before anybody arrives to make her feel extraordinary—and it turns out she already is. She steals fries, laughs too loud, has a boy she turned down waving at her without the world ending, and two friends who will absolutely bully a church dress back into the closet. After all that choreography, this loose, sunlit, slightly silly room felt like oxygen. She has people who knew her before Randi’s high table. She isn’t actually sitting alone in the world waiting to be discovered.
 
-And Vee with these girls is such a gift. Stealing fries, doing Pace’s flat certain voice, laughing loud enough to make the next table want in, being openly proud that his doctorate is “obnoxious.” No Randi supplying the wattage, no cardigan tug, no Pace carefully making a space for her. She already has a room. Theo matters too: Vee knows nice. She said no, he stayed decent, and she didn’t mistake that for magic. So when Pace undoes her, it isn’t because he’s the first man who’s ever been pleasant to her. It’s because he asks, waits for the real answer, and then makes that answer happen. That’s a reason. That’s *her* desire, not just gratitude wearing a nice dress.
+Kayla and Meg could have turned this into another makeover, another room full of women deciding what Vee should be. Instead Meg asks the dangerous question and then picks the gray pullover: **“You look like yourself.”** That’s the sentence. Randi keeps trying to turn Vee into an effect; Meg hands her back to herself. And Vee still can’t answer what she wants Pace to think when he opens the door. She just knows she wants to go. “I’m the one climbing the walls” made me grin. His restraint isn’t leaving her grateful and bewildered; it’s giving her enough room to feel how much she wants. Twelve days, and she didn’t even have to count. Girl is gone.
 
-Meg’s “Sometimes they even are” let a little cold air under the door. Vee didn’t feel it. I did, but I didn’t want to sit there being sensible with Meg either. She’s twelve days in and glowing. And then Pace sends her a time, a place, and absolutely nothing else, and somehow that’s worse—in the best way—than any elaborate line he could have used. No meal at two. No explanation. No instructions about what to wear. After all that exquisite asking, he just puts a door in front of her and lets her imagine the whole afternoon. I don’t know whether that’s trust, stagecraft, or both. It works on me too.
+The underwear is the chapter’s real hot little secret. Kayla can joke about barbells and good lace, but when Vee is alone, when *nobody is going to see*, she still takes out the satin. That belongs to her. Not Randi, not Pace, not even an audience. “A decision nobody had watched her make”—yes. That’s what I’ve been waiting for: wanting with no performance attached. It got me more than the entire outfit parade.
 
-And *I know that house*. I know the warm rooms and the lamp and the table that isn’t only a table. Vee knows none of it. She only knows she’s never been handed this piece of him, and now there’s Saturday behind a door. Watching her press her palms down her thighs and let her heart be quick and stupid made me ache. Nobody’s dragging her toward it. She is lit up and walking.
-
-My 1 a.m. text: *He sent a time and a place and she’s read it a thousand times. I’ve read it a thousand times. Also, I know about the bench and she doesn’t. Saturday. Now.*
+I did have one restless twitch toward the end—not boredom, just *open the door already*. And I hope Pace’s house isn’t another flawlessly calibrated stage where every object knows its line. Let something be unscripted. Let Vee walk in wearing herself and change the temperature. Also, Randi’s “us” is still ringing in my head; eventually Vee’s wanting has to walk into that room under its own power, not arrive as somebody else’s report.
 
 GATE 12 — What to Wear
 DECISION: CONTINUE
 CAPTURE: 8
-NEXT: 9
+NEXT: 10
 HEAT: 1
-ROMANCE: 2
+ROMANCE: 1
 ALMOST-STOPPED: none
-WHY: Vee’s friends show me how much life she already has, and her edited truck story keeps the recap from feeling like one. That bare little invitation has me completely restless for Saturday.
+WHY: This gave Vee friends, appetite, and a want nobody staged; that private satin decision was hotter than the outfit show. I’m completely ready for Saturday—and I want Pace’s perfect house to meet something he didn’t plan.
 
 LEDGER
-+ LOVE: Vee at the golden corner table — fries, impressions, that huge laugh, and friends who let her be smitten without making her small.
-~ L8.1 DEEPENED: Theo establishes that Vee already knows “nice”; Pace’s hook is that he waits for her real answer and then honors it exactly.
-~ F9.1 SHIFTED: Vee sanitizes the truck for Kayla and Meg, but she owns the tree and told Cassie “on purpose”; this is curation and privacy, not proof she’s handed her agency back.
-+ SUSPICION: Vee is building the case that Pace never pushes — which may be true and still leave out how much she wants.
-~ S8.2 DEEPENED: He can steer by absence too; one bare invitation has her reading, dressing, and imagining the whole afternoon.
-+ WAITING: Saturday at two — Vee walking into the house I already know, carrying a wanting she chose, without knowing the history in its rooms.
+~ L3.1 DEEPENED: Her full-body laugh has company now; she isn’t an isolated girl waiting to be chosen, and Kayla and Meg reflect her back to herself.
+~ W4.4 SHIFTED: Vee’s wanting now has a private, unwitnessed center; she still hasn’t learned to spot Randi’s scripted warmth.
+~ F7.3 SHIFTED: She can want Pace before he supplies a script or a reward — “climbing the walls” and the satin are hers — though his bare little text still sets her whole room spinning.
+~ F9.1 SHIFTED: Nobody rewrites her here; she states her own wanting plainly, and the choice in the drawer belongs entirely to her.
++ LOVE: Meg’s “You look like yourself,” and the ordinary care around Vee — the rejected church dress, the borrowed suede, “Text me when you get home.”
++ WAITING: For Vee to walk into Pace’s house as herself and want something there that neither he nor Randi arranged.

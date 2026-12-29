@@ -6,15 +6,11 @@ They had the corner table that caught the last of the light. Meg was working thr
 
 Across the room Theo lifted a hand at her, tray balanced, and she lifted hers back.
 
-"Theo waved at you," Kayla said, before Vee's hand was back down.
+"Theo asked you to the fall thing," Kayla said, before Vee's hand was back down.
 
-"Theo waves at everyone." Vee went back to her tray.
+"And I said let's be friends, and now we're friends, and he waves." Vee stole a fry off Kayla's tray. "He's nice."
 
-"Theo does not wave at everyone." Kayla's curls came around with her. "Theo asked you to the fall thing."
-
-"In September. And I said let's be friends, and now we're friends, and he waves." Vee stole a fry off Kayla's tray. "He took it like a gentleman. He's nice."
-
-"He's nice." Kayla watched Theo find a seat, mournful about it. "That's the tragedy. They're all nice until you don't want them and then they're wonderful."
+"They're all nice until you don't want them," Kayla said, mournful, "and then they're wonderful."
 
 "So what's Pace do, then?" Kayla said, Theo already forgotten. "He's older. He's got to actually do something with himself."
 
@@ -36,59 +32,19 @@ A beat, and then the table came apart.
 
 "His house." Meg set her fork down. From Meg, that was an event.
 
-"When, is it a Saturday thing, is it a whole day, wait, you've never been there, you have never once been to his house—" Kayla had Vee by the arm and was going for the phone with her free hand. "Let me see it. What does it actually say."
+"When, is it a Saturday thing, is it a whole day, wait, you've never been there, you have never once been to his house—" Kayla had Vee by the arm and was going for the phone with her free hand. "Let me see it. What does it actually say?"
 
-"I've never been." Vee held the phone out of reach. "This'd be the first time."
-
-"So what does it say?"
-
-"It says, would you come to my house Saturday. Two o'clock." She turned the phone over and back, as if the rest might have loaded. "That's it. That's the whole message."
+Vee held the phone out of reach. "It says, would you come to my house Saturday. Two o'clock." She turned the phone over and back, as if the rest might have loaded. "That's it. That's the whole message."
 
 "That's not a message, that's a ransom note." Kayla was scandalized at a professional level. "What do you wear? What did he say to wear?"
 
 "He didn't say."
 
-"He didn't say what to wear. He's not even telling you what to put on to come to his house."
+"Wait." Kayla's hand came down flat on the table. "How many times have you even kissed this man?"
 
-Meg, who followed the Pace situation in installments like her shows, pointed the fork at Vee now. "Back up. Before his house, you have to tell the shirt. You keep getting to it and going soft and skipping the middle."
+"Once." And then, because Meg was looking at her: "Twelve days ago." She hadn't even had to count, and that set the two of them laughing.
 
-The shirt. Vee felt the smile arrive before she'd cleared it.
-
-"It started raining on the way down," she said, and told them the rest of it: the rain coming down in sheets, his dry shirt from behind the seat, the man standing out in it with his back to the truck. She could hear the story getting better in the telling and did not care.
-
-"Stop," Kayla said.
-
-"I kept it."
-
-"You kept his shirt."
-
-"He didn't ask for it back."
-
-Meg had gone quiet in the good way, chin in her hand. "And then he kissed you."
-
-"No."
-
-They both looked at her.
-
-"In the truck?" Kayla said. "After all that, he didn't—"
-
-"I was about to. I turned and he was right there, and he's shivering. He's so cold he can't get a word out. I'm not going to kiss a man who's about to go hypothermic on me, so I had him drive us home instead." She stopped, because Kayla had both palms flat on the table. "And then he pulls up under the overhang at the dorm so I won't have to cross the rain again. Dead in the fire lane, engine running, and I'm about to. Again. And a blue-and-white slides in behind us, lights going."
-
-"No."
-
-"One bark of the siren. Just to move us along." Vee shook her head slowly. "So he moves us along. Pulls out, the cop on his bumper the whole way to the road, gone. That was the end of that."
-
-"So you've never—"
-
-"Once. One time, the whole time. Second date, a couple weeks ago—"
-
-"A couple weeks." Meg looked up from her plate. "You know exactly how many days ago. Tell us."
-
-Vee laughed, caught out. "Twelve." She hadn't even had to count, and that set the two of them laughing. "Twelve days. Walking home from dinner. I told him flat out I don't kiss a man I've known two days. Then I backed him into a tree and we made out. For a while."
-
-"Once." Kayla sat back and stared at her. "All that, and it's been once. Vee, that's insane."
-
-"It's making me lose my mind, is what it is." Vee said it into the table. "And I can't even explain why, that's the worst part. He's not pushing. It's the opposite. He asks me first. The small things. What I want to order, and he waits for the real answer, and then that's exactly what happens, the way I said it." She had hold of her own arm, up near the shoulder, without knowing it. "It sounds like nothing. I can hear it sounding like nothing. And I'm the one who can't think straight, climbing the walls over a man asking me what I want for dinner." She lifted her head. "He's different. I know how that sounds."
+"It's making me lose my mind, is what it is." Vee said it into the table. "He asks me what I want for dinner and waits for the real answer, and I'm the one climbing the walls." She lifted her head. "He's different. I know how that sounds."
 
 Meg smiled into her cheese, not unkindly. "Everybody's different at the start. I said it about Danny. Word for word, I think. He's different." She shrugged, a girl easy in her own thing. "Sometimes they even are."
 
@@ -107,3 +63,93 @@ And that was the truth of it, under the noise. She'd had the dinner and the trai
 "Two in the afternoon is not dinner." Kayla stole her fry back. "It's not lunch either. There's no meal at two, Vee. He's not asking you over to eat." She let it sit. "He wants you for the afternoon. Bring a change of clothes."
 
 Meg was already asking what she even owned that said his house without saying trying too hard, and the light came down the long windows and went orange and then thin, and none of them got up to go.
+
+---
+
+Cassie had a game at ten and was gone by nine, her cleats knotted together over her shoulder, and at ten past eleven Kayla came down the hall already talking.
+
+"—and I brought the good cream, not the drugstore one, the one my sister sends me, so you're welcome." She came through the door with a plastic caddy on her hip and her own curls piled on top of her head, bouncing. "Sit. Sink. This is happening."
+
+Vee sat on the desk chair in front of the little mirror over the sink, the one that gave her face and shoulders and quit at her bust, with a clip in her hand to put it all up neat for him, and Kayla took the clip out of her hand.
+
+"Don't," Vee said. "It gets big."
+
+"Big is the point." The clip went into the caddy. "Give the man something to put his hands in."
+
+The heat went up Vee's face all at once, to the roots, and she watched it happen in the glass. If Kayla saw, she loved it. She worked the cream through a hank at a time, scrunching up from the ends, and talked the whole while, a bright stream with no gaps in it. The house would be a cabin, definitely, with a dog. Last spring a boy's roommate's python had got loose while Kayla was in his bathroom, and she had spent forty minutes on the kitchen counter with her knees up while two grown men searched the vents. Vee laughed until Kayla told her to hold still.
+
+The curls came up under Kayla's hands, each one separate for once instead of the one warm tangle Vee usually let it be, the red going to copper where the window found it. Vee looked at it and almost didn't know it.
+
+"Wear the good underwear," Kayla said to the back of her head. "Something that'll make him drop a barbell on his foot. I'm just saying. Good ones."
+
+"*Kayla.*"
+
+"I'm just saying."
+
+"It's an afternoon. It's not—"
+
+"Two o'clock, Vee." A last scrunch, and Kayla stepped back to look. "There's no meal at two."
+
+Meg knocked on the open door with one knuckle and sat down on Cassie's bed with her coffee. She looked at the hair and said nothing about it, which from Meg was a compliment.
+
+"So," she said. "What do you want him to think when he opens the door?"
+
+Vee opened her mouth and found nothing in it.
+
+"Yeah." Meg drank her coffee. "Okay. Show us."
+
+The first was the navy dress her mother had bought her, buttoned from the hem to the collar. Vee held it up against herself and watched it land on both their faces.
+
+"I wasn't going to do all the buttons."
+
+"How many buttons are we not doing?" Kayla said.
+
+Meg didn't look up from her coffee. "It's the church dress, Vee."
+
+It went back on its hanger.
+
+The skirt was the one she had bought on a good day and worn once, short and soft, made to move when she did. Kayla made a sound like a kettle.
+
+Meg considered it. "You'll spend the whole afternoon thinking about the skirt."
+
+"So will he," Kayla said. "That's the point."
+
+Vee held it against her hip and looked from one of them to the other and didn't decide.
+
+Then her good jeans, and the soft gray pullover with the wide neck that slid toward one shoulder if she let it.
+
+Meg looked at her a long moment. "That one. You look like yourself."
+
+And Kayla, who had an opinion about everything and three about most things, said only, "Yeah."
+
+Vee reached for the denim jacket on the hook, and then past it to the other one, the faux leather from the outlet that photographed like the real thing.
+
+"Not that one," Meg said. "He'll be standing close enough to tell." She went out and came back from two doors down with her own, brown suede gone pale at the elbows, and held it out.
+
+"Meg."
+
+"Bring it back."
+
+"Walk for us," Kayla said, and Vee walked the length of the room, three steps and a turn, and Kayla cheered as if it were a runway.
+
+At the door Meg said, "Text me when you get home."
+
+"Or if you're spending the night," Kayla said.
+
+"It's an afternoon," Vee said.
+
+Meg looked at her a moment longer, at the hair. "She's not spending the night," she told Kayla. "Probably."
+
+Vee didn't answer that. Kayla pointed at her with both hands on the way out, and then they were gone, Kayla's voice going on down the hall until a door shut on it.
+
+She opened the top drawer. The everyday cotton lay in its folded rows, white and gray and the black she counted on. At the back, under all of it, were the pale ones. Satin, lace along the edge, that she had never yet had a reason to put on.
+
+Nobody was going to see them. It was an afternoon. She had said so twice.
+
+She took them out. She knew exactly what she was doing, and she did it anyway, standing at the drawer with her face hot and nobody there to see that either.
+
+The satin went on cool and was warm by the time she had the jeans buttoned over it. She stood still in the middle of the room and felt it there, a decision nobody had watched her make.
+
+At the mirror she reached for the clip in Kayla's caddy, and found Kayla had taken the caddy with her.
+
+Then the keys, and Meg's jacket over her arm, and the stairs.
