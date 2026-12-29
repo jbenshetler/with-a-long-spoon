@@ -1,20 +1,22 @@
-*capture-dag-v3-grounded · gate ch012 · minimax-m4 · sapphic-reader · prompt-sha efc776a68c61 · prose-sha 33cba1cfdbf9 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch011..ch011 · history ch001..ch011 · ledger as of ch010 e57b1cb4c39a · layout chat · progress-v1 · 2026-12-28*
+*capture-dag-v3-grounded · gate ch012 · minimax-m4 · sapphic-reader · prompt-sha efc776a68c61 · prose-sha 2cd1cc1a6e73 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch011..ch011 · history ch001..ch011 · ledger as of ch010 e57b1cb4c39a · layout chat · progress-v1 · 2026-12-28*
 
 REACTION
 
-I loved this chapter almost more for the friends than for the date. Kayla is a force of nature, but she is not just comic relief—she sees that Vee’s hair is beautiful when Vee is still trying to clip it into acceptability. “Big is the point” made me cheer. And Meg, eating her terrible cheese plate and refusing to let a sentence finish before she answers it, gives Vee the kind of grounded care that doesn’t need to announce itself. The brown suede jacket with the pale elbows is such a good detail. Vee is being dressed by women who know her, not assembled into a fantasy of herself.
+This is the first chapter where Vee gets to want something without immediately having to justify it to anyone. The invitation is almost nothing—“would you come to my house Saturday. Two o'clock”—and she turns that vacuum into a thousand possible afternoons. I felt how easily uncertainty becomes desire when the person creating it has already proved he can listen. Pace’s message is not a command, but it is an extremely effective little void for Vee to fill with her own hunger.
 
-The clothes are all doing double work. The church dress is her mother’s body. The short skirt is the body she might perform for a man. The gray pullover is the one that looks like *her*, and Meg catches that immediately. Then the satin underwear, hidden at the back of the drawer, is the first thing in this book Vee chooses with no audience at all. “A decision nobody had watched her make” is the line that got me. It is not really about Pace seeing it. It is about Vee admitting that she wants to feel desirable, and that the wanting is hers before anyone else gets to interpret it.
+And I know what is behind that door. I know about the warm rooms, the music, the kitchen table, and the table that is not a table. Vee is choosing an outfit for what she imagines as an ordinary afternoon while I am picturing her walking into the private architecture of Pace and Randi’s entire arrangement. That dramatic irony made the last page almost unbearable. She has never been through his door, but the reader has been there while Randi was undressed, bent over the bench, and wrapped in a cashmere blanket afterward.
 
-The house invitation is maddeningly effective. “Would you come to my house Saturday. Two o’clock.” No reason, no reassurance, no little emotional bracket around it. Pace has learned exactly how much silence Vee will fill with hope. Kayla’s “ransom note” made me laugh, but she is right: there is something almost coercive about how little information he gives while knowing she will build an entire afternoon out of it. It is not a threat. It is a vacuum, and Vee is already standing in it with her heart doing something “quick and light and stupid.”
+The clothes are not filler. They are Vee’s whole history of covering, correcting, and apologizing for herself. The church dress is her mother. The short skirt is a body she does not trust herself to inhabit for an afternoon. The leather jacket is a costume that will fail at close range. Meg’s suede jacket and the gray pullover let her look like herself, which is exactly the kind of care Vee has never expected from a room. Meg saying “You look like yourself” may be the kindest sentence anyone has said to her in this book.
 
-I also felt the class texture in my body. The athletic dorm’s better dining hall, the gold light, Vee walking in as if she has always belonged there, the table where she can laugh with her whole body and make the next table want in. She is not only starving for Randi’s glamorous world. She has a real life, friends, jokes, a routine, a place where her body is not an event. That makes Pace’s house feel more dangerous, not less: he is not rescuing her from loneliness. He is becoming another room she wants to enter.
+Kayla and Meg are wonderful, too. They are not just a Greek chorus pushing Vee toward sex; they feed her, tease her, lend her jackets, and make her laugh with her whole body. I loved the dining hall’s “walk in like you’d always eaten there” rule because it gives Vee a version of belonging that is not Randi’s polished sorority world. And Cassie, capped highlighter, face-down textbook, offering “Probably” without looking up, remains the person whose attention goes straight through Vee. Whether that is longing, knowledge, or simply the steadiness of someone who has watched Vee want things for years, I cannot tell yet. I am still listening for it.
 
-Meg’s “Everybody’s different at the start” is the most sensible sentence anyone has said in this book, and Vee’s failure to be reassured by it is perfect. She knows it sounds like a cliché. She says it anyway. The book has spent enough time making her hunger physical that I believe her, even while I want to know whether Pace is different because of who he is or because he knows exactly how to ask.
+But the underwear is the real turn. Vee tells everyone it is only an afternoon. She takes the pale satin out from under the cotton, hot-faced, while Cassie’s highlighter squeaks in the next room, and makes a decision nobody watches her make. That is the hottest moment here because it is private and self-authored. She is not putting on something for Pace to remove. She is putting on the fact that she wants him, and the fact that she wants to be desired, before she has to say either thing aloud.
 
-And yes, I am aware that the last time Vee entered a house in this story it was Pace’s house with a concealed bench in the bedroom. Now she is choosing satin and a borrowed jacket for a Saturday at two, and nobody has told her what the house contains. I want her to cross that threshold. I also want someone to tell her the truth before the architecture does it for them.
+I also noticed that she does not choose the clip. Kayla takes it away, and Vee lets her curls stay big. The whole chapter is Vee permitting herself to be more visible than she usually allows. The hair, the shoulder, the satin under ordinary jeans—she is not transforming into a confident girl. She is letting the girl she already is take up space.
 
-At 1 a.m. I’d text: *Vee’s friends did her hair, lent her the jacket, and she chose the good underwear entirely for herself. Now she’s going to Pace’s house at two with no explanation. I trust the underwear. I do not trust the house.*
+I’m ready for that door to open. I want the house, and I want Vee to encounter the physical evidence of Randi without the book protecting her from it. Mostly I want Vee to keep this feeling: that her desire is hers, even if the room she is entering was built by two other people.
+
+I’d text at 1 a.m.: *Vee put on satin underwear for a man whose house contains the sex bench where he wrecked her best friend. Her friends think she’s dressing for a date. I know she’s dressing for a trap.*
 
 GATE 12 — What to Wear
 DECISION: CONTINUE
@@ -22,17 +24,21 @@ CAPTURE: 8
 NEXT: 9
 HEAT: 1
 ROMANCE: 2
-ALMOST-STOPPED: “It’s probably dinner,” Vee said. I briefly worried this was going to be another chapter of everyone discussing Pace instead of putting Vee anywhere near him, but the clothes and the underwear turned the anticipation into a choice she makes for herself.
-WHY: The chapter gives Vee a warm, specific friendship network and lets her desire become active without being watched into existence. I want the house visit now, especially because Pace’s silence is making Vee’s imagination work overtime and I still don’t know what he intends to show her.
+ALMOST-STOPPED: none
+WHY: The chapter is mostly anticipation and clothes, but it earns that quiet by turning every garment into a question about who Vee is allowed to be. The private underwear decision is a real act of self-authored desire, and I need to see what happens when she crosses the threshold into Pace and Randi’s house.
 
 LEDGER
-+ LOVE: Kayla’s noisy, practical devotion and Meg’s quiet, unshowy care, especially the hair, the jacket, and the instruction to text when she gets home.
-+ LOVE: Vee choosing the satin underwear as a private decision nobody else gets to narrate.
-+ FEAR: Pace’s unexplained house invitation will put Vee inside his private architecture before she understands what the house, the bench, or Randi’s arrangement means.
-+ SUSPICION: Pace’s two-word invitation is another deliberate vacuum, giving Vee just enough room to supply the desire herself.
-+ WAITING: Vee crossing Pace’s threshold and discovering what he wants to show her—or what he has been keeping hidden there.
-~ L9.2 DEEPENED: Vee’s desire is increasingly self-authored; she chooses the hair, the clothes, and the underwear before anyone can approve or steer them.
-~ S7.2 DEEPENED: Pace’s withholding continues to make Vee’s yes feel like hers, though this time the silence is less calculated and more dangerously effective.
-~ F8.1 DEEPENED: Vee is walking toward Pace’s house already surrendering to the uncertainty he creates, without knowing how much of the larger arrangement has shaped the invitation.
-~ W6.5 DEEPENED: Randi and Vee are still being kept apart, and now Vee’s anticipation is directed toward Pace’s house rather than toward the woman who has been arranging the path.
-~ W10.5 SHIFTED: Vee’s private desire has grown beyond Randi’s reports and performances; Randi is no longer the only person who gets to shape what Vee wants.
++ F12.1 FEAR: Vee is about to enter Pace and Randi’s private house—and the room containing the bench—without knowing what that space has meant to them.
++ L12.2 LOVE: Vee’s circle of Kayla, Meg, and Cassie, especially Meg lending the suede jacket and telling her she looks like herself.
++ L12.3 LOVE: Vee choosing the pale satin underwear privately, with nobody watching, because she wants to feel desired.
++ S12.4 SUSPICION: Pace’s deliberately sparse invitation creates a vacuum that Vee fills with desire, much like his earlier “Don’t answer tonight.”
++ W12.5 WAITING: Vee crossing Pace’s threshold and encountering the house, the bench, or some trace of Randi.
+~ W1.6 DEEPENED: Vee’s desire is increasingly hers—she chooses the hair, the clothes, and the underwear without asking anyone else to authorize the wanting.
+~ F3.1 DEEPENED: The arrangement is no longer abstract; Vee is physically approaching the place where Randi and Pace’s desire has already been enacted.
+~ F4.1 DEEPENED: A vague invitation from Pace feels enormous to Vee because she is so hungry to be chosen.
+~ L4.2 DEEPENED: Vee’s bodily wanting is no longer only something she notices and suppresses; she acts on it in private.
+~ F5.1 DEEPENED: Vee’s careful pursuit is still built on Randi and Pace’s plan, even as her anticipation feels entirely her own.
+~ F7.3 DEEPENED: Vee is already investing the uncertainty around Pace with more intimacy than the message itself contains.
+~ S7.2 DEEPENED: Pace’s “would you come to my house Saturday. Two o’clock” leaves Vee to supply the meaning, whether he intends the effect or not.
+~ L9.2 DEEPENED: The underwear choice extends Vee’s pattern of choosing her desire on purpose, even when she is flustered and afraid of it.
+~ S10.3 SHIFTED: Pace’s restraint now includes withholding context; it remains unclear whether he is protecting Vee’s freedom or making her fill the silence for him.

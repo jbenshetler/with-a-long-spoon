@@ -1,16 +1,14 @@
 # What to Wear
 
-The athletic dorm had the better dining hall and everyone knew it. Same meal-plan contract as everywhere else, but they plated it like they meant it, and the windows ran floor to ceiling down the west side, so even at six the whole room went gold and forgiving. Kayla's theory was that you walked in like you'd always eaten there and nobody ever asked you a thing. All semester, nobody had.
+The athletic dorm had the better dining hall, and at six its long west windows turned the whole room gold. Kayla's theory was that you walked in like you'd always eaten there and nobody asked. All semester, nobody had.
 
-They had the corner table that caught the last of the light. Meg was working through a plate of something with too much cheese, steady about it, telling them with her fork about her boyfriend's roommate and a spectacularly stupid thing he'd done. Meg was the calm one, dark-haired and level, a girl who ate like she had all night and let a sentence finish before she picked it up. Kayla let nothing finish. She was round-faced and blonde, a head of curls that moved when she did, and she was always moving, her words coming in a bright unbroken stream you climbed onto rather than followed. Vee sat between them, laughing with her whole body, loud and easy, the kind that made the next table look over and then want in.
+Meg was working through a plate of something with too much cheese, telling them with her fork about her boyfriend's roommate. Meg was the calm one, dark-haired and level, a girl who let a sentence finish before she picked it up. Kayla let nothing finish. She was round-faced and blonde, a head of curls that moved when she did, her words a bright unbroken stream you climbed onto rather than followed. Vee sat between them, laughing with her whole body, loud enough that the next table looked over and then wanted in.
 
-Across the room Theo lifted a hand at her, tray balanced, and she lifted hers back.
+Across the room Theo lifted a hand at her, and she lifted hers back.
 
-"Theo asked you to the fall thing," Kayla said, before Vee's hand was back down.
+"Theo asked you to the fall thing," Kayla said.
 
-"And I said let's be friends, and now we're friends, and he waves." Vee stole a fry off Kayla's tray. "He's nice."
-
-"They're all nice until you don't want them," Kayla said, mournful, "and then they're wonderful."
+"And I said let's be friends, and now he waves." Vee stole a fry off Kayla's tray.
 
 "So what's Pace do, then?" Kayla said, Theo already forgotten. "He's older. He's got to actually do something with himself."
 
@@ -72,7 +70,7 @@ Vee sat on the desk chair in front of the little mirror over the sink, the one t
 
 "Big is the point." The clip went into the caddy. "Give the man something to put his hands in."
 
-The heat went up Vee's face all at once, to the roots, and she watched it happen in the glass. If Kayla saw, she loved it. She worked the cream through a hank at a time, scrunching up from the ends, and talked the whole while, a bright stream with no gaps in it. The house would be a cabin, definitely, with a dog.
+The heat went up Vee's face all at once, to the roots, and she watched it happen in the glass. If Kayla saw, she loved it. She worked the cream through a hank at a time, scrunching up from the ends, and talked the whole while, a bright stream with no gaps in it.
 
 The curls came up under Kayla's hands, each one separate for once instead of the one warm tangle Vee usually let it be, the red going to copper where the window found it. Vee looked at it and almost didn't know it.
 

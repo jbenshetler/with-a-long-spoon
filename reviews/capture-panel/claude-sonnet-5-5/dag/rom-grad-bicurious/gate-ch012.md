@@ -1,14 +1,14 @@
-*capture-dag-v3-grounded · gate ch012 · claude-sonnet-5-5 · rom-grad-bicurious · prompt-sha 7dcecc918d97 · prose-sha 33cba1cfdbf9 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch011..ch011 · history ch001..ch011 · ledger as of ch010 05e758cd2c01 · layout chat · progress-v1 · 2026-12-28*
+*capture-dag-v3-grounded · gate ch012 · claude-sonnet-5-5 · rom-grad-bicurious · prompt-sha 7dcecc918d97 · prose-sha 2cd1cc1a6e73 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch011..ch011 · history ch001..ch011 · ledger as of ch010 05e758cd2c01 · layout chat · progress-v1 · 2026-12-28*
 
 REACTION
 
-Oh, she's got a whole other life, and I'd nearly forgotten. After Randi leaving Pace in his own doorway, we get Vee in a gold-lit dining hall with new friends, Kayla and Meg, laughing with her whole body. Part of me bristled, because where's Cassie? Then I saw it. Cassie has a game at ten, she's "gone by nine," and she isn't at the table. Cassie's already been edited down to a name in a scheduling line. That's F4.1 moving again, and it hurt.
+Whoa, hang on. New people, new POV, and a new place: Kayla, Meg, the athletic dorm. Wait, Cassie lives with Vee, and here she is on her bed, silent, highlighter capped. Okay, that's the cheerful-friends chapter, and I'm weirdly charmed and also alarmed, because I know where Saturday at two goes. Pace's text is a ransom note, and Kayla's "There's no meal at two" is the funniest line in the book.
 
-The invitation itself is delicious. "Would you come to my house Saturday. Two o'clock." Kayla calling it a ransom note made me laugh. "There's no meal at two" is the best line in the chapter, and the whole table knows what it means except Vee, or she knows and keeps lying to herself. That's my favorite reader state: dread and appetite together. Of course I know what's behind the door. A bench under a tabletop. Does Pace know that, or is this Randi's doing? Is he inviting her to the bench, or is it a house and a kiss? I can't tell, and that's good.
+What got me is the undressing-in-reverse. The navy church dress, the skirt, the pullover "you look like yourself," and then the pale satin from the back of the drawer "nobody had watched her make." That's the decision made in private, and it's sexy as hell. She's lying to herself twice ("it's an afternoon") and the reader is in on it. Cassie's face-down book "went straight through Vee, all the way down." And Cassie's flat "Probably" about spending the night is the only prediction I believe.
 
-The wardrobe scene is warm, funny, and does real work. The church dress goes back on the hanger. The skirt she'd think about all afternoon. Then the gray pullover, and Meg says "you look like yourself." That's a nice small reversal against Randi, who's building a fake self for her. And the satin from the back of the drawer, "a decision nobody had watched her make." That's the one I'll reread. Her shame and her wanting are in the same drawer again.
+Now the dread. Vee's whole week is being told to be wanted by two girls who don't know a plan exists, and Randi isn't here at all. Pace's invitation arrives the same week Randi made him narrate Vee's stomach. Did Randi script this Saturday? Did he decide on his own? I can't tell, and that's good. Meg's "Sometimes they even are [different]" is a gentle plant. Kayla also being new and bouncy made me a bit impatient. The first scene is a lot of cafeteria chatter before the phone buzzes.
 
-Gripes: no Pace, no Randi, and I'd say it's a stalling chapter. A lot of banter before the actual beat. Meg's "He's different... Sometimes they even are" is a nice grounded note, though. And I'm nervous about Vee walking into that house. Mostly I want Saturday right now.
+Hair "give the man something to put his hands in" is the one-two. I'm in for Saturday.
 
 GATE 12 — What to Wear
 DECISION: CONTINUE
@@ -16,15 +16,14 @@ CAPTURE: 7
 NEXT: 9
 HEAT: 1
 ROMANCE: 2
-ALMOST-STOPPED: none. Mild drag in the long Kayla python story and banter before the wardrobe.
-WHY: A warm, funny chapter whose real payload is the invitation and the satin from the back of the drawer. I know what's behind that door and she doesn't, so I'm itching for Saturday. Cassie fading out of the frame worries me.
+ALMOST-STOPPED: none. The dining-hall banter before the text, "Kayla let nothing finish," was a little chatty.
+WHY: A warm, funny getting-ready chapter with a real undertow, and the satin underwear ending made me want Saturday at two immediately. Cassie's quiet "Probably" is the best line.
 
 LEDGER
-+ LOVE: "There's no meal at two." Kayla's ransom-note joke, and the table knowing what Vee won't say.
-+ LOVE: The satin underwear from the back of the drawer, "a decision nobody had watched her make."
-+ FEAR: Vee's new table (Kayla, Meg) has replaced Cassie, who is just a game at ten now.
-+ SUSPICION: Pace's invitation to the house might be Randi's doing, and the bench is waiting.
-+ WAITING: Saturday at two, and what is behind Pace's door.
-~ F4.1 DEEPENED: Cassie is gone by nine and absent from Vee's table. The edit is nearly done.
-~ F7.5 DEEPENED: Cassie sees less and less of Vee while Vee builds a new crowd.
-~ W10.5 SHIFTED: The siren interruption is being answered by Saturday's invitation.
++ LOVE: Vee choosing the pale satin in private, "a decision nobody had watched her make."
++ LOVE: Cassie's face-down book and flat "Probably."
++ WAITING: Saturday at two at Pace's house, and whether Randi scripted the invitation.
++ SUSPICION: Meg's "Sometimes they even are [different]" suggests the book is setting up Pace as truly good, which makes the plan's cost worse.
+~ W10.5 SHIFTED: The unfinished truck scene now points to Saturday at his house.
+~ F10.4 DEEPENED: Randi is still absent, and I keep expecting her to turn up at the door.
+~ F7.5 DEEPENED: Cassie is silent in the corner while two new friends do the talking.
