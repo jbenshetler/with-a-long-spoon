@@ -162,7 +162,7 @@ They were there another hour, through the drying. Vee had a second mimosa, and n
 
 "I'm being inducted into the economics honor society." It came out smaller than she had built it. "A week from Tuesday, in the afternoon. Will you come?"
 
-"Yes. God, yes." Randi already had her phone out. "Let me just make sure—" She looked at it, and her face did nothing for a moment, and then it did all of it, the delight going out from under the smile. She turned the phone face down on the armrest. "Oh, honey. Brooke has the officers in a meeting at the house that afternoon. It's the one thing on the calendar I can't get out of." She put her head back and groaned at the ceiling. "I would give anything." Then she looked at Vee again, all of her. "You're going to stop their hearts."
+"Yes. God, yes." Randi already had her phone out. "Let me just make sure—" She looked at it, and her face did nothing for a moment, and then it did all of it, the delight going out from under the smile. She turned the phone face down on the armrest. "Oh, honey. Brooke has the officers in a meeting at the house that afternoon. It's the one thing on the calendar I can't get out of." She put her head back and groaned at the ceiling. "I would give anything." Then she looked at Vee again, all of her. "You're going to stop their hearts, beautiful."
 
 "It's okay." Vee heard how small it was. Her thumb went down the stem of the flute and up again. "Really."
 

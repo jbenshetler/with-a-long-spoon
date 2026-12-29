@@ -32,7 +32,6 @@ all four), {{Nachtmusik}} (the airport and the drive), {{Tannin}} (opens in Rand
 
 | Established | Where | Stop repeating |
 |---|---|---|
-| Pace's competence (lift, wood, cook, patent, sew) | by {{Two Towels}} | the inventory; show one skill failing |
 | The deadbolt, "Tell me," the chill and the blanket | {{The Bench}}, {{Tannin}}, {{Swim Lanes}} | the arrival and aftercare sequence |
 | Pace withholds Vee's words; reads Randi's want, misses the jealousy | {{Tannin}}, {{Swim Lanes}} ("He sees, and chooses") | the same withholding beat each evening |
 | Vee's shame turning into heat | {{Leave No Trace}}, {{A Round}} | re-explaining it |
@@ -148,9 +147,9 @@ private table (the extraction, the water-glass tell, "You don't have to tell me"
 the class beat (the menu's right-hand column, the Rombauer, each paying her own). It establishes
 the format the Volume 2 brunches vary. Racquetball is held for a later Vee–Randi scene.
 
-**3c. {{Fed}}'s Sunday → the nail salon.** It breaks the only back-to-back pair of brunches
+**3c. {{Fed}}'s Sunday → the nail salon (author 2026-12-29; done, commits 773e4997, 8a5a849d).** It breaks the only back-to-back pair of brunches
 (ch15 and ch18, a week apart), and {{One Bite}} (which is set at {{Fed}}'s sun-porch bistro, and
-already reads as a first visit, `one-bite.md:3`) becomes the bistro's debut with no edit.
+already reads as a first visit, `one-bite.md:3`) becomes the bistro's debut (two small edits: Fed's porch sentence moved into `one-bite.md:3`, and `:9` no longer implies an earlier visit; a00638ea). Against the same-prompt bistro reads, six lanes: CAPTURE +2 (noise, P(improved) 0.89), NEXT +2 (p 0.03, improved), none down.
 - **Waiting:** short chit-chat; Randi's sad story (the old boyfriend in a hurry); mimosas, carded,
   so "Lemme see… Ooh. A Leo." survives (the birthday that becomes the passcode in {{Nachtmusik}}
   and {{Pillows}}). Mimosas, not prosecco (author 2026-12-29): plausible in a salon, and the
@@ -184,19 +183,21 @@ already reads as a first visit, `one-bite.md:3`) becomes the bistro's debut with
   Vee (`meta-note-spring-satc-bridge.md:28`); choosing it makes the heels the second step and the
   satc-tracks entry changes.
 - **Continuity:** Vee's fingers are frosted plum in the Induction photo ({{Nachtmusik}}). She
-  repaints them herself, for the dress, before the Induction (one line in {{Sorority}} or
-  {{The Induction}}); the chronology already has the color matched at {{Sorority}}.
-- Keep {{Sorority}}'s shoe hunt; trim the store-to-store lists.
+  repaints them herself, for the dress, before the Induction (one line in {{The Induction}}, author 2026-12-29; done); the chronology already has the color matched at {{Sorority}}.
+- Keep {{Sorority}}'s shoe hunt; trimming the store-to-store lists is line-level (item 5), not structural.
 
 ### 4. The courtship pattern (competence, food, restraint, being chosen)
-- **{{Two Towels}}:** fold the house tour into a page at the start of {{A Round}}; the two towels
-  and the closed door survive as single details.
-- **New: Pace's powerlifting meet.** Pays off "Best I've ever done is third" ({{May I Choose}});
-  Vee watches him miss a lift in public. A new place, his first visible failure, Vee seeing him
-  wanted by a crowd.
+**Withdrawn, both (author 2026-12-29).** The {{Two Towels}} fold into {{A Round}} and a new
+powerlifting-meet chapter. The evidence did not support them: {{Two Towels}} scores 8–10 / 9–10
+on every default lane with no exit moment, and the drag the readers name there is line-level
+(the shoes/kitchen/office stretch; moved to item 5). The résumé stack was settled in
+`meta-triage-two-towels.md` (accepted 2026-08-15, "the list *is* the structure"), and
+powerlifting is deliberately not a credential on the page (no meet, no numbers), which a meet
+would undo. The proposal came from Helium's volume note, which calls the stack a passing
+eyebrow, and gpt-5.6-sol's one-line pattern note (`wals-reader-signal` rule 1).
 
 ### 5. Catalogues
-Outfits, rooms, shoes, cooking steps: line-level, per chapter (`wals-description-check`, line edit).
+**Shrunk to one passage (author 2026-12-29).** Of the Volume 1 default-lane drag notes on description (ch1–26), Sonnet wrote 24, DeepSeek 6 (mostly a thumb that flexed and recovered), Helium, MiniMax and Ergo none; both catalogue complaints in the end-of-volume notes are Sonnet's. A Sonnet drag alone is not actionable (`wals-reader-signal` rule 8). The one passage with a second vendor is {{Famished}}'s mall-and-outfit opening (Sonnet "mild drag"; DeepSeek's thumb flexed, "the frosted plum fixed it"): a `wals-description-check` candidate, acted on only if the check finds something. {{Two Towels}}' house tour, {{Sorority}}'s store lists and the other Sonnet-only catalogues stand.
 
 ## Fresh locations
 
