@@ -1,27 +1,26 @@
-*capture-dag-v3-grounded · gate ch012 · claude-sonnet-5-5 · sapphic-reader · prompt-sha efc776a68c61 · prose-sha 2cd1cc1a6e73 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch011..ch011 · history ch001..ch011 · ledger as of ch010 5e7e07f54dbb · layout chat · progress-v1 · 2026-12-28*
+*capture-dag-v3-grounded · gate ch012 · claude-sonnet-5-5 · sapphic-reader · prompt-sha efc776a68c61 · prose-sha 766e2fde3595 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch011..ch011 · history ch001..ch011 · ledger as of ch010 5e7e07f54dbb · layout chat · progress-v1 · 2026-12-28*
 
-REACTION
+The sex-free chapter after the big debrief is a breather, and I'll take it. Vee gets a table full of friends, Kayla's curls, and a ransom-note text: "would you come to my house Saturday. Two o'clock." I like that the chapter lives inside her not knowing what it's *for*. A man who asks before he takes has now sent the least information a human being has ever sent. I can't tell whether that's care or leverage. I also know Randi spent the weekend demanding the gardenia, and Vee is climbing walls over a man whose bed Randi sits in every night. That's the knife under all the giggling.
 
-Oh, this is a breather, and a funny one, and my stomach is somewhere around my knees. We've jumped to Thursday and Saturday, and I'm sitting in Vee's warm college-girl world with new friends, Kayla and Meg, while I know exactly what Pace's invitation is the product of. Randi heard "gardenia and chlorine" in bed, and now the door opens. "Not one word about what it was for." Oh, honey.
+The dressing scene did most of the work. The navy church dress gets vetoed by three faces. The jacket swap is a nice small kindness from Meg. When Meg says "That one. You look like yourself" and Kayla, who has opinions about everything, just says "Yeah," I felt it. Then Vee takes the pale satin out from the back of the drawer, "a decision nobody had watched her make." That's the chapter's one hot image. It's wanting that she's finally allowed to dress for. Kayla's "Give the man something to put his hands in" and Vee's blush to the roots was cute, and Kayla is fun. But she's a lot of bright stream, and the cheerful-girlfriends chorus is slightly cutesy.
 
-The clothing scene is the heart of it, and I loved it. The navy church dress, then the skirt, and Meg's "You look like yourself." Vee reaches for the pale satin at the back of the drawer, "a decision nobody had watched her make," and I felt that one low. It's her choosing to be wanted, in secret, and it's tender and a little hot. Kayla's "something to make him drop a barbell on his foot" is funny. "Give the man something to put his hands in" made Vee go red to her roots and made me grin.
+Cassie is the grudge-and-love knot. She's quiet, she caps the highlighter, and then that "Probably." when Meg says Vee won't spend the night. She sees where this is going, and she's quietly right. But she's also being turned into an audience member. Meg and Kayla are Vee's new warm crowd, and I'm wary of Cassie being pushed to the edge of her own best friend's chapter. Meg's "Everybody's different at the start... Sometimes they even are" is a nice line, and Vee lets it slide right off, which is the real worry.
 
-Cassie, though. She's in the room, silent, with the highlighter, and the capped highlighter is the most she says. "Probably." That one word about the night is her whole worry. She's pushed to the edge of Vee's life by these louder girls, and I hate it. The grudge from ch9 has grown a friend group. Also, wait, Kayla and Meg are new to me, and Meg now lends the jacket. Fine, but I miss Cassie's voice.
-
-No Randi, no Pace on page, and no heat. I only have the dread that Saturday's door isn't about only Vee and him. Is Randi going to be there, hidden? I'm eager and a bit uneasy.
+No Randi at all, and I feel the gap. This is a staging chapter, and it's pleasant but not urgent. I want the door opened. And I'm bracing for what the afternoon costs.
 
 GATE 12 — What to Wear
 DECISION: CONTINUE
-CAPTURE: 7
-NEXT: 9
+CAPTURE: 6
+NEXT: 8
 HEAT: 1
-ROMANCE: 1
-ALMOST-STOPPED: none
-WHY: A warm, funny girls'-room chapter with a satin-underwear secret that works, and Cassie's "Probably" carries the dread. I want Saturday's door opened, and I want to know what Randi's doing.
+ROMANCE: 2
+ALMOST-STOPPED: none. Kayla's nonstop patter wore a little thin.
+WHY: It's a warm, funny getting-ready chapter with one lovely beat, the satin she puts on for nobody. It mostly stalls on the doorstep. Cassie's "Probably." and the unexplained invitation keep me wanting the house.
 
 LEDGER
-+ LOVE: The pale satin from the back of the drawer, "a decision nobody had watched her make."
-+ FEAR: Saturday at Pace's door is the plan's next step, and Vee walks in thinking it's hers alone.
-+ SUSPICION: Randi will be at or behind that Saturday visit, since the invite follows her smells-and-stomach debrief.
-~ F9.4 DEEPENED: Vee's new dorm-girl friends crowd Cassie out, leaving her with a single word, "Probably."
-+ WAITING: Saturday at two, Pace's door, and what's behind it.
++ LOVE: The satin underwear Vee puts on in secret, "a decision nobody had watched her make."
++ LOVE: Meg's "You look like yourself," and Kayla going quiet for once.
++ SUSPICION: Pace's no-reason Saturday invitation has a purpose Randi or Pace has planned. "For what" is the question.
++ WAITING: Saturday at his house at two, and whatever Randi hears afterward.
+~ F9.4 DEEPENED: Cassie is still in the room but sits at the edge of Vee's new friend circle, saying only "Probably."
+~ S10.4 SHIFTED: The dress hasn't come up again. The invitation now feels like the next move.
