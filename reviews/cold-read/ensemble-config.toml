@@ -142,6 +142,9 @@ default_lanes = [
   "gpt-5.6-sol:sapphic-reader",
   "claude-sonnet-5-5:sapphic-reader",
   "gemini-helium:sapphic-reader",
+  # gemini-helium also reads rom-grad-bicurious (author 2026-12-28): the subtlest reader on the
+  # panel at its default thinking, pointed at the main market; sapphic-reader is a secondary one.
+  "gemini-helium:rom-grad-bicurious",
   "deepseek-v4.1-flash-1214:sapphic-reader",
   "ergo-1.0:fsog-refugee",
 ]
