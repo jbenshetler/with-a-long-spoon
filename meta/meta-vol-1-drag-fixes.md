@@ -151,9 +151,11 @@ the format the Volume 2 brunches vary. Racquetball is held for a later Vee–Ran
 **3c. {{Fed}}'s Sunday → the nail salon.** It breaks the only back-to-back pair of brunches
 (ch15 and ch18, a week apart), and {{One Bite}} (which is set at {{Fed}}'s sun-porch bistro, and
 already reads as a first visit, `one-bite.md:3`) becomes the bistro's debut with no edit.
-- **Waiting:** short chit-chat; Randi's sad story (the old boyfriend in a hurry); prosecco, carded,
+- **Waiting:** short chit-chat; Randi's sad story (the old boyfriend in a hurry); mimosas, carded,
   so "Lemme see… Ooh. A Leo." survives (the birthday that becomes the passcode in {{Nachtmusik}}
-  and {{Pillows}}).
+  and {{Pillows}}). Mimosas, not prosecco (author 2026-12-29): plausible in a salon, and the
+  mimosa install and Vee's price arithmetic stay in this chapter. A salon pouring and carding is
+  taken as lawful for the novel's purposes (author 2026-12-29; no ABC check).
 - **Side by side for service.** Vee has told the night as if it happened to her.
 - **The polish.** The remover comes out; Vee's face; Randi stops the tech: "Can you give us a
   minute?" Randi finds out why the polish matters: "I just did them. Friday." / "For him. You did
@@ -167,9 +169,10 @@ already reads as a first visit, `one-bite.md:3`) becomes the bistro's debut with
   chooses natural fingernails after seeing Randi choose: "May I choose?" without the asking.
 - "You're not caught, sweetheart. You're lucky.": Randi covers Vee's now-bare hand, resting on
   what Randi just chose.
-- **The ungainly table:** Randi cannot leave fast with her feet in a tub. Her foot jerks in the
-  water and splashes the tech (a towel; comic, still a tell), or she leaves in paper slippers with
-  wet footprints to the restroom.
+- **The ungainly table:** Randi cannot leave fast with her feet in a tub. At "ungainly" her foot
+  jerks and smears the fresh polish (author 2026-12-29): the tell, involuntary and visible.
+  She stays (author 2026-12-29): the tech has to redo the toe, so she cannot get away, and the
+  fuss over the smear is her cover. "Hold that thought, babe" and the restroom exit go.
 - The Induction invite, Brooke's officers' meeting and the cookie story stand; the curb kiss that
   runs longer happens outside the salon.
 - **Feet:** the tech handles Vee's feet, Randi does not; {{Sorority}}'s fitting keeps that step,

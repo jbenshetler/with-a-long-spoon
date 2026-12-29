@@ -33,14 +33,17 @@ from __future__ import annotations
 
 import re
 
-FIELDS = ("DECISION", "CAPTURE", "NEXT", "ENDING", "VOLUME", "HEAT", "ROMANCE", "ALMOST-STOPPED", "WHY")
+FIELDS = ("DECISION", "CAPTURE", "NEXT", "ENDING", "VOLUME", "HEAT", "ROMANCE", "ALMOST-STOPPED",
+          "DRAG", "AGAIN", "PEAK", "WHY")
+# DRAG, AGAIN and PEAK (author 2026-12-29): split out of ALMOST-STOPPED, which had been
+# carrying exit moments, long stretches and peak lines alike. Absent from earlier gates.
 # ENDING and VOLUME are the volume file's scores (gate-chNNN.vol.md, 2026-12-24).
 SCORES = ("CAPTURE", "NEXT", "HEAT", "ROMANCE")
 
 _EMPH = r"(?:\*\*|__|\*|_)?"
 LABEL_RE = re.compile(
     rf"^[ \t]*(?:[-*+][ \t]+)?{_EMPH}"
-    r"(DECISION|CAPTURE|NEXT|ENDING|VOLUME|HEAT|ROMANCE|ALMOST[- ]STOPPED|WHY)"
+    r"(DECISION|CAPTURE|NEXT|ENDING|VOLUME|HEAT|ROMANCE|ALMOST[- ]STOPPED|DRAG|AGAIN|PEAK|WHY)"
     rf"{_EMPH}[ \t]*:{_EMPH}[ \t]*(.*?)[ \t]*$")
 # Lines that close a field without being one: headings, rules, section heads.
 _BOUNDARY_RE = re.compile(

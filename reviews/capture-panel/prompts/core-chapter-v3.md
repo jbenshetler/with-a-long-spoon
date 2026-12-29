@@ -51,7 +51,15 @@ HEAT: <0–3 — felt erotic charge, not a count of acts: 0 none · 1 simmer · 
 3 peak; a clothed chapter can be a 3>
 ROMANCE: <0–3 — the bond: 0 none · 1 faint warmth · 2 clear tenderness · 3 a turn
 in the bond; scored on the strongest beat, independently of HEAT>
-ALMOST-STOPPED: <the moment you came closest to leaving, quoted — or "none">
+ALMOST-STOPPED: <the moment you came closest to putting the book down for good,
+  quoted — or "none". Only a moment you nearly left: a stretch that ran long
+  goes under DRAG, the line that hit you hardest under PEAK. "none" is a
+  complete answer.>
+DRAG: <a stretch that ran long or that you skimmed, quoted — or "none">
+AGAIN: <if this chapter gave you something you already had from an earlier
+  chapter (a scene, a conversation, a shape), name it and that chapter, and say
+  whether the return built or wore — or "none">
+PEAK: <the line that hit you hardest, quoted>
 WHY: <one to three sentences, your voice>
 
 CAPTURE and NEXT are different questions and they often diverge in both

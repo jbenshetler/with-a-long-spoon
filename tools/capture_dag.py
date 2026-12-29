@@ -201,26 +201,50 @@ def vol_ask(n: int) -> str:
     parts = []
     if packet:
         parts.append(f"===== THE NEXT VOLUME'S JACKET =====\n\n{packet}\n")
+    # vol-ask v2 (author 2026-12-28): the v1 ask ("which stretch carried you and which
+    # sagged") presumed a sag, so every reader named one. v2 makes "none" a full answer,
+    # sorts each sag by kind (chapter / pattern / passage), asks whether the reader's own
+    # chapter reaction registered it then or only in hindsight, and asks for repetition
+    # that built as well as wore. SAG and BUILT lines are parseable for cross-vendor counts.
     parts.append(
         f"You have finished Volume {_VOLUME_WORDS.get(vol, vol).title()}. " + span
-        + "This is not a chapter gate. Write a VOLUME REACTION of about 200-400 words: how this volume "
-        "landed against its jacket's promise, which stretch carried you and which sagged, "
-        "and what does or doesn't pull you into the next volume"
-        + (", given its jacket above" if packet else "") + ". Then these two lines, and "
-        "nothing after them:\n"
+        + "This is not a chapter gate. Write a VOLUME REACTION of about 200-400 words, in your "
+        "voice: how this volume landed against its jacket's promise, which stretches carried "
+        "you, and what does or doesn't pull you into the next volume"
+        + (", given its jacket above" if packet else "") + ".\n\n"
+        "Then say whether any stretch lost you. \"None\" is a complete answer; do not invent a "
+        "sag to have something to say. For each stretch that did lose you, look at WHAT I SAID: "
+        "did your reaction at the time register it, or do you only see it now, looking back "
+        "over the whole volume? Both count; say which. And name its kind:\n"
+        "- chapter: a chapter that didn't earn its place; nothing changed, or it gave you what "
+        "you already had\n"
+        "- pattern: a shape that came round more than once across chapters and wore thin on its "
+        "later returns\n"
+        "- passage: a stretch inside a chapter that ran long\n\n"
+        "Repetition can also build. Name any shape that came round more than once and got "
+        "stronger each time.\n\n"
+        "Then these lines, and nothing after them:\n"
+        "SAG: chapter numbers | chapter, pattern or passage | skim, pause or quit | then or "
+        "hindsight | a few words what. One SAG line per stretch, or the single line SAG: none. "
+        "(skim = you skimmed or wanted to; pause = you'd have put it down for the night; "
+        "quit = you nearly quit the book)\n"
+        "BUILT: chapter numbers | a few words what repeated and grew. One BUILT line per shape, "
+        "or the single line BUILT: none.\n"
         "ENDING: 0-10, how well the last chapter lands as the end of this volume and makes "
         "you open the next, then a few words why\n"
         "VOLUME: 0-10, this volume as a whole, then a few words why")
     return "\n".join(parts)
 
 
+VOL_ASK_VERSION = "vol-ask-v2"
 VOL_SCORE_RE = {k: re.compile(rf"(?im)^\W*{k}\W*:\W*\d") for k in ("ENDING", "VOLUME")}
+VOL_LINE_RE = {k: re.compile(rf"(?im)^\W*{k}\W*:\W*\S") for k in ("SAG", "BUILT")}
 
 
 def vol_problem(raw: str) -> str | None:
     if len(raw.split()) < 60:
         return "too short"
-    missing = [k for k, r in VOL_SCORE_RE.items() if not r.search(raw)]
+    missing = [k for k, r in {**VOL_LINE_RE, **VOL_SCORE_RE}.items() if not r.search(raw)]
     return f"missing {', '.join(missing)}" if missing else None
 
 
@@ -243,7 +267,7 @@ def run_volume_ask(d: Path, model_id: str, persona: str, agent_fn, n: int,
     write_doc(vol_path(d, n),
               f"*{PROTOCOL_V3}-{MEMORY} · volume ch{n:03d} · {lane_name(model_id)} · {persona} · "
               f"prompt-sha {read_sha} · prose-sha {chapter_sha(n)}{variant_tag()} · {prov} · "
-              f"{PROGRESS_ERA} · next jacket {'volume ' + str(nxt) if packet else 'none'} · "
+              f"{PROGRESS_ERA} · {VOL_ASK_VERSION} · next jacket {'volume ' + str(nxt) if packet else 'none'} · "
               f"{date.today().isoformat()}*", raw)
     print(f"  volume {label} (~{len(prompt) // 4} tokens in)", flush=True)
 
