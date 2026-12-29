@@ -4,6 +4,8 @@
 
 ---
 
+Out past the last of town, with the window down and Meg's jacket on the seat beside her, she caught herself telling it to Randi. Not the house; she hadn't seen the house yet. The asking — two o'clock on a Saturday, no meal and no reason given, and Vee going anyway — and then the rest of it, the part that hadn't happened: *and he opened the door, and I kissed him before he got a word out.* She could see the exact face for that line. The dark brows would go up first, and then the smile would start at one corner and take its time while the rest of the face held still, and the blue of her eyes would come up lit, and she would set her chin on her hand. Vee was smiling at the windshield. She had the next line ready, and the one after it, and she knew already that she would let it out slow, to keep that face turned on her as long as it would stay.
+
 His directions were good — they always were, exact and in order and easy to follow. She was the hard part, and so was the gravel: twenty minutes past the edge of town the pavement gave out, and the map on her phone gave out with it, and she drove straight past the driveway and had to come back for it — a narrow cut he'd let the hill nearly close over, easy to miss even if you weren't bad at this, and she was. She took it slow, stone loud under the tires, the cut climbing until the hill opened at the top onto a clearing and a house.
 
 It was small. Older than she'd built it in her head — post-war, vinyl-sided, a composite roof. The gravel widened into a concrete pad where his truck sat nose-in to a two-car garage, closed up, more garage than a house this size had any business with. Three steps up to a covered stoop, a sconce beside the door with its bulb dark under a cover, waiting for night, and a painted wood door with a single diamond of glass set in at eye height.
@@ -12,9 +14,15 @@ The diamond darkened — someone behind it — and the door came open before she
 
 "Hi," he said.
 
-"I missed you," she said, and looked at him a moment first — let herself, up close, in the bright afternoon light, which you don't get in a moving truck or across a restaurant table — and then she leaned in and kissed him. The kiss she'd been wanting since the mountain — since the rain, the truck, the cop's lights swinging up to end the night before she got the chance at it — the one she'd made up her mind to take somewhere back on the paved road, before she lost the turn.
+She looked at him a moment first — let herself, up close, in the bright afternoon light, which you don't get in a moving truck or across a restaurant table — and then she leaned in and kissed him. The kiss she'd been wanting since the mountain — since the rain, the truck, the cop's lights swinging up to end the night before she got the chance at it — the one she'd made up her mind to take somewhere back on the paved road, before she lost the turn.
 
-He met her. His hand came up into her hair and the kiss opened, and it was everything the cold, wet minute on the mountain hadn't been let to be — he took his time, sure, and it went deep — and she had the plain satisfaction of a thing waited-for finally arriving.
+He met her. His hand came up into her hair and the kiss opened, everything the cold, wet minute on the mountain hadn't been let to be, and she had the plain satisfaction of a thing waited-for finally arriving.
+
+She broke it herself. "That was for the truck."
+
+Something moved at the corner of his mouth, the start of a smile he didn't finish.
+
+"I missed you," she said, and went up on her toes and took a fistful of the front of his shirt and brought him down to her. She kissed him as she had pictured it on the drive out, her body flush against his and the doorframe at his back, and the kiss went deep, and a shudder went through him and down the whole length of her.
 
 And then he was the one who stopped it. He drew back, not far, his breath gone uneven against her mouth, and the stopping was his. Something in her went still and started paying attention. She had been the one to reach — and no boy she'd ever been with had once been the one to stop. That had always been her job, never theirs. His hand slipped out of her hair.
 
