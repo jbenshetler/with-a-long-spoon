@@ -280,17 +280,13 @@ Cassie's eyes went straight to the flannel — three sizes too big, not Vee's, a
 
 "I had your blood type ready." Cassie swiveled her chair around, warm and dry in her sweats, and took her in. "And he, what? Carried you?"
 
-So Vee told her: the boots that didn't fit, the blister, the trail where he'd knelt and taken her shoe off and fixed it without making it weird. Something moved across her face that she didn't bother to hide. "His hands, though. And he had this shirt on, this tight blue thing, and I was behind him the whole way up. Cass. I think there's a whole situation under there."
+So Vee told her, and something moved across her face that she didn't bother to hide. "His hands, though. And he had this shirt on, this tight blue thing, and I was behind him the whole way up. Cass. I think there's a whole situation under there."
 
 "You think."
 
-"I'm reporting what I observed. And then the top." Her voice lifted. "I got up there. Me. I have never gotten anywhere on my own legs in my life and I got up a mountain."
+"I'm reporting what I observed. And then we ate." She said it the way other girls said *and then we kissed.*
 
-"Look at you," Cassie said, and meant it.
-
-"And then we ate." She said it the way other girls said *and then we kissed.* "Rye bread and horseradish and cherries. Cass, that sandwich. We didn't leave a pit. You carry out what you carried in."
-
-She slowed then, as she'd slowed at the tree the other night, and Cassie, who had been doing the dry thing, the file-revising thing, went still and stayed that way.
+She slowed then, and Cassie, who had been doing the dry thing, the file-revising thing, went still and stayed that way.
 
 "And then it rained." Vee touched the flannel at her own collar. "This was in his bag. He got soaked on purpose so I wouldn't have anybody looking at me."
 

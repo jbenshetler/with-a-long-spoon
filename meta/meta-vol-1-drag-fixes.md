@@ -104,8 +104,16 @@ pointedly never tells it); the dinner told again in {{Dear}}'s Saturday.
     clothes economy stays {{Lesson}}'s.
   - Chronology: diptych *Thu Oct 1 | Sat Oct 3*; panel 2 the morning of {{Two Towels}}. Prose
     scope: `revision`.
-- **{{Leave No Trace}}'s Cassie movement → Vee alone:** she sleeps in the no-tag shirt and tells
-  no one; keeping it is the scene.
+- **{{Leave No Trace}}'s Cassie movement: trim the recap, keep the movement (author 2026-12-28;
+  done).** The "Vee alone" proposal is withdrawn: the truck goes to Cassie and to no one else (Pace
+  keeps it from Randi too, `swim-lanes.md:41`), and readers praise the coda ("Keep the shirt").
+  Cut: the boots, blister and kneeling; "I got up there. Me."; "Look at you" (Dear's line); the
+  lunch menu; "as she'd slowed at the tree the other night." Kept: "a whole situation under
+  there," "and then we ate" said like "and then we kissed," the truck, "Vee.", "Keep the shirt."
+- **Cassie stays secondary:** already ruled in `meta-arch-cassie.md` §The Retell Chapters (author
+  2026-09-27: never promote her to an actor; elide the recount, keep the reception; vary the shape)
+  and `meta-rules.md:201` (effect-on-Vee, no standalone interiority). The {{Leave No Trace}} trim
+  applies approach 1 there.
 
 ### 3. The Vee–Randi meals (refined with the author, 2026-12-28)
 
