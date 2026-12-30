@@ -312,11 +312,32 @@ text = "His mouth, and then the small heat of it staying half a second longer th
 note = "PROTECTED keeper for the held-past figure (echo #60, author 2026-08-08). Pace at :220: 'kissing-it-better needed to stay' names the pretext he is exceeding, which no other instance does; also protected under #8 on cold-read evidence for its 'before you think' half. The :238 collision was resolved by cutting the measure there, not here. :200 (degree family) and :226 (bare too-adj family) deliberately left UNACKED — both belong to adjacent families that are still unruled, and suppressing them would hide them from those rulings."
 
 [[ok]]
+fp   = "4be70a284745"
+rule = "the-way"
+file = "scenes/a-round.md"
+text = "She knew, the way you know weather coming in, that she had a long way still to fall."
+note = "author 2026-12-29: weather line ruled standing 2026-08-06; 'nowhere in that to hide' kept by the author"
+
+[[ok]]
 fp   = "d3fb31503330"
 rule = "the-way"
 file = "scenes/a-round.md"
 text = "It wasn't a plan — nothing in her sat down and schemed; it spilled out of her the way everything did."
 note = "re-armed by want-arc pass edits 2026-11-13; author acked wholesale 2026-11-14"
+
+[[ok]]
+fp   = "fcaebcdc3935"
+rule = "there-was-were"
+file = "scenes/a-round.md"
+text = "The dress had a particular woman in it and the particular woman was her, and there was nowhere in that to hide."
+note = "author 2026-12-29: weather line ruled standing 2026-08-06; 'nowhere in that to hide' kept by the author"
+
+[[ok]]
+fp   = "d1bbe4b97b48"
+rule = "weather"
+file = "scenes/a-round.md"
+text = "She knew, the way you know weather coming in, that she had a long way still to fall."
+note = "author 2026-12-29: weather line ruled standing 2026-08-06; 'nowhere in that to hide' kept by the author"
 
 [[ok]]
 fp   = "31fc8d4e4bc8"

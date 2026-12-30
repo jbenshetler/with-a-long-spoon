@@ -271,3 +271,10 @@ Lines with heavy reader praise whose criticism does not rise above NOISE under t
 
 - **:190 "then she was rising, not on purpose, up onto her toes, half an inch, an inch, lifting toward something she had no name for"** — ~22 praise; complaints: queer-woman only, a consent reservation about the scene (she never says aloud she wants to continue), not about this line: NOISE.
 - **:220 "before he'd decided to, the way you put your hand out before you think"** — ~11 praise; complaints: none.
+
+## Dread loops tightened (author 2026-12-29)
+
+Driven by Helium: its ch14 gates ("a tiny loop in the draping introspection"; DRAG on the couch maybes) and both Helium Volume 1 close notes under vol-ask v2 ("brief looping self-consciousness during silk draping"; "Vee circling her wet-panties panic on the couch a couple beats too long"). Seconded by Sonnet ×2, gpt-6.2-sol and DeepSeek romantasy on the maybes, DeepSeek hetero-man on the dress-form reflection. No specific praise on either cut.
+
+- **The couch, the third bargaining lap:** the maybes paragraph cut to "Maybe it would stop here. Maybe kindness could be only kindness." (the author kept both; the second is the book's question about Pace's tenderness, asked by her body); "She watched him cut and counted the maybes and did not believe any of them." cut. The weather line stands (ruled 2026-08-06).
+- **The draping, the fourth lap of the dress-form thought:** "But it didn't entirely go… no way to be a dress form for that." cut; "The dress had a particular woman in it and the particular woman was her, and there was nowhere in that to hide." kept as its own paragraph after the *Muse* line (author).
