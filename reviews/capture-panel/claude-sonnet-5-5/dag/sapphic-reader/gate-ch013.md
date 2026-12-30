@@ -1,14 +1,12 @@
-*capture-dag-v3-grounded · gate ch013 · claude-sonnet-5-5 · sapphic-reader · prompt-sha e106d7d928dc · prose-sha 4278376eeafe · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch011..ch012 · history ch001..ch012 · ledger as of ch010 445737298e34 · layout chat · progress-v1 · 2026-12-29*
+*capture-dag-v3-grounded · gate ch013 · claude-sonnet-5-5 · sapphic-reader · prompt-sha e106d7d928dc · prose-sha e762f5a1a6a8 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch011..ch012 · history ch001..ch012 · ledger as of ch010 445737298e34 · layout chat · progress-v1 · 2026-12-29*
 
-The best thing here is on the drive out. Vee rehearses the story for Randi before anything has happened. She pictures the dark brows going up, the slow smile, the chin on the hand, and she plans to let each line out slowly so that face stays turned on her. Nobody in this chapter says it, but the opening shows her wanting Randi's attention while she drives to the man. I'm hungry for any scene where Vee doesn't know she's yearning in two directions.
+Well, that's the date from the other side of the door, and I read it with my hands over my mouth. I know what's behind the only closed door in the house. A bench disguised as a table, a cashmere blanket, a deadbolt that Randi locks on every visit. Vee leans toward that door in her satin and waits for him to open it. He says "my bedroom" like it's the kitchen, and I felt her drop. She's wearing the underwear for a room he's keeping shut, and he doesn't know why she's disappointed. I think I do. The tour is also suspiciously tidy. Nothing of Randi is out. Even the coat closet is just his shoes. Then "two towels on the rod" made me sit up, because who is the second towel for? He's clearly been hosting someone, and Vee doesn't know to ask. Everything is exposed except the one thing that matters, and I couldn't tell if it was staged or just how he lives.
 
-The kiss on the stoop is good. She takes it, and then HE stops it. She notes that no boy has ever been the one to stop, and she "started paying attention." Then the shut bedroom door. She's wearing the satin, she leans toward the handle, and he says "my bedroom" like he said "kitchen." Her face doesn't move and something in her drops. I felt that, and I also know what's behind that door. It's the bench under the table top, and probably Randi's cashmere and her own mark all over the room. The chapter title is "Two Towels," and the towels sit on the rod in a bathroom Randi has used for weeks. The house is full of her and Vee can't see any of it. That's the dramatic irony I came for, and it's delicious and a bit sick. I also clocked that the heat is turned up and the kitchen is spotless, and now Vee has noticed neither is an accident.
+I did like the tour as seduction by competence. The joints with no screws, the KitchenAid with the chipped paint, and the gloves for a hand that can't exist. "Say it more than once so the noise can't kill it" works as a love-triangle metaphor, whether the book means it that way or not. And when he gets misty over the advisor who split the patent, and "a door easing shut two rooms away" at the mention of parents, I wanted to know that backstory immediately. The Daphne door is back in my head. Whatever he's hiding, it's more than the bench.
 
-Pace is a lot, in a way that works. The patent, the furniture joints, the cloth glove for a hand that can't exist, the shoes squared in the closet. The error-correcting codes speech is lovely, and it's also the book being cute about redundancy and signal in noise. I'll allow it. But the "closing door" at the word *parents* is the first crack in him I've seen, and I'm filing it. The tour ran a touch long and a touch catalogue-y. I skimmed the garage.
+The dress is where the chapter earns its keep, and where I got uneasy. It's the burgundy silk, matched to her coloring and not to the magazine photo. He remembered a half-throwaway line from the summit and went and sourced the cloth. I teared up with her, and I did predict this. But the measuring is "down to what you'd wear under it, in good light." She says yes, warm and immediate, and it's the second beat where her wanting to be looked at is the lever. I can't tell if it's tenderness or a leash. It's probably both, and that's the book. He made the shirt too, the one with no tag, which is a creepy-sweet reveal. He's been dressing her since the hike without her knowing.
 
-The dress is the knife. He matched the color to HER, not to the magazine shade she described. It's tender and overwhelming, and I teared up at "he hadn't matched the dress she'd described. He'd matched her." The shirt with no tag was already making me uneasy, and the reveal is lovely. But "I'd measure you first, down to what you'd wear under it, in good light" is the real erotic ask, and her yes is as good as the exception kiss. Is it gift or leash? So far it's a gift she's glad to say yes to. But he keeps her secrets and gives her this, and I still hold that he's drifting to her side while Randi's in his bed.
-
-Still no Randi on the page, and I notice it, but her shape is all over the chapter.
+What I miss is Randi. Vee rehearses her brunch face, the brows going up and the chin on her hand, all the way down the gravel road. That's the best thing in the chapter. She's building the story for Randi before it has happened, and I know Randi's belly will go tight as a board. Pace also stopped the kiss, and the first time, in her head, it was the book telling me he's the one holding the reins. I like that. I'm wary, but I like it.
 
 GATE 13 — Two Towels
 DECISION: CONTINUE
@@ -17,16 +15,17 @@ NEXT: 9
 HEAT: 2
 ROMANCE: 3
 ALMOST-STOPPED: none
-DRAG: The garage and shoe-closet inventory, and the long kitchen description.
-AGAIN: The "May I choose" shape of Pace asking and waiting (ch8); it builds, because now the ask is bigger and the measuring is intimate.
+DRAG: The long room-by-room inventory of the kitchen and garage, though the details were doing character work.
+AGAIN: The "he remembered what she said and made it real" beat echoes the moleskin and the boots in ch10. It built here, because now it costs her something to say yes.
 PEAK: "He hadn't matched the dress she'd described. He'd matched *her*."
-WHY: The house is a trap built of tenderness, and I can see Randi's fingerprints she can't. The measuring is the sexiest promise yet, and I want the fitting.
+WHY: The tour is seduction through craft, and the dress is the sweetest and most worrying thing he's done yet. The shut bedroom door and the measuring left me desperate to see what he does once she's undressed and in good light.
 
 LEDGER
-~ S10.4 RESOLVED: He's making the dress. It reads as a gift she said yes to, though the measuring is a hold on her.
-+ LOVE: "He'd matched *her*." The burgundy and the held-up corner of cloth.
-+ SUSPICION: The shut bedroom door is hiding the bench and Randi's traces. Pace chose not to open it.
-+ SUSPICION: His closing at "parents" means a wound or secret behind the patent and the house.
-+ FEAR: The fitting will be intimate enough that Vee's bond with Pace deepens past what Randi can bear, and Randi will hear every inch.
-+ WAITING: The measuring session, and whether Vee ever gets into that bedroom.
-~ F9.3 DEEPENED: Vee rehearses everything for Randi's face while driving to Pace, so the pull away from Cassie keeps growing.
++ LOVE: The tour. Joints cut to lock, the cloth gloves, and error-correcting codes as a love metaphor.
++ FEAR: The dress and the measuring are tenderness that doubles as a leash, and Vee can't see the second half.
++ SUSPICION: The shut bedroom door, the two towels, and the swept-clean foyer hide the bench and Randi from Vee.
++ SUSPICION: Pace's advisor and parents hide a wound, and the Daphne story is connected.
++ WAITING: The measuring, and whether Vee ever gets the door opened.
++ WAITING: Vee telling Randi her story, and Randi's face when she hears it.
+~ S10.4 CONFIRMED: He is making the dress, and the cloth is better than she described.
+~ F10.3 DEEPENED: Vee's gift of herself is only going to be offered up again, this time in good light and for a measuring tape.

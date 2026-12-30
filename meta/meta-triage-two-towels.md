@@ -256,3 +256,8 @@ Close-third pass (`/wals-close-third`; batch and rulings in `audits/close-third/
   - `:123` "That was the thing about him she kept not being ready for. A different man…": hers; marks the admiration as hers.
   - `:129` "and then he left the rest to her, open": her read of his manner, and the line's only marker of tone. fable: "left it open and didn't fill the silence"; sol: "leaves the rest open".
   - `:131` the whole reconstruction ("because once, offhand… made real."): the volume's hinge, all Vee, her reading of his motive, carrying the dramatic irony.
+
+## Length pass after the cloth models and the patent beat (author 2026-12-29)
+
+The office and patent additions grew the tour; the re-read's DRAG moved to its length (Sonnet ×2 kitchen/garage; DeepSeek the office and Sanskrit; Helium the codes lecture). Cut, unpraised or not characterizing: the Sanskrit quip (**overrides the 2026-08-06 keep**; "He chuckled" went with it, and "He didn't explain it down to her size… glad he stayed exactly as far past her as he was" stands on its own); "The shellac too." and the garage's "or the shellac"; the kitchen's braced-for-two-kinds setup ("laminate" added: the cheap counter); the garage's other-men's-garages comparison and the machine list; "which you don't get in a moving truck or across a restaurant table"; the cutting table's description; "and the map on her phone gave out with it". Kept as praised or characterizing: the post-war vinyl house, the sconce, the shoes, the piano, the dowels, the hard-to-get math books, the painted tool outlines, "you got this", the codes and MRI speeches, the KitchenAid and the knives (author).
+

@@ -6,7 +6,7 @@
 
 Out past the last of town, with the window down and Meg's jacket on the seat beside her, she caught herself telling it to Randi. Not the house; she hadn't seen the house yet. The asking — two o'clock on a Saturday, no meal and no reason given, and Vee going anyway — and then the rest of it, the part that hadn't happened: *and he opened the door, and I kissed him before he got a word out.* She could see the exact face for that line. The dark brows would go up first, and then the smile would start at one corner and take its time while the rest of the face held still, and the blue of her eyes would come up lit, and she would set her chin on her hand. Vee was smiling at the windshield. She had the next line ready, and the one after it, and she knew already that she would let it out slow, to keep that face turned on her as long as it would stay.
 
-His directions were good — they always were, exact and in order and easy to follow. She was the hard part, and so was the gravel: twenty minutes past the edge of town the pavement gave out, and the map on her phone gave out with it, and she drove straight past the driveway and had to come back for it — a narrow cut he'd let the hill nearly close over, easy to miss even if you weren't bad at this, and she was. She took it slow, stone loud under the tires, the cut climbing until the hill opened at the top onto a clearing and a house.
+His directions were good — they always were, exact and in order and easy to follow. She was the hard part, and so was the gravel: twenty minutes past the edge of town the pavement gave out, and she drove straight past the driveway and had to come back for it — a narrow cut he'd let the hill nearly close over, easy to miss even if you weren't bad at this, and she was. She took it slow, stone loud under the tires, the cut climbing until the hill opened at the top onto a clearing and a house.
 
 It was small. Older than she'd built it in her head — post-war, vinyl-sided, a composite roof. The gravel widened into a concrete pad where his truck sat nose-in to a two-car garage, closed up, more garage than a house this size had any business with. Three steps up to a covered stoop, a sconce beside the door with its bulb dark under a cover, waiting for night, and a painted wood door with a single diamond of glass set in at eye height.
 
@@ -14,7 +14,7 @@ The diamond darkened — someone behind it — and the door came open before she
 
 "Hi," he said.
 
-She looked at him a moment first — let herself, up close, in the bright afternoon light, which you don't get in a moving truck or across a restaurant table — and then she leaned in and kissed him. The kiss she'd been wanting since the mountain — since the rain, the truck, the cop's lights swinging up to end the night before she got the chance at it — the one she'd made up her mind to take somewhere back on the paved road, before she lost the turn.
+She looked at him a moment first — let herself, up close, in the bright afternoon light — and then she leaned in and kissed him. The kiss she'd been wanting since the mountain — since the rain, the truck, the cop's lights swinging up to end the night before she got the chance at it — the one she'd made up her mind to take somewhere back on the paved road, before she lost the turn.
 
 He met her. His hand came up into her hair and the kiss opened, everything the cold, wet minute on the mountain hadn't been let to be, and she had the plain satisfaction of a thing waited-for finally arriving.
 
@@ -42,7 +42,7 @@ By the door a coat closet stood open, and while he hung her jacket she looked at
 
 "Depends how many things he does." Not defending it — just true. One right pair for each thing and no more; she could have read half of him off that closet floor without a word.
 
-The kitchen was small, and out of old habit she braced for one of the two things a kitchen ever got to be — the granite kind nobody cooked in, or the one-fork-and-a-jar-of-sauce kind. It was neither. A white counter with the shine worn off, wiped down; a kettle; a few good knives standing in a block, not a set, only the ones a cook keeps reaching for; a couple of heavy pans; a KitchenAid on the counter, white and old, a corner of the paint chipped, worn to the shine of a thing used every day.
+The kitchen was small. A white laminate counter with the shine worn off, wiped down; a kettle; a few good knives standing in a block, not a set, only the ones a cook keeps reaching for; a couple of heavy pans; a KitchenAid on the counter, white and old, a corner of the paint chipped, worn to the shine of a thing used every day.
 
 Down a hall to the left: a bathroom, plain, clean, two towels on the rod. And then a room he called the office, and the office was the opposite of the rest of the house — the one room that had thrown over order entirely. A closed laptop pushed to the side of the desk, and beside it a real workstation, matte and serious, not one glowing light on it — the first expensive thing she'd seen in the whole house, and nothing like the game rigs the boys she knew lit their rooms up with. Everything else was paper. Green graph paper covered edge to edge in neat square handwriting — symbols in some language she'd never been taught, and squiggles she understood after a second were diagrams. On the shelf over the desk sat three lumpy things sewn out of plain cloth, like gloves knitted from the wrong instructions — a thumb coming out of a palm, a finger that went back into itself.
 
@@ -52,9 +52,7 @@ Down a hall to the left: a bathroom, plain, clean, two towels on the rod. And th
 
 She picked up a page. A few English words. A few things she knew from her own classes — a summation sign, an integral, the shape of a proof. And past that, nothing she had names for: two years of econ had gotten her through calculus and linear algebra and into the statistics she was still in the middle of, and none of it reached whatever this was. She put the page back where she'd found it.
 
-"I didn't realize you knew Sanskrit," she said.
-
-He chuckled, and didn't explain it down to her size, and she was glad of that — glad he stayed exactly as far past her as he was.
+He didn't explain it down to her size, and she was glad of that — glad he stayed exactly as far past her as he was.
 
 She nodded at the shelf. "And those?"
 
@@ -82,7 +80,7 @@ The den ran deep and low, warm with afternoon coming in from the far end of it. 
 
 She looked up at him. "You made *furniture*."
 
-"Most of what's in here." He was pleased — plainly, quietly proud, watching her hand on the wood more than her face. "That joint you've got your fingers on, there's no screws in it. It's cut to lock, and glued, so it stays. I mixed the stain myself. The shellac too."
+"Most of what's in here." He was pleased — plainly, quietly proud, watching her hand on the wood more than her face. "That joint you've got your fingers on, there's no screws in it. It's cut to lock, and glued, so it stays. I mixed the stain myself."
 
 "How does somebody even get to where they can do this."
 
@@ -118,11 +116,11 @@ She stood there and for a second didn't know what to do with her whole chest.
 
 "Show me where you make the furniture," she said — she'd been wanting to ask since her hand was on the joint.
 
-He took her out through the kitchen, to a door on its far side and down two concrete steps, to the reason a house this size had a two-car garage. It had been a garage. It wasn't one now. She'd been in garages men used this way — an uncle's, a boyfriend's father's — and they ran to one kind of thing, coffee cans of screws and a floor you picked your way across. This was cleaner than her kitchen at home: the floor swept to bare concrete, the hand tools up on the wall each inside a painted outline of itself, the big machines — a table saw, a band saw, a tall drill on its own post, three or four more she had no name for — wiped down and squared to the room. It smelled of cut wood and, over it, something sharper, the stain or the shellac he'd talked about. On a bench to one side a chair sat half-finished, still short its back, a rag and an open can beside it. He didn't take her in. He stood in the doorway and let her look, and she looked, and thought she could have stayed a while.
+He took her out through the kitchen, to a door on its far side and down two concrete steps, to the reason a house this size had a two-car garage. It had been a garage. It wasn't one now. This was cleaner than her kitchen at home: the floor swept to bare concrete, the hand tools up on the wall each inside a painted outline of itself, the big machines wiped down and squared to the room. It smelled of cut wood and, over it, something sharper, the stain he'd talked about. On a bench to one side a chair sat half-finished, still short its back, a rag and an open can beside it. He didn't take her in. He stood in the doorway and let her look, and she looked, and thought she could have stayed a while.
 
 Then he brought her back up the steps and through the house to the last room, and it was the biggest one he had — a porch closed in with glass, one long wall of windows and a short one at either end, and past the glass the woods fell away and the mountains stood up blue behind them. It was, she understood all at once, the whole reason a person put up with a gravel road and a driveway you drove past the first time: you got this. The afternoon poured through all that glass, flat and bright and everywhere at once.
 
-A bolt of cloth was on the long table under the windows, white oak again, like the den's, but longer, built all of straight runs and square legs like something made to carry a load and go on carrying it, and Pace stopped beside it like a man who'd done something and wasn't sure yet whether he should have.
+A bolt of cloth was on the long table under the windows, and Pace stopped beside it like a man who'd done something and wasn't sure yet whether he should have.
 
 For weeks she'd carried a single red in her head — the dress she'd given up on, the shade from the magazine, that flat brick-red the girl in the spread had been poured into. This wasn't it. This was burgundy, deeper, wine-like, with purple under the red, and her first beat was a small dropping disappointment, *oh, it's not the right—* she'd had the shade fixed for weeks. Then he took up a corner of it and held it toward her, up near her face, as you hold a paint chip to a wall, and in a framed mirror on the wall she caught the two of them together — the cloth and her own coloring, the red of her hair and the warmth of her skin — and the disappointment turned over into something she didn't have a word for.
 

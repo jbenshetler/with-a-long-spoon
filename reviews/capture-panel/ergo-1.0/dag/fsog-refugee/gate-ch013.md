@@ -1,32 +1,35 @@
-*capture-dag-v3-grounded · gate ch013 · ergo-1.0 · fsog-refugee · prompt-sha 67478bef8a74 · prose-sha 4278376eeafe · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch011..ch012 · history ch001..ch012 · ledger as of ch010 fbc83523c698 · layout chat · progress-v1 · 2026-12-29*
+*capture-dag-v3-grounded · gate ch013 · ergo-1.0 · fsog-refugee · prompt-sha 67478bef8a74 · prose-sha e762f5a1a6a8 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch011..ch012 · history ch001..ch012 · ledger as of ch010 fbc83523c698 · layout chat · progress-v1 · 2026-12-29*
 
-Oh, this one got me good. Vee is telling it to Randi before it has even happened — the kiss, the pause, the exact blue-eyed face she wants to keep turned toward her. That did something complicated to me. Randi isn’t merely steering some oblivious girl; Vee *wants* Randi’s attention. She wants to feed her the story slowly and be the person who makes that face happen. And then she gets out of the car and kisses Pace before he can get a word out. Good. Her wanting keeps arriving before anybody can arrange it for her.
+Oh, I’m gone. Not because he can afford silk—because he kept a sentence she’d already thrown away. She said the dress out loud on a mountain, decided it was impossible, and put it away. He remembered. Then he didn’t even copy the picture in her head; he found the color that would stop fighting her hair and skin. “He’d matched *her*” went straight through my chest. That is the fantasy: not being handed something expensive, being known accurately enough that somebody can make the thing you didn’t know how to ask for.
 
-Him stopping the kiss made me go still with her. Every boy she’s known has left the stopping to her; he stops without making her feel foolish, then leaves the bedroom door shut while she’s standing there in the satin she chose. Maddening. Also, annoyingly, incredibly attractive. He won’t take the whole afternoon just because she brought it to him. And the house gave him an inside instead of just a talent for paying attention: cracked fantasy spines, gloves for impossible hands, that little closing at *parents*, the six-year-old lighting up over an MRI patent. I liked him before. This made him dangerously easy to love.
+And Pace isn’t just a beautiful listening machine in this chapter. The impossible cloth gloves, the graph paper, the little door that closes behind *parents*, his voice going rough over the advisor who split the patent—I finally got pieces of him that weren’t arranged for Vee’s benefit. Vee wanting to put her hand over his and then giving him an easy question instead was such good tenderness. She doesn’t grab the wound and make it about her. She lets him come back into the room. I trust him more with that splinter in him, not less.
 
-Then the silk absolutely undid me. She names some already-abandoned wish on a mountain, and he remembers — and doesn’t even make the red she described. He looks at her and chooses the red that belongs to her. **He’d matched her.** My eyes got hot when hers did. This is the fantasy: not a rich man buying a girl an expensive dress, but somebody listening so closely that he can hand back the thing she threw away and make it real. The tagless shirt, the flat seams, the cloth glove — my brain went click-click-click right along with hers. I am embarrassingly gone for him.
+Vee is doing plenty of reaching, too. She kisses him on the step, asks for the whole house, asks the blunt money question, leans toward the bedroom, and says yes to the dress without hedging. She is not being carried from room to room. But that opening got me: she is already telling it to Randi, saving up lines, planning how slowly to let them out to keep those blue eyes lit. She wants Randi to know she did the kissing. That’s not nothing. That may be everything. I want her to get to want Randi’s face without turning her own life into bait for it.
 
-And yet. The man who once decided which *please* was real has now decided which red is real. He didn’t make the dress she asked for; he made the one he decided was right for her. I love it, and the arrogance tucked inside it gives me a shiver that isn’t entirely comfortable. Then he follows the stopped kiss and the closed bedroom with measuring her “down to what you’d wear under it, in good light.” *Hello.* Her yes is warm and immediate and hers; I don’t want anybody rescuing her from it. But he built the room and chose the light. Next chapter, I need her no to be exactly as easy and unpunished as her yes.
+The closed bedroom door was the cold draft in all that warmth. He stops her kiss when no boy has ever been the one to stop, then doesn’t touch the handle she’s practically willing him toward. It leaves her lit with nowhere to put it. I felt the frustration and the pull. He is very good at making a door more interesting by not opening it. Care, patience, authorship—I’m not separating those neatly yet.
 
-Next chapter immediately. I want the measuring, I want Vee to surprise him inside all that beautiful preparation, and I want Randi to find out that Vee has been narrating to her all along.
+And yes, I noticed the cloth, the long table, the measuring tape, the weeks already set aside. Her wish came first and her yes is hers; he also built an extraordinarily beautiful frame before he asked for it. I believe he would have let the dress go if she’d said no. I also believe he knew exactly how hard this particular yes would be to refuse. Both things are true. That’s why I can swoon and keep one eye open.
+
+Next chapter, immediately. I want the measuring—not simply because she might be seen in that satin, but because she put it on with nobody watching, and now she gets to decide what being seen means. My 1 a.m. text would be: *He made the dress the color of HER and I need to lie down. Also, the whole workroom was ready before she said yes, so I’m swooning with one eye open.*
 
 GATE 13 — Two Towels
 DECISION: CONTINUE
-CAPTURE: 10
+CAPTURE: 9
 NEXT: 10
 HEAT: 2
 ROMANCE: 3
 ALMOST-STOPPED: none
 DRAG: none
-AGAIN: The shirt and the summit dress wish from ch10 return as the tagless-shirt reveal and the burgundy silk — all build, no wear; both payoffs landed.
-PEAK: “He’d matched *her*.”
-WHY: Being known precisely enough to have an abandoned wish returned — and understood better than she understood it herself — is exactly my catnip. I’m swooning with one eyebrow raised: the gift is gorgeous, and so is his habit of deciding what’s really right for somebody.
+AGAIN: The stopped kiss and closed bedroom return to the truck’s restraint in ch10, Leave No Trace; it built, because this time his not-taking leaves Vee wanting while also showing how completely he controls the next door.
+PEAK: “He hadn’t matched the dress she’d described. He’d matched *her*.”
+WHY: He kept the wish she abandoned and made the answer about her, not his money or his cleverness. Her yes is warm and immediate, and the prebuilt frame keeps me from floating off entirely; I want the measuring and what it changes.
 
 LEDGER
-~ L8.1 DEEPENED: Vee kisses first, wants the closed door, and says yes without hedging; she is not merely being chosen.
-~ F5.1 DEEPENED: The listening keeps getting more extraordinary, which means there’s more to look counterfeit if she learns the meeting was staged.
-~ G1.3 DEEPENED: The man who knew the “right please” now knows the right red; the gift is breathtaking, and his certainty about what suits her best is not entirely innocent.
-~ S8.2 SHIFTED: The parent flinch, impossible gloves, and MRI enthusiasm give him an unpolished interior; the measuring offer still feels exquisitely engineered.
-~ F9.1 SHIFTED: Vee owns the kiss and the yes, but Randi is already her imagined audience and Pace has built the room around the next one.
-+ LOVE: Pace’s house — the cracked fantasy spines, the impossible gloves, the patent that shortens a frightened child’s scan; he became more than his attention.
-+ WAITING: The measuring scene — Vee’s desire in good light, with her no exactly as easy as her yes.
+~ L5.2 DEEPENED: “Your tart’s holding up” has become a whole house, an impossible glove, and a dress matched to Vee rather than to her description — his attention keeps getting larger and more specific.
+~ S8.2 SHIFTED: The advisor grief and the door behind “parents” are genuinely unpolished; I trust him more, even though the dress proves the calibration is real too.
+~ S3.4 DEEPENED: The wish and the yes are Vee’s, but the cloth, table, tape, timetable, and terms were all waiting before she arrived — he still builds the frame and then hands her the choice inside it.
+~ F5.1 DEEPENED: The listening is becoming too real and particular to dismiss; if she learns the beginning was staged, she may decide all of this was bait, and the loss will be enormous.
+~ F9.1 SHIFTED: Vee kisses, asks, wants, and says yes for herself here — but she is already shaping the story to hold Randi’s gaze, which is a different way to lose the center of it.
+~ W10.3 DEEPENED: She is rehearsing the kiss for Randi before it has even been reported; I still need the actual telling, with “I did it” left intact.
++ LOVE: Vee giving grieving Pace an easy question instead of making his pain perform for her — appetite and care again, without either canceling the other.
++ WAITING: The measuring, and whether Vee can choose being looked at as freely as she chose the satin nobody saw.
