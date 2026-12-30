@@ -2195,6 +2195,13 @@ text = "He put his mouth to her, a kiss first, low on the soft swell of her, the
 note = "propulsive appositive in the bench register; existential reads as intended"
 
 [[ok]]
+fp   = "58e94f4f3fa9"
+rule = "warm"
+file = "scenes/famished.md"
+text = "It was so exactly her color that it seemed to have been set out and waiting, deep and quiet and a little serious, satin with a fine dark lace at the edges, and when she lifted it the fabric was cool going warm in her hand."
+note = "author 2026-12-29: literal temperature, the silk warming in her hand"
+
+[[ok]]
 fp   = "1e990ac30a26"
 rule = "a-small"
 file = "scenes/fed.md"
