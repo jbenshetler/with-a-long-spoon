@@ -398,7 +398,7 @@ She lay back on the bed with her heels against his back and her hands in his hai
 
 He didn't take them off. He put his mouth on her through them.
 
-She heard herself. The cotton was soaked already, and he pressed his open mouth against it and breathed out hot, and the heat went straight through the wet cloth into her, and her hips came up off the bed into his face. He held them. He mouthed her through the cotton, slow, the whole soaked front of it, until she was pushing at the waistband herself with both hands and saying *please* without any idea she was saying it.
+She heard herself. The satin was soaked already, and he pressed his open mouth against it and breathed out hot, and the heat went straight through the wet cloth into her, and her hips came up off the bed into his face. He held them. He mouthed her through the satin, slow, the whole soaked front of it, until she was pushing at the waistband herself with both hands and saying *please* without any idea she was saying it.
 
 He drew them down her legs and dropped them somewhere. And then there was his mouth.
 

@@ -10,7 +10,7 @@ Getting ready for him. That was what the shower was. What the whole afternoon ha
 
 She made herself turn off the water.
 
-Her panties were worse. The first pull of cotton up her thighs brought the fabric directly over skin that had never met it before, and she had to stop with them halfway and wait out the clean soft drag of it. When she got them the rest of the way on, every step moved them. She put on the green silk, then her coat, and carried the new feeling down the hall and out to the car with her, secret and continuous.
+Her panties were worse. The first pull of satin up her thighs brought the fabric directly over skin that had never met it before, and she had to stop with them halfway and wait out the cool slide of it. When she got them the rest of the way on, every step moved them. She put on the green silk, then her coat, and carried the new feeling down the hall and out to the car with her, secret and continuous.
 
 Pace opened his front door before she knocked.
 

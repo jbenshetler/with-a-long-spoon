@@ -180,7 +180,8 @@ structure built into the shoe" → "The shoe had a structure built into it".
   filter in "She felt it come around" → "It came around". Also "the thin
   shirt" → "the shirt".
 - **`:101`** — "the thin cotton of her underwear" → "the cotton of her
-  underwear." Per the author's correction (ledger #57): "only" and "and then
+  underwear" (now "the lace of her underwear," author 2026-12-30: date underwear is
+  never cotton). Per the author's correction (ledger #57): "only" and "and then
   nothing" already state the insufficiency twice here, whereas at `:103`
   "thin" is the only word covering *show-through*.
 

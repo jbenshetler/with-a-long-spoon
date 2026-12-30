@@ -98,7 +98,7 @@ The kitchen went quiet. The room was just the two of them breathing, and somethi
 
 He came after her. Not fast. She squealed anyway, on reflex, and spun to put her backside out of his reach, twisting at the waist to shield it, and the twist was the wrong way, or it was exactly the wrong way, because it swung her right into his hand.
 
-It landed. Once. His left hand, warm and wet from the dishwater, open and flat across the curve of her where the shirt had ridden all the way up and there was only the cotton of her underwear and then nothing. The sound of it was small. The sting of it was not.
+It landed. Once. His left hand, warm and wet from the dishwater, open and flat across the curve of her where the shirt had ridden all the way up and there was only the lace of her underwear and then nothing. The sound of it was small. The sting of it was not.
 
 And something went through her that she had no name ready for and no warning of, a bright hot line straight up from the place his hand had been, and it arrived before any thought could get in front of it. Her nipples drew up tight, to aching points, so fast and so hard it was nearly pain, and she felt them stand against the thin worn cotton where there was nothing under it to hide them. She felt her own face change. She felt her eyes go somewhere far off and her mouth fall open around a sound that didn't come, a soundless *oh*, her body saying two or three things at once that she had not agreed to have it say, in the middle of his kitchen, in the flat bright light of the afternoon, with the dishes still wet in the sink.
 
@@ -110,7 +110,7 @@ He let her walk him backward out of the kitchen. The tap was off but the sink st
 
 The bedroom was still dark from the night, curtains drawn, the bed open where she'd climbed out of it an hour ago. She talked the whole way there. She told him the pan would be easier now and he could thank her later, that this was what soaking looked like, that some people had to be shown. It didn't much matter what she said. What mattered was that the room stayed full of her voice, because a quiet room was a room with a question standing in it.
 
-She got his belt open while she talked, and the buttons of his shirt, and kept her hands busy, because her hands wanted to go somewhere else — back to the place that was still ringing under the cotton — and she was not going to let them.
+She got his belt open while she talked, and the buttons of his shirt, and kept her hands busy, because her hands wanted to go somewhere else — back to the place that was still ringing under the lace — and she was not going to let them.
 
 He let her run. He was easy about it, answering when she left him room to. And then, with his shirt half off his shoulders, he stopped and looked at her. Not asking. Only looking, the same attention he'd turned on her at the sink. She kissed him before it could get any further than that.
 
