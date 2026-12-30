@@ -34,8 +34,8 @@ her bright cover → the close on the glass.
   sequence and was recast on 2026-10-03 as an accidental repeat. Tannin owns it.
 - **He drinks nothing.** The wine reaches him only through her mouth, and the last line
   depends on that holding — do not give him a glass.
-- **House constants:** the warm house kept warm for her, Steely Dan low in the front
-  rooms, the den couch and the low table (`meta-plan-pace-house.md`, Den).
+- **House constants:** the warm house kept warm for her, Hall and Oates low in the front
+  rooms (author 2026-12-30; was Steely Dan, changed so it differs from {{The Bench}}), the den couch and the low table (`meta-plan-pace-house.md`, Den).
 - **The glass is handled, not fidgeted.** The nail-press is not in this chapter and should
   not be added retroactively; her tells here are her thighs, her hands and her mouth.
   (Gesture canon: `meta-craft-randi.md`, The Cup.)

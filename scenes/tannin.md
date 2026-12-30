@@ -46,7 +46,7 @@ When she let him breathe she did not let him go. Her eyes were very close and ve
 
 "Tell me," she said.
 
-The wine was where he had put it an hour ago, one glass on the low table, red, poured and left to open while he waited for her — he had known she would come; he had known since about the second block of the walk home — and he sat, and she came down onto the couch after him and did not take the cushion beside him. She put a knee to either side of his thighs and settled, upright, facing him, the same adjustment she made on the kitchen chair, finding where she wanted to be and putting her weight there. He kept his hands at her hips. The house was warm, as he kept it, and Steely Dan was going low in the front rooms.
+The wine was where he had put it an hour ago, one glass on the low table, red, poured and left to open while he waited for her — he had known she would come; he had known since about the second block of the walk home — and he sat, and she came down onto the couch after him and did not take the cushion beside him. She put a knee to either side of his thighs and settled, upright, facing him, the same adjustment she made on the kitchen chair, finding where she wanted to be and putting her weight there. He kept his hands at her hips. The house was warm, as he kept it, and Hall and Oates was on in the front rooms, turned low.
 
 She reached past his shoulder for the glass.
 

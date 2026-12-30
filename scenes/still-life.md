@@ -416,13 +416,13 @@ Pace rose onto his knees. Red and orange marked his face. He wiped his mouth onc
 
 Then he came over her.
 
-He entered in one hard thrust.
+He drove into her, all the way.
 
 Vee's body opened around him, still moving in a continuous after-wave. He took her now for his own pleasure, strokes hard and full, his hands beneath her shoulders drawing her down to meet them. She reached for his mouth before the thought of reaching existed.
 
 There was a trace.
 
-Salt first, which might have been him. Something faintly sour under it, gone when her tongue sought it. The hothouse warmth was there more in breath and scent than flavor, mixed with champagne and skin and Pace himself until she could not have separated one from another. Her body searched. His next thrust took the question out of her.
+Salt first, which might have been him. Something faintly sour under it, gone when her tongue sought it. The hothouse warmth was there more in breath and scent than flavor, mixed with champagne and skin and Pace himself until she could not have separated one from another. Her body searched. His next stroke took the question out of her.
 
 She kissed him harder and let the uncertainty disappear into the wave.
 

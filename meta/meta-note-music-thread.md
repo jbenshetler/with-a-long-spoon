@@ -33,7 +33,7 @@ sorts every name is the first guard below — **sealed/produced (Randi) vs. open
   Air" only.
 - **Randi.** Eurythmics · Pet Shop Boys · OMD · Soft Cell · Depeche Mode (*Violator*,
   *Music for the Masses*) · k.d. lang (*Ingénue*) · Robert Plant (solo 1980s only —
-  not Led Zeppelin).
+  not Led Zeppelin) · Hall and Oates (author 2026-12-30).
 - **Pace.** Jane Monheit joins the jazz lane, which keeps the Songbook his.
 
 **Not used; retained for reference:** Goldfrapp · Jessie Ware · Kacey Musgraves
@@ -90,8 +90,9 @@ Randi present but runs **Pace's** lane, because the evening is his.
 - **{{Scalding Jealousy Ignition}}** (`ignition-scalding.md`, drafted) → **leave the Debussy.** It is a **Vee-then-Randi evening** — Vee is there until 11, Randi arrives at midnight into Vee's scent; the drafted line has Pace *"leave it"* on. Vee's music is correct for her evening and *stays* running through Randi's arrival: the **poaching beat.** It lands **last** (June), after the rule is established, so it reads as meaningful, not as noise. No edit.
 
 **In `All the Time`** (the ~mid-to-late Nov SATC brunch, `meta-note-all-the-time.md`): only the **Vee side** can be planted, and only as Vee's **report** — she describes the music of his evenings (Impressionist warmth on low while he cooks; a Fleetwood Mac record; a Garth song) as part of the tenor that winds her tighter. **Randi beat, spoken and lightly pointed** (author ruling 2026-11-09, superseding the optional wordless flicker, which the expected reader would not catch): *"Really?" … "Not what I imagined from the man you described. You like it?"* — the imagination claim and the alibi deniable to Vee, the gap legible to the reader who knows Randi has sat in that house. Vee answers *"I love it."* Never tips. See `meta-triage-all-the-time.md`.
-- **{{Tannin}}** (`tannin.md`, drafted) → **Steely Dan**, going in the warm house while
-  she settles astride him. Her lane's second leg and the earliest after {{The Bench}}.
+- **{{Tannin}}** (`tannin.md`, drafted) → **Hall and Oates**, on low in the warm house while
+  she settles astride him (author 2026-12-30; was Steely Dan, which now belongs to
+  {{The Bench}} alone). Her lane's second leg and the earliest after {{The Bench}}.
 - **{{Portion}}** (`portion.md`, drafted) → **Depeche Mode's *Violator*** (author ruling
   2026-10-09, over *Music for the Masses*): the prose already reads "every sound in it
   polished," which describes *Violator*'s production and not the colder record; the scene
