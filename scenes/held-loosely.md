@@ -364,7 +364,7 @@ Then Randi smiled, slowly, with the red mouth, and Vee looked down at the box un
 
 "It's perfect," she said to the box.
 
-"It's perfect," Randi said.
+"Perfect," Randi said.
 
 ---
 
