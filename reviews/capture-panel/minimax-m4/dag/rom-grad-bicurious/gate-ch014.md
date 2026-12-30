@@ -1,20 +1,16 @@
-*capture-dag-v3-grounded · gate ch014 · minimax-m4 · rom-grad-bicurious · prompt-sha 7dcecc918d97 · prose-sha ab501326541c · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch011..ch013 · history ch001..ch013 · ledger as of ch010 471db457f2d5 · layout chat · progress-v1 · 2026-12-26*
+*capture-dag-v3-grounded · gate ch014 · minimax-m4 · rom-grad-bicurious · prompt-sha 5dcb675ea050 · prose-sha a2d8db29b826 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch011..ch013 · history ch001..ch013 · ledger as of ch010 c0e6aa61e323 · layout chat · progress-v1 · 2026-12-29*
 
 REACTION
 
-Oh, this is the most erotic chapter yet and they still haven’t had sex. The measuring is devastating because Vee has to take off her clothes in the plainest possible light, with a fully dressed man holding a tape and a pencil, and there is nowhere to hide behind the charged darkness of the truck. Her mother’s voice arrives right on schedule—*stripper*, *floozie*, the whole ugly vocabulary—but the scene doesn’t let that voice have the final word.
+Oh my God. This is the most intimate chapter so far, and somehow the dress is only the excuse. Vee has to take off her clothes in flat daylight while Pace stays fully dressed, and the measuring becomes a slow, unbearable lesson in being looked at without being reduced to a body. I felt every second of the waiting. The withdrawal is what does it: he touches her, steps away, writes a number, and leaves her alone with the fact that she is standing there wanting him. By the time he kneels for the inside seam, I was as nervous as she was.
 
-The rhythm of it got under my skin: touch, withdraw, write, look. Every time Pace steps away to record a number, Vee is left alone with the fact of her own body. I thought the measuring would be the exposure, but the looking is the exposure. He isn’t sneaking glances. He is looking at her breasts, her hip, the lace, and then going back to work. The fact that he keeps choosing the dress over the easy yes is exactly what makes me want him, and exactly what makes me nervous. “Keep still” is not a question, but it comes after he has spent the whole afternoon making her feel that her yes is the thing he values most.
+The shame is so specific it hurts. The mother’s voice, the word “stripper,” the satin chosen with hope and then turned into evidence—it’s not just embarrassment about being wet. It’s the fear that her body will expose her before she has decided how much of herself to give. And then Pace doesn’t look down. He waits for her eyes, smiling, and lets her discover that being found out is not the same thing as being found disgusting. That was the emotional release I didn’t know I needed. I wanted him to look. I was terrified he would. The fact that he makes her come to him instead is exactly the kind of restraint that makes me want to climb the walls.
 
-The moment I thought I would have to stop was when she opened her eyes and saw him grinning. I was braced for the cruelty of it, for the face she has been waiting her whole life to see. Instead he is looking up at her, not down, waiting for her to come back to herself. That is a real turn. He doesn’t rescue her from the shame or pretend it isn’t there; he gives her a face that says the shame is not the truth. Vee’s posture changing—her shoulders coming back, her chin lifting, rising onto her toes—felt physical even through the page. She isn’t suddenly confident. She is discovering that being seen can be survivable.
+And then Vee changes. The “oops, sorry” is glorious. She goes from apologizing for her body to deliberately pressing it against his face, and Pace—the careful, contained man—goes red and loses his breath. I loved seeing her realize she has power over him. I also didn’t entirely trust it. He is still on his knees, still deciding when to touch, still technically working, and the whole scene is built so that he gets to be the patient authority while Vee gets to be the one who escalates. Her desire is real, but his control is what makes the room safe enough for her to express it.
 
-And then she starts using the power. The deliberate breast against his cheek, the “Oops. Sorry,” his blush, the helpless laugh he tries to suppress—finally he is not the only one losing control. I loved that Vee’s desire becomes playful and even a little wicked instead of only frightened. The pin prick and the kiss on her ribs were so small and so intimate that they nearly undid me. He kisses it before he decides to, then goes back to the hem. That is the whole problem with him in one gesture: instinctive tenderness followed by a return to discipline.
+The pinprick and the kiss undid me. He kisses the tiny hurt before he has decided whether he should, and then “Keep still” arrives low and late, full of everything he is not doing. That is the hottest kind of almost. The dress is becoming a promise, and the finished thing is going to carry this entire afternoon inside it. I’m now deeply afraid Vee will wear that dress to the induction while Randi is somewhere in the room, and Pace will have to watch both women in a garment made from this hour.
 
-The house is also full of preparation. The heat, the tea, the fleece, the two towels, the measuring tape, the silk, the way he has already thought through what she will need. It’s care. It’s also a man arranging a beautiful room in which Vee can experience every escalation as her own choice. I don’t think he’s consciously manipulating her, but I also don’t think that makes the staging neutral. He keeps “technically” touching her while both of them know it isn’t technical.
-
-And the whole time I kept thinking about Randi. This is her house in the other sense—the deadbolt, the blanket, the bench, the nights of being fed and interpreted. Vee is standing on a riser in Pace’s brightest room being measured for a dress he made for her, while Randi’s absence feels louder than her presence. I want Vee to have the dress. I want her to walk into that induction looking like herself. I also want someone to tell her what this house has already meant before she wears something Pace built from the shape of her body.
-
-I’d text, “He measured her for a dress and she got so wet she thought she’d die, and he DIDN’T LOOK DOWN. I’m going to need a week.”
+I’m not okay. I need the next chapter immediately, and I also need someone to tell Vee that being seen at her most ashamed is not the same as being loved. Pace may be doing that. Or he may be making her dependent on the one person who knows how to hold her gaze without looking away.
 
 GATE 14 — A Round
 DECISION: CONTINUE
@@ -22,21 +18,20 @@ CAPTURE: 10
 NEXT: 10
 HEAT: 3
 ROMANCE: 3
-ALMOST-STOPPED: “He was grinning at her.”
-WHY: This is a peak erotic chapter without intercourse because Vee’s shame, Pace’s restraint, and her newly discovered power all occupy the same room. The dress is a genuine turn in their bond, but Pace’s “technical” touches and the house’s history make the care feel increasingly curated, so I need the fitting’s aftermath and the induction.
+ALMOST-STOPPED: “stripper.”
+DRAG: none
+AGAIN: The house and Pace’s careful, hands-on attention return from “Two Towels,” but the return builds rather than wears: what was an invitation becomes a much more charged test of shame, trust, and Vee’s agency.
+PEAK: “It had to do with the fact that she had spent the entire afternoon being seen at her most ashamed and had not, once, been found wanting.”
+WHY: The measuring is intensely erotic because Vee’s exposure is psychological as much as physical, and Pace’s refusal to look down turns a potentially humiliating moment into a real turn in their bond. Vee’s deliberate “oops” gives her desire back to her, while Pace’s visible loss of control makes me desperate for what happens when the dress is finished.
 
 LEDGER
-+ LOVE: Vee for staying in the light, enduring the shame, and turning her desire into deliberate power instead of apologizing for it.
-+ LOVE: Pace for looking at Vee’s face rather than down at her shame, laughing with her, and finishing the dress instead of taking the easy yes.
-+ FEAR: Pace’s restraint may make Vee experience his control as safety while he quietly determines the conditions of every escalation.
-+ SUSPICION: Pace’s “technical” touches are plausible deniability, and he may be building Vee’s exposure so carefully that she feels she chose every step.
-+ WAITING: The finished burgundy dress and the induction, where Vee will wear something Pace made from the shape of her body.
-~ F4.1 DEEPENED: Vee is still falling for the feeling of being chosen, now through Pace’s handmade dress and sustained attention.
-~ F8.3 DEEPENED: Vee’s hunger for care is making Pace’s precise attention feel like safety even as it gives him control over the frame.
-~ F10.3 DEEPENED: Pace’s restraint is making Vee escalate toward him while she reads his control as care.
-~ L8.2 DEEPENED: Pace continues to make Vee’s yes feel central, though “Keep still” shows his restraint is not always framed as a question.
-~ L10.1 DEEPENED: The heat, tea, fleece, dress, and kiss on the pin mark show Pace’s care as active, physical, and increasingly difficult for Vee to separate from his desire.
-~ L10.2 DEEPENED: Vee not only called Pace back and undressed in the truck; she now deliberately presses herself against him and discovers her own power.
-~ S8.4 DEEPENED: Pace is visibly affected by Vee’s initiative, but he keeps shaping the room and the pace around her yes.
-~ S10.4 DEEPENED: The riser, bright windows, measuring, and repeated withdrawals create a perfect environment for Vee to experience his attention as freely chosen.
-~ S10.5 SHIFTED: Vee’s desire is no longer only inheriting Randi’s “ravish” script; Pace’s particular attention is becoming its own powerful script.
++ FEAR: Vee may become dependent on Pace’s gaze as the only place where her shame is safely transformed into desire.
++ LOVE: Pace for not looking down, waiting for Vee’s eyes, and making her shame feel received rather than mocked.
++ LOVE: Vee for turning her embarrassment into agency and discovering she can make Pace lose his composure.
++ GRUDGE: Pace for making the removal of her bra part of the dress’s technical necessity, giving him a respectable reason to undress her while he remains fully clothed.
++ SUSPICION: Pace is thrilled by Vee’s bodily betrayal and by his ability to hold her at the edge without taking the easy yes.
++ WAITING: Whether Pace finishes the dress without crossing the line, and what Vee does when the measuring is over.
+~ F10.3 DEEPENED: Pace’s restraint now makes Vee actively escalate toward him while she experiences his control as safety, attention, and care.
+~ S10.4 DEEPENED: Pace has arranged an afternoon in which Vee’s desire feels entirely hers, even though he controls the light, the room, the task, and the withdrawal.
+~ L10.1 DEEPENED: Pace’s physical attentiveness has become a form of emotional shelter, though his patience still carries the possibility of control.
+~ W3.8 SHIFTED: Vee is no longer only entering a dynamic arranged around her; she is beginning to author the encounter herself, even within Pace’s frame.

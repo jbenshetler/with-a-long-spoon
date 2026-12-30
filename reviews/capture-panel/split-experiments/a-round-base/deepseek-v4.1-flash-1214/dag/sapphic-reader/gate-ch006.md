@@ -1,0 +1,43 @@
+*capture-dag-v3-grounded · gate ch006 · deepseek-v4.1-flash-1214 · sapphic-reader · prompt-sha efc776a68c61 · prose-sha 339fa64a4200 · dated · memory grounded: facts none + raw ch001..ch005 · history ch001..ch005 · ledger no seed 00d3d4345c17 · 2026-12-19*
+
+REACTION
+
+The car. God. She wants him before she's even got the door open, and the reason she wants him is a woman, and the wanting arrives in the only grammar she's got, which is the bench. "Her hands closed on them, and she was facedown in the cradle again, before she had agreed to be." That's the sentence of the chapter for me — the way the want can't come out as a want, has to come out as a position, a setup, a hand doing the thing. And then the fantasy proper, and this is what chilled me: I've read four chapters inside Vee's head, where she is all voice and appetite and the best interiority in the book, and in Randi's fantasy Vee has no voice at all. She's freckles thinning out to nothing, she's the soft weight spilling over Randi's hands, she's *held up in Randi's two hands and turned to him.* "Here." Nobody asks her anything. The woman who spends an entire hour at a coffee shop not keeping the words is a body in the other woman's head, and she's a body because she's being staged — Randi's fantasy has a running order, and it's *his* running order: cardigan off the shoulders first, then the buttons, then the clasp, in exactly the order Pace did it to Randi on the first night on the floor of his bedroom. She's using the choreography she was taught. And then — "For him. And for what he would do to her." That's the whole thing, and it's the ugliest and most believable thing in the book so far: her love for Vee has to be paid for in a currency he will accept, and the currency is Vee on the bench. She isn't choosing the bench this time. She's *bringing Vee to it*, and the going-over she gave her own want in the car is the shape of it.
+
+Also: "There you are." I sat straight up. That is Pace's line, the one that broke Randi in chapter one, the one that made the whole evening "hers," the one that had her fixing her face in the mirror with the hum in her ribs — and Randi says it out loud in a stats classroom at a girl who doesn't know she's been recruited, and she gets the red curls whipping around, and she gets the one-second hug with her face in Vee's cardigan and *the soft warm give of her.* She's quoting the machine at the next woman and I don't think she hears herself doing it. I'm not sure the book told me she doesn't hear it. I'm choosing to believe she doesn't, and if the book knows and I don't, that's a *worse* book and I'd rather it be unknowing, because unknowing is how these people actually work.
+
+And the hug — the *hug*, from chapter four, which Vee walked home from warm the whole way. Now I've been inside it from the other side and Randi looked "a long way into her face" first and then put her cheek against Vee's body for a second longer than a hug needs. It's the only physical contact between the two women on the page so far and it means something totally different depending on which head I'm in, and doing that to me with a *hug* — a hug I've already read — is filthy craft and I resent how well I liked it.
+
+Then the wine. "Tell me." "Tell." Against the ear. She's on his thighs, she's put his hands under her own shirt, and the medium of the report is her mouth after she's drunk from the glass, and he has poured none for himself — "everything he was going to have of it he was going to have like this." A man being told about a girl by the woman who wants her, and the woman being eaten alive by it, and the report is *hot*, and I was in it and I was also noticing that Randi's body gives her away before her face does, every single time, and that the arch of her face when he says "She built a cup like nobody had ever told her when to stop" is the arch from the quad, and that Pace felt it and was glad. "He had done nothing to grow it but leave it alone." He's a gardener and the bed's a woman.
+
+But the two things I'm carrying out of here: first, "She's easy to listen to," and then, when Randi goes quiet — and the quiet is not a sulk, it's the want being *held*, the flat of her hands stopping in his hair, the smile arranging, the old exact tell from middle of chapter two, the arrangement being a *fraction late* — Pace draws her down and says "You'll like her," and Randi says "I already do," easy and bright, and finishes the glass in one long swallow and gets up and holds out her hand. That's the machine closing a door on itself. He gave her the beautiful, generous-sounding thing and it went in like a key, and she drank the rest of the glass she had already drank and stood up. I have no idea which of them just won.
+
+And second: Vee's line, the real one — "the nicest a person has been to me in a really long time. And it's froyo." He told us he did not hand it over. He kept it, "it was hers," he wouldn't turn that into cocktail-party content for the report. I have to say — that's the single thing he's done all book that I have no cynical read of, and the fact that I *want* one and can't find it is making me worse about him. It also makes the book better: it's not that he's a monster, it's that he's decent in exactly the places that cost him nothing and useful in exactly the places that cost Vee.
+
+I want the date. I want Vee's head again — I've been in two outside views of her tonight, Randi's hot one and Pace's withholding one, and after four chapters inside her I can feel the difference like a hand on a bruise. And I'm terrified of the chapter where the bench and Vee are finally in a room, because I now know who's going to do the undressing, and it's going to be a woman in love with her, and it's going to be done in an order that a man invented.
+
+GATE 6 — Tannin
+DECISION: CONTINUE
+CAPTURE: 9
+NEXT: 9
+HEAT: 3
+ROMANCE: 2
+ALMOST-STOPPED: none
+WHY: The car, the bench arriving in her hands "before she had agreed to be," the wine and the word *Tell* against his ear — I was got, fully. Then Randi staged Vee's undressing in Pace's own order and gave her to him as the price of getting to want her, and "There you are" came out of her mouth at a girl who's never heard it.
+
+LEDGER
++ FEAR: Randi is going to be the one who walks Vee to the bench and undoes her buttons in Pace's order, because a want for a woman that isn't handed to him can't be paid for.
++ FEAR: Vee has no voice in the only hands that want her. In Randi's fantasy she's freckles and weight; in Pace's report she's a cup that didn't get told to stop. Somebody's going to put her on the bench and nobody's going to have asked her a question first.
++ SUSPICION: Randi said "There you are" to Vee in a lecture hall, word for word, and I don't think she knows she's quoting. That line is loose in the world now and it's going to get used again.
++ WAITING: the first real kiss, the first touch, between Randi and Vee. The hug was the only contact on the page and it was already a lie.
++ LOVE: Pace not handing over "the nicest a person has been to me in a long time, and it's froyo." One clean thing and it's the thing that scares me most about him.
+~ S1.1 DEEPENED: he poured the wine an hour before she came and knew since the second block of her walk home, and the tenderness goes on arriving in exactly the right place it's needed.
+~ F1.2 DEEPENED: the face went back on in his living room, sitting on his thighs, with her smile arranging a half-beat late.
+~ F2.2 DEEPENED: I saw the arrangement from the outside this time and it costs her visibly now. She stopped his hands in her hair and finished a glass.
+~ S3.3 SHIFTED: not recoded anymore. Her want for Vee is on the page, admitted, and being organized by a man's hands into something he can have.
+~ F5.7 DEEPENED: the cup, twice, no sip — and now the wine gone in one swallow and her hand out to get up. Same hand.
+~ F5.6 DEEPENED: he heard the true thing and kept it, and she has no idea a man like that is walking her toward a froyo date and a bedroom in the same week.
+~ S5.1 DEEPENED: the plan isn't only his now. Randi is running her own part of it and calling it love.
+~ S5.2 DEEPENED: he knew she would come and set the house for her, and the report has become a ritual he gets to receive.
+~ S4.2 SHIFTED: the blank transcript is worse than blank. She has one sentence of Vee for him and she's saving the rest to spend as staging instead of speech.
+~ W5.8 RESOLVED: the froyo date, the number, the text, the report in Randi's voice in her own car. The bench with Vee in the room is still the thing I'm reading toward.

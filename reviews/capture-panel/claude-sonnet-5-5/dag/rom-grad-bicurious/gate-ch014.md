@@ -1,29 +1,37 @@
-*capture-dag-v3-grounded · gate ch014 · claude-sonnet-5-5 · rom-grad-bicurious · prompt-sha 7dcecc918d97 · prose-sha ab501326541c · dated · memory grounded: facts ck-ch010@consensus (audited, 3 non-fact sentence(s) dropped, 3 trimmed) (stale) + raw ch011..ch013 · history ch001..ch013 · ledger no seed 28b82427f7f6 · 2026-12-19*
+*capture-dag-v3-grounded · gate ch014 · claude-sonnet-5-5 · rom-grad-bicurious · prompt-sha 5dcb675ea050 · prose-sha a2d8db29b826 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch011..ch013 · history ch001..ch013 · ledger as of ch010 2cd414e1b140 · layout chat · progress-v1 · 2026-12-29*
 
 REACTION
 
-Oh. Oh, that's the chapter. I've read a hundred measuring-tape-adjacent scenes and none of them knew what the scene was *for*. This one does. She stands there thinking "stripper" in her mother's voice, and then the withdrawal rhythm gets me: touch, step back, pencil, look. The stepping away is the erotic part, and the book knows it. Then the nipple-tape question, "Does this measurement change?", and him laughing and saying "I've never thought about it." I laughed out loud. Then "I was worried I'd have to come over here pre-aroused every time." Competent man, funny woman, real chemistry. I'm a sucker.
+Oh, that's a long one, and I didn't skim most of it, which tells you something. This is the chapter the whole book has been walking toward, and it's the first time Pace has gotten hotter by doing less. The measuring is the bench in daylight. Stripping, the hold, the withdrawal, the pencil, and the return all work like a slow tide. "The stepping-away was the thing" is exactly right. Waiting to be touched hurts more than the touch does.
 
-The wet-satin sequence is the part I'd text my friend about. It's mortifying in exactly the right way: the thumbprint, the bargaining, the "big and dark and stupid," and then her screwing her eyes shut waiting for the grin. And he's looking up at her face. He never looked down. Her rising onto her toes and his "hmm" at her heel made me grin. That's the "gentle with exactly one woman" thing, but it isn't tenderness as decoration. It cures something in her. The pin, the kiss on her ribs, the "Keep still" that cost him, and the "Oops. Sorry." She's discovering she has power, and I'm cheering.
+The wet-satin spiral is the best thing here, and the book knows it. It isn't a cute oops. It's her shame, the thing she's managed her whole life, spreading in real time while he *makes a dress*. "It was big and dark and stupid." I laughed and winced. Then he works around behind her, and I braced for the grin. I know the grin. She's been bracing for it her whole life. And he's craned his neck all the way up to find her eyes, and he hasn't looked down once. That's the line that got me. "Open. Helpless almost. Delighted by her."
 
-It's also where my dread kicks in, hard. He's pacing himself, and I still can't tell care from technique, and every detail of this afternoon is going to be handed to Randi in his lap. "Tell me." The wet satin. The breast on his cheek. I can already hear it, and it makes me sick, because Vee's wound just got healed on the very thing Randi will consume. Randi's name appears once, as "walked right past Randi, Randi!" in Vee's vanity, and that stung. Vee thinks she won a contest she doesn't know exists.
+That's the blurb's yes made flesh: being seen at her most ashamed and not found wanting. I want to hand Pace a medal. Then I remember Randi, who got the same hands and learned only to hide, and it turns sour. Did he ever look up at *her*? He thought he found her, and then she locked the door. Vee gets the tenderness Randi can't take. That's the knife under this sweetness, and it's why I keep reading it as a trap with the best intentions.
 
-Gripes: the middle is long, and "the wanting" and "her mother's voice" repeat a bit. The jump of "maybes" ran on, and the muse paragraph was a beat much. But I didn't skim. Heat is high without any sex, and he stopped again. I want the bench door opened, and I want Randi's face.
+Then the shift. Her power arrives, the deliberate "Oops. Sorry," and he goes red and laughs and can't look up. I loved that. The pin and the kiss on her ribs, and "Keep still," a beat late, cost him something. He's choosing the dress over the easy yes, and a man who does that is the genre's whole promise. I'm ruined. It's also the stretch where Vee is the one with the agency, and I needed that.
+
+Gripes: it's long, and the "mother's voice" and "stripper" and "floozie" beats are the third or fourth time I've had that note struck. Some of the paragraphs about the shame go around twice. And there's no Randi, no hint that she's the audience, though I'm sure she'll be told. Also: he never got to the front, never got to finish. The book is making me wait again, and I'm half annoyed and half dying for it.
 
 GATE 14 — A Round
 DECISION: CONTINUE
 CAPTURE: 9
-NEXT: 9
+NEXT: 10
 HEAT: 3
 ROMANCE: 3
-ALMOST-STOPPED: none. Slight drag in the "maybes" stretch on the couch.
-WHY: The measuring is a clothed-adjacent seduction where his restraint and her shame turn into power, and "he never looked down" is a real turn in the bond. I'm hooked, and dreading what Randi gets told.
+ALMOST-STOPPED: none
+DRAG: "The apologetic stoop she'd been holding since she stepped up came undone." The mother's-voice shame passages circled the same note more than once.
+AGAIN: The mother's-voice shame (ch4, ch10) and the tender-man-who-withholds shape (ch1, ch8). It built here, because he finally answers the shame with a look instead of a touch.
+PEAK: "He hadn't looked down. The whole time she'd been dying he hadn't looked down once."
+WHY: The measuring scene turns her shame into the most erotic thing in the book, and his refusal to look down is the whole blurb in one image. It's long, and the mother-voice beats repeat, but I'm desperate for the front of the dress, and for what Randi will do with this.
 
 LEDGER
-~ F13.1 DEEPENED: The wet satin, the breast on his cheek and the kiss on her ribs are exactly the details "tell me" will extract from Pace. Vee gave them without knowing.
-+ LOVE: He never looked down. He crouched with his face turned up to wait for her eyes, and it undid her shame.
-+ LOVE: "Does this measurement change?" and his honest "I've never thought about it." It's funny, warm, and they have real chemistry.
-+ FEAR: Pace is restraining himself again, so the sex keeps being deferred. The longer it waits, the more Randi's version of it shapes the plan.
-~ W13.6 SHIFTED: The fitting happened and it was the hottest non-sex scene yet. I'm still waiting for the bedroom door and the bench.
-+ GRUDGE: Vee's "he walked right past Randi, Randi!" shows her feeling like she won something she doesn't know is a contest.
-~ S4.5 DEEPENED: Her mother's voice, "stripper" and "floozie," was loud in every beat here, and the chapter let Pace's gaze answer it.
++ LOVE: He craned his neck to find her eyes and never looked down. That's the book's thesis, and it's the best beat so far.
++ LOVE: "Oops. Sorry." Vee spending her new power and Pace going red.
++ FEAR: Vee will tell Randi all of this, and the shame she handed Pace becomes Randi's fuel. Randi will hear about the wet satin.
++ WAITING: The front of the dress and whatever finishes the afternoon. He stayed on his knees and stopped.
++ SUSPICION: The shut bedroom door and the warm house are still unexplained, and the bench is behind it.
+~ L10.1 DEEPENED: Pace's restraint comes back as care, and he chooses the dress over the easy yes.
+~ F3.4 DEEPENED: Vee is more fully gone, and she still has no idea about the plan.
+~ F10.4 DEEPENED: Everything she just gave Pace is exactly what Randi will ask for next.
+~ W10.5 SHIFTED: The afternoon is still unfinished, and the dress isn't done.
+~ S10.3 CONFIRMED: He is making the dress, and the measuring is as intimate as I feared.

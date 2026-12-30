@@ -1,18 +1,16 @@
-*capture-dag-v3-grounded · gate ch014 · claude-sonnet-5-5 · sapphic-reader · prompt-sha efc776a68c61 · prose-sha ab501326541c · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 2 trimmed) + raw ch011..ch013 · history ch001..ch013 · ledger as of ch010 5e7e07f54dbb · layout chat · 2026-12-20*
+*capture-dag-v3-grounded · gate ch014 · claude-sonnet-5-5 · sapphic-reader · prompt-sha e106d7d928dc · prose-sha a2d8db29b826 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch011..ch013 · history ch001..ch013 · ledger as of ch010 445737298e34 · layout chat · progress-v1 · 2026-12-29*
 
 REACTION
 
-Okay. Okay. That's the best sustained sequence in the book, and nobody has sex. I read it with my knees pulled up.
+Okay. Oh my God. This is the chapter I've been waiting for since the bench, and it did what that one did: sex doing characterization. Nobody has sex, and it's still the hottest thing in the book. The measuring rhythm gets me. He touches her in two places, then withdraws and writes the number down, and the withdrawing is what undoes her. That's a competence kink written by someone who understands it. "The bra too. It'll lie to me" is a perfect line, and it's also a little sinister, because everything he does is a reasonable-sounding reason.
 
-The measuring is a slow tide and I felt every pull of it: the closeness, two touches, the withdrawal, the pencil. The withdrawing is what gets her, and it got me. Her body has nothing to do but be looked at. The flinch above the hip, his surprised grin, and "Does this measurement change? When they're not like this?" are the funniest, hottest beat since "ask and then ravish." He says "I've never thought about it," honestly, and then she watches the part of her she apologizes for become something worth getting right. That's the book's whole thesis about him, and it works.
+The nipple question, "does this measurement change?", made me laugh out loud. She stumps him, and he says "I've never thought about it," and she's allowed to be funny while half naked. That's what keeps this from being a male-gaze showcase. She's the one with agency in every beat. The pre-aroused joke is the best banter so far.
 
-The wet satin section is the real one. This is shame and arousal braided and the body telling the truth. "It was big and dark and stupid" is perfect. I was braced for the grin she's dreaded all her life, and so was she, and then she opens her eyes and he's craned his neck all the way up to reach her face and hasn't looked down once. That's the bit I'll reread. It's the consent-as-erotic thing the blurb promised, and it's also the book's best argument that he's good to her. Her rising onto her toes was great.
+Then the wet satin. Her shame about her body's honesty, the thumbprint turning big and dark and stupid, is so specific and so human that I winced. I've been that girl, in a way. She shuts her eyes because she can't bear the grin she's been braced for her whole life, and he is waiting with his face tipped up and has not looked down once. That's the chapter. I got misty. It's also a little too perfect, the kind of too-good-to-be-true that I distrust in Pace. But right now the book has earned it, because she shifts her whole posture, rises onto her toes, and then spends her new power. The deliberate "Oops. Sorry." is deliciously bold, and Pace going red and failing not to laugh is adorable. The pin kiss on her ribs and "Keep still," a beat too late, is the real erotic peak, because I can feel him choosing the dress over the easy yes.
 
-Then she spends her power, and I cheered. "Oops. Sorry." He goes red and loses the fight with his grin. The pin, the kiss on her ribs, "Keep still" a beat late, and the cost audible in it. He's choosing the dress over the easy yes, and that restraint is hotter than sex would be.
+The knife is still there. Vee thinks "he picked her, walked right past Randi, Randi!", and I'm reading that in the dark of what I know. Randi is absent again, and tonight she'll be in his lap asking for the chest, the hem, the pin. I can't see how he keeps this one back from her, and I'm afraid he won't. If he tells Randi about the satin, I'll scream. And there's a darker fear: that this tenderness is also how she gets taken somewhere she didn't sign up for.
 
-The sick underneath: he has Randi's whole routine in his hands. Edging, restraint, making her wait, the turned-up heat. I keep wondering what exactly he'll hand Randi tonight, and whether he'll keep this too. "Not once found wanting" is a lovely last line and also a knife, since she was found by a man who found her on assignment. I still don't know if it's leash or gift. Today it felt like a gift, and I hate how much.
-
-Gripes: a bit long, with some repeating of "the withdrawing" and "her mother's voice." The thought-loops before he turns the corner could have lost a paragraph. Still no Randi, no Cassie, and I'm being fed the man and woman alone for another chapter, though the woman's desire is central, so I'm fine.
+Gripes: it ran very long, and the "muse" bit and some of the "a power she'd never been issued" interiority repeated what the body had already told me. I skimmed a few paragraphs of the dread loop. But I'm in deep.
 
 GATE 14 — A Round
 DECISION: CONTINUE
@@ -21,14 +19,16 @@ NEXT: 9
 HEAT: 3
 ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: Vee's shame turning into power under his patient, delighted attention is erotic character work at its best. I'm desperate to see what he does with this afterward, and what Randi does with it.
+DRAG: "She tried to think about something else. She watched him cut." The long stretch of the dread loop on the couch said the same thing three ways.
+AGAIN: The undress-and-be-looked-at beat from the truck in ch10. It built here, because this time it's a slow, sustained look in daylight rather than a charged flash, and he still doesn't touch more than she gives.
+PEAK: "He hadn't looked down. The whole time she'd been dying he hadn't looked down once."
+WHY: The sex-as-character is exactly what I'm here for: her shame, his patience, her body finding its nerve. It's hot and tender, and it's all hers. I'm dreading what Randi gets told tonight.
 
 LEDGER
-~ W7.4 ANSWERED: The measuring happened, in good light, in her best satin.
-~ S10.4 DEEPENED: The dress is being built on her body, and his restraint reads as care, but the control is still there.
-~ F8.3 DEEPENED: The tenderer and more intimate he gets with Vee, the more this will wreck her when she learns about Randi.
-~ G9.3 DEEPENED: Cassie is still absent, and Vee has no one honest to tell this to.
-+ LOVE: "He hadn't looked down once." Him craning up to find her eyes while she dies of shame.
-+ LOVE: "Oops. Sorry." Vee spending her new power and making him go red.
-+ WAITING: What Pace tells Randi tonight, and whether he keeps this one too.
-+ SUSPICION: His edging, patience, and turned-up heat are the same toolkit he uses on Randi, so Vee is getting the bench in silk.
++ LOVE: Pace tipping his face up and not looking down while she's mortified by her wet satin.
++ LOVE: "Oops. Sorry." Vee spending her new boldness, and the pin kiss on her ribs.
++ LOVE: The nipple question and the pre-aroused joke. She's funny and unashamed for one beat.
++ FEAR: Pace will tell Randi about the wet satin and the afternoon, and the most vulnerable moment she's had becomes bedtime material.
++ SUSPICION: Pace's too-perfect restraint is either real love or a slow-played plan. I still can't tell.
+~ F10.3 DEEPENED: A fitting this intimate is a story Randi will demand, and he's running out of things to hold back.
+~ W13.measuring ANSWERED: The measuring scene came, down to the satin.
