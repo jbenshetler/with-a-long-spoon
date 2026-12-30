@@ -218,3 +218,28 @@ eyebrow, and gpt-5.6-sol's one-line pattern note (`wals-reader-signal` rule 1).
 - **Strand gaps:** strand C's longest gap is chapters 6–11; {{Swim Lanes}} covers it. Brooke's
   longest early gap (chapters 2→9) stands; {{Dear}} closes it.
 - Before any rewrite: `tools/praise_check.py` on what the move cuts.
+
+## Result — Volume 1 close re-read under vol-ask v2 (2026-12-29)
+
+Seven default lanes re-read ch26 and answered the new volume question (`SAG:` / `BUILT:`
+lines; paid ~$1.26, author-authorized; ck-ch020 re-minted first, ck-ch010 kept as all-local).
+Notes: `reviews/capture-panel/<model>/dag/<persona>/gate-ch026.vol.md`.
+
+- **No structural loop survives.** The only `pattern` SAG is DeepSeek's alone, in hindsight
+  (the shut bedroom door and the bench behind it, ch1, 2, 4, 13, 17). MiniMax and Ergo:
+  `SAG: none`. VOLUME 9 on six lanes, 8 on DeepSeek; ENDING 9–10.
+- **The shapes once called loops are named as building.** The Pace–Randi evenings ("Tell
+  me", ch6/11/16/19/23/26 to the stolen phone): `BUILT` from five vendors. The Randi–Vee
+  debriefs (ch15, 18, 22): `BUILT` from Sonnet ×2 and Helium. Also built: food, Vee's shame
+  into display, the polish.
+- **Chapter:** {{What to Wear}} (ch12) from Sonnet ×2 (then) and Helium sapphic (pause,
+  hindsight, "softest prep beat"), read after the diptych revision; left as the breather
+  before {{Two Towels}}. {{Gone}} (ch23) from Sonnet sapphic alone.
+- **Passage:** Sonnet's catalogues (ch3, 13, 15, 18, 22; rule 8, not acted on); DeepSeek's
+  kitchen bowl (ch11, 16, 19) and the dress process (ch12–14); Helium ×2 on {{A Round}}'s
+  silk-draping self-consciousness (ch14), queued for the true line edit
+  (`meta-plan-editorial-checklist.md`, author 2026-12-29).
+- **The old prompt overstated drag:** MiniMax's v1 note said "the middle runs long"; under
+  v2 it writes `SAG: none`.
+
+The Volume 1 drag work is closed.

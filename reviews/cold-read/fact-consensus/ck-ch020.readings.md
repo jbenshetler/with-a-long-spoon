@@ -1,155 +1,125 @@
 # Readings — through Chapter 20
 
-*readings only, for cold readers; never given to capture readers · slots: anthropic=claude-opus-5-5, openai=gpt-5.6-sol, moonshot=kimi-k3.1-pro, diversity=glm-5.3 · quorum 2 of 4 · matcher: claude-opus-5-5 · bundle-sha256: 31f13281d83aaa787d3294cbb4a04b2b814d71876dd2c40e5ef8c98995048572 · 60 readings admitted · 2026-12-16*
+*readings only, for cold readers; never given to capture readers · slots: anthropic=claude-opus-5-5, moonshot=ergo-1.0, diversity=deepseek-v4.1-flash-1214 · quorum 2 of 3 · matcher: claude-opus-5-5 · bundle-sha256: c6cac42bee18e911423c5a2ba7557de045f4d375c7d59b73306dcb559b4e4de0 · 46 readings admitted · 2026-12-29*
 
 ---
 
 ### Impression
 
-**Randi.**
-- Read as: Randi seems terrified of tenderness that reaches beneath her polished social face. (4 readers)
-  > "He could have the face. The face was very good. The one he had found was going back behind it, and she was not coming out again."
-- Read as: reads as hungry for Vee specifically, not just as an extension of Pace's desire. (4 readers)
-  > "The word came out alone, with nothing around it — the bare arrival of a thing already true before she got to it."
-- Read as: Randi reads as increasingly unwilling to wait for Pace's timetable or share control of the plan. (3 readers)
-  > "The seduction. The sorority girl isn't acting."
-- Read as: Randi reads as able to extract Vee's secrets by alternating warmth, teasing, normalization, and strategic withdrawal. (3 readers)
-  > "and Vee felt warmed and confirmed and led, one small yeah at a time, down and down."
-- Read as: She seems to handle jealousy and want through small pains she gives herself in secret. (3 readers)
-  > "set the sharp inner edge of the cap under her thumbnail and pressed — slow and steady, down into the nail bed, where it would hurt."
-- Read as: Randi reads as converting her desire for women into gifts for men because that framing feels survivable. (2 readers)
-  > "She had made herself not a woman who hungered for another woman, which he could see was unsurvivable, but a girlfriend offering her man a gift, which was merely sexy."
-- Read as: Her stories about herself read as polished cover, painful things turned into funny ones. (2 readers)
-  > "the way she made everything that had cost her into a story that had cost her nothing."
-- Read as: Randi reads as envious of the patient intimacy Pace gives Vee, even while helping create it. (2 readers)
-  > "You've got her all weekend, every weekend, and you're in no hurry, and I can't think why you would be."
+**Pace.**
+- Read as: Pace reads as deceiving himself that withholding the plan is a gift. (3 readers)
+  > "You did not tell someone what a gift was."
+- Read as: Pace reads as more invested in Vee than he planned. (3 readers)
+  > "He kept every piece of it. It was not his to hand across."
+- Read as: Pace reads as disciplined and patient, making care look like ethics. (2 readers)
+  > "She braced because every man before him had been in a hurry. He was not in a hurry."
+- Read as: Pace reads as treating consent as the test that makes his control clean. (2 readers)
+  > "He had sliced it thin because she would eat thin slices and would not eat thick ones"
+- Read as: Pace reads as wanting to witness Vee's first time with a woman as much as he wants her. (2 readers)
+  > "He wanted to hear her. He wanted to be in the room."
+- Read as: He reads as oddly blind to Randi's hurt, attentive to bodies but lost about her feelings. (2 readers)
+  > "He did not know what he had done."
+- Read as: His restraint with Vee seems sincere, and it costs him. (2 readers)
+  > "he was choosing the dress and the doing-it-right over the easy yes she was all but handing him"
+- Read as: Pace reads as shaken by Randi's accusation and unsure of his own motive. (2 readers)
+  > "The taper burned in his hand, and the wax ran a little way down it, and he did not say anything at all."
 
 **Vee.**
-- Read as: Her shame and her arousal seem tied together, and the scolding voice itself excites her. (4 readers)
-  > "she could not find the seam between the heat and the shame because there was no seam, they ran on the same wire"
-- Read as: Her desire for Randi seems present and kept carefully unnamed. (4 readers)
-  > "It's a French thing, she does the kiss-kiss, she's been everywhere, that's all it is, that's just how women like her say goodbye."
-- Read as: She seems starved for being picked out, and she feels plain attention as being chosen. (3 readers)
-  > "and that she had been chosen, plainly, for reasons she didn't need to understand, by exactly the person she'd have chosen to be chosen by."
-- Read as: She seems to be growing into her own wanting and claiming it as hers. (3 readers)
-  > "I wasn't talked into it. I did it because I wanted to and I did it on purpose."
-- Read as: She reads as proud and aware of class, guarding her dignity at Randi's expensive tables. (2 readers)
-  > "because the one thing she would not do at this table was let Randi buy her seat at it."
-- Read as: She seems to be healing through Pace's attention, finding she can be seen without being judged. (2 readers)
+- Read as: Vee reads as a woman whose hunger is both her shame and her truest self. (3 readers)
+  > "Today there was nothing. She bit her lower lip, knowing the cup would drip, and then found she didn't care."
+- Read as: Vee reads as beginning to desire Randi while explaining it as friendship. (3 readers)
+  > "a heat she had no shelf for and would have died before naming at this table."
+- Read as: Vee reads as both ashamed and aroused by being seen, with no seam between them. (2 readers)
+  > "The shame was still running and she was burning through it"
+- Read as: Vee reads as increasingly bold about taking what she wants. (2 readers)
+  > "And I knocked on the glass and I called him back in."
+- Read as: Pace seems to be healing her deepest shame by seeing her without judgment. (2 readers)
   > "she had spent the entire afternoon being seen at her most ashamed and had not, once, been found wanting."
-- Read as: She is starting to keep things back from Cassie, which hints at a quiet drift away from her oldest friend. (2 readers)
-  > "Underneath it something turned over, small, and she let it lie, and walked out into the day beside Randi."
-- Read as: reads as perilously open, falling in love with two people at once, one of whom is lying to her by omission. (2 readers)
-  > "she had wanted, the whole drive over, maybe for days, to tell someone. To tell *her*."
+- Read as: Vee reads as eager to be chosen and unable to hide it. (2 readers)
+  > "she had not, until this moment, been required to do anything but be looked at"
+- Read as: Vee reads as still half-blind to how deliberately she is being handled. (2 readers)
+  > "She had it explained away almost before her mouth was her own again."
+- Read as: She is beginning to edit herself for Cassie, and calls her withholding a kindness. (2 readers)
+  > "She lifted it out clean as she went, the way a ladle takes soup from the pot and the surface closes without a hole"
 
-**Pace.**
-- Read as: Pace seems to mistake his patience for moral safety, underestimating how secrecy itself compromises Vee's choices. (4 readers)
-  > "He did not begin the edging until her ass was beautifully red and she was trembling continuously."
-- Read as: He reads as patient and serious about consent, and he refuses to hurry Vee. (3 readers)
-  > "She chooses it, Randi. Every step of it. Or it isn't anything."
-- Read as: carries an old wound around a closed door, a woman named Daphne, that he has converted into a rule. (3 readers)
-  > "He had wanted to be inside her feelings — he had been young, and had thought that loving someone was a kind of permission"
-- Read as: He keeps misreading Randi, taking her distress for desire, and that makes him seem blind for all his attentiveness. (3 readers)
-  > "He took it for the want — too big for her, come down on him with nowhere else to go."
-- Read as: He seems loyal to Vee's privacy and keeps what she gives him even from Randi. (2 readers)
-  > "He did not say how he knew. That she had given him herself, in the truck with the rain coming down, and he kept it."
-- Read as: Under the gentleness there is a real appetite to break down a woman's composure and watch it go. (2 readers)
-  > "He wanted, before the night was out, to take the gloss well past itself."
-- Read as: Pace seems genuinely in love with making useful, fitted things that answer a person rather than display himself. (2 readers)
-  > "He hadn't matched the dress she'd described. He'd matched her."
+**Randi.**
+- Read as: Randi reads as a woman whose polished face is a fortress. (3 readers)
+  > "He could have the face. The face was very good. The one he had found was going back behind it, and she was not coming out again."
+- Read as: Randi reads as hungry for Vee before she can costume the hunger. (3 readers)
+  > "Her. It came out of her quick and flat, in neither of her voices."
+- Read as: Randi reads as capable of tenderness and of using tenderness as a lever. (3 readers)
+  > "It was gentle. It was kind. It was a door closing softly."
+- Read as: Randi reads as wounded by being left out of the plan's progress. (3 readers)
+  > "You've got her all weekend, every weekend, and you're in no hurry, and I can't think why you would be."
+- Read as: She reads as a woman holding back a hunger too large to show, and keeping her composure over it. (2 readers)
+  > "pressed — slow and steady, down into the nail bed, where it would hurt."
+- Read as: Randi reads as secretly punishing herself after being with Pace. (2 readers)
+  > "Randi's right hand was between her own legs before the kiss had finished"
 
 **Cassie.**
-- Read as: Her flat "goodbye" seems to foresee losing Vee to Randi's world. (4 readers)
-  > "by the time Cassie's eyes came back to Vee's, whatever had been in them was folded away."
-- Read as: Cassie reads as Vee's least performative and most reliably protective friend. (3 readers)
-  > "Cassie could have pitched it up into the bleachers; she had the lungs, used them all rec season."
-- Read as: Cassie seems suspicious of Randi before Vee can bear to be. (2 readers)
+- Read as: Cassie reads as seeing more than she says. (3 readers)
   > "Cassie was watching Randi thumb at her phone, her own pencil stopped in her hand."
-
-**Stephen.**
-- Read as: reads as a comic innocent abroad, a witness who saw everything and understood exactly none of it. (3 readers)
-  ⟷ competes with: He reads as a cheerful, enthusiastic colleague who still catches more than he lets on
-  > "Any time." He had swung right round in his chair. "I mean—any time. Sure."
-- Read as: He reads as a cheerful, enthusiastic colleague who still catches more than he lets on. (2 readers)
-  ⟷ competes with: reads as a comic innocent abroad, a witness who saw everything and understood exactly none of it
-  > "His chair had stopped a few degrees short of square."
-
-**Daphne.**
-- Read as: Daphne reads as the absent person whose boundary taught Pace the ethic he now believes governs him. (2 readers)
-  > "Daphne had built a door, once, and he had not respected it."
+- Read as: Cassie reads as protective without being sentimental. (3 readers)
+  > "Cassie could have pitched it up into the bleachers; she had the lungs, used them all rec season. She'd kept it for Vee."
 
 **Brooke.**
-- Read as: Her warmth reads as appraisal, measuring Vee while she smiles. (4 readers)
-  > "Brooke was the chapter president and did not need to stand to stop someone in her own common room."
+- Read as: Brooke reads as warm authority that measures and ranks. (3 readers)
+  > "Brooke's voice was always warm. She had a voice the way other people had a perfume."
+- Read as: Brooke reads as able to stop a room without standing. (2 readers)
+  > "Darling. Brooke stops everything."
 
 **Meg.**
-- Read as: She reads as level and gently sceptical, a quiet note of caution about new love. (3 readers)
-  > "Everybody's different at the start. I said it about Danny."
+- Read as: She reads as level-headed and discerning about appearances. (3 readers)
+  > "He'll be standing close enough to tell."
 
 **Kayla.**
-- Read as: She reads as giddy and loyal, the friend who turns Vee's romance into a group project. (2 readers)
-  > "We're doing hair Saturday. I'm coming to your room."
+- Read as: She reads as an exuberant cheerleader for Vee's desire. (3 readers)
+  > "Give the man something to put his hands in."
 
 **Christine.**
-- Read as: Christine reads as an early source of uncalculated care in Pace's life. (4 readers)
-  > "Christine fed me twice what I ordered and wouldn't put it on the bill."
+- Read as: Christine reads as a warm external witness to Pace's ordinary kindness. (2 readers)
+  > "Christine fed me twice what I ordered and wouldn't put it on the bill"
+
+**Stephen.**
+- Read as: Stephen reads as comic relief who accidentally witnesses the sexual game. (2 readers)
+  > "His chair had stopped a few degrees short of square. Pace liked him for it."
+
+**Daphne.**
+- Read as: Daphne reads as the past lesson that made Pace's respect for closed doors. (2 readers)
+  > "Daphne had built a door, once, and he had not respected it."
 
 ### Symbolism
 
-- Read as (ch1): the disguised bench: hidden appetite and hidden purpose waiting beneath respectable surfaces. (4 readers)
+- Read as (ch1): the bench under its table top: reads as concealed appetite and Pace's engineered control. (3 readers)
   > "Tomorrow he would put the top back on and the bench would be an ungainly table again"
-- Read as (ch1): the thin apple slices: desire portioned into an acceptable form by care and control. (4 readers)
+- Read as (ch1): the thin apple slices: reads as care that also portions and manages hunger. (2 readers)
   > "a girl who had been portioning herself, weighing every want before she let herself have it"
-- Read as (ch1): The lock turning: it reads as Randi shutting her real self away after being seen. (4 readers)
-  > "She went in. She shut the door behind her, gently, and he heard the small click of the lock turning over"
-- Read as (ch3): the burning maple: Randi's emerging desire made vivid before the rest of her life has admitted change. (2 readers)
-  > "a single tree burning orange in a field of things that had not yet decided to change"
-- Read as (ch4): The Chi Latte sign: it reads as Vee's place outside Randi's world, now let in on the joke. (3 readers)
-  > "She had stood outside this exact joke. Now she was walking under it with Randi holding the door"
-- Read as (ch5): the crossed mark: two separate forces becoming solvable only when joined at right angles. (2 readers)
-  > "Put them together, at right angles, and they're one thing."
-- Read as (ch7): the pool: Vee's remembered self beyond scrutiny, appetite, and the social problem of her body. (3 readers)
-  > "Nobody up there could see her. Nobody down here wanted anything."
-- Read as (ch10): Pace's dry flannel: protection that becomes an intimate proxy for his body and care. (4 readers)
-  > "I kept the shirt. I didn't ask. He didn't ask for it back."
-- Read as (ch13): error-correcting codes: repeated signals that survive noise, echoing how desire keeps declaring itself through denial. (2 readers)
-  > "Say it more than once so the noise can't kill it."
-- Read as (ch13): The burgundy silk: it reads as Pace seeing Vee herself rather than what she said she wanted. (4 readers)
-  > "He hadn't matched the dress she'd described. He'd matched *her*."
-- Read as (ch14): the riser: exposure transformed from humiliation into elevation and erotic authority. (2 readers)
-  > "The apologetic stoop she'd been holding since she stepped up came undone."
-- Read as (ch17): the green underwear: Vee's deliberate appetite, chosen privately and then offered as a token. (3 readers)
-  > "She kissed him, briefly, and held the folded panties out toward him."
-- Read as (ch19): the untouched small bowl: Randi's refusal of Pace's portioned care and the emotional need he cannot diagnose. (3 readers)
-  > "the one line she had drawn through it still there."
-- Read as (ch20): the strip of silk hidden in the bodice: Randi's desire physically planted inside Pace's gift to Vee. (3 readers)
+- Read as (ch1): the deadbolt turning: reads as Randi's guarded interior. (3 readers)
+  > "almost not there, the size of a key turning in a lock."
+- Read as (ch7): The pool: Vee's one uncomplicated belonging, from before her body became a problem. (2 readers)
+  > "She had loved this before she had a body to be a problem, and the water was the one part of it that had never been taken."
+- Read as (ch13): the burgundy silk: reads as Vee being remade to fit her own hidden want. (3 readers)
+  > "he hadn't matched the dress she'd described. He'd matched her."
+- Read as (ch15): Randi's white-gold band: the one fixed, unexplained bond under her changing surfaces. (2 readers)
+  > "the one fixed thing in a wardrobe that changed itself daily."
+- Read as (ch17): The traded panties: Vee answering a gift with a gift of herself, an exchange of shame for intimacy. (2 readers)
+  > "the satin smooth, catching the kitchen light, the lace filigree at the edges fine and dark against it"
+- Read as (ch20): the wax strip hidden in the dress: reads as Randi's secret, bodily claim on Vee. (3 readers)
   > "Nothing showed. She laid the bodice down where it had lain and brought the sheet back over it"
+- Read as (ch20): candle wax on Randi: reads as pain used to make desire visible and owned. (3 readers)
+  > "the wax on her breasts cracked between them and broke away in pieces"
 
 ### Open questions
 
-- Open (ch1): What did Randi decide to do about having been seen, and is the redhead plan part of the answer? (2 readers)
-  > "that she was going to have to figure out what to do about this."
-- Open (ch1): What happened with Daphne, and what did it cost Pace? (4 readers)
-  > "Daphne had built a door, once, and he had not respected it."
-- Open (ch1): Why does Randi hide that she grew up in Kentucky? (2 readers)
-  > "Kentucky, until she was nine — one more of the things she let him see that nobody else did."
-- Open (ch1): What does the white-gold band Randi never removes mean to her? (3 readers)
-  > "white gold, plain and heavy, no stone, nothing to it but the weight"
-- Open (ch3): How and when will Vee find out about Randi and Pace, and how will she take it? (4 readers)
+- Open (ch1): What will Randi do with the self she found on the bench? (2 readers)
+  > "the one he had found was going back behind it, and she was not coming out again."
+- Open (ch3): Will Vee ever own her desire for Randi as hers rather than as a gift to Pace? (2 readers)
+  > "She had wanted it, and her body had said so before she could make the wanting mean anything safer."
+- Open (ch7): What is Cassie seeing that she keeps to herself? (3 readers)
+  > "for half a second something crossed her face and was gone before it found a name."
+- Open (ch16): How and when will Vee learn about Randi and Pace, and how will she react? (3 readers)
   > "Randi and I have been together since August. We talked about you before you knew either of us."
-- Open (ch9): Will Vee's absorption in Randi cost her the friendship with Cassie? (2 readers)
-  > "Cassie was already up, cap on, bag on one shoulder, with the readiness of a person who has somewhere to be"
-- Open (ch13): Why does Pace close down when Vee asks about his parents? (4 readers)
-  > "Something crossed him at parents — a small closing, there and gone, a door easing shut two rooms away."
-- Open (ch15): Are Randi's lunch confessions real, or disguised versions of her nights with Pace? (2 readers)
-  > "Tied to a man's headboard with a Hermès scarf."
-- Open (ch16): What is Pace making from the oyster silk that Vee doesn't know about? (2 readers)
-  > "At the end of the table the oyster yardage lay folded, not yet cut: the part she did not know about, waiting on him."
-- Open (ch17): What caused the large scar high on Pace's inner thigh? (3 readers)
-  > "the same uneven pink from his ribs down over his hip, a match for the one by his ear."
-- Open (ch19): What is really wrong with Randi, beyond jealousy about Friday? (2 readers)
-  > "Something was wrong, more than Friday; he could see that much, and not the rest."
-- Open (ch20): Will Vee wear the dress with Randi's hidden strip inside it, and will anyone find it? (2 readers)
-  > "and slid the strip up inside it, between the burgundy and the pale lining"
-- Open (ch20): How will Randi's admitted impatience change the plan before Vee can choose with full knowledge? (2 readers)
-  > "He's taking too long." She looked at the towel again. "And the sorority girl can't wait."
+- Open (ch19): Can Vee's choices be truly free if Pace and Randi are steering every step? (2 readers)
+  > "She chooses it, Randi. Every step of it. Or it isn't anything."
+- Open (ch20): Will Vee find the strip hidden inside the bodice? (3 readers)
+  > "and worked it up with her fingertips from outside until it lay flat under the cross of the neckline."

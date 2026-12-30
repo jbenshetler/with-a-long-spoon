@@ -1,16 +1,23 @@
-*capture-dag-v3-grounded · volume ch026 · claude-sonnet-5-5 · rom-grad-bicurious · prompt-sha 7dcecc918d97 · prose-sha 668c8376b587 · dated · memory grounded: facts ck-ch020@consensus (audited, 7 non-fact sentence(s) dropped, 8 trimmed) (stale) + raw ch021..ch025 · history ch001..ch025 · ledger as of ch020 0df7310d34f8 · layout chat · progress-v1 · next jacket volume 2 · 2026-12-26*
+*capture-dag-v3-grounded · volume ch026 · claude-sonnet-5-5 · rom-grad-bicurious · prompt-sha 5dcb675ea050 · prose-sha 668c8376b587 · dated · memory grounded: facts ck-ch020@consensus (audited, 4 non-fact sentence(s) dropped, 1 trimmed) + raw ch021..ch025 · history ch001..ch025 · ledger as of ch020 4bd68a8e19a9 · layout chat · progress-v1 · vol-ask-v2 · next jacket volume 2 · 2026-12-29*
 
 VOLUME REACTION
 
-This volume did the thing the jacket promised, and did it with more structure than I expected. The jacket sells "a step ahead of Vee," and the book holds me there the whole way. Every sweet beat from Vee's side has a rotten twin I can see. The brunches, the shoe fitting, the dress, the warm house kept for someone else. The "yes" really does become erotic, and then the bill shows up in the form of a boutique credit card she never got to use.
+I came in for a dramatic-irony machine and I got one. The jacket promised "every yes was freely given, that was the problem," and the book kept that promise on every page. Pace is tender and wrong. Randi is hungry and hiding. Vee is happy and blind. I knew the whole rotten engine from chapter 3, and the pleasure was watching it turn. The best stretches were the ones where the heat and the dread shared a scene: the tannin couch in 6, "Tell me" in 11, the measuring in 14, the brunch interrogation in 15, the bench-as-"ungainly table" in 18, the wax-and-colors office in 20, and the phone at the end. Vee's shame and want on the same wire carried the whole middle for me. Cassie is the heart of it, and I worry for her.
 
-What carried it: chapters 1, 3, 6, 11, 14, 17, 19, 20 and 26. The bench, the pointing game and the measuring tape are the best sex-as-interrogation I've read in ages. The Randi chapters are the spine. She's the most interesting person in it, and every time her face slips (the "us," the bowl, "Brooke stops everything," Kentucky in the last scene) I leaned in. Cassie is my favorite supporting character in a long while.
+The sex delivered what the jacket said, and it was usually funny or specific rather than furniture-swapped. Randi's jealousy kept leaking, the Kentucky voice slipped, and the debt of the shoes finally put a price on "freely given."
 
-What sagged: the catalog habit. Pointing montages, café inventories, mall and shoe-store lists, and some procedural cooking. The Vee-and-Cassie stretch with Meg and Kayla was a detour. Pace's head is also a bit too easy on him, though ch24's Daphne story finally cracked that, and I'm suspicious of his clean version.
+Chapter 26 is the payoff for the whole thing. She's in his phone and she texts Vee as him. That's a real violation, and I'm complicit and thrilled.
 
-The ending is the volume in one scene: Randi in his phone, Vee's birthday as the passcode, the fake text, then deleting everything. Vee still has "who are you and what did you do with him??" That's a live wire.
+What pulls me into Book Two: the jacket says Randi wants her "more than the plan allows," and now I've seen her impersonate Pace. It also promises "warmer and more explicit." I'll buy it. What worries me is repetition. The brunch-confession loop could wear thin if it's just the same shape again. The stalled stuff I want answered: the scar, Daphne's door, Cassie, and what Pace does when he finds out.
 
-Book Two's jacket is a shrug of a promise. "No word for what they are," brunch, "friendship," the same engine with the heat turned up. That's where my tropes-in-a-trench-coat worry sits. But "more than the plan allows" and a text only Vee can still see are plenty to pull me in. I'm opening it, mostly for the explosion I'm owed.
+No stretch lost me for good. The shopping and inventory passages slowed me and I said so at the time.
 
-ENDING: 9, Randi unlocking the phone and erasing her own trail is a perfect closer, with a live wire left on Vee's end.
-VOLUME: 8, hot and tense, with dramatic irony that works, a few long lists, and one great villain-who-is-also-a-victim in Randi.
+SAG: 3 | passage | skim | then | the pointing-game catalog of women on the walk
+SAG: 13 | passage | skim | then | the house-tour inventory before the measuring
+SAG: 18, 22 | passage | skim | then | salon price arithmetic and the cheap-shoe-store first half
+SAG: 12 | chapter | skim | then | the wardrobe montage and dining-hall chatter, mostly a breather
+BUILT: 11, 16, 19, 20, 23, 26 | Randi's "Tell me" and her cracking steady face, growing from hunger to refusal to impersonation
+BUILT: 15, 18, 22 | Randi's warm interrogation of Vee, growing closer, more physical and more debt-laden each time
+BUILT: 14, 17, 21, 25 | Vee's shame turning into chosen display, ending with the stage walk
+ENDING: 10, the phone, the deletion and the Kentucky "Oh, honey" are the book's whole shape in one scene, and I'm opening Book Two right away.
+VOLUME: 9, a sharp, hot, dread-soaked dramatic-irony romance whose few slow stretches are catalog-style inventories

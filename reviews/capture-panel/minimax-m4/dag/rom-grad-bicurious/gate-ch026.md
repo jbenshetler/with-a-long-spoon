@@ -1,20 +1,18 @@
-*capture-dag-v3-grounded · gate ch026 · minimax-m4 · rom-grad-bicurious · prompt-sha 7dcecc918d97 · prose-sha 668c8376b587 · dated · memory grounded: facts ck-ch020@consensus (audited, 7 non-fact sentence(s) dropped, 8 trimmed) (stale) + raw ch021..ch025 · history ch001..ch025 · ledger as of ch020 96638adedd8b · layout chat · progress-v1 · 2026-12-26*
+*capture-dag-v3-grounded · gate ch026 · minimax-m4 · rom-grad-bicurious · prompt-sha 5dcb675ea050 · prose-sha 668c8376b587 · dated · memory grounded: facts ck-ch020@consensus (audited, 4 non-fact sentence(s) dropped, 1 trimmed) + raw ch021..ch025 · history ch001..ch025 · ledger as of ch020 d1b03b6c2803 · layout chat · progress-v1 · 2026-12-29*
 
 REACTION
 
-I was completely in for the first half. Randi waiting at the airport in cream wool and oxblood, the kiss that starts glad and turns greedy, the car, the hand on his thigh, the deadbolt going over behind them—it is reunion sex with history in it, and it works because they know exactly how to be hungry together. The “fresh wax” line is filthy and funny, and Pace’s helplessness around her is still appealing even after everything.
+Oh, I knew Randi was capable of managing people, but this is the first time I felt her turn into someone I would not want to meet in a dark hallway. The airport reunion is so warm and sexy that it almost makes me forget what she is. She runs to him, kisses him like she missed him, drives too fast, takes him home, and gives him exactly the kind of sex they both want. There is real tenderness in the way Pace tucks the cashmere around her and pulls her across the bed. That is what makes the rest so sickening. The care is not a mask. It is real, and she uses the safety of it to do something unforgivable.
 
-Then he says, “It’s hers.”
+The phone. I kept thinking she would stop at looking. She knows his code because it is Vee’s birthday, which is a small knife all by itself. She opens Vee’s message thread, sees the photograph, and sends it to herself. Then she writes to Vee as though she were Pace: *The way that dress hugs your tits makes me wish I was a dress.* The line is exactly filthy enough to make Vee laugh, exactly intimate enough to make her believe it came from the man who made the dress, and exactly calculated to make Vee’s body respond to a stranger’s words. Randi gets to watch the three dots appear. She gets Vee’s “PACE,” her delighted panic, her “I’m keeping this forever.” Then she deletes every trace and leaves Vee with a fake message inside a real conversation.
 
-That is the one clean boundary in the whole mess. Pace will withhold Randi from Vee, let Randi narrate Vee’s body, and build a whole private future around a woman who doesn’t know she’s in it—but he will not hand Vee’s photograph to Randi. Randi’s face changes for half a second, and I knew immediately that the refusal had become a problem to solve.
+That is not a secret flirtation. It is impersonation, theft, and a deliberate manipulation of Vee’s trust. Randi has taken Vee’s private image, Pace’s identity, and the intimacy of the thread, and used all three to make Vee feel desired by the person she loves. I was physically angry. The fact that Randi’s nipples tighten while she does it tells me this is not merely jealousy or a lapse. She is aroused by having access to Vee’s desire from the inside.
 
-She waits until he is asleep. She tries her own birthday, then Vee’s. When the phone opens, the whole chapter changes temperature. Randi is no longer just arranging, imagining, or touching. She is entering. She takes Vee’s private photograph from Pace’s phone and sends it to herself. Then she puts words in Pace’s mouth and makes Vee answer them. The message about the dress is exactly the kind of thing Pace might say, which is what makes it so cruel: she knows the shape of his desire well enough to counterfeit it, and she uses that knowledge to get Vee’s delighted, trusting response.
+And the hidden strip is finally confirmed. It went across that stage against Vee’s skin, under the dress, in front of everyone. Randi knows it. She knows Vee’s pride, her flushed face, her bare body, the shoes Randi fastened, and the fact that Vee was thinking about Pace. Randi’s “Damn Brooke” made me almost laugh because she is furious at missing the public culmination of something she secretly arranged. She wanted to be in the third row. She also wanted to be the only person who knew what was under the dress.
 
-The “Oh, honey” in Randi’s Kentucky voice made my skin crawl. It is tender, possessive, and completely invasive. She is savoring the fact that Vee thinks she is talking to Pace. Then she deletes the messages and removes the photograph from Pace’s thread, leaving everything exactly as she found it. That isn’t jealousy anymore. It is surveillance, impersonation, theft, and evidence cleanup. She has crossed from wanting Vee to taking pieces of Vee without permission.
+The most frightening part is how cleanly she covers it. She checks the thread from the top. She restores the phone. She gets back into bed, kisses Pace, and lets him hold her. The final image of her eyes open in the dark while her phone sits in the bag with the stolen photograph made me want to throw the book. She has created a private room inside both relationships, and neither Pace nor Vee knows she is standing in it.
 
-And the dress. Randi knows the hidden strip went across that stage against Vee’s skin. She has now seen the dress in the photograph, on Vee’s body, in the room full of people, and she has a copy of the image. So she has the silk she hid inside the dress and the photograph she stole from Pace’s phone: two private pieces of Vee, one literally against her skin and one digitally preserved. The dress was supposed to be Pace’s gift and Vee’s triumph. Randi has made herself a secret presence inside both.
-
-The worst part is that Vee’s happiness is still real. She took the long step. She wore the dress. She sent Pace the uncropped picture. She thinks the secret in the frame is that she was bare under the silk and proud of it. She has no idea that Randi is in the lining, in the photograph, and now in the messages. The first half made me hot; the second made me genuinely afraid of what Randi will do with the access she has just given herself. I’d text, “Randi unlocked Pace’s phone, stole Vee’s photo, impersonated him, and deleted it. The dress strip is still on Vee. This is not a plan anymore. It’s a crime scene.”
+I’m not done with this series. I’m furious, but I’m furious in the way that means I need the reckoning. I need Vee to learn what Randi did, and I need the book not to let Randi’s charm turn this into a sexy little secret. I’d text, “Randi logged into Pace’s phone, stole Vee’s photo, impersonated him, made Vee say PACE, then deleted it all. I am sick and I need book two.”
 
 GATE 26 — Nachtmusik
 DECISION: CONTINUE
@@ -22,23 +20,25 @@ CAPTURE: 10
 NEXT: 10
 HEAT: 3
 ROMANCE: 2
-ALMOST-STOPPED: “It opened.”
-WHY: The reunion sex is hot and the “It’s hers” boundary briefly makes Pace feel trustworthy, but Randi’s phone intrusion crosses from desire into a profound violation of both Vee and Pace. I need the next volume immediately to see whether this is an escalation Randi can stop or the beginning of something much more dangerous.
+ALMOST-STOPPED: “She touched the picture and sent it to herself.”
+DRAG: none
+AGAIN: The dress and the hidden strip return from “Colors,” and this time the return builds sharply: the alteration is no longer only a private claim, but part of Randi’s escalating invasion of Vee’s privacy.
+PEAK: “She could have been there. She could have been in the third row with her hands together.”
+WHY: The airport reunion and sex are genuinely warm, which makes Randi’s phone violation hit harder rather than soften it. The stolen photograph, impersonation, and cleanup confirm that Randi is no longer merely arranging desire; she is actively controlling Vee’s experience of it, and I need the consequences.
 
 LEDGER
-+ LOVE: Pace for refusing to show Randi Vee’s photograph and saying, “It’s hers,” even though he is still withholding the larger truth.
-+ FEAR: Randi will keep using covert access, impersonation, and secret copies to control Vee and Pace.
-+ GRUDGE: Randi for unlocking Pace’s phone, stealing Vee’s photograph, impersonating Pace, and deleting the evidence.
-+ SUSPICION: Randi is building a private archive of Vee—her secrets, her dress, her photograph, her responses—while presenting herself as the generous friend.
-+ WAITING: Whether Vee discovers the altered dress, the stolen photograph, or Randi’s impersonation, and what Randi does with the copy she kept.
-~ S20.5 CONFIRMED: Randi’s desire for Vee is no longer fictional or confined to rehearsal; she actively inserts herself into Vee’s private exchange.
-~ F20.1 DEEPENED: Randi has now seen the altered dress on Vee and knows her hidden strip traveled across the stage against Vee’s skin.
-~ W20.6 DEEPENED: The hidden strip has crossed the stage with Vee, but neither Vee nor Pace has discovered it.
-~ W20.7 SHIFTED: Pace still has not noticed the alteration, while Randi now possesses the photograph and knows exactly what she put inside the dress.
-~ F16.1 DEEPENED: Pace and Randi’s arrangement has escalated from withholding information to covertly entering Vee’s private communications.
-~ S4.5 DEEPENED: Randi’s affection is now inseparable from access, secrecy, and the ability to make Vee respond to a false version of Pace.
-~ S6.5 DEEPENED: Randi wants Vee for herself so intensely that she takes Vee’s image and voice rather than waiting to be invited into them.
-~ S9.6 DEEPENED: Randi’s claim has moved from public social possession to private, covert possession.
-~ S15.7 DEEPENED: Randi’s deliberate sensual testing has escalated into impersonating Pace to provoke Vee’s desire.
-~ F18.3 SHIFTED: Randi’s absence from the induction is no longer merely avoidance; she has inserted herself into the night afterward through the stolen photograph.
-~ S18.6 DEEPENED: Randi’s stated officers’ meeting may explain her absence, but it does not explain why she is so intent on possessing what she missed.
++ FEAR: Randi will keep using Pace’s identity, Vee’s private messages, or Vee’s body as material for her own desire.
++ GRUDGE: Randi for stealing Vee’s photograph, impersonating Pace, and deleting the evidence after making Vee believe the message was real.
++ SUSPICION: Randi’s “Damn Brooke” is less about missing the ceremony than about being denied the chance to witness the success of her hidden intervention.
++ WAITING: Vee discovering the fake message, the stolen photograph, or the strip inside the dress—and whether Pace is forced to confront what Randi did.
+~ F20.1 CONFIRMED: The hidden burgundy strip was inside the dress and crossed the induction stage against Vee’s skin.
+~ W20.6 RESOLVED: Vee wore the altered dress publicly, and the hidden strip was not discovered by Vee or Pace.
+~ W20.7 RESOLVED: Pace did not notice or mention the alteration; Randi remains the only person who knows what she put inside the dress.
+~ S20.5 CONFIRMED: Randi’s desire for Vee is no longer fictional or indirect; she actively invades Vee’s private thread to make Vee respond to her.
+~ S6.5 DEEPENED: Randi wants Vee’s desire for herself and now uses Pace’s identity to get inside it.
+~ S4.5 DEEPENED: Randi’s care has crossed from deliberate trust-building into invasive access, theft, and impersonation.
+~ G20.3 DEEPENED: Randi and Pace’s shared rehearsal of Vee’s seduction has become Randi acting alone through Pace’s phone and Vee’s private image.
+~ F15.3 DEEPENED: Randi is still turning Vee’s bodily vulnerability into erotic material, now without Vee’s knowledge or participation.
+~ F18.1 DEEPENED: The omissions have escalated into active tampering with Vee’s messages and evidence.
+~ L18.3 SHIFTED: Randi’s tenderness toward Vee remains emotionally real, but it is now inseparable from possession, surveillance, and violation.
+~ S10.5 DEEPENED: Randi is no longer merely writing herself into Vee’s desire; she is entering Vee’s private conversation and controlling what Vee believes happened.

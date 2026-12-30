@@ -138,6 +138,12 @@ the rest), so the author rules on each line once.
   `meta-plan-echo-triage.md` for returning phrases and gestures across
   chapters.
 - **Stale when:** the chapter is revised.
+- **Queued for this pass (author 2026-12-29):** {{A Round}} (ch14), the stretch of Vee's
+  self-consciousness during the silk draping, before the power flip. Both Helium lanes
+  named it in the Volume 1 close (vol-ask v2): "brief looping self-consciousness during silk
+  draping" (sapphic-reader); "Vee circling her wet-panties panic on the couch a couple beats
+  too long before getting back on the riser" (rom-grad-bicurious). One model, so a look, not a
+  finding (`wals-reader-signal` rule 3); the chapter scores 8–10 on every lane.
 
 ### Figure sweep
 - **Catches:** repeated metaphors and similes across the whole book: the same
