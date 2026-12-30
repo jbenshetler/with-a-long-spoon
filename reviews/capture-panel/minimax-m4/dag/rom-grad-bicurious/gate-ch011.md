@@ -1,16 +1,16 @@
-*capture-dag-v3-grounded · gate ch011 · minimax-m4 · rom-grad-bicurious · prompt-sha 7dcecc918d97 · prose-sha f069f89a5632 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 2 trimmed) (stale) · history ch001..ch010 · ledger as of ch010 471db457f2d5 · layout chat · progress-v1 · 2026-12-26*
+*capture-dag-v3-grounded · gate ch011 · minimax-m4 · rom-grad-bicurious · prompt-sha 5dcb675ea050 · prose-sha f069f89a5632 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 2 trimmed) (stale) · history ch001..ch010 · ledger as of ch010 1de28ee4ac58 · layout chat · progress-v1 · 2026-12-29*
 
 REACTION
 
-Oh, this is the bench night turned inside out. Same warm house, same deadbolt, same man trying to feed a woman—but Randi doesn’t stay. She comes through the door already kissing him so he can’t answer, takes him to bed, gets what she came for, and leaves him standing in the open doorway. Pace is the one waiting now. He’s the one noticing the empty chair, offering food, trying to make the aftercare into a small domestic future, and getting “No thanks” in return.
+Oh, that was hot, and I hated where the heat came from. Randi taking control is exactly the version of her I find most compelling—her hands in his shirt, walking him backward, making him watch while she takes her time. She isn’t performing for Pace tonight. She’s directing him. But the thing she wants from him is still Vee. Every time she says “Tell me,” Vee is brought into the bed without being asked, and Randi’s body reacts to the details before her mind has to admit why.
 
-The sex is hot because it’s an interrogation conducted with their bodies. Randi makes him watch while she takes him, and every time she says “Tell me,” she wants another piece of Vee. Gardenia, musk, chlorine, the softness of her stomach. Randi reacts physically to each one, but that thin laugh and the way her belly goes hard tell me this is not simple pleasure. She is hearing Vee become real through Pace, and she doesn’t know what to do with how much she wants that. “I want us” felt torn out of her rather than offered, and I still don’t know whether she means her and Pace, her and Vee, or the three of them. Maybe she doesn’t know either.
+The gardenia, musk, chlorine, and soft stomach are all vivid enough to make the scene work on me, which makes the violation feel worse. Vee’s body is being translated into Pace’s language and then fed back through Randi’s desire. He understands the assignment too well. The horrible part is that he is good at it. He knows what Randi needs, gives it to her, and still keeps one piece of Vee back. He does not say how he knows her stomach is soft. He protects the truck, the rain, the flannel, her hand putting his cold fingers against her skin. That is the first time Pace has seemed to want something he cannot immediately turn into a report, and it made me hopeful for him even while I wanted to shake him.
 
-Pace’s omission is the chapter’s real intimacy. “Her stomach is soft” is already a violation-ish detail to carry back to Randi, but he refuses to explain how he knows. He gives Randi the body and the scent while keeping the truck—the rain, the wet bra, Vee calling him back, her choosing to be seen—for himself. That made me love him and distrust him at once. Is he protecting Vee’s vulnerability, or hoarding the one moment Randi didn’t arrange? Probably both. He has no business handing Vee to Randi in pieces, but he has apparently decided there is a line.
+“I want us” landed like a confession, but I don’t know what she means. Us as in Pace and Randi? Us as in the three of them? The fact that it comes while she is physically joined to him and chasing Vee’s scent says everything about how hopelessly tangled her desires are. She can want Vee. She can want Pace. What she may not be able to survive is wanting them in a shape nobody has agreed to yet.
 
-And Randi’s line is that she won’t stay. She skips the loose, quiet part she usually lets herself have, dresses immediately, refuses food, kisses him thoroughly, and leaves. Pace tries to explain it as the sex being too much, because that is easier than asking whether she came for Vee rather than for him. Then he eats alone and is still hungry. That ending made my chest hurt. He can feed anyone. He can make the whole house warm. He cannot make Randi stay, and he cannot make Vee’s truck confession belong anywhere safe.
+And then she leaves. The bright “No thanks” and “I’m good” are the face snapping back into place so fast I felt it. She takes the sex, takes the details, gives him one devastating phrase, and refuses the food, the warmth, and the night. Pace is left standing in the doorway realizing she has never left before, and his explanation is so painfully inadequate: she wanted it too much, she was overwhelmed, she got what she came for. No. She got what she came for and then could not bear to be held by the person who had just helped her want Vee.
 
-I’m officially scared that “I want us” was the truest thing Randi has said and that she left because she couldn’t bear lying still under it. I’m also scared that Pace is beginning to want a piece of Vee that exists outside Randi’s plan. If Vee finds out later that both of them were talking about her body while she thought she was building something private, this is going to be catastrophic. I’d text someone, “She came, made him describe Vee, said ‘I want us,’ and LEFT. I am unwell.”
+The last image wrecked me. The house is warm, but Pace is cold. He cooks, eats, makes more, and is still hungry. He has spent the whole book being the man who notices exactly what a woman needs, and he still does not know how to ask Randi why she is suddenly unreachable. For once he is the one left waiting, and he doesn’t even recognize that he is waiting. I’m desperate to know whether Randi is withdrawing because Vee is becoming too real, because Pace has a private piece of her now, or because “us” was the closest she could get to saying something she has never said aloud.
 
 GATE 11 — Swim Lanes
 DECISION: CONTINUE
@@ -18,20 +18,23 @@ CAPTURE: 9
 NEXT: 10
 HEAT: 3
 ROMANCE: 3
-ALMOST-STOPPED: “Her stomach is soft.”
-WHY: The sex is charged because it’s also a struggle over who gets access to Vee, and Pace’s selective withholding makes the tenderness more dangerous, not safer. Randi’s first departure and her ambiguous “I want us” turn the entire relationship, and I need to know what she meant before I can recover.
+ALMOST-STOPPED: none
+DRAG: none
+AGAIN: The absent-Vee recounting during sex returns from Chapter 6, “Tannin”; it builds because Pace now edits out Vee’s most intimate disclosure and is the one left alone afterward. The chlorine also returns from Chapter 7, “Water Wings,” turning Vee’s place of safety into another sensory detail Pace carries back to Randi.
+PEAK: “She had never left after.”
+WHY: The sex is charged because Randi is finally taking control, but the emotional turn is Pace discovering that her desire can leave him hungry rather than bring her closer. I need to know what “us” means, and I’m afraid Randi is already running from the answer.
 
 LEDGER
-+ FEAR: Randi may be pulling away from Pace now that Vee is real, and “I want us” may be a confession she immediately regrets.
-+ FEAR: Pace is beginning to want a part of Vee that Randi did not arrange, which could make the eventual revelation catastrophic.
-+ GRUDGE: Randi for using sex to extract Vee’s scent and body from Pace, then leaving him without the aftercare they have always had.
-+ SUSPICION: “I want us” may mean Vee, but Randi may still be imagining a configuration she can control rather than one Vee gets to choose.
-+ SUSPICION: Pace is protecting Vee’s truck vulnerability, but also hoarding it as a piece of her that Randi has not mediated.
-+ WAITING: What Randi means by “us,” and whether she can bear to stay with Pace after saying it.
-~ F1.1 DEEPENED: Randi is still turning desire into control, now by making Pace narrate Vee while she controls the sex and the exit.
-~ F6.2 CONFIRMED: Vee’s time with Pace has become erotic material for Randi and Pace while Vee remains unaware of the full arrangement.
-~ L6.3 DEEPENED: Pace keeps the truck and Vee’s deliberate exposure private even while giving Randi other intimate details.
-~ G6.4 DEEPENED: Randi and Pace are again sharing Vee’s body, scent, and appetite while she is absent.
-~ S3.5 DEEPENED: Pace’s desire for Vee is becoming separate from Randi’s plan, especially in what he chooses not to report.
-~ S6.5 DEEPENED: Randi wants Pace’s desire and Vee’s body at once, and “I want us” suggests she wants the whole configuration.
-~ W10.6 SHIFTED: Vee apparently has not told Randi about the truck; Pace gives Randi selected details while withholding the moment itself.
++ FEAR: Randi is retreating from Pace because Vee is becoming emotionally real, and she may sabotage or flee the arrangement before admitting how much she wants it.
++ SUSPICION: “I want us” means Randi wants the three-person configuration, but her abrupt departure suggests she is frightened by how independently Pace and Vee now matter.
++ WAITING: Whether Pace realizes Randi’s leaving is a withdrawal rather than satisfaction, and whether he asks what she meant by “us.”
+~ F1.1 DEEPENED: Randi turns the encounter into a controlled extraction of Vee’s details and leaves before Pace can care for her.
+~ F2.2 DEEPENED: Her bright “No thanks” and “I’m good” show her sealing herself off immediately after vulnerability.
+~ F3.2 DEEPENED: Vee’s scent, softness, and chlorine become shared erotic material again while she is absent and unaware.
+~ S3.5 DEEPENED: Pace wants a private piece of Vee that he will not hand over to Randi.
+~ F6.1 SHIFTED: Randi names “us,” but she still accesses Vee through Pace’s body and report rather than risking her own direct desire.
+~ G6.4 DEEPENED: Randi and Pace again make Vee’s body, appetite, and imagined presence into their shared erotic material.
+~ L6.3 DEEPENED: Pace protects Vee’s truck disclosure as carefully as he protected her froyo confession, giving Vee a private interior he refuses to report.
+~ S6.5 DEEPENED: Randi physically reacts to Vee’s details and says “I want us”; she wants both people and the configuration they have been building.
+~ S6.6 DEEPENED: Randi’s departure suggests her involvement with Vee has gone far beyond the plan and may now threaten her control over Pace.
+~ W10.9 SHIFTED: Randi hears selected details from the hike, but Pace withholds Vee’s deliberate undressing and the hand under the flannel; the most charged part remains his private knowledge.

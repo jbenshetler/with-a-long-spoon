@@ -1,32 +1,38 @@
-*capture-dag-v3-grounded · gate ch012 · minimax-m4 · rom-grad-bicurious · prompt-sha 7dcecc918d97 · prose-sha 766e2fde3595 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch011..ch011 · history ch001..ch011 · ledger as of ch010 471db457f2d5 · layout chat · progress-v1 · 2026-12-28*
+*capture-dag-v3-grounded · gate ch012 · minimax-m4 · rom-grad-bicurious · prompt-sha 5dcb675ea050 · prose-sha 766e2fde3595 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch011..ch011 · history ch001..ch011 · ledger as of ch010 1de28ee4ac58 · layout chat · progress-v1 · 2026-12-29*
 
 REACTION
 
-I loved getting to see Vee inside a life that does not belong to Randi or Pace. Kayla is a menace in the best way, Meg is the friend who notices everything and says very little, and Cassie’s “Probably” made me laugh because she knows Vee better than Vee wants to admit. The hair-and-clothes scene has the exact energy of friends turning an ordinary afternoon into a major event, and it made Vee feel like a real twenty-one-year-old instead of a body being moved around inside someone else’s plan.
+I loved the noise of this chapter. For the first time Vee gets to be loudly, uncomplicatedly happy in a room that isn’t organized around Randi or Pace. Kayla is hilarious, Meg is the friend who tells the truth without making it a lesson, and Cassie is still doing the most emotional work with the fewest words. “You look like yourself” got me because it’s the exact opposite of what everyone else has been doing to Vee. Randi makes her feel chosen. Pace makes her feel seen. Meg just wants her to recognize herself in the mirror.
 
-But the whole time I kept thinking about what “his house” means. Vee has never been through that door. Randi has. The bench is there. The warm rooms, the deadbolt, the chair by the door, the bed where Randi just made Pace describe Vee’s body—Vee is walking toward all of it carrying a pair of satin underwear and no idea she is entering the place where her desire has already been discussed without her. That dramatic irony is almost unbearable. Every sweet thing her friends say about giving him something to put his hands in is also a reminder that Pace has already had his hands on Randi while talking about Vee.
+And Vee is already so far gone. Twelve days since the kiss, the flannel folded on her pillow at the exact hour, a two-line invitation read a thousand times. Pace’s “would you come to my house Saturday” is objectively almost nothing, but after all his careful, deliberate attention, the lack of information makes it feel enormous. I laughed at Kayla calling it a ransom note, but I also understood Vee’s panic. What does he want from her? Is this a date? Sex? A meal? The fact that she can’t tell means she has to walk through his door without a script, and that is exactly the kind of risk this book has trained her to want.
 
-The underwear is the most erotic part because it is private and self-directed. “A decision nobody had watched her make” got me. Vee is constantly being looked at, assessed, dressed, and interpreted, and this is one tiny choice she gets to keep entirely for herself. Except, of course, she is making it in response to a man who has been carefully arranging the conditions of her yes, and she is wearing the script everyone else has handed her: be desirable, be prepared, be the girl who goes to his house at two. I don’t think that makes the desire false. It makes me more worried about how much of it she has been allowed to author.
+The clothes are a whole negotiation with her mother’s voice. The church dress, the short skirt, the good jeans, the neck that slides toward her shoulder. I wanted her to choose the thing that felt like her, and Meg was right. But the underwear is the real turn. It’s not for Pace, because he may never see it. It’s for Vee to know she chose it. “A decision nobody had watched her make” made me sit up. Randi has been staging her from the beginning, Pace has been giving her choices inside his frame, and Vee has barely had a private desire that wasn’t shaped by somebody else. This tiny choice is hers. It’s also the first time she lets herself prepare for sex without pretending that preparing means she’s being presumptuous.
 
-Meg’s “Everybody’s different at the start” is the one note of real caution, and Vee lets it pass because she doesn’t want it to catch on anything. I wanted Meg to say more. I also wanted Cassie to say more, though her quiet “Probably” is probably the most honest warning in the room. They are preparing Vee for an afternoon she thinks is about Pace, while I’m preparing for the possibility that she sees something in that house and begins to understand the shape of the plan.
+I’m now very suspicious about the timing. Randi leaves Pace’s house on Sunday, and four days later Pace asks Vee to come to the place where Randi has been sleeping, eating, and being held. Is he lonely? Is he trying to prove he can want Vee without turning her into a report? Or is he creating a new private room for the two of them because Randi has become too much? The house is loaded with Randi’s presence even though Vee has never seen it, and I’m nervous about what Vee might notice there—the cashmere, the kitchen, the furniture, the bench. I want Pace to have a real private relationship with Vee. I’m also afraid the invitation is another beautifully arranged situation in which Vee’s yes will be technically hers and still prepared for her.
 
-I’m excited, nervous, and now fully invested in the house. Not just because something might happen between Vee and Pace, but because the house is where all the separate versions of these people collide. I need Vee to walk through that door. I need to know what she notices, what Pace shows her, and whether the bench is still pretending to be a table.
+The chapter left me with the same restless, fizzy feeling Vee has. No sex happened, but I’m more eager for Saturday than I was for the actual explicit scenes. Bring on the house. I need to know what Pace does when Vee is finally inside his life rather than being described inside Randi’s.
 
 GATE 12 — What to Wear
 DECISION: CONTINUE
-CAPTURE: 8
+CAPTURE: 9
 NEXT: 10
 HEAT: 2
 ROMANCE: 2
-ALMOST-STOPPED: “Everybody’s different at the start.”
-WHY: The friendship scene gives Vee a vivid life outside the triangle, while the private underwear choice makes her desire feel genuinely hers. The invitation to Pace’s house is loaded with everything Vee does not know, and I am desperate to see what she finds there.
+ALMOST-STOPPED: none
+DRAG: none
+AGAIN: The flannel from Chapter 10, “Leave No Trace,” returns folded on Vee’s pillow, and it builds because the shirt has become a private talisman rather than merely a souvenir. Pace’s house also returns as the unseen center of Chapter 1, “The Bench”; now Vee is approaching the door the reader has spent the book inside, with all of Randi’s history waiting behind it.
+PEAK: “She stood still on the bath mat and felt it there, a decision nobody had watched her make.”
+WHY: The anticipation is almost unbearable because Vee’s excitement is entirely hers, while the reader knows how much of Pace’s house and relationship has been arranged around Randi. I’m ready for the visit, and I’m deeply curious whether Pace is beginning to want Vee outside the plan.
 
 LEDGER
-+ FEAR: Vee may recognize Randi’s presence in Pace’s house—or the bench—before anyone is ready to tell her the truth.
-+ LOVE: Kayla, Meg, and Cassie for making Vee’s ordinary life feel warm, funny, and worth protecting.
-+ SUSPICION: Pace’s two-o’clock invitation is probably about more than dinner, and Vee is preparing for it without knowing the history of the house.
-+ WAITING: Vee finally entering Pace’s house and seeing what he has chosen to show her.
-~ F4.1 DEEPENED: Vee is still responding to the feeling of being chosen, but her friends and her own private preparation show she is not merely passive.
-~ F10.3 DEEPENED: Pace’s restraint has created an afternoon Vee is actively anticipating, which makes his control harder to distinguish from her freedom.
-~ L7.1 DEEPENED: Cassie’s “Probably” is another instance of her understanding Vee without forcing her to explain herself.
-~ W10.6 DEEPENED: Vee still has not told Randi about the truck, and the house visit may make the hidden history harder to contain.
++ LOVE: Vee’s dorm circle, especially Meg’s “You look like yourself” and Cassie’s quiet, watchful care.
++ FEAR: Vee may encounter Randi’s traces inside Pace’s house and learn the relationship through objects or space rather than being told.
++ SUSPICION: Pace’s invitation may be a response to Randi leaving him, an attempt to have Vee privately rather than as material he reports back.
++ WAITING: Vee crossing Pace’s threshold and what his house reveals about Randi, the bench, and the version of Pace he has kept separate from her.
+~ F4.1 DEEPENED: Vee is still falling for the feeling of being chosen, but her friends now give her a grounded reality outside Randi and Pace.
+~ F10.2 DEEPENED: Vee’s flannel, her counting of the days, and her private preparation show how quickly she is building a life around Pace.
+~ L9.3 DEEPENED: Cassie remains protective and attentive even when she says almost nothing, while Vee’s other friends give her the joyful, ordinary support she has been missing.
+~ S5.5 DEEPENED: Pace’s sparse invitation makes Vee fill in the frame herself, which may be genuine restraint or another form of carefully managed anticipation.
+~ S8.4 DEEPENED: Pace and Vee’s connection is advancing independently after Randi’s abrupt departure, with Vee preparing for his house without Randi directing the scene.
+~ S10.6 DEEPENED: Pace may be trying to keep Vee private now, but his invitation still arrives as an invitation into a space he has arranged.
+~ W10.8 SHIFTED: The flannel is still folded on Vee’s pillow rather than returned, making Pace’s house the likely place where that private piece of the hike will finally be carried back to him.

@@ -139,7 +139,10 @@ default_lanes = [
   # to gemini-helium at moderate, a different voice, about a quarter of helium per chapter.
   "minimax-m4:rom-grad-bicurious",
   "claude-sonnet-5-5:sapphic-reader",
-  "gemini-helium:sapphic-reader",
+  # gemini-helium:sapphic-reader dropped from the defaults (author 2026-12-29): about a third
+  # of each chapter's paid cost, and on the 2026-12-29 reads it said what its rom-grad lane said
+  # (personas on one model are not independent). Sapphic stays covered by sonnet and deepseek.
+  # Name it with --lane for volume closes or Randi–Vee chapters.
   # gemini-helium also reads rom-grad-bicurious (author 2026-12-28): the subtlest reader on the
   # panel at its default thinking, pointed at the main market; sapphic-reader is a secondary one.
   "gemini-helium:rom-grad-bicurious",

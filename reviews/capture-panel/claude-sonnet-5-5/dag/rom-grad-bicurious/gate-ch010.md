@@ -1,36 +1,37 @@
-*capture-dag-v3-grounded · gate ch010 · claude-sonnet-5-5 · rom-grad-bicurious · prompt-sha 7dcecc918d97 · prose-sha d87bdec76eed · dated · memory grounded: facts none + raw ch001..ch009 · history ch001..ch009 · ledger no seed 32451328e700 · 2026-12-19*
+*capture-dag-v3-grounded · gate ch010 · claude-sonnet-5-5 · rom-grad-bicurious · prompt-sha 5dcb675ea050 · prose-sha 73033ba02ae2 · dated · memory grounded: facts none + raw ch001..ch009 · history ch001..ch009 · ledger as of ch000 e3b0c44298fc · layout chat · progress-v1 · 2026-12-29*
 
 REACTION
 
-Oh, the hike. I came in braced for ravish-against-a-tree and got something better and meaner. The trail, the boots that don't fit, Pace kneeling to take off her sock and her mother's voice going off in her head before he's even touched her. Then he fixes the heel with moleskin and apologizes. That is the "asks before he takes" promise done with a blister. It worked on me completely. The summit is gorgeous. I liked that he looks at her face instead of the valley, and that he lets her catch him at it.
+Oh. Oh, this is the chapter. I put the phone on my chest after the truck.
 
-The cherry pits got me. "We take nothing and leave nothing," and she's flushed with the *common* word, and then he puts his own pit on the wax paper beside hers without looking. He's so good at this. The dress is the line I'll text my friend at 1 a.m. She says the russet silk out loud, wanting it, and then shelves it. He says "That sounds like a beautiful dress," and doesn't pick it up. I know that man. That man is going to buy the dress. Or Randi will hear about the dress. Either way it's a plant, and I'm a little afraid of what it grows into.
+The hike is gorgeous and I didn't skim any of it. The boot is the quiet star. He kneels, peels her sock, finds the hot spot, and says "I'm sorry, I didn't think to ask about the boots." And I felt her mother's voice clench in her stomach and let go. Then the summit, where he looks at her face instead of the view. The cherry pits are small and perfect: "We take nothing and leave nothing," and he puts his own pit on the paper without looking at her. That's him making her not small. The russet dress: "That sounds like a beautiful dress." And he doesn't pick it up. But he heard it. I'd bet money there's a dress coming, and I'll melt.
 
-The truck scene is the hottest this book has been on Vee's side. The shirt he stands out in the rain to give her privacy with, the knock on the glass, the crooked finger, every button with her mother in her ear and her body saying yes to the mother. "Floozie" in the exact word, and her thighs pressing on their own. Her shame and her wanting are one thing. And then he's shaking. She reaches for his hand to start the next thing, finds him freezing, and puts it against her belly under the flannel. I loved that she stopped. It's tender and it's sexy, and then a campus cop's siren cuts her off mid-"Pace—" like the book is tapping the brakes on purpose. I was annoyed, and I think I'm supposed to be.
+Then the truck. He gives her his only dry shirt, gets out into the rain so she can have the cab, and she works it out. Her striptease is the hottest thing since the bench, and it's hers, not his. The mother's voice and the heat are the same thing ("floozie" and her thighs pressing). She picks the shame and the want in one move. He doesn't touch her. Just looks. And then she reaches for his hand and it's shaking, and she stops, and holds it under the flannel against her belly. "You're freezing." That's what turned me over. She isn't doing it for him. She's looking after him. It's the romance beat I'll reread.
 
-The old worry is back: I still can't see inside Pace. His look, his stillness, "the gladness in him was the whole of the answer." That's Vee's read. I keep wanting a chapter from him to confirm he isn't carrying Randi in his head while he looks at her. Randi's "ravish" is walking this whole mountain with Vee, and nobody in the truck knows it. Pace did look at her and not move, which is right on the surface. Underneath, I wonder what he was holding back, and for whom.
+The siren squawk cutting off "Pace—" is a cheap but effective cliffhanger, and I forgive it.
 
-Cassie, oh. She's "rapt," and "Vee." said soft. "Borrow real boots next time." She's still the one person who sees, and Vee is telling her everything while she edits Randi out of the story. I notice Randi doesn't appear at all. That absence is a held breath. Who tells Randi, and what does she do with "I took my shirt off in front of him"?
+Also: Randi's "no bra" and "ravish" are in Vee's head the whole climb. Randi's fingerprints are everywhere in what Vee wants, and Vee doesn't know it. And Pace didn't touch her. Was he holding back because it's right, or because of the plan? I can't tell, and I'm half in love with him anyway.
 
-Small gripes: the sandwich and cherry sensory run is long, and the trail description before the summit sags. The cop interruption is a convenient cork. But I didn't tap ahead. I'm in.
+Cassie hearing it all, "Keep the shirt," is tender. Gripes: the rain-descent paragraphs ran a bit staccato, and "push and lift" got repeated. Minor.
 
 GATE 10 — Leave No Trace
 DECISION: CONTINUE
-CAPTURE: 8
+CAPTURE: 9
 NEXT: 9
-HEAT: 2
+HEAT: 3
 ROMANCE: 3
-ALMOST-STOPPED: none. Mild drag in the sandwich-and-cherries sensory stretch before the dress.
-WHY: The truck strip, with her mother's voice and her own body answering it, then her stopping because he's freezing, is the most tender-and-hot thing she's done. The dress plant and Randi's total absence have me dreading and wanting what's next.
+ALMOST-STOPPED: none
+DRAG: The staccato "Push and lift. Push and drop." trail-rhythm passages on the way down.
+AGAIN: Ch. 8's date shape (he feeds, he asks, she takes the lead). Built, because this time she strips and then stops to take care of him.
+PEAK: "Pace." It came out small. "You're freezing."
+WHY: A chapter of competent kindness that turns into a clothed-and-then-not scene with real charge, and her choosing to care for him in the middle of wanting him is the bond turning. I'm in deep and a little scared.
 
 LEDGER
-+ LOVE: Pace leaves his own cherry pit on the wax paper beside hers without looking, so she learns the rule without being shamed.
-+ LOVE: The truck cab: she calls him in, undresses with her eyes on his, then stops everything because his hand is shaking. Heat and care in one beat.
-+ SUSPICION: The russet silk dress she said she wanted and then shelved. Pace said nothing and I think he'll buy it, or Randi will hear and make use of it.
-+ FEAR: Randi will take Vee's "I took my shirt off in front of him" to Pace and turn it into fuel for the plan, and Vee will be the last to know.
-+ WAITING: Randi's reaction to the hike, and a first scene where Pace and Vee finish what the siren interrupted.
-+ GRUDGE: The campus cop interruption is a convenient cork on the sex, and Pace's inner life is still shut to me.
-~ F7.5 DEEPENED: Cassie is still the one who listens and sees. Vee tells her everything while Randi's name never comes up.
-~ S8.3 DEEPENED: The right-hand-only habit shows up again (the right hand at the right rock), and I still don't know why.
-~ W9.3 ANSWERED: The hike happened, and the mountain delivered the look and the cold-truck scene.
-~ G9.4 DEEPENED: Pace is still unseen from inside, and the hike gives me his actions but never his head.
++ LOVE: The truck scene, and her stopping at his shaking hand to hold it against her belly under the flannel.
++ LOVE: Cherry pits on the wax paper, "We take nothing and leave nothing," and him setting his own beside hers.
++ SUSPICION: The russet silk dress is going to come back, and Pace will quietly make it happen.
++ SUSPICION: Pace not touching her in the truck may be genuine restraint or may be plan-keeping, and I can't tell which.
++ FEAR: Pace is cold and shaking for her and she took that as care. When the plan comes out, that care will look like something else.
+~ W9.6 ANSWERED: The hike happened, and the wanting was hers.
+~ F3.4 DEEPENED: Vee is more in love and more exposed, and still has no idea about Randi.
+~ S8.3 SHIFTED: He eats and touches with his right hand again. I still don't have the rule, but he's careful with it.

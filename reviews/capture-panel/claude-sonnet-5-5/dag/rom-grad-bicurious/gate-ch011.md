@@ -1,16 +1,16 @@
-*capture-dag-v3-grounded · gate ch011 · claude-sonnet-5-5 · rom-grad-bicurious · prompt-sha 7dcecc918d97 · prose-sha f069f89a5632 · dated · memory grounded: facts ck-ch010@consensus (audited, 3 non-fact sentence(s) dropped, 3 trimmed) (stale) · history ch001..ch010 · ledger no seed 05e758cd2c01 · 2026-12-19*
+*capture-dag-v3-grounded · gate ch011 · claude-sonnet-5-5 · rom-grad-bicurious · prompt-sha 5dcb675ea050 · prose-sha f069f89a5632 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 2 trimmed) (stale) · history ch001..ch010 · ledger as of ch010 1515c15610b3 · layout chat · progress-v1 · 2026-12-29*
 
 REACTION
 
-Oh. Oh, that's the knife, and it's the best use of the knife so far. Pace is in his own head for the first time in ages, and it's all tenderness and total misreading, and I wanted to scream at him through the page.
+Oh, Randi. That ending hurt, and it hurt because he has no idea why. After the truck, I'd braced for the Pace chapter to be guilt. It turns out he's still tender and still wrong, and he's so good at it that I wanted to reach into the page and turn his head.
 
-The sex is hot. It's fast, undressing as constant interruption, her watching him while she lowers herself an inch at a time. Then "Tell me," and he hands her Vee in pieces: gardenia, musk, chlorine in her hair, "her stomach is soft." The third one hit me hardest. He keeps the truck back as his own, and he's *still* protecting Vee from Randi, and it's what Randi gets off on. Every detail he gives is a thing Randi wants to put her mouth on, and neither of them says so. Her laugh coming out thin. The clench at "soft." The belly gone tight as a board. "I want us," torn out of her. Us. Who is us? He hears the three of them, I think. I hear her wanting to be in the truck, and in the soft stomach, and in the gardenia. It's the most erotic jealousy-and-want I've read in a while.
+The sex is hot, and it's a different hot from the bench. She's the one running it. She takes him backward through the door, the slow inch-by-inch sinking while she makes him watch, and the "How was it?" she kisses off his tongue before he can answer. She doesn't want the answer. She wants it in her ear, in pieces, while he's inside her. "Tell me." Gardenia, then "chlorine, like a pool." That's the pool chapter coming back to bite. Then "Her stomach is soft," and Randi clenches so hard her belly goes tight as a board. He reads it as appetite. I read a girl being fed the thing she can't have, in the voice of the man she can't stop wanting. "I want us" tore out of her, and I'd bet money she meant the three of them and not the two of them.
 
-And then the afterglow, and she can't stay. The chill, the blanket, the bright "No thanks," the cardigan over bare arms, "See you." The same shiver as the cashmere night, only now nobody's wrapping her up, because she's leaving before he can. She asked "How was it?" and never let him answer. Of course she didn't. She's the one who can't hear the answer. She's lying down in the door she's locked from the outside, and he's cooking for one and still hungry, with "something low and plain" he can't name. I'm wrecked for him. He finally feels a crack and calls it nothing.
+His one good instinct is keeping the truck to himself. He doesn't say how he knows her stomach is soft. He guards Vee's "she gave me herself" from the woman in his lap, and he doesn't see that this is a betrayal of Randi too. He's keeping the plan's best secret from the plan.
 
-And I got my wish: Pace's head, finally. It's gentler and denser than I feared. No sign he's carrying anything creepy, just a good man who doesn't know what he's feeding. The row of him eating alone at the end is the cruelest image in the book.
+The cold open of the aftermath is the real chapter. She skips the staying, and the shiver, the "I'm good," and the bright "No thanks" are the cashmere-blanket Randi pulling the face back on. He stands in the open door and thinks "she had not wanted to stay," low and plain, in his chest. That's the first time he's felt it, and he still misreads it as too much want. Then he eats, and is still hungry, and makes more. That's him in one image: fed and starving, in the warm house.
 
-Gripes are tiny: the undress-and-grope run is a bit procedural, and I'd like her Kentucky voice to crack once. But I'm all the way in.
+Gripes: the undressing choreography ("had to come off her again") ran long, and I skimmed it. I want the bathroom door and the Kentucky girl, not just the exit. But I'm thoroughly in. I need Randi alone next.
 
 GATE 11 — Swim Lanes
 DECISION: CONTINUE
@@ -19,15 +19,16 @@ NEXT: 9
 HEAT: 3
 ROMANCE: 2
 ALMOST-STOPPED: none
-WHY: Hot, and the "Tell me" scene finally lets Pace's head show how blind he is, while Randi's jealousy bleeds through every line. Her leaving before he can wrap her up, and him eating alone, wrecked me.
+DRAG: The garment-by-garment undressing sequence ("Every garment was an interruption...").
+AGAIN: Ch. 6's "Tell me" couch scene, now fully in bed. It built, because she cracks and leaves this time.
+PEAK: "She had asked him how it was. He had never got to that, and she had not asked again."
+WHY: The "tell me" ritual now runs through the sex itself, and I can see it eating Randi alive while Pace sees only want. Her leaving for the first time, and his low, plain hurt, is the best beat since the bathroom lock.
 
 LEDGER
-+ LOVE: "Tell me" with the details of Vee, and "I want us" torn out of Randi. It's the jealous-hunger beat I was waiting for.
-+ FEAR: Randi can't stay anymore. Her leaving after sex means the distance is growing, and Pace has no idea why.
-+ LOVE: Pace alone at the table, still hungry, not knowing what he lost.
-~ G9.4 FORGIVEN: I finally got Pace's head, and he's sincere. I trust his tenderness now.
-~ F1.1 DEEPENED: He read her tension as want and her leaving as want fulfilled, tender and wrong again.
-~ S8.3 DEEPENED: The right hand still doesn't explain itself.
-~ F5.3 DEEPENED: Randi's steady face is cracking in bed, on "soft" and "us."
-~ S6.2 CONFIRMED: Her hunger for Vee is her own, and "I want us" leaks it straight out.
-~ F6.3 DEEPENED: He keeps back the truck and Vee's gift of herself, protecting her again.
+~ F1.1 DEEPENED: She left for the first time and he still reads it as "more than she could lie still under," tender and wrong again.
+~ F6.3 DEEPENED: He kept the truck and "her stomach is soft" from Randi, and it's clearly his own secret now.
+~ F3.4 DEEPENED: Randi is feeding on Vee's details and going under, and nobody is asking what it costs her.
++ FEAR: Randi can't keep being fed Vee in pieces. Her leaving early and "I want us" mean she's close to breaking or bolting.
++ WAITING: Randi alone after leaving, and whether Pace ever asks her why she didn't stay.
++ SUSPICION: Pace's unanswered "How was it?" means Randi doesn't really want the truth, only the detail. She's afraid of the real answer.
++ LOVE: The "chlorine, like a pool" detail and Pace guarding the truck from Randi.

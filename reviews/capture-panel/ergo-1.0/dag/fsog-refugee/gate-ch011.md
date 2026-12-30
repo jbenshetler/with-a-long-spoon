@@ -1,14 +1,16 @@
-*capture-dag-v3-grounded · gate ch011 · ergo-1.0 · fsog-refugee · prompt-sha 9df7469f396c · prose-sha f069f89a5632 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 2 trimmed) · history ch001..ch010 · ledger as of ch010 9815a0704fe7 · layout chat · 2026-12-20*
+*capture-dag-v3-grounded · gate ch011 · ergo-1.0 · fsog-refugee · prompt-sha 67478bef8a74 · prose-sha f069f89a5632 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 2 trimmed) (stale) · history ch001..ch010 · ledger as of ch010 3ddc5149c162 · layout chat · progress-v1 · 2026-12-29*
 
-Oh, that was filthy and miserable in exactly the right way. Randi doesn’t even let him answer “How was it?”—she takes the answer out of his mouth, then spends the whole scene trying to get it another way. *Tell me.* Gardenia. Musk. Chlorine. She is putting Vee in that bed without ever having to say her name. And when he says, “Her stomach is soft,” Randi goes still and then starts driving like she can outrun the sentence. I felt that one in my own stomach. She isn’t listening like somebody generously assembling a fantasy for her boyfriend. She’s starving. If “for him” wasn’t already dead, it’s dead now.
+Oh, this was filthy and then it got lonely. Randi doesn’t arrive as the polished girlfriend collecting material for some tasteful little game. She kisses the answer out of his mouth, walks him backward, climbs on top, and makes him watch. No *for you*. No present-wrapping. She wants, and that smile when she pulls an unplanned groan out of him is pure appetite. I loved it. Then *Tell me* turns the whole thing into something much less manageable.
 
-The control is scorching—she walks him backward, makes him watch, takes him by degrees—but “I want us” is what got under my skin. Not *you can have her*. Not *I’ll get her for you*. **Us.** I don’t think she knows what shape that is yet, and I don’t think she meant to say it. Which is why her bolting afterward hurt. No staying loose on his chest, no food, no letting him see her when she isn’t composed or coming. She kisses him beautifully and turns the deadbolt herself. She can say the true thing with her body; she just can’t remain in the room with it.
+Gardenia and musk, chlorine, a soft stomach. The chlorine got me first: Randi can smell the pool on Vee without knowing anything about the underwater country that belongs to Vee alone. Then “Her stomach is soft” stops her dead. And soft isn’t an insult in Pace’s mouth; that’s what makes it land. He knows her and likes what he knows. Randi has spent her life being the correct shape, eating the correct portions, and here is Vee—soft and wanted and real outside the frame. Randi shuts her eyes and starts driving instead of asking how he knows. Want, jealousy, grief, maybe all of it. I felt that in my own stomach.
 
-Pace keeping the truck scene made me warm and suspicious at the same time. I love that he doesn’t hand Randi Vee’s most exposed moment. But he keeps the part where Vee *chose him*, and gives Randi scent, hair, stomach—Vee in pieces, all appetite and no authorship. The girl who said “Me. On purpose.” disappears again. I think he’s protecting her. I also think he’s keeping one piece for himself, where Randi can’t get at it. Both things can be true; he doesn’t get a medal just because his version is quieter than hers.
+“I want us” could have meant the two people in that bed. It could have meant three. It could have been Randi trying to build a wall around herself and Pace before Vee became any more real. I don’t know, and I don’t think she does either.
 
-And his final read on Randi made me want to shake him. She left because the wanting was too big for her to lie still under? Sir. She was asking about another woman while she was on top of you. He’s so accustomed to being the man who understands appetite that he can’t recognize Randi’s when it isn’t aimed only at him. Then the chapter gets me anyway, because underneath all that certainty he’s simply hurt she didn’t stay. He eats, and he’s still hungry. Ugh. These people.
+Pace keeping the truck buys him credit again. He gives Randi scent and skin; he doesn’t give her the rain, the shirt, the shaking hand, the dress. Appetite can be shared; the exposed place stays out of the story. Except it isn’t his story either, and Vee still hasn’t chosen what becomes theirs. That keeps me from turning him into a saint with good listening skills.
 
-My 1 a.m. text would be: *“Her stomach is soft” took me OUT. Randi said “us” and ran, and Pace somehow made it about how well he fucked her. I need Vee to tell the story herself now.*
+And he gets Randi’s exit wrong. Maybe the want was too big to lie still under—but she skips the loose afterward, won’t eat, won’t get warm, and leaves him with a beautiful warm kiss he can’t argue with. He offers *stay, I’ll cook*, which is the only language he has for *I need you here*, and she won’t take it. The man who notices everything discovers he wants her to stay by having her not stay. Then he eats and is still hungry. Of course he is.
+
+One in the morning text: *She made him describe Vee while she rode him, said “I want us,” and left before he could feed her. Pace is finally standing on the wrong side of a door and he doesn’t even know there is one.*
 
 GATE 11 — Swim Lanes
 DECISION: CONTINUE
@@ -17,14 +19,15 @@ NEXT: 9
 HEAT: 3
 ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: Randi taking what she wants and then fleeing the tenderness afterward is filthy, exposing, and completely gripping. I need to know whether “us” was a door opening or just one more true thing she said before she ran.
+DRAG: none
+AGAIN: The report-as-foreplay shape from “Tannin” returns, and builds: this time the details don’t just feed Randi’s fantasy; they expose her, and the usual afterward collapses.
+PEAK: “I want us,” she said, at his ear, torn out of her, and it went through him like the first swallow of something.
+WHY: Randi’s hunger finally breaks through the gift-for-Pace costume, but what it exposes is need, jealousy, and a door closed behind a warm kiss. Pace protecting the truck buys him credit; Pace still deciding what Vee would share keeps the bill open. I need Randi and Vee in a room now.
 
 LEDGER
-~ S6.3 CONFIRMED: “For him” no longer explains Randi; she wants Vee herself, and “I want us” escapes before she can turn it into a gift or a game.
-~ F6.1 SHIFTED: This isn’t only jealousy over Pace enjoying Vee’s company — Randi wants Vee too, and the size of that wanting is what makes her run.
-~ F9.1 DEEPENED: Vee’s agency is disappearing again; Pace keeps “on purpose” and hands Randi a body in sensory pieces instead of a woman who acted.
-~ W10.3 DEEPENED: Randi still hasn’t heard “Me. On purpose.” I need Vee to tell it herself and Randi to let the sentence stand.
-~ S8.2 SHIFTED: Pace isn’t endlessly calibrated; he’s good at the appetite he understands, and badly wrong-footed by Randi’s.
-~ L6.2 DEEPENED: Her torn “us” and his plain hurt when she leaves — the game keeps cracking open into need neither of them can make elegant.
-+ SUSPICION: Pace keeping the truck scene is part reverence, part possession; he wants one moment with Vee that Randi can’t enter.
-+ WAITING: For Randi to say “us” again in daylight, with Vee actually present, instead of in bed and halfway out the door.
+~ S6.3 DEEPENED: This is not a present Randi is wrapping for Pace. She wants Vee’s details for her own hunger, and “I want us” makes the shape of that hunger less clear, not more.
+~ F6.1 DEEPENED: Vee becoming real is what Randi can’t metabolize; “Her stomach is soft” stops her, and she answers with force instead of a question.
+~ W10.4 SHIFTED: Pace keeps the truck, the dress, and the shaking hand, but gives Randi scent and skin. Vee’s Sunday is protected for now by his silence, not by her own choice.
+~ S1.4 DEEPENED: He still mistakes Randi’s sexual openness for access to her. He can feel that her leaving matters, but the story he tells himself lets her fear stay invisible.
++ GRUDGE: Pace still parcels Vee out without asking her—wounds private, body available. Better than giving everything away; not the same as letting Vee decide.
++ LOVE: Pace at the end, hurt and hungry and unable to turn it into a theory. Wanting Randi to stay is a need he can’t neatly manage for anybody.

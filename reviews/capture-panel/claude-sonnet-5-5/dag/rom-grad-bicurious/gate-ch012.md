@@ -1,16 +1,16 @@
-*capture-dag-v3-grounded · gate ch012 · claude-sonnet-5-5 · rom-grad-bicurious · prompt-sha 7dcecc918d97 · prose-sha 766e2fde3595 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch011..ch011 · history ch001..ch011 · ledger as of ch010 05e758cd2c01 · layout chat · progress-v1 · 2026-12-28*
+*capture-dag-v3-grounded · gate ch012 · claude-sonnet-5-5 · rom-grad-bicurious · prompt-sha 5dcb675ea050 · prose-sha 766e2fde3595 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch011..ch011 · history ch001..ch011 · ledger as of ch010 1515c15610b3 · layout chat · progress-v1 · 2026-12-29*
 
 REACTION
 
-Oh, a breather, and the book is being sly with it. After Randi walking out of Pace's door, we get Vee's dorm-hall giddiness, and I'm holding both pieces at once. Pace's text is "would you come to my house Saturday. Two o'clock." and it's the least information a human has ever sent, and I love him for it, because I know he's not being cryptic. He's being polite, and it works as a seduction anyway. "That's not a message, that's a ransom note" made me laugh.
+Oh, a Vee chapter, and it's pure sweetness, with a knot in my stomach under it. After the last two chapters of Pace and Randi tangled up, I'd half forgotten Vee's side is just a girl being happy. The dining hall in gold light, Kayla's stream of talk, Meg's dry "Sometimes they even are." And I clocked something right away. Kayla and Meg are new, Cassie has moved to the edge of the room, and Vee's the one who laughs loudest at a table that isn't Cassie's. That's the pulling-apart, done as a warm scene. I hate how nice it is.
 
-The new girls, Kayla and Meg, bother me a little. Where did the athletic-dorm friends come from? Vee now has a table of people who finish each other's sentences, and Cassie is relegated to a bed with a highlighter, saying "Probably." I flagged this fear and it's moving. Still, Cassie's one line, "I'd wear that to meet a boy's parents," and the fact that she capped her highlighter when Vee put on the gray pullover, hit me. Vee felt it "all the way down." Cassie is still the one who sees her. Meg's "Sometimes they even are" is a nice sane note too.
+"It's the least information a human being has ever sent me" made me grin. Pace's text is a ransom note and Vee reads it a thousand times. Of course he's doing it deliberately. And I know what I know: Randi probably sat in his lap Sunday asking "tell me," and the invitation to the house could be the plan moving a square. Vee sees a door. I see a bench under a tabletop. I'm a bit sick, and I'm a bit hot.
 
-The wardrobe montage is the pleasant version of the dress-up scene I've read forty times, and I'll admit the church dress and the kettle noise were fun. But it's long, and I skimmed the skirt run. What got me is the end: the satin underwear from the back of the drawer, "a decision nobody had watched her make." That's the heat. She's choosing to be seen, and she's alone with it. Good.
+The wardrobe bit is a cute shape, a trope I've read a dozen times, but the details did it. The church dress. "Give the man something to put his hands in." Meg's "That one. You look like yourself," and Kayla going quiet for once. Then Cassie capping the highlighter and laying the book down, which is the whole friendship in a gesture. And Cassie's "Probably," about the night, flat and right. She's still the one who sees. Then the satin underwear nobody will see, "a decision nobody had watched her make." That's a good line, and a good simmer.
 
-And the dread is the lovely part. I know what Saturday is. I know Randi's version of "tell me" has been waiting for exactly this afternoon. Vee's covering for hair and Kayla's "there's no meal at two" is the funniest, most ironic line, because everyone in the book is certain what the afternoon is for except the person who'll be there. Also: twelve days since the kiss, and she hasn't mentioned Randi once in a whole chapter. Where is Randi? Is she just not told? I'm braced for her to turn up.
+Meg's jacket is a small thing I noticed: the faux leather "he'll be standing close enough to tell." Vee keeps borrowing other women's things to be the version of herself who gets chosen. Boots, jacket, flannel. I like that and I'm uneasy about it.
 
-Gripes: two chapters of nobody being naked doesn't bother me, but the dining hall scene is chatter. I'm glad I got Cassie's flicker.
+Gripes: it's a pretty quiet chapter, a bit long on the outfit parade, and no Randi or Pace head at all. But the Saturday door is a real promise, and I want it.
 
 GATE 12 — What to Wear
 DECISION: CONTINUE
@@ -18,17 +18,16 @@ CAPTURE: 7
 NEXT: 9
 HEAT: 1
 ROMANCE: 2
-ALMOST-STOPPED: none. The skirt-and-jacket try-on run got a bit long.
-WHY: A bright, funny getting-ready chapter with the satin underwear as its quiet charged moment. I know what Saturday is for and Vee doesn't, and I want the door to open.
+ALMOST-STOPPED: none
+DRAG: The outfit-by-outfit try-on parade, navy dress, skirt, jeans.
+AGAIN: Ch. 10's Cassie/Vee debrief and ch. 7's friend-banter, now with new friends. Built, since Cassie is quieter and Vee doesn't notice.
+PEAK: "She stood still on the bath mat and felt it there, a decision nobody had watched her make."
+WHY: A warm, funny getting-ready chapter that carries real tension, since I know what the door might lead to and Vee doesn't. Cassie's "Probably" and the borrowed jacket keep my dread humming.
 
 LEDGER
-+ LOVE: "That's not a message, that's a ransom note." The two o'clock text is the least information ever sent, and it's delicious.
-+ LOVE: The satin underwear from the back of the drawer, "a decision nobody had watched her make."
-+ FEAR: Kayla and Meg are crowding Cassie out, and Cassie's single flat "Probably" shows she's still watching.
-+ WAITING: Saturday at two. Pace's door opens, and Randi's shadow is in the house.
-+ SUSPICION: Randi's absence from Vee's talk for twelve days means she's being kept out, or she's saving herself for after.
-~ F4.1 DEEPENED: Cassie is on the edge of the room with a highlighter, and Vee has a new table of friends.
-~ F7.5 DEEPENED: Cassie's still the one who sees and the one getting less of Vee.
-~ F8.4 DEEPENED: Vee is leaving Cassie behind while Kayla and Meg make the fuss.
-~ W10.5 SHIFTED: The first Pace-and-Vee scene to finish what the siren cut off is now set for Saturday at two.
-~ S10.3 DEEPENED: The dress is still waiting, and I think it shows up at his house.
++ WAITING: Saturday at Pace's house, the first time Vee goes through his door, and whether the bench is there.
+~ F4.1 DEEPENED: Cassie is on the edge of the room while Kayla and Meg crowd in, and Vee doesn't see it.
+~ F7.5 DEEPENED: Cassie's flat "Probably" is the only clear read in the room, and nobody is listening.
+~ F3.4 DEEPENED: Vee dresses for a door she thinks is hers to open, and has no idea of the plan behind it.
++ LOVE: Meg's "That one. You look like yourself," and Kayla going quiet.
++ SUSPICION: The vague "come to my house, two o'clock" text is Pace deliberately leaving a space for her to fill, or Randi's script.

@@ -1,24 +1,26 @@
-*capture-dag-v3-grounded · gate ch011 · gemini-helium · rom-grad-bicurious · prompt-sha 7dcecc918d97 · prose-sha f069f89a5632 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 2 trimmed) (stale) · history ch001..ch010 · ledger as of ch010 ef6a02dad436 · layout chat · route google · progress-v1 · 2026-12-28*
+*capture-dag-v3-grounded · gate ch011 · gemini-helium · rom-grad-bicurious · prompt-sha 5dcb675ea050 · prose-sha f069f89a5632 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 2 trimmed) (stale) · history ch001..ch010 · ledger as of ch010 f56de91ea943 · layout chat · route google · progress-v1 · 2026-12-29*
 
 REACTION
 
-Oh, I need to throw a pillow at Pace’s head. Seriously. Somebody get this man out of his math PhD and into a basic *reading the room* seminar, because I am losing my mind watching him stand in his kitchen making a second plate of dinner while completely missing the house burning down around him.
+*Oh, Pace.* You gorgeous, attentive, observant *idiot*.
 
-First of all—*yes*, okay, fine, that sex scene was scorching. The way Randi shoved him onto the bed, refused to let him stay out of it while every single garment got in the way, lowered herself inch by inch with her eyes locked straight on his face until he lost his composure—that was *filthy* in the best, sharpest way. Not a single recycled gesture, pure urgent dominance flipped completely upside down from Chapter 1’s bench. I didn’t expect Randi to ride him like she was staking a claim on her own territory, and it totally worked on me.
+First of all, whew—give me a second to catch my breath, because that undressing scene was pure rocket fuel. Every garment treated like an interruption, his hands back on her bare skin before the silk even cleared her head, her pushing him flat on the bed and lowering herself onto him inch by slow inch while locking her eyes on his until she dragged that unscheduled groan right out of his chest. Zero wooden choreography, zero glossy camera angles—just two people slamming together with the heat turned up and Blondie pulsing from the front rooms.
 
-Except my stomach was in knots the entire time, because every line underneath the heat felt like watching a hairline crack split down a mirror.
+And then the chapter quietly slipped a blade between my ribs.
 
-First: **the chair by the door with nothing on it.** I caught that immediately! She didn't bring her overnight stuff (or whatever she usually sets there)—she literally came into that house already planning not to stay. And she didn’t even let him answer *"How was it?"*—just stuffed the question right back into his mouth and made him give her *sensory details* instead of the actual story. Notice how Pace gave her the gardenia, the musk, the hint of pool chlorine in Vee’s hair (oh, *Swim Lanes*—what a brutal, gorgeous callback to Chapter 7, and also a nasty little metaphor for everybody trying to stay in their own lane)—and then dropped the bomb: *her stomach is soft.*
+I clocked that *empty chair by the door* before he even finished kissing her. Did she not even bring a bag? She had one foot out in the driveway before she even clicked the deadbolt behind her. And she never once let him answer *"How was it?"*—she just took the question right back off his tongue with her mouth and only demanded *"Tell me"* when she wanted the raw sensory hits about Vee’s body. Even that callback to the pool—*a hint of chlorine* underneath gardenia and musk—gave me an instant shiver, straight back to Vee floating weightless in *Water Wings* and hiding from the bleachers.
 
-*Pace.* You idiot. You keep the rain-soaked truck scene locked in a vault because it was Vee’s private gift to you, and yet you hand Randi *that* line while she’s literally sitting on top of you?! No wonder her laugh came out thin. No wonder she clamped down so hard her stomach went tight as a board. And what does Mr. Brilliant Mathematician think? *It was just the want—too big for her.* Sir!! Are you *kidding* me?! This is the *third* time you’ve misread this woman snapping her shutters closed!
+And then Pace says, *"Her stomach is soft."*
 
-And *"I want us."*
+Oh, *God.* I actually closed my eyes for a second. First, because he deliberately kept the truck cab to himself (*he did not say how he knew*)—widening that private little vault with Vee that Randi isn't allowed inside. And second, because of what it did to Randi right there on top of him. She locks up dead still around him, nails sinking into his chest, eyes shut—and then slams down harder and harder until *her own belly is tight as a board*. The contrast between Vee's soft stomach and this starving, iron-disciplined girl who literally declines dinner ten minutes later from inside her camisole with a bright little *"No thanks"*? It gutted me.
 
-Oh, that broke me a little. Because Pace hears it like the first sweet sip of a promise—like she’s sealing the threesome fantasy, *the three of us*—and maybe part of her still thinks she wants that too, except torn out of her throat like that, right after *her stomach is soft*, it sounded like a girl desperately trying to nail the lid back down on *Pace and Randi* before she loses him to someone who actually lets him in. Or wanting Vee *so badly* that being stuck with just Pace suddenly isn't enough? Honestly, it hits like *both* at once, which is why watching her slide straight off his chest without staying warm—skipping the one soft thing she always kept for herself—and zipping herself right back into her skirt with that bright *"No thanks"* and *"See you"* nearly made me yell out loud at my phone.
+And when *"I want us"* tore out of her right before she came—I am sitting here staring at the wall trying to figure out which *us* she meant. *Us three?* Or *us, Pace, just you and me, before you actually fall for her?* What's terrifying is I don't think she even knew herself. She didn't stay down on his chest afterward. She got cold fast, skipped the one piece of aftercare she always kept for herself, wouldn't stay to get warm, gave him a bright polished *"See you"*, and walked right back out to her expensive car. For the *first time since the very first night.*
 
-Look, I’ve been half-annoyed at Pace’s self-assurance for chapters now, so seeing him finally left standing in his own doorway with the cold blowing in, realizing she has *never* left after before, feeling that low, plain sting that she didn’t want to stay—okay, I got a tiny cruel thrill out of watching the unflappable puppet-master finally feel unnerved. And then the very last paragraph—him going back to the fridge, eating at the table, *still hungry after*, making more—just punched me straight in the ribs. The house is still warm. The heat didn’t fix a thing. Also I clocked *Blondie* instead of Steely Dan tonight—everything is tilting just slightly off its axis.
+And Pace **still** stands in his own doorway telling himself, *Well, the want was just too big for her to lie still under.*
 
-Please tell me we get Randi’s head soon, or Monday stats with Vee, because I refuse to let Pace’s explanation of what just happened stand for another second. We’re at 42% and the wheels are officially starting to wobble off the tracks.
+SIR. I love you, I really do, and I am about to crawl through this screen and shake you by your henley. You can cut moleskin to the millimeter for a girl's heel and read pool chlorine under perfume, and you *still* can't see that your girlfriend just came over to verify you hadn't slipped out of her grip, heard one soft sentence about another girl's stomach, tried to fuck the dread out of her own chest, and bolted? At least that last sting finally cracked through a hair—him realizing plainly she hadn't wanted to stay, standing alone in front of his open fridge, eating and *still hungry after*. God, that closing image is brutal.
+
+Just one tiny note to myself as a reader: I'm giving Pace *one* more pass on completely misreading Randi's freezes, because right now it genuinely feels like a brilliant man blinded by his own confidence (and by how badly he already wants Vee). If he keeps chalking every red alarm up to "oh, she just wants the threesome so badly" for another ten chapters, though, I'm going to start rolling my eyes. Right now? I'm locked straight in at 42% and desperate to see what Randi does next—did she drive home to her cold little single room, or is she heading straight for Vee next?
 
 GATE 11 — Swim Lanes
 DECISION: CONTINUE
@@ -27,15 +29,17 @@ NEXT: 9
 HEAT: 3
 ROMANCE: 1
 ALMOST-STOPPED: none
-WHY: Scorching, furious, desperate sex that cracked right open into a gut punch when Randi put her clothes straight back on and left for the first time ever. Watching Pace stay blissfully blind right up until he’s standing alone at the fridge still hungry has me itching to see inside Randi’s head—and what happens next with Vee.
+DRAG: none
+AGAIN: Pace withholding intimacy with Vee from Randi and completely misreading Randi's mid-scene freeze (both straight out of Ch 6's *"She's easy to listen to"* / *"It was hers"*), plus Randi refusing food (Ch 3 cheeseburger, Ch 1 thin apples) and Vee's pool smell (Ch 7 *Water Wings*). Every return built the pressure straight to a breaking point—though I'm starting to keep one wary eye on Pace's blind spot so it doesn't turn into willful denseness later.
+PEAK: "I want us," she said, at his ear, torn out of her, and it went through him like the first swallow of something.
+WHY: Ferociously hot and emotionally devastating all at once—comparing Vee's soft stomach to Randi's rigid belly while Pace keeps the truck cab secret and Randi bolts out the door for the first time ever ruined me. Watching him stand alone in his warm house eating and still hungry afterward has me itching to see whose head we're in next.
 
 LEDGER
-~ F1.3 DEEPENED: Pace did it again—even when Randi walked straight out afterward for the first time ever, he blamed it on "the want" instead of hearing the alarm bells.
-~ F6.3 DEEPENED: His blind spot around Randi is getting genuinely frustrating (in a great, dread-filled way); he misread her thin laugh, her locked belly, and her abrupt exit all in a row.
-~ S6.2 DEEPENED: He kept the truck scene completely to himself—just handing Randi *her stomach is soft* with zero context, which somehow made it twice as sharp.
-~ S5.5 DEEPENED: Randi went from fidgeting at a coffee shop to seizing total control in bed, clenching up like a board at the details, and leaving before she could soften.
-~ W10.5 SHIFTED: Randi got fragments of Vee instead of the hike story, Pace kept the truck hidden, and now the fracture between them is out in the open (even if Pace won't name it). We still haven't seen Pace and Vee go all the way.
-+ FEAR: That Randi walked in already planning not to stay—the empty chair by the door—and *"I want us"* wasn't just dirty talk, it was panic.
-+ LOVE: That *pool chlorine* callback tying Vee's swim lanes straight into their bed, and the devastating last beat of Pace making a second plate of food because he's still hungry.
-+ GRUDGE: Mildly furious at Pace for genuinely believing a woman who skips aftercare, refuses food, and bolts out the deadbolt just had "too much want." Wake up, buddy.
-+ WAITING: To get inside Randi's head after tonight—and to see how Vee acts the next time she walks into stats with Randi sitting right beside her.
++ LOVE: The surgical cruelty of "Swim Lanes"—gardenia, musk, and pool chlorine colliding with Vee's soft stomach and Randi's board-tight belly, ending on Pace still starving at his own fridge.
++ FEAR: Randi walked in already planning to leave (the empty chair by the door!) and skipped staying over for the first time since night one—she's slipping away even while running the game.
++ SUSPICION: Pace's obliviousness to Randi's shutdowns is crossing from tragic confidence into dangerous blind spot; if he keeps blaming "overwhelming want" for another ten chapters, I'll start getting frustrated with him.
++ WAITING: To find out which "us" tore out of Randi—her and Pace, or the three of them—and where she went after pulling out of his driveway.
+~ F6.3 DEEPENED: Pace did it *again*—she clenched dead still on *"Her stomach is soft,"* skipped aftercare, refused dinner, and left for the first time ever, and he still told himself the want for Vee was just too big for her.
+~ S6.2 DEEPENED: Pace refused to tell Randi how he knew Vee's stomach was soft, hoarding the rain-soaked truck cab entirely for himself.
+~ F10.6 DEEPENED: Randi didn't even let Pace tell her about the hike and *still* couldn't hold it together past *"Her stomach is soft."*
+~ G3.5 DEEPENED: Watching Randi reject Pace's offer to cook with that bright *"No thanks"* inside her camisole right after pressing her own tight belly against him hurt twice as much.

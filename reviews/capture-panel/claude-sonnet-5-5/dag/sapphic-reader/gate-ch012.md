@@ -1,26 +1,32 @@
-*capture-dag-v3-grounded · gate ch012 · claude-sonnet-5-5 · sapphic-reader · prompt-sha efc776a68c61 · prose-sha 766e2fde3595 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch011..ch011 · history ch001..ch011 · ledger as of ch010 5e7e07f54dbb · layout chat · progress-v1 · 2026-12-28*
+*capture-dag-v3-grounded · gate ch012 · claude-sonnet-5-5 · sapphic-reader · prompt-sha e106d7d928dc · prose-sha 766e2fde3595 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch011..ch011 · history ch001..ch011 · ledger as of ch010 7c95fc3f9b65 · layout chat · progress-v1 · 2026-12-29*
 
-The sex-free chapter after the big debrief is a breather, and I'll take it. Vee gets a table full of friends, Kayla's curls, and a ransom-note text: "would you come to my house Saturday. Two o'clock." I like that the chapter lives inside her not knowing what it's *for*. A man who asks before he takes has now sent the least information a human being has ever sent. I can't tell whether that's care or leverage. I also know Randi spent the weekend demanding the gardenia, and Vee is climbing walls over a man whose bed Randi sits in every night. That's the knife under all the giggling.
+REACTION
 
-The dressing scene did most of the work. The navy church dress gets vetoed by three faces. The jacket swap is a nice small kindness from Meg. When Meg says "That one. You look like yourself" and Kayla, who has opinions about everything, just says "Yeah," I felt it. Then Vee takes the pale satin out from the back of the drawer, "a decision nobody had watched her make." That's the chapter's one hot image. It's wanting that she's finally allowed to dress for. Kayla's "Give the man something to put his hands in" and Vee's blush to the roots was cute, and Kayla is fun. But she's a lot of bright stream, and the cheerful-girlfriends chorus is slightly cutesy.
+Whiplash, and I mean that as praise. After the Randi-bed chapter, the book hands me Vee in a gold-lit dining hall, laughing with her whole body, and I realized how much I'd missed her unmanaged. Look at her: friends who let a sentence finish, a Theo she turned down kindly, and no one sitting beside her pulling strings. It's the first time Vee has felt like a person with a life, and not only a girl being steered.
 
-Cassie is the grudge-and-love knot. She's quiet, she caps the highlighter, and then that "Probably." when Meg says Vee won't spend the night. She sees where this is going, and she's quietly right. But she's also being turned into an audience member. Meg and Kayla are Vee's new warm crowd, and I'm wary of Cassie being pushed to the edge of her own best friend's chapter. Meg's "Everybody's different at the start... Sometimes they even are" is a nice line, and Vee lets it slide right off, which is the real worry.
+The text from Pace is a perfect little stinger. "Would you come to my house Saturday. Two o'clock." Kayla's "ransom note" and "there's no meal at two" made me cackle. The whole chapter is a hundred hands dressing her for him, and she lets them. The dread underneath is me knowing that Randi's chair by his door sits empty and that she's the one who set this table. His house, where the bench lives. Oh, Vee. The bench is in the bedroom, under a table top, and she's wearing satin.
 
-No Randi at all, and I feel the gap. This is a staging chapter, and it's pleasant but not urgent. I want the door opened. And I'm bracing for what the afternoon costs.
+The dressing scene is the real thing here. The church dress, the "you look like yourself," Kayla going quiet, and Cassie capping her highlighter and laying the book down. That's the loudest Cassie has been in a chapter where she barely speaks. She says "Probably" about the night, flat, and she's right, and she knows what's going on better than the others. Meg lending the suede jacket is lovely. The satin underwear Vee hides in the bathroom to put on, "a decision nobody had watched her make," is a good, hot, private beat. That's desire doing characterization, which is what I want. The heat is low but real.
+
+Gripes: two new friends, Kayla and Meg as a pair with Cassie in the background, are a lot of names to juggle, and Meg is already Vee's floor-mate with the boots, so it's a little muddled. Also, the dining-hall half is a bit long before the text. And there's no Randi at all, which I notice, with a pang. But it's a good ratchet before the house. The deadbolt is waiting.
 
 GATE 12 — What to Wear
 DECISION: CONTINUE
-CAPTURE: 6
-NEXT: 8
+CAPTURE: 7
+NEXT: 9
 HEAT: 1
 ROMANCE: 2
-ALMOST-STOPPED: none. Kayla's nonstop patter wore a little thin.
-WHY: It's a warm, funny getting-ready chapter with one lovely beat, the satin she puts on for nobody. It mostly stalls on the doorstep. Cassie's "Probably." and the unexplained invitation keep me wanting the house.
+ALMOST-STOPPED: none
+DRAG: The dining-hall opening, before the text arrives.
+AGAIN: The "good enough to wear" dressing-up beat echoes Vee's russet dress and mother's-voice shame from chapter 10, and here it's friends choosing for her instead of her mother. The return built.
+PEAK: "a decision nobody had watched her make."
+WHY: It's a warm, funny ratchet toward the house, and Vee's friends dressing her is a lovely contrast to her mother's voice. I know what's behind that door, and I need to see her walk through it.
 
 LEDGER
-+ LOVE: The satin underwear Vee puts on in secret, "a decision nobody had watched her make."
-+ LOVE: Meg's "You look like yourself," and Kayla going quiet for once.
-+ SUSPICION: Pace's no-reason Saturday invitation has a purpose Randi or Pace has planned. "For what" is the question.
-+ WAITING: Saturday at his house at two, and whatever Randi hears afterward.
-~ F9.4 DEEPENED: Cassie is still in the room but sits at the edge of Vee's new friend circle, saying only "Probably."
-~ S10.4 SHIFTED: The dress hasn't come up again. The invitation now feels like the next move.
++ FEAR: Vee is walking into Pace's house, where the bench is, in satin she hid, and she has no idea.
++ LOVE: Cassie capping her highlighter and laying the book down. It said more than words.
++ LOVE: Meg lending the suede jacket, "Bring it back."
++ WAITING: Saturday at two, Pace's door, and whether Randi is present or only a ghost.
++ SUSPICION: Pace's lack of "what it's for" was deliberate. Either he is being careful or he is staging the afternoon.
+~ F10.4 SHIFTED: The dress fear is quieter now, replaced by the house and the bench.
+~ W10.7 FADED: The siren sentence matters less now than the door ahead.

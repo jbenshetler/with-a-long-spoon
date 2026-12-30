@@ -98,9 +98,9 @@ Ordinarily she'd have caught it again before he noticed, as she always did, the 
 
 "That's only part of the day." She heard herself, slow, coming up out of it. "What then?"
 
-"Before that, I lift." A beat. "I'm a powerlifter. I compete." Something wry came up at the corner of his mouth. "Badly. Best I've ever done is third."
+"Before that, I lift." A beat. "I'm a powerlifter. I compete." Something wry came up at the corner of his mouth. "Badly. Best I've ever done is third." A beat. "There were two of us."
 
-She laughed, and he went on, and she sank back into the sound of him. Following him took nothing out of her. It was the most restful thing she had felt in as long as she could remember.
+It took her a second. Then she laughed, and he went on, and she sank back into the sound of him. Following him took nothing out of her. It was the most restful thing she had felt in as long as she could remember.
 
 After that the evening went soft at the edges. She couldn't, later, have said how long they sat there — the food kept coming and slowing in her, the hollow gone quiet and full, his voice going on, and she stopped doing any of the things she normally did and was not, for once, anywhere except exactly where she was. She let him carry it. It hadn't occurred to her that she could.
 

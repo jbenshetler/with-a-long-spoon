@@ -20,6 +20,6 @@ A Middle Eastern restaurant a few blocks off campus (small, family-run, the olde
 
 ## Revision Notes
 
-> **~~No humanizing failing here.~~ REVOKED (author ruling 2026-10-25):** the reason is the book's change — the Randi–Pace relationship is now on the page much more fully and much earlier — so Pace is being humanized. The occasion was the dinner's first modest, self-deprecating fallibility (he competes as a powerlifter, "Badly. Best I've ever done is third").
+> **~~No humanizing failing here.~~ REVOKED (author ruling 2026-10-25):** the reason is the book's change — the Randi–Pace relationship is now on the page much more fully and much earlier — so Pace is being humanized. The occasion was the dinner's first modest, self-deprecating fallibility (he competes as a powerlifter, "Badly. Best I've ever done is third"). **Revised (author 2026-12-29):** "Badly. Best I've ever done is third." A beat. "There were two of us." — third of two, deliberately impossible (mathematician's deadpan; also true of a lifter who bombs out). Vee: "It took her a second. Then she laughed." Do not "fix" it in a fact audit. Third alone read as a podium humblebrag (Helium listed "competitive powerlifter" first in the stack).
 
 > **The hike invitation stays off-page.** Don't end the scene on it — a nervous hesitation would re-arm her mid-scene and damage the surrender (which needs her guard fully down). The "yes despite nervousness" content lives as *retrospect* at the opening of the hike ({{Leave No Trace}}), where she sees she said yes before she weighed it.

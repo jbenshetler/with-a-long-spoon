@@ -1,14 +1,14 @@
-*capture-dag-v3-grounded · gate ch010 · claude-sonnet-5-5 · sapphic-reader · prompt-sha efc776a68c61 · prose-sha d87bdec76eed · dated · memory grounded: facts none + raw ch001..ch009 · history ch001..ch009 · ledger as of ch000 e3b0c44298fc · layout chat · 2026-12-20*
+*capture-dag-v3-grounded · gate ch010 · claude-sonnet-5-5 · sapphic-reader · prompt-sha e106d7d928dc · prose-sha 73033ba02ae2 · dated · memory grounded: facts none + raw ch001..ch009 · history ch001..ch009 · ledger as of ch000 e3b0c44298fc · layout chat · progress-v1 · 2026-12-29*
 
-Two chapters back I called Vee's first kiss the erotic center of the book, and this one tops it. The hike itself is slow and physical: the boot rubbing, the moleskin, the horseradish that makes her eyes run, her body coming back piece by piece after the view. I didn't skim any of it. The moleskin scene is where the chapter lives. She tenses for the shame of her sock coming off in front of a man, and he just fixes her foot and apologizes for not asking about the boots. His competence is how he gets to her, and it works on me too.
+REACTION
 
-The pit scene stung a little. "We take nothing and leave nothing" is gentle, but she hears her mother's *common* in it, and that's the kind of small shaming I notice. He doesn't make her small, and she says so herself, but I noticed the correction.
+This is the chapter where Vee takes the wheel, and I loved it. The hike is lovely. The boots are wrong. Pace kneels to fix her heel, and she braces for her mother's verdict ("what kind of girl lets a man") and gets moleskin and a pat on the toe. "Leave no trace," with the cherry pits on the wax paper and him laying his own beside hers so she isn't shamed, is such a tender and precise gesture. And the russet dress. She says it out loud, puts it back on the shelf, and he says only "That sounds like a beautiful dress." My stomach dropped. That's a man who is going to buy her the dress. I can feel it coming, and I don't know whether to swoon or flinch.
 
-Then the truck. He gives her his only dry shirt and goes back out into the rain so she can have the cab. She works that out slowly. She raps on the glass and crooks a finger, then undoes her buttons one at a time with her eyes on his, while her mother's voice calls her a floozie and her thighs press together on their own. That's the shame and the want braided together, and the sex is doing character work, which is what I came for. He doesn't touch her, and the stillness in his face is the answer. Then she reaches for his hand and it's shaking, and she stops the seduction to warm him instead. I loved that. The care runs both ways, which makes the coming betrayal worse. The siren cutting off her sentence is a cruel, funny interruption.
+The truck scene is the heat. He gives her his only dry shirt, then walks out into the rain with his back turned. She knocks on the glass and crooks a finger, and she strips button by button with her mother's "floozie" in her head and her thighs pressing. The desire is hers, the shame is hers, and the shame is feeding the heat. That's the "saying yes is the most erotic thing" line from the blurb, delivered. And then she reaches for his hand and finds it shaking. Her wanting to start the next thing stops dead because he's freezing. That reversal is gorgeous and funny and kind. Then the siren cuts off her sentence. The tease is merciless.
 
-Two things I'm clocking. The russet silk dress, and him saying only "That sounds like a beautiful dress." I'd bet money he buys it, and I can't tell whether that will be tender or a leash. Also, Vee tells Cassie everything again, and Cassie goes still and says "Borrow real boots next time." Cassie loves her, and I think she's afraid.
+Cassie again: "Borrow real boots next time." "Keep the shirt." I'm so glad she's back in the room, and the contrast with the smoothie shelf lands. Randi is absent this whole chapter except as a ghost, "Ravish," in Vee's head, and I notice that. The picture Randi hung is what Vee is walking toward. Every beat Pace gets, Randi will get secondhand. I want to see that couch scene badly.
 
-Randi is totally absent, and I felt it. I know she'll hear all of this tonight in Pace's lap, down to the cherry pits, and Vee's gift of her own body is going to be Randi's story. The age gap is still unexamined, but the book is treating him as careful rather than predatory. I'm watching that.
+Gripes are minor. The summit description is a bit long, and the sandwich and horseradish sequence runs on.
 
 GATE 10 — Leave No Trace
 DECISION: CONTINUE
@@ -16,15 +16,18 @@ CAPTURE: 9
 NEXT: 9
 HEAT: 3
 ROMANCE: 3
-ALMOST-STOPPED: none. The pit correction was a mild sting, not a stopping point.
-WHY: Vee choosing to undress, his shaking hand, and her stopping to warm him are the best hot-and-tender mix so far. I'm dreading the debrief and desperate for it.
+ALMOST-STOPPED: none
+WHY: The strip in the cab is hot because Vee is choosing it against her mother's voice, and the shaking hand turns it tender instead of a payoff. I'm fully invested in these two and dreading what Randi will do with all of it.
+DRAG: The summit panorama and the sandwich-and-horseradish paragraphs.
+AGAIN: The "she looked down and his eyes went with hers" undressing echoes the button-by-button reveal pattern of Pace's chapter 1, but from the woman's side. The return built.
+PEAK: "He was shivering. He'd been shivering."
 
 LEDGER
-+ LOVE: The truck: Vee calls him back in, strips on purpose, then stops to warm his hand.
-+ LOVE: The moleskin and "I'm sorry, I didn't think to ask about the boots."
-+ FEAR: Pace will give the whole truck scene to Randi in bed, and Vee's bravest moment becomes Randi's story.
-+ SUSPICION: Pace will buy the russet dress, and it will either be a gift or a leash.
-+ GRUDGE: The pit correction. Gentle, but Vee heard "common," and it still shames her.
-~ S9.3 DEEPENED: Cassie is the only one holding the line, and her quiet fear is showing.
-~ S8.3 DEEPENED: The age gap is still unexamined, but Pace keeps being careful and not predatory.
-+ WAITING: Randi hearing about the truck, and whether Vee gets a real Randi/Vee moment soon.
++ LOVE: Cherry pits on the wax paper, Pace laying his own beside hers so she isn't shamed.
++ LOVE: Vee crooking a finger at him through the rain-streaked glass.
++ LOVE: Cassie's "Keep the shirt."
++ FEAR: The russet dress. Pace will buy it, and it will turn a gift into a debt or a lever.
++ SUSPICION: Pace stood in the rain on purpose so she'd have privacy, and he is the real thing. That makes the plan crueler.
++ WAITING: The couch retelling to Randi, and whether Pace withholds the truck.
++ WAITING: The siren cut her sentence. I want to know what she was going to say.
+~ S9.1 DEEPENED: Vee is falling for Pace for real, and she's now the one initiating.

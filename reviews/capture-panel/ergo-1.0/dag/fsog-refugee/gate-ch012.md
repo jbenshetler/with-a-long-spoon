@@ -1,28 +1,33 @@
-*capture-dag-v3-grounded · gate ch012 · ergo-1.0 · fsog-refugee · prompt-sha 9df7469f396c · prose-sha 766e2fde3595 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch011..ch011 · history ch001..ch011 · ledger as of ch010 9815a0704fe7 · layout chat · progress-v1 · 2026-12-28*
+*capture-dag-v3-grounded · gate ch012 · ergo-1.0 · fsog-refugee · prompt-sha 67478bef8a74 · prose-sha 766e2fde3595 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch011..ch011 · history ch001..ch011 · ledger as of ch010 3ddc5149c162 · layout chat · progress-v1 · 2026-12-29*
 
-Oh, this was delicious. Not bench-level filthy—good in a completely different way: Vee gets a whole room full of people who treat her appetite as ordinary. She steals fries, brags about the doctorate and the barbells, admits one absurdly short text has her climbing the walls, and nobody tells her to be cooler or smaller. Kayla is chaos, Meg is dry as toast, and Cassie can diagnose a church dress without looking up from a highlighter. I missed Cassie. One good getting-ready scene doesn’t erase Vee deciding she wouldn’t belong at the smoothie place, but I love seeing her back where Vee is actually *living*, not just where Vee is discussing whether she fits.
+Oh, this was a lovely kind of foreplay: nobody touches anybody and I still read it with my shoulders up around my ears.
 
-The outfit business could easily have become another everybody-arranges-Vee scene. She even arrives planning to pin her hair up neatly “for him,” and Kayla confiscates the clip. Meg rejects the almost-leather jacket and then lends Vee her own, which is care with excellent comic timing. But the important thing is why she picks the gray pullover: “You look like yourself.” Not *wear this so he’ll want you*. Wear the thing in which wanting him doesn’t require you to disappear.
+Vee in that gold dining hall is such a gift after Randi’s beautiful, airless rooms. She steals fries, laughs too loud, brags about Pace being “obnoxious” for nearly finishing his doctorate, and Theo can wave at her after she’s turned him down. She has a whole life with people who knew her before Randi handed her a key. Meg and Kayla are immediately real—Meg’s fork going down is an event, Kayla treating a five-word text like a national emergency. And Cassie, with her textbook, is once again the person who doesn’t need to win.
 
-And then Vee goes into the bathroom alone and puts on the pale satin and lace. Nobody is going to see it. That’s what made my chest go tight. “A decision nobody had watched her make” is the sexiest sentence in the chapter. She knows exactly what she’s doing. It isn’t a yes pulled out of her by somebody’s gaze, or a performance Randi can narrate afterward, or gratitude dressed up as desire. It’s a private yes she gives herself, warm under her jeans while Cassie’s highlighter squeaks on the other side of the door. I wanted to stand up and cheer, which would have been strange in bed at one in the morning.
+Two o’clock. No meal, no explanation, and Vee reads it a thousand times. Her heart does something “quick and light and stupid,” and she lets it. That’s the important bit. She isn’t floating because a glamorous person selected her; she’s giddy because she wants to go. Kayla’s “There’s no meal at two” had me cackling. Bring a change of clothes. Good underwear. Give the man something to put his hands in. It’s filthy girl-talk without anyone making Vee feel dirty for wanting it, and her blushing while insisting “It’s an afternoon” is adorable.
 
-Pace’s actual invitation is still hilariously bare. *Come to my house Saturday. Two o’clock.* The man has outsourced the entire seduction to her imagination and three other women. I’m not complaining; it’s working. But Vee is walking toward a door she’s never been through, and everybody except Pace has helped decide what waits behind it. I want him to be as good at hearing the wanting she brings as he is at making her wait.
+The outfit parade could have been filler and wasn’t, because every option is a different story about who she has to be. Church dress. Skirt she’d have to manage all afternoon. Then jeans and the gray sweater: “You look like yourself.” Meg, I love you. Not *you look expensive*, not *he’ll die*, not *you look like Randi*. Yourself. The suede-jacket swap has a little class sting in it—he’ll be close enough to tell—but Meg handles it without ceremony and asks for a text home. That’s how you help somebody without making them feel like a project.
 
-Next chapter immediately. Hair down, Meg’s jacket, secret under the good jeans—and if Randi is behind that door, I need everybody to use their words for once.
+And then the drawer. Vee says *afternoon* twice, turns her back, takes out the satin-and-lace she’s never had a reason to wear, and puts it on with nobody watching. “A decision nobody had watched her make.” That line went straight through me. She isn’t dressing for an audience, proving she’s bold, or giving anybody material to improve later. She wants, privately, and lets herself know it. Cassie’s highlighter squeaking behind her is the perfect amount of witness: present, unintrusive, not making it A Moment.
+
+Now I’m thrilled and twitchy. I know what’s in that house. Vee knows there’s a door and Saturday behind it. I don’t need the invitation to be harmless; I need it to stay hers after she sees the frame. Text a friend: *The good underwear did me in. Also, VEE, THE FURNITURE.*
 
 GATE 12 — What to Wear
 DECISION: CONTINUE
 CAPTURE: 8
 NEXT: 10
-HEAT: 1
-ROMANCE: 2
+HEAT: 2
+ROMANCE: 1
 ALMOST-STOPPED: none
-WHY: This is the good kind of quiet: Vee gets to want out loud with her friends and then, better, want privately with nobody watching. The satin-under-the-jeans decision gave her back to herself; now I need to see what survives the house.
+DRAG: none
+AGAIN: The other-women-reading-Vee’s-desire shape from “Dear” returns, but builds: Randi rewrote the kiss; Meg and Cassie help her dress, then leave the one choice that matters most unwatched.
+PEAK: “She stood still on the bath mat and felt it there, a decision nobody had watched her make.”
+WHY: Vee’s wanting gets to be funny, private, and entirely alive before anybody can receive it. Her friends keep the chapter warm without making it weightless, and knowing about the bench turns all that happy preparation into a hook.
 
 LEDGER
-+ LOVE: Vee’s unwitnessed underwear decision — wanting with no audience, no script, and no need to call it anything else.
-+ LOVE: Kayla and Meg, with Cassie’s dry assist — they make Vee’s desire ordinary, and “you look like yourself” is exactly the right standard.
-~ G9.3 SHIFTED: Cassie is back in the room and fully herself, though one good getting-ready scene doesn’t undo Vee deciding she didn’t belong at the smoothie place.
-~ F9.1 SHIFTED: Vee can still author wanting when nobody’s watching; the danger is what happens when Randi or Pace turns it into a story about themselves.
-~ S3.4 DEEPENED: Pace’s bare invitation leaves everybody else to fill in the frame — his restraint can look a lot like making other people do the wanting out loud.
-+ WAITING: Vee crossing the threshold with that private yes intact — and finding out what she actually wants once she’s inside.
+~ L4.1 DEEPENED: The capped highlighter, the dry “Probably,” and no comment when Vee takes the satin into the bathroom — Cassie keeps making care and privacy the same thing.
++ LOVE: Meg — “You look like yourself,” her own suede jacket, and “Text me when you get home.” She helps without taking over.
++ LOVE: Vee with Kayla and Meg in the gold dining hall — loud, funny, already belonging; she was never actually sitting in an empty room waiting for Randi to discover her.
+~ W4.4 SHIFTED: The private satin is a want Vee acts on before anyone can see it, praise it, or narrate it. She still hasn’t spotted Randi’s script, but this part of her desire is unmistakably hers.
++ FEAR: The house will turn that openness into another staged revelation, and Vee will later feel the bench took something her private yes never agreed to.
++ WAITING: Pace’s front door — Vee is carrying secret satin and a change of clothes; I’m carrying what I know about the furniture.

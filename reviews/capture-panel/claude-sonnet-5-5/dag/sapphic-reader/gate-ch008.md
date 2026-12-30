@@ -1,28 +1,29 @@
-*capture-dag-v3-grounded · gate ch008 · claude-sonnet-5-5 · sapphic-reader · prompt-sha efc776a68c61 · prose-sha b4dea2c4af1e · dated · memory grounded: facts none + raw ch001..ch007 · history ch001..ch007 · ledger as of ch000 e3b0c44298fc · layout chat · 2026-12-20*
+*capture-dag-v3-grounded · gate ch008 · claude-sonnet-5-5 · sapphic-reader · prompt-sha e106d7d928dc · prose-sha 68eb535b60eb · dated · memory grounded: facts none + raw ch001..ch007 · history ch001..ch007 · ledger as of ch000 e3b0c44298fc · layout chat · progress-v1 · 2026-12-29*
 
 REACTION
 
-This is the sweetest chapter yet, and I know the knife is under it. The trap is closed and it's *kind*. Vee being fed. "May I choose?" and the relief of handing it across. She stops watching herself eat. The hollow that's older than noon. Honestly, that's the erotic center of the chapter for me: appetite finally allowed. Pace watches, ordering for her, tearing bread with the right hand, licking the smoky drip off his thumb. I'm into it. And "Don't answer tonight" is just him being careful, apparently. Good. I wanted that cleared.
+Oh, this is a sweet one, and sweet is the problem. I'm reading Vee's best night knowing exactly who engineered it. The hummus-only girl who says "Yes, please" to "May I choose?" The hollow opening up, and the bread, and the not-watching-herself-eat. Pace asked what she wouldn't eat and made her feel safe. After the apple slices in chapter 1 and Randi's "I can't eat that," the contrast with Vee finally eating freely is the best line the book has drawn between them.
 
-But I can't read it innocently. Every gesture I admire is one Randi gets told tomorrow. "Tell me." He'll hand her the tabbouleh, the mint tea, the exception kiss. And Vee thinks she's being chosen by a man who happened to be in line. The blurb's last line is sitting on my chest.
+Vee is so well drawn here. The elevator doors almost leaving without her. Cassie's "That's not a boy. That's a man." Then the rule: "I don't kiss a man I've known a couple of days," and then she doesn't move, and "I'm making an exception." She takes the kiss herself, in two stages. That's the blurb's "Pace asks before he takes" delivered. It's hot in a quiet way, mint on both mouths. I liked her agency, and I liked that he stood in the shadow and left the last inch to her.
 
-The kiss is lovely. "I don't kiss a man I've known a couple of days," then standing still until she breaks her own rule, and taking it herself. That's yes as the erotic act, as promised. Pace leaving the last inch to her works on me, I'll admit.
-
-Gripes: the food and lobby description ran long and a bit purple, and Randi is entirely absent, so the book's best tension is offstage tonight. Cassie's "That's a man" is also a little ominous. The age gap is here, but it's been framed as him being careful, and I'm still watching.
+But I missed Randi, and the dread is the point. Every lovely thing Vee loves tonight is something Pace will recount on a couch to a girl drinking wine. The smoky dip, the hand-holding that "felt like resolving." The age thing (thirty, to her twenty-one) is still there, quiet, and he's careful about it. Mild gripe: the restaurant sequence ran long, and "the soft promises turned solid" and similar lines get purple. I skimmed the middle of the meal a bit.
 
 GATE 8 — May I Choose
 DECISION: CONTINUE
 CAPTURE: 8
-NEXT: 9
+NEXT: 8
 HEAT: 2
 ROMANCE: 3
 ALMOST-STOPPED: none
-WHY: Vee's appetite waking up at that table is the hottest quiet thing so far, and the exception kiss is a real turn. I'm now dreading the debrief, and I want it.
+WHY: Vee's first real date and first kiss are tender and well built, and every bit of it lands harder because I know about the plan. I want the couch scene that comes after, and Randi's face when she hears it.
+
+DRAG: "She didn't know how long they'd been sitting there when the tea came and brought her up." The long food-and-tea stretch.
+AGAIN: The apple versus the feast, echoing chapter 1 and "I can't eat that" from chapter 3. The return built on the contrast.
+PEAK: "But," she said, and let the thread go, and closed the distance he'd already given up, "I'm making an exception."
 
 LEDGER
-~ S7.3 SHIFTED: "Don't answer tonight" read as care, not tactic. Pace seems to mean it, and that's worse.
-+ LOVE: Vee eating without watching herself, and "May I choose?"
-+ LOVE: The exception kiss. Vee breaks her own rule and takes it.
-+ FEAR: Pace will recount this whole sweet evening to Randi in bed, and Vee will be the story.
-+ WAITING: The Randi debrief, and Randi's face when she hears about the kiss.
-+ WATCH: The ten-year gap is still unexamined. Cassie's "that's a man" is ominous.
++ LOVE: Vee eating without watching herself, and taking the kiss in two stages.
++ LOVE: Cassie's "That's not a boy. That's a man."
++ FEAR: Vee is falling for Pace for real, and Randi will hear every detail of tonight on the couch.
++ WAITING: The retelling of this date to Randi, and what Randi does with it.
+~ S7.3 SHIFTED: "Don't answer tonight" now looks like honest care, not a tactic. Her answer came by text and the evening confirmed it.

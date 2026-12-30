@@ -1,34 +1,37 @@
-*capture-dag-v3-grounded · gate ch013 · claude-sonnet-5-5 · rom-grad-bicurious · prompt-sha 5dcb675ea050 · prose-sha e762f5a1a6a8 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch011..ch012 · history ch001..ch012 · ledger as of ch010 2cd414e1b140 · layout chat · progress-v1 · 2026-12-29*
+*capture-dag-v3-grounded · gate ch013 · claude-sonnet-5-5 · rom-grad-bicurious · prompt-sha 5dcb675ea050 · prose-sha dcafaa04f351 · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch011..ch012 · history ch001..ch012 · ledger as of ch010 1515c15610b3 · layout chat · progress-v1 · 2026-12-29*
 
 REACTION
 
-Oh, he made the shirt. HE MADE THE SHIRT. I did the "no tag" math a second before she did and made a noise at my phone. Of course the man builds furniture, tears bread carefully, and sews a gown from a cherry-pit offhand comment. This is the dress plant I flagged in ch10 paying off exactly the way I feared and wanted. I'm a sucker, and I'm not even sorry. The measuring-tape ask is the hottest thing in the chapter: "He couldn't make it without seeing her." Consent as foreplay, again, with a bolt of silk.
+Oh, this one is a gift, and I'm sick about it in the best way. Vee drives out rehearsing the brunch version for Randi: the dark brows, the slow smile, the chin on her hand. She's already narrating her life for Randi's face. I know what that face is for. Randi's in her head even on the gravel road.
 
-The house tour is a lovely slow-burn. The shut bedroom door got me. She leaned, he didn't reach, and her stomach dropped. That's the only place she gets denied, and it's his politeness doing it. Meanwhile I know that room has a bench under a table-top. He is keeping a whole other woman's house from her, and she's reading it as restraint. The too-warm house, the locked-nothing, the coat closet with no sign of anyone else's shoes. Everything of Randi is scrubbed out, and Vee is touring a stage set without knowing it. Chilling under the cozy.
+The kiss is great. She takes it, "That was for the truck," and then he's the one who stops. I loved that: "no boy she'd ever been with had once been the one to stop." And the shut bedroom door, with him saying "my bedroom" with no weight on it and her satin going to waste, made me laugh out loud. A man who won't be hurried. Kayla's "there's no meal at two" was wrong, or at least not yet.
 
-The patent, the advisor, the voice that cracked, "a door easing shut two rooms away" at "parents." Finally a crack in him that isn't about Randi. I want that story. Also the shirt-with-no-tag detail is such a good reveal for a man who gives rather than takes.
+The house tour is the best furniture-porn I've read. The shoe closet, the glove for a hand that can't exist, the joints cut to lock, error-correcting codes as "say it more than once so the noise can't kill it." That's a thesis for the whole book, isn't it? Three people saying everything twice. The misty patent speech got me too. "Are your parents rich?" and the door easing shut two rooms away. Parents and the advisor are a hurt I want. Also, the too-warm house she lets pass as a mystery. Same house I've been inside twice, only now it's Vee's eyes. A return.
 
-And the opening: she's rehearsing telling Randi, doing Randi's face, wanting to keep it turned on her. Oof. Vee is already performing for Randi's attention. That ties the whole triangle together in one paragraph. Gripes: the room-by-room inventory ran long, and I skimmed the garage. And I wanted more heat than a doorway kiss, though his being the one to stop is a great beat.
+What I know and she doesn't: the bench is behind that closed door under a tabletop, and the whole house was just where Randi sat in his lap. Seeing Vee tick through his rooms, "two towels on the rod," I kept hearing the deadbolt. Her unlocked, Randi's locked.
+
+Then the dress. Oh, he did. The burgundy, not her red, but mixed for her, and "he'd matched *her*." I called it in ch10 and it still got me, and the shirt with no tag is a lovely reveal. Measured "down to what you'd wear under it" is such a delicious line. She's going to be looked at, and she said yes. Heat is a simmer, but it's loaded.
+
+Gripes: the tour ran long, and the middle of the study and shelves was a lot of tell. But I'm in.
 
 GATE 13 — Two Towels
 DECISION: CONTINUE
-CAPTURE: 8
-NEXT: 9
-HEAT: 1
+CAPTURE: 9
+NEXT: 10
+HEAT: 2
 ROMANCE: 3
 ALMOST-STOPPED: none
-DRAG: The garage and kitchen inventory, "The kitchen was small, and out of old habit she braced for one of the two things a kitchen ever got to be"
-AGAIN: Room-by-room catalog rhythm from the Chi Latte and pointing-game chapters; here it's saved by the dread underneath.
-PEAK: "He couldn't make it without seeing her. That was the only thing standing between her and it — her own willingness to be looked at."
-WHY: The made-by-hand shirt and the burgundy silk are swoony, and the scrubbed-of-Randi house under it is chilling. I want the measuring scene badly.
+DRAG: The room-by-room tour of kitchen, office and shelves before the dress.
+AGAIN: Ch. 10's summit confession returning as the dress, and the house from ch. 1 and 11 seen through Vee's eyes. Built, because I know what the closed door hides.
+PEAK: "He'd matched *her*."
+WHY: The dress payoff is exactly what I predicted and still undid me. The shut bedroom door with the bench behind it keeps the dread humming under all the sweetness.
 
 LEDGER
-+ LOVE: Pace made the shirt, and the burgundy silk matched to her, not the magazine shade.
-+ LOVE: The measuring ask, "I'd measure you first." Consent as foreplay.
-+ SUSPICION: The cracked voice at "parents" and the advisor's gift hides a bigger backstory for Pace.
-+ FEAR: The house has been scrubbed of Randi, and the shut bedroom door hides the bench. Vee will find it in the worst way.
-+ WAITING: The measuring session, in good light, with what she wears under it.
-~ S10.3 CONFIRMED: He's making the russet dress, in burgundy.
-~ W10.5 SHIFTED: The doorway kiss started it, and the measuring is the real next step.
-~ F10.4 SHIFTED: Randi hasn't been mentioned today except as Vee's imagined audience.
-~ S8.3 DEEPENED: Pace sews and builds, and I still don't know the right-hand thing.
+~ S10.3 CONFIRMED: Pace made the dress. Burgundy silk, cut to her, measured before the induction.
+~ F3.4 DEEPENED: Vee is moved to tears by a gift while the plan hums unseen behind a shut door.
+~ W9.5 ANSWERED: Vee has now been to Pace's house, and he kept the bedroom door closed.
+~ S8.3 DEEPENED: His parents are a closed door, and the right-hand rule might connect to that hurt.
++ WAITING: The measuring, in good light, down to what she'd wear under it, and whether the bedroom door finally opens.
++ SUSPICION: The shut bedroom door and the bench behind it. Pace is holding Vee off from it, deliberately or because it's Randi's.
++ LOVE: The cloth gloves for a hand that can't exist, and "say it more than once so the noise can't kill it."
++ SUSPICION: Pace's advisor and the misty patent speech hide a wound tied to Daphne or his parents.
