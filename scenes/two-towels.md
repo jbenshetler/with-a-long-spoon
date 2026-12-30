@@ -58,7 +58,7 @@ He chuckled, and didn't explain it down to her size, and she was glad of that �
 
 She nodded at the shelf. "And those?"
 
-"It's a glove for a hand that can't exist." He took one down and put it in her hand. "What I work on doesn't fit in three dimensions. Cloth lets me hold the part of it that does."
+"It's a glove for a hand that can't exist." He took one down and put it in her hand. "I can't picture what I work on. Nobody can; it doesn't fit in three dimensions. Cloth lets me hold the part of it that does."
 
 She turned it over, the finger going back into itself, and set it back where it had been.
 
@@ -102,7 +102,11 @@ Something crossed him at *parents* — a small closing, there and gone, a door e
 
 "You have a *patent*?" She turned to face him.
 
-He laughed, a little sheepish. "I'm not rich. One-bedroom fixer-upper at the end of a gravel road — no. It just pays better than a stipend."
+He laughed, a little sheepish. "I'm not rich. One-bedroom fixer-upper at the end of a gravel road — no. It just pays better than a stipend." His hand had found the top of the sideboard, flat on the oak. "It isn't really mine. It was my advisor's idea, in college. I just worked on it." His voice did something on the last of it, and he stopped and let it. "He split it with me anyway. He didn't have to." He looked off down the den toward the windows, as if something out there needed checking. "Really generous."
+
+It came out rough. His eyes had gone bright, and he didn't do anything about it.
+
+She didn't know what she'd walked into. A patent, a professor, a split — none of it was the kind of thing a man got misty over, and he had, in his own den, with his hand on wood he'd made. She wanted to put her hand over his. She didn't, quite. She found him a question instead, the easiest one she had, a way back into the room.
 
 "What's it do?"
 
