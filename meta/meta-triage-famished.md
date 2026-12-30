@@ -272,3 +272,12 @@ Plan: Vee's want rendered by arc stage — body-before-mind order kept; remedy o
 ## Structural C9 — 2026-11-29
 
 - **Left standing:** `:3` "Three days away" (his text Wednesday morning, dinner Friday). Opus counted two; Vee counts the days she has to live through, Wednesday, Thursday and Friday (author ruling).
+
+## Description check — the dressing paragraph `:11` (author 2026-12-29)
+
+Reader evidence (capture, ch17): DeepSeek hetero-man ("the getting-dressed montage ran a beat past what I needed"), romantasy ("the second outfit deliberation of the book, at a length I'd sat through once already"), rom-grad-bicurious (the mirror quip); Sonnet rom-grad-bicurious and poly-romance ("the long shopping-and-dressing run-up"). Every lane 9–10; every flag recovers. Test 6: the bed piled with tried clothes re-ran {{What to Wear}}'s try-on. The author re-read and felt the drag.
+
+- **Tightened 221 → 172 words (22%).** Cut: the bed of tried-and-discarded clothes ("…and didn't" carries it), the pumps' "barely considered" and "for tonight", the borrow's "off a girl" (now "borrowed from down the hall"; still a dorm loan, not Randi), the two want/try sentences merged, "what had never let her down", the blouse's buttons, "kidding herself", "since that morning".
+- **Kept as designed:** the footwear staircase (pumps → borrowed kitten heels → ballet flats, `meta-condensed-famished.md:28`, `:109`); "said out loud the thing she was trying not to" (10 praise files); the short-story quip, still marked "A nervous thing to say to an empty room" (left standing above); "zipped at the hip" (Pace unzips it there); the green already decided; "the frosted plum gone dark and hidden inside them" (restored after the praise check: two DeepSeek readers quote it).
+- "So:" as a beat was proposed and declined as too stylized for Vee.
+- **The mall `:7`: one lap fewer (author 2026-12-29).** Cut "and it had the weight good things have" (the one generic item; no reviewer mention). The rest stands as designed: the green "calls to her" (her interior color, `meta-condensed-famished.md:22`; three verbatim praise quotes), the matching-bra thrift excuse (`:23`), the plum chosen "without thinking too hard about why" (Fed's setup).
