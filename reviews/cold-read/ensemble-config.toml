@@ -127,6 +127,8 @@ available = ["gemini-3.8-flash", "gemini-4-argon", "muse-wonder", "claude-opus-5
 # (default or extra) also needs `--paid-ok`, the author's authorization for that run.
 # Era 2 (author 2026-12-19): rom-grad-bicurious, the reader the series was written for;
 # era-1 romance-graduate gates stay under their own name.
+# Only the default lanes (and gemini-helium:sapphic-reader) keep gates on disk; the rest were
+# removed 2026-12-30 (author), in git at 1fa332f1. See capture-panel/SPEC.md.
 default_persona = "rom-grad-bicurious"
 # THE DEFAULT LANES since 2026-12-22 (author ruling): explicit pairs, which supersede
 # "every [capture].models reader as default_persona". Bicurious: two free lanes plus a
@@ -187,7 +189,7 @@ fact_auditor = "claude-opus-5-5"
 # gpt-6-astra was a one-day trial replaced by gpt-6-sol; gpt-6-sol was itself
 # retired 2026-09-26 and its gates erased.
 retired = [
-  "gpt-5.6-sol",  # 2026-12-28 (author): Codex refuses it on the ChatGPT account; gates stay on disk
+  "gpt-5.6-sol",  # 2026-12-28 (author): Codex refuses it on the ChatGPT account; gates removed 2026-12-30, in git at 1fa332f1
   # Retired 2026-10-25 (author ruling): not different enough from
   # claude-opus-5-5. Gates stay on disk until the author rules on them.
   "claude-opus-4-8",

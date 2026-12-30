@@ -1620,3 +1620,21 @@ A reader holding a book always knows where she is in it (an e-reader's percentag
 - **vol-ask v2 (author 2026-12-28).** The v1 question ("which stretch carried and which sagged") presumed a sag, so every reader named one, and the notes mixed chapter, passage and pattern complaints. v2 makes "none" a full answer; asks, for each stretch that lost her, whether her own reaction at the time registered it (`then`) or only the look back (`hindsight`); sorts it by kind (`chapter`, `pattern`, `passage`) and severity (`skim`, `pause`, `quit`); and asks for shapes that repeated *and built*. Two parseable lines precede the scores: `SAG: <chapters> | <kind> | <severity> | <then/hindsight> | <what>` (one per stretch, or `SAG: none`) and `BUILT: <chapters> | <what>` (or `BUILT: none`). The header carries `vol-ask-v2`; files without it are v1 and not comparable on sag counts. Why: the volume note is the instrument for structural loops (a shape each instance of which scores well alone), and a loop claim needs cross-vendor convergence on a *pattern*, which v1 could not separate from prompt pressure.
 - **Gate fields split (author 2026-12-29; `core-chapter-v3.md`).** ALMOST-STOPPED now means only the moment the reader nearly left for good; it had been carrying exit moments, stretches that ran long (Sonnet's "none. X ran long") and peak lines (MiniMax, DeepSeek's "not a stop"). Three fields follow it: `DRAG` (a stretch that ran long or was skimmed, or none), `AGAIN` (a return to something an earlier chapter gave, named with its chapter, built or wore, or none: short-range loop detection) and `PEAK` (the line that hit hardest). `capture_gate.parse_fields` knows the labels. The prompt-sha changes, so ALMOST-STOPPED base rates (`:704`) do not carry across to gates read under it; first trial on Fed (ch18) against its existing gates, same prose.
 - **Era tag.** A gate read with progress carries `progress-v1` in its header. The line is in the user prompt, so the system prompt-sha does not change; `capture_delta.py` folds the tag into the prompt identity, so a progress read is never counted as a test-retest pair with a pre-progress read. The first progress re-read of a chapter therefore mixes the edit with the prompt change: say so in the read-out.
+
+
+## Inactive lanes removed from the tree (author ruling 2026-12-30)
+
+Lanes off the default roster went out of date and still fed `rg`, `na.py --category
+capture-panel`, `praise_check`, `friction_check`, `capture_stats` and `chronology.html`.
+Only the `[capture].default_lanes` stay on disk, plus one exception:
+`gemini-helium:sapphic-reader`, which is named for volume closes and Randi–Vee chapters and
+needs its own history.
+
+Removed, last in git at `1fa332f1`: every lane of `gpt-5.6-sol` (with its
+`queer-sensitivity--volume.md`), `gpt-6.2-sol`, `gemini-3.8-flash`, `gemini-4-argon` and
+`muse-ember-1.1`; and the extra personas of current readers: sonnet fsog-refugee and
+poly-romance; deepseek fsog-refugee, hetero-man, poly-romance, rom-grad-bicurious,
+rom-grad-straight, romance-restless and romantasy; ergo rom-grad-bicurious; minimax
+sapphic-reader. The roster itself is unchanged: an on-demand lane can still be named, but
+restore its gates first (`git checkout 1fa332f1 -- reviews/capture-panel/<model>/dag/<persona>`)
+or it reads without its history. `split-experiments/` was not touched.
