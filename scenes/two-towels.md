@@ -44,7 +44,7 @@ By the door a coat closet stood open, and while he hung her jacket she looked at
 
 The kitchen was small, and out of old habit she braced for one of the two things a kitchen ever got to be — the granite kind nobody cooked in, or the one-fork-and-a-jar-of-sauce kind. It was neither. A white counter with the shine worn off, wiped down; a kettle; a few good knives standing in a block, not a set, only the ones a cook keeps reaching for; a couple of heavy pans; a KitchenAid on the counter, white and old, a corner of the paint chipped, worn to the shine of a thing used every day.
 
-Down a hall to the left: a bathroom, plain, clean, two towels on the rod. And then a room he called the office, and the office was the opposite of the rest of the house — the one room that had thrown over order entirely. A closed laptop pushed to the side of the desk, and beside it a real workstation, matte and serious, not one glowing light on it — the first expensive thing she'd seen in the whole house, and nothing like the game rigs the boys she knew lit their rooms up with. Everything else was paper. Green graph paper covered edge to edge in neat square handwriting — symbols in some language she'd never been taught, and squiggles she understood after a second were diagrams. And printer pages, typeset, drafts of articles gone dense with corrections in the same square hand — marking up somebody's argument, or his own.
+Down a hall to the left: a bathroom, plain, clean, two towels on the rod. And then a room he called the office, and the office was the opposite of the rest of the house — the one room that had thrown over order entirely. A closed laptop pushed to the side of the desk, and beside it a real workstation, matte and serious, not one glowing light on it — the first expensive thing she'd seen in the whole house, and nothing like the game rigs the boys she knew lit their rooms up with. Everything else was paper. Green graph paper covered edge to edge in neat square handwriting — symbols in some language she'd never been taught, and squiggles she understood after a second were diagrams. On the shelf over the desk sat three lumpy things sewn out of plain cloth, like gloves knitted from the wrong instructions — a thumb coming out of a palm, a finger that went back into itself.
 
 "Can I look?"
 
@@ -55,6 +55,12 @@ She picked up a page. A few English words. A few things she knew from her own cl
 "I didn't realize you knew Sanskrit," she said.
 
 He chuckled, and didn't explain it down to her size, and she was glad of that — glad he stayed exactly as far past her as he was.
+
+She nodded at the shelf. "And those?"
+
+"It's a glove for a hand that can't exist." He took one down and put it in her hand. "What I work on doesn't fit in three dimensions. Cloth lets me hold the part of it that does."
+
+She turned it over, the finger going back into itself, and set it back where it had been.
 
 At the end of the hall a door was shut, the only closed door in the house. She stopped in front of it.
 
@@ -128,7 +134,7 @@ She'd hung the idea back up beside the good-enough black dress she'd worn to eve
 
 It took her a moment. It took her longer than it should have, because the pieces were all there and her mind kept refusing the shape they made. The good shirt. The shirt he'd given her that she'd worn into the ground, the one with the seams that lay flat and the collar that sat right and *no tag in it* — she'd checked once, turned it inside out looking for the brand, found nothing, filed it under some category that made no sense and stopped thinking about it.
 
-Counterfeit. Sample. Off-brand. She'd never landed on the answer because the answer was absurd, and the absurd answer was standing in front of her with his hands in his pockets.
+Counterfeit. Sample. Off-brand. She'd never landed on the answer because the answer was absurd, and the absurd answer was standing in front of her with his hands in his pockets. The cloth glove in her hand in his office, the seams set where no hand would want them; and the seams in the shirt, lying flat.
 
 "You made the shirt," she said.
 

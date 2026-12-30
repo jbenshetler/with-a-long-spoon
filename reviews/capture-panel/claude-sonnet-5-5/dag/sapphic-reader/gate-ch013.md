@@ -1,16 +1,14 @@
-*capture-dag-v3-grounded · gate ch013 · claude-sonnet-5-5 · sapphic-reader · prompt-sha efc776a68c61 · prose-sha 78bcca23211a · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch011..ch012 · history ch001..ch012 · ledger as of ch010 5e7e07f54dbb · layout chat · progress-v1 · 2026-12-28*
+*capture-dag-v3-grounded · gate ch013 · claude-sonnet-5-5 · sapphic-reader · prompt-sha e106d7d928dc · prose-sha 4278376eeafe · dated · memory grounded: facts ck-ch010@consensus (audited, 4 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch011..ch012 · history ch001..ch012 · ledger as of ch010 445737298e34 · layout chat · progress-v1 · 2026-12-29*
 
-REACTION
+The best thing here is on the drive out. Vee rehearses the story for Randi before anything has happened. She pictures the dark brows going up, the slow smile, the chin on the hand, and she plans to let each line out slowly so that face stays turned on her. Nobody in this chapter says it, but the opening shows her wanting Randi's attention while she drives to the man. I'm hungry for any scene where Vee doesn't know she's yearning in two directions.
 
-Oh, the house. I've been waiting thirteen chapters to see inside it, and it's a gorgeous, slightly eerie reveal. Vee sees the blunt facts of him, and I see the rest. The heat she thought was "a small mystery" is his deliberate warmth, the same even heat from chapter 1. The bench is behind that closed bedroom door, and she leaned toward it and he just said "my bedroom." Reader's knife: she's in the house Randi has been locking the deadbolt on, and nothing in it tells her. I loved how she narrates the closet of single-purpose shoes. "One right pair for each thing."
+The kiss on the stoop is good. She takes it, and then HE stops it. She notes that no boy has ever been the one to stop, and she "started paying attention." Then the shut bedroom door. She's wearing the satin, she leans toward the handle, and he says "my bedroom" like he said "kitchen." Her face doesn't move and something in her drops. I felt that, and I also know what's behind that door. It's the bench under the table top, and probably Randi's cashmere and her own mark all over the room. The chapter title is "Two Towels," and the towels sit on the rod in a bathroom Randi has used for weeks. The house is full of her and Vee can't see any of it. That's the dramatic irony I came for, and it's delicious and a bit sick. I also clocked that the heat is turned up and the kitchen is spotless, and now Vee has noticed neither is an accident.
 
-Then the opening is a gut punch in the good way. She daydreams telling it to Randi, building the face for the line. Vee is already wanting to perform for Randi's chin-on-hand attention. That's the best sapphic beat in the chapter, and it's tiny. She wants that face turned on her as long as it'll stay. Hold that.
+Pace is a lot, in a way that works. The patent, the furniture joints, the cloth glove for a hand that can't exist, the shoes squared in the closet. The error-correcting codes speech is lovely, and it's also the book being cute about redundancy and signal in noise. I'll allow it. But the "closing door" at the word *parents* is the first crack in him I've seen, and I'm filing it. The tour ran a touch long and a touch catalogue-y. I skimmed the garage.
 
-The kiss on the stoop is hot, and him being the one to stop it is a nice jolt for her. Her dropped stomach at the shut door is the chapter's best sex-as-character moment. She wore the satin for a door that wasn't opened. I like that he doesn't push. I'm also wary: is it care, or the plan not yet ready? There's a bedroom with a bench. He's keeping her out of it, for now.
+The dress is the knife. He matched the color to HER, not to the magazine shade she described. It's tender and overwhelming, and I teared up at "he hadn't matched the dress she'd described. He'd matched her." The shirt with no tag was already making me uneasy, and the reveal is lovely. But "I'd measure you first, down to what you'd wear under it, in good light" is the real erotic ask, and her yes is as good as the exception kiss. Is it gift or leash? So far it's a gift she's glad to say yes to. But he keeps her secrets and gives her this, and I still hold that he's drifting to her side while Randi's in his bed.
 
-The dress. I called it, and it isn't a leash exactly, it's worse and better: he matched her, not the picture. The "no tag in it" shirt payoff is great. Her eyes going hot, "no one had ever—" is real tenderness. But I'm a suspicious reader. "To do it right I'd measure you first, down to what you'd wear under it, in good light." That's a man who gets to see her nearly naked, and she says yes warm and immediate. Consent is clean, and she's the one who wants it. Still, I felt the plan humming under the generosity. And how convenient that a man with a patent and a woodshop and a cook's knives is also a perfect catch. He's almost too good, and the parents flinch hints at the thing behind the door.
-
-Gripes: the tour is long, with a lot of object inventory, and Randi's absent again. But the ending hooks me hard.
+Still no Randi on the page, and I notice it, but her shape is all over the chapter.
 
 GATE 13 — Two Towels
 DECISION: CONTINUE
@@ -18,15 +16,17 @@ CAPTURE: 8
 NEXT: 9
 HEAT: 2
 ROMANCE: 3
-ALMOST-STOPPED: none. The long object-by-object house tour dragged a little.
-WHY: The stoop kiss and the dress offer are tender and charged, and Vee's rehearsed telling-Randi daydream is the sharpest sapphic note yet. I want the measuring scene, and I'm afraid of what's behind the closed door.
+ALMOST-STOPPED: none
+DRAG: The garage and shoe-closet inventory, and the long kitchen description.
+AGAIN: The "May I choose" shape of Pace asking and waiting (ch8); it builds, because now the ask is bigger and the measuring is intimate.
+PEAK: "He hadn't matched the dress she'd described. He'd matched *her*."
+WHY: The house is a trap built of tenderness, and I can see Randi's fingerprints she can't. The measuring is the sexiest promise yet, and I want the fitting.
 
 LEDGER
-+ LOVE: Vee rehearsing the story for Randi's face, wanting that chin-on-hand attention.
-+ LOVE: The tagless shirt payoff and the burgundy silk matched to her, not the picture.
-+ SUSPICION: The closed bedroom door hides the bench, and Pace is deliberately keeping Vee out until it suits the plan.
-+ SUSPICION: The "parents" flinch means Pace has a wound the book hasn't opened.
-+ WAITING: The measuring scene, down to what she wears under it.
-~ S10.4 CONFIRMED: Pace is making the russet dress himself, in burgundy silk.
-~ W10.6 ANSWERED: Pace kept the truck scene from Randi, and now Vee's own dress is the next secret.
-~ F10.3 DEEPENED: A dress fitting is another scene Randi will want recounted.
+~ S10.4 RESOLVED: He's making the dress. It reads as a gift she said yes to, though the measuring is a hold on her.
++ LOVE: "He'd matched *her*." The burgundy and the held-up corner of cloth.
++ SUSPICION: The shut bedroom door is hiding the bench and Randi's traces. Pace chose not to open it.
++ SUSPICION: His closing at "parents" means a wound or secret behind the patent and the house.
++ FEAR: The fitting will be intimate enough that Vee's bond with Pace deepens past what Randi can bear, and Randi will hear every inch.
++ WAITING: The measuring session, and whether Vee ever gets into that bedroom.
+~ F9.3 DEEPENED: Vee rehearses everything for Randi's face while driving to Pace, so the pull away from Cassie keeps growing.
