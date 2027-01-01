@@ -6,7 +6,7 @@
 
 1. **The jacket.** The Volume 4 copy in `meta-blurb.md` and `volume-packets.toml` covers only the first half of the merged volume; rewrite as *A Hot Meal* (`/wals-jacket-tournament`). The cover needs checking too.
 
-2. **The summer calendar (author direction, 2026-12-27; dates not set).** The blindfolded threesome no longer has to be in August. Move it earlier, make August the time Vee is away, and start the reconciliations in late August. Mallory comes back early to help with bid week. This shortens the time Pace knows. Touches: the partner shopping, {{Served}}, {{The Peaches}} (peach season), {{Excavations}}, both dig sites' end dates, {{The Cassie Scene — Thesis Delivery}} and {{Choices}} (now Sep 5 and 7), and the idea of the threesome on Vee's August birthday.
+2. **The summer calendar (author direction, 2026-12-27; dates not set).** The blindfolded threesome no longer has to be in August. Move it earlier, make August the time Vee is away, and start the reconciliations in late August. Mallory comes back early to help with bid week. This shortens the time Pace knows. Touches: the partner shopping, {{Served}}, {{The Peaches}} (peach season), {{Excavations}}, both dig sites' end dates, {{The Cassie Scene — Thesis Delivery}} and {{Choices}} (now Sep 5 and 7), and the idea of the threesome on Vee's August birthday. **Proposed (2027-01-01, not approved):** the shopping in early June, *"You choose"* mid-June, {{Served}} and {{Excavations}} late June, the blindfold and the fight on Sat Jul 3 as the dig ends, Vee in Ohio until late August.
 3. **{{Massage Table}}: move or cut (author open to either, 2026-12-27).** It holds the scar story, which the resignation needs, and introduces restraint.
 
 ## Parked for drafting

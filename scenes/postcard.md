@@ -352,7 +352,15 @@ It was a funny thing. It was smaller than she'd thought. It was just a picture. 
 
 *There* she was. She'd got up. She was standing at the end of the pool chair with the water coming off her elbows, wringing out her hair in both hands. She let go of it. She looked around for somebody, and saw who it was, and started to walk.
 
-A truck door slammed. It was nine o'clock. Vee hadn't written a thing.
+A truck door slammed. It was nine o'clock. Vee grabbed the phone off the nightstand and did it all at once, without looking at the top half of the screen.
+
+*RANDI*
+
+*you are so BAD*
+
+*you look amazing. you could have anyone you want. I hope you find him*
+
+There. That was nice. It was just what you'd say.
 
 He came in with the cold all over him and a paper sack in each arm. It had been pretty thin, he said. It was March. It was mostly turnips, and a man with some honey. But somebody had a hothouse, and he had got the last box. He wouldn't let her get up. She heard the good knife going on the board, and then he came down the hall with a plate. There was an apple on it, cut so fine that you could see the blue of the china through it, and he'd laid strawberries all around that, sliced, one leaning on the next, in a ring, like something in a church window.
 
@@ -374,11 +382,15 @@ He did take off his boots. It took a while, because she wouldn't let go of him, 
 
 Then he had his shower.
 
-She could hear it through the wall. She lay in the wreckage with her knees up, sticky, pleased with everything. It did cross her mind that Randi might have written again.
+She could hear it through the wall. She lay in the wreckage with her knees up, sticky, pleased with everything. It did cross her mind that Randi might have written back.
 
-She hadn't.
+She had.
 
-Vee put the phone down. She'd only wanted to know. She listened to the water. It ran, and it ran down, and it was in the room. There were wet footprints coming across his floor from the door to the bed, small ones. Randi stood there dripping on the rug with the flower over her ear. She was looking at the plate. *Oh, he's good,* said Randi. She picked up a slice of strawberry, and tipped her head back, and that red mouth opened.
+*what makes you think I haven't* 💋
+
+Oh, thought Vee. She looked at the little red print of a mouth. Well, good. So there was somebody. He'd have a tan. That was wonderful; she waited a moment to feel how wonderful it was.
+
+She put the phone down. She listened to the water. It ran, and it ran down, and it was in the room. There were wet footprints coming across his floor from the door to the bed, small ones. Randi stood there dripping on the rug with the flower over her ear. She was looking at the plate. *Oh, he's good,* said Randi. She picked up a slice of strawberry, and tipped her head back, and that red mouth opened.
 
 The water stopped. The pipe knocked once in the wall.
 
@@ -410,9 +422,15 @@ She turned around inside the coat. She'd only meant to kiss him. There was a tre
 
 "May I?" said Pace, after a while.
 
-They were a long time getting up that hill. She had bark in her hair, and mud to the knees, and only one of her socks. They'd come out by the woodpile when it hit her, and she stopped where she was and laughed out loud. He'd *asked*. She had said that he would. *Ask and then ravish.* It had been September, in that awful smoothie place, and it had all come true, the tree and everything. She couldn't wait to tell her. Randi was going to scream.
+They were a long time getting up that hill. She had bark in her hair, and mud to the knees, and only one of her socks. They'd come out by the woodpile when it hit her, and she stopped where she was and laughed out loud. He'd *asked*. She had said that he would. *Ask and then ravish.* It had been September, in that awful smoothie place, and it had all come true, the tree and everything. She had to tell her. She had the phone out of his second-best coat before she'd even stopped laughing, and she did it with her thumbs all mud.
 
-And there she was. Vee had gone more than an hour without one single thought of her. She hadn't even noticed. She'd been so happy, and now she'd gone and noticed.
+*he ASKED*
+
+*Randi. ask and then RAVISH. there was a TREE*
+
+*this is the best week of my life. wish you were here*
+
+She'd sent it before it came to her that she had just gone more than an hour without one single thought of Randi. She hadn't even noticed. She'd been so happy, and now she'd gone and noticed.
 
 ---
 
@@ -430,7 +448,7 @@ The spoon stopped. "You showed her the video."
 
 He put down the dish. He looked at her, and she looked straight back at him, with her chin up, and then his whole face went, and he laughed until he had to sit. "No," said Pace, wiping his eyes. "I suppose she doesn't."
 
-She'd owned right up to it. She felt very honest. She was reaching for her glass when it moved, there, just beyond the candle, red, and wet, and in no hurry. *Wish you were here.*
+She'd owned right up to it. She felt very honest. She was reaching for her glass when it moved, there, just beyond the candle, red, and wet, and in no hurry. *Wish you were here.* She had said that herself, that afternoon, by the woodpile. She'd only just heard it.
 
 "What?" said Pace.
 
@@ -600,7 +618,7 @@ He meant it. He would leave it right there, if she wanted him to. He'd go back t
 
 "That's not entirely true," said Vee.
 
-She had to climb over him for the phone. It was on the chest of drawers, and the floor was freezing. She got back in, and sat up, and held it in both hands until it came on. It was still open to that. She hadn't looked at it since yesterday morning. There she was, with her lipstick on. It wasn't even who it had been. It hadn't been anything like that. But it was all she had to show him.
+She had to climb over him for the phone. It was on the chest of drawers, and the floor was freezing. She got back in, and sat up, and held it in both hands until it came on. She had to go up past the tree to find it. She hadn't looked at it since yesterday morning. There she was, with her lipstick on. It wasn't even who it had been. It hadn't been anything like that. But it was all she had to show him.
 
 "It was this," she said, and turned it around.
 
@@ -662,7 +680,7 @@ She didn't ask him who.
 
 "Vee. I think that you could—"
 
-"I *can't*, she isn't like that. You don't know her. She'd be so nice about it." It was the worst thing she could think of. She wiped her nose on the back of her wrist. "She likes *men*. She's always had about a hundred of them. And I know what she wants, too, because I've been hearing about it all year. She tells me. She just wants somebody who makes her laugh. That's all it is, she isn't even picky, she had this poor soccer player, and he was gorgeous, and he couldn't make her laugh. She wants somebody who'll look at her and see who she really *is*. And they never do! They're all such idiots. And I gave her that lipstick, Pace. That's mine, that I got her. She said she was going to save it for the right person. And look at her. She's got it *on*."
+"I *can't*, she isn't like that. You don't know her. She'd be so nice about it." It was the worst thing she could think of. She wiped her nose on the back of her wrist. "She likes *men*. She's always had about a hundred of them. And I know what she wants, too, because I've been hearing about it all year. She tells me. She just wants somebody who makes her laugh. That's all it is, she isn't even picky, she had this poor soccer player, and he was gorgeous, and he couldn't make her laugh. She wants somebody who'll look at her and see who she really *is*. And they never do! They're all such idiots. And I gave her that lipstick, Pace. That's mine, that I got her. She said she was going to save it for the right person. And look at her. She's got it *on*. And I told her I hoped she'd find him, and do you know what she said? She said, what makes you think I haven't."
 
 He was looking.
 
@@ -752,9 +770,11 @@ The gray under the blind had got a little wider.
 
 She put her arm out, and felt around in the covers until she had the phone.
 
-She turned it down as low as it would go. She didn't look at the picture. She went right past it, with her eyes half shut, to the box at the bottom. It had been two days. They'd never gone two days. Randi must think that she'd fallen down a well. *you were supposed to save that*, she put. She looked at it. It wasn't funny, and it wasn't what she meant, and she didn't know what she meant. She took it out.
+She turned it down as low as it would go. She didn't look at the picture. She went right past it, with her eyes half shut, to the box at the bottom. The little line stood there blinking. She'd been so funny all week. She couldn't think of one more funny thing.
 
-The box was empty. The little line stood there blinking.
+*thinking of you all the time*, she put.
+
+She looked at it. It was only what Randi had said, with a bit on the end. You could put it on a card to your aunt. It was perfectly true, and she pressed the arrow, and it went.
 
 Then, on the other side, the dots came up.
 
@@ -764,7 +784,7 @@ There were three of them, gray, going up and down, one after the other. It was n
 
 They stopped.
 
-She waited. There was only the picture, up above, and the empty box. And they came up again. They went for a long time. It must be a whole paragraph. It would be about him. He'd be some guy with a boat. Vee got all ready to be glad.
+She waited. There was only what she'd said, sitting there all by itself. And they came up again. They went for a long time. It must be a whole paragraph. It would be about him. He'd be some guy with a boat. Vee got all ready to be glad.
 
 They stopped, and nothing came.
 

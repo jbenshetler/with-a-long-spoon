@@ -6,6 +6,9 @@ The slow thread of Vee crossing one rule she drew early: that she will not taste
 
 This note owns the whole arc, including the {{First Taste}} crossing. The threesome's first-taste-of-*another-woman* is a separate gate and lives in `meta-note-threesome-reveal.md`.
 
+
+> **Reordered (author 2027-01-01).** The words come first: **Whiskey and Wine** (Mar 13–14). Then Randi drinks the whiskey ({{Whiskey with Randi}}, Mar 16). Then the **first taste** is {{Don't Wipe}} (Mar 20): *"Kiss me. Don't wipe."* Entirely Vee's idea, off his lips. It supersedes the First Taste mechanics below (the chemise, the withheld climax as inducement). {{Vee on the Bench}} keeps her pride in her taste, not the first of it.
+
 -----
 
 ## Tone (the governing rule)
