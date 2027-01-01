@@ -6,7 +6,7 @@
 
 It was the best week of her life, and she knew it while it was going on, which hardly ever happens.
 
-The duffel had been empty since Friday. There was a drawer, and the drawer took everything she'd brought and had room left over. She got up when he got up. She read on the couch with her feet under his leg while he worked with a board on his knee and a pencil behind his ear, and the furnace came on and went off, and every so often he reached down without looking and held on to her ankle. She learned where he kept the good knife. There was no class, and no Cassie, and no radiator, and nobody was going to need the room. When it got dark they noticed it together. They had stopped counting on Saturday.
+The duffel had been empty since Friday. There was a drawer, and the drawer took everything she'd brought and had room left over. She got up when he got up. She read on the couch with her feet under his leg while he worked with a board on his knee and a pencil behind his ear, and the furnace came on and went off, and every so often he reached down without looking and held on to her ankle. She learned where he kept the good knife. There was no class, and no Cassie, and no radiator, and nobody was going to need the room. When it got dark they noticed it together. She had stopped counting on Saturday.
 
 "What's a sport?" said Pace, on Tuesday, over the eggs.
 
