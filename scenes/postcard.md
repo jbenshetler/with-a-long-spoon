@@ -432,6 +432,22 @@ They were a long time getting up that hill. She had bark in her hair, and mud to
 
 She'd sent it before it came to her that she had just gone more than an hour without one single thought of Randi. She hadn't even noticed. She'd been so happy, and now she'd gone and noticed.
 
+The phone went off in her hand before they'd got to the steps.
+
+*did you get BARK anywhere. vee. check EVERYWHERE*
+
+Vee thought about it.
+
+*not telling you WHERE*, she wrote.
+
+It took no time at all.
+
+*save me a TREE*
+
+"You're very red," said Pace, holding the door.
+
+"It's the hill," said Vee.
+
 ---
 
 He made a chicken. It had to have forty minutes. They used up twenty of them against the pantry door, and then he put the radio on, and they danced, in their socks, around the table and out into the hall and back again. He kept one eye on the stove. Every time they came around that side he'd lean out and look, without losing the step, and she started leaning with him, and it turned into part of the dance. They opened the wine. He burned the beans, and he was so shocked that she had to hold on to the counter. She told him about the girl on her team who'd lost her suit in front of the whole state of Ohio and finished the routine. He told her about the time he had locked himself out of his own house in a towel. They got candle wax on the table. She couldn't remember ever having laughed so much with her mouth full.
