@@ -62,7 +62,13 @@ lettered options in prose, answered in their reply. (Author ruling 2026-07-28.)
 
 When the author says **walk** ("walk me through these"), present one item, stop, and
 wait for their feedback before the next. Never the whole list at once. (Author
-ruling 2026-12-26.)
+ruling 2026-12-26.) Once an item is settled, recording it and showing the next in the
+same message is fine. (Author, 2027-01-01.)
+
+### "Brainstorm" means feedback and improvements
+
+When the author says **brainstorm**, respond to what they have provided: give honest
+feedback and opinions on it, and suggest improvements. (Author ruling 2027-01-01.)
 
 ### The Prime Rule
 
@@ -122,7 +128,7 @@ Don't announce the process — just do it.
 
 ### Workshop Mode
 
-Triggered by: "workshop", "brainstorm", "what if", "let's explore", "thinking about", "not sure if", "hypothetically".
+Triggered by: "workshop", "what if", "let's explore", "thinking about", "not sure if", "hypothetically".
 
 In workshop mode:
 - Label every message: `[WORKSHOP]`
