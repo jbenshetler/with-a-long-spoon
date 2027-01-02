@@ -40,7 +40,7 @@ Vee stepped into a foyer hung with composites, rows of bright assembled faces in
 
 ---
 
-Then Randi was at the top of the stairs in a robe, black hair loose and slept-on, no makeup on her at all, and she took one look down at Vee — the coat done up to the throat at nine in the morning, the carefully repaired face — and read the whole thing off her like a label.
+Then Randi was at the top of the stairs in a robe, black hair loose and slept-on, no makeup on her but the gloss, and she took one look down at Vee — the coat done up to the throat at nine in the morning, the carefully repaired face — and read the whole thing off her like a label.
 
 "Oh, honey," she said. "Come up."
 

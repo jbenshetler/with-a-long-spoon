@@ -586,7 +586,7 @@ Then she got up, and went to the sink, and ran the water, and didn't do anything
 
 When Vee turned off the tap, Randi was standing in the middle of the room in the gray sweats, her face bare and scrubbed pink, her hair half out of its tie, looking at her.
 
-Vee had seen her mouth bare once, at the loft. She had never seen the rest of it. Bare, Randi's face was softer, and plainer, and stranger, and there was a scatter of freckles across her nose that Vee had never known were there. Her eyebrows were lighter than they looked when they were done. Her lashes, without anything on them, were pale at the tips.
+Vee had seen her mouth bare once, at the loft. She had seen the rest of it once, too, in the fall, from a desk chair, and had been careful not to look too long. There was nobody here to be careful for. She looked, and then she ought to have been finished, and she wasn't; she wanted to go on. Bare, Randi's face was softer, and plainer, and stranger, and it drew her. The freckles went right across her nose and out onto her cheeks, farther than she'd thought. Her eyebrows were lighter than they looked when they were done. Her lashes, without anything on them, were pale at the tips.
 
 "What?" Randi said.
 
@@ -682,6 +682,6 @@ Then, slowly, so slowly the pillow hardly sounded, she turned her head.
 
 Randi was asleep with her face a hand's width away, turned toward her on the pillow. Her mouth was a little open. Her hair was everywhere, dark across the pillow, across her own cheek, a strand of it caught at the corner of her mouth and moving there with her breath. The freckles were still across her nose; they hadn't been a trick of the lamp. Eleven of them. Vee counted. A small crease on her cheek from the seam of the pillowcase. A last gray smudge of mascara, missed, at the outer corner of her left eye. Her eyelids, thin, with the faint blue of the veins in them, and moving, a little, under, as if she were watching something. Her lips without anything on them, pale, and soft, and uneven at one corner, the left corner, a small dip there where the line didn't quite match the other side.
 
-Vee had never seen it. Any of it. She had looked at this face for six months across tables and down the rows of lecture halls and under streetlamps, and she had never once seen it.
+Vee had never seen it like this. She had looked at this face for six months across tables and down the rows of lecture halls and under streetlamps, and she had never once seen it.
 
 She lay with Randi's arm over her and the gray coming up in the window and Cassie breathing below, and looked at it.
