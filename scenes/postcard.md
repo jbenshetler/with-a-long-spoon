@@ -296,7 +296,7 @@ She shut her eyes. It didn't go away. It got better. It was all there, the blue 
 
 It was her real voice, the low one, the one that took its time. She said it as if Vee had walked in on her. She put up a hand and wiped the water off her eyes, and had a look.
 
-She took her time. She started at Vee's face and came down, and she didn't hurry about one inch of it, and Vee could feel exactly where she'd got to. It was like standing in front of a fire. She stood up straight for it. This was Randi. *Randi.* She'd have stood there all night. She would have turned around, if she'd been asked.
+She took her time. She started at Vee's face and came down, and she didn't hurry about one inch of it, and Vee could feel exactly where she'd got to. It was like standing in front of a fire. Vee stood up straight for it. This was Randi. *Randi.* She'd have stood there all night. She would have turned around, if she'd been asked.
 
 *Gorgeous,* said Randi, just as she always said it, and smiled, with that red mouth. *And you like it.*
 
@@ -314,7 +314,7 @@ She set her feet farther apart on his mat.
 
 Randi came up. She came up out of the dark between Vee's knees with her face streaming, and that flower in her hair, and not one thing had run. She was laughing. She looked so happy. She'd got her breath, and she looked up the whole length of Vee and found her face, and kept hold of it, and put her mouth back where it had been.
 
-Vee got her teeth shut on it. She had one hand flat on the counter, and the edge of it was cutting into her, and her knees went, and she held on, and held on, and it came up through her in long hard pulls with no noise at all but her breath whistling in her nose. She was looking right at her. She went on looking at her until it was over.
+Vee got her teeth shut on it. She had one hand flat on the counter, and the edge of it was cutting into her, and her knees went, and she held on, and held on, and it came up through her in long hard pulls with no noise at all but her breath whistling in her nose. She was looking right at Randi. She went on looking at her until it was over.
 
 And it was over. It went out of her all at once, like water out of a sink.
 
@@ -480,7 +480,7 @@ And then he turned the lamp out, and lay on his back beside her, and found her h
 
 It was quiet.
 
-The phone was on the other side of the room, on top of the chest of drawers. She'd put it there on purpose. It didn't make any difference. The mattress went down a little on her side. She didn't have any reason this time. She hadn't even been thinking about anything. She lay with her hand in Pace's hand and looked at the dark, and somebody leaned down over her, dripping, and waited to see what she would do. Vee could feel her breath on her mouth.
+The phone was on the other side of the room, on top of the chest of drawers. She'd put it there on purpose. It didn't make any difference. The mattress went down a little on her side. She didn't have any reason this time. She hadn't even been thinking about anything. She lay with her hand in Pace's hand and looked at the dark, and somebody leaned down over her, dripping, and waited to see what she would do. Vee could feel the breath on her mouth.
 
 Pace's thumb slowed down. It stopped, and then it remembered, and went on.
 
@@ -498,11 +498,11 @@ She got down on the couch and pulled the blanket over her head. She'd taken it o
 
 Vee lay still. She breathed in again, slowly, to see. It was there. Then she wasn't sure. Then it was there. She had to be making it up. She'd even got the wet hair. She was getting awfully good at this.
 
-And then Randi was right there. She was kneeling up over her with a knee on either side, and the water was dripping off the ends of her hair, onto Vee's throat, onto her chest. The flower had started to slip. The red had gone soft at the edges, as if she'd been eating strawberries. She wasn't laughing now. She only looked at her. She wasn't going to do one thing about it. She'd come as far as she was going to come.
+And then Randi was right there. She was kneeling up over her with a knee on either side, and the water was dripping off the ends of her hair, onto Vee's throat, onto her chest. The flower had started to slip. The red had gone soft at the edges, as if she'd been eating strawberries. She wasn't laughing now. She only looked at Vee. She wasn't going to do one thing about it. She'd come as far as she was going to come.
 
-So it was Vee who sat up. Nobody made her. She put her hands around that little cold wet back and pulled her in, and she opened her mouth and took her nipple into it.
+So it was Vee who sat up. Nobody made her. She put her hands around that little cold wet back and pulled Randi in, and opened her mouth, and took her nipple into it.
 
-It was hard, and cold from the water, and then it was warm. It was such a small thing to have in your mouth. She could feel it change. She heard the noise that Randi made, and it was she who'd made her make it; she put her tongue there, and did it again, and heard it again, and there was a hand in her hair, holding her there, and she thought, *I'm doing this. It's me. I'm the one who's doing it,* and she'd hardly touched herself, she'd only just got her hand there, and it was already happening, with her face pushed into the arm of his couch and her mouth open on the cashmere.
+It was hard, and cold from the water, and then it was warm. It was such a small thing to have in your mouth. She could feel it change. She heard the noise that Randi made, and it was Vee who'd made her make it; she put her tongue there, and did it again, and heard it again, and there was a hand in her hair, holding her there, and she thought, *I'm doing this. It's me. I'm the one who's doing it,* and she'd hardly touched herself, she'd only just got her hand there, and it was already happening, with her face pushed into the arm of his couch and her mouth open on the cashmere.
 
 Afterward she lay there in a ball with her heart banging. The glass had gone white where she'd breathed on it. Her feet were like stone.
 
@@ -560,7 +560,7 @@ There wasn't any pool. She noticed that. There wasn't any water, or any flower. 
 
 She didn't have a thing on, and she didn't have her face on, either. She had the freckles, and the dent on her cheek from the pillow. Her hair was in her eyes, and she hadn't done anything about it. She didn't look like anybody. She looked like herself. She undid the button at Vee's throat, and then the next one, as if they were just something that was in the way. She did them all. She opened the shirt, and she didn't stop to look, she just got in. She got right inside it with her. She pulled the flannel around behind her, around the both of them, and lay down, and she was warm. She was warm the whole way down. She was so small, and there was so much of her, her breasts and her stomach and her cold feet, and the whole length of her fitted. And she put her mouth on Vee's, bare, that soft crooked mouth, and kissed her.
 
-She didn't draw back. She always drew back. Vee waited for it, and it didn't come. She was just kissing her. She wasn't teaching her anything, it wasn't goodbye, it wasn't for anyone across a room. It went on, and it went on, and Vee's hand was between her legs, hardly moving, it hardly had to, and she kissed her, and she kissed her, and it was so quiet, and nobody was ever going to stop—
+Randi didn't draw back. She always drew back. Vee waited for it, and it didn't come. She was just kissing her. She wasn't teaching her anything, it wasn't goodbye, it wasn't for anyone across a room. It went on, and it went on, and Vee's hand was between her own legs, hardly moving, it hardly had to, and Randi kissed her, and kissed her, and it was so quiet, and nobody was ever going to stop—
 
 Pace turned over.
 
@@ -756,11 +756,11 @@ He'd started to say something, and she kissed that, too. His arms came around he
 
 She'd kept her eyes open last week. She had hung on to his face like a railing. She could feel them wanting to close, now, and she let them.
 
-And there she was. Of course she was. She'd been waiting. She was bare-faced and warm, with her hair in her eyes, and she got in under the covers with them, as if there had always been room.
+And there was Randi. Of course there was. She'd been waiting. Randi was bare-faced and warm, with her hair in her eyes, and she got in under the covers with them, as if there had always been room.
 
 *Oh,* thought Vee.
 
-It ought to have been one or the other. It had always been one or the other; she had run back and forth between them until she was worn out. She lay quite still inside it, with her heart going like mad. Nobody was taking anybody's place. It was his mouth, she knew his mouth, she knew the scratch of his chin, and it was his big shoulders under her hands, and the good thick weight of him moving in her. And it was that soft breath on her cheek. It was all just going on at once. She was frightened, and he had hold of her. She'd never been so happy. She kissed him, and kissed him, and it went on, and nobody drew back, and nobody turned over, and this time nothing on earth was going to stop it. When it came it wasn't even like coming. It was like being let in somewhere. It opened, and it kept on opening, and she cried out right into his mouth, and he held her, and she heard him groan and felt him go, deep, a long way up inside her, with his mouth still on hers.
+It ought to have been one or the other. It had always been one or the other; she had run back and forth between them until she was worn out. Vee lay quite still inside it, with her heart going like mad. Nobody was taking anybody's place. It was his mouth, she knew his mouth, she knew the scratch of his chin, and it was his big shoulders under her hands, and the good thick weight of him moving in her. And it was that soft breath on her cheek. It was all just going on at once. She was frightened, and he had hold of her. She'd never been so happy. She kissed him, and kissed him, and it went on, and nobody drew back, and nobody turned over, and this time nothing on earth was going to stop it. When it came it wasn't even like coming. It was like being let in somewhere. It opened, and it kept on opening, and she cried out right into his mouth, and he held her, and she heard him groan and felt him go, deep, a long way up inside her, with his mouth still on hers.
 
 They stayed like that. She didn't know how long. They'd run out of air, and they kept it up anyway, a bit at a time.
 
