@@ -22,7 +22,7 @@
 | {{For You}} **D** | Mar 3–4 | Two panels. Randi POV: awake in Vee's bunk, happy, loving her, her arm going over Vee. Pace POV: she tells it as lust and nearly says the word, *"I—"*; she has never told him she loves Vee. Last image: Pace closes Vee's bathroom drawer the last inch with two fingers. Randi has taken worn scrunchies from its corner |
 | {{Claim}} **D** | Thu Mar 4 | **Stands alone.** First solo use of the key: the week is agreed, but she comes a day early, skipping Marsh, and is there before he is; she smells Randi in his bed and thinks she brought her in herself; she changes the sheets, then showers; the green sheets; the worn scrunchies in the drawer's corner a little low |
 | {{Postcard}} **D** (new draft 2026-12-27) | Mar 6–12 | The best week of her life, and she wants Randi anyway; three nights with the photo; she tells Pace it's "women" (see *Postcard and the spring*, below) |
-| {{Whiskey and Wine}} (working title) | Mar 13–14 | Morning: *"Again?"*, the sandwich, Randi's *good* 💋. **Afternoon: the froyo walk, and Pace tells Vee he loves her.** That night: *"What do you like about it?"*: her pleasure, the sounds, then whiskey and white wine |
+| {{Whiskey and Wine}} (working title) | Mar 13–14 | Morning: *"Again?"*, the sandwich, Randi's *good* 💋, which Pace sees (*"It sounds like good news"*). **Afternoon: the froyo walk, and Pace tells Vee he loves her.** That night: *"What do you like about it?"*: her pleasure, the sounds, then whiskey and white wine |
 | {{Whiskey with Randi}} (working title) | Tue Mar 16 | First meal back. Everything Randi says about the whiskey is about Vee |
 | {{The Meg Beat}} | Wed Mar 17 | Cassie, then Meg's "it's just sex, right?" |
 | {{Don't Wipe}} (working title), with {{Secret Plans — The Ask}} | Mar 20–21 | The scrunchie at a sunlit brunch; that night, *"Don't wipe"*; the next morning in bed, the princess game |
@@ -131,6 +131,26 @@
 - **Order of the day:** Randi's *good* 💋 comes in the morning, before it. That night, loved, Vee asks what he likes about being between her legs.
 - **What it does to the spring.** {{The Meg Beat}}: *love* is Pace's now, so Randi must be something else, and "just sex" sounds logical. {{The Heating Pad}}: Randi's hand on her neck feels the same as that afternoon did, which is how she knows. {{Don't Wipe}}: his love is why she isn't afraid, but Randi in the scrunchie is still what sets her off; her first taste must not read as thanks to Pace. {{In Her Place}}: he is in bed with Randi four weeks after saying it, and Randi knows; the rework has to face that.
 - **{{The Roof}} keeps its night in May,** for Vee's asking for something special, which leads to {{Vee on the Bench}}.
+
+## What keeps Vee and Randi apart, March to May (author 2027-01-02)
+
+- **The principle:** each time one barrier falls, another has just gone up. Underneath, Randi can't have Vee honestly without telling her about Pace.
+- **Approved: April 10, the two hurts ({{In Her Place}}, rework).** Randi's wound is first that Pace told Vee he loves her and hasn't told Randi; she has carried it since March 16 and said nothing to him. *"Is she better than me?"* is *do you love me, too?* Vee's words tip her over: drunk, being put to bed, she says *"Always be my friend. Don't ever change who you are."* Vee means *don't leave me*; Randi, who is hiding who she is, hears *be my friend, and nothing else*. A pass would be exactly that change, so the door is closed. Vee doesn't remember saying it. The exchange, for drafting (Pace POV):
+
+  > "You told her," said Randi.
+  >
+  > He didn't pretend not to know what. "Yes."
+  >
+  > "She had it out before I'd put my glass down. I said *good*." She wiped her nose with the back of her hand. "And today I put her to bed, and she got hold of my fingers, and she said, always be my friend. Don't ever change who you are." She tried to laugh. "So that's both of you."
+  >
+  > "Randi," said Pace. "I—"
+  >
+  > She put her hand over his mouth.
+  >
+  > "Don't," she said. "Not because I'm crying."
+
+  He tries to say it, late, and she stops him: she wants it given, not handed to her out of pity. His floundering belongs here; he has hurt her. He says it in September. *Rejected:* Vee asking Randi to stay (Randi would then know, and the tension would collapse).
+- **Working arc (proposed, not ruled line by line):** Mar 13, *love* is Pace's, so Randi must be something else · Mar 16, Randi comes ready to speak and steps back because Vee is happy · Mar 17, *"just sex"* isn't worth risking her best friend for · Mar 20, Vee likes her own taste, and disgust no longer protects her · Mar 29, she knows it is Randi, not women (she doesn't call it love), and hides it; no goodbye kiss · Apr 10, above · early May, the bench: she accepts what she wants · May 22, she asks Pace for *a* woman because she thinks she can't have the one she wants · May 23, she tells Randi *"a woman"* and Randi hears *not you*; the blindfold is the only way she can be the one.
 
 ## The September order
 

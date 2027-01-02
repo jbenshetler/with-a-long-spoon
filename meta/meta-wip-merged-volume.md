@@ -21,7 +21,7 @@
 - {{The Cassie Scene — Thesis Delivery}}: Vee believes it's over; does "Where do I sign up?" survive?
 - {{The Threesome — Agreement}}: Vee asks Pace to choose ("I trust you"); drop "not fair to leave Pace wanting".
 - {{Served}}: absorbs the spring dinner (room-by-room tour, naming the bench after Vee bloomed on it, key/keyless) and ends on the peaches.
-- {{In Her Place}} **reads too dark; rework (author 2026-12-27).** A strong, dangerous idea, as is {{Scalding Jealousy Ignition}}. By this point Pace is Hugh Grant, not Sean Connery. Also: does its erasure coda (Randi cleaning him, Pace speed-washing the green) need recoloring for the happy ending?
+- {{In Her Place}} **reads too dark; rework (author 2026-12-27). The cause of her crying is now approved (author 2027-01-02; `meta-plan-volume-4.md`, *What keeps Vee and Randi apart*).** A strong, dangerous idea, as is {{Scalding Jealousy Ignition}}. By this point Pace is Hugh Grant, not Sean Connery. Also: does its erasure coda (Randi cleaning him, Pace speed-washing the green) need recoloring for the happy ending?
 - Old consequences written for the word at {{Grace}} (`meta-plan-spring.md`, `meta-arch-eros-ladder.md`).
 - `meta-thesis.md` and the arch docs carry dated supersession notes; how much of the thesis survives is open.
 
