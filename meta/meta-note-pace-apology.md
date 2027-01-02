@@ -27,6 +27,8 @@ Her question comes on day two because she has just used the key, so he has hope 
 
 The key to the apology is **cowardice**. That he understood her is how he gets there; alone it is cold, and "I wanted to say it" alone flatters him. By the porch the plan was already off the rails, and what he was protecting was himself, from losing her. That is why he took so long to say the word (he says it on March 13 and still doesn't tell her about Randi, so he let her believe it was the whole truth; author 2027-01-02, wording open), and why he never told her about Randi: if she knew, she'd leave, so he made sure she didn't know she had a reason to. It took away her choice, the thing he prided himself on never doing.
 
+*Proposed line, not approved (2027-01-02):* on March 13 he says *"I should have told you sooner,"* and Vee hears only the word. In September: *"I told you I should have told you sooner. I let you think that was all I meant."*
+
 1. **The coffee shop.** She thinks she complained about an integral "to nobody" and a man crossed the shop for it (`rock.md:301`). He knew who she was.
 2. **The porch.** Her unasked question since November: "I do not know what just happened" (`cropped.md:119`). He understood every word and gave her something smaller (`the-usual.md:207`: "he had been weak").
 3. **{{Boyfriend}}.** He asked "About Randi" already knowing, and let her feel like a cheat for one lie (`boyfriend.md:227`). If the lie comes up, he raises it, not Vee.

@@ -100,6 +100,33 @@
 - **Saturday, March 13, in the afternoon,** between the two halves of {{Whiskey and Wine}}. Supersedes {{The Roof}}, May 1. They walk with their cups after the froyo, as on the first date (`substitution.md:273–291`): her system this time, his cup leaning, yogurt on his good jacket.
 - He says how much he has liked having her there. She teases that it's the sex, and yes, it's great. He says it's more than that: *"I love you, Vee."* On the first date she made it small (*"And it's froyo. … Pretend."*) and *"he didn't pretend"*; here she makes it small again and again he won't let her. Her tease has an edge only she knows: part of why she has been all over him is Randi.
 - **No stall.** He says it plainly (supersedes *"Vee, I l—"*, the stall, her letting him off).
+- **The exchange, approved (author 2027-01-02):**
+
+  > "I've liked having you here," said Pace. "All week. I've liked it a lot."
+  >
+  > "That's the sex," said Vee.
+  >
+  > "The sex is great."
+  >
+  > "It's *really* great."
+  >
+  > "It's more than that." He'd stopped walking. He had strawberry down the front of his good jacket, and he was holding the cup away from himself in both hands, so it wouldn't get his shoes. "I love you, Vee."
+  >
+  > Vee had the spoon in her mouth. She took it out.
+  >
+  > "I love you, Peter," she said. "I've loved you for a long time."
+  >
+  > Something moved in his face, and she didn't get to see what it was before it had gone.
+  >
+  > "I should have told you sooner," said Pace.
+  >
+  > And then the cup went. It had been going for some time. It went over quite slowly, all down his hand, and onto his shoes, and he didn't look.
+  >
+  > "It was leaning," said Vee. She'd started to cry.
+  >
+  > "It's supposed to," said Pace.
+
+  She isn't only saying it back: she has carried it since {{Cropped}}'s porch. *Peter*: he is awake to hear it (cf. `rock.md:291`, `not-in-your-bed.md:81`). *"I should have told you sooner"* has two meanings: the word, and Randi. Vee hears the first and asks nothing. He doesn't say how much sooner or mention the porch; that he understood her in November is kept for September. Randi isn't in Vee's mind in this moment.
 - **Why then:** it follows from Thursday, when *"You're you, Vee"* was the best he had (the Pace panel of {{Postcard}}), and it isn't an answer to her confession.
 - **Order of the day:** Randi's *good* 💋 comes in the morning, before it. That night, loved, Vee asks what he likes about being between her legs.
 - **What it does to the spring.** {{The Meg Beat}}: *love* is Pace's now, so Randi must be something else, and "just sex" sounds logical. {{The Heating Pad}}: Randi's hand on her neck feels the same as that afternoon did, which is how she knows. {{Don't Wipe}}: his love is why she isn't afraid, but Randi in the scrunchie is still what sets her off; her first taste must not read as thanks to Pace. {{In Her Place}}: he is in bed with Randi four weeks after saying it, and Randi knows; the rework has to face that.
