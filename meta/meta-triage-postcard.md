@@ -29,3 +29,12 @@ Statements half (gpt-6.2-sol, **Volume 4 only**): nothing to fix. Facts half (cl
 - *"I'm really, really happy for her"* / *"So she's met him"*: her mistaken belief.
 - Pace's *"Nothing. Okay"* and his silence about Randi.
 - Pace reversing himself on synchronized swimming: the scene's point.
+
+## Capture re-read after the author's three notes and the froyo move (2027-01-02)
+
+Five lanes (Sonnet bicurious and sapphic, Helium sapphic, DeepSeek sapphic, Ergo fsog-refugee): all CONTINUE, CAPTURE 10, NEXT 10, unchanged from the earlier read. MiniMax and Helium-bicurious skipped: no history past Volume 1. **Proposed: no change** (author to rule).
+
+- **DRAG** in three lanes, each in a different place: the second and third nights repeat the bathroom (Sonnet bicurious); the domestic montage (Sonnet sapphic); porch to Thursday lunch (DeepSeek). Helium and Ergo: none; Helium calls the three nights "building brilliantly instead of wearing".
+- **Pace's silence** still angers them (Ergo: *"They only needed time"* made its jaw tighten; Helium barked a laugh at *"a few words and some water"*). Designed: it is his blind spot, and September answers it. DeepSeek's ALMOST-STOPPED is the near-telling (*"Nothing. Okay."*), and it stayed for his reason.
+- **The froyo isn't missed;** two lanes enjoy Vee breaking her promise within twenty minutes.
+- Ergo notes that he still hasn't said *I love you*: it comes on Saturday.

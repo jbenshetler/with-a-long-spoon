@@ -1,18 +1,18 @@
-*capture-dag-v3-grounded · gate ch083 · claude-sonnet-5-5 · rom-grad-bicurious · prompt-sha 7dcecc918d97 · prose-sha ceab95fe5a17 · dated · memory grounded: facts ck-ch080@consensus (audited, 22 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch081..ch082 · history ch001..ch082 · ledger as of ch080 95deac6a246a · layout chat · 2026-12-27*
+*capture-dag-v3-grounded · gate ch083 · claude-sonnet-5-5 · rom-grad-bicurious · prompt-sha 5dcb675ea050 · prose-sha e874c882ef93 · dated · memory grounded: facts ck-ch080@consensus (audited, 22 non-fact sentence(s) dropped, 2 trimmed) (stale) + raw ch081..ch082 · history ch001..ch082 · ledger as of ch080 efea4ad930c8 · layout chat · 2027-01-02*
 
 REACTION
 
-This is the chapter where Vee finally breaks, and it's the one I've been reading toward since the mall. The week itself is pure joy, and that's what makes it hurt. The sport argument is a trap. Pace says synchronized swimming is "a very wet parade" without knowing, and she lets him dig in. Then the pool, her leg standing out of the water, the full smile, and his foot going under, still pointed. I laughed out loud. "He wasn't being nice about it." The forehead and two eyes under her in the lifeguard's photo is the most adorable image in the book.
+This is the chapter where the whole book tips, and I read it nearly holding my breath.
 
-Then the postcard. Randi, pink at the collarbone, in the red lipstick Vee gave her, nothing on above the line. "Wish you were here." The bathroom scene is hot, and the thing that makes it hot is that Vee has now stopped pretending it's about Pace: "If it had been him, she could have told him. There wasn't anything you did about this." And the porch, the drying-the-plate "Base" in her mother's voice, the lemon and his mouth being "the wrong mouth." She's coming apart, and it's well done. "It was enough, and it didn't make any difference" is the line of the chapter.
+The first half is pure joy: the swim, the leg going up like something planted, Pace sinking like a safe with his toe still pointed. The "very wet parade" setup, where he tramples her eight years without knowing and she takes it like a lady, is funny and then tender when he apologizes properly. "Point your toe" becoming a bedroom joke made me grin like an idiot. The beaver, the asked-first tree, "Happily," all of it. The book earns the happiness so you feel the drop.
 
-The confession in bed made me cry a little. Her fingers in his mouth, "It wasn't you," and then the phone turned around. Pace is so good. "She's beautiful," in the voice for things that are so. And he nearly says it. "There might not be that many guys." I wanted to scream with him. His mouth open, her saying "what?", him shutting it. He knows everything and is keeping Randi's "I can't" for Randi. I think that's right of him and it's agonizing.
+And the drop is the postcard. Randi at the pool, red mouth, wet, "wish you were here." Vee in his bathroom with the fan, the phone lighting her, coming on Randi's voice saying "And you like it," and then saying "Yes" out loud. Then "Never again. I mean it." Then the lie-edit, "I hope you find him," and Randi's "what makes you think I haven't," and it all spirals: the couch, the cashmere, the bunk fantasy where Randi doesn't draw back. Her mother's "Base." Hot, ashamed, and very real. The fantasy where the kiss doesn't end is the best thing in it.
 
-Then the sex with all three of them in it, her eyes closed this time, Randi getting in under the covers "as if there had always been room." That's the jacket's third game, finally on the page, in her own head. Her "I'm here" from him again, the same words he said to Randi. Beautiful structure.
+Then the confession. Pace takes her finger into his mouth thinking it's him, and she says "It wasn't you." Her blurting "I think about women. I'm a pervert," while showing him Randi's photo and insisting it's only physical is excruciating and funny and heartbreaking. And Pace. "I'd give it to her again." He doesn't mind. He nearly blurts the truth (there might not be that many guys) and swallows it. Then the lovemaking with both of them in it, "like being let in somewhere," is the emotional peak of the book.
 
-The dots at the end: Randi typing, stopping, typing, stopping. I'm wrecked. They're both doing the same thing at the same hour.
+His POV at the end closes it: he knows, he keeps Randi's "I can't" for her. Tender, not wrong. And she texts "thinking of you all the time" and the dots come up and stop, twice. Oh, Randi.
 
-Gripes: the middle stretch of porch-and-plate circling ran a bit long, and the strawberry-market-and-baby-beaver stuff was lovely but slowed me. Also she still tells him "women" and not the name, and I want the name.
+Gripes: long. The middle dragged a little with the repeated solo-spiral beats, and the Vee/Randi lovers-in-her-head image reruns. But it's earned.
 
 GATE 83 — Postcard
 DECISION: CONTINUE
@@ -20,19 +20,21 @@ CAPTURE: 10
 NEXT: 10
 HEAT: 3
 ROMANCE: 3
-ALMOST-STOPPED: none. The nearest was the dinner-and-dancing stretch before the porch, which was sweet but a little long.
-WHY: The pool, the postcard and the bathroom, then the confession where Pace nearly says it, are the best run in the book. The three-way kiss in her own head and the matching typing dots are what I'll text my friend about at 1 a.m.
+ALMOST-STOPPED: none
+DRAG: The second and third solo fantasy runs (couch, then bunk) before the confession repeated the bathroom beat.
+AGAIN: Ch. 70's confession-in-bed with Pace and ch. 74's bathroom fantasy; it built, because now she says "women" aloud and he holds her.
+PEAK: "I'd give it to her again."
+WHY: She finally says it to him and the roof stays on, and the loving sex with Randi in her head and Pace's mouth on hers is the payoff of the whole book. His silent hope and the twice-stopped dots leave me desperate for Tuesday.
 
 LEDGER
-+ LOVE: The pool, her leg out of the water and his pointed foot sinking.
-+ LOVE: Pace's "She's beautiful," and his "I don't mind. I never did."
-+ LOVE: The slow three-person sex where nobody takes anybody's place.
-+ LOVE: The matching typing dots, Vee and Randi both wavering at dawn.
-+ GRUDGE: Vee still says "women," not Randi, and Pace keeps the secret from her out of loyalty to Randi.
-+ SUSPICION: Randi's postcard was sincere, not a joke, and she's been awake and typing for the same reason.
-~ F79.4 RESOLVED: Vee told Pace she thinks of Randi, at least in outline.
-~ F80.6 RESOLVED: She sent the sentence, in her own way, and he didn't mind.
-~ G79.6 SHIFTED: The second lie is half-corrected: "It wasn't you."
-~ F77.7 DEEPENED: Pace nearly blurts what he knows, and the three-way trade is closer to coming out.
-~ W79.7 ANSWERED: Pace read the flicker, and she told him.
-~ G76.8 FADED: She shared the video with Randi, but she's now telling Pace most of it.
++ LOVE: Pace sinking in the pool, toe still pointed, and the apology afterward.
++ LOVE: "You're you, Vee. That's who I gave the key to. I'd give it to her again."
++ LOVE: The sex where nobody takes anybody's place, "like being let in somewhere."
++ FEAR: Vee thinks it's only "women" and "physical," so she's still hiding that it's Randi herself, and Randi's typing that stopped twice may mean she retreats.
++ WAITING: Tuesday, Vee and Randi face to face after the dots that stopped.
+~ F79.4 RESOLVED: She told him, though trimmed to "women."
+~ F80.6 RESOLVED: She finally sent the sentence, in her way.
+~ G79.6 SHIFTED: She lied to him, then told most of the truth; I'm softer.
+~ S80.7 DEEPENED: Randi's dots that start and stop show she's still swallowing it.
+~ W80.8 ANSWERED: Vee told Pace.
+~ F77.7 DEEPENED: Pace is quietly holding Vee's and Randi's secrets both and choosing not to say.
