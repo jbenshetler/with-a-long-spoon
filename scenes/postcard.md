@@ -166,43 +166,7 @@ It was a wonderful picture. She was on top of the world in it, with her arms str
 
 ---
 
-It was dark by the time they got to the froyo place, and she had wet hair, and it was still the same dusty ivy and the same pink neon buzzing in the window. He got out his wallet.
-
-"I've got it," said Vee.
-
-"You don't have to—"
-
-She just looked at him. He put it back.
-
-He went to stand in front of the little signs, with his hands behind him. "I haven't been here since you," he said.
-
-"There's a system," said Vee.
-
-It made him smile. She'd done his; she'd done it that first day, and it held up. "Tart on the bottom is very good," she said, "I'm not saying it isn't. But you need to try the strawberry and the chocolate. *Swirled*."
-
-"Together?"
-
-"There's a handle for it."
-
-She pulled his before she pulled her own. She did it properly, with her tongue between her teeth, around and around, and when it got to where a person would stop she kept going. She put cherries on it. She put on some of the crumbled things. She handed it to him and started on hers, and made it just the same.
-
-He took it from her in both hands.
-
-"It's leaning," said Pace.
-
-"It's supposed to lean."
-
-"What's the system?"
-
-"That's it. That's the system. You keep going."
-
-He considered this. He bent down and took a bite out of the side of it, where it looked worst. He was quiet for some time.
-
-"Huh," said Pace.
-
-She knew what that was worth. She was so happy that she had to go and stand by the napkins.
-
-He'd taken it over to the window, to deal with it under a better light. It was getting ahead of him. There was some on his good jacket. He was turning the cup around and around, eating first one side and then the other, like somebody trying to keep a fence up in the wind, and she leaned there with her spoon in her mouth, looking at him, and got out her phone. She sent the video first.
+She was dressed before he was. She'd had eight years of it; she could be rinsed and dry and into her clothes before most people had found their other sock. She sat on the bench in the lobby with her hair dripping down the back of her collar and looked at the two of them, on the little screen, on top of the world. Then she got the other one up. She sent the video first.
 
 *he SANK*
 
@@ -210,9 +174,9 @@ He'd taken it over to the window, to deal with it under a better light. It was g
 
 *the lifeguard stood UP*
 
-Then she sent the other one, so Randi could see how it came out.
+Then she sent the picture, so Randi could see how it came out.
 
-She'd told him she wouldn't show anybody. But showing Randi didn't count. It was only Randi.
+She'd told him she wouldn't show anybody. It had been about twenty minutes. But showing Randi didn't count. It was only Randi.
 
 It took about a minute.
 
@@ -222,7 +186,7 @@ It was the most Randi thing in the world. She was under an umbrella in a straw h
 
 *this drink has a FLOWER in it vee. what am I supposed to do with the flower*
 
-*put it in your hair*, wrote Vee, with her left thumb.
+*put it in your hair*, wrote Vee.
 
 She looked at it again. The white thing had slipped a little on one side. Randi was so pale; she was like the inside of a shell. And there it was already, across the top of her shoulder and down along her collarbone, just warmed, like something that had been held near a lamp.
 
@@ -230,13 +194,19 @@ She looked at it again. The white thing had slipped a little on one side. Randi 
 
 *go put something ON*
 
-She waited, but that was all there was. Randi had probably gone to do as she was told.
+She waited, but that was all there was. Randi never stayed put for long. By now she probably had the flower in her hair and the whole bar dancing.
 
-"I think I've got it under control," said Pace, from the window. He had chocolate on his chin. She went over and got it off with her thumb, and ate it.
+The door of the men's locker room opened, and there was Pace, with his trunks rolled up in his towel, as tight as a diploma. Vee ran. She ran right past the sign that told you not to, and got him by the jacket, and kissed him, quick and hard, and bumped his nose.
+
+"What was that for?" said Pace.
+
+"I don't know," said Vee. "I had it left over."
+
+He nodded slowly, as if he'd have to look into that. He held the door for her with his back, and she went out under his arm into the cold. It went straight through her hair.
 
 ---
 
-They'd had dessert, so they went home and had dinner. They stood under the hot water together until it ran out, and he washed the chlorine out of her hair for her, twice, because she'd told him it turned redheads green.
+They went home and had dinner. They stood under the hot water together until it ran out, and he washed the chlorine out of her hair for her, twice, because she'd told him it turned redheads green.
 
 It was all very romantic until she said, "Point your toe."
 
