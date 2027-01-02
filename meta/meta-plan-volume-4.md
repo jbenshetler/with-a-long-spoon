@@ -138,7 +138,22 @@
 - **He talks first,** and at length: how he likes to hear her pleasure, and to feel her body answer small touches of his tongue.
 - **She mounts him,** turned on by his talking about her body and by imagining Randi's, which is rendered. She asks her *"in general"* questions while she rides him. Hot and funny: the more useful his answers, the less he can talk.
 - **Whatever he tells her, she does to Randi in her head.** The next step after {{Postcard}} (Randi's mouth on Vee; Vee's mouth on Randi's breast): she has never let herself go there. She reaches one thing she can't imagine, the taste, and has to ask.
-- **Whiskey and wine are split:** he gets *whiskey* out while she's moving, and it finishes her; afterward, he tells her it's different now: *white wine*.
+- **The order of the night, approved (author 2027-01-02):** (1) he goes down on her, then talks about what he likes; (2) she pulls him up and rides him, asking *"in general"*; he explains the taste while he's inside her, whiskey before and wine after; she comes; (3) he goes down on her again and brings her over a second time; (4) he mounts her: *"Wine. You taste like wine,"* and comes in her; (5) she lies on her back, open, thinking about what he said. No talk about ordering whiskey (too on the nose).
+- **The ending, approved.** The second *I love you* is still an event (she waited months), full words, and she says it first:
+
+  > She lay on her back with her knees apart, where he'd left them. It was coming out of her, his and hers, and running down, and it was going to get on the sheet. She let it. The air was cool on it.
+  >
+  > "I love you," said Vee.
+  >
+  > She'd said it to the ceiling. Nobody had asked her. Her heart was going just as hard as it had on the sidewalk.
+  >
+  > He'd been nearly asleep. He got himself up on one elbow, and it took him a while, and he looked down at her until he was sure she was looking back.
+  >
+  > "I love you, Vee," said Pace.
+  >
+  > That was twice. It was twice in one day. She lay and held on to it, and by and by his breathing changed. It was still running out of her. Whiskey, she thought. And then wine.
+
+  Being too wet has shamed her as long as she can remember; tonight she doesn't reach for a towel. No one remarks on it.
 - **Unlike Thursday in {{Postcard}}:** eyes open, talking, close to laughing.
 - **She doesn't taste.** The blank she can't fill is what makes her catch his wrist in {{Don't Wipe}}.
 - **Sample, liked by the author; for drafting:**
