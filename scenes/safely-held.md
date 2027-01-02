@@ -40,7 +40,7 @@ She took a long pull on the chocolate and held it in her mouth until her teeth a
 
 It had been a week. She hadn't thought of it as a week until just this minute, and now she counted it, and it was. Saturday at the brunch place, then Tuesday — Tuesday she'd done herself, that was the pizza and the game and *I should've said Saturday*. And Thursday.
 
-Thursday, after class, Randi had walked her out into the corridor, and stopped her by the doors with a hand on her arm, and said that the chapter had piled more on her this semester and she couldn't do Thursdays after class anymore. Not this one. Not any of them. She had said it lightly, rolling her eyes at the chapter, and Vee had felt it land somewhere under her ribs and stay there, heavy, the way a stone sits in a shoe.
+Thursday, after class, Randi had walked her out into the corridor, and stopped her by the doors with a hand on her arm, and said that it was the chapter again, and she couldn't do dinner tonight, either. That was two Thursdays running. She had said it lightly, rolling her eyes at the chapter, and Vee had felt it land somewhere under her ribs and stay there, heavy, the way a stone sits in a shoe.
 
 "That's okay," Vee had said, because it was what you said. And then, to make it all right, because it was the thing she had that was hers and good, it had come out of her with a giggle she didn't plan: "I belong to Pace this weekend anyway."
 
@@ -50,7 +50,7 @@ Randi had lit up. She didn't lower her voice by a hair. "You'll be naked all wee
 
 Two people going past had turned their heads. Vee's face went up in flames, and under the flames she had been pleased, absurdly pleased, the corridor hot and bright around her and her face burning, and she'd said, "*Randi*," and Randi had only grinned.
 
-Then the hug. And Vee had held on. She'd stood in the waxed hall with her arms around Randi and her chin in that dark hair and not let go when the hug would have let go — not that once, and not the beat after, Randi's head settling heavy on her chest, the bitter orange — because a hug was allowed, and Thursdays were gone, and you could hold your friend as long as you liked.
+Then the hug. And Vee had held on. She'd stood in the waxed hall with her arms around Randi and her chin in that dark hair and not let go when the hug would have let go — not that once, and not the beat after, Randi's head settling heavy on her chest, the bitter orange — because a hug was allowed, and there wasn't going to be any dinner, and you could hold your friend as long as you liked.
 
 No kiss. Thursdays had never had a kiss. That was for meals.
 
