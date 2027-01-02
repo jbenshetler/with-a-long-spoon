@@ -786,9 +786,9 @@ There wasn't any man. There was Randi, beside a swimming pool, in Vee's lipstick
 
 Randi hadn't meant to frighten her. It was only a picture. Whatever Vee had found when she looked at it had been there a good while before, and he'd known that, too, and he could have said so. He'd had his mouth open. Vee would have asked him how he knew. He thought about that for a moment, and then he thought about Randi.
 
-She had lain right here on Valentine's night, with her face in the same place. *I can't,* she'd said. She hadn't told him that so he could hand it on. It was hers. It might be the only thing she had that nobody had ever dressed up for her, and when Vee got it, she ought to get it from Randi.
+It had been Valentine's night, and she'd had her face in the same place. *I can't,* she'd said. She hadn't told him that so he could hand it on. It was hers. It might be the only thing she had that nobody had ever dressed up for her, and when Vee got it, she ought to get it from Randi.
 
-So he kept it. He'd given away something of Vee's once already, to Randi, in this bed, and he still didn't know whether he'd been right to.
+So he kept it. He'd given away something of Vee's once already, to Randi, and he still didn't know whether he'd been right to.
 
 It had been the best week of his life, and he'd thought it was hers. He'd have sworn that there was nothing in her anywhere but happy. And he hadn't been wrong. She hadn't been pretending. She had been just as happy as she looked, and then he'd gone to sleep, and she had lain here with this, three nights, all by herself, and been ashamed, and worried about his *blanket*. And in the morning she'd got up and been happy again. It caught him under the ribs, just about where her cheek was, and he had to breathe around it, slowly, so as not to lift her.
 
