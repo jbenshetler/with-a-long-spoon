@@ -362,7 +362,7 @@ A truck door slammed. It was nine o'clock. Vee grabbed the phone off the nightst
 
 There. That was nice. It was just what you'd say.
 
-He came in with the cold all over him and a paper sack in each arm. It had been pretty thin, he said. It was March. It was mostly turnips, and a man with some honey. But somebody had a hothouse, and he had got the last box. He wouldn't let her get up. She heard the good knife going on the board, and then he came down the hall with a plate. There was an apple on it, cut so fine that you could see the blue of the china through it, and he'd laid strawberries all around that, sliced, one leaning on the next, in a ring, like something in a church window.
+He came in with the cold all over him and a paper sack in each arm. It had been pretty thin, he said. It was March. It was mostly turnips, and a man with some honey. But somebody had a hothouse, and he had got the last box. He wouldn't let her get up. She heard the good knife going on the board, and then he came down the hall with a plate. There was an apple on it, cut so fine that you could see the blue of the china through it, and he'd laid strawberries all around that, cut just as thin, one leaning on the next, in a ring, like something in a church window.
 
 "They're not much," said Pace. "It's early for them."
 
@@ -778,15 +778,19 @@ She went to sleep on top of him.
 
 He felt it happen. She'd been crying, and then she was only breathing, and then the hand that had hold of his side let go, a finger at a time, and all the rest of her came down on him, warm and loose and heavier than she would ever have let herself be awake. Her face was stuck to his chest. His arm had gone under her shoulder, and there was no feeling in it below the elbow. He left it where it was.
 
-She had been so frightened. She had brought it to him like something of his that she'd broken, the strawberries and the blanket and the three nights, all laid out, and then she'd waited for him to be angry, and there was nothing in it anywhere to be angry at. She wanted someone, and she was ashamed of it. He would have given a great deal to take that off her. He had told her who she was, as well as he could, and he didn't think she had believed him.
+She had been so frightened. She had brought it to him like something of his that she'd broken, the strawberries and the blanket and the three nights, all laid out, and then she'd waited for him to be angry, and there was nothing in it anywhere to be angry at. She wanted someone, and she was ashamed of it. He would have given a great deal to take that off her. *You're you, Vee,* he'd told her. It was the best he had, and he didn't think she had believed him.
 
 *And I'm really, really happy for her.* It had cracked down the middle.
 
-There wasn't any man. There was a girl beside a swimming pool who had put on Vee's lipstick and written seven words, and he knew what it had cost her, and he could have said so. He'd had his mouth open. Vee would have asked him how he knew. He thought about that for a moment, and then he thought about Randi.
+There wasn't any man. There was Randi, beside a swimming pool, in Vee's lipstick, writing seven words to Vee, and he knew what they had cost her. And Vee had read them, and hoped that Randi would find somebody nice. Randi had lain in this bed and told him that she wanted Vee. Vee had lain in this bed and told him that it was women. It would have been almost funny, except that Vee had wanted Randi so much that it scared her, and she had cried until she couldn't get her breath. His chest was still wet from it.
+
+Randi hadn't meant to frighten her. It was only a picture. Whatever Vee had found when she looked at it had been there a good while before, and he'd known that, too, and he could have said so. He'd had his mouth open. Vee would have asked him how he knew. He thought about that for a moment, and then he thought about Randi.
 
 She had lain right here on Valentine's night, with her face in the same place. *I can't,* she'd said. She hadn't told him that so he could hand it on. It was hers. It might be the only thing she had that nobody had ever dressed up for her, and when Vee got it, she ought to get it from Randi.
 
 So he kept it. He'd given away something of Vee's once already, to Randi, in this bed, and he still didn't know whether he'd been right to.
+
+It had been the best week of his life, and he'd thought it was hers. He'd have sworn that there was nothing in her anywhere but happy. And he hadn't been wrong. She hadn't been pretending. She had been just as happy as she looked, and then he'd gone to sleep, and she had lain here with this, three nights, all by herself, and been ashamed, and worried about his *blanket*. And in the morning she'd got up and been happy again. It caught him under the ribs, just about where her cheek was, and he had to breathe around it, slowly, so as not to lift her.
 
 A curl had got into his mouth. He turned his head, carefully, and got it out. They were both so sure, and they were both wrong, and there was nothing in the world between them but a few words and some water. They'd get there. They only needed time. He lay in the dark with Vee's whole weight on him and ached for her, and for the other one, and after a while he noticed that he was hoping.
 
