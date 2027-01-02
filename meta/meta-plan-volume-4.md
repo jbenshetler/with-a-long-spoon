@@ -132,6 +132,35 @@
 - **What it does to the spring.** {{The Meg Beat}}: *love* is Pace's now, so Randi must be something else, and "just sex" sounds logical. {{The Heating Pad}}: Randi's hand on her neck feels the same as that afternoon did, which is how she knows. {{Don't Wipe}}: his love is why she isn't afraid, but Randi in the scrunchie is still what sets her off; her first taste must not read as thanks to Pace. {{In Her Place}}: he is in bed with Randi four weeks after saying it, and Randi knows; the rework has to face that.
 - **{{The Roof}} keeps its night in May,** for Vee's asking for something special, which leads to {{Vee on the Bench}}.
 
+## {{Whiskey and Wine}}, Saturday night (author 2027-01-02)
+
+- **Why she asks:** she is finding out what it would be like. He has done the thing she keeps imagining, so she asks an expert, *"in general,"* *"for a person who'd never done it"*: the same move as *"women."* She thinks she's being subtle; he knows whom she means and helps her, and can't say so. *I love you* that afternoon is what makes her brave enough.
+- **He talks first,** and at length: how he likes to hear her pleasure, and to feel her body answer small touches of his tongue.
+- **She mounts him,** turned on by his talking about her body and by imagining Randi's, which is rendered. She asks her *"in general"* questions while she rides him. Hot and funny: the more useful his answers, the less he can talk.
+- **Whatever he tells her, she does to Randi in her head.** The next step after {{Postcard}} (Randi's mouth on Vee; Vee's mouth on Randi's breast): she has never let herself go there. She reaches one thing she can't imagine, the taste, and has to ask.
+- **Whiskey and wine are split:** he gets *whiskey* out while she's moving, and it finishes her; afterward, he tells her it's different now: *white wine*.
+- **Unlike Thursday in {{Postcard}}:** eyes open, talking, close to laughing.
+- **She doesn't taste.** The blank she can't fill is what makes her catch his wrist in {{Don't Wipe}}.
+- **Sample, liked by the author; for drafting:**
+
+  > "But in general," said Vee. She was going slowly. "Would you go right to it?"
+  >
+  > "No." He had her by the hips. "You'd want to take your time."
+  >
+  > "Where?"
+  >
+  > "Everywhere else."
+  >
+  > She thought about that. She went everywhere else. It was very pale there, on the inside, and it jumped when she breathed on it.
+  >
+  > "And then the tip?" said Vee. "Or the flat?"
+  >
+  > "*Vee*."
+  >
+  > "I'm only asking."
+  >
+  > "The flat," said Pace, with his eyes shut. "And then the tip. Just barely. And then you *wait*, and you can feel her—" He lost his place. "In general," he said.
+
 ## What keeps Vee and Randi apart, March to May (author 2027-01-02)
 
 - **The principle:** each time one barrier falls, another has just gone up. Underneath, Randi can't have Vee honestly without telling her about Pace.
