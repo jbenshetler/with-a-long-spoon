@@ -166,7 +166,7 @@ It was a wonderful picture. She was on top of the world in it, with her arms str
 
 ---
 
-She was dressed before he was. She'd had eight years of it; she could be rinsed and dry and into her clothes before most people had found their other sock. She sat on the bench in the lobby with her hair dripping down the back of her collar and looked at the two of them, on the little screen, on top of the world. Then she got the other one up. She sent the video first.
+She was dressed before he was. She'd had eight years of it; she could be rinsed and dry and into her clothes before most people had found their other sock. She sat on the bench in the lobby with her hair dripping down the back of her collar and looked at the two of them on the little screen. Then she got the other one up. She sent the video first.
 
 *he SANK*
 
