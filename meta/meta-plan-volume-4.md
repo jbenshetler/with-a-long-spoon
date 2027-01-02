@@ -22,7 +22,7 @@
 | {{For You}} **D** | Mar 3–4 | Two panels. Randi POV: awake in Vee's bunk, happy, loving her, her arm going over Vee. Pace POV: she tells it as lust and nearly says the word, *"I—"*; she has never told him she loves Vee. Last image: Pace closes Vee's bathroom drawer the last inch with two fingers. Randi has taken worn scrunchies from its corner |
 | {{Claim}} **D** | Thu Mar 4 | **Stands alone.** First solo use of the key: the week is agreed, but she comes a day early, skipping Marsh, and is there before he is; she smells Randi in his bed and thinks she brought her in herself; she changes the sheets, then showers; the green sheets; the worn scrunchies in the drawer's corner a little low |
 | {{Postcard}} **D** (new draft 2026-12-27) | Mar 6–12 | The best week of her life, and she wants Randi anyway; three nights with the photo; she tells Pace it's "women" (see *Postcard and the spring*, below) |
-| {{Whiskey and Wine}} (working title) | Mar 13–14 | *"What do you like about it?"*: her pleasure, the sounds, then whiskey and white wine. *good* 💋 |
+| {{Whiskey and Wine}} (working title) | Mar 13–14 | Morning: *"Again?"*, the sandwich, Randi's *good* 💋. **Afternoon: the froyo walk, and Pace tells Vee he loves her.** That night: *"What do you like about it?"*: her pleasure, the sounds, then whiskey and white wine |
 | {{Whiskey with Randi}} (working title) | Tue Mar 16 | First meal back. Everything Randi says about the whiskey is about Vee |
 | {{The Meg Beat}} | Wed Mar 17 | Cassie, then Meg's "it's just sex, right?" |
 | {{Don't Wipe}} (working title), with {{Secret Plans — The Ask}} | Mar 20–21 | The scrunchie at a sunlit brunch; that night, *"Don't wipe"*; the next morning in bed, the princess game |
@@ -32,7 +32,7 @@
 | The adventure, told at brunch | Sat Apr 10 | Off the page until Vee tells it |
 | {{In Her Place}} **D** | Apr 10–11 | |
 | {{Randi — Social Price #2}} | ~April | Mallory has dropped her friend from home on Randi's advice, and thanks her. Randi: *"Call her."* |
-| {{The Roof}} (working title) | Sat May 1 | **Pace tells Vee he loves her,** on a blanket on his roof, under the stars; {{Rock}} without its darkness. She asks for something special and leaves the choice to him; he says to give him the week |
+| {{The Roof}} (working title) | Sat May 1 | On a blanket on his roof, under the stars; {{Rock}} without its darkness. *(He no longer says the word here; it is on Sat Mar 13, in {{Whiskey and Wine}}.)* She asks for something special and leaves the choice to him; he says to give him the week |
 | {{Vee on the Bench}} **D** | May 3–7 | Her body and taste accepted; Pace never names Randi |
 | {{Vee Tells Randi About the Bench}} | Sun May 9 | Short, on Randi; the cause of *"I can't wait to taste her"* |
 | {{Cassie — May}} | mid-May | |
@@ -69,7 +69,7 @@
   5. Powerlifting has judges too, three of them (`may-i-choose.md:101`), and it isn't in the Olympics.
   6. He apologizes. She kisses him, laughing. Only then: *"I'm not going to show this to anybody."* *"I know."* He had trusted her without its being said.
   7. She goes up on his shoulders and the lifeguard takes the picture, the last photo on her phone before Randi's.
-- **The froyo,** after, hair still wet, about half a page: the shop from the first date. They have done Pace's system (`substitution.md:273–289`); now they both do hers. She pays, and builds his before her own. Tart on the bottom is very good, but he needs strawberry and chocolate, swirled, and her system is that you keep going. *"It's leaning."* *"It's supposed to lean."* Mutual, equal; nobody wins.
+- **The froyo moves to Sat Mar 13 (author 2027-01-02),** out of {{Postcard}}; the texts to Randi and the afternoon photo stay on Tuesday, at the pool. See *I love you*, below. The drafted version is `postcard.md:169–205` at commit `c5eec7ff`; reuse it. *As planned for {{Postcard}}:* about half a page: the shop from the first date. They have done Pace's system (`substitution.md:273–289`); now they both do hers. She pays, and builds his before her own. Tart on the bottom is very good, but he needs strawberry and chocolate, swirled, and her system is that you keep going. *"It's leaning."* *"It's supposed to lean."* Mutual, equal; nobody wins.
 - **Vee's text.** From the shop she sends Randi the video, then the shoulders picture (Vee on Pace's shoulders, arms out, **in her green scrunchie**; of Pace only the eyes and forehead): *he SANK* / *Randi. like a SAFE* / *the lifeguard stood UP*. She has just told Pace she won't show anybody. **Showing Randi doesn't count** (cf. *"Neither one counted,"* {{Boyfriend}}). Vee never wonders whether the picture hurt her; the reader does. Replaces the ten-past-seven clock.
 - **The afternoon photo,** a minute later, the Randi anyone could see: straw hat, sunglasses, a cover-up, her usual berry mouth, a drink with a flower in it, **a little pink on her shoulders and chest,** sun-kissed. *you DROWNED him.* / *this drink has a FLOWER in it Vee. what am I supposed to do with the flower.* Vee: *put it in your hair*, and *you're PINK. go put something ON.* Then nothing for six hours. From here Vee's attention is split. (The advice comes back to her, with Randi's hands, in the sunburn chapter in May.)
 - **Three nights, a pattern** (rooms, then what she imagines). The rooms take more of a decision each time; the images climb from lust to love while she calls it lust. She needs the photo less each night.
@@ -94,6 +94,16 @@
 - **Pace holds two *"I can't"*s** and tells neither woman what he knows.
 - **The Pace panel** (while she sleeps on top of him; author 2026-12-27). He feels for Vee first. Then the same kind of decision as {{Tannin}}: *I can't* is Randi's, and Vee ought to get it from her, so he keeps it. He gave away something of Vee's once, to Randi ({{Pillows}}), and still doesn't know whether he was right to (replaces a line about keeping things "for the two of them," which readers found smug). **Added 2027-01-02:** Randi told him it was Vee, and Vee told him it was *women*: almost funny, except that it scared Vee to tears, so he doesn't laugh. Then the ache, for Vee alone: the best week of his life, and he'd thought it was hers; she was as happy as she looked *and* ashamed for three nights beside him while he slept. Her happiness was real; she doesn't have to choose. He believes they only need time, and he is hopeful. He doesn't resolve to tell her: in March that would be too far, too fast. The one glimpse of the cowardice: *Vee would have asked him how he knew*, and he thinks about Randi instead. His silence darkens later (the summer; the apology).
 - **The ending:** she wakes; he is asleep. She sends *thinking of you all the time*. The three dots come up on Randi's side, stop, come up again, stop. Nothing arrives. Tuesday is only days off, *and she did not know yet what her face was going to do.*
+
+## *I love you* (author 2027-01-02)
+
+- **Saturday, March 13, in the afternoon,** between the two halves of {{Whiskey and Wine}}. Supersedes {{The Roof}}, May 1. They walk with their cups after the froyo, as on the first date (`substitution.md:273–291`): her system this time, his cup leaning, yogurt on his good jacket.
+- He says how much he has liked having her there. She teases that it's the sex, and yes, it's great. He says it's more than that: *"I love you, Vee."* On the first date she made it small (*"And it's froyo. … Pretend."*) and *"he didn't pretend"*; here she makes it small again and again he won't let her. Her tease has an edge only she knows: part of why she has been all over him is Randi.
+- **No stall.** He says it plainly (supersedes *"Vee, I l—"*, the stall, her letting him off).
+- **Why then:** it follows from Thursday, when *"You're you, Vee"* was the best he had (the Pace panel of {{Postcard}}), and it isn't an answer to her confession.
+- **Order of the day:** Randi's *good* 💋 comes in the morning, before it. That night, loved, Vee asks what he likes about being between her legs.
+- **What it does to the spring.** {{The Meg Beat}}: *love* is Pace's now, so Randi must be something else, and "just sex" sounds logical. {{The Heating Pad}}: Randi's hand on her neck feels the same as that afternoon did, which is how she knows. {{Don't Wipe}}: his love is why she isn't afraid, but Randi in the scrunchie is still what sets her off; her first taste must not read as thanks to Pace. {{In Her Place}}: he is in bed with Randi four weeks after saying it, and Randi knows; the rework has to face that.
+- **{{The Roof}} keeps its night in May,** for Vee's asking for something special, which leads to {{Vee on the Bench}}.
 
 ## The September order
 
