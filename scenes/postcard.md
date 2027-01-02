@@ -646,53 +646,57 @@ He meant it. He would leave it right there, if she wanted him to. He'd go back t
 
 "That's not entirely true."
 
-She had to climb over him for the phone. It was on the chest of drawers, and the floor was freezing. She got back in, and sat up, and held it in both hands until it came on. She had to go up past the tree to find it. She hadn't looked at it since yesterday morning. There she was, with her lipstick on. It wasn't even who it had been. It hadn't been anything like that. But it was all she had to show him.
+She'd ended up on top of him. She generally did. She was lying all along him with her chin on his chest, and she didn't want to be any farther off than that. She reached over his shoulder to the nightstand. She'd given up putting it across the room.
 
-"It was this," she said, and turned it around.
+It lit them both up blue. She had to go past the tree to find it. There she was, with her lipstick on. It wasn't even who it had been. It hadn't been anything like that. But it was all she had to show him.
 
-The light came up on his face. He'd got up on his elbow. She couldn't look at him, and she watched him the whole time.
+"It was this," she said, and turned it around, and held it up where he could see. She didn't let go of it.
 
-He looked at it. He took a good look. She'd still got her knee against him, under the covers, and she felt him jump.
+He looked. She watched him do it from about six inches off. She'd got one leg down between his, and she felt him jump against her thigh.
 
-She nearly laughed. She was so relieved; it was so *ordinary*. It was a naked girl, and he was a boy. His hand had come around her hip and drawn her in against him, and he wasn't sorry about it in the least.
+She nearly laughed. She was so relieved; it was so *ordinary*.
 
-"She's beautiful," said Pace, in the plain voice that he had for things that were so.
+"She's beautiful," said Vee. "Isn't she?"
 
-"I know," said Vee miserably.
+Pace didn't say anything for a moment. He wasn't a fool.
 
-His thumb was going back and forth, on her hip. He was still looking. He'd got down to the bottom, where the words were.
+"She is," he said. "You can say it."
 
-The thumb stopped.
+"I *am* saying it. Anybody would say it. You did." She moved her leg. "I felt you."
 
-"That's Randi," he said.
+"Yes," said Pace.
 
-"It's Randi. But it's not *Randi*. I mean she just sent it, it's a joke, she's like that, she'd send it to anybody." That was the telling, wasn't it? She had thought that would be the telling. She'd thought that once he had seen it she could lie down. It was still in there. It hadn't moved an inch. "It isn't *about* her. It could be anyone, it could be a, a magazine, it's…" She could hear herself going, and she couldn't find the brake. "It's women. I think it's just women, Pace. It's my stupid sex brain. It doesn't even care who it is. It's just this low, *base*…"
+"So it's just how she looks. It's only physical."
 
-And there it was, out of her own mouth. She put her hand up to her collarbone.
+His hand had been going up and down her back. He'd got to the bottom of the screen, where the words were, and the hand stopped.
+
+"It isn't *about* her," said Vee. "She just sent it, she's like that. It could be anyone. It could be a, a magazine."
+
+That was the telling, wasn't it? She had thought that once he'd seen it, that would be the telling. It was still in there. It hadn't moved an inch.
 
 "Vee," he said.
 
-"I have to tell you. I *have* to, I can't… you made me *dinner*."
+She put her face down in his neck, so she wouldn't have to see him hear it.
+
+"I can't stop touching myself," she said. "I think about her and I can't stop." She heard it. "About women. I think about *women*. It's my stupid sex brain, it doesn't even care who it is, it's just this low, *base*… and you made me *dinner*."
 
 He waited.
 
-"You cut up strawberries. You cut them so you could *see* through them. And I was lying right there, on Tuesday, I got up out of this bed, and I went and stood in your bathroom, and I told myself that was it, and then last night you were *asleep*, you were holding my *hand*, I was waiting for you to go to sleep so I could… I went out on the porch. In the cold. I took your blanket." She couldn't get a breath to go to the bottom. She was shaking; the phone was shaking, all over his chest. "And I can't *stop*. I was drying a plate. I was just drying a *plate*. You were telling me about the lemon, and you were so nice, and I wasn't even… what kind of person does that? You were right *there*. There's something wrong with me."
+"You cut up strawberries. You cut them so you could *see* through them. And I've done it three nights in a row, and I took your *blanket*, and you were right there. You were lying right *next* to me." She couldn't get a breath to go to the bottom. "And it isn't that. You always take care of me. You take such good care of me, it's not like I'm not… What kind of person does that?"
 
-"There isn't," said Pace.
+"Vee," he said.
 
-"There *is*."
+"I'm a *pervert*," said Vee.
 
-"No," he said. "There isn't." He took the phone away from her and laid it on the blanket. He wasn't looking at it any more. He wasn't thinking about it, either; that was all gone off him. He got both his arms around her and brought her down, and she went, all elbows, and he pulled the covers up over her back. "There's nothing the matter with you."
+She'd been walking around that one for three days. It didn't sound any better out loud.
 
-"I said I wasn't gay."
+"No," said Pace.
 
-"You did say that."
+"Three *nights*, Pace."
 
-"I said it like *that*."
+"You're you, Vee." He took the phone out of her hand and laid it on the blanket. He wasn't looking at it any more. "That's who I gave the key to." He got both his arms around her and pulled the covers up over her back. "I'd give it to her again."
 
-"You were scared," said Pace. "Okay? It's okay."
-
-And she lay there and waited for the rest of it, the part where it cost something, and it didn't come. He had his hand spread out between her shoulder blades. He wasn't in any hurry for her to stop. She cried all over him. She cried until she got the hiccups. He smelled of garlic, and himself. She'd told him, and the roof was still on.
+And she lay there and waited for the rest of it, the part where it cost something, and it didn't come. He had his hand spread out between her shoulder blades. He wasn't in any hurry for her to stop. She cried all over him. She cried until she got the hiccups. He smelled like bed. He smelled like the pillow, and the both of them, and the flannel, and every night since October that she'd got to sleep by putting her nose in his collar. She'd told him, and the roof was still on.
 
 She had told him nearly all of it.
 
@@ -708,11 +712,11 @@ She didn't ask him who.
 
 "Vee. I think that you could—"
 
-"I *can't*, she isn't like that. You don't know her. She'd be so nice about it." It was the worst thing she could think of. She wiped her nose on the back of her wrist. "She likes *men*. She's always had about a hundred of them. And I know what she wants, too, because I've been hearing about it all year. She tells me. She just wants somebody who makes her laugh. That's all it is, she isn't even picky, she had this poor soccer player, and he was gorgeous, and he couldn't make her laugh. She wants somebody who'll look at her and see who she really *is*. And they never do! They're all such idiots. And I gave her that lipstick, Pace. That's mine, that I got her. She said she was going to save it for the right person. And look at her. She's got it *on*. And I told her I hoped she'd find him, and do you know what she said? She said, what makes you think I haven't."
+"I *can't*, she isn't like that. You don't know her. She'd be so nice about it." It was the worst thing she could think of. She wiped her nose on the back of her wrist. "She likes *men*. And she's so picky, Pace, you have no idea. They're all about six foot five, and they've got a boat, and they're going to be senators, and she takes one look and sends them back. And it's never for what you'd think. She had this soccer player, he was gorgeous, and he didn't make her laugh. She had one with an MBA, and he couldn't see the real her. That's what she *wants*. She wants somebody who'll make her laugh, and see who she really is, and she's not going to settle, and she *shouldn't*." She got a breath. "And I gave her that lipstick. She said she was going to save it for the right person. And look at her. She's got it *on*. And I told her I hoped she'd find him, and do you know what she said? She said, what makes you think I haven't."
 
 He was looking.
 
-"So she's met him," said Vee. "She's down there right now with some guy who's funny." Her voice cracked down the middle. "And I'm really, really happy for her."
+"So she's met him," said Vee. "And he must be *amazing*." Her voice cracked down the middle. "And I'm really, really happy for her."
 
 He'd gone so still that she lifted her head up to see. He had an odd look on his face. He looked like someone who has come down in the night for a glass of water, and there's a person standing in his kitchen.
 
@@ -744,11 +748,11 @@ She felt so peculiar. She felt scraped out and light, as you do when you've been
 
 "I don't mind," said Pace. "I never did." He said it to the top of her head, and it was a little rough, and she believed him.
 
-She got up on her elbow. She couldn't see much, just the shape of him, and some shine where his eyes were. She was scared to death. She was all lit up; she could feel it in her hands. She'd never in her life wanted to be so close to anyone. She put her mouth down on his, and she kissed him.
+She got up on her elbows. She couldn't see much, just the shape of him, and some shine where his eyes were. She wasn't afraid of him. She felt around for it, and there wasn't any. It was all still out there, Tuesday, and Randi's face, and what on earth she was going to do about it; none of that had gone anywhere. But it was on the other side of the covers. In here she had told him the worst thing she had, and he knew it, and he was holding on to her. It went all through her, down to the soles of her feet. She'd never in her life wanted to be so close to anyone. She put her mouth down on his, and she kissed him.
 
 And she didn't stop.
 
-He'd started to say something, and she kissed that, too. His arms came around her. She got herself up against him, front to front, her whole length down his whole length, her breasts and her stomach and her cold feet, and he hauled the covers up over the both of them like a tent, and it was dark in there, and it was warm the whole way down. She got her knee over his hip. She didn't have to take her mouth away to do it. He was right there, and she tilted, and he came into her, slowly, all the way, and neither of them went anywhere after that. They hardly moved. They lay there on their sides, wrapped around each other as tight as they could get, and rocked, and kissed.
+He'd started to say something, and she kissed that, too. His arms came around her. She was right there already, her whole length down his whole length, and he was so warm that it was like lying on a wall in the sun. She drew her knees up, one on either side of him. She didn't have to take her mouth away to do it. She reached down and found him, and let herself down onto him, slowly, and then more slowly than that, because she felt like it. His hands came to her hips and rested there. They didn't lift her, and they didn't hurry her. They just came along. She hardly moved. She lay all down the front of him with her mouth on his, and rocked, and kissed him.
 
 She'd kept her eyes open last week. She had hung on to his face like a railing. She could feel them wanting to close, now, and she let them.
 
@@ -756,15 +760,15 @@ And there she was. Of course she was. She'd been waiting. She was bare-faced and
 
 *Oh,* thought Vee.
 
-It ought to have been one or the other. It had always been one or the other; she had run back and forth between them until she was worn out. She lay quite still inside it, with her heart going like mad. Nobody was taking anybody's place. It was his mouth, she knew his mouth, she knew the scratch of his chin, and it was his big back under her hands, and the good thick weight of him moving in her. And it was that soft breath on her cheek. It was all just going on at once. She was so frightened. She'd never been so happy. She kissed him, and kissed him, and it went on, and nobody drew back, and nobody turned over, and this time nothing on earth was going to stop it. When it came it wasn't even like coming. It was like being let in somewhere. It opened, and it kept on opening, and she cried out right into his mouth, and he held her, and she heard him groan and felt him go, deep, a long way up inside her, with his mouth still on hers.
+It ought to have been one or the other. It had always been one or the other; she had run back and forth between them until she was worn out. She lay quite still inside it, with her heart going like mad. Nobody was taking anybody's place. It was his mouth, she knew his mouth, she knew the scratch of his chin, and it was his big shoulders under her hands, and the good thick weight of him moving in her. And it was that soft breath on her cheek. It was all just going on at once. She was frightened, and he had hold of her. She'd never been so happy. She kissed him, and kissed him, and it went on, and nobody drew back, and nobody turned over, and this time nothing on earth was going to stop it. When it came it wasn't even like coming. It was like being let in somewhere. It opened, and it kept on opening, and she cried out right into his mouth, and he held her, and she heard him groan and felt him go, deep, a long way up inside her, with his mouth still on hers.
 
 They stayed like that. She didn't know how long. They'd run out of air, and they kept it up anyway, a bit at a time.
 
-After a while he rolled onto his back and brought her with him. He put her head down on his chest, where it went. He got his hand into her hair, right in, down against the scalp, and spread it out, and held her there.
+After a while she put her head down on his chest, where it went. He got his hand into her hair, right in, down against the scalp, and spread it out, and held her there.
 
 She was crying again, a little. It wasn't anything. It was only running out.
 
-"I'm here," said Pace. "Right here."
+"I'm here," said Pace. "I'm not going anywhere."
 
 He said it as if somebody had asked him. She pushed her face into him. She had never felt so safe in her life.
 
@@ -774,7 +778,7 @@ She went to sleep on top of him.
 
 He felt it happen. She'd been crying, and then she was only breathing, and then the hand that had hold of his side let go, a finger at a time, and all the rest of her came down on him, warm and loose and heavier than she would ever have let herself be awake. Her face was stuck to his chest. His arm had gone under her shoulder, and there was no feeling in it below the elbow. He left it where it was.
 
-She had been so frightened. She had brought it to him like something of his that she'd broken, the strawberries and the plate and the cold porch, all laid out in order, and then she'd waited for him to be angry, and there was nothing in it anywhere to be angry at. She wanted someone, and she was ashamed of it. He would have given a great deal to take that off her. He had told her there was nothing the matter with her. He'd said it twice, and he didn't think she had believed him either time.
+She had been so frightened. She had brought it to him like something of his that she'd broken, the strawberries and the blanket and the three nights, all laid out, and then she'd waited for him to be angry, and there was nothing in it anywhere to be angry at. She wanted someone, and she was ashamed of it. He would have given a great deal to take that off her. He had told her who she was, as well as he could, and he didn't think she had believed him.
 
 *And I'm really, really happy for her.* It had cracked down the middle.
 
